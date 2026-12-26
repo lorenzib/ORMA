@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-bois-de-cavaillon",
   "name": "Bois de Cavaillon loop from Garéoult",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:05:34.606Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.579Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 207615,
@@ -233,7 +233,7 @@
       "label": "Bois de Cavaillon loop from Garéoult safety information",
       "url": "safety.json",
       "bytes": 3133,
-      "sha256": "3fd5ca03f31efd3239e42e6f7abf0777007c8c4ad17dcb15c0ac5d2feeae8750"
+      "sha256": "ae2a8ce4cc90b0b8d11f73526eea78ec131cde4d7f401c4a53f6d1e633f492ed"
     }
   ]
 }

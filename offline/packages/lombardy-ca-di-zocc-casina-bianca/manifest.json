@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ca-di-zocc-casina-bianca",
   "name": "Casina Bianca from Cà di Zocc",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:16.299Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.176Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 244387,
+  "packageBytes": 244388,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86849,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casina Bianca from Cà di Zocc safety information",
       "url": "safety.json",
-      "bytes": 2039,
-      "sha256": "8ecc3b9e25d719dc6b45a2609aa4cedd2999615ffca58d0744536c6a043ecad5"
+      "bytes": 2040,
+      "sha256": "ae3b5699b38a0943cfef822d42743e112ec89868348633ccce4de9d67e86ee92"
     }
   ]
 }

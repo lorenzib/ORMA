@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "malborghetto-valbruna-cai-608-malga-stechizza",
   "name": "Malga Stechizza from Valbruna",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:59:58.823Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.642Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 597107,
@@ -233,7 +233,7 @@
       "label": "Malga Stechizza from Valbruna safety information",
       "url": "safety.json",
       "bytes": 2390,
-      "sha256": "708b387fe3e8955eabe08313048847b0d1627a6f253971a27cb3ce39f4082997"
+      "sha256": "9738320eab984a5a0ff62c4d1d3df10258687318458c50d553edda6bf0b9d22f"
     }
   ]
 }

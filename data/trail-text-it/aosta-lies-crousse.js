@@ -1,7 +1,7 @@
 // aosta-lies-crousse in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 9 from Liès along through the woods to Crousse, and back the same way": "il sentiero 9 da Liès nel bosco fino a Crousse, e ritorno per la stessa via",
-  "Waymarked path 9 from Liès along through the woods to Crousse, and back the same way: 2.5 km there and back with 270 m of climb, about 1 h 45.": "Il sentiero 9 da Liès nel bosco fino a Crousse, e ritorno per la stessa via: 2,5 km andata e ritorno con 270 m di dislivello, circa 1 h 45.",
+  "waymarked path 9 from Liès through the woods to Crousse, and back the same way": "il sentiero 9 da Liès nel bosco fino a Crousse, e ritorno per la stessa via",
+  "Waymarked path 9 from Liès through the woods to Crousse, and back the same way: 2.5 km there and back with 270 m of climb, about 1 h 45.": "Il sentiero 9 da Liès nel bosco fino a Crousse, e ritorno per la stessa via: 2,5 km andata e ritorno con 270 m di dislivello, circa 1 h 45.",
   "Start at Liès: 1.3 km and about 139 m up to Crousse, then the same way back, about 1 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Liès: 1,3 km e circa 139 m di salita fino a Crousse, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 1.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

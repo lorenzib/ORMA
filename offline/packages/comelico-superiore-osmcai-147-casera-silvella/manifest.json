@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "comelico-superiore-osmcai-147-casera-silvella",
-  "name": "Casamazzagno (Le Fdere) from Casera Silvella",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.676Z",
+  "name": "Sommo from Casera Silvella",
+  "version": "2026.12.24-beta.3",
+  "generatedAt": "2026-12-24T21:33:32.646Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 531693,
+  "packageBytes": 531603,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.60703,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casamazzagno (Le Fdere) from Casera Silvella OSM offline map",
+      "label": "Sommo from Casera Silvella OSM offline map",
       "url": "map.svg",
-      "bytes": 189831,
-      "sha256": "603fafde668954e03e081bb7dc49d2290cb4025623bd258802aa076a14b8e800"
+      "bytes": 189795,
+      "sha256": "35ce6eb58e26b32608adeb5cc7257ba8a265efd2ff9b02353b3ece9126f74513"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casamazzagno (Le Fdere) from Casera Silvella route",
+      "label": "Sommo from Casera Silvella route",
       "url": "route.geojson",
-      "bytes": 29329,
-      "sha256": "22371e3ef37d39ecc90cfd2f5a5cd97e02e88031e3e30cd8b5c3476e6ff9f6b9"
+      "bytes": 29311,
+      "sha256": "6892e650976ffbaa62eae01b55bb69d6f69da7be0c90c4386bfe4dcbcba6cc07"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casamazzagno (Le Fdere) from Casera Silvella routable footpath corridor",
+      "label": "Sommo from Casera Silvella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 188129,
       "sha256": "c50c98c2ec0a30fc1eb37869a3d73e6cce86d89e316b483cd5dfe692ae99ab9a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casamazzagno (Le Fdere) from Casera Silvella stored route elevation profile",
+      "label": "Sommo from Casera Silvella stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1015,
       "sha256": "de45ddf24f62793779e8fed53079dbc6c6cba878ca78c6f292d1836beffa1ee5"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casamazzagno (Le Fdere) from Casera Silvella safety information",
+      "label": "Sommo from Casera Silvella safety information",
       "url": "safety.json",
-      "bytes": 2156,
-      "sha256": "1555c6f7ceff954da032b8f7b16f544c05bd90bb210c7487febde18425a3e1b9"
+      "bytes": 2120,
+      "sha256": "6e2eba98812b32eaf512b84434a88efadb44cf8cf3e8bd713e32eb43646a7303"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vestone-chiesa-di-san-bernardo",
   "name": "Chiesa di San Bernardo from Vestone",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:24:02.584Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.693Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 504090,
+  "packageBytes": 504017,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70666,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Bernardo from Vestone safety information",
       "url": "safety.json",
-      "bytes": 1641,
-      "sha256": "dbd89f390b093cab5f508165afd446e4e25bba2fdeea2c0349ab2af234e7bc91"
+      "bytes": 1568,
+      "sha256": "1d7ca58c22d0fdda8f5ba8b0cff8752d6d02558e0a6b191de3d7f2b2b205119f"
     }
   ]
 }

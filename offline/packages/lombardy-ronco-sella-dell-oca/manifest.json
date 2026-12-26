@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ronco-sella-dell-oca",
   "name": "Sella dell'Oca from Ronco",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:13:09.495Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.084Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 520684,
+  "packageBytes": 520611,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.62201,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sella dell'Oca from Ronco safety information",
       "url": "safety.json",
-      "bytes": 1642,
-      "sha256": "bfbfc296839a458036a3ca00914fbe27c51b651c363262079a5ec521ba3aa7b6"
+      "bytes": 1569,
+      "sha256": "1ecebddcc57768e0e08057ec212a0daeb439696448a4ec420c885336e447fe32"
     }
   ]
 }

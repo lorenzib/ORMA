@@ -1,13 +1,13 @@
 // apennines-metteglia-marsaglia-137 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 137 from Metteglia up across open slopes and pastures to U Curs, and back the same way": "il sentiero 137 da Metteglia su pendii aperti e pascoli fino a U Curs, e ritorno per la stessa via",
-  "Waymarked path 137 from Metteglia up across open slopes and pastures to U Curs, and back the same way: 5.9 km there and back with 228 m of climb, about 2 h 05.": "Il sentiero 137 da Metteglia su pendii aperti e pascoli fino a U Curs, e ritorno per la stessa via: 5,9 km andata e ritorno con 228 m di dislivello, circa 2 h 05.",
-  "Start at Metteglia: 3.0 km and about 177 m up to U Curs, then the same way back, about 2 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Metteglia: 3,0 km e circa 177 m di salita fino a U Curs, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "waymarked path 137 from Metteglia up through woods and clearings to U Curs, and back the same way": "il sentiero 137 da Metteglia tra boschi e radure fino a U Curs, e ritorno per la stessa via",
+  "Waymarked path 137 from Metteglia up through woods and clearings to U Curs, and back the same way: 5.9 km there and back with 228 m of climb, about 2 h 05.": "Il sentiero 137 da Metteglia tra boschi e radure fino a U Curs, e ritorno per la stessa via: 5,9 km andata e ritorno con 228 m di dislivello, circa 2 h 05.",
+  "Start at Metteglia: 3.0 km and about 177 m up to U Curs, then the same way back, about 2 h 05 in all, measured by ORMA. Part shaded, part open.": "Parti da Metteglia: 3,0 km e circa 177 m di salita fino a U Curs, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Metteglia, Corte Brugnatella, where waymarked path 137 starts": "Metteglia, Corte Brugnatella, dove parte il sentiero 137",
   "Route map of U Curs from Metteglia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Metteglia a U Curs: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Metteglia (Corte Brugnatella), at about 1,054 m. The red and white signs for waymarked path 137 start here.": "Parti da Metteglia (Corte Brugnatella), a circa 1.054 m. Qui partono i segnavia bianco-rossi del sentiero 137.",
   "Follow the signs for waymarked path 137 to U Curs. Come back the same way.": "Segui i segnavia del sentiero 137 fino a U Curs. Torna per la stessa via.",
   "Waymarked path 137 signs at Metteglia; U Curs; back the same way.": "Segnavia del sentiero 137 a Metteglia; U Curs; ritorno per la stessa via.",

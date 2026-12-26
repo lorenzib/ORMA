@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pre-long-mareisson",
+  "distanceKm": 2.9,
+  "ascentM": 49,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 855
+    },
+    {
+      "km": 0.2,
+      "elev": 869
+    },
+    {
+      "km": 0.5,
+      "elev": 881
+    },
+    {
+      "km": 0.7,
+      "elev": 887
+    },
+    {
+      "km": 0.9,
+      "elev": 899
+    },
+    {
+      "km": 1.1,
+      "elev": 900
+    },
+    {
+      "km": 1.4,
+      "elev": 881
+    },
+    {
+      "km": 1.5,
+      "elev": 881
+    },
+    {
+      "km": 1.8,
+      "elev": 893
+    },
+    {
+      "km": 2,
+      "elev": 896
+    },
+    {
+      "km": 2.2,
+      "elev": 889
+    },
+    {
+      "km": 2.4,
+      "elev": 889
+    },
+    {
+      "km": 2.6,
+      "elev": 875
+    },
+    {
+      "km": 2.9,
+      "elev": 857
+    }
+  ]
+}

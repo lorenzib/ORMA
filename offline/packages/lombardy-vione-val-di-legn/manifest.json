@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vione-val-di-legn",
   "name": "Val di Legn from Vione",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:48:07.305Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.997Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 454746,
+  "packageBytes": 454747,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25814,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Val di Legn from Vione safety information",
       "url": "safety.json",
-      "bytes": 1640,
-      "sha256": "47e70759c54292af8b373c3a25cba8b68563d13f4fbd70c690b85a17b3652c1f"
+      "bytes": 1641,
+      "sha256": "52bcba12372900e926be375130c73ceb3abbc4f25ec551ccd438901b971498ee"
     }
   ]
 }

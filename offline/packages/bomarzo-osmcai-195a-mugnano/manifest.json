@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "bomarzo-osmcai-195a-mugnano",
   "name": "Cagnemora from Mugnano",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.655Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.743Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 288826,
@@ -233,7 +233,7 @@
       "label": "Cagnemora from Mugnano safety information",
       "url": "safety.json",
       "bytes": 1676,
-      "sha256": "4eb873cad179e6ab66deab4d47caa2846a1e3b92f00622fee8cca5e70a9a4901"
+      "sha256": "237eaca4d230e484b6e99def04ad390b64a0fa71f0bb5fdf48ddb394c259cdb1"
     }
   ]
 }

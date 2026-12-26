@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lona-lases-sat-e474a-pian-del-gacc",
-  "name": "Pian del Gacc from Bosch dei Siori",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:54:42.152Z",
+  "name": "Bivio Monte Gorsa from Pian del Gac’",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.817Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 406425,
+  "packageBytes": 406447,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12708,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pian del Gacc from Bosch dei Siori OSM offline map",
+      "label": "Bivio Monte Gorsa from Pian del Gac’ OSM offline map",
       "url": "map.svg",
-      "bytes": 213736,
-      "sha256": "5b61f7a13bc5bf9406ca929960218d05e871688b9788646778f475bb949d56cf"
+      "bytes": 213744,
+      "sha256": "98820e01d84522716a854fa65523dff6390575f1d6461308b1d9b933fb692406"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pian del Gacc from Bosch dei Siori route",
+      "label": "Bivio Monte Gorsa from Pian del Gac’ route",
       "url": "route.geojson",
-      "bytes": 8303,
-      "sha256": "a07e0d355674dd4fa9a507794221518fb27a9e60afaa2b03664fdf08ca8a0143"
+      "bytes": 8307,
+      "sha256": "4b70457b7a7d162d2d191b41f21ae186c26c04742282e46a9de35793e754ad6e"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pian del Gacc from Bosch dei Siori routable footpath corridor",
+      "label": "Bivio Monte Gorsa from Pian del Gac’ routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 60227,
       "sha256": "e87a76635b5260cc5d31f0dfd191414da4199594926ab437a9e05a6cd8b11ce1"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pian del Gacc from Bosch dei Siori stored route elevation profile",
+      "label": "Bivio Monte Gorsa from Pian del Gac’ stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 882,
       "sha256": "1d021f8cbbccf187f3ec2391cf63f39b9a08d4ae9931330e74780418d0294ca7"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Pian del Gacc from Bosch dei Siori safety information",
+      "label": "Bivio Monte Gorsa from Pian del Gac’ safety information",
       "url": "safety.json",
-      "bytes": 2044,
-      "sha256": "59ef501fbd60bdd78fa1e6d277ef51e17a2213cdcdbbb0e84d7c3dc1cd0b624e"
+      "bytes": 2054,
+      "sha256": "04eb4683634ad51dcaaf10ea3ebe61102fb89967e5ef504ef93e5260ce5dcd00"
     }
   ]
 }

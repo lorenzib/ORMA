@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "folgaria-guardia-paese-dipinto",
   "name": "From Folgaria to Guardia, the painted village",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T18:32:22.162Z",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T21:34:39.303Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 628029,
+  "packageBytes": 627996,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89809,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 17,
+    "pointCount": 16,
     "distanceKm": 9.6,
     "ascentM": 341,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "From Folgaria to Guardia, the painted village OSM offline map",
       "url": "map.svg",
-      "bytes": 309450,
-      "sha256": "c95c61ca0e09880b87482baa684ebcfcec6d6803e752c93250e395891bb81a7f"
+      "bytes": 309467,
+      "sha256": "8e5419b906683012cefc212284da42f243ecb48c3e4394b6d3520fe1317a8b4e"
     },
     {
       "role": "route",
@@ -209,7 +209,7 @@
       "label": "From Folgaria to Guardia, the painted village route",
       "url": "route.geojson",
       "bytes": 33262,
-      "sha256": "b7ce0f0c896edde79179f96065adefdd47287bcd8364c5b564ca08366a82a949"
+      "sha256": "b38c89716ff83e9c3a4ebbd6c1e5cae64c8bce3dae7d929df5a44ed6f49cbfcf"
     },
     {
       "role": "footpath-network",
@@ -217,15 +217,15 @@
       "label": "From Folgaria to Guardia, the painted village routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 160564,
-      "sha256": "620ae9b6e876c461791c22ddb810fe80925742aa27727bd8e920d30b1d28d3d6"
+      "sha256": "fbfae17fbfd517c135d0b17e2d07dc4c9b2eb3fae25b2e038e546ec21f3cc489"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "From Folgaria to Guardia, the painted village stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 978,
-      "sha256": "6df71a8a3b0dd45b2c9e918a4357999bdac9215c4ef7dc11ecddae1b2dc40302"
+      "bytes": 928,
+      "sha256": "5e30044227a56b5dadafc2b5d667ab5dce3d0c5dcdf200ce0c9b0591ddd26a38"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "From Folgaria to Guardia, the painted village safety information",
       "url": "safety.json",
       "bytes": 2542,
-      "sha256": "246d06bb6df852dbf281ae0fef044864361e12ad8299ef9ca78d14322f0357ea"
+      "sha256": "e57d7fd426e61f9a3aeadcdf349938ab29bafb7887fcb93d2671f9b5ad10003a"
     }
   ]
 }

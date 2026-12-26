@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-valmoresca-tegge-di-mezzo",
   "name": "Tegge di Mezzo from Valmoresca",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:07:54.501Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.345Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 228663,
+  "packageBytes": 228664,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99599,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tegge di Mezzo from Valmoresca safety information",
       "url": "safety.json",
-      "bytes": 1674,
-      "sha256": "b3999d87b3fe18900daa523836349d53bfbcec3667cbeabf2606416f55087318"
+      "bytes": 1675,
+      "sha256": "3540910e1c70a6b88cf76fc2d394ac11bf685db57f7cd54dfdc1642ff30e4510"
     }
   ]
 }

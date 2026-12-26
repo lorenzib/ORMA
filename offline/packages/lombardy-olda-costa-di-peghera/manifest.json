@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-olda-costa-di-peghera",
   "name": "Costa di Peghera from Olda",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:53.729Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 705575,
+  "packageBytes": 705502,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8706,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Costa di Peghera from Olda safety information",
       "url": "safety.json",
-      "bytes": 2030,
-      "sha256": "b1385c170986d9ca8d5d7ea10099c9cac8b11291886f0b4eb139f1db69e5e9cc"
+      "bytes": 1957,
+      "sha256": "8bf4d96230b86c40fb66b20d6c76cbb72cf06886982a98444c5fcf957646806a"
     }
   ]
 }

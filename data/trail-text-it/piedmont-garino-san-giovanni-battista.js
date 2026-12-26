@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Garino, San Damiano Macra, where waymarked path S24 starts": "Garino, San Damiano Macra, dove parte il sentiero S24",
-  "Route map of San Giovanni Battista from Garino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Garino a San Giovanni Battista: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel in a meadow in a valley with autumn woods and rocky slopes": "Una piccola cappella di pietra in un prato, in una valle con boschi autunnali e versanti rocciosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Garino (San Damiano Macra), at about 778 m. The red and white signs for waymarked path S24 start here.": "Parti da Garino (San Damiano Macra), a circa 778 m. Qui partono i segnavia bianco-rossi del sentiero S24.",
   "Follow the signs for waymarked path S24 past Pilone Vitale, Pilone Marcassa and Ansoleglio to San Giovanni Battista. Come back the same way.": "Segui i segnavia del sentiero S24 passando per Pilone Vitale, Pilone Marcassa e Ansoleglio fino a San Giovanni Battista. Torna per la stessa via.",
   "Waymarked path S24 signs at Garino; Pilone Vitale; Pilone Marcassa; Ansoleglio; San Giovanni Battista; back the same way.": "Segnavia del sentiero S24 a Garino; Pilone Vitale; Pilone Marcassa; Ansoleglio; San Giovanni Battista; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of San Salvatore in Macra in the Valle Maira, near the walk": "La cappella di San Salvatore a Macra in Valle Maira, vicino al percorso"
 });

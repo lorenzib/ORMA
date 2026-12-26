@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vicovaro-osmcai-519-colle-cerrito-piano",
+  "distanceKm": 11.1,
+  "ascentM": 571,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 324
+    },
+    {
+      "km": 0.9,
+      "elev": 277
+    },
+    {
+      "km": 1.1,
+      "elev": 269
+    },
+    {
+      "km": 1.7,
+      "elev": 324
+    },
+    {
+      "km": 2.5,
+      "elev": 447
+    },
+    {
+      "km": 3.4,
+      "elev": 545
+    },
+    {
+      "km": 4.2,
+      "elev": 642
+    },
+    {
+      "km": 5.1,
+      "elev": 740
+    },
+    {
+      "km": 5.6,
+      "elev": 784
+    },
+    {
+      "km": 5.8,
+      "elev": 769
+    },
+    {
+      "km": 6.6,
+      "elev": 679
+    },
+    {
+      "km": 7.5,
+      "elev": 562
+    },
+    {
+      "km": 8.3,
+      "elev": 476
+    },
+    {
+      "km": 9.1,
+      "elev": 352
+    },
+    {
+      "km": 10,
+      "elev": 270
+    },
+    {
+      "km": 10.8,
+      "elev": 321
+    },
+    {
+      "km": 11.1,
+      "elev": 324
+    }
+  ]
+}

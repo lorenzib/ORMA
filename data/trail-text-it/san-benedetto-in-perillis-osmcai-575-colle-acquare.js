@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "San Benedetto in Perillis, where CAI path 575 begins": "San Benedetto in Perillis, dove inizia il sentiero CAI 575",
-  "Route map of Colle Acquare from San Benedetto in Perillis: its line and its climb, drawn by ORMA": "Mappa del percorso Colle Acquare da San Benedetto in Perillis: il tracciato e la salita, disegnati da ORMA",
+  "Scrub-covered hills and dry grass under a pink evening sky.": "Colline a macchia ed erba secca sotto un cielo rosato.",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at San Benedetto in Perillis (about 859 m), where CAI path 575 begins by the road; park with care where parking is allowed.": "Parti da San Benedetto in Perillis (circa 859 m), dove il sentiero CAI 575 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 575 towards Colle Acquare. It reaches Colle Acquare (about 1,136 m) after 2.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 575 in direzione del Colle Acquare. Arriva al Colle Acquare (circa 1.136 m) dopo 2,9 km. Torna per la stessa via.",
   "CAI 575 signs from San Benedetto in Perillis; on to Colle Acquare; back the same way.": "Segnavia CAI 575 da San Benedetto in Perillis; fino al Colle Acquare; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hills around San Benedetto in Perillis, near the walk": "Le colline intorno a San Benedetto in Perillis, vicino al percorso"
 });

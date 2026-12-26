@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-amen-guillaumes",
   "name": "Amen and the Clue d’Amen loop from Guillaumes",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T17:43:55.381Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.989Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 428266,
@@ -233,7 +233,7 @@
       "label": "Amen and the Clue d’Amen loop from Guillaumes safety information",
       "url": "safety.json",
       "bytes": 3151,
-      "sha256": "53acddb3de9f48f8c9b90ddeefddfb189f150b05caf615c7739895109d63c654"
+      "sha256": "ecbfee5bacb94c21f009732be6f0829e9309c74e4b638694b7360b11f255b81a"
     }
   ]
 }

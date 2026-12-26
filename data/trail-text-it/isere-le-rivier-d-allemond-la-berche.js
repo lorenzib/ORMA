@@ -1,0 +1,16 @@
+// isere-le-rivier-d-allemond-la-berche in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Le Rivier d'Allemond up through the woods past Église Sainte-Marguerite du Rivier to La Berche, and back the same way": "il sentiero segnato da Le Rivier d'Allemond nel bosco passando per Église Sainte-Marguerite du Rivier fino a La Berche, e ritorno per la stessa via",
+  "The waymarked path from Le Rivier d'Allemond up through the woods past Église Sainte-Marguerite du Rivier to La Berche, and back the same way: 5.4 km there and back with 413 m of climb, about 2 h 50.": "Il sentiero segnato da Le Rivier d'Allemond nel bosco passando per Église Sainte-Marguerite du Rivier fino a La Berche, e ritorno per la stessa via: 5,4 km andata e ritorno con 413 m di dislivello, circa 2 h 50.",
+  "Start at Le Rivier d'Allemond: 2.7 km and about 413 m up to La Berche, then the same way back, about 2 h 50 in all, measured by ORMA. The top is at about 1,685 m, where snow lies late: a walk for summer and early autumn.": "Parti da Le Rivier d'Allemond: 2,7 km e circa 413 m di salita fino a La Berche, poi ritorno per la stessa via, circa 2 h 50 in tutto, misurati da ORMA. Il punto più alto è a circa 1.685 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 5.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Le Rivier d'Allemond, Allemond, where the waymarked path starts": "Le Rivier d'Allemond, Allemond, dove parte il sentiero segnato",
+  "Route map of La Berche from Le Rivier d'Allemond: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Rivier d'Allemond a La Berche: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Le Rivier d'Allemond (Allemond), at about 1,271 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Rivier d'Allemond (Allemond), a circa 1.271 m. Qui partono i segnavia gialli del sentiero segnato.",
+  "Follow the signs for the waymarked path past Église Sainte-Marguerite du Rivier to La Berche. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Église Sainte-Marguerite du Rivier fino a La Berche. Torna per la stessa via.",
+  "The waymarked path signs at Le Rivier d'Allemond; Église Sainte-Marguerite du Rivier; La Berche; back the same way.": "Segnavia del sentiero segnato a Le Rivier d'Allemond; Église Sainte-Marguerite du Rivier; La Berche; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

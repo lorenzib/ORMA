@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-les-iles-marchaussy",
   "name": "Marchaussy from Les Îles",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:17:21.249Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T06:17:33.567Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 431425,
@@ -233,7 +233,7 @@
       "label": "Marchaussy from Les Îles safety information",
       "url": "safety.json",
       "bytes": 1679,
-      "sha256": "b95df5d0990d24efcbe211549716404057bd5908f5bfc16639d59691c2d3b2ec"
+      "sha256": "c61d0bc9100b9169c22c4e2d33f0c899068bdb9e6f46b2c50c5fae994bc3e006"
     }
   ]
 }

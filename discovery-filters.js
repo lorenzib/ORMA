@@ -166,7 +166,7 @@
       if(!Number.isFinite(d)) return false;
       if(state.distance === 'u5'){ if(d >= 5) return false; }
       else if(state.distance === '5to10'){ if(d < 5 || d > 10) return false; }
-      else if(state.distance === '10p'){ if(d < 10) return false; }
+      else if(state.distance === '10p'){ if(d <= 10) return false; }
       else if(d > Number(state.distance)) return false;
     }
 
@@ -311,7 +311,7 @@
       risk: tr('filters.chip.risk', '{risk} rating', { risk: state.risk }),
       distance: state.distance === 'u5' ? tr('filters.chip.under5', 'Under 5 km')
         : state.distance === '5to10' ? tr('filters.chip.5to10', '5–10 km')
-        : state.distance === '10p' ? tr('filters.chip.10plus', '10 km+')
+        : state.distance === '10p' ? tr('filters.chip.10plus', 'Over 10 km')
         : tr('filters.chip.upTo', 'Up to {km} km', { km: state.distance }),
       difficulty: tr('filters.chip.difficulty', '{difficulty} route', { difficulty: state.difficulty }),
       terrain: {

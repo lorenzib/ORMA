@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-fonte-picella-san-lazzaro-341",
   "name": "San Lazzaro from Fonte Picella",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:05:48.411Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.170Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 466544,
+  "packageBytes": 466471,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.68069,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Lazzaro from Fonte Picella safety information",
       "url": "safety.json",
-      "bytes": 1766,
-      "sha256": "ad904e27a59741935e13499d0a494f4aa1a3d37add6aceccf39f49b1c7ee5d23"
+      "bytes": 1693,
+      "sha256": "643444b26142b2293541528543f4bc91dccfb3fbd52020f408c37d75350fa347"
     }
   ]
 }

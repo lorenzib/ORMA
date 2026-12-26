@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "bordano-cai-838-monte-san-simeone",
   "name": "Monte Festa from Interneppo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.954Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.628Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 587386,
@@ -233,7 +233,7 @@
       "label": "Monte Festa from Interneppo safety information",
       "url": "safety.json",
       "bytes": 2232,
-      "sha256": "3850ebcc4921a28ed94b9314b791401a8f8cfbf65f4144f6fb00b14624516f15"
+      "sha256": "13afaaa1515faff4d178edb6d21f9d307e0bacdae87b32113d17b415b0903378"
     }
   ]
 }

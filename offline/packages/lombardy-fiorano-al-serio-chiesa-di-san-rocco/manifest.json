@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fiorano-al-serio-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from Fiorano al Serio",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:58:41.356Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.930Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 930103,
+  "packageBytes": 930030,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78161,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Rocco from Fiorano al Serio safety information",
       "url": "safety.json",
-      "bytes": 2097,
-      "sha256": "30c6906b245c4eaedf000cd6eabc8a8b30d2415d5e9b414015224fbff51ee1e8"
+      "bytes": 2024,
+      "sha256": "c8b90a3806759b097012a034eb8d201f2e4e9eeb62d318811f9cb6b4e1fbc17c"
     }
   ]
 }

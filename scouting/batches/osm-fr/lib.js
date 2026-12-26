@@ -58,6 +58,7 @@ function names(f) {
 }
 
 // Waymark colours in France: GR red and white, GRP yellow and red, PR and the département networks yellow.
+// The Drôme's PDIPR network is waymarked yellow over green (osmc yellow_upper:green_lower; added 21 Dec 2026, Drôme only).
 const marks = (f, it) => /^GRP/i.test(f.ref || '') ? (it ? 'giallo-rossi' : 'yellow and red') : /^GR/i.test(f.ref || '') ? (it ? 'bianco-rossi' : 'red and white') : f.dept === 'Drôme' ? (it ? 'giallo-verdi' : 'yellow and green') : (it ? 'gialli' : 'yellow');
 const climbWord = (f, it) => (f.e1 - f.e0 > 120 ? (it ? 'sale' : 'climbs') : (f.e0 - f.e1 > 120 ? (it ? 'scende' : 'drops') : (it ? 'corre' : 'runs')));
 const through = (f, it) => (f.shade >= 55 ? (it ? 'nel bosco' : 'through the woods') : f.shade >= 30 ? (it ? 'tra boschi e radure' : 'through woods and clearings') : (it ? 'su pendii aperti e pascoli' : 'across open slopes and pastures'));
@@ -76,7 +77,7 @@ function build(f, ctx) {
 
   const gloss = f.loop
     ? `${f.ref ? `${P}, a waymarked loop` : 'a waymarked loop'} from ${S} ${through(f)}${pastEn}, back to the start`
-    : `${P} from ${S} ${climbWord(f) === 'runs' ? 'along' : climbWord(f) === 'climbs' ? 'up' : 'down'} ${through(f)}${pastEn} to ${D}, and back the same way`;
+    : `${P} from ${S} ${climbWord(f) === 'runs' ? '' : climbWord(f) === 'climbs' ? 'up ' : 'down '}${through(f)}${pastEn} to ${D}, and back the same way`;
   const glossIt = f.loop
     ? `${f.ref ? `${Pi}, un anello segnato` : 'un anello segnato'} ${daNm(Si)} ${through(f, true)}${pastIt}, fino al punto di partenza`
     : `${Pi} ${daNm(Si)} ${through(f, true)}${pastIt} fino ${artIt(Di) === 'a ' ? 'a ' : artIt(Di)}${Di}, e ritorno per la stessa via`.replace('’ ', '’');
@@ -150,7 +151,7 @@ function build(f, ctx) {
     : (f.ref ? `Follow the ${marks(f)} waymarks for ${P} from ${S} to ${D}, as the waymarks number it, and come back the same way.` : `Follow the ${marks(f)} waymarks from ${S} to ${D}, about ${km1} km each way, and come back the same way.`);
   const comment = [`Communes: ${communesEn} (${dog.communeNote}).`, dog.areaNote, `Roads: ${f.mainm ? `${f.mainm * (f.loop ? 1 : 2)} m on tertiary or bigger roads (under 300 m)` : 'none tertiary or bigger'}; lanes ${f.lanePct}%; ${f.t2m ? `${fmtKm(f.t2m / 1000 * (f.loop ? 1 : 2))} km OSM mountain_hiking (T2: caution line)` : 'no T2'}${f.t3m ? `; ${f.t3m} m T3 pitch (caution line)` : ''}.`,
     `The line is OSM hiking route ${f.ref || ''} (relation ${f.rel}${f.op ? `, operator ${f.op}` : ''}${f.src ? `, source ${f.src}` : ''}${f.rei ? `, RPE code ${f.rei}` : ''}${f.sc ? `, sac_scale ${f.sc}` : ''}), ${km1} km ${f.loop ? 'round' : 'one way'}, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: ${fmtM(f.emin)}–${fmtM(f.emax)} m; DIN 33466).`,
-    `Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (${f.overlap}% shared cells; ends checked against every catalogue walk). Shade ${f.shade}% on OSM woods.`].join(' ').replace(/\s+/g, ' ');
+    `Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (${f.overlap}% shared cells; ends checked against every catalogue walk). Shade ${f.shade}% ${f.shadeFrom || 'on OSM woods'}.`].join(' ').replace(/\s+/g, ' ');
 
   const more = {};
   for (const n of [S, D, ...via, ...f.communes, ...(f.water || []).map(w => w.name).filter(Boolean)]) if (n && !/\b(fountain|spring|water|drinking|tap|trough|well|source|stream|point)\b/i.test(n)) more[n] = n;

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-di-crinco-rifugio-prabello",
   "name": "Rifugio Prabello from Alpe di Crinco",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:11:29.593Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.717Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 523376,
+  "packageBytes": 523377,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88671,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Prabello from Alpe di Crinco safety information",
       "url": "safety.json",
-      "bytes": 1686,
-      "sha256": "5977899957a5212d2c7243832047a905cc13eb773d5bfe305a314b9a0d486f5f"
+      "bytes": 1687,
+      "sha256": "0ae5770d121e264d0959a75c3aa1c4cf66e4a7c2456acfc53f4dd3342f053c63"
     }
   ]
 }

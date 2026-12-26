@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-moliere-les-cinq-chemins",
+  "distanceKm": 6.6,
+  "ascentM": 458,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 994
+    },
+    {
+      "km": 0.5,
+      "elev": 1103
+    },
+    {
+      "km": 1,
+      "elev": 1227
+    },
+    {
+      "km": 1.5,
+      "elev": 1307
+    },
+    {
+      "km": 1.8,
+      "elev": 1342
+    },
+    {
+      "km": 2,
+      "elev": 1335
+    },
+    {
+      "km": 2.5,
+      "elev": 1318
+    },
+    {
+      "km": 3,
+      "elev": 1253
+    },
+    {
+      "km": 3.4,
+      "elev": 1242
+    },
+    {
+      "km": 3.9,
+      "elev": 1296
+    },
+    {
+      "km": 4.4,
+      "elev": 1338
+    },
+    {
+      "km": 4.9,
+      "elev": 1333
+    },
+    {
+      "km": 5.4,
+      "elev": 1256
+    },
+    {
+      "km": 5.9,
+      "elev": 1129
+    },
+    {
+      "km": 6.4,
+      "elev": 1012
+    },
+    {
+      "km": 6.6,
+      "elev": 994
+    }
+  ]
+}

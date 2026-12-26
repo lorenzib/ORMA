@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-deccia-inferiore-deccia",
   "name": "Alpe Deccia inferiore to the path H09 junction",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.916Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.609Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 267689,
@@ -233,7 +233,7 @@
       "label": "Alpe Deccia inferiore to the path H09 junction safety information",
       "url": "safety.json",
       "bytes": 2121,
-      "sha256": "9122730d474f366e3461b48b781a5b6f073d548b143da06bdaba418362ea3c0e"
+      "sha256": "481f2eb88928ef8f4b8d690be9c80ae1c2741eb27c5fce851ce25caa4d5cbfdf"
     }
   ]
 }

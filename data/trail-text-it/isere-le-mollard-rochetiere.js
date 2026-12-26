@@ -1,7 +1,7 @@
 // isere-le-mollard-rochetiere in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Mollard along through woods and clearings to Rochetière, and back the same way": "il sentiero segnato da Le Mollard tra boschi e radure fino a Rochetière, e ritorno per la stessa via",
-  "The waymarked path from Le Mollard along through woods and clearings to Rochetière, and back the same way: 2.4 km there and back with 29 m of climb, about 0 h 40.": "Il sentiero segnato da Le Mollard tra boschi e radure fino a Rochetière, e ritorno per la stessa via: 2,4 km andata e ritorno con 29 m di dislivello, circa 0 h 40.",
+  "the waymarked path from Le Mollard through woods and clearings to Rochetière, and back the same way": "il sentiero segnato da Le Mollard tra boschi e radure fino a Rochetière, e ritorno per la stessa via",
+  "The waymarked path from Le Mollard through woods and clearings to Rochetière, and back the same way: 2.4 km there and back with 29 m of climb, about 0 h 40.": "Il sentiero segnato da Le Mollard tra boschi e radure fino a Rochetière, e ritorno per la stessa via: 2,4 km andata e ritorno con 29 m di dislivello, circa 0 h 40.",
   "Start at Le Mollard: 1.2 km and about 17 m up to Rochetière, then the same way back, about 0 h 40 in all, measured by ORMA. Part shaded, part open.": "Parti da Le Mollard: 1,2 km e circa 17 m di salita fino a Rochetière, poi ritorno per la stessa via, circa 0 h 40 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

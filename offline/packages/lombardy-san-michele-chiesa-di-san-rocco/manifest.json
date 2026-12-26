@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-michele-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from San Michele",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:05.678Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.623Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 774834,
+  "packageBytes": 774835,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77179,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Rocco from San Michele safety information",
       "url": "safety.json",
-      "bytes": 1981,
-      "sha256": "4ce6e8da69dc30c80d4945cd548eb9b73ac8e3971d43b7105420ebafd5e3da57"
+      "bytes": 1982,
+      "sha256": "65db654c32a79ad041f36b0eee51cd4b24cc64b32711bb7f3487082e222592a5"
     }
   ]
 }

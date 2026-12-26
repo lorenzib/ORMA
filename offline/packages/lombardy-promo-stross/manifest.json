@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-promo-stross",
   "name": "Stross from Promo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:26:19.584Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.707Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 787371,
+  "packageBytes": 787372,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71254,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Stross from Promo safety information",
       "url": "safety.json",
-      "bytes": 1584,
-      "sha256": "59582c9338ec8bc43e736e7bfb1ad0b880a150aae89e0ccd9a52fc673714f26e"
+      "bytes": 1585,
+      "sha256": "f5cdc12ed23a5c5114a5743d53b907b2824275ec9ce63cf092101fa6f81e5525"
     }
   ]
 }

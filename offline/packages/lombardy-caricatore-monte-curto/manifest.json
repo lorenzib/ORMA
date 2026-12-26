@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caricatore-monte-curto",
   "name": "Monte Curto from Caricatore",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:04:02.119Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.789Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 536090,
+  "packageBytes": 536017,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.622,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Curto from Caricatore safety information",
       "url": "safety.json",
-      "bytes": 1666,
-      "sha256": "b59f1068ace14df36c22de6f4e1e764da7f74829b6d8530a45ea2677918d0299"
+      "bytes": 1593,
+      "sha256": "42a7531d8589e59f21c9f7ea1744ede7535eab031f81eeae6c6510414545b67c"
     }
   ]
 }

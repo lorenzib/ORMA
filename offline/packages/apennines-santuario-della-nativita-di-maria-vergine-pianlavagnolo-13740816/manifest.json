@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816",
   "name": "Pianlavagnolo from Santuario della Natività di Maria Vergine",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:09:19.939Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.131Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 416351,
@@ -233,7 +233,7 @@
       "label": "Pianlavagnolo from Santuario della Natività di Maria Vergine safety information",
       "url": "safety.json",
       "bytes": 1845,
-      "sha256": "9a5f043fbbc55f7555fb741b3dadfc80692cd76ed2fa4b4bbcb542895637c1c5"
+      "sha256": "9f62b0f0db59f35240d7ff82d687c08190b60d0ed97a89c19e2741b823a923a9"
     }
   ]
 }

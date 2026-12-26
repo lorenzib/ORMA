@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-rousset-col-de-saint-alexis",
+  "distanceKm": 2.6,
+  "ascentM": 307,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 919
+    },
+    {
+      "km": 0.2,
+      "elev": 925
+    },
+    {
+      "km": 0.4,
+      "elev": 980
+    },
+    {
+      "km": 0.6,
+      "elev": 1042
+    },
+    {
+      "km": 0.8,
+      "elev": 1125
+    },
+    {
+      "km": 1,
+      "elev": 1197
+    },
+    {
+      "km": 1.2,
+      "elev": 1228
+    },
+    {
+      "km": 1.4,
+      "elev": 1232
+    },
+    {
+      "km": 1.6,
+      "elev": 1210
+    },
+    {
+      "km": 1.8,
+      "elev": 1147
+    },
+    {
+      "km": 2,
+      "elev": 1061
+    },
+    {
+      "km": 2.2,
+      "elev": 980
+    },
+    {
+      "km": 2.4,
+      "elev": 937
+    },
+    {
+      "km": 2.5,
+      "elev": 913
+    },
+    {
+      "km": 2.6,
+      "elev": 919
+    }
+  ]
+}

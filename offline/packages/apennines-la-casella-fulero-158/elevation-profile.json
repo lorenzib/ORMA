@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-la-casella-fulero-158",
+  "distanceKm": 11.2,
+  "ascentM": 611,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 760
+    },
+    {
+      "km": 0.9,
+      "elev": 898
+    },
+    {
+      "km": 1.7,
+      "elev": 977
+    },
+    {
+      "km": 1.9,
+      "elev": 993
+    },
+    {
+      "km": 2.6,
+      "elev": 932
+    },
+    {
+      "km": 3.4,
+      "elev": 757
+    },
+    {
+      "km": 4.3,
+      "elev": 816
+    },
+    {
+      "km": 5.1,
+      "elev": 825
+    },
+    {
+      "km": 5.9,
+      "elev": 829
+    },
+    {
+      "km": 6.7,
+      "elev": 787
+    },
+    {
+      "km": 7.5,
+      "elev": 775
+    },
+    {
+      "km": 8.4,
+      "elev": 878
+    },
+    {
+      "km": 9.3,
+      "elev": 991
+    },
+    {
+      "km": 10.1,
+      "elev": 919
+    },
+    {
+      "km": 11,
+      "elev": 774
+    },
+    {
+      "km": 11.2,
+      "elev": 760
+    }
+  ]
+}

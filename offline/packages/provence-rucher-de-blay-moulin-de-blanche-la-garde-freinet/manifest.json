@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet",
   "name": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:46:50.485Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:50.115Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427127,
+  "packageBytes": 427128,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.31597,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet safety information",
       "url": "safety.json",
-      "bytes": 2936,
-      "sha256": "26504ce77754e073d396e3f178a71cea9897b6568ede4b46a630cabc58cfe080"
+      "bytes": 2937,
+      "sha256": "39c8071d37f14182b4e4f69458bc7e88d9074c3f41a7985cef17c779acf58195"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-moulin-ravin-de-la-grande-combe",
   "name": "Ravin de la Grande Combe from Le Moulin",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:27:28.355Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.824Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 559098,
+  "packageBytes": 559099,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.72426,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ravin de la Grande Combe from Le Moulin safety information",
       "url": "safety.json",
-      "bytes": 2095,
-      "sha256": "5b88ed7b5f15ce2affe74d8caee12e0c975cdee2f1183d8840d153f916843941"
+      "bytes": 2096,
+      "sha256": "164f57dd4821959366fc2419433a84636aba7110e885f7b4d83c21c0aa30e365"
     }
   ]
 }

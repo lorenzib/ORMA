@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.1 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 2,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Ponteacqua, where path 222 starts": "Ponteacqua, dove parte il sentiero 222",
-  "Route map of Ponteacqua to Pian di Reste: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponteacqua al Pian di Reste: il tracciato e la salita, disegnati da ORMA",
+  "Houses scattered on a green wooded hillside, with bright spring trees in front.": "Case sparse su un versante verde e boscoso, con alberi primaverili in primo piano.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ponteacqua. Path 222 starts here: follow its red and white waymarks.": "Parti da Ponteacqua. Il sentiero 222 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 222 to Pian di Reste. Come back the same way.": "Segui i segnavia del sentiero 222 fino al Pian di Reste. Torna per la stessa via.",
   "Path 222 waymarks from Ponteacqua; Pian di Reste; back the same way.": "Segnavia del sentiero 222 da Ponteacqua; Pian di Reste; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Paveto among the hills of Mignanego, near the walk": "La frazione di Paveto tra le colline di Mignanego, vicino al percorso"
 });

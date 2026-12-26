@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tagliacozzo-osmcai-540h-sorbo",
   "name": "Cennole from Sorbo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.408Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.911Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 234108,
+  "packageBytes": 233739,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.066,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cennole from Sorbo safety information",
       "url": "safety.json",
-      "bytes": 1620,
-      "sha256": "df66fc5b6b5374e34e1b6584714f10a85d26be398eca49a4956c3856a5eaabc6"
+      "bytes": 1251,
+      "sha256": "abc2b01cba5cefd68af28baf5322e3b2af6e8305f156a09e69f8c46de3725671"
     }
   ]
 }

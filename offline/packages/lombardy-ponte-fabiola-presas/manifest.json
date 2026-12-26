@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-fabiola-presas",
   "name": "Presas from Ponte Fabiola",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:42:45.664Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.539Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 513436,
+  "packageBytes": 513437,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15498,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Presas from Ponte Fabiola safety information",
       "url": "safety.json",
-      "bytes": 2022,
-      "sha256": "01b02c66612c7404aeee0e85a152428e9f23e77781960e4539f2a23df8fddf2d"
+      "bytes": 2023,
+      "sha256": "fac6f8e75f5073bf7aad04ca16c35116190cd7a2a19751c862ade6b89e115037"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-motte-le-vert",
+  "distanceKm": 3,
+  "ascentM": 48,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 694
+    },
+    {
+      "km": 0.1,
+      "elev": 684
+    },
+    {
+      "km": 0.3,
+      "elev": 692
+    },
+    {
+      "km": 0.5,
+      "elev": 711
+    },
+    {
+      "km": 0.7,
+      "elev": 702
+    },
+    {
+      "km": 0.9,
+      "elev": 710
+    },
+    {
+      "km": 1.2,
+      "elev": 703
+    },
+    {
+      "km": 1.4,
+      "elev": 720
+    },
+    {
+      "km": 1.5,
+      "elev": 727
+    },
+    {
+      "km": 1.6,
+      "elev": 720
+    },
+    {
+      "km": 1.9,
+      "elev": 702
+    },
+    {
+      "km": 2.1,
+      "elev": 710
+    },
+    {
+      "km": 2.4,
+      "elev": 697
+    },
+    {
+      "km": 2.5,
+      "elev": 709
+    },
+    {
+      "km": 2.8,
+      "elev": 698
+    },
+    {
+      "km": 3,
+      "elev": 690
+    }
+  ]
+}

@@ -23,7 +23,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 83,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -72,7 +72,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  },
  {
   "rel": 17503936,
@@ -98,7 +99,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 96,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -147,7 +148,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  },
  {
   "rel": 17464952,
@@ -173,7 +175,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 14,
@@ -222,7 +224,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  },
  {
   "rel": 17456065,
@@ -255,7 +258,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 91,
+  "shade": 88,
   "lanePct": 1,
   "mainm": 0,
   "trackPct": 25,
@@ -304,7 +307,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  },
  {
   "rel": 13831526,
@@ -330,7 +334,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 5,
+  "shade": 23,
   "lanePct": 27,
   "mainm": 0,
   "trackPct": 0,
@@ -379,7 +383,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 60 points along the line"
  },
  {
   "rel": 17468121,
@@ -405,7 +410,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 98,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -454,7 +459,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  },
  {
   "rel": 17464293,
@@ -480,7 +486,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 66,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 36,
@@ -529,7 +535,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 60 points along the line"
  },
  {
   "rel": 17459083,
@@ -555,7 +562,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 89,
+  "shade": 77,
   "lanePct": 5,
   "mainm": 0,
   "trackPct": 24,
@@ -611,7 +618,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  },
  {
   "rel": 13611018,
@@ -637,7 +645,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 64,
+  "shade": 72,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -684,7 +692,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 60 points along the line"
  },
  {
   "rel": 14981403,
@@ -710,7 +719,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 94,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -764,7 +773,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  },
  {
   "rel": 12153052,
@@ -790,7 +800,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 79,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -837,6 +847,7 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (24 Dec 2026)",
+  "shadeFrom": "judged on IGN BD ORTHO aerial photos at 24 points along the line"
  }
 ]

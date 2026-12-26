@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-petit-vaujany-le-collet",
+  "distanceKm": 2.4,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1461
+    },
+    {
+      "km": 0.2,
+      "elev": 1517
+    },
+    {
+      "km": 0.4,
+      "elev": 1590
+    },
+    {
+      "km": 0.6,
+      "elev": 1620
+    },
+    {
+      "km": 0.8,
+      "elev": 1654
+    },
+    {
+      "km": 0.9,
+      "elev": 1681
+    },
+    {
+      "km": 1.1,
+      "elev": 1698
+    },
+    {
+      "km": 1.2,
+      "elev": 1704
+    },
+    {
+      "km": 1.3,
+      "elev": 1704
+    },
+    {
+      "km": 1.5,
+      "elev": 1684
+    },
+    {
+      "km": 1.6,
+      "elev": 1658
+    },
+    {
+      "km": 1.8,
+      "elev": 1623
+    },
+    {
+      "km": 2,
+      "elev": 1594
+    },
+    {
+      "km": 2.2,
+      "elev": 1521
+    },
+    {
+      "km": 2.4,
+      "elev": 1472
+    }
+  ]
+}

@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Malosco, where SAT path 508 begins": "Malosco, dove inizia il sentiero SAT 508",
-  "Route map of Monte Penegal from Malosco: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Penegal da Malosco: il tracciato e la salita, disegnati da ORMA",
+  "A village beside green fields below a long wooded mountain": "Un paese accanto a prati verdi ai piedi di una lunga montagna boscosa",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Malosco (about 1,091 m), where SAT path 508 begins by the road; park with care where parking is allowed.": "Parti da Malosco (circa 1.091 m), dove il sentiero SAT 508 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 508 towards Monte Penegal. On the way the path passes Rifugio le Regole after about 2.7 km. It reaches Monte Penegal (about 1,720 m) after 6.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 508 in direzione del Monte Penegal. Lungo il percorso il sentiero passa per il Rifugio le Regole dopo circa 2,7 km. Arriva al Monte Penegal (circa 1.720 m) dopo 6,7 km. Torna per la stessa via.",
   "SAT 508 signs from Malosco; past Rifugio le Regole; on to Monte Penegal; back the same way.": "Segnavia SAT 508 da Malosco; oltre il Rifugio le Regole; fino al Monte Penegal; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Malosco among meadows and forest, seen from Brez, near the walk": "Malosco tra prati e boschi, visto da Brez, vicino al percorso"
 });

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-au-ronnin-combe-d-huisse",
+  "distanceKm": 2.5,
+  "ascentM": 278,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1123
+    },
+    {
+      "km": 0.2,
+      "elev": 1179
+    },
+    {
+      "km": 0.7,
+      "elev": 1248
+    },
+    {
+      "km": 0.9,
+      "elev": 1303
+    },
+    {
+      "km": 1,
+      "elev": 1333
+    },
+    {
+      "km": 1.1,
+      "elev": 1357
+    },
+    {
+      "km": 1.2,
+      "elev": 1410
+    },
+    {
+      "km": 1.4,
+      "elev": 1357
+    },
+    {
+      "km": 1.5,
+      "elev": 1333
+    },
+    {
+      "km": 1.6,
+      "elev": 1303
+    },
+    {
+      "km": 1.8,
+      "elev": 1248
+    },
+    {
+      "km": 2.2,
+      "elev": 1179
+    },
+    {
+      "km": 2.5,
+      "elev": 1123
+    }
+  ]
+}

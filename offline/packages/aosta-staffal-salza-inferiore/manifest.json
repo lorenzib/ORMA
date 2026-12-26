@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-staffal-salza-inferiore",
   "name": "Salza Inferiore from Staffal",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:28:50.872Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T06:17:33.588Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 343779,
@@ -233,7 +233,7 @@
       "label": "Salza Inferiore from Staffal safety information",
       "url": "safety.json",
       "bytes": 2408,
-      "sha256": "ce887ee4799331418400ff831bed05d0e1405f5795cbc0cf1cfae9a3864a9aab"
+      "sha256": "2a3829b5e9dfe699264d6e1fdcd47d463e9f3a143390ed495c4f949a5ae3fa5a"
     }
   ]
 }

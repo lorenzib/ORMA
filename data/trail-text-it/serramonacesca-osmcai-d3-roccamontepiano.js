@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Abbazia San Liberatore, where CAI path D3 begins": "Abbazia San Liberatore, dove inizia il sentiero CAI D3",
-  "Route map of Roccamontepiano from Abbazia San Liberatore: its line and its climb, drawn by ORMA": "Mappa del percorso Roccamontepiano da Abbazia San Liberatore: il tracciato e la salita, disegnati da ORMA",
+  "A shallow green stream runs between rock walls with ivy and trees": "Un torrente verde e basso scorre tra pareti di roccia con edera e alberi",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Abbazia San Liberatore (about 369 m), where CAI path D3 begins by the road; park with care where parking is allowed.": "Parti da Abbazia San Liberatore (circa 369 m), dove il sentiero CAI D3 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path D3 towards Roccamontepiano. On the way the path passes Emergency shelter after about 2.1 km. It reaches Roccamontepiano (about 608 m) after 3.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI D3 in direzione Roccamontepiano. Lungo il percorso il sentiero passa per Emergency shelter dopo circa 2,1 km. Arriva a Roccamontepiano (circa 608 m) dopo 3,7 km. Torna per la stessa via.",
   "CAI D3 signs from Abbazia San Liberatore; past Emergency shelter; on to Roccamontepiano; back the same way.": "Segnavia CAI D3 da Abbazia San Liberatore; oltre Emergency shelter; fino a Roccamontepiano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The gorge of the Alento by San Liberatore a Maiella, near the walk": "Le gole dell’Alento presso San Liberatore a Maiella, vicino al percorso"
 });

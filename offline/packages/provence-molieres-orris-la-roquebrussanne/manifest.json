@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-molieres-orris-la-roquebrussanne",
   "name": "Les Molières and Les Orris loop from La Roquebrussanne",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:05:58.211Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.910Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 729705,
+  "packageBytes": 729706,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.33104,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Molières and Les Orris loop from La Roquebrussanne safety information",
       "url": "safety.json",
-      "bytes": 3073,
-      "sha256": "cec7eb3b122ba7dc52a8221526d043090b34e20321b9a81f0b04a7427e694932"
+      "bytes": 3074,
+      "sha256": "86d60487cfa3492a43d2da386ef59d732d89e7829e7194f9809fdbe866d3dcd9"
     }
   ]
 }

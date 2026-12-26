@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-saint-hilaire-cote-longue",
+  "distanceKm": 2.5,
+  "ascentM": 25,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1322
+    },
+    {
+      "km": 0.2,
+      "elev": 1335
+    },
+    {
+      "km": 0.4,
+      "elev": 1335
+    },
+    {
+      "km": 0.6,
+      "elev": 1342
+    },
+    {
+      "km": 0.8,
+      "elev": 1350
+    },
+    {
+      "km": 1,
+      "elev": 1350
+    },
+    {
+      "km": 1.2,
+      "elev": 1350
+    },
+    {
+      "km": 1.4,
+      "elev": 1350
+    },
+    {
+      "km": 1.5,
+      "elev": 1350
+    },
+    {
+      "km": 1.7,
+      "elev": 1353
+    },
+    {
+      "km": 1.9,
+      "elev": 1343
+    },
+    {
+      "km": 2.1,
+      "elev": 1335
+    },
+    {
+      "km": 2.3,
+      "elev": 1333
+    },
+    {
+      "km": 2.5,
+      "elev": 1325
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 // savoie-la-pissoire-les-rousses in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from La Pissoire along through the woods to Les Rousses, and back the same way": "il sentiero segnato da La Pissoire nel bosco fino a Les Rousses, e ritorno per la stessa via",
-  "The waymarked path from La Pissoire along through the woods to Les Rousses, and back the same way: 3.6 km there and back with 116 m of climb, about 1 h 10.": "Il sentiero segnato da La Pissoire nel bosco fino a Les Rousses, e ritorno per la stessa via: 3,6 km andata e ritorno con 116 m di dislivello, circa 1 h 10.",
+  "the waymarked path from La Pissoire through the woods to Les Rousses, and back the same way": "il sentiero segnato da La Pissoire nel bosco fino a Les Rousses, e ritorno per la stessa via",
+  "The waymarked path from La Pissoire through the woods to Les Rousses, and back the same way: 3.6 km there and back with 116 m of climb, about 1 h 10.": "Il sentiero segnato da La Pissoire nel bosco fino a Les Rousses, e ritorno per la stessa via: 3,6 km andata e ritorno con 116 m di dislivello, circa 1 h 10.",
   "Start at La Pissoire: 1.8 km and about 93 m up to Les Rousses, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da La Pissoire: 1,8 km e circa 93 m di salita fino a Les Rousses, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-fuillet-plaine-de-lans",
+  "distanceKm": 5.1,
+  "ascentM": 0,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 985
+    },
+    {
+      "km": 0.4,
+      "elev": 987
+    },
+    {
+      "km": 0.8,
+      "elev": 985
+    },
+    {
+      "km": 1,
+      "elev": 984
+    },
+    {
+      "km": 1.2,
+      "elev": 988
+    },
+    {
+      "km": 1.6,
+      "elev": 989
+    },
+    {
+      "km": 1.9,
+      "elev": 993
+    },
+    {
+      "km": 2.2,
+      "elev": 995
+    },
+    {
+      "km": 2.4,
+      "elev": 993
+    },
+    {
+      "km": 2.7,
+      "elev": 993
+    },
+    {
+      "km": 3,
+      "elev": 993
+    },
+    {
+      "km": 3.4,
+      "elev": 988
+    },
+    {
+      "km": 3.9,
+      "elev": 988
+    },
+    {
+      "km": 4.2,
+      "elev": 985
+    },
+    {
+      "km": 4.6,
+      "elev": 989
+    },
+    {
+      "km": 5.1,
+      "elev": 985
+    }
+  ]
+}

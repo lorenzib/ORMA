@@ -1,7 +1,7 @@
 // isere-les-riperts-au-fontaniou in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Riperts along through the woods to Au Fontaniou, and back the same way": "il sentiero segnato da Les Riperts nel bosco fino ad Au Fontaniou, e ritorno per la stessa via",
-  "The waymarked path from Les Riperts along through the woods to Au Fontaniou, and back the same way: 3.3 km there and back with 123 m of climb, about 1 h 10.": "Il sentiero segnato da Les Riperts nel bosco fino ad Au Fontaniou, e ritorno per la stessa via: 3,3 km andata e ritorno con 123 m di dislivello, circa 1 h 10.",
+  "the waymarked path from Les Riperts through the woods to Au Fontaniou, and back the same way": "il sentiero segnato da Les Riperts nel bosco fino ad Au Fontaniou, e ritorno per la stessa via",
+  "The waymarked path from Les Riperts through the woods to Au Fontaniou, and back the same way: 3.3 km there and back with 123 m of climb, about 1 h 10.": "Il sentiero segnato da Les Riperts nel bosco fino ad Au Fontaniou, e ritorno per la stessa via: 3,3 km andata e ritorno con 123 m di dislivello, circa 1 h 10.",
   "Start at Les Riperts: 1.7 km and about 62 m up to Au Fontaniou, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Riperts: 1,7 km e circa 62 m di salita fino ad Au Fontaniou, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 3.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rucca-forcella-di-gasso",
   "name": "Forcella di Gasso from Rucca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:40.706Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.353Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 507744,
+  "packageBytes": 507745,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73851,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcella di Gasso from Rucca safety information",
       "url": "safety.json",
-      "bytes": 1608,
-      "sha256": "cacb71188f6210b733fd26e4b7b3974c6e703ecce38e8bb4ca1ed258c19a584d"
+      "bytes": 1609,
+      "sha256": "17e87dfae1d30e352371d222c39496d2bd628ee5ede06e23ea91da90e9aa426e"
     }
   ]
 }

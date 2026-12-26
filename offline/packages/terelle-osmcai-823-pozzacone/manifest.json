@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "terelle-osmcai-823-pozzacone",
   "name": "Pozzacone from La Sbarra",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:43:14.371Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.908Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 331700,
@@ -233,7 +233,7 @@
       "label": "Pozzacone from La Sbarra safety information",
       "url": "safety.json",
       "bytes": 1447,
-      "sha256": "f06bad2ad95cff970337a6cd9525c050a5d8b93ce45e6c99789a01e9b6f9282b"
+      "sha256": "277b9eca406e1688ed69ef3bef7f7a81398c70e5fc364394e8e0fcc94c3d4f27"
     }
   ]
 }

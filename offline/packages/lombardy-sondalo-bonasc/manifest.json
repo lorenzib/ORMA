@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sondalo-bonasc",
   "name": "Bonàsc from Sondalo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:50:08.246Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.269Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 824977,
+  "packageBytes": 824978,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32483,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bonàsc from Sondalo safety information",
       "url": "safety.json",
-      "bytes": 1950,
-      "sha256": "a521ea08571070a5d20f65f452d97918dc0f73be177c42b1c22248b150c6fa5d"
+      "bytes": 1951,
+      "sha256": "e09c37e2125b6a6c88b47afa7ad528567c57eeb2a537a7d2bf128d80e1c25d40"
     }
   ]
 }

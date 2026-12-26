@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-grom-prima-baita-alpe-vaccaro",
   "name": "Prima Baita Alpe Vaccaro to the path 240 junction",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.897Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.350Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359945,
+  "packageBytes": 359946,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89724,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prima Baita Alpe Vaccaro to the path 240 junction safety information",
       "url": "safety.json",
-      "bytes": 1769,
-      "sha256": "b12dc759607ddc15ab468612ee1418634bfa21faa7baff8a5011620dbee927e9"
+      "bytes": 1770,
+      "sha256": "234629246ee8f1353b8f564adf93867ca95280723772bc01fbc7834a50a2c208"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-santa-maria-del-taro-la-rocchetta-alta-via-dei-monti-liguri-867",
   "name": "La Rocchetta (Alta Via dei Monti Liguri) from Santa Maria del Taro",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T18:04:35.628Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.092Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 685065,
@@ -233,7 +233,7 @@
       "label": "La Rocchetta (Alta Via dei Monti Liguri) from Santa Maria del Taro safety information",
       "url": "safety.json",
       "bytes": 1782,
-      "sha256": "a46d2b7a4099dab0217d3909c46346f2259b26d3c4a871617315fc55cb2b8231"
+      "sha256": "4623c9ff49ce629715295c3926888b03bd76b759ca740e3589c4afb8f8260a7d"
     }
   ]
 }

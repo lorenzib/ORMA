@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pian-della-palla-colle-di-zambla",
   "name": "Pian della Palla from Colle di Zambla",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.163Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.239Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 519950,
+  "packageBytes": 519951,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87628,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pian della Palla from Colle di Zambla safety information",
       "url": "safety.json",
-      "bytes": 1767,
-      "sha256": "29c9ec6e6a1903b8efa44057b2af42b0401b088aa8f9c27949680af3c2d4c305"
+      "bytes": 1768,
+      "sha256": "e8f40d4d007301851a8cacb1d585c06a8e5b04e55966a8412d240130f82886af"
     }
   ]
 }

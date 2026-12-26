@@ -1,7 +1,7 @@
 // piedmont-fosseno-lavarina in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path VF6 from Fosseno along through the woods to Lavarina, and back the same way": "il sentiero VF6 da Fosseno nel bosco fino a Lavarina, e ritorno per la stessa via",
-  "Waymarked path VF6 from Fosseno along through the woods to Lavarina, and back the same way: 2.5 km there and back with 127 m of climb, about 1 h.": "Il sentiero VF6 da Fosseno nel bosco fino a Lavarina, e ritorno per la stessa via: 2,5 km andata e ritorno con 127 m di dislivello, circa 1 h.",
+  "waymarked path VF6 from Fosseno through the woods to Lavarina, and back the same way": "il sentiero VF6 da Fosseno nel bosco fino a Lavarina, e ritorno per la stessa via",
+  "Waymarked path VF6 from Fosseno through the woods to Lavarina, and back the same way: 2.5 km there and back with 127 m of climb, about 1 h.": "Il sentiero VF6 da Fosseno nel bosco fino a Lavarina, e ritorno per la stessa via: 2,5 km andata e ritorno con 127 m di dislivello, circa 1 h.",
   "Start at Fosseno: 1.3 km and about 75 m up to Lavarina, then the same way back, about 1 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Fosseno: 1,3 km e circa 75 m di salita fino a Lavarina, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-varzo-alpe-nava",
   "name": "Alpe Nava from Varzo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:41:15.035Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.131Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 587266,
+  "packageBytes": 587267,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2035,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Nava from Varzo safety information",
       "url": "safety.json",
-      "bytes": 1601,
-      "sha256": "405b45f6ef80c9123b485fbee38101601dfc70ae8933ef8a5479b364d3021f94"
+      "bytes": 1602,
+      "sha256": "de6b676d940261b1dc27b1e6cdc13d991e6d1c11f58b2bde291eacb5bb6c7ab4"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lanzada-cima-sassa",
   "name": "Cima Sassa from Lanzada",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:08:00.524Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.373Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 671466,
+  "packageBytes": 671467,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26672,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cima Sassa from Lanzada safety information",
       "url": "safety.json",
-      "bytes": 1993,
-      "sha256": "2fafc8595d614717d0397afa6ffd9bb55a878d39bf26e14cef3a09f16c6c6b02"
+      "bytes": 1994,
+      "sha256": "1d617ba934d95ba611a24a435c36399edc5b0aa66783e423be75075a265ce645"
     }
   ]
 }

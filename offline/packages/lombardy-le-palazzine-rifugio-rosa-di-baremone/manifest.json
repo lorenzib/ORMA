@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-le-palazzine-rifugio-rosa-di-baremone",
   "name": "Roccolo Pozze from Rifugio Rosa di Baremone",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.907Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.638Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 563615,
+  "packageBytes": 563616,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78837,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccolo Pozze from Rifugio Rosa di Baremone safety information",
       "url": "safety.json",
-      "bytes": 2112,
-      "sha256": "22de86c154c3068b3c6dce3325ca46ff554f5125d586631da556bdc8be113233"
+      "bytes": 2113,
+      "sha256": "f45f0f80f924aa154620b28d9842bcbf42de187409b647d1fc8ce433738daaa7"
     }
   ]
 }

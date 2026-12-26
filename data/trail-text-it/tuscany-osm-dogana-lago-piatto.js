@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 280 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 280 m): lì tieni il cane al guinzaglio corto",
   "Path and forest track": "Sentiero e strada forestale",
   "Dogana, where path 505 starts": "Dogana, dove parte il sentiero 505",
-  "Route map of Dogana to Lago Piatto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dogana al Lago Piatto: il tracciato e la salita, disegnati da ORMA",
+  "A large stone mountain hut beside a ski lift, below green slopes and scree.": "Un grande rifugio in pietra accanto a un impianto di risalita, sotto pendii verdi e ghiaioni.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Dogana. Path 505 starts here: follow its red and white waymarks.": "Parti da Dogana. Il sentiero 505 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 505 to Lago Piatto. Come back the same way.": "Segui i segnavia del sentiero 505 fino al Lago Piatto. Torna per la stessa via.",
   "Path 505 waymarks from Dogana; Lago Piatto; back the same way.": "Segnavia del sentiero 505 da Dogana; Lago Piatto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Le Terrazze, near the walk": "Il Rifugio Le Terrazze, vicino al percorso"
 });

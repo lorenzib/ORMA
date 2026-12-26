@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "terracina-osmcai-541-cimitero-di-terracina",
   "name": "Sentiero Emilio Selvaggi loop from Cimitero di Terracina",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:05:51.011Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.862Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 596476,
@@ -233,7 +233,7 @@
       "label": "Sentiero Emilio Selvaggi loop from Cimitero di Terracina safety information",
       "url": "safety.json",
       "bytes": 2515,
-      "sha256": "7c45a36c7def90abc762215d723703f1a7252a98cbf894e9d4e55060949fe6bf"
+      "sha256": "6dd791537915772da7142e400b8a69076ff937bfb1435cead5f6af161130abc1"
     }
   ]
 }

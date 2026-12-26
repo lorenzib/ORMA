@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pra-de-sciaga-garavatti",
   "name": "Garavatti from Pra de Sciaga",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:56:26.852Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.924Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 294841,
+  "packageBytes": 294842,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.33593,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Garavatti from Pra de Sciaga safety information",
       "url": "safety.json",
-      "bytes": 1711,
-      "sha256": "923032d6c3d72248a22e5fe3e9bc7ed365f854167f66816665117db15c13ca70"
+      "bytes": 1712,
+      "sha256": "8d5702c56c9bae531051950624b0dfaf43800f88f107111c84596aefc4758806"
     }
   ]
 }

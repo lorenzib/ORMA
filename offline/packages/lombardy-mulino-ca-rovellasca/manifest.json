@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mulino-ca-rovellasca",
   "name": "Ca' Rovellasca from Mulino",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:04:19.801Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.799Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 833641,
+  "packageBytes": 833642,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9235,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ca' Rovellasca from Mulino safety information",
       "url": "safety.json",
-      "bytes": 2020,
-      "sha256": "835c44bfc23cbfef9d45807a42f8aee546d30aff781518128f0919b72a2326dc"
+      "bytes": 2021,
+      "sha256": "696c1efe4ebb9ac925941216520921f39eb9102ac16407209ac597895e428831"
     }
   ]
 }

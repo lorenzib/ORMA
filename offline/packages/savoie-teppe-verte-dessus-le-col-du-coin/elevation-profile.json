@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-teppe-verte-dessus-le-col-du-coin",
+  "distanceKm": 3.1,
+  "ascentM": 117,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1528
+    },
+    {
+      "km": 0.3,
+      "elev": 1513
+    },
+    {
+      "km": 0.4,
+      "elev": 1498
+    },
+    {
+      "km": 0.5,
+      "elev": 1522
+    },
+    {
+      "km": 0.7,
+      "elev": 1562
+    },
+    {
+      "km": 1,
+      "elev": 1591
+    },
+    {
+      "km": 1.2,
+      "elev": 1596
+    },
+    {
+      "km": 1.4,
+      "elev": 1613
+    },
+    {
+      "km": 1.6,
+      "elev": 1615
+    },
+    {
+      "km": 1.9,
+      "elev": 1607
+    },
+    {
+      "km": 2.1,
+      "elev": 1591
+    },
+    {
+      "km": 2.4,
+      "elev": 1552
+    },
+    {
+      "km": 2.6,
+      "elev": 1522
+    },
+    {
+      "km": 2.9,
+      "elev": 1516
+    },
+    {
+      "km": 3.1,
+      "elev": 1526
+    }
+  ]
+}

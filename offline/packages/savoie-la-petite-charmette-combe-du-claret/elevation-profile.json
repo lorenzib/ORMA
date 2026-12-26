@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-petite-charmette-combe-du-claret",
+  "distanceKm": 5.3,
+  "ascentM": 257,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1767
+    },
+    {
+      "km": 0.2,
+      "elev": 1766
+    },
+    {
+      "km": 0.4,
+      "elev": 1791
+    },
+    {
+      "km": 0.8,
+      "elev": 1835
+    },
+    {
+      "km": 1.2,
+      "elev": 1879
+    },
+    {
+      "km": 1.6,
+      "elev": 1917
+    },
+    {
+      "km": 2,
+      "elev": 1924
+    },
+    {
+      "km": 2.4,
+      "elev": 2000
+    },
+    {
+      "km": 2.6,
+      "elev": 2023
+    },
+    {
+      "km": 2.7,
+      "elev": 2016
+    },
+    {
+      "km": 3.2,
+      "elev": 1930
+    },
+    {
+      "km": 3.5,
+      "elev": 1921
+    },
+    {
+      "km": 3.9,
+      "elev": 1901
+    },
+    {
+      "km": 4.3,
+      "elev": 1850
+    },
+    {
+      "km": 4.8,
+      "elev": 1794
+    },
+    {
+      "km": 5.1,
+      "elev": 1767
+    },
+    {
+      "km": 5.3,
+      "elev": 1767
+    }
+  ]
+}

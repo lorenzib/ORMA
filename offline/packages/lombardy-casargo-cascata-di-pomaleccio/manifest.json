@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-casargo-cascata-di-pomaleccio",
   "name": "Cascata di Pomaleccio from Casargo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:19.609Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.258Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 280735,
+  "packageBytes": 280662,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03176,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cascata di Pomaleccio from Casargo safety information",
       "url": "safety.json",
-      "bytes": 1637,
-      "sha256": "805a301d5b32af8b381fdc39f6e1bb9f4fc6f03e139060000feee78f6863c196"
+      "bytes": 1564,
+      "sha256": "9523144e745e694a4e5a342ef55a39cb6f0f035c562b20ea326db30f0fdabda2"
     }
   ]
 }

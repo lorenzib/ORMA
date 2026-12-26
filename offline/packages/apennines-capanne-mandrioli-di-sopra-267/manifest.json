@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-capanne-mandrioli-di-sopra-267",
   "name": "Mandrioli di Sopra from Capanne",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T15:27:55.187Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.987Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 690641,
@@ -233,7 +233,7 @@
       "label": "Mandrioli di Sopra from Capanne safety information",
       "url": "safety.json",
       "bytes": 1667,
-      "sha256": "026867beb83a110858fb7757ce5469a72fe2b23100a291ba6fc54700688458fd"
+      "sha256": "5d559c826b3641e43768884ec631d8c354e41ff036fe67c1882253f460fa6a3a"
     }
   ]
 }

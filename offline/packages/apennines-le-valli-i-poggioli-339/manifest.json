@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-le-valli-i-poggioli-339",
   "name": "Le Valli from Ponte del Gorgolaio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.495Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.023Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 240250,
+  "packageBytes": 240177,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.93907,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Valli from Ponte del Gorgolaio safety information",
       "url": "safety.json",
-      "bytes": 1706,
-      "sha256": "046900c58751a3eec04a9830a601b94aef0e1117d0d89ae8142d81f12905aa08"
+      "bytes": 1633,
+      "sha256": "7c1e316ef8e3546fbdd1da53c7f2b4630754f2de399c4c3823d6d974e5169f93"
     }
   ]
 }

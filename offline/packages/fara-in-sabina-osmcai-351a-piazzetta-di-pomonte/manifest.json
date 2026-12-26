@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "fara-in-sabina-osmcai-351a-piazzetta-di-pomonte",
-  "name": "Piazzetta di Pomonte from Fontanile Quattroventi",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:21:18.451Z",
+  "name": "Fontanile Quattroventi from Piazzetta di Pomonte",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.460Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 307659,
+  "packageBytes": 307283,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.21038,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Piazzetta di Pomonte from Fontanile Quattroventi OSM offline map",
+      "label": "Fontanile Quattroventi from Piazzetta di Pomonte OSM offline map",
       "url": "map.svg",
       "bytes": 112162,
-      "sha256": "eb97f0a421cfaecb97b91f10556cf16bca0096da67557d269dc220ae560d78c1"
+      "sha256": "380e93169e56e7aa2a6578b5738e1a3a8f2eddfaba46c4547b132d7091cf0672"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Piazzetta di Pomonte from Fontanile Quattroventi route",
+      "label": "Fontanile Quattroventi from Piazzetta di Pomonte route",
       "url": "route.geojson",
       "bytes": 27994,
-      "sha256": "15ef284e76e0ac7225270a96011d5cc9e1291e0f033eec717bdc5106acd6ac16"
+      "sha256": "1f8e7f7dd7f6f035d015071690ef89cc5cd4b7c2646bca26150aa53eec228198"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Piazzetta di Pomonte from Fontanile Quattroventi routable footpath corridor",
+      "label": "Fontanile Quattroventi from Piazzetta di Pomonte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 43214,
       "sha256": "ac420a9b235ac6be36be60f676db9fe54366300aa1a2fd0fc8fec478c7e3068d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Piazzetta di Pomonte from Fontanile Quattroventi stored route elevation profile",
+      "label": "Fontanile Quattroventi from Piazzetta di Pomonte stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 892,
       "sha256": "78b67d0d64263bb3e05be362a1f369d72fc884214b7142b65466cc2b7e6d18df"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Piazzetta di Pomonte from Fontanile Quattroventi safety information",
+      "label": "Fontanile Quattroventi from Piazzetta di Pomonte safety information",
       "url": "safety.json",
-      "bytes": 2164,
-      "sha256": "17d72529deac2ed0e8245e8633a27a60d38186b5db783c4fdaf6890b998ce908"
+      "bytes": 1788,
+      "sha256": "c1b3c640b232beb8332c63551880a1306e9a96e718fba8e8fd2256fc4786b8f4"
     }
   ]
 }

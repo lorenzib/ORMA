@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 100 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Serre Uberto, Crissolo, where waymarked path V29 starts": "Serre Uberto, Crissolo, dove parte il sentiero V29",
-  "Route map of Pian della Regina from Serre Uberto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Serre Uberto al Pian della Regina: il tracciato e la salita, disegnati da ORMA",
+  "Yellow dandelions in a meadow, with high rocky peaks and patches of snow behind.": "Tarassaco giallo in un prato, con alte cime rocciose e chiazze di neve sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Serre Uberto (Crissolo), at about 1,540 m. The red and white signs for waymarked path V29 start here.": "Parti da Serre Uberto (Crissolo), a circa 1.540 m. Qui partono i segnavia bianco-rossi del sentiero V29.",
   "Follow the signs for waymarked path V29 to Pian della Regina. Come back the same way.": "Segui i segnavia del sentiero V29 fino al Pian della Regina. Torna per la stessa via.",
   "Waymarked path V29 signs at Serre Uberto; Pian della Regina; back the same way.": "Segnavia del sentiero V29 a Serre Uberto; Pian della Regina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Dandelions at Pian della Regina, which the walk reaches": "Tarassaco in fiore a Pian della Regina, meta del percorso"
 });

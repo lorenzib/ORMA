@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Le Moulin, Valtournenche, where waymarked path 2 starts": "Le Moulin, Valtournenche, dove parte il sentiero 2",
-  "Route map of Cortinaz Superiore from Le Moulin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Moulin a Cortinaz Superiore: il tracciato e la salita, disegnati da ORMA",
+  "A pale green lake between wooded mountain slopes with clouds above": "Un lago verde chiaro tra versanti boscosi con nuvole in cielo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Moulin (Valtournenche), at about 1,318 m. The red and white signs for waymarked path 2 start here.": "Parti da Le Moulin (Valtournenche), a circa 1.318 m. Qui partono i segnavia bianco-rossi del sentiero 2.",
   "Follow the signs for waymarked path 2 past Le Mont-Perron, Cappella Mont-Mené and Le Mont-Mené to Cortinaz Superiore. Come back the same way.": "Segui i segnavia del sentiero 2 passando per Le Mont-Perron, Cappella Mont-Mené e Le Mont-Mené fino a Cortinaz Superiore. Torna per la stessa via.",
   "Waymarked path 2 signs at Le Moulin; Le Mont-Perron; Cappella Mont-Mené; Le Mont-Mené; Cortinaz Superiore; back the same way.": "Segnavia del sentiero 2 a Le Moulin; Le Mont-Perron; Cappella Mont-Mené; Le Mont-Mené; Cortinaz Superiore; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Maën in Valtournenche, near the walk": "Il Lago di Maën in Valtournenche, vicino al percorso"
 });

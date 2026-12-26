@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piani-bassi-bruciati",
   "name": "Bruciati from Piani Bassi",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:35:32.803Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.482Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 349227,
+  "packageBytes": 349228,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9576,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bruciati from Piani Bassi safety information",
       "url": "safety.json",
-      "bytes": 2349,
-      "sha256": "4ff788e0d1799b996383e647dc792ed8d503b0a01839504e252a0cf39e212d07"
+      "bytes": 2350,
+      "sha256": "b2f1e8ba5e1acf800a939010d7c71965baf456062985cac2f959577a0346220c"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-aigre-testanier-frejus",
   "name": "Mont Aigre loop from the Col du Testanier",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:40:04.493Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.966Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 472341,
+  "packageBytes": 472342,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.48199,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont Aigre loop from the Col du Testanier safety information",
       "url": "safety.json",
-      "bytes": 2934,
-      "sha256": "8422bbd4ed5b8b1b352c27cb2d26535fb331fea1829e5b3ab78a1a2c539641a2"
+      "bytes": 2935,
+      "sha256": "4b73bcce7134667d31509cdef1d6340056c078737cbd955268d3d6fc8f2922cf"
     }
   ]
 }

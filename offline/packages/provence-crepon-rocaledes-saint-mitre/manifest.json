@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-crepon-rocaledes-saint-mitre",
   "name": "Du Crépon aux Rocalèdes loop from Saint-Mitre-les-Remparts",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:41.296Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.292Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 964031,
@@ -233,7 +233,7 @@
       "label": "Du Crépon aux Rocalèdes loop from Saint-Mitre-les-Remparts safety information",
       "url": "safety.json",
       "bytes": 3335,
-      "sha256": "1594e5f91aad27b5785d6de73ddab2092d8e2b3e376f4d5a7a0efc668473eb68"
+      "sha256": "ca5c32e6aac2258da00479e61983835df36f571452111001c005661df3ffc61f"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bivacco-la-plana-chiesa-della-madonna-della-mercede",
   "name": "Chiesa della Madonna della Mercede from Colzate",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.925Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.843Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 835544,
+  "packageBytes": 835471,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82723,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa della Madonna della Mercede from Colzate safety information",
       "url": "safety.json",
-      "bytes": 2070,
-      "sha256": "79233e047d5269d604f4fbd5cfc7e7d1b12de12619e38b28349ea695f3e7fb97"
+      "bytes": 1997,
+      "sha256": "a7ddf0ccefa24f32cee544445cde4c860774c4af263504f8722b484bfdab4629"
     }
   ]
 }

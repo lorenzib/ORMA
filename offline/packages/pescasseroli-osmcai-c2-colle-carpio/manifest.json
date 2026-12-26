@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pescasseroli-osmcai-c2-colle-carpio",
   "name": "Vallone Pesco di Lordo from Colle Carpio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.773Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.444Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 374393,
@@ -233,7 +233,7 @@
       "label": "Vallone Pesco di Lordo from Colle Carpio safety information",
       "url": "safety.json",
       "bytes": 2284,
-      "sha256": "6864e7899e2f90bb3bda6616ac98920411e892021ee3705cf85e7534e439c280"
+      "sha256": "37fafc9382dff502598a5bc1c30d05d19d5fbc1c8461e8e79ce760ed5d46b62d"
     }
   ]
 }

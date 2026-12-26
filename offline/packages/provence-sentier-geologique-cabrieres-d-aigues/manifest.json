@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-geologique-cabrieres-d-aigues",
   "name": "Sentier géologique loop from Cabrières-d’Aigues",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:44:37.362Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.671Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 750845,
@@ -233,7 +233,7 @@
       "label": "Sentier géologique loop from Cabrières-d’Aigues safety information",
       "url": "safety.json",
       "bytes": 3207,
-      "sha256": "f4d84d5ece35eceebc78f22d8202437ee960226e4fe0ab2feaac3bd5fda4a6e6"
+      "sha256": "de8698317268a28427929045b7a3289e00098e6f21d7d120356a93241a29f566"
     }
   ]
 }

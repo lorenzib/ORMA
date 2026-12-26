@@ -5,7 +5,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.13.0/firebase-auth.js";
 import {
   addDoc, collection, deleteDoc, doc, getDoc, getDocs, getFirestore, limit,
-  orderBy, query, serverTimestamp, Timestamp, where, writeBatch,
+  orderBy, query, serverTimestamp, setDoc, Timestamp, where, writeBatch,
 } from "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -324,6 +324,36 @@ async function getTrailRequests(count=40){
   }catch(error){console.error('getTrailRequests failed:',error);return {ok:false,error:'trail-requests-read-failed',requests:[]};}
 }
 
+// Photo requests: one document per walk, saved over as the work moves on. A
+// moderator records where a photograph is and under what terms; publishing it
+// is a separate, reviewed change to the site.
+const PHOTO_REQUEST_STATUSES=['open','claimed','photo-ready','cant-get'];
+const PHOTO_LICENCES=['','own-photo','permission','cc0','cc-by','cc-by-sa'];
+async function savePhotoRequest(input){
+  const moderator=await moderatorIdentity();
+  if(!moderator)return {ok:false,error:'moderator-required'};
+  const trailId=String(input?.trailId||'');const status=String(input?.status||'');const licence=String(input?.licence||'');
+  if(!trailId||!PHOTO_REQUEST_STATUSES.includes(status)||!PHOTO_LICENCES.includes(licence))return {ok:false,error:'invalid-photo-request'};
+  try{
+    await setDoc(doc(db,'backofficePhotoRequests',trailId),{
+      contractVersion:'1.0.0',type:'photo-request',trailId,
+      trailName:String(input.trailName||trailId).slice(0,160),status,licence,
+      photoUrl:String(input.photoUrl||'').trim().slice(0,1000),credit:String(input.credit||'').trim().slice(0,200),
+      note:String(input.note||'').trim().slice(0,1500),updatedAt:serverTimestamp(),
+      updatedBy:moderator.uid,publicMutationAllowed:false,
+    });
+    return {ok:true};
+  }catch(error){console.error('savePhotoRequest failed:',error);return writeFailure('photo-request-save-failed',error);}
+}
+
+async function getPhotoRequests(count=2000){
+  if(!await moderatorIdentity())return {ok:false,error:'moderator-required',requests:[]};
+  try{
+    const snapshot=await getDocs(query(collection(db,'backofficePhotoRequests'),orderBy('updatedAt','desc'),limit(count)));
+    return {ok:true,requests:snapshot.docs.map(item=>({id:item.id,...item.data()}))};
+  }catch(error){console.error('getPhotoRequests failed:',error);return {ok:false,error:'photo-requests-read-failed',requests:[]};}
+}
+
 async function submitDossierReview(input){
   const moderator=await moderatorIdentity();
   if(!moderator)return {ok:false,error:'moderator-required'};
@@ -481,7 +511,7 @@ window.DoloPawsAuth={
   async logOut(){await signOut(auth);currentUser=null;},
 };
 window.DoloPawsModeration={getModeratorStatus:moderatorCheck,getQueue:getModerationQueue,decide:moderateContent,getSiteNotices,addSiteNotice,deleteSiteNotice};
-window.ORMABackoffice={getArtifact,getTrailRequests,submitTrailRequest,getRevisionJobs,getPublicationReviews,getContentReviews,getDecisionHistory,getNewTrailReviews,getHazardReviews,getEditorialReviews,getNewsletterReviews,getAnalystReviews,getModerationQueue,moderateContent,submitTrailReview,submitPublicationReview,submitDossierReview,getRouteReviews,submitRouteReview,submitNewTrailReview,submitHazardReview,submitEditorialReview,submitNewsletterReview,submitAnalystReview};
+window.ORMABackoffice={getArtifact,getPhotoRequests,savePhotoRequest,getTrailRequests,submitTrailRequest,getRevisionJobs,getPublicationReviews,getContentReviews,getDecisionHistory,getNewTrailReviews,getHazardReviews,getEditorialReviews,getNewsletterReviews,getAnalystReviews,getModerationQueue,moderateContent,submitTrailReview,submitPublicationReview,submitDossierReview,getRouteReviews,submitRouteReview,submitNewTrailReview,submitHazardReview,submitEditorialReview,submitNewsletterReview,submitAnalystReview};
 
 onAuthStateChanged(auth,user=>{
   currentUser=user;

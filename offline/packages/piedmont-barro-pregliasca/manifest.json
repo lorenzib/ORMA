@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-barro-pregliasca",
   "name": "Pregliasca from Barro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:06:00.371Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.857Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 234132,
+  "packageBytes": 234059,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12272,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pregliasca from Barro safety information",
       "url": "safety.json",
-      "bytes": 1716,
-      "sha256": "9db6686739c35df3ccc7d3410b1a3f041cc413a24ed41aa2a22cbb0328fd8541"
+      "bytes": 1643,
+      "sha256": "65671cce35b9424210b5db9ebe3f7d9d1c366a23a10e45b93c34a333548c7227"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-huveaune-mantelette-nans-les-pins",
   "name": "Huveaune and Mantelette loop from Nans-les-Pins",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:06:03.953Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.085Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 603705,
+  "packageBytes": 603706,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.34781,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Huveaune and Mantelette loop from Nans-les-Pins safety information",
       "url": "safety.json",
-      "bytes": 2660,
-      "sha256": "17f2c414cdba0912468a03d139385503282e4d8060e44e62318fdc3b9587dff2"
+      "bytes": 2661,
+      "sha256": "a29d0c060e33bc06024f392793a99244b263485fa9b2d7f37083c36bb59476d4"
     }
   ]
 }

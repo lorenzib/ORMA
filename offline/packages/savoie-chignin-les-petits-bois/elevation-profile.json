@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-chignin-les-petits-bois",
+  "distanceKm": 3.2,
+  "ascentM": 431,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 407
+    },
+    {
+      "km": 0.3,
+      "elev": 451
+    },
+    {
+      "km": 0.5,
+      "elev": 528
+    },
+    {
+      "km": 0.7,
+      "elev": 597
+    },
+    {
+      "km": 1,
+      "elev": 662
+    },
+    {
+      "km": 1.2,
+      "elev": 762
+    },
+    {
+      "km": 1.5,
+      "elev": 824
+    },
+    {
+      "km": 1.6,
+      "elev": 841
+    },
+    {
+      "km": 1.7,
+      "elev": 820
+    },
+    {
+      "km": 1.9,
+      "elev": 771
+    },
+    {
+      "km": 2.1,
+      "elev": 680
+    },
+    {
+      "km": 2.4,
+      "elev": 610
+    },
+    {
+      "km": 2.6,
+      "elev": 553
+    },
+    {
+      "km": 2.9,
+      "elev": 465
+    },
+    {
+      "km": 3.1,
+      "elev": 424
+    },
+    {
+      "km": 3.2,
+      "elev": 407
+    }
+  ]
+}

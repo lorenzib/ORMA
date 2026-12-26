@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ca-donzelli-rifugio-lupi-di-brembilla",
   "name": "Rifugio Lupi di Brembilla from Cà Donzelli",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:35.075Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.726Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 494186,
+  "packageBytes": 494187,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82123,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Lupi di Brembilla from Cà Donzelli safety information",
       "url": "safety.json",
-      "bytes": 1728,
-      "sha256": "65c4e13f8e200d61ac188bf1ef00065822e1db3b8696808e5e273a3c673f2d10"
+      "bytes": 1729,
+      "sha256": "246d7a3b456d662a695927e2fe51f7906549b49e5c9a0e7e5222629f5d3f1c81"
     }
   ]
 }

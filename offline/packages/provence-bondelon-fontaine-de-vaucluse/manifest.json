@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-bondelon-fontaine-de-vaucluse",
   "name": "Bondelon cart-track loop from Fontaine-de-Vaucluse",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:04:44.918Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.222Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 863075,
+  "packageBytes": 863076,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.89997,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bondelon cart-track loop from Fontaine-de-Vaucluse safety information",
       "url": "safety.json",
-      "bytes": 2688,
-      "sha256": "0b7dfc2d8e11e5585274c79609e64cfbc25f9c5f2a92959b2e1954e88e0604c0"
+      "bytes": 2689,
+      "sha256": "bde3acd1c78afd476c26ac1883384791076f29f8dcbc7799de75b9907579a743"
     }
   ]
 }

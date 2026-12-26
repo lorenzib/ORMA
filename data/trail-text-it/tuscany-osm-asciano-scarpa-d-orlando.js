@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Asciano, where path 119 starts": "Asciano, dove parte il sentiero 119",
-  "Route map of Asciano to Scarpa d’Orlando: its line and its climb, drawn by ORMA": "Mappa del percorso Da Asciano a Scarpa d’Orlando: il tracciato e la salita, disegnati da ORMA",
+  "A ruined stone church and walls in long grass below wooded hills": "Una chiesa in pietra in rovina e resti di muri nell’erba alta, sotto colline boscose",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Asciano. Path 119 starts here: follow its red and white waymarks.": "Parti da Asciano. Il sentiero 119 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 119 to Scarpa d’Orlando. Come back the same way.": "Segui i segnavia del sentiero 119 fino a Scarpa d’Orlando. Torna per la stessa via.",
   "Path 119 waymarks from Asciano; Scarpa d’Orlando; back the same way.": "Segnavia del sentiero 119 da Asciano; Scarpa d’Orlando; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruins of Mirteto and its church, near the walk": "Le rovine di Mirteto con la chiesa, vicino al percorso"
 });

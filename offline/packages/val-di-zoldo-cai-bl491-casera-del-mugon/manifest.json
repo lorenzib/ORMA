@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "val-di-zoldo-cai-bl491-casera-del-mugon",
   "name": "Casera del Mugòn from Ciamber",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:35:16.376Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.817Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 554451,
+  "packageBytes": 554450,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.33378,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casera del Mugòn from Ciamber safety information",
       "url": "safety.json",
-      "bytes": 2768,
-      "sha256": "ab1f0644706d3305035b97cf777e912b8501d6ab3eaaa9cfba2cbc677fb8d7f5"
+      "bytes": 2767,
+      "sha256": "3278b000672cfba915acd2d08ca3c9b223ed4839830a6b8a48b15b93614b8a1e"
     }
   ]
 }

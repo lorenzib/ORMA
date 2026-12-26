@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-les-terriers-les-arcs",
   "name": "Les Terriers loop from the Tournavelle car park",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:38:43.549Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.430Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 494984,
@@ -233,7 +233,7 @@
       "label": "Les Terriers loop from the Tournavelle car park safety information",
       "url": "safety.json",
       "bytes": 3132,
-      "sha256": "355df878b0bafa12184062790b518302650209afb14b8b7d76e99a27774f1d1a"
+      "sha256": "561c9a47d0e9d9753e8951bf37abe0ce3f83c00ff22cc6371cc6360c726d5222"
     }
   ]
 }

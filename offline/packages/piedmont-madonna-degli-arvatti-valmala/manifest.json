@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-madonna-degli-arvatti-valmala",
   "name": "Madonna degli Arvatti to the path U84 junction near Meira Re",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.957Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.656Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 181759,
+  "packageBytes": 181760,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.52479,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Madonna degli Arvatti to the path U84 junction near Meira Re safety information",
       "url": "safety.json",
-      "bytes": 1746,
-      "sha256": "e53a11b98d1b71a14e15dc4219e51b3d65f316f77436a0fb1d8e8c29becff7f8"
+      "bytes": 1747,
+      "sha256": "b71c2ff64c3b7ed2ac5a1e3d6cb85de4245aab2bfd8c8840e85bf5d2b92a8828"
     }
   ]
 }

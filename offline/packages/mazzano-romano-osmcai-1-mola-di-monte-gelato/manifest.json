@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "mazzano-romano-osmcai-1-mola-di-monte-gelato",
   "name": "Mola di Monte Gelato from Mazzano Romano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:03:34.050Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.681Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 453504,
@@ -233,7 +233,7 @@
       "label": "Mola di Monte Gelato from Mazzano Romano safety information",
       "url": "safety.json",
       "bytes": 1726,
-      "sha256": "0315bf1c838de9f23d6310fc82c7072c62536ff1cddc41ef90f450aaf014f41d"
+      "sha256": "2f1aefddd578bd97233e249a9c32a6f3f72cf8f9ba6f609a2e17b0c8dec9bc06"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "vitorchiano-osmcai-125a-sant-amanzio",
   "name": "Sant'Amanzio from Campitella",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:04:21.568Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.734Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 354530,
+  "packageBytes": 354160,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.46015,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sant'Amanzio from Campitella safety information",
       "url": "safety.json",
-      "bytes": 2440,
-      "sha256": "56fefa34f839aea5e0ec86712f0c8f7821962306d8a0d63c8f8d914850bf0fda"
+      "bytes": 2070,
+      "sha256": "a95896ce6a975e5bd95c7750fb440ce2b2f7fee88e05a98d39ff76f8409a0104"
     }
   ]
 }

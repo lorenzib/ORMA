@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-seggio-round-b20",
   "name": "Seggio round",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:13:20.580Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.041Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 872929,
+  "packageBytes": 873003,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.97205,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Seggio round safety information",
       "url": "safety.json",
-      "bytes": 1628,
-      "sha256": "8b14e00830f2de13ebfba07ec14fc9db6370df97de48e8bc7cbff53443c7d229"
+      "bytes": 1702,
+      "sha256": "69f3d803c99affcf310d2da8a23d76cbf4f0057a811bae990dc9cf89e8afac22"
     }
   ]
 }

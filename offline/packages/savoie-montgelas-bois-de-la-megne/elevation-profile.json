@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-montgelas-bois-de-la-megne",
+  "distanceKm": 4.6,
+  "ascentM": 297,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 814
+    },
+    {
+      "km": 0.2,
+      "elev": 810
+    },
+    {
+      "km": 0.4,
+      "elev": 832
+    },
+    {
+      "km": 0.7,
+      "elev": 936
+    },
+    {
+      "km": 1.1,
+      "elev": 1006
+    },
+    {
+      "km": 1.2,
+      "elev": 1026
+    },
+    {
+      "km": 1.4,
+      "elev": 1001
+    },
+    {
+      "km": 1.8,
+      "elev": 972
+    },
+    {
+      "km": 2.1,
+      "elev": 954
+    },
+    {
+      "km": 2.4,
+      "elev": 946
+    },
+    {
+      "km": 2.8,
+      "elev": 970
+    },
+    {
+      "km": 3.1,
+      "elev": 1011
+    },
+    {
+      "km": 3.5,
+      "elev": 1022
+    },
+    {
+      "km": 3.8,
+      "elev": 953
+    },
+    {
+      "km": 4.2,
+      "elev": 855
+    },
+    {
+      "km": 4.5,
+      "elev": 815
+    },
+    {
+      "km": 4.6,
+      "elev": 814
+    }
+  ]
+}

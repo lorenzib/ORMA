@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-roncalli-cappella-ai-caduti",
   "name": "Cappella ai caduti from Roncalli",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:33:44.377Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.787Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 997243,
+  "packageBytes": 997244,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86778,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella ai caduti from Roncalli safety information",
       "url": "safety.json",
-      "bytes": 2246,
-      "sha256": "c183cb47096b65c8fa522857df6142bd67c8a026e50a2616d2f613dc7cf56c09"
+      "bytes": 2247,
+      "sha256": "f7f12385abe7056220f9454284395bb320c2d5a898687a37d3bfc53f45005bae"
     }
   ]
 }
