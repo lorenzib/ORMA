@@ -1112,6 +1112,24 @@
     const touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
     guide.querySelectorAll('[data-verb]').forEach(verb => { verb.textContent = touch ? tx('Tap') : tx('Click'); });
   }
+  // The same in the introduction and the hint line, which are written with
+  // "tap": a mouse reads "click" (25 Dec look-and-links audit).
+  if(typeof document.createTreeWalker === 'function' && !(window.matchMedia && window.matchMedia('(pointer: coarse)').matches)){
+    const WORDS = [[/\bTap\b/g, 'Click'], [/\btap\b/g, 'click'], [/\bTocca la\b/g, 'Clicca sulla'], [/\btocca la\b/g, 'clicca sulla']];
+    const mouseWords = el => {
+      if(!el) return;
+      const walker = document.createTreeWalker(el, 4); // 4: text nodes only
+      for(let node = walker.nextNode(); node; node = walker.nextNode()){
+        const fixed = WORDS.reduce((text, pair) => text.replace(pair[0], pair[1]), node.nodeValue);
+        if(fixed !== node.nodeValue) node.nodeValue = fixed;
+      }
+    };
+    [document.querySelector('.planner-intro'), document.getElementById('plannerStatus')].forEach(el => {
+      if(!el) return;
+      mouseWords(el);
+      if(typeof MutationObserver === 'function') new MutationObserver(() => mouseWords(el)).observe(el, { childList:true, characterData:true, subtree:true });
+    });
+  }
 
   // ---- Adjust this walk -------------------------------------------------
 
