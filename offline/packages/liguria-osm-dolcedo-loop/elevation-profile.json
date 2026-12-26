@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-dolcedo-loop",
+  "distanceKm": 15.1,
+  "ascentM": 737,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 134
+    },
+    {
+      "km": 0.4,
+      "elev": 87
+    },
+    {
+      "km": 1.2,
+      "elev": 137
+    },
+    {
+      "km": 2.3,
+      "elev": 213
+    },
+    {
+      "km": 3.4,
+      "elev": 238
+    },
+    {
+      "km": 4.6,
+      "elev": 269
+    },
+    {
+      "km": 5.7,
+      "elev": 313
+    },
+    {
+      "km": 6.9,
+      "elev": 452
+    },
+    {
+      "km": 8,
+      "elev": 577
+    },
+    {
+      "km": 9,
+      "elev": 722
+    },
+    {
+      "km": 9.2,
+      "elev": 760
+    },
+    {
+      "km": 10.1,
+      "elev": 700
+    },
+    {
+      "km": 11.3,
+      "elev": 577
+    },
+    {
+      "km": 12.4,
+      "elev": 452
+    },
+    {
+      "km": 13.5,
+      "elev": 293
+    },
+    {
+      "km": 14.7,
+      "elev": 180
+    },
+    {
+      "km": 15.1,
+      "elev": 134
+    }
+  ]
+}

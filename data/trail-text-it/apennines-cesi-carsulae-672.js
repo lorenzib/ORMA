@@ -1,0 +1,15 @@
+// apennines-cesi-carsulae-672 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 672 from Cesi through the woods past Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina and Chiesa di Santa Caterina A Poggio Azzuano to Carsulae, and back the same way": "il sentiero CAI 672 da Cesi nel bosco passando per Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina e Chiesa di Santa Caterina A Poggio Azzuano fino a Carsulae, e ritorno per la stessa via",
+  "CAI path 672 from Cesi through the woods past Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina and Chiesa di Santa Caterina A Poggio Azzuano to Carsulae, and back the same way: 10.8 km there and back with 481 m of climb, about 4 h.": "Il sentiero CAI 672 da Cesi nel bosco passando per Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina e Chiesa di Santa Caterina A Poggio Azzuano fino a Carsulae, e ritorno per la stessa via: 10,8 km andata e ritorno con 481 m di dislivello, circa 4 h.",
+  "Start at Cesi: 5.4 km and about 251 m up to Carsulae, then the same way back, about 4 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Cesi: 5,4 km e circa 251 m di salita fino a Carsulae, poi ritorno per la stessa via, circa 4 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Cesi, Terni, where CAI path 672 starts": "Cesi, Terni, dove parte il sentiero CAI 672",
+  "Low Roman stone walls in a meadow, with yellow broom, trees and a round wooded hill behind": "Bassi muri romani in pietra in un prato, con ginestre gialle, alberi e una collina boscosa e tondeggiante sullo sfondo",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Cesi (Terni), at about 447 m. The red and white signs for CAI path 672 start here.": "Parti da Cesi (Terni), a circa 447 m. Qui partono i segnavia bianco-rossi del sentiero CAI 672.",
+  "Follow the signs for CAI path 672 past Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina and Chiesa di Santa Caterina A Poggio Azzuano to Carsulae. Come back the same way.": "Segui i segnavia del sentiero CAI 672 passando per Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina e Chiesa di Santa Caterina A Poggio Azzuano fino a Carsulae. Torna per la stessa via.",
+  "CAI path 672 signs at Cesi; Grotta 2a di Santa Caterina; Grotta 1a di Santa Caterina; Chiesa di Santa Caterina A Poggio Azzuano; Carsulae; back the same way.": "Segnavia del sentiero CAI 672 a Cesi; Grotta 2a di Santa Caterina; Grotta 1a di Santa Caterina; Chiesa di Santa Caterina A Poggio Azzuano; Carsulae; ritorno per la stessa via.",
+  "The Roman amphitheatre of Carsulae below a wooded hill, near the walk": "L’anfiteatro romano di Carsulae sotto una collina boscosa, vicino al percorso"
+});

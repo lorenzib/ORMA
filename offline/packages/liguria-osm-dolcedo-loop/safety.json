@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-dolcedo-loop",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 15.11,
+    "ascentM": 737,
+    "highestPointM": 760,
+    "expectedDuration": "5 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 43.905763,
+    "lng": 7.949481,
+    "label": "Dolcedo, where path 220 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.0 km of path 220 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 2.2 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Dolcedo loop": "Anello di Dolcedo",
+    "Dolcedo, where path 220 starts": "Dolcedo, dove parte il sentiero 220",
+    "About 1.0 km of path 220 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,0 km del sentiero 220 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 2.2 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 2,2 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 80 m): lì tieni il cane al guinzaglio corto."
+  }
+}

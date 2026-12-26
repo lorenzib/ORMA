@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-anello-delle-moglie",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.57,
+    "ascentM": 410,
+    "highestPointM": 1385,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 44.46364,
+    "lng": 9.394943,
+    "label": "Lago di Giacopiane, where path A7 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.8 km of path A7 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.2 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Anello delle Moglie from Lago di Giacopiane": "Anello delle Moglie dal Lago di Giacopiane",
+    "Lago di Giacopiane, where path A7 starts": "Lago di Giacopiane, dove parte il sentiero A7",
+    "About 4.8 km of path A7 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 4,8 km del sentiero A7 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.2 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,2 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

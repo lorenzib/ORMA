@@ -1,0 +1,16 @@
+// schonberg-im-stubaital-path-stollensteig-kirchbrucke in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the “Stollensteig” trail from Europabrücke above the Ruetz gorge, at the mouth of the Stubaital, through the woods, past Antoniuskapelle, to Kirchbrücke, and back the same way": "il percorso “Stollensteig” da Europabrücke sopra la gola del Ruetz, all’imbocco della Stubaital, nel bosco, oltre Antoniuskapelle, fino a Kirchbrücke, e ritorno per la stessa via",
+  "The “Stollensteig” trail from Europabrücke through the woods, past Antoniuskapelle, to Kirchbrücke at about 877 m: 11.9 km there and back with 411 m of climb, about 4 h 05.": "Il percorso “Stollensteig” da Europabrücke nel bosco, oltre Antoniuskapelle, fino a Kirchbrücke a circa 877 m: 11,9 km andata e ritorno con 411 m di dislivello, circa 4 h 05.",
+  "Start at Europabrücke: 5.9 km and about 196 m of climbing to Kirchbrücke, then the same way back, about 4 h 05 in all, measured by ORMA.": "Parti da Europabrücke: 5,9 km e circa 196 m di salita fino a Kirchbrücke, poi ritorno per la stessa via, circa 4 h 05 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto",
+  "About 10.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 10,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "Woodland path": "Sentiero nel bosco",
+  "The car park at Europabrücke": "Il parcheggio di Europabrücke",
+  "A narrow path runs along the edge of a wood beside green meadows, with a long grey mountain range behind": "Un sentiero stretto corre al margine del bosco accanto a prati verdi, con una lunga catena di montagne grigie sullo sfondo",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at the car park at Europabrücke (about 892 m), where the “Stollensteig” trail begins.": "Parti dal parcheggio di Europabrücke (circa 892 m), dove inizia il percorso “Stollensteig”.",
+  "Follow the waymark signs for the “Stollensteig” trail towards Kirchbrücke. On the way the path passes Antoniuskapelle after about 5.1 km. It reaches Kirchbrücke (about 877 m) after 5.9 km. Come back the same way.": "Segui i segnavia del percorso “Stollensteig” in direzione Kirchbrücke. Lungo il percorso il sentiero passa per Antoniuskapelle dopo circa 5,1 km. Arriva a Kirchbrücke (circa 877 m) dopo 5,9 km. Torna per la stessa via.",
+  "“Stollensteig” signs from Europabrücke; past Antoniuskapelle; on to Kirchbrücke; back the same way.": "Segnavia “Stollensteig” da Europabrücke; oltre Antoniuskapelle; fino a Kirchbrücke; ritorno per la stessa via.",
+  "The Inntalkette from the path near Schönberg im Stubaital, in October": "L’Inntalkette dal sentiero vicino a Schönberg im Stubaital, in ottobre"
+});

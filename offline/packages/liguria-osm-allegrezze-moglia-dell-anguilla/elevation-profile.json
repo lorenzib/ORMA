@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-allegrezze-moglia-dell-anguilla",
+  "distanceKm": 13.6,
+  "ascentM": 781,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 932
+    },
+    {
+      "km": 1,
+      "elev": 1068
+    },
+    {
+      "km": 2.1,
+      "elev": 1228
+    },
+    {
+      "km": 3.1,
+      "elev": 1343
+    },
+    {
+      "km": 4.2,
+      "elev": 1350
+    },
+    {
+      "km": 5.2,
+      "elev": 1458
+    },
+    {
+      "km": 6.2,
+      "elev": 1646
+    },
+    {
+      "km": 6.7,
+      "elev": 1688
+    },
+    {
+      "km": 7.1,
+      "elev": 1675
+    },
+    {
+      "km": 8.1,
+      "elev": 1491
+    },
+    {
+      "km": 9.1,
+      "elev": 1368
+    },
+    {
+      "km": 10.2,
+      "elev": 1351
+    },
+    {
+      "km": 11.2,
+      "elev": 1290
+    },
+    {
+      "km": 12.2,
+      "elev": 1107
+    },
+    {
+      "km": 13.3,
+      "elev": 951
+    },
+    {
+      "km": 13.6,
+      "elev": 932
+    }
+  ]
+}

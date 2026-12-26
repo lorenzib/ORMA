@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eisenkappel-vellach-path-627-zingerc",
+  "distanceKm": 10.4,
+  "ascentM": 487,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 888
+    },
+    {
+      "km": 0.8,
+      "elev": 943
+    },
+    {
+      "km": 1.6,
+      "elev": 1039
+    },
+    {
+      "km": 2.4,
+      "elev": 1105
+    },
+    {
+      "km": 3.2,
+      "elev": 1187
+    },
+    {
+      "km": 4,
+      "elev": 1260
+    },
+    {
+      "km": 4.7,
+      "elev": 1298
+    },
+    {
+      "km": 5.2,
+      "elev": 1354
+    },
+    {
+      "km": 5.4,
+      "elev": 1345
+    },
+    {
+      "km": 6.2,
+      "elev": 1274
+    },
+    {
+      "km": 7,
+      "elev": 1201
+    },
+    {
+      "km": 7.8,
+      "elev": 1121
+    },
+    {
+      "km": 8.6,
+      "elev": 1065
+    },
+    {
+      "km": 9.3,
+      "elev": 971
+    },
+    {
+      "km": 10.1,
+      "elev": 923
+    },
+    {
+      "km": 10.4,
+      "elev": 888
+    }
+  ]
+}

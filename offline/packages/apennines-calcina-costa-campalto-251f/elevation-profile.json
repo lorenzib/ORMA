@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-calcina-costa-campalto-251f",
+  "distanceKm": 6.3,
+  "ascentM": 473,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 724
+    },
+    {
+      "km": 0.5,
+      "elev": 833
+    },
+    {
+      "km": 1,
+      "elev": 910
+    },
+    {
+      "km": 1.5,
+      "elev": 941
+    },
+    {
+      "km": 1.9,
+      "elev": 1025
+    },
+    {
+      "km": 2.4,
+      "elev": 1115
+    },
+    {
+      "km": 2.9,
+      "elev": 1150
+    },
+    {
+      "km": 3.2,
+      "elev": 1198
+    },
+    {
+      "km": 3.3,
+      "elev": 1182
+    },
+    {
+      "km": 3.8,
+      "elev": 1130
+    },
+    {
+      "km": 4.2,
+      "elev": 1022
+    },
+    {
+      "km": 4.7,
+      "elev": 977
+    },
+    {
+      "km": 5.2,
+      "elev": 905
+    },
+    {
+      "km": 5.7,
+      "elev": 859
+    },
+    {
+      "km": 6.2,
+      "elev": 755
+    },
+    {
+      "km": 6.3,
+      "elev": 724
+    }
+  ]
+}

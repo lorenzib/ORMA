@@ -1,0 +1,18 @@
+// ramsau-bei-berchtesgaden-path-61-seeklause in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 61 from Wimbachbrücke above Ramsau, near Berchtesgaden, up through the woods, past Wimbachklamm and Hintersee-Blick, to Seeklause, and back the same way": "il sentiero 61 da Wimbachbrücke sopra Ramsau, vicino a Berchtesgaden, su nel bosco, oltre Wimbachklamm e oltre Hintersee-Blick, fino a Seeklause, e ritorno per la stessa via",
+  "Path 61 from Wimbachbrücke through the woods, past Wimbachklamm and Hintersee-Blick, to Seeklause at about 800 m: 14.6 km there and back with 742 m of climb, about 5 h 45.": "Il sentiero 61 da Wimbachbrücke nel bosco, oltre Wimbachklamm e oltre Hintersee-Blick, fino a Seeklause a circa 800 m: 14,6 km andata e ritorno con 742 m di dislivello, circa 5 h 45.",
+  "Start at Wimbachbrücke: 7.3 km and about 453 m of climbing to Seeklause, then the same way back, about 5 h 45 in all, measured by ORMA.": "Parti da Wimbachbrücke: 7,3 km e circa 453 m di salita fino a Seeklause, poi ritorno per la stessa via, circa 5 h 45 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk": "Tieni il cane al guinzaglio per tutto il percorso",
+  "About 0.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 0,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 926 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 926 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
+  "The car park at Wimbachbrücke": "Il parcheggio di Wimbachbrücke",
+  "A single tree grows on a small rock in a clear green lake, below a rocky mountain with wooded slopes": "Un albero solitario cresce su un piccolo scoglio in un lago verde e limpido, sotto una montagna rocciosa con pendii boscosi",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at the car park at Wimbachbrücke (about 637 m), where path 61 begins.": "Parti dal parcheggio di Wimbachbrücke (circa 637 m), dove inizia il sentiero 61.",
+  "Follow the waymark signs for path 61 towards Seeklause. On the way the path passes Wimbachklamm after about 0.7 km and Hintersee-Blick after about 5.7 km. It reaches Seeklause (about 800 m) after 7.3 km. Come back the same way.": "Segui i segnavia del sentiero 61 in direzione Seeklause. Lungo il percorso il sentiero passa per Wimbachklamm dopo circa 0,7 km e per Hintersee-Blick dopo circa 5,7 km. Arriva a Seeklause (circa 800 m) dopo 7,3 km. Torna per la stessa via.",
+  "61 signs from Wimbachbrücke; past Wimbachklamm; past Hintersee-Blick; on to Seeklause; back the same way.": "Segnavia 61 da Wimbachbrücke; oltre Wimbachklamm; oltre Hintersee-Blick; fino a Seeklause; ritorno per la stessa via.",
+  "The Hintersee with the Hochkalter behind, near the end of the walk": "L’Hintersee con l’Hochkalter alle spalle, vicino alla fine del percorso"
+});

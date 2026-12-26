@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-castello-di-calizzano-loop",
+  "distanceKm": 1.8,
+  "ascentM": 128,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 663
+    },
+    {
+      "km": 0.1,
+      "elev": 688
+    },
+    {
+      "km": 0.3,
+      "elev": 699
+    },
+    {
+      "km": 0.4,
+      "elev": 714
+    },
+    {
+      "km": 0.6,
+      "elev": 734
+    },
+    {
+      "km": 0.7,
+      "elev": 752
+    },
+    {
+      "km": 0.8,
+      "elev": 767
+    },
+    {
+      "km": 1,
+      "elev": 784
+    },
+    {
+      "km": 1.1,
+      "elev": 777
+    },
+    {
+      "km": 1.2,
+      "elev": 751
+    },
+    {
+      "km": 1.4,
+      "elev": 733
+    },
+    {
+      "km": 1.5,
+      "elev": 711
+    },
+    {
+      "km": 1.6,
+      "elev": 687
+    },
+    {
+      "km": 1.8,
+      "elev": 660
+    }
+  ]
+}

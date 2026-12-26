@@ -1,0 +1,17 @@
+// achenkirch-path-oberau-kaserstattalm in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the “Oberau” trail from Oberautal above Achenkirch, in the Karwendel, up through woods and clearings, past Schrambachalm (1,092 m), to Kaserstattalm, and back the same way": "il percorso “Oberau” da Oberautal sopra Achenkirch, nel Karwendel, su tra boschi e radure, oltre Schrambachalm (1.092 m), fino a Kaserstattalm, e ritorno per la stessa via",
+  "The “Oberau” trail from Oberautal through woods and clearings, past Schrambachalm (1,092 m), to Kaserstattalm at about 1,434 m: 10.6 km there and back with 454 m of climb, about 3 h 50.": "Il percorso “Oberau” da Oberautal tra boschi e radure, oltre Schrambachalm (1.092 m), fino a Kaserstattalm a circa 1.434 m: 10,6 km andata e ritorno con 454 m di dislivello, circa 3 h 50.",
+  "Start at Oberautal: 5.3 km and about 454 m of climbing to Kaserstattalm, then the same way back, about 3 h 50 in all, measured by ORMA.": "Parti da Oberautal: 5,3 km e circa 454 m di salita fino a Kaserstattalm, poi ritorno per la stessa via, circa 3 h 50 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto",
+  "Cows may graze around Schrambachalm and Kaserstattalm in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno a Schrambachalm e a Kaserstattalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track": "Strada forestale",
+  "Oberautal, where the “Oberau” trail begins": "Oberautal, dove inizia il percorso “Oberau”",
+  "A shallow clear stream runs over a wide bed of pale stones below spruce trees": "Un torrente basso e limpido scorre su un largo letto di sassi chiari sotto gli abeti",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at Oberautal (about 973 m), where the “Oberau” trail begins by the road; park with care where parking is allowed.": "Parti da Oberautal (circa 973 m), dove il percorso “Oberau” inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the waymark signs for the “Oberau” trail towards Kaserstattalm. On the way the path passes Schrambachalm (1,092 m) after about 2.8 km. It reaches Kaserstattalm (about 1,434 m) after 5.3 km. Come back the same way.": "Segui i segnavia del percorso “Oberau” in direzione Kaserstattalm. Lungo il percorso il sentiero passa per Schrambachalm (1.092 m) dopo circa 2,8 km. Arriva a Kaserstattalm (circa 1.434 m) dopo 5,3 km. Torna per la stessa via.",
+  "“Oberau” signs from Oberautal; past Schrambachalm; on to Kaserstattalm; back the same way.": "Segnavia “Oberau” da Oberautal; oltre Schrambachalm; fino a Kaserstattalm; ritorno per la stessa via.",
+  "The Oberaubach at Achenkirch, close to the start of the walk": "L’Oberaubach ad Achenkirch, vicino all’inizio del percorso"
+});

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-diga-del-lagastrello-passo-del-lagastrello-109a",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 68,
+    "highestPointM": 1206,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Easy",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 44.351186,
+    "lng": 10.141389,
+    "label": "Diga del Lagastrello, Comano, where waymarked path 109A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 50 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo del Lagastrello from Diga del Lagastrello": "Dalla Diga del Lagastrello al Passo del Lagastrello",
+    "Diga del Lagastrello, Comano, where waymarked path 109A starts": "Diga del Lagastrello, Comano, dove parte il sentiero 109A",
+    "The path crosses or follows a road for about 50 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

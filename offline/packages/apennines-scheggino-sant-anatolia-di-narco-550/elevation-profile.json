@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-scheggino-sant-anatolia-di-narco-550",
+  "distanceKm": 8.9,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 298
+    },
+    {
+      "km": 0.7,
+      "elev": 395
+    },
+    {
+      "km": 1.4,
+      "elev": 513
+    },
+    {
+      "km": 1.6,
+      "elev": 527
+    },
+    {
+      "km": 2.1,
+      "elev": 472
+    },
+    {
+      "km": 2.7,
+      "elev": 362
+    },
+    {
+      "km": 3.4,
+      "elev": 331
+    },
+    {
+      "km": 4.1,
+      "elev": 287
+    },
+    {
+      "km": 4.7,
+      "elev": 288
+    },
+    {
+      "km": 5.1,
+      "elev": 285
+    },
+    {
+      "km": 5.3,
+      "elev": 323
+    },
+    {
+      "km": 6,
+      "elev": 390
+    },
+    {
+      "km": 6.7,
+      "elev": 469
+    },
+    {
+      "km": 7.4,
+      "elev": 499
+    },
+    {
+      "km": 8,
+      "elev": 419
+    },
+    {
+      "km": 8.7,
+      "elev": 310
+    },
+    {
+      "km": 8.9,
+      "elev": 298
+    }
+  ]
+}

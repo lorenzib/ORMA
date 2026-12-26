@@ -18,6 +18,13 @@
     "CH"
   ],
   "trails": {
+    "achenkirch-path-oberau-kaserstattalm": {
+      "regions": [
+        "AT-07-04",
+        "AT-07-04-02"
+      ],
+      "highPoint": 1437
+    },
     "agordo-cai-bl553-case-campon": {
       "regions": [
         "IT-34-BL-01"
@@ -50,6 +57,13 @@
         "IT-32-BZ-11"
       ],
       "highPoint": 1134
+    },
+    "albeck-path-14-schloss-albeck-gurk": {
+      "regions": [
+        "AT-02-05",
+        "AT-02-05-02"
+      ],
+      "highPoint": 847
     },
     "albiano-biotopo-monte-barco": {
       "regions": [
@@ -1646,6 +1660,18 @@
       ],
       "highPoint": 2060
     },
+    "assling-path-15-kontriner-kaser": {
+      "regions": [
+        "AT-07-27"
+      ],
+      "highPoint": 1937
+    },
+    "assling-path-21-assling": {
+      "regions": [
+        "AT-07-27"
+      ],
+      "highPoint": 1098
+    },
     "attimis-path-a11-sentiero-dei-folletti": {
       "regions": [
         "IT-36-UD-05"
@@ -1773,6 +1799,27 @@
       ],
       "highPoint": 1292
     },
+    "bad-bleiberg-path-288a-schwandnock": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 1502
+    },
+    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+      "regions": [
+        "DE-BY-10",
+        "DE-BY-11"
+      ],
+      "highPoint": 1139
+    },
+    "bad-kleinkirchheim-path-1591-falkertscharte": {
+      "regions": [
+        "AT-02-04",
+        "AT-02-04-01"
+      ],
+      "highPoint": 2182
+    },
     "barcis-cai-974a-san-daniele-del-monte": {
       "regions": [
         "IT-36-PN-01"
@@ -1792,6 +1839,13 @@
         "DE-BY-43"
       ],
       "highPoint": 1225
+    },
+    "bayrischzell-path-660c-bergcafe-siglhof": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 991
     },
     "bayrischzell-soinsee-ursprungtal": {
       "regions": [
@@ -2016,6 +2070,13 @@
         "AT-05-11"
       ],
       "highPoint": 1414
+    },
+    "brannenburg-path-7-kirchbach": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 800
     },
     "breggia-gole-castel-san-pietro-morbio": {
       "regions": [
@@ -2991,6 +3052,27 @@
       ],
       "highPoint": 1972
     },
+    "eberstein-path-339-felsenkreuz": {
+      "regions": [
+        "AT-02-06",
+        "AT-02-06-02"
+      ],
+      "highPoint": 1442
+    },
+    "eberstein-path-342-wolfsberger-hutte": {
+      "regions": [
+        "AT-02-06",
+        "AT-02-06-02"
+      ],
+      "highPoint": 1878
+    },
+    "eberstein-path-5d-speikkogel": {
+      "regions": [
+        "AT-02-06",
+        "AT-02-06-02"
+      ],
+      "highPoint": 1893
+    },
     "eggental-cinema-steineggerhof": {
       "regions": [
         "IT-32-BZ-17",
@@ -3127,6 +3209,18 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 845
+    },
+    "eisenkappel-vellach-path-627-zingerc": {
+      "regions": [
+        "AT-02-19"
+      ],
+      "highPoint": 1354
+    },
+    "eisenkappel-vellach-path-645-preverniksattel": {
+      "regions": [
+        "AT-02-19"
+      ],
+      "highPoint": 1182
     },
     "emberger-alm-nassfeldriegel": {
       "regions": [
@@ -3451,6 +3545,12 @@
       ],
       "highPoint": 1876
     },
+    "feistritz-im-rosental-path-660-oreinzasattel": {
+      "regions": [
+        "AT-02-18"
+      ],
+      "highPoint": 1143
+    },
     "feltre-cai-resistenza": {
       "regions": [
         "IT-34-BL-06"
@@ -3462,6 +3562,13 @@
         "IT-34-BL-06"
       ],
       "highPoint": 940
+    },
+    "ferndorf-path-1901-neugartenhutte": {
+      "regions": [
+        "AT-02-04",
+        "AT-02-04-02"
+      ],
+      "highPoint": 1618
     },
     "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
       "regions": [
@@ -3641,6 +3748,13 @@
       ],
       "highPoint": 1200
     },
+    "fischbachau-path-665-breitenstein": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 1582
+    },
     "folgaria-giro-dell-orrido": {
       "regions": [
         "IT-32-TN-06"
@@ -3751,6 +3865,27 @@
         "IT-36-PN-01"
       ],
       "highPoint": 1131
+    },
+    "fresach-path-1781-palnock": {
+      "regions": [
+        "AT-02-04",
+        "AT-02-04-02"
+      ],
+      "highPoint": 1879
+    },
+    "fresach-path-189-gingerhutte": {
+      "regions": [
+        "AT-02-04",
+        "AT-02-04-02"
+      ],
+      "highPoint": 1706
+    },
+    "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-04"
+      ],
+      "highPoint": 1374
     },
     "fvg-anello-casera-vas-monte-buoi": {
       "regions": [
@@ -3939,6 +4074,22 @@
       ],
       "highPoint": 1571
     },
+    "gerlos-path-4-seestuberl": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01",
+        "AT-07-23",
+        "AT-07-23-01"
+      ],
+      "highPoint": 1423
+    },
+    "gerlos-path-6-grundhaus": {
+      "regions": [
+        "AT-07-23",
+        "AT-07-23-01"
+      ],
+      "highPoint": 1686
+    },
     "gionghi-baita-belem-belvedere": {
       "regions": [
         "IT-32-TN-06",
@@ -4025,6 +4176,13 @@
         "AT-02-03-02"
       ],
       "highPoint": 2356
+    },
+    "gmund-path-683-neureuth": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1242
     },
     "goms-kneippweg-blitzingen": {
       "regions": [
@@ -4152,6 +4310,12 @@
       ],
       "highPoint": 637
     },
+    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
+      "regions": [
+        "AT-02-02"
+      ],
+      "highPoint": 1315
+    },
     "heiligenblut-apriach-rundweg": {
       "regions": [
         "AT-02-01",
@@ -4176,6 +4340,49 @@
         "AT-02-02"
       ],
       "highPoint": 1311
+    },
+    "hermagor-pressegger-see-path-10-radnig": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 751
+    },
+    "hermagor-pressegger-see-path-12-pressegger-see": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 720
+    },
+    "hermagor-pressegger-see-path-18-brusn-brunnl": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 751
+    },
+    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
+      "regions": [
+        "AT-02-15",
+        "AT-02-15-02"
+      ],
+      "highPoint": 707
+    },
+    "hermagor-pressegger-see-path-72-micheldorf": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 661
+    },
+    "huttenberg-path-g-geierkogel": {
+      "regions": [
+        "AT-02-06",
+        "AT-02-06-01",
+        "AT-02-06-02"
+      ],
+      "highPoint": 1905
     },
     "il-rifugio-alpe-granda": {
       "regions": [
@@ -4279,6 +4486,20 @@
         "IT-32-TN-03"
       ],
       "highPoint": 1372
+    },
+    "kartitsch-path-463-oberer-stuckensee": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-01"
+      ],
+      "highPoint": 2039
+    },
+    "kartitsch-path-465-tscharre": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-01"
+      ],
+      "highPoint": 1928
     },
     "katschberg-herzerlweg": {
       "regions": [
@@ -4631,6 +4852,12 @@
         "AT-02-14"
       ],
       "highPoint": 1195
+    },
+    "lesachtal-path-441-kreuthner-hutte": {
+      "regions": [
+        "AT-02-14"
+      ],
+      "highPoint": 1465
     },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "regions": [
@@ -8984,6 +9211,28 @@
       ],
       "highPoint": 1851
     },
+    "mallnitz-path-521-auernigbodenhutte": {
+      "regions": [
+        "AT-02-03",
+        "AT-02-03-01",
+        "AT-02-03-01-01"
+      ],
+      "highPoint": 1605
+    },
+    "malta-path-555-frido-kordon-hutte": {
+      "regions": [
+        "AT-02-03",
+        "AT-02-03-02"
+      ],
+      "highPoint": 1850
+    },
+    "malta-path-557-stubeck": {
+      "regions": [
+        "AT-02-03",
+        "AT-02-03-02"
+      ],
+      "highPoint": 2356
+    },
     "maranza-boschi-della-maranza": {
       "regions": [
         "IT-32-TN-10"
@@ -9055,6 +9304,12 @@
         "IT-34-BL-01"
       ],
       "highPoint": 1568
+    },
+    "matrei-in-osttirol-path-512-grunsee": {
+      "regions": [
+        "AT-07-24"
+      ],
+      "highPoint": 2244
     },
     "mavignola-valchestria": {
       "regions": [
@@ -9218,6 +9473,24 @@
       ],
       "highPoint": 776
     },
+    "mortschach-path-151-schobertorl": {
+      "regions": [
+        "AT-02-01",
+        "AT-02-01-02",
+        "AT-02-01-02-01",
+        "AT-02-01-02-02"
+      ],
+      "highPoint": 2349
+    },
+    "mortschach-path-152-glocknerblick": {
+      "regions": [
+        "AT-02-01",
+        "AT-02-01-02",
+        "AT-02-01-02-01",
+        "AT-02-01-02-02"
+      ],
+      "highPoint": 2069
+    },
     "nago-monte-corno": {
       "regions": [
         "IT-32-TN-03"
@@ -9249,6 +9522,12 @@
       ],
       "highPoint": 1166
     },
+    "nussdorf-debant-path-lienzer-hutte": {
+      "regions": [
+        "AT-07-28"
+      ],
+      "highPoint": 1971
+    },
     "nuvolau": {
       "regions": [
         "IT-34-BL-01",
@@ -9261,6 +9540,20 @@
         "IT-23-AO-08"
       ],
       "highPoint": 2274
+    },
+    "oberaudorf-path-5c-wildbarren": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 1432
+    },
+    "obermaiselstein-path-pwb-beslerrunde": {
+      "regions": [
+        "DE-BY-10",
+        "DE-BY-11"
+      ],
+      "highPoint": 1652
     },
     "obwalden-haldimattstock": {
       "regions": [
@@ -16647,6 +16940,36 @@
       ],
       "highPoint": 2297
     },
+    "ramsau-bei-berchtesgaden-path-61-seeklause": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 1007
+    },
+    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 809
+    },
+    "ramsau-bei-berchtesgaden-path-63-halsalm": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 1228
+    },
+    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 1372
+    },
+    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+      "regions": [
+        "DE-BY-60"
+      ],
+      "highPoint": 1019
+    },
     "rauris-bucheben-steinalm-feldereralm": {
       "regions": [
         "AT-05-05",
@@ -16665,6 +16988,15 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1138
+    },
+    "reichenau-path-seebachrunde-seebachrunde": {
+      "regions": [
+        "AT-02-04",
+        "AT-02-04-01",
+        "AT-02-05",
+        "AT-02-05-02"
+      ],
+      "highPoint": 1096
     },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "regions": [
@@ -16768,6 +17100,13 @@
       ],
       "highPoint": 1578
     },
+    "ruhpolding-path-33-kaitlalm": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-52"
+      ],
+      "highPoint": 973
+    },
     "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
       "regions": [
         "IT-32-TN-20"
@@ -16865,6 +17204,13 @@
         "CH-4223"
       ],
       "highPoint": 1632
+    },
+    "samerberg-path-216d-hochries": {
+      "regions": [
+        "DE-BY-50",
+        "DE-BY-51"
+      ],
+      "highPoint": 1546
     },
     "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
       "regions": [
@@ -16972,6 +17318,26 @@
         "IT-34-VI-01"
       ],
       "highPoint": 1586
+    },
+    "schmirn-path-64-schmirner-berg": {
+      "regions": [
+        "AT-07-15"
+      ],
+      "highPoint": 1672
+    },
+    "schonberg-im-stubaital-path-stollensteig-kirchbrucke": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-04",
+        "AT-07-14-05"
+      ],
+      "highPoint": 909
+    },
+    "schwendau-path-2c-gasthaus-zimmereben": {
+      "regions": [
+        "AT-07-16"
+      ],
+      "highPoint": 816
     },
     "seceda": {
       "regions": [
@@ -17207,6 +17573,12 @@
       ],
       "highPoint": 1111
     },
+    "soelden-path-brunnenbergalm": {
+      "regions": [
+        "AT-07-22"
+      ],
+      "highPoint": 1956
+    },
     "soraga-di-fassa-sat-e571-col-da-la-polenta": {
       "regions": [
         "IT-32-TN-09",
@@ -17330,6 +17702,145 @@
       ],
       "highPoint": 1617
     },
+    "swiss-ardeve-from-grugnay": {
+      "regions": [
+        "CH-4114"
+      ],
+      "highPoint": 1454
+    },
+    "swiss-bemont-from-bovernier": {
+      "regions": [
+        "CH-4112"
+      ],
+      "highPoint": 849
+    },
+    "swiss-bovine-from-plan-de-lau": {
+      "regions": [
+        "CH-4112"
+      ],
+      "highPoint": 1965
+    },
+    "swiss-champex-ladray-champex-den-bas": {
+      "regions": [
+        "CH-4112",
+        "CH-4113"
+      ],
+      "highPoint": 1618
+    },
+    "swiss-champex-le-signal-from-chez-les-reuses": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 1495
+    },
+    "swiss-chemin-dessous-from-martigny": {
+      "regions": [
+        "CH-4115"
+      ],
+      "highPoint": 774
+    },
+    "swiss-coude-du-rhone-from-dorenaz": {
+      "regions": [
+        "CH-1114",
+        "CH-1312",
+        "CH-4111",
+        "CH-4115"
+      ],
+      "highPoint": 462
+    },
+    "swiss-durnand-bemont-from-le-borgeaud": {
+      "regions": [
+        "CH-4112"
+      ],
+      "highPoint": 850
+    },
+    "swiss-giw-gibidum-lake-loop": {
+      "regions": [
+        "CH-4221"
+      ],
+      "highPoint": 2300
+    },
+    "swiss-la-crevasse-from-col-des-planches": {
+      "regions": [
+        "CH-4112",
+        "CH-4115"
+      ],
+      "highPoint": 1794
+    },
+    "swiss-la-garde-from-la-douay": {
+      "regions": [
+        "CH-4113"
+      ],
+      "highPoint": 912
+    },
+    "swiss-les-avants-narcissus-path": {
+      "regions": [
+        "CH-1111"
+      ],
+      "highPoint": 1198
+    },
+    "swiss-les-moulins-from-etiez": {
+      "regions": [
+        "CH-4113",
+        "CH-4115"
+      ],
+      "highPoint": 764
+    },
+    "swiss-les-shlerondes-from-sarreyer": {
+      "regions": [
+        "CH-4115"
+      ],
+      "highPoint": 1955
+    },
+    "swiss-passerelle-a-farinet-from-saillon": {
+      "regions": [
+        "CH-4114"
+      ],
+      "highPoint": 832
+    },
+    "swiss-planajeur-from-les-granges": {
+      "regions": [
+        "CH-4111"
+      ],
+      "highPoint": 1283
+    },
+    "swiss-saillon-from-la-cleusette": {
+      "regions": [
+        "CH-4114"
+      ],
+      "highPoint": 533
+    },
+    "swiss-salvan-from-vernayaz": {
+      "regions": [
+        "CH-4111"
+      ],
+      "highPoint": 966
+    },
+    "swiss-sarine-chateau-doex-gerignoz": {
+      "regions": [
+        "CH-1112"
+      ],
+      "highPoint": 986
+    },
+    "swiss-sommet-des-vignes-from-la-batiaz": {
+      "regions": [
+        "CH-4111",
+        "CH-4115"
+      ],
+      "highPoint": 746
+    },
+    "swiss-turtmanntal-gruben-holustei-loop": {
+      "regions": [
+        "CH-4212"
+      ],
+      "highPoint": 2352
+    },
+    "swiss-wysswasser-path-from-fiesch": {
+      "regions": [
+        "CH-4214"
+      ],
+      "highPoint": 1115
+    },
     "taleggio-avolasio-piani-artavaggio": {
       "regions": [
         "IT-25-BG-02",
@@ -17389,6 +17900,13 @@
         "DE-BY-42"
       ],
       "highPoint": 1197
+    },
+    "telfes-im-stubai-path-leithensteig-gallhof": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-04"
+      ],
+      "highPoint": 983
     },
     "telve-sat-e310a-malga-cadinello-alta": {
       "regions": [
@@ -17837,6 +18355,13 @@
         "DE-BY-20"
       ],
       "highPoint": 1573
+    },
+    "untertilliach-path-457-mitterkar-biwak": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-01"
+      ],
+      "highPoint": 1943
     },
     "val-campelle-rifugio-caldenave": {
       "regions": [
@@ -18858,6 +19383,12 @@
       ],
       "highPoint": 2159
     },
+    "volders-path-largoz": {
+      "regions": [
+        "AT-07-15"
+      ],
+      "highPoint": 2178
+    },
     "voltago-agordino-cai-bl772-malga-luna": {
       "regions": [
         "IT-34-BL-01"
@@ -18906,6 +19437,13 @@
         "AT-02-12-02"
       ],
       "highPoint": 1052
+    },
+    "weissensee-path-28-naggler-alm": {
+      "regions": [
+        "AT-02-12",
+        "AT-02-12-01"
+      ],
+      "highPoint": 1335
     },
     "weissensee-slow-trail": {
       "regions": [
@@ -19068,6 +19606,13 @@
       ],
       "highPoint": 1068
     },
+    "wildschonau-path-19-rosskopfhutte": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1478
+    },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [
         "IT-32-BZ-17",
@@ -19155,6 +19700,13 @@
         "AT-07-22"
       ],
       "highPoint": 1599
+    },
+    "wolfsberg-path-334-wolfsberger-hutte": {
+      "regions": [
+        "AT-02-06",
+        "AT-02-06-02"
+      ],
+      "highPoint": 1825
     },
     "zoldo-bosco-secolare": {
       "regions": [
