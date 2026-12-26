@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 280 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 280 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Caldè, Castelveccana, where waymarked path 225B starts": "Caldè, Castelveccana, dove parte il sentiero 225B",
-  "Route map of Casone Pianizze from Caldè: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caldè al Casone Pianizze: il tracciato e la salita, disegnati da ORMA",
+  "A small stone tower with a tiled roof at the edge of a lake, with trees beside it and wooded hills behind": "Una torretta in pietra con tetto in tegole in riva al lago, con alberi accanto e colline boscose sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Caldè (Castelveccana), at about 197 m. The red and white signs for waymarked path 225B start here.": "Parti da Caldè (Castelveccana), a circa 197 m. Qui partono i segnavia bianco-rossi del sentiero 225B.",
   "Follow the signs for waymarked path 225B past Chiesa di Sant'Antonio di Padova and Rasate to Casone Pianizze. Come back the same way.": "Segui i segnavia del sentiero 225B passando per Chiesa di Sant'Antonio di Padova e Rasate fino al Casone Pianizze. Torna per la stessa via.",
   "Waymarked path 225B signs at Caldè; Chiesa di Sant'Antonio di Padova; Rasate; Casone Pianizze; back the same way.": "Segnavia del sentiero 225B a Caldè; Chiesa di Sant'Antonio di Padova; Rasate; Casone Pianizze; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A stone tower by the lake in the Fornaci park, Castelveccana, near the walk": "Una torretta in pietra sul lago al Parco delle Fornaci, Castelveccana, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles",
   "name": "Lac des Grenouilles from La Foux d'Allos",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:46:26.762Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T11:11:34.123Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 364078,
@@ -233,7 +233,7 @@
       "label": "Lac des Grenouilles from La Foux d'Allos safety information",
       "url": "safety.json",
       "bytes": 1768,
-      "sha256": "65cc17dc92ad82dc12f83f0a9dc37c5f045374f437f019ed1474ca95e66d8ff5"
+      "sha256": "05d6339dc60440d49e2a8422e611f7e2041e27a337779165ccf67ce1d7baa4cf"
     }
   ]
 }

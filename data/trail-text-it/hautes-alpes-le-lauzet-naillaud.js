@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Le Lauzet, Le Monêtier-les-Bains, where the waymarked path starts": "Le Lauzet, Le Monêtier-les-Bains, dove parte il sentiero segnato",
-  "Route map of Naillaud from Le Lauzet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Lauzet a Naillaud: il tracciato e la salita, disegnati da ORMA",
+  "Grassy slopes and conifer woods below a pale rocky mountain ridge": "Pendii erbosi e boschi di conifere sotto un crinale roccioso chiaro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Lauzet (Le Monêtier-les-Bains), at about 1,667 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Lauzet (Le Monêtier-les-Bains), a circa 1.667 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle de Font Cibert, Chapelle Sainte-Madeleine and La Madeleine to Naillaud. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle de Font Cibert, Chapelle Sainte-Madeleine e La Madeleine fino a Naillaud. Torna per la stessa via.",
   "The waymarked path signs at Le Lauzet; Chapelle de Font Cibert; Chapelle Sainte-Madeleine; La Madeleine; Naillaud; back the same way.": "Segnavia del sentiero segnato a Le Lauzet; Chapelle de Font Cibert; Chapelle Sainte-Madeleine; La Madeleine; Naillaud; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Tête de Colombe above the Guisane valley, near the walk": "La Tête de Colombe sopra la valle della Guisane, vicino al percorso"
 });

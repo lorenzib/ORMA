@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-cravasco-monte-figne",
   "name": "Cravasco to Monte Figne",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:47:24.150Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.923Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 527409,
+  "packageBytes": 527408,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.54464,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cravasco to Monte Figne safety information",
       "url": "safety.json",
-      "bytes": 2041,
-      "sha256": "25c1744b5005f9710070e0a1210d89fbeea6b1df894f32232bddf225cd2a7bd2"
+      "bytes": 2040,
+      "sha256": "a4deb96a223da3dfaec2390a9fa054ac3300c6f929aee56f30ba168d9275c082"
     }
   ]
 }

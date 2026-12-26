@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-grangeons-le-chapieu",
   "name": "Le Chapieu from Les Grangeons",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:04:59.569Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.335Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 486816,
+  "packageBytes": 486743,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69769,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Chapieu from Les Grangeons safety information",
       "url": "safety.json",
-      "bytes": 1794,
-      "sha256": "0c1c81c009908cfc5da91d81aa54d04d820a64771055615bdfb0ed53b35d39f5"
+      "bytes": 1721,
+      "sha256": "82f1f4e3f8c8d7f35a0f173ff7e84929d529d97000f1f3a84b770b06f077c258"
     }
   ]
 }

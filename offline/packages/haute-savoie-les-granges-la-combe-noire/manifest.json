@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-les-granges-la-combe-noire",
   "name": "La Combe Noire from Les Granges",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:15:03.976Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.529Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 294835,
@@ -233,7 +233,7 @@
       "label": "La Combe Noire from Les Granges safety information",
       "url": "safety.json",
       "bytes": 1706,
-      "sha256": "4511a5681ffd3eec9143a1ccde052e58c3951902c9918a7cc8af19e6132d6a28"
+      "sha256": "bf1182b15515d4fe956d36fd7d5c2c4dab0da4e81cf3c1bdfa9273c1e66fe040"
     }
   ]
 }

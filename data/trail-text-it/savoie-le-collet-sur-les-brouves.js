@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Collet, Saint-Jean-d'Arves, where the waymarked path starts": "Le Collet, Saint-Jean-d'Arves, dove parte il sentiero segnato",
-  "Route map of Sur les Brouves from Le Collet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Collet a Sur les Brouves: il tracciato e la salita, disegnati da ORMA",
+  "Grassy slopes and a green mountain with three sharp peaks far behind": "Pendii erbosi e una montagna verde, con tre cime aguzze in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Collet (Saint-Jean-d'Arves), at about 1,596 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Collet (Saint-Jean-d'Arves), a circa 1.596 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Sur le Collet, Le Mollard, Devant la Combe and Sur le Coin de la Chapelle to Sur les Brouves. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Sur le Collet, Le Mollard, Devant la Combe e Sur le Coin de la Chapelle fino a Sur les Brouves. Torna per la stessa via.",
   "The waymarked path signs at Le Collet; Sur le Collet; Le Mollard; Devant la Combe; Sur le Coin de la Chapelle; Sur les Brouves; back the same way.": "Segnavia del sentiero segnato a Le Collet; Sur le Collet; Le Mollard; Devant la Combe; Sur le Coin de la Chapelle; Sur les Brouves; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Aiguilles d’Arves seen from below Mont Charvin, near the walk": "Le Aiguilles d’Arves viste da sotto il Mont Charvin, vicino al percorso"
 });

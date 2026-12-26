@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Cà Donzelli, Val Brembilla, where CAI path 596B starts": "Cà Donzelli, Val Brembilla, dove parte il sentiero CAI 596B",
-  "Route map of Rifugio Lupi di Brembilla from Cà Donzelli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cà Donzelli al Rifugio Lupi di Brembilla: il tracciato e la salita, disegnati da ORMA",
+  "A metal sculpture on a grassy ridge, with mountains behind": "Una scultura in metallo su un crinale erboso, con montagne dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Cà Donzelli (Val Brembilla), at about 840 m. The red and white signs for CAI path 596B start here.": "Parti da Cà Donzelli (Val Brembilla), a circa 840 m. Qui partono i segnavia bianco-rossi del sentiero CAI 596B.",
   "Follow the signs for CAI path 596B past Piane to Rifugio Lupi di Brembilla. Come back the same way.": "Segui i segnavia del sentiero CAI 596B passando per Piane fino al Rifugio Lupi di Brembilla. Torna per la stessa via.",
   "CAI path 596B signs at Cà Donzelli; Piane; Rifugio Lupi di Brembilla; back the same way.": "Segnavia del sentiero CAI 596B a Cà Donzelli; Piane; Rifugio Lupi di Brembilla; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountain view and a metal sculpture on the Pizzo Cerro ridge, near the walk": "Vista sulle montagne e una scultura in metallo sul crinale del Pizzo Cerro, vicino al percorso"
 });

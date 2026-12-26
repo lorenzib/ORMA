@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-cotes-de-gerboux-saint-michel-les-portes",
   "name": "Saint-Michel-les-Portes from Côtes de Gerboux",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:06:12.269Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.491Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 381177,
+  "packageBytes": 381104,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.8638,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Saint-Michel-les-Portes from Côtes de Gerboux safety information",
       "url": "safety.json",
-      "bytes": 2090,
-      "sha256": "44ea8abb25966507b48975a955458f602e501e429ebfbe2fba73214560fa72be"
+      "bytes": 2017,
+      "sha256": "6798a89b7456f215b1c3d13386bd488eac990876b455dc0197384629587a9cd9"
     }
   ]
 }

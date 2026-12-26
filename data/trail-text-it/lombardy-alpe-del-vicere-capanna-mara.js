@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Alpe del Vicerè, Erba, where waymarked path 23 starts": "Alpe del Vicerè, Erba, dove parte il sentiero 23",
-  "Route map of Capanna Mara from Alpe del Vicerè: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe del Vicerè alla Capanna Mara: il tracciato e la salita, disegnati da ORMA",
+  "Flowering trees on a grassy slope, with green hills and a lake in the distance": "Alberi in fiore su un pendio erboso, con colline verdi e un lago in lontananza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe del Vicerè (Erba), at about 914 m. The red and white signs for waymarked path 23 start here.": "Parti dall’Alpe del Vicerè (Erba), a circa 914 m. Qui partono i segnavia bianco-rossi del sentiero 23.",
   "Follow the signs for waymarked path 23 past Praa dal Panza to Capanna Mara. Come back the same way.": "Segui i segnavia del sentiero 23 passando per Praa dal Panza fino alla Capanna Mara. Torna per la stessa via.",
   "Waymarked path 23 signs at Alpe del Vicerè; Praa dal Panza; Capanna Mara; back the same way.": "Segnavia del sentiero 23 all’Alpe del Vicerè; Praa dal Panza; Capanna Mara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View towards Lake Como from above the Bocchetta di Lemna, near the walk": "Vista verso il Lago di Como da sopra la Bocchetta di Lemna, vicino al percorso"
 });

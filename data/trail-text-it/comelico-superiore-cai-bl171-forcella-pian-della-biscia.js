@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Bagni di Valgrande": "Il parcheggio di Bagni di Valgrande",
-  "Route map of Forcella Pian della Biscia from Bagni di Valgrande: its line and its climb, drawn by ORMA": "Mappa del percorso Forcella Pian della Biscia da Bagni di Valgrande: il tracciato e la salita, disegnati da ORMA",
+  "A mountain hut on a meadow below high rock walls": "Un rifugio su un prato sotto alte pareti di roccia",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Bagni di Valgrande (about 1,287 m), where CAI path 171 begins.": "Parti dal parcheggio di Bagni di Valgrande (circa 1.287 m), dove inizia il sentiero CAI 171.",
   "Follow the red and white signs for CAI path 171 towards Forcella Pian della Biscia. On the way the path passes Rifugio Italo Lunelli after about 3.4 km. It reaches Forcella Pian della Biscia (about 1,928 m) after 4.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 171 in direzione della Forcella Pian della Biscia. Lungo il percorso il sentiero passa per il Rifugio Italo Lunelli dopo circa 3,4 km. Arriva alla Forcella Pian della Biscia (circa 1.928 m) dopo 4,8 km. Torna per la stessa via.",
   "CAI 171 signs from Bagni di Valgrande; past Rifugio Italo Lunelli; on to Forcella Pian della Biscia; back the same way.": "Segnavia CAI 171 da Bagni di Valgrande; oltre il Rifugio Italo Lunelli; fino alla Forcella Pian della Biscia; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Lunelli at Selvapiana, near the walk": "Il Rifugio Lunelli a Selvapiana, vicino al percorso"
 });

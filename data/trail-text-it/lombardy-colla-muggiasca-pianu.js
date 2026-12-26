@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Colla - Muggiasca, Santa Brigida, where waymarked path 105C starts": "Colla - Muggiasca, Santa Brigida, dove parte il sentiero 105C",
-  "Route map of Pianu from Colla - Muggiasca: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Colla - Muggiasca a Pianu: il tracciato e la salita, disegnati da ORMA",
+  "Small plain church on a grassy slope with fir trees behind": "Chiesetta semplice su un pendio erboso, con abeti alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Colla - Muggiasca (Santa Brigida), at about 858 m. The red and white signs for waymarked path 105C start here.": "Parti dalla Colla - Muggiasca (Santa Brigida), a circa 858 m. Qui partono i segnavia bianco-rossi del sentiero 105C.",
   "Follow the signs for waymarked path 105C past Santuario dell'Addolorata, Il Saggio and Oratorio di San Giovanni Battista to Pianu. Come back the same way.": "Segui i segnavia del sentiero 105C passando per Santuario dell'Addolorata, Il Saggio e Oratorio di San Giovanni Battista fino a Pianu. Torna per la stessa via.",
   "Waymarked path 105C signs at Colla - Muggiasca; Santuario dell'Addolorata; Il Saggio; Oratorio di San Giovanni Battista; Pianu; back the same way.": "Segnavia del sentiero 105C alla Colla - Muggiasca; Santuario dell'Addolorata; Il Saggio; Oratorio di San Giovanni Battista; Pianu; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Small church of San Giovanni at Cusio, near the walk": "La chiesetta di San Giovanni a Cusio, vicino al percorso"
 });

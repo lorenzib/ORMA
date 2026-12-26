@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-bonvillard-les-aiguilles-d-en-bas",
   "name": "Les Aiguilles d'en Bas from Bonvillard",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:10:14.948Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 201730,
@@ -233,7 +233,7 @@
       "label": "Les Aiguilles d'en Bas from Bonvillard safety information",
       "url": "safety.json",
       "bytes": 1762,
-      "sha256": "fb06c68dd11412cd06955b6c2216133629663a5707de5e77813991253b0da027"
+      "sha256": "2d7f5cd14b150489b94b1b1b864c480be729c3ac0b6be2aec7027ce7b7ba7ec7"
     }
   ]
 }

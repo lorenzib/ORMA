@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bistro, Gandino, where waymarked path 544B starts": "Bistro, Gandino, dove parte il sentiero 544B",
-  "Route map of Pozza Monte Barzena from Bistro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bistro alla Pozza Monte Barzena: il tracciato e la salita, disegnati da ORMA",
+  "White stone cross on a rock base in brown grassland, with blue mountains behind": "Croce di pietra bianca su un basamento di roccia tra prati bruni, con montagne azzurre",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Bistro (Gandino), at about 1,066 m. The red and white signs for waymarked path 544B start here.": "Parti da Bistro (Gandino), a circa 1.066 m. Qui partono i segnavia bianco-rossi del sentiero 544B.",
   "Follow the signs for waymarked path 544B past Pozza dei Sette Termini to Pozza Monte Barzena. Come back the same way.": "Segui i segnavia del sentiero 544B passando per Pozza dei Sette Termini fino alla Pozza Monte Barzena. Torna per la stessa via.",
   "Waymarked path 544B signs at Bistro; Pozza dei Sette Termini; Pozza Monte Barzena; back the same way.": "Segnavia del sentiero 544B a Bistro; Pozza dei Sette Termini; Pozza Monte Barzena; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Stone cross on open grassland with mountains behind, near the walk": "Croce in pietra su prati aperti con montagne sullo sfondo, vicino al percorso"
 });

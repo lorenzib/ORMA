@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Maresca, where path 201 starts": "Maresca, dove parte il sentiero 201",
   "Route map of Maresca to Maceglia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Maresca a Maceglia: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Maresca. Path 201 starts here: follow its red and white waymarks.": "Parti da Maresca. Il sentiero 201 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 201 to Maceglia. Come back the same way.": "Segui i segnavia del sentiero 201 fino a Maceglia. Torna per la stessa via.",
   "Path 201 waymarks from Maresca; Maceglia; back the same way.": "Segnavia del sentiero 201 da Maresca; Maceglia; ritorno per la stessa via.",

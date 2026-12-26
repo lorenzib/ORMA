@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-la-rocca-cerri",
   "name": "La Rocca to Cerri",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:33:42.260Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.875Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 187341,
@@ -233,7 +233,7 @@
       "label": "La Rocca to Cerri safety information",
       "url": "safety.json",
       "bytes": 1545,
-      "sha256": "0fe7ce58a64e7eb8e1f3d2401e550a0d72d0976554a054f84ed5cca9bfc81eda"
+      "sha256": "4ad7cf1f914052553449a1fab8d59083c3c418dd4e9459a6af0cae33a2bf9b25"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Codogna, Grandola ed Uniti, where the waymarked path starts": "Codogna, Grandola ed Uniti, dove parte il sentiero segnato",
-  "Route map of Chiesa di San Rocco from Codogna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Codogna alla Chiesa di San Rocco: il tracciato e la salita, disegnati da ORMA",
+  "Gravel track beside a wooden fence and trees with fresh leaves": "Pista sterrata accanto a una staccionata di legno e alberi con foglie nuove",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Codogna (Grandola ed Uniti), at about 461 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Codogna (Grandola ed Uniti), a circa 461 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Mulino Chioderia, Barna, Barì and Carcente to Chiesa di San Rocco. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Mulino Chioderia, Barna, Barì e Carcente fino alla Chiesa di San Rocco. Torna per la stessa via.",
   "The waymarked path signs at Codogna; Mulino Chioderia; Barna; Barì; Carcente; Chiesa di San Rocco; back the same way.": "Segnavia del sentiero segnato a Codogna; Mulino Chioderia; Barna; Barì; Carcente; Chiesa di San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Gravel track and wooden fence at Prato Stella, near the walk": "Pista sterrata e staccionata a Prato Stella, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-chanaz-col-de-la-coche",
   "name": "Col de la Coche from Chanaz",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:03:43.881Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.331Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 488042,
@@ -233,7 +233,7 @@
       "label": "Col de la Coche from Chanaz safety information",
       "url": "safety.json",
       "bytes": 1574,
-      "sha256": "57105f9169aaf5a9fe35a916aef90a774f422d0d0ed599f3e28d670478cf2387"
+      "sha256": "99739608683e7b07cb232bc88c93e7e85ed9c0f97ff192dea9fd15608c3a13c9"
     }
   ]
 }

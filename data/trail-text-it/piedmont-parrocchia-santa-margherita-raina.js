@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Parrocchia Santa Margherita, Paesana, where waymarked path V31 starts": "Parrocchia Santa Margherita, Paesana, dove parte il sentiero V31",
-  "Route map of Raina from Parrocchia Santa Margherita: its line and its climb, drawn by ORMA": "Mappa del percorso Da Parrocchia Santa Margherita a Raina: il tracciato e la salita, disegnati da ORMA",
+  "A church with a tall pointed bell tower among houses, with blue hills behind": "Una chiesa con un alto campanile a punta tra le case, con colline azzurre dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Parrocchia Santa Margherita (Paesana), at about 606 m. The red and white signs for waymarked path V31 start here.": "Parti da Parrocchia Santa Margherita (Paesana), a circa 606 m. Qui partono i segnavia bianco-rossi del sentiero V31.",
   "Follow the signs for waymarked path V31 past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina. Come back the same way.": "Segui i segnavia del sentiero V31 passando per Parrocchia Santa Margherita, Caculat, Frazione Croce e San Grato fino a Raina. Torna per la stessa via.",
   "Waymarked path V31 signs at Parrocchia Santa Margherita; Parrocchia Santa Margherita; Caculat; Frazione Croce; San Grato; Raina; back the same way.": "Segnavia del sentiero V31 a Parrocchia Santa Margherita; Parrocchia Santa Margherita; Caculat; Frazione Croce; San Grato; Raina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Paesana and its church, near the walk": "Paesana e la sua chiesa, vicino al percorso"
 });

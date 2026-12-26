@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Plan Prorion, Torgnon, where waymarked path 11 starts": "Plan Prorion, Torgnon, dove parte il sentiero 11",
-  "Route map of Becca d'Aver from Plan Prorion: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Plan Prorion alla Becca d'Aver: il tracciato e la salita, disegnati da ORMA",
+  "A metal summit cross with mountain ranges behind": "Una croce di vetta in metallo con catene di montagne dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan Prorion (Torgnon), at about 1,775 m. The red and white signs for waymarked path 11 start here.": "Parti dal Plan Prorion (Torgnon), a circa 1.775 m. Qui partono i segnavia bianco-rossi del sentiero 11.",
   "Follow the signs for waymarked path 11 past Col d'Aver to Becca d'Aver. Come back the same way.": "Segui i segnavia del sentiero 11 passando per Col d'Aver fino alla Becca d'Aver. Torna per la stessa via.",
   "Waymarked path 11 signs at Plan Prorion; Col d'Aver; Becca d'Aver; back the same way.": "Segnavia del sentiero 11 al Plan Prorion; Col d'Aver; Becca d'Aver; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summit cross on the Becca d’Aver, near the walk": "La croce di vetta sulla Becca d’Aver, vicino al percorso"
 });

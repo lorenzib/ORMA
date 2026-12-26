@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-songavazzo-bossico-san-fermo",
   "name": "Songavazzo to Bossico (San Fermo)",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:14:12.315Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.436Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1066567,
@@ -233,7 +233,7 @@
       "label": "Songavazzo to Bossico (San Fermo) safety information",
       "url": "safety.json",
       "bytes": 1589,
-      "sha256": "2c70339763e83c67130ff142568081b88d57aa055a59d74463c2e91d2b7bcc1c"
+      "sha256": "dc07e38b4b710ef63fc7c5630cd94e1c82331dfdbf1bcdd2aeca552e9a0b5b2b"
     }
   ]
 }

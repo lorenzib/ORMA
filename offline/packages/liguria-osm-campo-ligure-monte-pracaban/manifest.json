@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-campo-ligure-monte-pracaban",
   "name": "Campo Ligure to Monte Pracaban",
-  "version": "2026.12.12-beta.1",
-  "generatedAt": "2026-12-12T18:47:13.659Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.897Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 765722,
@@ -233,7 +233,7 @@
       "label": "Campo Ligure to Monte Pracaban safety information",
       "url": "safety.json",
       "bytes": 2048,
-      "sha256": "e95bb845973d9f0fb80721b1e737be87028d53e5ad85a72c291f21ec03b9fa33"
+      "sha256": "6155f7d75bf1580ed58ad17651acb24b3c73ac7f940ed909122d067e586774fb"
     }
   ]
 }

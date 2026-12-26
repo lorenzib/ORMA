@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-schia-corno-di-caneto",
   "name": "Schia to Corno di Caneto",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:42.077Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.924Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 300077,
+  "packageBytes": 300384,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.46051,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Schia to Corno di Caneto safety information",
       "url": "safety.json",
-      "bytes": 1551,
-      "sha256": "89cc536631042f8c03143b1e9750c4c0919a01c446fb6f88539156c4fcc07805"
+      "bytes": 1858,
+      "sha256": "38adefd49906a76d37342e90d3cf2355e4c575e99c185d7190ecb7f1cf6b20d3"
     }
   ]
 }

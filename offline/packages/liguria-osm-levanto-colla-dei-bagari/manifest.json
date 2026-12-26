@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-levanto-colla-dei-bagari",
   "name": "Levanto to Colla dei Bagari",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:06:26.640Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.328Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 597254,
@@ -233,7 +233,7 @@
       "label": "Levanto to Colla dei Bagari safety information",
       "url": "safety.json",
       "bytes": 1738,
-      "sha256": "20bbeb2e7d09b0dbd9c733d7ccda6038699cca2f8b6fc3570284be0450460b97"
+      "sha256": "abe380a3ed0ea53884f3cd5cd43cb4cbab229b656e58af1e1379562ece2b0693"
     }
   ]
 }

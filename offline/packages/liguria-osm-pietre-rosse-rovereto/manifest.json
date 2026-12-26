@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pietre-rosse-rovereto",
   "name": "Pietre Rosse to Rovereto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:29:31.779Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.193Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 351090,
@@ -233,7 +233,7 @@
       "label": "Pietre Rosse to Rovereto safety information",
       "url": "safety.json",
       "bytes": 1879,
-      "sha256": "db61ff01eacc82a77802baac995f05191081867e34bebd3c25718b5b91f5aad8"
+      "sha256": "b027df7ac7c398463d2e6a1c2d1ebcd7f819be2b126c6a7191669e1394158ae2"
     }
   ]
 }

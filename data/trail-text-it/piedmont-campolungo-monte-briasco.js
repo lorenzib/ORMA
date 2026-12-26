@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 6.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Campolungo, Civiasco, where waymarked path 634 starts": "Campolungo, Civiasco, dove parte il sentiero 634",
-  "Route map of Monte Briasco from Campolungo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campolungo al Monte Briasco: il tracciato e la salita, disegnati da ORMA",
+  "An old church with an arched porch and small bell tower in tall grass, surrounded by leafy trees": "Una vecchia chiesa con portico ad archi e piccolo campanile nell’erba alta, circondata da alberi frondosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Campolungo (Civiasco), at about 720 m; there is a car park. The red and white signs for waymarked path 634 start here.": "Parti da Campolungo (Civiasco), a circa 720 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 634.",
   "Follow the signs for waymarked path 634 past Mulino, Gula, Madonna and Alpe del Vella to Monte Briasco. Come back the same way.": "Segui i segnavia del sentiero 634 passando per Mulino, Gula, Madonna e Alpe del Vella fino al Monte Briasco. Torna per la stessa via.",
   "Waymarked path 634 signs at Campolungo; Mulino; Gula; Madonna; Alpe del Vella; Monte Briasco; back the same way.": "Segnavia del sentiero 634 a Campolungo; Mulino; Gula; Madonna; Alpe del Vella; Monte Briasco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Beata Vergine Addolorata church in the woods at Civiasco, near the walk": "La chiesa della Beata Vergine Addolorata nel bosco a Civiasco, vicino al percorso"
 });

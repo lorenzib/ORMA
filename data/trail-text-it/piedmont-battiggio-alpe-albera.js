@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Battiggio, Vanzone con San Carlo, where waymarked path B16 starts": "Battiggio, Vanzone con San Carlo, dove parte il sentiero B16",
-  "Route map of Alpe Albera from Battiggio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Battiggio all’Alpe Albera: il tracciato e la salita, disegnati da ORMA",
+  "An old wash house with a stone slab roof on grass, at the edge of a wood": "Un antico lavatoio con tetto in lastre di pietra su un prato, ai margini di un bosco",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Battiggio (Vanzone con San Carlo), at about 584 m. The red and white signs for waymarked path B16 start here.": "Parti da Battiggio (Vanzone con San Carlo), a circa 584 m. Qui partono i segnavia bianco-rossi del sentiero B16.",
   "Follow the signs for waymarked path B16 past Ronchi di Fuori to Alpe Albera. Come back the same way.": "Segui i segnavia del sentiero B16 passando per Ronchi di Fuori fino all’Alpe Albera. Torna per la stessa via.",
   "Waymarked path B16 signs at Battiggio; Ronchi di Fuori; Alpe Albera; back the same way.": "Segnavia del sentiero B16 a Battiggio; Ronchi di Fuori; Alpe Albera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old stone wash house at Roletto, Vanzone con San Carlo, near the walk": "Antico lavatoio in pietra a Roletto, Vanzone con San Carlo, vicino al percorso"
 });

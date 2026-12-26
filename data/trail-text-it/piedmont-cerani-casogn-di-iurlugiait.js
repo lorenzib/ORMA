@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Cerani, Valstrona, where waymarked path Z12 starts": "Cerani, Valstrona, dove parte il sentiero Z12",
-  "Route map of Casogn di iurlugiait from Cerani: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cerani a Casogn di iurlugiait: il tracciato e la salita, disegnati da ORMA",
+  "An old stone house with a rusty metal roof and mossy outside steps, among trees with wooded hills behind": "Una vecchia casa in pietra con tetto in lamiera arrugginita e scala esterna coperta di muschio, tra gli alberi e i monti boscosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cerani (Valstrona), at about 936 m. The red and white signs for waymarked path Z12 start here.": "Parti da Cerani (Valstrona), a circa 936 m. Qui partono i segnavia bianco-rossi del sentiero Z12.",
   "Follow the signs for waymarked path Z12 past Cappella di Santa Lucia, Colletto, Cason da l'uluca and Alpe Ravinella di Sotto to Casogn di iurlugiait. Come back the same way.": "Segui i segnavia del sentiero Z12 passando per Cappella di Santa Lucia, Colletto, Cason da l'uluca e Alpe Ravinella di Sotto fino a Casogn di iurlugiait. Torna per la stessa via.",
   "Waymarked path Z12 signs at Cerani; Cappella di Santa Lucia; Colletto; Cason da l'uluca; Alpe Ravinella di Sotto; Casogn di iurlugiait; back the same way.": "Segnavia del sentiero Z12 a Cerani; Cappella di Santa Lucia; Colletto; Cason da l'uluca; Alpe Ravinella di Sotto; Casogn di iurlugiait; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An old Walser stone house at Cerani, near the walk": "Un’antica casa walser in pietra a Cerani, vicino al percorso"
 });

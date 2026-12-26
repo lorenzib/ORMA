@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-fabbiano-minazzana",
   "name": "Fabbiano to Minazzana",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:53:01.756Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.871Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 418275,
@@ -233,7 +233,7 @@
       "label": "Fabbiano to Minazzana safety information",
       "url": "safety.json",
       "bytes": 1562,
-      "sha256": "e2cdcba4f0e5cbb0f12cb5b6c4fab0229cf36034cd72b13e5422b619501fcd3f"
+      "sha256": "a544fdf3da53bd2dbea034acc86a47cb58e1242c34153eb36dd30bd086dd71c0"
     }
   ]
 }

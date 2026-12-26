@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-chitignano-sgolo-del-rogai",
   "name": "Chitignano to Sgolo del Rogai",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:47.592Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.720Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 380848,
@@ -233,7 +233,7 @@
       "label": "Chitignano to Sgolo del Rogai safety information",
       "url": "safety.json",
       "bytes": 2039,
-      "sha256": "cda2a18e824ec3444a893d8365b42eae38ac6bcf81ba37776e041a812f2010a1"
+      "sha256": "7e8ef8f5f032977fe6de46474a9ea429b7d46979f0fbe87a5e71bb4e4cd0d52c"
     }
   ]
 }

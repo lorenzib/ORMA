@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-collet-d-ancelle-clot-loubine",
   "name": "Clot Loubine from Le Collet d'Ancelle",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:06.789Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.822Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 407835,
@@ -233,7 +233,7 @@
       "label": "Clot Loubine from Le Collet d'Ancelle safety information",
       "url": "safety.json",
       "bytes": 1768,
-      "sha256": "22a20ab76c34f1d18c51640ad371241c8003eee3180bf3058dbaf34de6759ce5"
+      "sha256": "8b1fc454f99f1bdf780082f60761a4ed05805835751bca6f0d1ca654601610b3"
     }
   ]
 }

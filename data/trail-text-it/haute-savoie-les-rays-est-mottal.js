@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Rays-Est, Morillon, where the waymarked path starts": "Les Rays-Est, Morillon, dove parte il sentiero segnato",
-  "Route map of Mottal from Les Rays-Est: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Rays-Est a Mottal: il tracciato e la salita, disegnati da ORMA",
+  "A flowery meadow with tall firs and a pale mountain in the distance": "Un prato fiorito con alti abeti e una montagna chiara in lontananza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Rays-Est (Morillon), at about 1,271 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Rays-Est (Morillon), a circa 1.271 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Mottal. The path climbs about 120 m to Mottal, at about 1,391 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Mottal. Si sale di circa 120 m fino a Mottal, a circa 1.391 m. Torna per la stessa via.",
   "The waymarked path signs at Les Rays-Est; Mottal; back the same way.": "Segnavia del sentiero segnato a Les Rays-Est; Mottal; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadow and fir trees at Arâches-la-Frasse, near the walk": "Prato e abeti ad Arâches-la-Frasse, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-macchino-vellano",
   "name": "Macchino to Vellano",
-  "version": "2026.12.24-beta.3",
-  "generatedAt": "2026-12-24T14:44:56.379Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T13:25:10.929Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 518804,
@@ -233,7 +233,7 @@
       "label": "Macchino to Vellano safety information",
       "url": "safety.json",
       "bytes": 1544,
-      "sha256": "202bec5490e27e23c7b0af5e8b39d175aba9a469f2305734b2cebac9dacdabf4"
+      "sha256": "3810434200c55be13820383e956b1c7ecc834e3181e828eb316bb9f4878c77af"
     }
   ]
 }

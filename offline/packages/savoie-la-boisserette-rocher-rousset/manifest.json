@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-boisserette-rocher-rousset",
   "name": "Rocher Rousset from La Boisserette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:12:22.398Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 472696,
+  "packageBytes": 472623,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.53771,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rocher Rousset from La Boisserette safety information",
       "url": "safety.json",
-      "bytes": 1720,
-      "sha256": "87d0f59642aacaf27b545b98e532f6c3bf822bb1e07638446ab572902d889446"
+      "bytes": 1647,
+      "sha256": "d393886af62272cc15ba123cd88c36dcac108d6eab5ad5b1af82d9499e154746"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-la-serra-campo-di-gia",
   "name": "La Serra to Campo di Già",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:10:55.968Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.691Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 427541,
@@ -233,7 +233,7 @@
       "label": "La Serra to Campo di Già safety information",
       "url": "safety.json",
       "bytes": 1555,
-      "sha256": "69c96a9be9a9b67b654dfe9101f2b4186b869271b62cd8fa1d5cd01adb13403d"
+      "sha256": "9e752ced4b0fa1f7696cd9df199d52811ff53cd33cc5f9408306054ff737b8a5"
     }
   ]
 }

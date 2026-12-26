@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena",
   "name": "Santissima Trinità (Dossena) to Miniere del Paglio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T21:33:32.596Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.485Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 851777,
@@ -233,7 +233,7 @@
       "label": "Santissima Trinità (Dossena) to Miniere del Paglio safety information",
       "url": "safety.json",
       "bytes": 1879,
-      "sha256": "22d974f2a27094628c7a01554ea340c9478767933a43213f538c27be5f083434"
+      "sha256": "73efb95759f9a13ff910d5cf90db9478afd0a5a4dc7961dfab9b0945dc6a35bc"
     }
   ]
 }

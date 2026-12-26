@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-piazzale-leonardo-da-vinci-podere-casaccia",
   "name": "Piazzale Leonardo da Vinci to Podere Casaccia",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:54.024Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.394Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 592551,
+  "packageBytes": 592552,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.83898,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piazzale Leonardo da Vinci to Podere Casaccia safety information",
       "url": "safety.json",
-      "bytes": 1694,
-      "sha256": "118ff05da623776b6c22f7954ce76c36ad5043ced8cb9176fdf98087ad63dadf"
+      "bytes": 1695,
+      "sha256": "d09b4fc0bbb95b7914f2231b9001bd810e139033e503f3037b64f0b68ef99e0f"
     }
   ]
 }

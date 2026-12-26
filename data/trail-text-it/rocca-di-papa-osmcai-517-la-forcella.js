@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The Castelli Romani regional park asks for dogs on a lead everywhere in the park": "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Pratoni del Vivaro": "Il parcheggio di Pratoni del Vivaro",
-  "Route map of La Forcella from Pratoni del Vivaro: its line and its climb, drawn by ORMA": "Mappa del percorso La Forcella da Pratoni del Vivaro: il tracciato e la salita, disegnati da ORMA",
+  "A flowery green meadow edged by tall trees, with wooded hills behind": "Un prato verde fiorito bordato da grandi alberi, con colline boscose sullo sfondo",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Pratoni del Vivaro (about 578 m), where CAI path 517 begins.": "Parti dal parcheggio di Pratoni del Vivaro (circa 578 m), dove inizia il sentiero CAI 517.",
   "Follow the red and white signs for CAI path 517 towards La Forcella. It reaches La Forcella (about 811 m) after 4.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 517 in direzione La Forcella. Arriva a La Forcella (circa 811 m) dopo 4,0 km. Torna per la stessa via.",
   "CAI 517 signs from Pratoni del Vivaro; on to La Forcella; back the same way.": "Segnavia CAI 517 da Pratoni del Vivaro; fino a La Forcella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadow and wooded hills in the Castelli Romani park, near the walk": "Prato e colline boscose nel parco dei Castelli Romani, vicino al percorso"
 });

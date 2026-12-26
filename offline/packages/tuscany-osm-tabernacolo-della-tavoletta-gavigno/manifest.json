@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-tabernacolo-della-tavoletta-gavigno",
   "name": "Tabernacolo della Tavoletta to Gavigno",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:59.063Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.017Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 472404,
@@ -233,7 +233,7 @@
       "label": "Tabernacolo della Tavoletta to Gavigno safety information",
       "url": "safety.json",
       "bytes": 2116,
-      "sha256": "efb39245e9d5aa83aeb6132b90503d54f3646f2c1c69b774601ea6c9b9ad016e"
+      "sha256": "5a50df61e5ad725c15e174f17a9382c9820598e114b1ae3d0f52d8903b8848af"
     }
   ]
 }

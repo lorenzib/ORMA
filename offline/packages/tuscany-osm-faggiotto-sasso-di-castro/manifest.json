@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-faggiotto-sasso-di-castro",
   "name": "Faggiotto to Sasso di Castro",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:50.485Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.615Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 321580,
@@ -233,7 +233,7 @@
       "label": "Faggiotto to Sasso di Castro safety information",
       "url": "safety.json",
       "bytes": 1587,
-      "sha256": "85c11b008ac86371e81e152b44021b36d35343bba6fe265012f28c065f75f8c9"
+      "sha256": "3f09b9e200f95b768e7ea72086032676c4f6e5e2e769b439a9f9fd9b6fdb0bfe"
     }
   ]
 }

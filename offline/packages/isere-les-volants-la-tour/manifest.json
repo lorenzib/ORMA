@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-volants-la-tour",
   "name": "La Tour from Les Volants",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:14:27.919Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.515Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 270598,
+  "packageBytes": 270599,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.15271,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Tour from Les Volants safety information",
       "url": "safety.json",
-      "bytes": 1944,
-      "sha256": "903e9fc7c311b4681d6a90376c6d196e9b556b06240db2329c234179cd0584c4"
+      "bytes": 1945,
+      "sha256": "7006cb1cf35482fd0f61ad004552560920348e4dd830b5199173a6c869031d93"
     }
   ]
 }

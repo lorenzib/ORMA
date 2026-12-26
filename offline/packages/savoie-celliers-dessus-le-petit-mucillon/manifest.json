@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-celliers-dessus-le-petit-mucillon",
   "name": "Le Petit Mucillon from Celliers Dessus",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:29.096Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.929Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 240217,
+  "packageBytes": 240216,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.45983,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Petit Mucillon from Celliers Dessus safety information",
       "url": "safety.json",
-      "bytes": 1766,
-      "sha256": "c9cc1413463eabff827b7094d4f13daa901d00f6ad5b149934003dfcc661431d"
+      "bytes": 1765,
+      "sha256": "0d273f0783f2ca9301d1f5e20a660abdb5c2ff434dc83b3b283f3f0983488bab"
     }
   ]
 }

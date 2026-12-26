@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Bicogno, Faggeto Lario, where waymarked path 361 starts": "Bicogno, Faggeto Lario, dove parte il sentiero 361",
-  "Route map of Alpe di Palanzo from Bicogno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bicogno all’Alpe di Palanzo: il tracciato e la salita, disegnati da ORMA",
+  "An old stone wash house with a wooden roof, surrounded by green trees and grass": "Un antico lavatoio in pietra con tetto in legno, circondato da alberi verdi ed erba",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Bicogno (Faggeto Lario), at about 596 m. The red and white signs for waymarked path 361 start here.": "Parti da Bicogno (Faggeto Lario), a circa 596 m. Qui partono i segnavia bianco-rossi del sentiero 361.",
   "Follow the signs for waymarked path 361 past Baita Roccolo to Alpe di Palanzo. Come back the same way.": "Segui i segnavia del sentiero 361 passando per Baita Roccolo fino all’Alpe di Palanzo. Torna per la stessa via.",
   "Waymarked path 361 signs at Bicogno; Baita Roccolo; Alpe di Palanzo; back the same way.": "Segnavia del sentiero 361 a Bicogno; Baita Roccolo; Alpe di Palanzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old stone wash house at Bicogno, in the woods, near the walk": "L’antico lavatoio in pietra di Bicogno, nel verde, vicino al percorso"
 });

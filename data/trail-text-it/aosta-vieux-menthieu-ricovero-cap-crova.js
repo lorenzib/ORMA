@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Vieux Menthieu, Valgrisenche, where waymarked path 16 starts": "Vieux Menthieu, Valgrisenche, dove parte il sentiero 16",
-  "Route map of Ricovero Cap. Crova from Vieux Menthieu: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vieux Menthieu a Ricovero Cap. Crova: il tracciato e la salita, disegnati da ORMA",
+  "A mountain lake beyond a meadow, with a glacier in the distance": "Un lago di montagna oltre un prato, con un ghiacciaio in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vieux Menthieu (Valgrisenche), at about 1,864 m. The red and white signs for waymarked path 16 start here.": "Parti da Vieux Menthieu (Valgrisenche), a circa 1.864 m. Qui partono i segnavia bianco-rossi del sentiero 16.",
   "Follow the signs for waymarked path 16 past La Botza and L'Arp-Vieille to Ricovero Cap. Crova. Come back the same way.": "Segui i segnavia del sentiero 16 passando per La Botza e L'Arp-Vieille fino a Ricovero Cap. Crova. Torna per la stessa via.",
   "Waymarked path 16 signs at Vieux Menthieu; La Botza; L'Arp-Vieille; Ricovero Cap. Crova; back the same way.": "Segnavia del sentiero 16 a Vieux Menthieu; La Botza; L'Arp-Vieille; Ricovero Cap. Crova; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Beauregard in the Valgrisenche, near the walk": "Il lago di Beauregard in Valgrisenche, vicino al percorso"
 });

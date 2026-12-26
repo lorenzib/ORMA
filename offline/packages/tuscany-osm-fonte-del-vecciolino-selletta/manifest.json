@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-fonte-del-vecciolino-selletta",
   "name": "Fonte del Vecciolino to Selletta",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:16:04.091Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 657518,
@@ -233,7 +233,7 @@
       "label": "Fonte del Vecciolino to Selletta safety information",
       "url": "safety.json",
       "bytes": 1794,
-      "sha256": "ee879e997b6c2c1f53ebcbd0e3d271a443ff386a3defae80033364e6668a15d3"
+      "sha256": "bf04120c4aa84e4bcc8c1bfdcc9f0cf83247ebab61cefae8805b8554febfefff"
     }
   ]
 }

@@ -6911,11 +6911,6 @@
       "noSunShare": 0,
       "points": 13
     },
-    "isere-la-bonnetiere-collaron": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "isere-la-bourgeat-le-naysord": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -7045,11 +7040,6 @@
       "hours": 3,
       "noSunShare": 0.2,
       "points": 20
-    },
-    "isere-le-chargeoir-les-gelinottes": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 15
     },
     "isere-le-chateau-les-blancs": {
       "hours": 5.3,
@@ -7221,11 +7211,6 @@
       "noSunShare": 0,
       "points": 11
     },
-    "isere-les-3-fontaines-les-quatres-pierres": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 13
-    },
     "isere-les-adrets-le-lanat-villard-chateau": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -7371,11 +7356,6 @@
       "noSunShare": 0,
       "points": 11
     },
-    "isere-les-monts-le-cuchet": {
-      "hours": 3.2,
-      "noSunShare": 0.3,
-      "points": 20
-    },
     "isere-les-orgieres-col-du-sabot": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -7400,11 +7380,6 @@
       "hours": 6.6,
       "noSunShare": 0,
       "points": 13
-    },
-    "isere-les-riperts-au-fontaniou": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 15
     },
     "isere-les-ruines-du-clos-du-merle-la-carriere": {
       "hours": 4.2,
@@ -7665,11 +7640,6 @@
       "hours": 5.7,
       "noSunShare": 0,
       "points": 17
-    },
-    "isere-trou-du-veau-pas-de-la-chevre": {
-      "hours": 6.5,
-      "noSunShare": 0,
-      "points": 13
     },
     "isere-uclaire-pas-du-bru": {
       "hours": 4.8,
@@ -21486,20 +21456,10 @@
       "noSunShare": 0,
       "points": 11
     },
-    "savoie-calypso-la-conduite-forcee": {
-      "hours": 0,
-      "noSunShare": 1,
-      "points": 17
-    },
     "savoie-celliers-dessus-le-petit-mucillon": {
       "hours": 3.1,
       "noSunShare": 0,
       "points": 12
-    },
-    "savoie-celliers-dessus-sous-les-charmettes": {
-      "hours": 2.6,
-      "noSunShare": 0,
-      "points": 20
     },
     "savoie-chaffardon-peintures-rupestres-du-trou-de-la-feclaz": {
       "hours": 7.9,
@@ -21706,11 +21666,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "savoie-la-cochette-le-villard-sambuis": {
-      "hours": 5.5,
-      "noSunShare": 0,
-      "points": 11
-    },
     "savoie-la-cochette-les-crozets": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -21795,11 +21750,6 @@
       "hours": 2.8,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "savoie-la-pissoire-les-rousses": {
-      "hours": 4.9,
-      "noSunShare": 0,
-      "points": 16
     },
     "savoie-la-ramaz-la-belle-etoile": {
       "hours": 6.9,
@@ -22070,11 +22020,6 @@
       "hours": 5.3,
       "noSunShare": 0,
       "points": 20
-    },
-    "savoie-les-chapelles-les-batteries": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 13
     },
     "savoie-les-cheseaux-les-batteries": {
       "hours": 5.9,

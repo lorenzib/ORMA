@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-giacomo-costigliolo",
   "name": "Costigliolo to San Giacomo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.727Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.224Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 448393,
@@ -233,7 +233,7 @@
       "label": "Costigliolo to San Giacomo safety information",
       "url": "safety.json",
       "bytes": 2056,
-      "sha256": "9a81645ee3be90b5df21597cb9ac865264441cc0cbc707258c77fd3c9d3ded51"
+      "sha256": "24c0a66f83a7b2a1cb5a274d8fad7da594361de90a5d6facd1080e9cb5ac68a2"
     }
   ]
 }

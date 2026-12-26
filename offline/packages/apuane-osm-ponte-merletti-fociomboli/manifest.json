@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-ponte-merletti-fociomboli",
   "name": "Ponte Merletti to Fociomboli",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:37:22.807Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.306Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 356871,
+  "packageBytes": 356870,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.0394,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ponte Merletti to Fociomboli safety information",
       "url": "safety.json",
-      "bytes": 1761,
-      "sha256": "7a3a10188651eb6bc7d6ab776801296fe6ace69dc93fbb9f0b76e1c41ff4455d"
+      "bytes": 1760,
+      "sha256": "7dc0727b56bf21a6e466b04dded915195607bf7f7f0a268501a60783d0a395a3"
     }
   ]
 }

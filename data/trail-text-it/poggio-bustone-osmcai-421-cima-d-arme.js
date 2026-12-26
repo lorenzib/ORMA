@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Poggio Bustone": "Il parcheggio di Poggio Bustone",
-  "Route map of Cima d'Arme from Poggio Bustone: its line and its climb, drawn by ORMA": "Mappa del percorso Cima d'Arme da Poggio Bustone: il tracciato e la salita, disegnati da ORMA",
+  "A hilltop village among green trees above a wide plain with fields and a lake": "Un paese su un’altura tra alberi verdi, sopra un’ampia piana con campi e un lago",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Poggio Bustone (about 852 m), where CAI path 421 begins.": "Parti dal parcheggio di Poggio Bustone (circa 852 m), dove inizia il sentiero CAI 421.",
   "Follow the red and white signs for CAI path 421 towards Cima d'Arme. On the way the path passes Piccola Grotta (vicino alla croce di ferro) after about 0.8 km. It reaches Cima d'Arme (about 1,647 m) after 4.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 421 in direzione della Cima d'Arme. Lungo il percorso il sentiero passa per Piccola Grotta (vicino alla croce di ferro) dopo circa 0,8 km. Arriva alla Cima d'Arme (circa 1.647 m) dopo 4,1 km. Torna per la stessa via.",
   "CAI 421 signs from Poggio Bustone; past Piccola Grotta (vicino alla croce di ferro); on to Cima d'Arme; back the same way.": "Segnavia CAI 421 da Poggio Bustone; oltre Piccola Grotta (vicino alla croce di ferro); fino alla Cima d'Arme; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Poggio Bustone above the wide Rieti plain, near the walk": "Poggio Bustone sopra l’ampia piana di Rieti, vicino al percorso"
 });

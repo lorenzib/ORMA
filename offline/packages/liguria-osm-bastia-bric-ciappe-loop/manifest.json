@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bastia-bric-ciappe-loop",
   "name": "Bastia to Bric delle Ciappe",
-  "version": "2026.12.24-beta.3",
-  "generatedAt": "2026-12-24T14:56:03.630Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T13:25:11.450Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 346024,
@@ -233,7 +233,7 @@
       "label": "Bastia to Bric delle Ciappe safety information",
       "url": "safety.json",
       "bytes": 1578,
-      "sha256": "e60112a6e7aa3ee146b47164d6db2f560c4e8fd75107571e788b3caac706896e"
+      "sha256": "12d02cf77f9267497fc025fdf2a6e9ad3fdb0e924e1bd577520861e99060e2c2"
     }
   ]
 }

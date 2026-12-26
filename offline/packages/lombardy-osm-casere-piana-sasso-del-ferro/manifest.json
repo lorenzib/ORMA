@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-casere-piana-sasso-del-ferro",
   "name": "Casere to Piana-Sasso del Ferro",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:29:21.936Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.164Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 330738,
+  "packageBytes": 330737,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90532,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casere to Piana-Sasso del Ferro safety information",
       "url": "safety.json",
-      "bytes": 1750,
-      "sha256": "51d0a5bf3ba7d8221498a95096c328649baf9d8131a7034d648bec6f2a392540"
+      "bytes": 1749,
+      "sha256": "0c3bfb1829b76c95c317c2b3ee9c1867f6f2256d3ce606f4e2232639af5d370b"
     }
   ]
 }

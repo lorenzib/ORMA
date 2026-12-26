@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-tre-fontane-monte-bano",
   "name": "Tre Fontane to Monte Bano",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:03:02.619Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 492065,
@@ -233,7 +233,7 @@
       "label": "Tre Fontane to Monte Bano safety information",
       "url": "safety.json",
       "bytes": 2023,
-      "sha256": "ef7973097d80081c8093e815452d15c001a0e37c0e6cadc3f3d0c0850e4777d9"
+      "sha256": "c427ec6b8588fcc5c8eee8164bfd49390539eb46b63d2ddba7270a1530e885a3"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-vall-alta-albino-loop",
   "name": "Vall’Alta (Albino) loop",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:08:55.177Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.390Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 835697,
@@ -233,7 +233,7 @@
       "label": "Vall’Alta (Albino) loop safety information",
       "url": "safety.json",
       "bytes": 2062,
-      "sha256": "ff1a9e6426d7fa9620bd94883df0fb2a0030a6b887e793966afab6dc1bf8f253"
+      "sha256": "7aeb8e103a1211f32e1d387c18d8c5aadfe443c09fcee064176aa12e5cde95e5"
     }
   ]
 }

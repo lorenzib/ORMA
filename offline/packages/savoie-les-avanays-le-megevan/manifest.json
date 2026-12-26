@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-avanays-le-megevan",
   "name": "Le Megevan from Les Avanays",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:58.422Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.951Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 254473,
+  "packageBytes": 254474,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87301,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Megevan from Les Avanays safety information",
       "url": "safety.json",
-      "bytes": 2056,
-      "sha256": "6cbc56590184e8daefc2b82a9079ca8723984e4a33f9d4afc7a6662f9034c51c"
+      "bytes": 2057,
+      "sha256": "a1a3e6199e38f206a49e9ec2a2c94667f4a6363b667986c5a7b4b2253d8a6dee"
     }
   ]
 }

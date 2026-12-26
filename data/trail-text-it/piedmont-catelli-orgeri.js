@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Catelli, Mezzenile, where CAI path 205 starts": "Catelli, Mezzenile, dove parte il sentiero CAI 205",
-  "Route map of Orgeri from Catelli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Catelli a Orgeri: il tracciato e la salita, disegnati da ORMA",
+  "A village along a hillside below autumn woods, across a green valley": "Un paese lungo un versante sotto boschi autunnali, oltre una valle verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Catelli (Mezzenile), at about 733 m. The red and white signs for CAI path 205 start here.": "Parti da Catelli (Mezzenile), a circa 733 m. Qui partono i segnavia bianco-rossi del sentiero CAI 205.",
   "Follow the signs for CAI path 205 past Cappella della Consolata, Baita Airetta, Moia and Maleggia to Orgeri. Come back the same way.": "Segui i segnavia del sentiero CAI 205 passando per Cappella della Consolata, Baita Airetta, Moia e Maleggia fino a Orgeri. Torna per la stessa via.",
   "CAI path 205 signs at Catelli; Cappella della Consolata; Baita Airetta; Moia; Maleggia; Orgeri; back the same way.": "Segnavia del sentiero CAI 205 a Catelli; Cappella della Consolata; Baita Airetta; Moia; Maleggia; Orgeri; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mezzenile seen from above Pessinetto, near the walk": "Mezzenile visto dalle alture di Pessinetto, vicino al percorso"
 });

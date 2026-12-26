@@ -96,7 +96,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 81,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -145,7 +145,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (26 December 2026)"
  },
  {
   "rel": 17613910,
@@ -176,7 +177,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 18,
+  "shade": 50,
   "lanePct": 7,
   "mainm": 0,
   "trackPct": 65,
@@ -223,7 +224,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 19386672,
@@ -595,7 +597,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 7,
+  "shade": 43,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -642,7 +644,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 17613906,
@@ -668,7 +671,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 68,
+  "shade": 56,
   "lanePct": 19,
   "mainm": 130,
   "trackPct": 74,
@@ -715,7 +718,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 12044900,
@@ -812,7 +816,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 51,
+  "shade": 62,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -861,7 +865,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 18771398,
@@ -1047,7 +1052,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 50,
+  "shade": 71,
   "lanePct": 17,
   "mainm": 0,
   "trackPct": 37,
@@ -1094,7 +1099,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (26 December 2026)"
  },
  {
   "rel": 13511194,
@@ -1127,7 +1133,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 66,
+  "shade": 71,
   "lanePct": 17,
   "mainm": 105,
   "trackPct": 0,
@@ -1174,7 +1180,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 16068129,
@@ -1430,7 +1437,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 92,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -1479,7 +1486,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (26 December 2026)"
  },
  {
   "rel": 13449777,
@@ -1517,7 +1525,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 58,
+  "shade": 71,
   "lanePct": 13,
   "mainm": 0,
   "trackPct": 31,
@@ -1566,7 +1574,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (26 December 2026)"
  },
  {
   "rel": 13450805,
@@ -1679,7 +1688,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 17,
+  "shade": 61,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -1728,7 +1737,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 19078993,
@@ -1827,7 +1837,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 89,
+  "shade": 81,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 43,
@@ -1883,7 +1893,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (26 December 2026)"
  },
  {
   "rel": 15665872,
@@ -1987,7 +1998,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 39,
+  "shade": 53,
   "lanePct": 42,
   "mainm": 135,
   "trackPct": 0,
@@ -2036,7 +2047,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 14777704,
@@ -2439,7 +2451,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 30,
+  "shade": 53,
   "lanePct": 33,
   "mainm": 140,
   "trackPct": 13,
@@ -2490,7 +2502,8 @@
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
   "nameEn": "À la découverte de Mercury",
-  "nameIt": "À la découverte de Mercury"
+  "nameIt": "À la découverte de Mercury",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 14407384,
@@ -2523,7 +2536,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 46,
+  "shade": 60,
   "lanePct": 26,
   "mainm": 80,
   "trackPct": 0,
@@ -2570,7 +2583,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  },
  {
   "rel": 19164580,
@@ -3864,7 +3878,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 94,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -3913,7 +3927,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (26 December 2026)"
  },
  {
   "rel": 14514280,
@@ -4191,7 +4206,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 20,
+  "shade": 50,
   "lanePct": 49,
   "mainm": 0,
   "trackPct": 34,
@@ -4238,6 +4253,7 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line, the lower of two judges (26 December 2026)"
  }
 ]

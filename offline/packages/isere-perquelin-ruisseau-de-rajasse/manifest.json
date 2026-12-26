@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-perquelin-ruisseau-de-rajasse",
   "name": "Ruisseau de Rajasse from Perquelin",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:10:46.553Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.782Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 236077,
@@ -233,7 +233,7 @@
       "label": "Ruisseau de Rajasse from Perquelin safety information",
       "url": "safety.json",
       "bytes": 1741,
-      "sha256": "3e0de19cc986ecf9ce09cf934692c47f22a53f22ac9942ccbc8e9e5df0e15b7c"
+      "sha256": "20fad37f8985e64e0504c494001c057571fadaf290ec3a868634b362a5a03716"
     }
   ]
 }

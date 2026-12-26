@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-ruelle-colombe",
   "name": "Colombe from La Ruelle",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:18:56.911Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.635Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 236134,
@@ -233,7 +233,7 @@
       "label": "Colombe from La Ruelle safety information",
       "url": "safety.json",
       "bytes": 1851,
-      "sha256": "23ac22735e771327bff9199536a02729f4fc468ab8dd89bb1fa57c21f84418f9"
+      "sha256": "b1f8c241b4169db77e800d6edc5a76fa1c0e9f86e659a474c484428716674bc3"
     }
   ]
 }

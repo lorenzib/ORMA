@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-podere-morra-podere-ripostena",
   "name": "Podere Morra to Podere Ripostena",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:46:45.623Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.393Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 733923,
@@ -233,7 +233,7 @@
       "label": "Podere Morra to Podere Ripostena safety information",
       "url": "safety.json",
       "bytes": 1604,
-      "sha256": "2c7bd88aafcf4d65c4301439b1a1972936c3ede52f240f33137e434568163663"
+      "sha256": "d925449fc294b600999794d9d06bc9c954169bc019222b9a835b56a57498ad7b"
     }
   ]
 }

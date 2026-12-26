@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Premilcuore, where waymarked path 317 starts": "Premilcuore, dove parte il sentiero 317",
-  "Route map of Ca' Petriccio - Gorgolaio from Premilcuore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Premilcuore a Ca' Petriccio - Gorgolaio: il tracciato e la salita, disegnati da ORMA",
+  "Small waterfall dropping over rock ledges into a green pool": "Piccola cascata che scende tra gradoni di roccia in una pozza verde",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Premilcuore, at about 463 m. The red and white signs for waymarked path 317 start here.": "Parti da Premilcuore, a circa 463 m. Qui partono i segnavia bianco-rossi del sentiero 317.",
   "Follow the signs for waymarked path 317 past Grotta Urlante, Cascata Urlante and Grotta Urlante di Premilcuore to Ca' Petriccio - Gorgolaio. Come back the same way.": "Segui i segnavia del sentiero 317 passando per Grotta Urlante, Cascata Urlante e Grotta Urlante di Premilcuore fino a Ca' Petriccio - Gorgolaio. Torna per la stessa via.",
   "Waymarked path 317 signs at Premilcuore; Grotta Urlante; Cascata Urlante; Grotta Urlante di Premilcuore; Ca' Petriccio - Gorgolaio; back the same way.": "Segnavia del sentiero 317 a Premilcuore; Grotta Urlante; Cascata Urlante; Grotta Urlante di Premilcuore; Ca' Petriccio - Gorgolaio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cascata della Sega at Premilcuore, near the walk": "La Cascata della Sega a Premilcuore, vicino al percorso"
 });

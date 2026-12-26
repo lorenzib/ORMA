@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Galera, Cortenova, where waymarked path 665A starts": "Galera, Cortenova, dove parte il sentiero 665A",
-  "Route map of Roccia delle Corna from Galera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Galera a Roccia delle Corna: il tracciato e la salita, disegnati da ORMA",
+  "Ruined villa covered in climbing plants, with a dark conifer wood behind": "Villa in rovina coperta di rampicanti, con un bosco scuro di conifere alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Galera (Cortenova), at about 528 m. The red and white signs for waymarked path 665A start here.": "Parti da Galera (Cortenova), a circa 528 m. Qui partono i segnavia bianco-rossi del sentiero 665A.",
   "Follow the signs for waymarked path 665A past Alpe di Lura to Roccia delle Corna. Come back the same way.": "Segui i segnavia del sentiero 665A passando per Alpe di Lura fino a Roccia delle Corna. Torna per la stessa via.",
   "Waymarked path 665A signs at Galera; Alpe di Lura; Roccia delle Corna; back the same way.": "Segnavia del sentiero 665A a Galera; Alpe di Lura; Roccia delle Corna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ruins of Villa De Vecchi at Cortenova, near the walk": "Rovine di Villa De Vecchi a Cortenova, vicino al percorso"
 });

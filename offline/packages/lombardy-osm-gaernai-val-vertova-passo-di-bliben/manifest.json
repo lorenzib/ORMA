@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-gaernai-val-vertova-passo-di-bliben",
   "name": "Gaernài (Val Vertova) to Passo di Bliben",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:16:01.777Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.778Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 837957,
@@ -233,7 +233,7 @@
       "label": "Gaernài (Val Vertova) to Passo di Bliben safety information",
       "url": "safety.json",
       "bytes": 1829,
-      "sha256": "e9405c354f40d8a240714dc01b36c56c3a5debccd91fffd9502aebdb41b7b750"
+      "sha256": "b33a25b0a882b4d064575e276a016f32994a789f9c8aac141cfe29ba340269a3"
     }
   ]
 }

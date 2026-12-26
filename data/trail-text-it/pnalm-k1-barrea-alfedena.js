@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The way back from Alfedena climbs almost 300 m: keep water and energy for the return": "Il ritorno da Alfedena sale di quasi 300 m: tieni acqua ed energie per la risalita",
   "Mountain path": "Sentiero di montagna",
   "Via Roma in Barrea, where park path K1 starts": "Via Roma a Barrea, dove parte il sentiero K1 del Parco",
-  "Route map of From Barrea to Alfedena on park path K1: its line and its climb, drawn by ORMA": "Mappa del percorso Da Barrea ad Alfedena, sentiero K1: il tracciato e la salita, disegnati da ORMA",
+  "Ruined castle walls and a stone tower on bare rock under a cloudy blue sky": "Mura di un castello in rovina e una torre in pietra sulla roccia nuda, sotto un cielo azzurro con nuvole",
   "Mostly open, with some stretches of woodland.": "Per lo più scoperto, con alcuni tratti nel bosco.",
   "Start in Barrea, the village above the Lago di Barrea, by Via Roma, where the park’s signs for path K1 begin.": "Parti da Barrea, il paese sopra il Lago di Barrea, presso Via Roma, dove iniziano i cartelli del Parco per il sentiero K1.",
   "Follow the K1 signs out of Barrea: the path climbs to its high point at about 1,210 m, then runs down the slopes of the upper Sangro valley to the top of the village of Alfedena, at about 930 m. Come back the same way, which means climbing back up from Alfedena.": "Segui i cartelli K1 fuori da Barrea: il sentiero sale fino al punto più alto, a circa 1.210 m, poi scende lungo i pendii dell’alta valle del Sangro fino alla parte alta del paese di Alfedena, a circa 930 m. Torna per la stessa via, risalendo da Alfedena.",
   "K1 signs by Via Roma in Barrea; the climb to the high point at about 1,210 m; the descent to the top of Alfedena; back the same way, uphill first.": "Cartelli K1 presso Via Roma a Barrea; la salita al punto più alto a circa 1.210 m; la discesa alla parte alta di Alfedena; ritorno per la stessa via, prima in salita.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The castle ruins at Alfedena, near the walk": "I ruderi del castello di Alfedena, vicino al percorso"
 });
