@@ -25616,6 +25616,76 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "brannenburg-path-7-kirchbach": {
+      "name": "Kirchbach from Sankt Margarethen",
+      "slug": "kirchbach-sankt-margarethen",
+      "gloss": "path 7 from Sankt Margarethen above Brannenburg, in the Inn valley, down through woods and open meadows, past Drei Linden, to Kirchbach, and back the same way"
+    },
+    "fischbachau-path-665-breitenstein": {
+      "name": "Breitenstein from Birkenstein",
+      "slug": "breitenstein-birkenstein",
+      "gloss": "path 665 from Birkenstein above Fischbachau, in the Leitzach valley, up through woods and clearings, past Kesselalm (1,278 m), to Breitenstein, and back the same way"
+    },
+    "samerberg-path-216d-hochries": {
+      "name": "Hochries from Spatenau",
+      "slug": "hochries-spatenau",
+      "gloss": "Alpenverein path 216d from Spatenau on the Samerberg, in the Chiemgau Alps, up through woods and clearings, past Seitenalm (1,350 m), to Hochries, and back the same way"
+    },
+    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+      "name": "Georg’s Geowelt Forscherpfad loop from Hirschbach",
+      "slug": "georgs-geowelt-forscherpfad-hirschbach",
+      "gloss": "the “Georg’s Geowelt Forscherpfad” trail, a loop from Hirschbach through woods and clearings, past Steinköpfle (1,076 m), and back to the start"
+    },
+    "ramsau-bei-berchtesgaden-path-61-seeklause": {
+      "name": "Seeklause from Wimbachbrücke",
+      "slug": "seeklause-wimbachbrucke",
+      "gloss": "path 61 from Wimbachbrücke above Ramsau, near Berchtesgaden, up through the woods, past Wimbachklamm and Hintersee-Blick, to Seeklause, and back the same way"
+    },
+    "obermaiselstein-path-pwb-beslerrunde": {
+      "name": "Beslerrunde from Abzweig Wannenkopfhütte",
+      "slug": "beslerrunde-abzweig-wannenkopfhutte",
+      "gloss": "the “Beslerrunde” trail, a loop from Abzweig Wannenkopfhütte through woods and open meadows, past Obere Gundalpe (1,500 m) and Besler (1,679 m), and back to the start"
+    },
+    "bayrischzell-path-660c-bergcafe-siglhof": {
+      "name": "Bergcafé Siglhof from Osterhofen",
+      "slug": "bergcafe-siglhof-osterhofen",
+      "gloss": "path 660c from Osterhofen near Bayrischzell, below the Wendelstein, up through woods and open meadows to Bergcafé Siglhof, and back the same way"
+    },
+    "ramsau-bei-berchtesgaden-path-63-halsalm": {
+      "name": "Halsalm loop from Gasthof Auzinger",
+      "slug": "halsalm-gasthof-auzinger",
+      "gloss": "path 63, a loop from Gasthof Auzinger through woods and clearings, past Klausbachhaus, and back to the start"
+    },
+    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+      "name": "Toter Mann from Wimbachbrücke",
+      "slug": "toter-mann-wimbachbrucke",
+      "gloss": "path 67 from Wimbachbrücke above Ramsau, near Berchtesgaden, up through woods and clearings to Toter Mann, and back the same way"
+    },
+    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+      "name": "Prinzregent-Luitpold-Weg loop from Hintersee",
+      "slug": "prinzregent-luitpold-weg-hintersee",
+      "gloss": "path 62, a loop from Hintersee through woods and clearings, past Stundsäule and Selletlack, and back to the start"
+    },
+    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+      "name": "Pfaffenthal loop from Taubensee",
+      "slug": "pfaffenthal-taubensee",
+      "gloss": "path 73, a loop from Taubensee through woods and open meadows and back to the start"
+    },
+    "gmund-path-683-neureuth": {
+      "name": "Neureuth from Oberbuchberg",
+      "slug": "neureuth-oberbuchberg",
+      "gloss": "path 683 from Oberbuchberg above the Tegernsee, up through the woods to Neureuth, and back the same way"
+    },
+    "oberaudorf-path-5c-wildbarren": {
+      "name": "Wildbarren from Bichlersee",
+      "slug": "wildbarren-bichlersee",
+      "gloss": "path 5c from Bichlersee above Oberaudorf, in the Inn valley, up through the woods, past Dreifaltigkeitskapelle (1,403 m), to Wildbarren, and back the same way"
+    },
+    "ruhpolding-path-33-kaitlalm": {
+      "name": "Kaitlalm from Laubau",
+      "slug": "kaitlalm-laubau",
+      "gloss": "path 33 from Laubau south of Ruhpolding, in the Chiemgau Alps, up through woods and clearings, past Schwarzachen Hütte, to Kaitlalm, and back the same way"
     }
   }
 }

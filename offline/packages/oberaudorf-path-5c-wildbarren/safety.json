@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oberaudorf-path-5c-wildbarren",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 524,
+    "highestPointM": 1432,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 47.673422,
+    "lng": 12.125618,
+    "label": "The car park at Bichlersee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Wildbarren from Bichlersee": "Wildbarren da Bichlersee",
+    "The car park at Bichlersee": "Il parcheggio di Bichlersee",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

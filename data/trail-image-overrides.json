@@ -8438,6 +8438,23 @@
       }
     },
     {
+      "id": "bad-hindelang-path-georgs-geowelt-forscherpfad",
+      "approvedReviewId": "commons-bad-hindelang-path-georgs-geowelt-forscherpfad-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bad-hindelang-path-georgs-geowelt-forscherpfad.jpg",
+        "heroImage": "images/trails/bad-hindelang-path-georgs-geowelt-forscherpfad.jpg",
+        "imageAlt": "Weathered tree trunks lie across a stony stream bed, with a wooded valley and a pointed blue mountain beyond",
+        "imageCredit": "View down into the Hintersteiner Tal from the slopes near Bad Hindelang, close to the walk",
+        "imageCreditText": "View down into the Hintersteiner Tal from the slopes near Bad Hindelang, close to the walk by LoKiLeCh",
+        "imageCreator": "LoKiLeCh",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_ins_Hintersteinertal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "barcis-cai-974a-san-daniele-del-monte",
       "approvedReviewId": "commons-barcis-cai-974a-san-daniele-del-monte-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -8530,6 +8547,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=529537848226290",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bayrischzell-path-660c-bergcafe-siglhof",
+      "approvedReviewId": "commons-bayrischzell-path-660c-bergcafe-siglhof-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bayrischzell-path-660c-bergcafe-siglhof.jpg",
+        "heroImage": "images/trails/bayrischzell-path-660c-bergcafe-siglhof.jpg",
+        "imageAlt": "A flowering meadow and dark spruce woods below a rocky summit with a mast on top",
+        "imageCredit": "The Wendelstein from the path near Hochkreuth, close to the walk",
+        "imageCreditText": "The Wendelstein from the path near Hochkreuth, close to the walk by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_Wendelstein_vom_Hochkreuth-Steigerl_2025-07-13.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -9260,6 +9294,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Habachtal_Hotel_Alpenrose.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "brannenburg-path-7-kirchbach",
+      "approvedReviewId": "commons-brannenburg-path-7-kirchbach-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/brannenburg-path-7-kirchbach.jpg",
+        "heroImage": "images/trails/brannenburg-path-7-kirchbach.jpg",
+        "imageAlt": "A wide green valley with a village and scattered woods below a deep blue sky with small clouds",
+        "imageCredit": "The Inn valley from the slopes above Brannenburg, in February",
+        "imageCreditText": "The Inn valley from the slopes above Brannenburg, in February by Bjoern Schwarz",
+        "imageCreator": "Bjoern Schwarz",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Oberhalb_Brannenburg_(24846631352).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -15935,6 +15986,23 @@
       }
     },
     {
+      "id": "fischbachau-path-665-breitenstein",
+      "approvedReviewId": "commons-fischbachau-path-665-breitenstein-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fischbachau-path-665-breitenstein.jpg",
+        "heroImage": "images/trails/fischbachau-path-665-breitenstein.jpg",
+        "imageAlt": "A stony path crosses a green mountain meadow to a wooden hut with a red roof, with blue ridges behind",
+        "imageCredit": "The Hubertushütte below the Breitenstein summit, on path 665",
+        "imageCreditText": "The Hubertushütte below the Breitenstein summit, on path 665 by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hubertush%C3%BCtte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli",
       "approvedReviewId": "orma-route-map-fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli",
       "approvedAt": "2026-12-11T15:00:00.000Z",
@@ -17506,6 +17574,23 @@
           "name": "Stubeck",
           "metresFromLine": 23
         }
+      }
+    },
+    {
+      "id": "gmund-path-683-neureuth",
+      "approvedReviewId": "commons-gmund-path-683-neureuth-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gmund-path-683-neureuth.jpg",
+        "heroImage": "images/trails/gmund-path-683-neureuth.jpg",
+        "imageAlt": "A fenced meadow and autumn trees in front of a wide valley and layers of blue mountains",
+        "imageCredit": "View towards the Tegernsee valley from the Neureuth chapel, near the end of the walk",
+        "imageCreditText": "View towards the Tegernsee valley from the Neureuth chapel, near the end of the walk by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ausblick_auf_Tegernsee_von_der_Neureuth-Kapelle_2023-10-18.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -41625,6 +41710,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Ospizio_Sottile_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "oberaudorf-path-5c-wildbarren",
+      "approvedReviewId": "commons-oberaudorf-path-5c-wildbarren-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oberaudorf-path-5c-wildbarren.jpg",
+        "heroImage": "images/trails/oberaudorf-path-5c-wildbarren.jpg",
+        "imageAlt": "Green rolling meadows with a small clump of trees and a farm track, with a snowy mountain range behind",
+        "imageCredit": "The Zahmer and Wilder Kaiser from the inn at the Bichlersee, near the start",
+        "imageCreditText": "The Zahmer and Wilder Kaiser from the inn at the Bichlersee, near the start by Ricardalovesmonuments",
+        "imageCreator": "Ricardalovesmonuments",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Zahmer_und_Wilder_Kaiser_v_Ghf_Bichlersee.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "obermaiselstein-path-pwb-beslerrunde",
+      "approvedReviewId": "commons-obermaiselstein-path-pwb-beslerrunde-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/obermaiselstein-path-pwb-beslerrunde.jpg",
+        "heroImage": "images/trails/obermaiselstein-path-pwb-beslerrunde.jpg",
+        "imageAlt": "A sloping green meadow between tall spruces opens to a line of snowy peaks under white clouds",
+        "imageCredit": "View from the Königsweg on the Beslerrunde towards the Allgäu Alps above Oberstdorf",
+        "imageCreditText": "View from the Königsweg on the Beslerrunde towards the Allgäu Alps above Oberstdorf by Jan Czeczotka",
+        "imageCreator": "Jan Czeczotka",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_K%C3%B6nigsweg_in_der_Nagelfluhkette_%C3%BCber_Oberstdorf_auf_Allg%C3%A4uer_Hochalpen.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -66687,6 +66806,91 @@
       }
     },
     {
+      "id": "ramsau-bei-berchtesgaden-path-61-seeklause",
+      "approvedReviewId": "commons-ramsau-bei-berchtesgaden-path-61-seeklause-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ramsau-bei-berchtesgaden-path-61-seeklause.jpg",
+        "heroImage": "images/trails/ramsau-bei-berchtesgaden-path-61-seeklause.jpg",
+        "imageAlt": "A single tree grows on a small rock in a clear green lake, below a rocky mountain with wooded slopes",
+        "imageCredit": "The Hintersee with the Hochkalter behind, near the end of the walk",
+        "imageCreditText": "The Hintersee with the Hochkalter behind, near the end of the walk by Jörg Braukmann",
+        "imageCreator": "Jörg Braukmann",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hintersee-Hochkalter.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg",
+      "approvedReviewId": "commons-ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg.jpg",
+        "heroImage": "images/trails/ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg.jpg",
+        "imageAlt": "Small rocky islands with a few trees stand in a clear shallow lake below a mountain",
+        "imageCredit": "The rock islands in the Hintersee, from the lake path",
+        "imageCreditText": "The rock islands in the Hintersee, from the lake path by Jörg Braukmann",
+        "imageCreator": "Jörg Braukmann",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Felsinseln_im_Hintersee.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ramsau-bei-berchtesgaden-path-63-halsalm",
+      "approvedReviewId": "commons-ramsau-bei-berchtesgaden-path-63-halsalm-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ramsau-bei-berchtesgaden-path-63-halsalm.jpg",
+        "heroImage": "images/trails/ramsau-bei-berchtesgaden-path-63-halsalm.jpg",
+        "imageAlt": "A calm lake edged with brown reeds reflects the woods below a high rocky mountain",
+        "imageCredit": "The Hintersee and the Hochkalter group, beside the walk",
+        "imageCreditText": "The Hintersee and the Hochkalter group, beside the walk by Jörg Braukmann",
+        "imageCreator": "Jörg Braukmann",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hintersee_und_Hochkaltergruppe.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ramsau-bei-berchtesgaden-path-67-toter-mann",
+      "approvedReviewId": "commons-ramsau-bei-berchtesgaden-path-67-toter-mann-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ramsau-bei-berchtesgaden-path-67-toter-mann.jpg",
+        "heroImage": "images/trails/ramsau-bei-berchtesgaden-path-67-toter-mann.jpg",
+        "imageAlt": "A broad grey mountain rises above a wooded valley with meadows and scattered farms",
+        "imageCredit": "The Hoher Göll from the slopes above Ramsau, on the way to the Toter Mann",
+        "imageCreditText": "The Hoher Göll from the slopes above Ramsau, on the way to the Toter Mann by Jörg Braukmann",
+        "imageCreator": "Jörg Braukmann",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hoher_G%C3%B6ll_(Westansicht).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ramsau-bei-berchtesgaden-path-73-pfaffenthal",
+      "approvedReviewId": "commons-ramsau-bei-berchtesgaden-path-73-pfaffenthal-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ramsau-bei-berchtesgaden-path-73-pfaffenthal.jpg",
+        "heroImage": "images/trails/ramsau-bei-berchtesgaden-path-73-pfaffenthal.jpg",
+        "imageAlt": "Steep grey rock peaks with a small patch of ice rise behind a dark wooded ridge under an evening sky",
+        "imageCredit": "The Hochkalter and the Blaueis glacier from the north, near the Taubensee",
+        "imageCreditText": "The Hochkalter and the Blaueis glacier from the north, near the Taubensee by Anil Öztas",
+        "imageCreator": "Anil Öztas",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ramsau_bei_Berchtesgaden_(DE),_Hochkalter_%26_Blaueis_von_Norden_--_2024_--_0860.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "rauris-bucheben-steinalm-feldereralm",
       "approvedReviewId": "commons-rauris-bucheben-steinalm-feldereralm-on-route",
       "approvedAt": "2026-12-22T12:00:00.000Z",
@@ -67242,6 +67446,23 @@
       }
     },
     {
+      "id": "ruhpolding-path-33-kaitlalm",
+      "approvedReviewId": "commons-ruhpolding-path-33-kaitlalm-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ruhpolding-path-33-kaitlalm.jpg",
+        "heroImage": "images/trails/ruhpolding-path-33-kaitlalm.jpg",
+        "imageAlt": "A wooden alpine hut stands on a grassy slope at the edge of a spruce wood under a blue sky",
+        "imageCredit": "The Kaitlalm, at the end of the walk, in November",
+        "imageCreditText": "The Kaitlalm, at the end of the walk, in November by Sturmel",
+        "imageCreator": "Sturmel",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kaitlalm_-_Panoramaansicht.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi",
       "approvedReviewId": "orma-route-map-rumo-sat-o142-malga-cemiglio-di-fuori-ruderi",
       "approvedAt": "2026-12-11T14:49:00.000Z",
@@ -67539,6 +67760,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "samerberg-path-216d-hochries",
+      "approvedReviewId": "commons-samerberg-path-216d-hochries-on-route",
+      "approvedAt": "2026-12-25T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/samerberg-path-216d-hochries.jpg",
+        "heroImage": "images/trails/samerberg-path-216d-hochries.jpg",
+        "imageAlt": "A gravel path runs over an autumn meadow towards wooded ridges under an orange sunrise sky",
+        "imageCredit": "Sunrise over the Chiemgau Alps from the top of the Hochries",
+        "imageCreditText": "Sunrise over the Chiemgau Alps from the top of the Hochries by Diego Delso",
+        "imageCreator": "Diego Delso",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hochries,_Alpes_del_Chiemgau,_Alemania,_2024-10-19,_DD_34-36_HDR.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {

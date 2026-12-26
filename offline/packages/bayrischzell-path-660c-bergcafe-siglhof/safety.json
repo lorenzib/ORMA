@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bayrischzell-path-660c-bergcafe-siglhof",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 197,
+    "highestPointM": 991,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 38
+  },
+  "trailhead": {
+    "lat": 47.687442,
+    "lng": 11.980764,
+    "label": "The car park at Osterhofen"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 2.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bergcafé Siglhof from Osterhofen": "Bergcafé Siglhof da Osterhofen",
+    "The car park at Osterhofen": "Il parcheggio di Osterhofen",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 0,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 2.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,3 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

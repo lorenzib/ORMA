@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-73-pfaffenthal",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 106,
+    "highestPointM": 1019,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Easy",
+    "shadePercent": 31
+  },
+  "trailhead": {
+    "lat": 47.63079,
+    "lng": 12.872309,
+    "label": "The car park at Taubensee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pfaffenthal loop from Taubensee": "Anello Pfaffenthal da Taubensee",
+    "The car park at Taubensee": "Il parcheggio di Taubensee",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 0.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 0,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

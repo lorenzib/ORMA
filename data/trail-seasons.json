@@ -7163,6 +7163,18 @@
         "highPoint": 1292
       }
     },
+    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+      "highPoint": 1139,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1139
+      }
+    },
     "barcis-cai-974a-san-daniele-del-monte": {
       "highPoint": 1048,
       "snow": {
@@ -7240,6 +7252,18 @@
           "url": "https://www.outdooractive.com/de/r/1370692",
           "accessedAt": "2026-12-04"
         }
+      }
+    },
+    "bayrischzell-path-660c-bergcafe-siglhof": {
+      "highPoint": 991,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 991
       }
     },
     "bayrischzell-soinsee-ursprungtal": {
@@ -7875,6 +7899,18 @@
           "url": "https://www.outdooractive.com/de/r/5580459",
           "accessedAt": "2026-12-11"
         }
+      }
+    },
+    "brannenburg-path-7-kirchbach": {
+      "highPoint": 800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 800
       }
     },
     "breggia-gole-castel-san-pietro-morbio": {
@@ -14020,6 +14056,18 @@
         }
       }
     },
+    "fischbachau-path-665-breitenstein": {
+      "highPoint": 1582,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1582
+      }
+    },
     "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
       "highPoint": 105,
       "snow": {
@@ -15469,6 +15517,18 @@
           "url": "https://www.outdooractive.com/it/r/1479853",
           "accessedAt": "2026-12-16"
         }
+      }
+    },
+    "gmund-path-683-neureuth": {
+      "highPoint": 1242,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1242
       }
     },
     "goms-kneippweg-blitzingen": {
@@ -34957,6 +35017,32 @@
           "url": "https://www.outdooractive.com/it/r/802918288",
           "accessedAt": "2026-12-14"
         }
+      }
+    },
+    "oberaudorf-path-5c-wildbarren": {
+      "highPoint": 1432,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1432
+      }
+    },
+    "obermaiselstein-path-pwb-beslerrunde": {
+      "highPoint": 1652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1652
       }
     },
     "obwalden-haldimattstock": {
@@ -55873,6 +55959,66 @@
         "highPoint": 2297
       }
     },
+    "ramsau-bei-berchtesgaden-path-61-seeklause": {
+      "highPoint": 1007,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1007
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+      "highPoint": 809,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 809
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-63-halsalm": {
+      "highPoint": 1228,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1228
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+      "highPoint": 1372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1372
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+      "highPoint": 1019,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1019
+      }
+    },
     "rauris-bucheben-steinalm-feldereralm": {
       "highPoint": 1673,
       "recommended": {
@@ -56339,6 +56485,18 @@
         "highPoint": 1578
       }
     },
+    "ruhpolding-path-33-kaitlalm": {
+      "highPoint": 973,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 973
+      }
+    },
     "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
       "highPoint": 1821,
       "snow": {
@@ -56642,6 +56800,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 832
+      }
+    },
+    "samerberg-path-216d-hochries": {
+      "highPoint": 1546,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1546
       }
     },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gmund-path-683-neureuth",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 428,
+    "highestPointM": 1242,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 47.734907,
+    "lng": 11.749014,
+    "label": "Oberbuchberg, where path 683 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 0.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Cows may graze around Berger Alm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Neureuth from Oberbuchberg": "Neureuth da Oberbuchberg",
+    "Oberbuchberg, where path 683 begins": "Oberbuchberg, dove inizia il sentiero 683",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 0.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 0,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Cows may graze around Berger Alm in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno a Berger Alm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

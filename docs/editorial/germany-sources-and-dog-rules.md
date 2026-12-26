@@ -247,3 +247,44 @@ default in point 1.
   so the map falls back to Waymarked Trails, as for Tyrol.
 - **Slugs and Italian:** German names already slug and translate the same way
   as the Tyrol walks.
+
+## Closures and communes read on 25 December 2026
+
+**Closures (nobody may enter, with or without a dog).** Hold any walk whose
+line enters one of these, or build it with its closed months in
+`data/road-seasons.json`.
+
+| Area | Closed | Source |
+|---|---|---|
+| Wildschutzgebiet Hohlenstein (Kreuth) | Dogs banned 1 December–31 March. Entry also banned from 12:00 to 08:00 | Order of 9 October 2017, map read |
+| Dammweg (Kreuth) | Dogs banned all year | Satzung of 7 April 2005 |
+| Schwarzenkopf (Spitzingsee) | All year | Order of 14 December 2016 |
+| Rotwand area: Lempersberg, Benzingspitz, Jägerkamp, Maroldschneid | 1 December–14 July | The 2021 order expired on 14 July 2026; its renewal was a draft. Check before building |
+| Klausgraben | 15 November–31 May | Read 25 December 2026 |
+| Schatthalde (Wannenkopf, Bolsterlang/Obermaiselstein) | 1 November–30 April until 30 April 2028, then 15 December–30 April | oberallgaeu.org, amended 31 October 2025, map read |
+| Raut-Alpe (Obermaiselstein) | 1 December–15 May | oberallgaeu.org |
+| Ostertal (Obermaiselstein) | 1 November–15 May | oberallgaeu.org |
+| Älpelesgrub (Bad Hindelang) | 1 November–15 May | oberallgaeu.org, 19 January 2021, map read |
+| Mösle (Bad Hindelang) | 15 November–30 May | oberallgaeu.org, 6 October 2026, map read |
+| Mitterhaus (Bad Hindelang) | 1 November–30 May | oberallgaeu.org, 27 December 2017, map read |
+| Riederberg (Unterjoch, Bad Hindelang) | 1 November–15 May | oberallgaeu.org, 1 October 2021, map read |
+
+**Reserves and the national park.**
+
+- **Nationalpark Berchtesgaden:** dogs may not run free anywhere in the park
+  (order of 16 February 1987, § 9 Abs. 4 Nr. 10; gesetze-bayern.de).
+- **No dog clause:** NSG Östliche Chiemgauer Alpen (1954, with the 1976 and
+  2002 amendments), NSG Allgäuer Hochalpen (1992) and NSG Hoher Ifen (1964).
+- **Geigelstein:** the order has now been read: dogs may not run free, and the
+  hatched area of Karte 3 is closed 1 December–31 May. Karte 3 itself has not
+  been read, so walks there stay held.
+- **NSG Aschau** (south-east of Ruhpolding): not read. Hold.
+
+**Communes.**
+
+| Commune | Rule found |
+|---|---|
+| Bayrischzell | Lead for large dogs on marked streets in the centre, Osterhofen and Geitau; plan read (9 December 2015) |
+| Samerberg | Large dogs always on a lead of at most 3 m on public paths, roads and squares (28 April 2009, to about May 2029) |
+| Brannenburg, Fischbachau, Oberaudorf, Bad Hindelang, Obermaiselstein, Ramsau bei Berchtesgaden | No dog lead order found |
+| Ruhpolding | Lead in the public green areas and the Kurpark only |

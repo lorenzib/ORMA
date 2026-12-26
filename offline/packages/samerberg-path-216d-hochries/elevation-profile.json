@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "samerberg-path-216d-hochries",
+  "distanceKm": 12,
+  "ascentM": 775,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 772
+    },
+    {
+      "km": 0.9,
+      "elev": 857
+    },
+    {
+      "km": 1.9,
+      "elev": 926
+    },
+    {
+      "km": 2.7,
+      "elev": 1042
+    },
+    {
+      "km": 3.6,
+      "elev": 1144
+    },
+    {
+      "km": 4.6,
+      "elev": 1219
+    },
+    {
+      "km": 5.5,
+      "elev": 1455
+    },
+    {
+      "km": 6,
+      "elev": 1546
+    },
+    {
+      "km": 6.2,
+      "elev": 1514
+    },
+    {
+      "km": 7.1,
+      "elev": 1284
+    },
+    {
+      "km": 8,
+      "elev": 1159
+    },
+    {
+      "km": 8.9,
+      "elev": 1072
+    },
+    {
+      "km": 9.9,
+      "elev": 958
+    },
+    {
+      "km": 10.8,
+      "elev": 885
+    },
+    {
+      "km": 11.7,
+      "elev": 814
+    },
+    {
+      "km": 12,
+      "elev": 772
+    }
+  ]
+}

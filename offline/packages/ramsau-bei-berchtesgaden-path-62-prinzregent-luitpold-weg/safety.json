@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 10,
+    "highestPointM": 809,
+    "expectedDuration": "40 min",
+    "difficulty": "Easy",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 47.603495,
+    "lng": 12.852374,
+    "label": "The car park at Hintersee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Prinzregent-Luitpold-Weg loop from Hintersee": "Anello Prinzregent-Luitpold-Weg da Hintersee",
+    "The car park at Hintersee": "Il parcheggio di Hintersee",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso."
+  }
+}

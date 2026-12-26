@@ -389971,6 +389971,961 @@
       ],
       startPoint: { lat: 45.326084, lng: 6.27779, label: "La Rochette, Saint-Étienne-de-Cuines, where the waymarked path starts" },
       desc: "The waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way: 2.6 km there and back with 343 m of climb, about 2 h 10."
+    },
+    'brannenburg-path-7-kirchbach': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Sankt Margarethen – Kirchbach”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Brannenburg. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Brannenburg: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,596 m of quiet lanes in all; no T2 or harder grade. path 7 (Gemeinde Brannenburg), in no published register: OSM hiking relation 1107368 (ref 7, operator Gemeinde Brannenburg, sac_scale -), chained 2558 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 156 m up and 224 m down one way, high point 799 m. Start access: car park within 200 m (OSM). Shade 38% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 140 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sankt Margarethen – Kirchbach (Brannenburg, Inntal – Brannenburg)",
+      distance: 5.1,
+      elevation: 380,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 7 is a waymarked route kept by the commune of Brannenburg, between Sankt Margarethen and Kirchbach. ORMA walks it there and back on the same path: 5.1 km with 380 m of climb, about 2 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Sankt Margarethen (about 643 m), where path 7 begins.",
+        "sequence": "Follow the waymark signs for path 7 towards Kirchbach. On the way the path passes Drei Linden after about 0.9 km. It reaches Kirchbach (about 569 m) after 2.6 km. Come back the same way.",
+        "switches": "7 signs from Sankt Margarethen; past Drei Linden; on to Kirchbach; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 7 (relation 1107368), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1107368",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Inn valley from the slopes above Brannenburg, in February (Bjoern Schwarz on Wikimedia Commons, CC BY-SA 2.0), 11 February 2016, 140 m from the line.",
+        route: "Official one-way walk of 2.6 km from The car park at Sankt Margarethen, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 7 and Kirchbach from Sankt Margarethen, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 7 (relation 1107368), between Sankt Margarethen and Kirchbach, there and back on the same path: 5.1 km with 380 m of climb in all, about 2 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1107368: Path 7 “Sankt Margarethen – Kirchbach”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Brannenburg: no dog lead order found (the commune’s list of by-laws; its dog page asks for a lead on walks, as a request, read 25 December 2026; gemeinde-brannenburg.de)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 1.6 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path above Brannenburg, in the Inn valley: from Sankt Margarethen (about 643 m) through woods and open meadows, past Drei Linden, to Kirchbach (about 569 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at Sankt Margarethen: 2.6 km and about 156 m of climbing to Kirchbach, then the same way back, about 2 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 7: Sankt Margarethen – Kirchbach", url: "https://www.openstreetmap.org/relation/1107368" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.725181, lng: 12.083989, label: "The car park at Sankt Margarethen" },
+      desc: "Path 7 from Sankt Margarethen through woods and open meadows, past Drei Linden, to Kirchbach at about 569 m: 5.1 km there and back with 380 m of climb, about 2 h 40."
+    },
+    'fischbachau-path-665-breitenstein': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Birkenstein – Breitenstein”, drawn there and back on 83 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Fischbachau. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Fischbachau: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 438 m of quiet lanes in all; 2.4 km OSM sac_scale mountain_hiking (T2): caution line. path 665 (Gemeinde Fischbachau), in no published register: OSM hiking relation 1258402 (ref 665, operator Gemeinde Fischbachau, sac_scale -), chained 4563 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 717 m up and 0 m down one way, high point 1581 m. Start access: car park within 200 m (OSM). Shade 61% judged by eye on LDBV Bavaria DOP20 aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 2 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Birkenstein – Breitenstein (Fischbachau, Leitzachtal – Bayrischzell)",
+      distance: 9.1,
+      elevation: 717,
+      hours: '4.96',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 665 is a waymarked route kept by the commune of Fischbachau, between Birkenstein and Breitenstein. ORMA walks it there and back on the same path: 9.1 km with 717 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Birkenstein (about 864 m), where path 665 begins.",
+        "sequence": "Follow the waymark signs for path 665 towards Breitenstein. On the way the path passes Kesselalm (1,278 m) after about 2.8 km. It reaches Breitenstein (about 1,580 m) after 4.6 km. Come back the same way.",
+        "switches": "665 signs from Birkenstein; past Kesselalm; on to Breitenstein; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 665 (relation 1258402), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1258402",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hubertushütte below the Breitenstein summit, on path 665 (Wasquewhat on Wikimedia Commons, CC BY-SA 4.0), 17 June 2023, 2 m from the line.",
+        route: "Official one-way walk of 4.6 km from The car park at Birkenstein, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 83 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 665 and Breitenstein from Birkenstein, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 665 (relation 1258402), between Birkenstein and Breitenstein, there and back on the same path: 9.1 km with 717 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1258402: Path 665 “Birkenstein – Breitenstein”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Fischbachau: no dog lead order found (the commune’s “Ortsrecht & Satzungen”, dog tax only, read 25 December 2026; gemeinde.fischbachau.de)",
+          "OpenStreetMap ways along the board’s line (83 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 438 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Kesselalm and Zachalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path above Fischbachau, in the Leitzach valley: from Birkenstein (about 864 m) through woods and clearings, past Kesselalm (1,278 m), to Breitenstein (about 1,580 m).",
+      waterDescription: "OpenStreetMap shows springs at about 1.5 and 1.6 km from the start; check they are flowing, and bring water and a bowl for your dog. Kesselalm serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Keep it on a short lead near grazing cows.",
+      tips: "Start at Birkenstein: 4.6 km and about 717 m of climbing to Breitenstein, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 665: Birkenstein – Breitenstein", url: "https://www.openstreetmap.org/relation/1258402" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.712739, lng: 11.965043, label: "The car park at Birkenstein" },
+      desc: "Path 665 from Birkenstein through woods and clearings, past Kesselalm (1,278 m), to Breitenstein at about 1,580 m: 9.1 km there and back with 717 m of climb, about 5 h."
+    },
+    'samerberg-path-216d-hochries': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Spatenau – Hochries”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Samerberg. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Samerberg: lead of at most 3 m on all public paths. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,076 m of quiet lanes in all; 3.3 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 216d (DAV Sektion Rosenheim), in no published register: OSM hiking relation 1622494 (ref 216d, operator DAV Sektion Rosenheim, sac_scale -), chained 6004 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 775 m up and 0 m down one way, high point 1547 m. Start access: car park within 200 m (OSM). Shade 67% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 27 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Spatenau – Hochries (Samerberg, Chiemgau – Samerberg)",
+      distance: 12,
+      elevation: 775,
+      hours: '5.63',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Alpenverein path 216d is a waymarked route kept by the German Alpine Club (DAV), Rosenheim section, between Spatenau and Hochries. ORMA walks it there and back on the same path: 12.0 km with 775 m of climb, about 5 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Spatenau (about 772 m), where Alpenverein path 216d begins.",
+        "sequence": "Follow the red-white-red signs for Alpenverein path 216d towards Hochries. On the way the path passes Seitenalm (1,350 m) after about 4.9 km. It reaches Hochries (about 1,547 m) after 6.0 km. Come back the same way.",
+        "switches": "Alpenverein 216d signs from Spatenau; past Seitenalm; on to Hochries; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Alpenverein path 216d (relation 1622494), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1622494",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Sunrise over the Chiemgau Alps from the top of the Hochries (Diego Delso on Wikimedia Commons, CC BY-SA 4.0), 19 October 2024, 27 m from the line.",
+        route: "Official one-way walk of 6 km from The car park at Spatenau, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-white-red signs for Alpenverein path 216d and Hochries from Spatenau, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of Alpenverein path 216d (relation 1622494), between Spatenau and Hochries, there and back on the same path: 12.0 km with 775 m of climb in all, about 5 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1622494: Alpenverein path 216d “Spatenau – Hochries”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Gemeinde Samerberg, Hundehaltungsverordnung of 28 April 2009: large dogs always on a lead of at most 3 m on public paths, roads and squares; dogs banned from playgrounds and cemeteries (read 25 December 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Wimmeralm and Seitenalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet Alpenverein path on the Samerberg, in the Chiemgau Alps: from Spatenau (about 772 m) through woods and clearings, past Seitenalm (1,350 m), to Hochries (about 1,547 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Hochrieshütte serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Samerberg’s own dog order requires a lead of at most 3 m on its public paths. Keep it on a short lead near grazing cows.",
+      tips: "Start at Spatenau: 6.0 km and about 775 m of climbing to Hochries, then the same way back, about 5 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Alpenverein path 216d: Spatenau – Hochries", url: "https://www.openstreetmap.org/relation/1622494" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.749964, lng: 12.217646, label: "The car park at Spatenau" },
+      desc: "Alpenverein path 216d from Spatenau through woods and clearings, past Seitenalm (1,350 m), to Hochries at about 1,547 m: 12.0 km there and back with 775 m of climb, about 5 h 40."
+    },
+    'bad-hindelang-path-georgs-geowelt-forscherpfad': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Hirschbach”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Bad Hindelang. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Bad Hindelang: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.6 km OSM sac_scale mountain_hiking (T2): caution line. the “Georg’s Geowelt Forscherpfad” trail (Gemeinde Bad Hindelang), in no published register: OSM hiking relation 19779438 (ref None, operator Gemeinde Bad Hindelang, sac_scale -), chained 4746 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 304 m up and 295 m down one way, high point 1139 m. Start access: car park within 200 m (OSM). Shade 69% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 204 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hirschbach (Bad Hindelang, Allgäu – Bad Hindelang)",
+      distance: 4.7,
+      elevation: 304,
+      hours: '2.20',
+      routeShape: 'loop',
+      routeShapeNote: "The “Georg’s Geowelt Forscherpfad” trail is a waymarked loop from Hirschbach kept by the commune of Bad Hindelang. ORMA measured its length, climb and time on its OSM line: 4.7 km with 304 m of climb, about 2 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Hirschbach (about 850 m), where the “Georg’s Geowelt Forscherpfad” trail begins.",
+        "sequence": "Follow the waymark signs for the “Georg’s Geowelt Forscherpfad” trail round the loop. On the way the path passes Steinköpfle (1,076 m) after about 2.7 km. The path comes back round to Hirschbach after 4.7 km.",
+        "switches": "“Georg’s Geowelt Forscherpfad” signs from Hirschbach; past Steinköpfle; round to Hirschbach.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Georg’s Geowelt Forscherpfad” trail (relation 19779438), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19779438",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "View down into the Hintersteiner Tal from the slopes near Bad Hindelang, close to the walk (LoKiLeCh on Wikimedia Commons, CC BY-SA 3.0), 2 August 2017, 204 m from the line.",
+        route: "Official loop of 4.7 km from The car park at Hirschbach, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it; the stored line is drawn on 41 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Georg’s Geowelt Forscherpfad” trail from Hirschbach, round the loop past Steinköpfle and back to Hirschbach.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Georg’s Geowelt Forscherpfad” trail (relation 19779438): 4.7 km with 304 m of climb, about 2 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 19779438: The “Georg’s Geowelt Forscherpfad” trail “Hirschbach”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Bad Hindelang: no dog lead order found (the commune’s by-law pages under “Hunde”, dog tax only, read 25 December 2026; marktbadhindelang.de)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 2.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked loop above Bad Hindelang, in the Allgäu: from Hirschbach (about 850 m) through woods and clearings, past Steinköpfle (1,076 m), up to about 1,139 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at Hirschbach: the loop is 4.7 km with about 304 m of climbing, about 2 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Georg’s Geowelt Forscherpfad” trail: Hirschbach", url: "https://www.openstreetmap.org/relation/19779438" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.3, note: "The first stretch from the car park, used both ways by the waymarked round." },
+        { from: 0.9, to: 1, note: "The waymarked round joins its return path here for about 70 m." },
+        { from: 3.93, to: 4.04, note: "The same 70 m on the way back, as the waymarked round goes." },
+        { from: 4.46, to: 4.8, note: "The same first stretch, back to the car park." }
+      ],
+      startPoint: { lat: 47.507168, lng: 10.380534, label: "The car park at Hirschbach" },
+      desc: "The “Georg’s Geowelt Forscherpfad” trail, a loop from Hirschbach through woods and clearings: 4.7 km with 304 m of climb, about 2 h 10."
+    },
+    'ramsau-bei-berchtesgaden-path-61-seeklause': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Wimbachbrücke – Seeklause”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Ramsau bei Berchtesgaden. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Ramsau bei Berchtesgaden: no dog lead order found; Nationalpark Berchtesgaden: dogs may not run free. Protected areas on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026): Nationalpark Berchtesgaden. Roads: 0 m of tertiary or bigger road in all, 926 m of quiet lanes in all; 0.9 km OSM sac_scale mountain_hiking (T2): caution line. path 61 (Nationalpark Berchtesgaden), in no published register: OSM hiking relation 2415491 (ref 61, operator Nationalpark Berchtesgaden, sac_scale -), chained 7315 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 453 m up and 289 m down one way, high point 1006 m. Start access: car park within 200 m (OSM). Shade 90% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 476 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wimbachbrücke – Seeklause (Ramsau bei Berchtesgaden, Berchtesgadener Land – Ramsau)",
+      distance: 14.6,
+      elevation: 742,
+      hours: '5.78',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 61 is a waymarked route kept by the Berchtesgaden National Park, between Wimbachbrücke and Seeklause. ORMA walks it there and back on the same path: 14.6 km with 742 m of climb, about 5 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Wimbachbrücke (about 637 m), where path 61 begins.",
+        "sequence": "Follow the waymark signs for path 61 towards Seeklause. On the way the path passes Wimbachklamm after about 0.7 km and Hintersee-Blick after about 5.7 km. It reaches Seeklause (about 800 m) after 7.3 km. Come back the same way.",
+        "switches": "61 signs from Wimbachbrücke; past Wimbachklamm; past Hintersee-Blick; on to Seeklause; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 61 (relation 2415491), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/2415491",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hintersee with the Hochkalter behind, near the end of the walk (Jörg Braukmann on Wikimedia Commons, CC BY-SA 4.0), 25 October 2022, 476 m from the line.",
+        route: "Official one-way walk of 7.3 km from The car park at Wimbachbrücke, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 14.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 61 and Seeklause from Wimbachbrücke, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 61 (relation 2415491), between Wimbachbrücke and Seeklause, there and back on the same path: 14.6 km with 742 m of climb in all, about 5 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 2415491: Path 61 “Wimbachbrücke – Seeklause”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Ramsau bei Berchtesgaden: no dog lead order found (the commune’s list of ordinances and by-laws, dog tax only; the 1983 Hintersee ordinance has no dog clause, read 25 December 2026; gemeinde-ramsau.de)",
+          "Verordnung über den Alpen- und den Nationalpark Berchtesgaden, 16 February 1987, § 9 Abs. 4 Nr. 10: dogs may not run free in the national park (gesetze-bayern.de, read 25 December 2026)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 0.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 926 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked path above Ramsau, near Berchtesgaden: from Wimbachbrücke (about 637 m) through the woods, past Wimbachklamm and Hintersee-Blick, to Seeklause (about 800 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Part of the walk is in the Berchtesgaden National Park, where dogs may not run free.",
+      tips: "Start at Wimbachbrücke: 7.3 km and about 453 m of climbing to Seeklause, then the same way back, about 5 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 61: Wimbachbrücke – Seeklause", url: "https://www.openstreetmap.org/relation/2415491" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.602271, lng: 12.92433, label: "The car park at Wimbachbrücke" },
+      desc: "Path 61 from Wimbachbrücke through the woods, past Wimbachklamm and Hintersee-Blick, to Seeklause at about 800 m: 14.6 km there and back with 742 m of climb, about 5 h 45."
+    },
+    'obermaiselstein-path-pwb-beslerrunde': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Abzweig Wannenkopfhütte”, drawn on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Obermaiselstein. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Obermaiselstein: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 236 m of quiet lanes in all; 4.4 km OSM sac_scale mountain_hiking (T2): caution line. the “Beslerrunde” trail (Gemeinde Obermaiselstein), in no published register: OSM hiking relation 3240522 (ref PWB, operator Gemeinde Obermaiselstein, sac_scale -), chained 8205 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 472 m up and 475 m down one way, high point 1649 m. Start access: car park within 200 m (OSM). Shade 33% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 1 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Abzweig Wannenkopfhütte (Obermaiselstein, Allgäu – Hörnerdörfer)",
+      distance: 8.2,
+      elevation: 472,
+      hours: '3.55',
+      routeShape: 'loop',
+      routeShapeNote: "The “Beslerrunde” trail is a waymarked loop from Abzweig Wannenkopfhütte kept by the commune of Obermaiselstein. ORMA measured its length, climb and time on its OSM line: 8.2 km with 472 m of climb, about 3 h 35.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Abzweig Wannenkopfhütte (about 1,218 m), where the “Beslerrunde” trail begins.",
+        "sequence": "Follow the waymark signs for the “Beslerrunde” trail round the loop. On the way the path passes Obere Gundalpe (1,500 m) after about 2.8 km, Besler (1,679 m) after about 4.2 km, up a side path of about 0.5 km walked both ways, and Beslergrat (1,668 m) after about 5.0 km. The path comes back round to Abzweig Wannenkopfhütte after 8.2 km.",
+        "switches": "“Beslerrunde” signs from Abzweig Wannenkopfhütte; past Obere Gundalpe; past Besler; past Beslergrat; round to Abzweig Wannenkopfhütte.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Beslerrunde” trail (relation 3240522), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3240522",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "View from the Königsweg on the Beslerrunde towards the Allgäu Alps above Oberstdorf (Jan Czeczotka on Wikimedia Commons, CC BY-SA 4.0), 12 June 2021, 1 m from the line.",
+        route: "Official loop of 8.2 km from The car park at Abzweig Wannenkopfhütte, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it; the stored line is drawn on 51 OSM ways along the published line, 8.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Beslerrunde” trail from Abzweig Wannenkopfhütte, round the loop past Obere Gundalpe and back to Abzweig Wannenkopfhütte.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Beslerrunde” trail (relation 3240522): 8.2 km with 472 m of climb, about 3 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 3240522: The “Beslerrunde” trail “Abzweig Wannenkopfhütte”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Obermaiselstein: no dog lead order found (the commune’s by-law page, dog tax only, read 25 December 2026; hoernergruppe.de)",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 4.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","A short via ferrata is a shortcut to the top of the Besler: do not take it with a dog, stay on the normal path","About 30 m by the Besler are a short, harder mountain step (T3): keep your dog close and take it slowly","About 236 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Alpe Herzberg and Obere Gundalpe in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop above Obermaiselstein, in the Allgäu: from Abzweig Wannenkopfhütte (about 1,218 m) through woods and open meadows, past Obere Gundalpe (1,500 m) and Besler (1,679 m), up to about 1,679 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 1.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Keep it on a short lead near grazing cows.",
+      tips: "Start at Abzweig Wannenkopfhütte: the loop is 8.2 km with about 472 m of climbing, about 3 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Beslerrunde” trail: Abzweig Wannenkopfhütte", url: "https://www.openstreetmap.org/relation/3240522" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.21,"note":"Up to the top of the Besler and back, as the waymarked round goes."}],
+      walkedTwice: [
+        { from: 0, to: 0.27, note: "The first stretch from the car park, used both ways by the waymarked round." },
+        { from: 3.66, to: 4.2, note: "Up the side path to the top of the Besler." },
+        { from: 4.27, to: 4.8, note: "Back down the same side path." },
+        { from: 7.95, to: 8.25, note: "The same first stretch, back to the car park." }
+      ],
+      startPoint: { lat: 47.433947, lng: 10.200813, label: "The car park at Abzweig Wannenkopfhütte" },
+      desc: "The “Beslerrunde” trail, a loop from Abzweig Wannenkopfhütte through woods and open meadows: 8.2 km with 472 m of climb, about 3 h 35."
+    },
+    'bayrischzell-path-660c-bergcafe-siglhof': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Osterhofen – Bergcafé Siglhof”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Bayrischzell. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Bayrischzell: lead on the village streets marked on its plan, plan read. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,294 m of quiet lanes in all; 0.5 km OSM sac_scale mountain_hiking (T2): caution line. path 660c (Gemeinde Bayrischzell), in no published register: OSM hiking relation 3405700 (ref 660c, operator Gemeinde Bayrischzell, sac_scale -), chained 2353 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 197 m up and 0 m down one way, high point 994 m. Start access: car park within 200 m (OSM). Shade 38% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 238 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Osterhofen – Bergcafé Siglhof (Bayrischzell, Leitzachtal – Bayrischzell)",
+      distance: 4.7,
+      elevation: 197,
+      hours: '1.70',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 660c is a waymarked route kept by the commune of Bayrischzell, between Osterhofen and Bergcafé Siglhof. ORMA walks it there and back on the same path: 4.7 km with 197 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Osterhofen (about 789 m), where path 660c begins.",
+        "sequence": "Follow the waymark signs for path 660c towards Bergcafé Siglhof. It reaches Bergcafé Siglhof (about 994 m) after 2.4 km. Come back the same way.",
+        "switches": "660c signs from Osterhofen; on to Bergcafé Siglhof; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 660c (relation 3405700), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3405700",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wendelstein from the path near Hochkreuth, close to the walk (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 13 July 2025, 238 m from the line.",
+        route: "Official one-way walk of 2.4 km from The car park at Osterhofen, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 660c and Bergcafé Siglhof from Osterhofen, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 660c (relation 3405700), between Osterhofen and Bergcafé Siglhof, there and back on the same path: 4.7 km with 197 m of climb in all, about 1 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 3405700: Path 660c “Osterhofen – Bergcafé Siglhof”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Gemeinde Bayrischzell, Hundeverordnung of 9 December 2015, with its plan: large dogs on a lead on the marked streets in Bayrischzell, Osterhofen and Geitau; no dog may run free in parks and playgrounds (plan read 25 December 2026)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 2.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path near Bayrischzell, below the Wendelstein: from Osterhofen (about 789 m) through woods and open meadows to Bergcafé Siglhof (about 994 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Bayrischzell’s dog order also asks for a lead on marked streets in Osterhofen, where the walk starts.",
+      tips: "Start at Osterhofen: 2.4 km and about 197 m of climbing to Bergcafé Siglhof, then the same way back, about 1 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 660c: Osterhofen – Bergcafé Siglhof", url: "https://www.openstreetmap.org/relation/3405700" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.687442, lng: 11.980764, label: "The car park at Osterhofen" },
+      desc: "Path 660c from Osterhofen through woods and open meadows to Bergcafé Siglhof at about 994 m: 4.7 km there and back with 197 m of climb, about 1 h 40."
+    },
+    'ramsau-bei-berchtesgaden-path-63-halsalm': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Gasthof Auzinger”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Ramsau bei Berchtesgaden. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Ramsau bei Berchtesgaden: no dog lead order found; Nationalpark Berchtesgaden: dogs may not run free. Protected areas on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026): Nationalpark Berchtesgaden. Roads: 0 m of tertiary or bigger road in all, 809 m of quiet lanes in all; no T2 or harder grade. path 63 (Nationalpark Berchtesgaden;Gemeinde Ramsau), in no published register: OSM hiking relation 3920549 (ref 63, operator Nationalpark Berchtesgaden;Gemeinde Ramsau, sac_scale -), chained 6366 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 430 m up and 429 m down one way, high point 1228 m. Start access: car park within 200 m (OSM). Shade 58% judged by eye on LDBV Bavaria DOP20 aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 5 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gasthof Auzinger (Ramsau bei Berchtesgaden, Berchtesgadener Land – Ramsau)",
+      distance: 6.4,
+      elevation: 430,
+      hours: '3.09',
+      routeShape: 'loop',
+      routeShapeNote: "Path 63 is a waymarked loop from Gasthof Auzinger kept by the Berchtesgaden National Park and the commune of Ramsau. ORMA measured its length, climb and time on its OSM line: 6.4 km with 430 m of climb, about 3 h 05.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Gasthof Auzinger (about 799 m), where path 63 begins.",
+        "sequence": "Follow the waymark signs for path 63 round the loop. On the way the path passes Klausbachhaus after about 0.4 km. The path comes back round to Gasthof Auzinger after 6.4 km.",
+        "switches": "63 signs from Gasthof Auzinger; past Klausbachhaus; round to Gasthof Auzinger.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 63 (relation 3920549), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3920549",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hintersee and the Hochkalter group, beside the walk (Jörg Braukmann on Wikimedia Commons, CC BY-SA 4.0), 25 October 2022, 5 m from the line.",
+        route: "Official loop of 6.4 km from The car park at Gasthof Auzinger, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it; the stored line is drawn on 17 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 63 from Gasthof Auzinger, round the loop past Klausbachhaus and back to Gasthof Auzinger.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 63 (relation 3920549): 6.4 km with 430 m of climb, about 3 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 3920549: Path 63 “Gasthof Auzinger”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Ramsau bei Berchtesgaden: no dog lead order found (the commune’s list of ordinances and by-laws, dog tax only; the 1983 Hintersee ordinance has no dog clause, read 25 December 2026; gemeinde-ramsau.de)",
+          "Verordnung über den Alpen- und den Nationalpark Berchtesgaden, 16 February 1987, § 9 Abs. 4 Nr. 10: dogs may not run free in the national park (gesetze-bayern.de, read 25 December 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 809 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Halsalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked loop by the Hintersee near Ramsau: from Gasthof Auzinger (about 799 m) through woods and clearings, past Klausbachhaus, up to about 1,228 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Part of the walk is in the Berchtesgaden National Park, where dogs may not run free. Keep it on a short lead near grazing cows.",
+      tips: "Start at Gasthof Auzinger: the loop is 6.4 km with about 430 m of climbing, about 3 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 63: Gasthof Auzinger", url: "https://www.openstreetmap.org/relation/3920549" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.601042, lng: 12.845735, label: "The car park at Gasthof Auzinger" },
+      desc: "Path 63, a loop from Gasthof Auzinger through woods and clearings: 6.4 km with 430 m of climb, about 3 h 05."
+    },
+    'ramsau-bei-berchtesgaden-path-67-toter-mann': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Wimbachbrücke – Toter Mann”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Ramsau bei Berchtesgaden. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Ramsau bei Berchtesgaden: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 136 m of tertiary or bigger road in all, 2,030 m of quiet lanes in all; 3.3 km OSM sac_scale mountain_hiking (T2): caution line. path 67 (Gemeinde Ramsau), in no published register: OSM hiking relation 3971454 (ref 67, operator Gemeinde Ramsau, sac_scale -), chained 6442 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 743 m up and 15 m down one way, high point 1372 m. Start access: car park within 200 m (OSM). Shade 57% judged by eye on LDBV Bavaria DOP20 aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 18 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wimbachbrücke – Toter Mann (Ramsau bei Berchtesgaden, Berchtesgadener Land – Ramsau)",
+      distance: 12.9,
+      elevation: 758,
+      hours: '5.65',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 67 is a waymarked route kept by the commune of Ramsau, between Wimbachbrücke and Toter Mann. ORMA walks it there and back on the same path: 12.9 km with 758 m of climb, about 5 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Wimbachbrücke (about 637 m), where path 67 begins.",
+        "sequence": "Follow the waymark signs for path 67 towards Toter Mann. It reaches Toter Mann (about 1,372 m) after 6.4 km. Come back the same way.",
+        "switches": "67 signs from Wimbachbrücke; on to Toter Mann; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 67 (relation 3971454), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3971454",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hoher Göll from the slopes above Ramsau, on the way to the Toter Mann (Jörg Braukmann on Wikimedia Commons, CC BY-SA 4.0), 23 October 2022, 18 m from the line.",
+        route: "Official one-way walk of 6.4 km from The car park at Wimbachbrücke, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 12.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 67 and Toter Mann from Wimbachbrücke, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 67 (relation 3971454), between Wimbachbrücke and Toter Mann, there and back on the same path: 12.9 km with 758 m of climb in all, about 5 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 3971454: Path 67 “Wimbachbrücke – Toter Mann”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Ramsau bei Berchtesgaden: no dog lead order found (the commune’s list of ordinances and by-laws, dog tax only; the 1983 Hintersee ordinance has no dog clause, read 25 December 2026; gemeinde-ramsau.de)",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","The walk crosses or briefly follows a main road (about 136 m in all): keep your dog on a short lead there","About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path above Ramsau, near Berchtesgaden: from Wimbachbrücke (about 637 m) through woods and clearings to Toter Mann (about 1,372 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at Wimbachbrücke: 6.4 km and about 743 m of climbing to Toter Mann, then the same way back, about 5 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 67: Wimbachbrücke – Toter Mann", url: "https://www.openstreetmap.org/relation/3971454" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.602271, lng: 12.92433, label: "The car park at Wimbachbrücke" },
+      desc: "Path 67 from Wimbachbrücke through woods and clearings to Toter Mann at about 1,372 m: 12.9 km there and back with 758 m of climb, about 5 h 40."
+    },
+    'ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Hintersee”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Ramsau bei Berchtesgaden. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Ramsau bei Berchtesgaden: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. path 62 (Gemeinde Ramsau), in no published register: OSM hiking relation 4649404 (ref 62, operator Gemeinde Ramsau, sac_scale -), chained 2650 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 10 m up and 15 m down one way, high point 805 m. Start access: car park within 200 m (OSM). Shade 53% judged by eye on LDBV Bavaria DOP20 aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 7 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hintersee (Ramsau bei Berchtesgaden, Berchtesgadener Land – Ramsau)",
+      distance: 2.6,
+      elevation: 10,
+      hours: '0.70',
+      routeShape: 'loop',
+      routeShapeNote: "Path 62 is a waymarked loop from Hintersee kept by the commune of Ramsau. ORMA measured its length, climb and time on its OSM line: 2.6 km with 10 m of climb, about 40 min.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Hintersee (about 795 m), where path 62 begins.",
+        "sequence": "Follow the waymark signs for path 62 round the loop. On the way the path passes Stundsäule after about 0.5 km, Selletlack after about 1.4 km and Antoniuskapelle after about 1.9 km. The path comes back round to Hintersee after 2.6 km.",
+        "switches": "62 signs from Hintersee; past Stundsäule; past Selletlack; past Antoniuskapelle; round to Hintersee.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 62 (relation 4649404), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4649404",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The rock islands in the Hintersee, from the lake path (Jörg Braukmann on Wikimedia Commons, CC BY-SA 4.0), 25 October 2022, 7 m from the line.",
+        route: "Official loop of 2.6 km from The car park at Hintersee, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it; the stored line is drawn on 20 OSM ways along the published line, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 62 from Hintersee, round the loop past Stundsäule and back to Hintersee.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 62 (relation 4649404): 2.6 km with 10 m of climb, about 40 min (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 4649404: Path 62 “Hintersee”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Ramsau bei Berchtesgaden: no dog lead order found (the commune’s list of ordinances and by-laws, dog tax only; the 1983 Hintersee ordinance has no dog clause, read 25 December 2026; gemeinde-ramsau.de)",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked loop by the Hintersee near Ramsau: from Hintersee (about 795 m) through woods and clearings, past Stundsäule and Selletlack, up to about 805 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at Hintersee: the loop is 2.6 km with about 10 m of climbing, about 40 min in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 62: Hintersee", url: "https://www.openstreetmap.org/relation/4649404" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.603495, lng: 12.852374, label: "The car park at Hintersee" },
+      desc: "Path 62, a loop from Hintersee through woods and clearings: 2.6 km with 10 m of climb, about 40 min."
+    },
+    'ramsau-bei-berchtesgaden-path-73-pfaffenthal': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Taubensee”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Ramsau bei Berchtesgaden. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Ramsau bei Berchtesgaden: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 0.6 km OSM sac_scale mountain_hiking (T2): caution line. path 73 (Gemeinde Ramsau), in no published register: OSM hiking relation 4652016 (ref 73, operator Gemeinde Ramsau, sac_scale -), chained 3624 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 106 m up and 97 m down one way, high point 1013 m. Start access: car park within 200 m (OSM). Shade 31% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 277 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Taubensee (Ramsau bei Berchtesgaden, Berchtesgadener Land – Ramsau)",
+      distance: 3.6,
+      elevation: 106,
+      hours: '1.18',
+      routeShape: 'loop',
+      routeShapeNote: "Path 73 is a waymarked loop from Taubensee kept by the commune of Ramsau. ORMA measured its length, climb and time on its OSM line: 3.6 km with 106 m of climb, about 1 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Taubensee (about 917 m), where path 73 begins.",
+        "sequence": "Follow the waymark signs for path 73 round the loop. The path comes back round to Taubensee after 3.6 km.",
+        "switches": "73 signs from Taubensee; round to Taubensee.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 73 (relation 4652016), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4652016",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Hochkalter and the Blaueis glacier from the north, near the Taubensee (Anil Öztas on Wikimedia Commons, CC BY 4.0), 16 August 2024, 277 m from the line.",
+        route: "Official loop of 3.6 km from The car park at Taubensee, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it; the stored line is drawn on 9 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 73 from Taubensee, round the loop and back to Taubensee.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 73 (relation 4652016): 3.6 km with 106 m of climb, about 1 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 4652016: Path 73 “Taubensee”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Ramsau bei Berchtesgaden: no dog lead order found (the commune’s list of ordinances and by-laws, dog tax only; the 1983 Hintersee ordinance has no dog clause, read 25 December 2026; gemeinde-ramsau.de)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 0.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop by the Taubensee, above Ramsau: from Taubensee (about 917 m) through woods and open meadows, up to about 1,013 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at Taubensee: the loop is 3.6 km with about 106 m of climbing, about 1 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 73: Taubensee", url: "https://www.openstreetmap.org/relation/4652016" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.63079, lng: 12.872309, label: "The car park at Taubensee" },
+      desc: "Path 73, a loop from Taubensee through woods and open meadows: 3.6 km with 106 m of climb, about 1 h 10."
+    },
+    'gmund-path-683-neureuth': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Oberbuchberg – Neureuth”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Gmund, Tegernsee. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Gmund: lead of at most 1.20 m in the whole commune; Tegernsee: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 0.8 km OSM sac_scale mountain_hiking (T2): caution line. path 683 (Gemeinde Gmund), in no published register: OSM hiking relation 6250459 (ref 683, operator Gemeinde Gmund, sac_scale -), chained 3245 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 428 m up and 0 m down one way, high point 1243 m. Start access: public road within 200 m (OSM). Shade 88% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 59 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Oberbuchberg – Neureuth (Gmund, Tegernsee, Tegernseer Tal)",
+      distance: 6.5,
+      elevation: 428,
+      hours: '3.09',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 683 is a waymarked route kept by the commune of Gmund, between Oberbuchberg and Neureuth. ORMA walks it there and back on the same path: 6.5 km with 428 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Oberbuchberg (about 812 m), where path 683 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 683 towards Neureuth. It reaches Neureuth (about 1,243 m) after 3.2 km. Come back the same way.",
+        "switches": "683 signs from Oberbuchberg; on to Neureuth; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 683 (relation 6250459), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/6250459",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "View towards the Tegernsee valley from the Neureuth chapel, near the end of the walk (Strubbl on Wikimedia Commons, CC BY-SA 4.0), 18 October 2023, 59 m from the line.",
+        route: "Official one-way walk of 3.2 km from Oberbuchberg, where path 683 begins, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 683 and Neureuth from Oberbuchberg, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 683 (relation 6250459), between Oberbuchberg and Neureuth, there and back on the same path: 6.5 km with 428 m of climb in all, about 3 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 6250459: Path 683 “Oberbuchberg – Neureuth”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Gemeinde Gmund a. Tegernsee, Hundehaltungsverordnung of 29 September 2021: large dogs on a lead of at most 1.20 m in the whole commune (gemeinde.gmund.de)",
+          "Tegernsee: no dog lead order found (the town’s by-laws; its dog bans cover the Point and lakeshore paths, not this walk, read 25 December 2026; stadt.tegernsee.de)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 0.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Berger Alm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked path above the Tegernsee: from Oberbuchberg (about 812 m) through the woods to Neureuth (about 1,243 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Gmund’s own dog order requires a lead of at most 1.20 m in the whole commune. Keep it on a short lead near grazing cows.",
+      tips: "Start at Oberbuchberg: 3.2 km and about 428 m of climbing to Neureuth, then the same way back, about 3 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 683: Oberbuchberg – Neureuth", url: "https://www.openstreetmap.org/relation/6250459" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.734907, lng: 11.749014, label: "Oberbuchberg, where path 683 begins" },
+      desc: "Path 683 from Oberbuchberg through the woods to Neureuth at about 1,243 m: 6.5 km there and back with 428 m of climb, about 3 h 05."
+    },
+    'oberaudorf-path-5c-wildbarren': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Bichlersee – Wildbarren”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Oberaudorf. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Oberaudorf: no dog lead order found. No protected area on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.5 km OSM sac_scale mountain_hiking (T2): caution line. path 5c (Gemeinde Oberaudorf), in no published register: OSM hiking relation 915349 (ref 5c, operator Gemeinde Oberaudorf, sac_scale -), chained 3252 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 493 m up and 31 m down one way, high point 1433 m. Start access: car park within 200 m (OSM). Shade 94% judged by eye on LDBV Bavaria DOP20 aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 137 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bichlersee – Wildbarren (Oberaudorf, Inntal – Oberaudorf)",
+      distance: 6.5,
+      elevation: 524,
+      hours: '3.61',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 5c is a waymarked route kept by the commune of Oberaudorf, between Bichlersee and Wildbarren. ORMA walks it there and back on the same path: 6.5 km with 524 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Bichlersee (about 972 m), where path 5c begins.",
+        "sequence": "Follow the waymark signs for path 5c towards Wildbarren. On the way the path passes Dreifaltigkeitskapelle (1,403 m) after about 3.0 km. It reaches Wildbarren (about 1,428 m) after 3.3 km. Come back the same way.",
+        "switches": "5c signs from Bichlersee; past Dreifaltigkeitskapelle; on to Wildbarren; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 5c (relation 915349), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/915349",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Zahmer and Wilder Kaiser from the inn at the Bichlersee, near the start (Ricardalovesmonuments on Wikimedia Commons, CC BY-SA 4.0), 10 June 2021, 137 m from the line.",
+        route: "Official one-way walk of 3.3 km from The car park at Bichlersee, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 5c and Wildbarren from Bichlersee, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 5c (relation 915349), between Bichlersee and Wildbarren, there and back on the same path: 6.5 km with 524 m of climb in all, about 3 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 915349: Path 5c “Bichlersee – Wildbarren”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Oberaudorf: no dog lead order found (the commune’s ordinance list; the 2023 order covers dog mess only, read 25 December 2026; rathaus-oberaudorf.de)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked path above Oberaudorf, in the Inn valley: from Bichlersee (about 972 m) through the woods, past Dreifaltigkeitskapelle (1,403 m), to Wildbarren (about 1,428 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at Bichlersee: 3.3 km and about 493 m of climbing to Wildbarren, then the same way back, about 3 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 5c: Bichlersee – Wildbarren", url: "https://www.openstreetmap.org/relation/915349" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.673422, lng: 12.125618, label: "The car park at Bichlersee" },
+      desc: "Path 5c from Bichlersee through the woods, past Dreifaltigkeitskapelle (1,403 m), to Wildbarren at about 1,428 m: 6.5 km there and back with 524 m of climb, about 3 h 35."
+    },
+    'ruhpolding-path-33-kaitlalm': {
+      // Hand audit: 25 December 2026, verified on arrival (OSM Bavarian Alps, batch 1: waymarked paths at Brannenburg, Fischbachau, Bayrischzell, the Samerberg, Gmund, Oberaudorf, Ruhpolding, Ramsau near Berchtesgaden, Bad Hindelang and Obermaiselstein).
+      // waymarked paths in the Bavarian Alps as mapped in OpenStreetMap: “Laubau – Kaitlalm”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Ruhpolding. Dog rules: Bavarian standard: lead for the whole walk, hunting-law warning (BayJG Art. 42 and 56); Ruhpolding: no dog lead order found; NSG Östliche Chiemgauer Alpen: no dog clause. Protected areas on the line (LfU Bayern nature reserves and national park, OSM wildlife zones, 24 Dec 2026): Östliche Chiemgauer Alpen. Roads: 0 m of tertiary or bigger road in all, 984 m of quiet lanes in all; 11.4 km OSM sac_scale mountain_hiking (T2): caution line. path 33 (Gemeinde Ruhpolding), in no published register: OSM hiking relation 9514718 (ref 33, operator Gemeinde Ruhpolding, sac_scale -), chained 6212 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 287 m up and 11 m down one way, high point 976 m. Start access: car park within 200 m (OSM). Shade 64% judged by eye on LDBV Bavaria DOP20 aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 2 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Laubau – Kaitlalm (Ruhpolding, Chiemgau – Ruhpolding)",
+      distance: 12.4,
+      elevation: 297,
+      hours: '3.90',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 33 is a waymarked route kept by the commune of Ruhpolding, between Laubau and Kaitlalm. ORMA walks it there and back on the same path: 12.4 km with 297 m of climb, about 3 h 55, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Laubau (about 700 m), where path 33 begins.",
+        "sequence": "Follow the waymark signs for path 33 towards Kaitlalm. On the way the path passes Schwarzachen Hütte after about 3.3 km. It reaches Kaitlalm (about 976 m) after 6.2 km. Come back the same way.",
+        "switches": "33 signs from Laubau; past Schwarzachen Hütte; on to Kaitlalm; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 33 (relation 9514718), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9514718",
+            "authority": "the path keeper named on each walk",
+            "tag": "Bavarian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Kaitlalm, at the end of the walk, in November (Sturmel on Wikimedia Commons, CC BY-SA 4.0), 15 November 2020, 2 m from the line.",
+        route: "Official one-way walk of 6.2 km from The car park at Laubau, as waymarked paths in the Bavarian Alps as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 12.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 33 and Kaitlalm from Laubau, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 33 (relation 9514718), between Laubau and Kaitlalm, there and back on the same path: 12.4 km with 297 m of climb in all, about 3 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9514718: Path 33 “Laubau – Kaitlalm”",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "Ruhpolding: no dog lead order found (the commune’s by-law lists; the 2009 by-law keeps dogs on a lead in its public green areas and Kurpark only, read 25 December 2026; ruhpolding-rathaus.de)",
+          "Verordnung über das Naturschutzgebiet Östliche Chiemgauer Alpen, 7 December 1954, with its 1976 and 2002 amendments: no dog clause and no seasonal entry ban (read 25 December 2026)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk","About 11.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 984 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Kaitlalm in summer: keep your dog on a short lead near the herd and walk calmly past"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path south of Ruhpolding, in the Chiemgau Alps: from Laubau (about 700 m) through woods and clearings, past Schwarzachen Hütte, to Kaitlalm (about 976 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 3.3 and 6.2 km and a spring at about 5.9 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56). Keep it on a short lead near grazing cows.",
+      tips: "Start at Laubau: 6.2 km and about 287 m of climbing to Kaitlalm, then the same way back, about 3 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 33: Laubau – Kaitlalm", url: "https://www.openstreetmap.org/relation/9514718" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.723298, lng: 12.659328, label: "The car park at Laubau" },
+      desc: "Path 33 from Laubau through woods and clearings, past Schwarzachen Hütte, to Kaitlalm at about 976 m: 12.4 km there and back with 297 m of climb, about 3 h 55."
     }
   };
 

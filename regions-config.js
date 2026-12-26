@@ -477,6 +477,18 @@
     ['Wallgau', 47.5215, 11.2819, 'Alpenwelt Karwendel', 'bavaria', 'garmisch-partenkirchen'],
     ['Aschau im Chiemgau', 47.7765, 12.3234, 'Priental – Aschau', 'bavaria', 'rosenheim'],
     ['Sachrang (Aschau im Chiemgau)', 47.6911, 12.2631, 'Priental – Aschau', 'bavaria', 'rosenheim'],
+    // Bavaria batch 1 (OSM lane, 25 Dec 2026)
+    ['Brannenburg', 47.7383, 12.1017, 'Inntal – Brannenburg', 'bavaria', 'rosenheim'],
+    ['Sankt Margarethen (Brannenburg)', 47.7252, 12.0840, 'Inntal – Brannenburg', 'bavaria', 'rosenheim'],
+    ['Oberaudorf', 47.6487, 12.1722, 'Inntal – Oberaudorf', 'bavaria', 'rosenheim'],
+    ['Bichlersee (Oberaudorf)', 47.6734, 12.1256, 'Inntal – Oberaudorf', 'bavaria', 'rosenheim'],
+    ['Samerberg', 47.7500, 12.2176, 'Chiemgau – Samerberg', 'bavaria', 'rosenheim'],
+    ['Ruhpolding', 47.7625, 12.6459, 'Chiemgau – Ruhpolding', 'bavaria', 'traunstein'],
+    ['Laubau (Ruhpolding)', 47.7233, 12.6593, 'Chiemgau – Ruhpolding', 'bavaria', 'traunstein'],
+    ['Ramsau bei Berchtesgaden', 47.6069, 12.8994, 'Berchtesgadener Land – Ramsau', 'bavaria', 'berchtesgadener-land'],
+    ['Hintersee (Ramsau)', 47.6035, 12.8524, 'Berchtesgadener Land – Ramsau', 'bavaria', 'berchtesgadener-land'],
+    ['Bad Hindelang', 47.5057, 10.3716, 'Allgäu – Bad Hindelang', 'bavaria', 'oberallgaeu'],
+    ['Obermaiselstein', 47.4459, 10.2385, 'Allgäu – Hörnerdörfer', 'bavaria', 'oberallgaeu'],
 
     // ---- Apennines (central Italy) ----
     // In scope from 10 Dec 2026 (owner: "something in the center of Italy", speed push lane 5):
@@ -682,6 +694,7 @@
     ['Terminillo', 42.4720, 12.9888, 'Monti Reatini', 'apennines', 'rieti'],
     ['Monte San Giovanni in Sabina', 42.3290, 12.7780, 'Sabina', 'apennines', 'rieti'],
     ['Accumoli', 42.6950, 13.2480, 'Monti della Laga', 'apennines', 'rieti'],
+    ['Terracino (Accumoli)', 42.6803, 13.2141, 'Monti Reatini', 'apennines', 'rieti'],
     ['Cerreto Laghi', 44.2979, 10.2439, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
     ['Ligonchio', 44.3163, 10.3414, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
     ['Civago', 44.2537, 10.4753, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],

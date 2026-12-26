@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gmund-path-683-neureuth",
+  "distanceKm": 6.4,
+  "ascentM": 428,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 812
+    },
+    {
+      "km": 0.5,
+      "elev": 876
+    },
+    {
+      "km": 1,
+      "elev": 943
+    },
+    {
+      "km": 1.5,
+      "elev": 988
+    },
+    {
+      "km": 2,
+      "elev": 1042
+    },
+    {
+      "km": 2.5,
+      "elev": 1098
+    },
+    {
+      "km": 2.9,
+      "elev": 1169
+    },
+    {
+      "km": 3.2,
+      "elev": 1242
+    },
+    {
+      "km": 3.4,
+      "elev": 1211
+    },
+    {
+      "km": 3.9,
+      "elev": 1112
+    },
+    {
+      "km": 4.4,
+      "elev": 1046
+    },
+    {
+      "km": 4.8,
+      "elev": 998
+    },
+    {
+      "km": 5.3,
+      "elev": 940
+    },
+    {
+      "km": 5.8,
+      "elev": 885
+    },
+    {
+      "km": 6.3,
+      "elev": 828
+    },
+    {
+      "km": 6.4,
+      "elev": 812
+    }
+  ]
+}
