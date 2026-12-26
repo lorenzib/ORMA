@@ -40297,6 +40297,206 @@
       "quote": "OpenStreetMap hiking route 14036377 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "apennines-pettino-casette-brunette-372": {
+      "url": "https://www.openstreetmap.org/relation/7544867",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Pettino – Casette Brunette",
+      "quote": "OpenStreetMap hiking route 7544867 · ref 372 · to Casette Brunette · operator CAI Foligno · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-rasenna-lago-del-vigi-587": {
+      "url": "https://www.openstreetmap.org/relation/7560770",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Rasenna – Lago del Vigi",
+      "quote": "OpenStreetMap hiking route 7560770 · ref 587 · to Lago del Vigi (Sellano) · operator CAI Foligno · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-passo-cattivo-spina-nuova-417": {
+      "url": "https://www.openstreetmap.org/relation/12201460",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Spina Nuova - Acera - Passo Cattivo",
+      "quote": "OpenStreetMap hiking route 12201460 · name Spina Nuova - Acera - Passo Cattivo · ref 417 · to Spina Nuova · operator CAI Sezione di Spoleto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-cerreto-di-spoleto-round-508": {
+      "url": "https://www.openstreetmap.org/relation/12210986",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Strada della Salute",
+      "quote": "OpenStreetMap hiking route 12210986 · name Strada della Salute · ref 508 · operator CAI Sezione di Spoleto · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-gavelli-poggiodomo-537": {
+      "url": "https://www.openstreetmap.org/relation/12218743",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero della Transumanza",
+      "quote": "OpenStreetMap hiking route 12218743 · name Sentiero della Transumanza · ref 537 · to Poggiodomo · operator CAI Sezione di Spoleto · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-scheggino-sant-anatolia-di-narco-550": {
+      "url": "https://www.openstreetmap.org/relation/12222141",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Scheggino – Sant'Anatolia di Narco",
+      "quote": "OpenStreetMap hiking route 12222141 · ref 550 · to Sant'Anatolia di Narco · operator CAI Sezione di Spoleto · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-casale-di-scopoli-collelungo-370a": {
+      "url": "https://www.openstreetmap.org/relation/13643239",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Casale di Scopoli – Collelungo",
+      "quote": "OpenStreetMap hiking route 13643239 · ref 370A · to Collelungo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-collattoni-piani-lacci-331": {
+      "url": "https://www.openstreetmap.org/relation/17076799",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Collattoni – Piani Lacci",
+      "quote": "OpenStreetMap hiking route 17076799 · ref 331 · to Piani Lacci · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-cesi-carsulae-672": {
+      "url": "https://www.openstreetmap.org/relation/7374754",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Cesi – Carsulae",
+      "quote": "OpenStreetMap hiking route 7374754 · ref 672 · to Area archeologica di Carsulae · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-cesi-le-prata-673": {
+      "url": "https://www.openstreetmap.org/relation/7375002",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Cesi – Le Prata",
+      "quote": "OpenStreetMap hiking route 7375002 · ref 673 · to Località Le Prata · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-appecano-sella-di-appecano-679": {
+      "url": "https://www.openstreetmap.org/relation/7400113",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Appecano – Sella di Appecano",
+      "quote": "OpenStreetMap hiking route 7400113 · ref 679 · to Le Piane · operator CAI Sezione di Terni · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-trevi-lago-delle-vecchie-375": {
+      "url": "https://www.openstreetmap.org/relation/7545357",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Trevi – Lago delle Vecchie",
+      "quote": "OpenStreetMap hiking route 7545357 · ref 375 · to Casetta Ciccaia · operator CAI Foligno · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-cesi-sant-erasmo-674a": {
+      "url": "https://www.openstreetmap.org/relation/8173588",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Cesi – Sant'Erasmo",
+      "quote": "OpenStreetMap hiking route 8173588 · ref 674A · to San Erasmo · operator CAI sezione di Terni · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-cesi-monte-torre-maggiore-674": {
+      "url": "https://www.openstreetmap.org/relation/8368128",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Cesi – Monte Torre Maggiore",
+      "quote": "OpenStreetMap hiking route 8368128 · ref 674 · to Torre Maggiore · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-poggio-lavarino-monte-acquasalce-685": {
+      "url": "https://www.openstreetmap.org/relation/8368264",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Poggio Lavarino – Monte Acquasalce",
+      "quote": "OpenStreetMap hiking route 8368264 · ref 685 · to Fonte Acquasalce · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-i-cappuccini-patrico-410": {
+      "url": "https://www.openstreetmap.org/relation/12165512",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Strada dei Patricani",
+      "quote": "OpenStreetMap hiking route 12165512 · name Strada dei Patricani · ref 410 · to Patrico · operator CAI Sezione di Spoleto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406": {
+      "url": "https://www.openstreetmap.org/relation/12316347",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero Pio IX Spoleto - Monteleone di Spoleto",
+      "quote": "OpenStreetMap hiking route 12316347 · name Sentiero Pio IX Spoleto - Monteleone di Spoleto · ref 406 · to Castelmonte · operator CAI Sezione di Spoleto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-santa-restituta-macchie-730": {
+      "url": "https://www.openstreetmap.org/relation/7452773",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Santa Restituta – Macchie",
+      "quote": "OpenStreetMap hiking route 7452773 · ref 730 · to Macchie · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-montecchio-santa-restituta-745": {
+      "url": "https://www.openstreetmap.org/relation/7485331",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Montecchio – Santa Restituta",
+      "quote": "OpenStreetMap hiking route 7485331 · ref 745 · to Santa Restituta · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-vasciano-croce-di-san-valentino-637": {
+      "url": "https://www.openstreetmap.org/relation/7577469",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Vasciano – Croce di San Valentino",
+      "quote": "OpenStreetMap hiking route 7577469 · ref 637 · to Croce San Valentino · operator CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-poggio-croce-di-san-valentino-646": {
+      "url": "https://www.openstreetmap.org/relation/8342166",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Poggio – Croce di San Valentino",
+      "quote": "OpenStreetMap hiking route 8342166 · ref 646 · to Croce San Valentino · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-vasciano-monumento-ai-caduti-partigiani-638": {
+      "url": "https://www.openstreetmap.org/relation/8379288",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Vasciano – Monumento ai Caduti Partigiani",
+      "quote": "OpenStreetMap hiking route 8379288 · ref 638 · to Monumento Caduti Partigiani · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-calvi-dell-umbria-valle-saglianese-642": {
+      "url": "https://www.openstreetmap.org/relation/8382307",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Calvi dell'Umbria – Valle Saglianese",
+      "quote": "OpenStreetMap hiking route 8382307 · ref 642 · to Valle Saglianese · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-collicello-round-725": {
+      "url": "https://www.openstreetmap.org/relation/11796788",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Percorso circolare Collicello - Breve",
+      "quote": "OpenStreetMap hiking route 11796788 · name Percorso circolare Collicello - Breve · ref 725 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
+    },
+    "apennines-calcina-costa-campalto-251f": {
+      "url": "https://www.openstreetmap.org/relation/19983351",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Calcina – Costa Campalto",
+      "quote": "OpenStreetMap hiking route 19983351 · ref 251F · to Calcina (Camerino) · operator CAI Sezione di Camerino · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T18:00:00.000Z"
     }
   }
 }

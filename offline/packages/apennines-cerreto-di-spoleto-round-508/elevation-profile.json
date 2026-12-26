@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cerreto-di-spoleto-round-508",
+  "distanceKm": 7.8,
+  "ascentM": 268,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 547
+    },
+    {
+      "km": 0.6,
+      "elev": 502
+    },
+    {
+      "km": 1.2,
+      "elev": 389
+    },
+    {
+      "km": 1.6,
+      "elev": 357
+    },
+    {
+      "km": 1.8,
+      "elev": 359
+    },
+    {
+      "km": 2.5,
+      "elev": 365
+    },
+    {
+      "km": 3,
+      "elev": 362
+    },
+    {
+      "km": 3.6,
+      "elev": 390
+    },
+    {
+      "km": 4.2,
+      "elev": 458
+    },
+    {
+      "km": 4.8,
+      "elev": 405
+    },
+    {
+      "km": 5.3,
+      "elev": 478
+    },
+    {
+      "km": 5.8,
+      "elev": 540
+    },
+    {
+      "km": 6,
+      "elev": 604
+    },
+    {
+      "km": 6.4,
+      "elev": 550
+    },
+    {
+      "km": 7,
+      "elev": 540
+    },
+    {
+      "km": 7.6,
+      "elev": 545
+    },
+    {
+      "km": 7.8,
+      "elev": 547
+    }
+  ]
+}

@@ -25616,6 +25616,131 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "apennines-pettino-casette-brunette-372": {
+      "name": "Casette Brunette from Pettino",
+      "slug": "casette-brunette-from-pettino",
+      "gloss": "CAI path 372 from Pettino up through woods and clearings to Casette Brunette, and back the same way"
+    },
+    "apennines-rasenna-lago-del-vigi-587": {
+      "name": "Lago del Vigi from Rasenna",
+      "slug": "lago-del-vigi-from-rasenna",
+      "gloss": "CAI path 587 from Rasenna down through woods and clearings past Chiesa di Sant'Apollinare to Lago del Vigi, and back the same way"
+    },
+    "apennines-passo-cattivo-spina-nuova-417": {
+      "name": "Spina Nuova from Passo Cattivo",
+      "slug": "spina-nuova-from-passo-cattivo",
+      "gloss": "CAI path 417 from Passo Cattivo down through the woods past Palazzo Prioreschi to Spina Nuova, and back the same way"
+    },
+    "apennines-cerreto-di-spoleto-round-508": {
+      "name": "Cerreto di Spoleto round",
+      "slug": "cerreto-di-spoleto-round",
+      "gloss": "CAI path 508, a waymarked loop from Cerreto di Spoleto through the woods past San Giacomo, Santa Maria and San Paterniano, back to the start"
+    },
+    "apennines-gavelli-poggiodomo-537": {
+      "name": "Poggiodomo from Gavelli",
+      "slug": "poggiodomo-from-gavelli",
+      "gloss": "CAI path 537 from Gavelli down through woods and clearings past Forca della Spina to Poggiodomo, and back the same way"
+    },
+    "apennines-scheggino-sant-anatolia-di-narco-550": {
+      "name": "Sant'Anatolia di Narco from Scheggino",
+      "slug": "sant-anatolia-di-narco-from-scheggino",
+      "gloss": "CAI path 550 from Scheggino through woods and clearings to Sant'Anatolia di Narco, and back the same way"
+    },
+    "apennines-casale-di-scopoli-collelungo-370a": {
+      "name": "Collelungo from Casale di Scopoli",
+      "slug": "collelungo-from-casale-di-scopoli",
+      "gloss": "waymarked path 370A from Casale di Scopoli through the woods to Collelungo, and back the same way"
+    },
+    "apennines-collattoni-piani-lacci-331": {
+      "name": "Piani Lacci from Collattoni",
+      "slug": "piani-lacci-from-collattoni",
+      "gloss": "waymarked path 331 from Collattoni up through woods and clearings to Piani Lacci, and back the same way"
+    },
+    "apennines-cesi-carsulae-672": {
+      "name": "Carsulae from Cesi",
+      "slug": "carsulae-from-cesi",
+      "gloss": "CAI path 672 from Cesi through the woods past Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina and Chiesa di Santa Caterina A Poggio Azzuano to Carsulae, and back the same way"
+    },
+    "apennines-cesi-le-prata-673": {
+      "name": "Le Prata from Cesi",
+      "slug": "le-prata-from-cesi",
+      "gloss": "CAI path 673 from Cesi up through the woods past Chiesa di San Biagio and Colle Zannuto to Le Prata, and back the same way"
+    },
+    "apennines-appecano-sella-di-appecano-679": {
+      "name": "Sella di Appecano from Appecano",
+      "slug": "sella-di-appecano-from-appecano",
+      "gloss": "CAI path 679 from Appecano up through the woods to Sella di Appecano, and back the same way"
+    },
+    "apennines-trevi-lago-delle-vecchie-375": {
+      "name": "Lago delle Vecchie from Trevi",
+      "slug": "lago-delle-vecchie-from-trevi",
+      "gloss": "CAI path 375 from Trevi up across open slopes and pastures to Lago delle Vecchie, and back the same way"
+    },
+    "apennines-cesi-sant-erasmo-674a": {
+      "name": "Sant'Erasmo from Cesi",
+      "slug": "sant-erasmo-from-cesi",
+      "gloss": "CAI path 674A from Cesi up through the woods past Chiesa di Sant'Onofrio and Belvedere Stefano Zavka (Alpinista) to Sant'Erasmo, and back the same way"
+    },
+    "apennines-cesi-monte-torre-maggiore-674": {
+      "name": "Monte Torre Maggiore from Cesi",
+      "slug": "monte-torre-maggiore-from-cesi",
+      "gloss": "CAI path 674 from Cesi up through the woods past Belvedere Stefano Zavka (Alpinista), Tempio Italico di Monte Torre Maggiore and Tempio Italico di Monte Torre Maggiore - Ara Major to Monte Torre Maggiore, and back the same way"
+    },
+    "apennines-poggio-lavarino-monte-acquasalce-685": {
+      "name": "Monte Acquasalce from Poggio Lavarino",
+      "slug": "monte-acquasalce-from-poggio-lavarino",
+      "gloss": "CAI path 685 from Poggio Lavarino up through woods and clearings to Monte Acquasalce, and back the same way"
+    },
+    "apennines-i-cappuccini-patrico-410": {
+      "name": "Patrico from I Cappuccini",
+      "slug": "patrico-from-i-cappuccini",
+      "gloss": "CAI path 410 from I Cappuccini up through the woods past Grotta di Sant'Anna and Forcella Vellana to Patrico, and back the same way"
+    },
+    "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406": {
+      "name": "Forcella di Castelmonte from Fortilizio dei Mulini",
+      "slug": "forcella-di-castelmonte-from-fortilizio-dei-mulini",
+      "gloss": "CAI path 406 from Fortilizio dei Mulini up through the woods past Chiesa di Santa Maria delle Grazie, Madonna degli Scout and Cappella di S. Caterina to Forcella di Castelmonte, and back the same way"
+    },
+    "apennines-santa-restituta-macchie-730": {
+      "name": "Macchie from Santa Restituta",
+      "slug": "macchie-from-santa-restituta",
+      "gloss": "waymarked path 730 from Santa Restituta down through the woods to Macchie, and back the same way"
+    },
+    "apennines-montecchio-santa-restituta-745": {
+      "name": "Santa Restituta from Montecchio",
+      "slug": "santa-restituta-from-montecchio",
+      "gloss": "waymarked path 745 from Montecchio up through woods and clearings past Posta del Prete to Santa Restituta, and back the same way"
+    },
+    "apennines-vasciano-croce-di-san-valentino-637": {
+      "name": "Croce di San Valentino from Vasciano",
+      "slug": "croce-di-san-valentino-from-vasciano",
+      "gloss": "CAI path 637 from Vasciano up through the woods past Sacro Speco Francescano to Croce di San Valentino, and back the same way"
+    },
+    "apennines-poggio-croce-di-san-valentino-646": {
+      "name": "Croce di San Valentino from Poggio",
+      "slug": "croce-di-san-valentino-from-poggio",
+      "gloss": "CAI path 646 from Poggio up through the woods to Croce di San Valentino, and back the same way"
+    },
+    "apennines-vasciano-monumento-ai-caduti-partigiani-638": {
+      "name": "Monumento ai Caduti Partigiani from Vasciano",
+      "slug": "monumento-ai-caduti-partigiani-from-vasciano",
+      "gloss": "CAI path 638 from Vasciano up through the woods to Monumento ai Caduti Partigiani, and back the same way"
+    },
+    "apennines-calvi-dell-umbria-valle-saglianese-642": {
+      "name": "Valle Saglianese from Calvi dell'Umbria",
+      "slug": "valle-saglianese-from-calvi-dell-umbria",
+      "gloss": "CAI path 642 from Calvi dell'Umbria up through the woods to Valle Saglianese, and back the same way"
+    },
+    "apennines-collicello-round-725": {
+      "name": "Collicello round",
+      "slug": "collicello-round",
+      "gloss": "waymarked path 725, a waymarked loop from Collicello through the woods past Speco Francescano, Grotta Presso Il Convento di San Francesco and Convento Benedettino, back to the start"
+    },
+    "apennines-calcina-costa-campalto-251f": {
+      "name": "Costa Campalto from Calcina",
+      "slug": "costa-campalto-from-calcina",
+      "gloss": "CAI path 251F from Calcina up through the woods to Costa Campalto, and back the same way"
     }
   }
 }

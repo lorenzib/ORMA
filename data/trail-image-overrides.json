@@ -4497,6 +4497,21 @@
       }
     },
     {
+      "id": "apennines-appecano-sella-di-appecano-679",
+      "approvedReviewId": "orma-route-map-apennines-appecano-sella-di-appecano-679",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-appecano-sella-di-appecano-679-route-map.jpg",
+        "heroImage": "images/trails/apennines-appecano-sella-di-appecano-679-route-map.jpg",
+        "imageAlt": "Route map of Sella di Appecano from Appecano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "apennines-avacelli-case-brega-141",
       "approvedReviewId": "orma-route-map-apennines-avacelli-case-brega-141",
       "approvedAt": "2026-12-19T18:09:20Z",
@@ -4708,6 +4723,38 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-calcina-costa-campalto-251f",
+      "approvedReviewId": "orma-route-map-apennines-calcina-costa-campalto-251f",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-calcina-costa-campalto-251f-route-map.jpg",
+        "heroImage": "images/trails/apennines-calcina-costa-campalto-251f-route-map.jpg",
+        "imageAlt": "Route map of Costa Campalto from Calcina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-calvi-dell-umbria-valle-saglianese-642",
+      "approvedReviewId": "commons-apennines-calvi-dell-umbria-valle-saglianese-642-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-calvi-dell-umbria.jpg",
+        "heroImage": "images/trails/apennines-calvi-dell-umbria.jpg",
+        "imageAlt": "A village of stone houses along the top of a steep hill, with trees and rock below",
+        "imageCredit": "Calvi dell’Umbria on its rocky hill, near the walk",
+        "imageCreditText": "Calvi dell’Umbria on its rocky hill, near the walk by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CalviDellUmbriaPanorama3.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -4961,6 +5008,21 @@
       }
     },
     {
+      "id": "apennines-casale-di-scopoli-collelungo-370a",
+      "approvedReviewId": "orma-route-map-apennines-casale-di-scopoli-collelungo-370a",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-casale-di-scopoli-collelungo-370a-route-map.jpg",
+        "heroImage": "images/trails/apennines-casale-di-scopoli-collelungo-370a-route-map.jpg",
+        "imageAlt": "Route map of Collelungo from Casale di Scopoli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "apennines-casarocco-piano-del-sasso-270c",
       "approvedReviewId": "orma-route-map-apennines-casarocco-piano-del-sasso-270c",
       "approvedAt": "2026-12-19T18:09:20Z",
@@ -5121,6 +5183,23 @@
       }
     },
     {
+      "id": "apennines-cerreto-di-spoleto-round-508",
+      "approvedReviewId": "commons-apennines-cerreto-di-spoleto-round-508-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-triponzo.jpg",
+        "heroImage": "images/trails/apennines-triponzo.jpg",
+        "imageAlt": "A small village on a ledge below a rocky, wooded mountain, with a pale cliff on the left",
+        "imageCredit": "Triponzo at the foot of its mountain, a village the walk passes",
+        "imageCreditText": "Triponzo at the foot of its mountain, a village the walk passes by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CerretoDiSpoletoTriponzoPanorama2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-cerreto-laghi-round-15917036",
       "approvedReviewId": "commons-apennines-cerreto-laghi-round-15917036-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -5150,6 +5229,74 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-cesi-carsulae-672",
+      "approvedReviewId": "commons-apennines-cesi-carsulae-672-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-carsulae-amphitheatre.jpg",
+        "heroImage": "images/trails/apennines-carsulae-amphitheatre.jpg",
+        "imageAlt": "Low Roman stone walls in a meadow, with yellow broom, trees and a round wooded hill behind",
+        "imageCredit": "The Roman amphitheatre of Carsulae below a wooded hill, near the walk",
+        "imageCreditText": "The Roman amphitheatre of Carsulae below a wooded hill, near the walk by Jan Hazevoet",
+        "imageCreator": "Jan Hazevoet",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Carsulae_panorama.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-cesi-le-prata-673",
+      "approvedReviewId": "commons-apennines-cesi-le-prata-673-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-terni-plain-from-cesi.jpg",
+        "heroImage": "images/trails/apennines-terni-plain-from-cesi.jpg",
+        "imageAlt": "A wide plain with fields and a town below wooded hills, under a blue sky with scattered clouds and a rock face on the left",
+        "imageCredit": "The view over Terni and its plain from the Eremo di Sant’Onofrio at Cesi, near the walk",
+        "imageCreditText": "The view over Terni and its plain from the Eremo di Sant’Onofrio at Cesi, near the walk by Fabrizio Sciami",
+        "imageCreator": "Fabrizio Sciami",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aspettando_le_mongolfiere_-_Flickr_-_Un_ragazzo_chiamato_Bi.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-cesi-monte-torre-maggiore-674",
+      "approvedReviewId": "commons-apennines-cesi-monte-torre-maggiore-674-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-cesi-from-above.jpg",
+        "heroImage": "images/trails/apennines-cesi-from-above.jpg",
+        "imageAlt": "Tiled village roofs seen from above, with trees in front and olive groves behind",
+        "imageCredit": "The roofs of Cesi, where the walk starts, seen from above",
+        "imageCreditText": "The roofs of Cesi, where the walk starts, seen from above by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CesiTerni4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-cesi-sant-erasmo-674a",
+      "approvedReviewId": "commons-apennines-cesi-sant-erasmo-674a-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-cesi-below-cliffs.jpg",
+        "heroImage": "images/trails/apennines-cesi-below-cliffs.jpg",
+        "imageAlt": "A line of village houses at the foot of a steep, wooded mountain with grey cliffs, above olive groves",
+        "imageCredit": "Cesi, where the walk starts, below the rocky mountainside",
+        "imageCreditText": "Cesi, where the walk starts, below the rocky mountainside by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CesiTerni1.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -5476,6 +5623,38 @@
       }
     },
     {
+      "id": "apennines-collattoni-piani-lacci-331",
+      "approvedReviewId": "orma-route-map-apennines-collattoni-piani-lacci-331",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-collattoni-piani-lacci-331-route-map.jpg",
+        "heroImage": "images/trails/apennines-collattoni-piani-lacci-331-route-map.jpg",
+        "imageAlt": "Route map of Piani Lacci from Collattoni: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-collicello-round-725",
+      "approvedReviewId": "commons-apennines-collicello-round-725-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-collicello.jpg",
+        "heroImage": "images/trails/apennines-collicello.jpg",
+        "imageAlt": "A row of stone houses and small towers above a dense green wood",
+        "imageCredit": "Collicello above the trees, where the walk starts and ends",
+        "imageCreditText": "Collicello above the trees, where the walk starts and ends by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CollicelloAmeliaPanorama2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-croce-di-petrella-poncema-624a",
       "approvedReviewId": "orma-route-map-apennines-croce-di-petrella-poncema-624a",
       "approvedAt": "2026-12-15T12:00:00.000Z",
@@ -5688,6 +5867,40 @@
       }
     },
     {
+      "id": "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406",
+      "approvedReviewId": "commons-apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-monteluco-sacred-wood.jpg",
+        "heroImage": "images/trails/apennines-monteluco-sacred-wood.jpg",
+        "imageAlt": "A leaf-covered path with a wooden fence through tall, twisted trees",
+        "imageCredit": "The Bosco Sacro of Monteluco, a wood near the walk",
+        "imageCreditText": "The Bosco Sacro of Monteluco, a wood near the walk by Giaccai",
+        "imageCreator": "Giaccai",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bosco_sacro_di_Monteloro.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-gavelli-poggiodomo-537",
+      "approvedReviewId": "commons-apennines-gavelli-poggiodomo-537-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-poggiodomo.jpg",
+        "heroImage": "images/trails/apennines-poggiodomo.jpg",
+        "imageAlt": "A hill village above dense trees, with a meadow in front and mountains behind",
+        "imageCredit": "Poggiodomo above the woods, near the walk",
+        "imageCreditText": "Poggiodomo above the woods, near the walk by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:PoggiodomoPanorama6.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-genga-passo-di-monte-frasassi-121",
       "approvedReviewId": "commons-apennines-genga-passo-di-monte-frasassi-121-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -5717,6 +5930,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-i-cappuccini-patrico-410",
+      "approvedReviewId": "commons-apennines-i-cappuccini-patrico-410-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-cappuccini-trees-spoleto.jpg",
+        "heroImage": "images/trails/apennines-cappuccini-trees-spoleto.jpg",
+        "imageAlt": "Two thick-trunked evergreen trees over stone benches, beside a gravel yard and a low wall",
+        "imageCredit": "Old trees by the Cappuccini convent in Spoleto, near the walk",
+        "imageCreditText": "Old trees by the Cappuccini convent in Spoleto, near the walk by Manuelarosi",
+        "imageCreator": "Manuelarosi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Convento_dei_Cappuccini_(Spoleto)_32.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -6151,6 +6381,21 @@
       }
     },
     {
+      "id": "apennines-montecchio-santa-restituta-745",
+      "approvedReviewId": "orma-route-map-apennines-montecchio-santa-restituta-745",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-montecchio-santa-restituta-745-route-map.jpg",
+        "heroImage": "images/trails/apennines-montecchio-santa-restituta-745-route-map.jpg",
+        "imageAlt": "Route map of Santa Restituta from Montecchio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "apennines-montese-mingolino-di-sopra-440a",
       "approvedReviewId": "commons-apennines-montese-mingolino-di-sopra-440a-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -6369,6 +6614,21 @@
       }
     },
     {
+      "id": "apennines-passo-cattivo-spina-nuova-417",
+      "approvedReviewId": "orma-route-map-apennines-passo-cattivo-spina-nuova-417",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-passo-cattivo-spina-nuova-417-route-map.jpg",
+        "heroImage": "images/trails/apennines-passo-cattivo-spina-nuova-417-route-map.jpg",
+        "imageAlt": "Route map of Spina Nuova from Passo Cattivo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "apennines-passo-serre-ca-d-albino-451",
       "approvedReviewId": "orma-route-map-apennines-passo-serre-ca-d-albino-451",
       "approvedAt": "2026-12-15T12:00:00.000Z",
@@ -6412,6 +6672,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castello_(Pellegrino_Parmense)_-_facciata_sud_2_2026-06-27.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-pettino-casette-brunette-372",
+      "approvedReviewId": "commons-apennines-pettino-casette-brunette-372-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-pettino-hill.jpg",
+        "heroImage": "images/trails/apennines-pettino-hill.jpg",
+        "imageAlt": "Stone houses with tiled roofs among trees, with a smooth green hill behind them",
+        "imageCredit": "Pettino, where the walk starts, below a bare green hill",
+        "imageCreditText": "Pettino, where the walk starts, below a bare green hill by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:PettinoCampelloSulClitunno3.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6504,6 +6781,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rocca_Vecchia_(Varsi)_-_Groppo_della_Rocca_2_2022-06-14.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-poggio-croce-di-san-valentino-646",
+      "approvedReviewId": "commons-apennines-poggio-croce-di-san-valentino-646-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-poggio-otricoli.jpg",
+        "heroImage": "images/trails/apennines-poggio-otricoli.jpg",
+        "imageAlt": "A small walled village with a square tower in front of a hillside covered in trees",
+        "imageCredit": "Poggio, where the walk starts, below a wooded slope",
+        "imageCreditText": "Poggio, where the walk starts, below a wooded slope by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:PoggioOtricoliPanorama1.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-poggio-lavarino-monte-acquasalce-685",
+      "approvedReviewId": "commons-apennines-poggio-lavarino-monte-acquasalce-685-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-serra-stream-poggio-lavarino.jpg",
+        "heroImage": "images/trails/apennines-serra-stream-poggio-lavarino.jpg",
+        "imageAlt": "A clear stream dropping over low rock ledges between green banks",
+        "imageCredit": "The Serra stream at Poggio Lavarino, near the walk",
+        "imageCreditText": "The Serra stream at Poggio Lavarino, near the walk by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:PoggioLavarinoTerniTorrenteSerra10.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6606,6 +6917,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gubbio_veduta_34.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-rasenna-lago-del-vigi-587",
+      "approvedReviewId": "commons-apennines-rasenna-lago-del-vigi-587-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-di-vigi.jpg",
+        "heroImage": "images/trails/apennines-lago-di-vigi.jpg",
+        "imageAlt": "A small green lake with a gravel path around it, between steep wooded slopes",
+        "imageCredit": "The Lago di Vigi, which the walk reaches",
+        "imageCreditText": "The Lago di Vigi, which the walk reaches by Manuelarosi",
+        "imageCreator": "Manuelarosi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_di_Vigi_(Lago_Lochness)_Sellano._10.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7037,6 +7365,21 @@
       }
     },
     {
+      "id": "apennines-santa-restituta-macchie-730",
+      "approvedReviewId": "orma-route-map-apennines-santa-restituta-macchie-730",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-santa-restituta-macchie-730-route-map.jpg",
+        "heroImage": "images/trails/apennines-santa-restituta-macchie-730-route-map.jpg",
+        "imageAlt": "Route map of Macchie from Santa Restituta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "apennines-santa-sofia-chiesa-di-san-giovanni-battista-in-camposonaldo-277",
       "approvedReviewId": "commons-apennines-santa-sofia-chiesa-di-san-giovanni-battista-in-camposonaldo-277-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -7098,6 +7441,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-scheggino-sant-anatolia-di-narco-550",
+      "approvedReviewId": "commons-apennines-scheggino-sant-anatolia-di-narco-550-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-nera-scheggino.jpg",
+        "heroImage": "images/trails/apennines-nera-scheggino.jpg",
+        "imageAlt": "A narrow green river between ivy-covered trees and a meadow, with a few houses on the slope to the right",
+        "imageCredit": "The river at Scheggino, near the walk",
+        "imageCreditText": "The river at Scheggino, near the walk by trolvag",
+        "imageCreator": "trolvag",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:06040_Scheggino_PG,_Italy_-_panoramio_(2).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -7223,6 +7583,23 @@
       }
     },
     {
+      "id": "apennines-trevi-lago-delle-vecchie-375",
+      "approvedReviewId": "commons-apennines-trevi-lago-delle-vecchie-375-on-route",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-trevi-hill.jpg",
+        "heroImage": "images/trails/apennines-trevi-hill.jpg",
+        "imageAlt": "A hill town of pale stone houses above olive groves, under a clear blue sky",
+        "imageCredit": "Trevi on its hill, near the walk",
+        "imageCreditText": "Trevi on its hill, near the walk by Maarten Heerlien",
+        "imageCreator": "Maarten Heerlien",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Umbria_202008_(51406833894).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-tugo-monte-valoria-733",
       "approvedReviewId": "orma-route-map-apennines-tugo-monte-valoria-733",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -7305,6 +7682,36 @@
         "imageIcon": "images/trails/apennines-varano-round-svc-route-map.jpg",
         "heroImage": "images/trails/apennines-varano-round-svc-route-map.jpg",
         "imageAlt": "Route map of Campodiegoli from Varano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-vasciano-croce-di-san-valentino-637",
+      "approvedReviewId": "orma-route-map-apennines-vasciano-croce-di-san-valentino-637",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-vasciano-croce-di-san-valentino-637-route-map.jpg",
+        "heroImage": "images/trails/apennines-vasciano-croce-di-san-valentino-637-route-map.jpg",
+        "imageAlt": "Route map of Croce di San Valentino from Vasciano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-vasciano-monumento-ai-caduti-partigiani-638",
+      "approvedReviewId": "orma-route-map-apennines-vasciano-monumento-ai-caduti-partigiani-638",
+      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-vasciano-monumento-ai-caduti-partigiani-638-route-map.jpg",
+        "heroImage": "images/trails/apennines-vasciano-monumento-ai-caduti-partigiani-638-route-map.jpg",
+        "imageAlt": "Route map of Monumento ai Caduti Partigiani from Vasciano: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

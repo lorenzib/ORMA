@@ -1145,8 +1145,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 5061 and 5059 with 60 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 12).
-    expect(catalogue).toHaveLength(5061);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5059);
+    // Then 5086 and 5084 with 25 walks on waymarked OSM/CAI paths in the
+    // Umbrian Apennines (Apennines OSM batch 5).
+    expect(catalogue).toHaveLength(5086);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5084);
   });
 
   test('requires the artwork the public trail page needs',()=>{
