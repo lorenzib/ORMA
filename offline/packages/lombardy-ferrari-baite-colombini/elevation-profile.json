@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ferrari-baite-colombini",
+  "distanceKm": 5.3,
+  "ascentM": 329,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 693
+    },
+    {
+      "km": 0.4,
+      "elev": 701
+    },
+    {
+      "km": 0.8,
+      "elev": 747
+    },
+    {
+      "km": 1.2,
+      "elev": 813
+    },
+    {
+      "km": 1.6,
+      "elev": 852
+    },
+    {
+      "km": 2.1,
+      "elev": 934
+    },
+    {
+      "km": 2.5,
+      "elev": 1008
+    },
+    {
+      "km": 2.7,
+      "elev": 1022
+    },
+    {
+      "km": 2.8,
+      "elev": 1012
+    },
+    {
+      "km": 3.2,
+      "elev": 953
+    },
+    {
+      "km": 3.6,
+      "elev": 867
+    },
+    {
+      "km": 4,
+      "elev": 834
+    },
+    {
+      "km": 4.4,
+      "elev": 771
+    },
+    {
+      "km": 4.8,
+      "elev": 709
+    },
+    {
+      "km": 5.1,
+      "elev": 692
+    },
+    {
+      "km": 5.2,
+      "elev": 696
+    },
+    {
+      "km": 5.3,
+      "elev": 693
+    }
+  ]
+}

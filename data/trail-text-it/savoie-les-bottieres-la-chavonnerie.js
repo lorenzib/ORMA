@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Bottieres, Saint-Pancrace, where the waymarked path starts": "Les Bottieres, Saint-Pancrace, dove parte il sentiero segnato",
-  "Route map of La Chavonnerie from Les Bottieres: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Bottieres a La Chavonnerie: il tracciato e la salita, disegnati da ORMA",
+  "A deep valley runs below dark rocky mountains with snow on the highest peaks.": "Una valle profonda ai piedi di montagne rocciose scure, con la neve sulle cime più alte.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Bottieres (Saint-Pancrace), at about 1,271 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Bottieres (Saint-Pancrace), a circa 1.271 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Chavonnerie. The path climbs about 220 m to La Chavonnerie, at about 1,493 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Chavonnerie. Si sale di circa 220 m fino a La Chavonnerie, a circa 1.493 m. Torna per la stessa via.",
   "The waymarked path signs at Les Bottieres; La Chavonnerie; back the same way.": "Segnavia del sentiero segnato a Les Bottieres; La Chavonnerie; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Maurienne valley seen from Les Vernettes in Saint-Pancrace, near the walk": "La valle della Maurienne vista da Les Vernettes, a Saint-Pancrace, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Capanna Bruno, Centro Valle Intelvi, where waymarked path VML1 starts": "Capanna Bruno, Centro Valle Intelvi, dove parte il sentiero VML1",
-  "Route map of Bocchetta d'Orimento from Capanna Bruno: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Capanna Bruno alla Bocchetta d'Orimento: il tracciato e la salita, disegnati da ORMA",
+  "A grassy ridge with rust-coloured slopes, and a pointed rocky peak above wooded mountains": "Una cresta erbosa dai fianchi color ruggine e una cima rocciosa appuntita sopra monti boscosi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Capanna Bruno (Centro Valle Intelvi), at about 1,155 m. The red and white signs for waymarked path VML1 start here.": "Parti dalla Capanna Bruno (Centro Valle Intelvi), a circa 1.155 m. Qui partono i segnavia bianco-rossi del sentiero VML1.",
   "Follow the signs for waymarked path VML1 past Alpeggio delle coccole and Orimento to Bocchetta d'Orimento. Come back the same way.": "Segui i segnavia del sentiero VML1 passando per Alpeggio delle coccole e Orimento fino alla Bocchetta d'Orimento. Torna per la stessa via.",
   "Waymarked path VML1 signs at Capanna Bruno; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; back the same way.": "Segnavia del sentiero VML1 alla Capanna Bruno; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The grassy rise of Mater with the Sasso Gordona behind, near the walk": "L’altura erbosa di Mater con il Sasso Gordona sullo sfondo, vicino alla passeggiata"
 });

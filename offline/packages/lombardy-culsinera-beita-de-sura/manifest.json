@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-culsinera-beita-de-sura",
   "name": "Beita de Sura from Cülsinera",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:32:33.272Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.459Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1075010,
@@ -233,7 +233,7 @@
       "label": "Beita de Sura from Cülsinera safety information",
       "url": "safety.json",
       "bytes": 1962,
-      "sha256": "334b47ebfbdaf273763b2fb333033acd98e70eda43da56ddc828f9d964992aa9"
+      "sha256": "02e1a80bf14509952f753a494c780f45768ff96d20ecdb2e139386263ca129c3"
     }
   ]
 }

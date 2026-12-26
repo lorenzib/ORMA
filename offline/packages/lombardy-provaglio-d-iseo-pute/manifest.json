@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-provaglio-d-iseo-pute",
   "name": "Pute from Provaglio d'Iseo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:45:55.336Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.777Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1235885,
+  "packageBytes": 1235812,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63029,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pute from Provaglio d'Iseo safety information",
       "url": "safety.json",
-      "bytes": 2289,
-      "sha256": "bcf9c8ac34bf091f740e3e7a7713a88b7419181e42348c327be70dd79dd6af2d"
+      "bytes": 2216,
+      "sha256": "b4917a4b1bd9cb199736c51b01f6e16b28d32d1ab03851bfe609c45142d6c0eb"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.302316,
     "lng": 7.538409,
-    "label": "Tetto Culet, Robilante, where waymarked path L21A starts"
+    "label": "Colletto del Moro, Robilante, where waymarked path L21A starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Boves from Tetto Culet": "Dal Tetto Culet a Boves",
-    "Tetto Culet, Robilante, where waymarked path L21A starts": "Tetto Culet, Robilante, dove parte il sentiero L21A",
+    "Pian del Soglio from Colletto del Moro": "Dal Colletto del Moro al Pian del Soglio",
+    "Colletto del Moro, Robilante, where waymarked path L21A starts": "Colletto del Moro, Robilante, dove parte il sentiero L21A",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

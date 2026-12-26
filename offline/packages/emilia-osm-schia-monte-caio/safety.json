@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.482523,
     "lng": 10.164282,
-    "label": "Schia, where path 732 starts"
+    "label": "Strada Monte Caio, where path 732 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Schia to Monte Caio": "Da Schia al Monte Caio",
-    "Schia, where path 732 starts": "Schia, dove parte il sentiero 732",
+    "Strada Monte Caio to Monte Caio": "Dalla Strada Monte Caio al Monte Caio",
+    "Strada Monte Caio, where path 732 starts": "Strada Monte Caio, dove parte il sentiero 732",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }

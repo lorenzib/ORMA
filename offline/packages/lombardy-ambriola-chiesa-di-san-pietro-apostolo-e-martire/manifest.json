@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ambriola-chiesa-di-san-pietro-apostolo-e-martire",
   "name": "Chiesa di San Pietro Apostolo e Martire from Ambriola",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:05:46.306Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.853Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 552018,
+  "packageBytes": 551945,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80113,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Pietro Apostolo e Martire from Ambriola safety information",
       "url": "safety.json",
-      "bytes": 2135,
-      "sha256": "eda3916b204413a7ca0e6658fe18a4e7535cb5a892b3d52d50726d92f4c38867"
+      "bytes": 2062,
+      "sha256": "2f3fbb450d623b051d1543d25b913a76b9002127a773464f5e3312ac9f091e29"
     }
   ]
 }

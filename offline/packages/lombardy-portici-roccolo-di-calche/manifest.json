@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-portici-roccolo-di-calche",
   "name": "Roccolo di Calche from Portici",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:24:02.824Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.323Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 743721,
+  "packageBytes": 743722,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96033,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccolo di Calche from Portici safety information",
       "url": "safety.json",
-      "bytes": 1676,
-      "sha256": "e4a51004c61d631239d87b0d569864b5a374326f4b80cb50a38eb5426ad185ae"
+      "bytes": 1677,
+      "sha256": "1f7e137b8f5f70b6255da4677c39d5761787628989dcdbe45836fac75d4d3607"
     }
   ]
 }

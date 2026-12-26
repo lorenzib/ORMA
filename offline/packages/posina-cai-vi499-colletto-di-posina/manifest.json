@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "posina-cai-vi499-colletto-di-posina",
   "name": "Colletto di Posina from Posina",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T10:10:12.238Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.779Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 468008,
@@ -233,7 +233,7 @@
       "label": "Colletto di Posina from Posina safety information",
       "url": "safety.json",
       "bytes": 2743,
-      "sha256": "c2036b896a7bbe86f5a342c04b09bc55abd280237579f615e04db93487d6a29d"
+      "sha256": "2009c23b3723784cfcf5d5d6893653eead332e378d587e38abde09f53fb3e42c"
     }
   ]
 }

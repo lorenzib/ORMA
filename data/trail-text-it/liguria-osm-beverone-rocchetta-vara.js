@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Beverone, where path 157 starts": "Beverone, dove parte il sentiero 157",
-  "Route map of Beverone to Rocchetta Vara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Beverone alla Rocchetta Vara: il tracciato e la salita, disegnati da ORMA",
+  "A small church with a pink bell tower on a grassy rocky hilltop under dramatic clouds": "Una piccola chiesa con un campanile rosa su un poggio erboso e roccioso sotto nuvole spettacolari",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Beverone. Path 157 starts here: follow its red and white waymarks.": "Parti da Beverone. Il sentiero 157 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 157 to Rocchetta Vara. Come back the same way.": "Segui i segnavia del sentiero 157 fino alla Rocchetta Vara. Torna per la stessa via.",
   "Path 157 waymarks from Beverone; Rocchetta Vara; back the same way.": "Segnavia del sentiero 157 da Beverone; Rocchetta Vara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Giovanni Decollato above Rocchetta di Vara, near the walk": "La chiesa di San Giovanni Decollato sopra Rocchetta di Vara, vicino al percorso"
 });

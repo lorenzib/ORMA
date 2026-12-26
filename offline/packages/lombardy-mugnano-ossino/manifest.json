@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mugnano-ossino",
   "name": "Ossino from Mugnano",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:05:49.866Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.689Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1560672,
+  "packageBytes": 1560599,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97662,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ossino from Mugnano safety information",
       "url": "safety.json",
-      "bytes": 1625,
-      "sha256": "883663c1427212eadbcd1492bc657cf01788c9ccddf9f3e8a410391676db7910"
+      "bytes": 1552,
+      "sha256": "de56013c7d8e2fe226346b857eb8c0b6ec79a3941c6b60812483416c8e1bf59a"
     }
   ]
 }

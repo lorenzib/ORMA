@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-massa-pisana-pozzuolo",
-  "name": "Massa Pisana to Pozzuolo",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:38:11.792Z",
+  "name": "Massa Pisana to Meati",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.973Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 752534,
+  "packageBytes": 752519,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.80306,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Massa Pisana to Pozzuolo OSM offline map",
+      "label": "Massa Pisana to Meati OSM offline map",
       "url": "map.svg",
-      "bytes": 393324,
-      "sha256": "47d4a8aa71c42c6483759e696a9e6273144fce18879baaba81e05fb7b9701304"
+      "bytes": 393318,
+      "sha256": "9102c8bb291a7f50ac4234012192936b7984b00e63b4bcb33fa401df5bf1d311"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Massa Pisana to Pozzuolo route",
+      "label": "Massa Pisana to Meati route",
       "url": "route.geojson",
-      "bytes": 56424,
-      "sha256": "dcf1889dcbe0514d4b88931374d8c70cd4a2437dae21bb12c92e1c4809176167"
+      "bytes": 56421,
+      "sha256": "2496cadbd6556f1ad879596bfb5f1661a6bdadf264859e82950b9e8e984c56b4"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Massa Pisana to Pozzuolo routable footpath corridor",
+      "label": "Massa Pisana to Meati routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 179066,
       "sha256": "9d007509e5db304129b88957d2e60a9f6ab843fcbf66c12c8a6a7aac3168f118"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Massa Pisana to Pozzuolo stored route elevation profile",
+      "label": "Massa Pisana to Meati stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 918,
       "sha256": "97f38c0537deafcad7f93ba32ea9a6efae419be6ed0832eb43e17c182682a2bf"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Massa Pisana to Pozzuolo safety information",
+      "label": "Massa Pisana to Meati safety information",
       "url": "safety.json",
-      "bytes": 1569,
-      "sha256": "cd7914e2faa1ae934e6ae05ac2152b9052a2839c3c5e99e10c66b56728c5ceb8"
+      "bytes": 1563,
+      "sha256": "7539e1757f61a7f82f62c0381fbdb56f4745a66e8bfb551030f5d7dbf0d05657"
     }
   ]
 }

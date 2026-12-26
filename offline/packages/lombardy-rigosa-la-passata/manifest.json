@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rigosa-la-passata",
   "name": "La Passata from Rigosa",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:54.642Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.691Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 715677,
+  "packageBytes": 715678,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79089,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Passata from Rigosa safety information",
       "url": "safety.json",
-      "bytes": 2202,
-      "sha256": "a056403db121fdc0b77ebfdc8ce1627ef1be4aea48aa9e5818b1ebae83cf8052"
+      "bytes": 2203,
+      "sha256": "90881cc325484c83f01be94f946a35e2ef71ffb7363a267c5269c4a4e7efed6e"
     }
   ]
 }

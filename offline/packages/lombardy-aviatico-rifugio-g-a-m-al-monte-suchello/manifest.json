@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-aviatico-rifugio-g-a-m-al-monte-suchello",
   "name": "Rifugio G.A.M. al monte Suchello from Aviatico",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:33:29.025Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.470Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 993269,
+  "packageBytes": 993270,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79645,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio G.A.M. al monte Suchello from Aviatico safety information",
       "url": "safety.json",
-      "bytes": 2054,
-      "sha256": "c776a44d9f81611b4032978318dc8e09329241e7d0832a9479a1bb1db356f1cb"
+      "bytes": 2055,
+      "sha256": "026956372f59eca1b2cad760bc73020939b566199c5a8d87c3b41ed828af1031"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cison-di-valmarino-cai-tv1031-passo-scaletta",
   "name": "Passo Scaletta from Capitello Santa Ottilia",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:22:41.826Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.695Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 507049,
@@ -233,7 +233,7 @@
       "label": "Passo Scaletta from Capitello Santa Ottilia safety information",
       "url": "safety.json",
       "bytes": 1535,
-      "sha256": "e2bca47f57f4f9727bf0129cc53c2435c038e998f452fd353faf58e84652deaa"
+      "sha256": "e82354a63cb448e1f797db34d53b4c742376c6e907306dd3578b29180cabac4d"
     }
   ]
 }

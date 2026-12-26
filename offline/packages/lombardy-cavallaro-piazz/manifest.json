@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cavallaro-piazz",
   "name": "Piazz from Cavallaro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:24.791Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.718Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 411355,
+  "packageBytes": 411282,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13501,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piazz from Cavallaro safety information",
       "url": "safety.json",
-      "bytes": 1714,
-      "sha256": "d5ffece096c205687f0f71046506ac29619c8ef1536ce98d92e0dfbde9df6a94"
+      "bytes": 1641,
+      "sha256": "f634a6b1252f2685a006e975485134b21d95fb8e88c8e98227c675862e18026c"
     }
   ]
 }

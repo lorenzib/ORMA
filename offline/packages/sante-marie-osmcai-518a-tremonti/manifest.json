@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "sante-marie-osmcai-518a-tremonti",
-  "name": "Tremonti from Sante Marie",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:44:42.169Z",
+  "name": "Chiesetta di San Quirico from Tremonti",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.927Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 635748,
+  "packageBytes": 635804,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.09019,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Tremonti from Sante Marie OSM offline map",
+      "label": "Chiesetta di San Quirico from Tremonti OSM offline map",
       "url": "map.svg",
-      "bytes": 248732,
-      "sha256": "ee354c8b51663c7c568e88f7122ca1f62136f6a776bb8c9708039c63ab683f4e"
+      "bytes": 248758,
+      "sha256": "8a21690ce57e87e78c635fe472585f0e67c693327c8b2e388f7791b2a59d395a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Tremonti from Sante Marie route",
+      "label": "Chiesetta di San Quirico from Tremonti route",
       "url": "route.geojson",
-      "bytes": 154664,
-      "sha256": "074d0c11ee0acb41eefc18ee2201754620582bdc1c00c8e8c538db2e0ed8daaf"
+      "bytes": 154677,
+      "sha256": "71a2f826907045491caface5b3e6e724d13ba547944b786ab538800e6db42191"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Tremonti from Sante Marie routable footpath corridor",
+      "label": "Chiesetta di San Quirico from Tremonti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 108665,
       "sha256": "866a459512040fbdd63326dc7133f7e3f952942b15b3be64758a8df32a58ecbc"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Tremonti from Sante Marie stored route elevation profile",
+      "label": "Chiesetta di San Quirico from Tremonti stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 996,
       "sha256": "687adeb4e774b6e316f22f4133c8bb35d844247cb08c835f6ae5e5d4bc1085e5"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Tremonti from Sante Marie safety information",
+      "label": "Chiesetta di San Quirico from Tremonti safety information",
       "url": "safety.json",
-      "bytes": 1458,
-      "sha256": "a354bd2f85e90634d9eda679fc2f1ce99d7b700dc58bec6084ca920c1e974285"
+      "bytes": 1475,
+      "sha256": "3326ab252ad1555520837a2775ef8cd496bfd6344dc981bd05ca74b54ac7597b"
     }
   ]
 }

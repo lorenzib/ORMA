@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-lor-dul-vin-cioina-di-fuori",
   "name": "Cioina di Fuori from Lor dul vin",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:05:14.141Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.671Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 383810,
+  "packageBytes": 383737,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20947,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cioina di Fuori from Lor dul vin safety information",
       "url": "safety.json",
-      "bytes": 1759,
-      "sha256": "1485d18eafabf02ac3a3186ca2ee5aae899ee53f233b8a398daaa63ec889480c"
+      "bytes": 1686,
+      "sha256": "9e061054a7786aa846abb012c13f95304661004d8cf13533e33692d194efc63a"
     }
   ]
 }

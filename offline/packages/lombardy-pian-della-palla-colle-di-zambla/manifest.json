@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-pian-della-palla-colle-di-zambla",
-  "name": "Colle di Zambla from Pian della Palla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:36.460Z",
+  "name": "Pian della Palla from Colle di Zambla",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.239Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 519953,
+  "packageBytes": 519951,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87628,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Colle di Zambla from Pian della Palla OSM offline map",
+      "label": "Pian della Palla from Colle di Zambla OSM offline map",
       "url": "map.svg",
       "bytes": 269338,
-      "sha256": "a8ba06cf7017fa896a3dc47eed8b8defed7f4cefaa784d7a0995fdced5721bc6"
+      "sha256": "5366ded704f98e38f008f5d28ec7543355c7d3c58b6223dbe9fd93123f5d0687"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Colle di Zambla from Pian della Palla route",
+      "label": "Pian della Palla from Colle di Zambla route",
       "url": "route.geojson",
       "bytes": 19668,
-      "sha256": "ac6aeced2401e7bb495f0123e8bd61344e920b455999cf127e415cb328cdb603"
+      "sha256": "3d30d03d369e09ed2be02a0d73fe000f117b030fc04f4e038f9c4a548b1ba8b9"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Colle di Zambla from Pian della Palla routable footpath corridor",
+      "label": "Pian della Palla from Colle di Zambla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 106990,
       "sha256": "25fdb813663ff53b288bf531b1ab90895bd2a74b921ec2c34804cefae0c4fcf5"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Colle di Zambla from Pian della Palla stored route elevation profile",
+      "label": "Pian della Palla from Colle di Zambla stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 954,
       "sha256": "d1e16d382dc29f726a7e94cd92e3f7275377646c69d0fea9941ef112872b46e3"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Colle di Zambla from Pian della Palla safety information",
+      "label": "Pian della Palla from Colle di Zambla safety information",
       "url": "safety.json",
-      "bytes": 1770,
-      "sha256": "f9eb84c1cd68371389dccfd7b5094a9b3cd0105d9079c0e3198d376e15ec7ff4"
+      "bytes": 1768,
+      "sha256": "e8f40d4d007301851a8cacb1d585c06a8e5b04e55966a8412d240130f82886af"
     }
   ]
 }

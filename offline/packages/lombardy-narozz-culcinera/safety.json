@@ -10,16 +10,15 @@
     "highestPointM": 625,
     "expectedDuration": "2 h 25 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 77
   },
   "trailhead": {
     "lat": 45.838957,
     "lng": 9.362393,
-    "label": "Naròzz, Valmadrera, where waymarked path 309 starts"
+    "label": "Fornaci Villa, Valmadrera, where waymarked path 309 starts"
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "About 3.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
@@ -41,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Culcinera from Naròzz": "Da Naròzz a Culcinera",
-    "Naròzz, Valmadrera, where waymarked path 309 starts": "Naròzz, Valmadrera, dove parte il sentiero 309",
+    "Culcinera from Fornaci Villa": "Da Fornaci Villa a Culcinera",
+    "Fornaci Villa, Valmadrera, where waymarked path 309 starts": "Fornaci Villa, Valmadrera, dove parte il sentiero 309",
     "About 3.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

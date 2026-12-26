@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-bardineto-giogo-di-giustenice",
-  "name": "Bardineto to Giogo di Giustenice",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:34:16.386Z",
+  "name": "Case Pincipe to Giogo di Giustenice",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.823Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 511078,
+  "packageBytes": 511102,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.17116,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bardineto to Giogo di Giustenice OSM offline map",
+      "label": "Case Pincipe to Giogo di Giustenice OSM offline map",
       "url": "map.svg",
-      "bytes": 195072,
-      "sha256": "db7703d6506738f8ac4256fe7f667e125daf5df37621c26f5a095e78d11b417f"
+      "bytes": 195078,
+      "sha256": "a925909474a814112f2043f7a735bc964d2e933c546a41f05d5f1ec680887f9d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bardineto to Giogo di Giustenice route",
+      "label": "Case Pincipe to Giogo di Giustenice route",
       "url": "route.geojson",
-      "bytes": 42901,
-      "sha256": "15d03efd96ff8da5aeac04b1ff02d4d85028ec70f92e9512f39193c1cde12b6a"
+      "bytes": 42904,
+      "sha256": "ca7ac8beeef4f92d8a10d4b8bd7dc01c03d27d00bf99663e9202a1fb374d9ac7"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bardineto to Giogo di Giustenice routable footpath corridor",
+      "label": "Case Pincipe to Giogo di Giustenice routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 148827,
       "sha256": "11e4f29da2583a938a0aaf3b133e92e4cf743ab6db265bfd954e68464648ed1d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bardineto to Giogo di Giustenice stored route elevation profile",
+      "label": "Case Pincipe to Giogo di Giustenice stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 951,
       "sha256": "24c32ec753b394208cc8ec8a15534d7dc1f53a32964278df233a7b0453032deb"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Bardineto to Giogo di Giustenice safety information",
+      "label": "Case Pincipe to Giogo di Giustenice safety information",
       "url": "safety.json",
-      "bytes": 2094,
-      "sha256": "c18f2454dd81987b155b2d1fa64b51e225241e8c451e18290f7b298616887355"
+      "bytes": 2109,
+      "sha256": "d0d4458cbc2e116b84befeaaca3d78ed7ca7a66284f7d99eb25c0cf2072e967c"
     }
   ]
 }

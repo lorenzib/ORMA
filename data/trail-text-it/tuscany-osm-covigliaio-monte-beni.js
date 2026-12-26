@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.1 km of path 735 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,1 km del sentiero 735 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Covigliaio, where path 735 starts": "Covigliaio, dove parte il sentiero 735",
-  "Route map of Covigliaio to Monte Beni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Covigliaio al Monte Beni: il tracciato e la salita, disegnati da ORMA",
+  "A rocky hill among green slopes, seen across a grassy meadow": "Un monte roccioso tra pendii verdi, visto da un prato",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Covigliaio. Path 735 starts here: follow its red and white waymarks.": "Parti da Covigliaio. Il sentiero 735 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 735 to Monte Beni. Come back the same way.": "Segui i segnavia del sentiero 735 fino al Monte Beni. Torna per la stessa via.",
   "Path 735 waymarks from Covigliaio; Monte Beni; back the same way.": "Segnavia del sentiero 735 da Covigliaio; Monte Beni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Beni seen from Monte Canda, the hill the walk climbs": "Il Monte Beni visto dal Monte Canda, il monte su cui sale il percorso"
 });

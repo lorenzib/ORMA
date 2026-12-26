@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-teppes-mont-dessus",
   "name": "Mont-Dessus from Les Teppes",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:59.055Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.806Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 304560,
+  "packageBytes": 304487,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76712,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont-Dessus from Les Teppes safety information",
       "url": "safety.json",
-      "bytes": 1646,
-      "sha256": "1f8e24feea12ff0cc720b0e0c579ca3689d99f76ffeee304dacb812c4fb80522"
+      "bytes": 1573,
+      "sha256": "423df5fdadde0b11b4972228219c6ebc80c1ccaa5056943e50426231196a9df0"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-alpe-di-cavarzano-loop",
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 2.04,
-    "ascentM": 0,
-    "highestPointM": 995,
-    "expectedDuration": "45 min",
+    "routeType": "Loop",
+    "distanceKm": 4.08,
+    "ascentM": 210,
+    "highestPointM": 996,
+    "expectedDuration": "1 h 40 min",
     "difficulty": "Moderate",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-19"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-20",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Alpe di Cavarzano loop": "Anello dell’Alpe di Cavarzano",
+    "Alpe di Cavarzano to Fonte al Romito": "Da Alpe di Cavarzano alla Fonte al Romito",
     "Alpe di Cavarzano, where path 425 starts": "Alpe di Cavarzano, dove parte il sentiero 425",
     "About 2.0 km of path 425 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,0 km del sentiero 425 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }

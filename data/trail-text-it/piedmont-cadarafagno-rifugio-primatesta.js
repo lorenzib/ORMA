@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Cadarafagno, Cellio con Breia, where waymarked path 751 starts": "Cadarafagno, Cellio con Breia, dove parte il sentiero 751",
-  "Route map of Rifugio Primatesta from Cadarafagno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cadarafagno al Rifugio Primatesta: il tracciato e la salita, disegnati da ORMA",
+  "A small yellow chapel with a bell tower surrounded by green woods": "Una piccola cappella gialla con campanile circondata da boschi verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cadarafagno (Cellio con Breia), at about 802 m; there is a car park. The red and white signs for waymarked path 751 start here.": "Parti da Cadarafagno (Cellio con Breia), a circa 802 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 751.",
   "Follow the signs for waymarked path 751 past Cappella della Beata Panacea, Castagneia, Paragallo and Sella Crossiggia to Rifugio Primatesta. Come back the same way.": "Segui i segnavia del sentiero 751 passando per Cappella della Beata Panacea, Castagneia, Paragallo e Sella Crossiggia fino al Rifugio Primatesta. Torna per la stessa via.",
   "Waymarked path 751 signs at Cadarafagno; Cappella della Beata Panacea; Castagneia; Paragallo; Sella Crossiggia; Rifugio Primatesta; back the same way.": "Segnavia del sentiero 751 a Cadarafagno; Cappella della Beata Panacea; Castagneia; Paragallo; Sella Crossiggia; Rifugio Primatesta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Biagio at Castagneia, near the walk": "L’oratorio di San Biagio a Castagneia, vicino al percorso"
 });

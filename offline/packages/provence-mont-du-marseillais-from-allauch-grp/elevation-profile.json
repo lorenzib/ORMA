@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-du-marseillais-from-allauch-grp",
+  "distanceKm": 12.6,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 390
+    },
+    {
+      "km": 1,
+      "elev": 346
+    },
+    {
+      "km": 1.9,
+      "elev": 428
+    },
+    {
+      "km": 2.9,
+      "elev": 479
+    },
+    {
+      "km": 3.9,
+      "elev": 560
+    },
+    {
+      "km": 4.8,
+      "elev": 593
+    },
+    {
+      "km": 5.8,
+      "elev": 605
+    },
+    {
+      "km": 6.7,
+      "elev": 604
+    },
+    {
+      "km": 7.5,
+      "elev": 641
+    },
+    {
+      "km": 8.5,
+      "elev": 579
+    },
+    {
+      "km": 9.5,
+      "elev": 514
+    },
+    {
+      "km": 10.4,
+      "elev": 417
+    },
+    {
+      "km": 11.4,
+      "elev": 367
+    },
+    {
+      "km": 12.4,
+      "elev": 377
+    },
+    {
+      "km": 12.6,
+      "elev": 390
+    }
+  ]
+}

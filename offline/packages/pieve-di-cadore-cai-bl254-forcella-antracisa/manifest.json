@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pieve-di-cadore-cai-bl254-forcella-antracisa",
   "name": "Forcella Antracisa from Nebbiù, Chiesa Vecchia",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:45:21.197Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.829Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 281555,
@@ -233,7 +233,7 @@
       "label": "Forcella Antracisa from Nebbiù, Chiesa Vecchia safety information",
       "url": "safety.json",
       "bytes": 2834,
-      "sha256": "69f8a25968e80633ac7233438efb9623716cbd9e618b899422e40ecf288bf477"
+      "sha256": "0fcf4b8fdb2d5a9cb6b7fb90c4b44bc709c53af8e9fc6b78e9143914ebb25552"
     }
   ]
 }

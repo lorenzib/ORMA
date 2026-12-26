@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-lanvario-monte-locala",
   "name": "Monte Locala from Lanvario",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:13.500Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.308Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359777,
+  "packageBytes": 359704,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6327,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Locala from Lanvario safety information",
       "url": "safety.json",
-      "bytes": 1651,
-      "sha256": "dd361f48003a71eb06d678c0070031ef208155b334284989cd6436ce438dc109"
+      "bytes": 1578,
+      "sha256": "ce42db8f9b9e6ca4d3c2f6db8a6ff2e9b680e453a7861518c4c0d005eaed2c14"
     }
   ]
 }

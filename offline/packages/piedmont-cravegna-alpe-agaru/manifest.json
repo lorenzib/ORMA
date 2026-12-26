@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-cravegna-alpe-agaru",
   "name": "Alpe Agarù from Cravegna",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:06.402Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.714Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 943190,
@@ -233,7 +233,7 @@
       "label": "Alpe Agarù from Cravegna safety information",
       "url": "safety.json",
       "bytes": 2023,
-      "sha256": "6fe2d1fdf4b23ddfc660a5f5c6981558db6052eb121789e0e59be17f3b655c89"
+      "sha256": "f28d5b83d5f53e22e2f408c57108bec9be2830d5f85c0f4d8bfea48789c813bb"
     }
   ]
 }

@@ -90,6 +90,7 @@ describe('separate Firebase backoffice Hosting package',()=>{
     const nav=html.match(/<nav class="bo-primary-nav"[\s\S]*?<\/nav>/)?.[0]||'';
     expect(nav).toContain('aria-current="page">Trails</a>');
     expect(nav).toContain('>Trail desk</a>');
+    expect(nav).toContain('href="backoffice-photo-requests.html">Photo requests</a>');
     expect(nav).toContain('>Community</a>');
     expect(nav).toContain('href="backoffice-system.html">System</a>');
     // Hazards and New Trails have no human gate any more: hazards are fully
@@ -120,6 +121,7 @@ describe('separate Firebase backoffice Hosting package',()=>{
   test.each([
     ['trail-verify-desk.html','Trail desk'],
     ['community-moderation-desk.html','Community'],
+    ['backoffice-photo-requests.html','Photo requests'],
     ['backoffice-system.html','System'],
   ])('%s has persistent navigation and a clear current location',(page,current)=>{
     const html=fs.readFileSync(path.join(output,page),'utf8');

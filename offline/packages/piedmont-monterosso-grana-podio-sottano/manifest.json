@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-monterosso-grana-podio-sottano",
   "name": "Podio Sottano from Monterosso Grana",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:41:50.296Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.009Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 488328,
+  "packageBytes": 488255,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.40226,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Podio Sottano from Monterosso Grana safety information",
       "url": "safety.json",
-      "bytes": 1719,
-      "sha256": "f7e40d9dde50e07df23d05ef431c48ede7795e724341ad027b8cdb4b066300b3"
+      "bytes": 1646,
+      "sha256": "ece14ffa98e063fd870994b3c9c27f5a7e369f5a8dfcb6a3060529a8e214749d"
     }
   ]
 }

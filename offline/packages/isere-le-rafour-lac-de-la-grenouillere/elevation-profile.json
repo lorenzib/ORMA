@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-rafour-lac-de-la-grenouillere",
+  "distanceKm": 5,
+  "ascentM": 259,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1364
+    },
+    {
+      "km": 0.4,
+      "elev": 1415
+    },
+    {
+      "km": 0.8,
+      "elev": 1443
+    },
+    {
+      "km": 1.2,
+      "elev": 1513
+    },
+    {
+      "km": 1.5,
+      "elev": 1569
+    },
+    {
+      "km": 1.9,
+      "elev": 1612
+    },
+    {
+      "km": 2.3,
+      "elev": 1620
+    },
+    {
+      "km": 2.6,
+      "elev": 1629
+    },
+    {
+      "km": 2.7,
+      "elev": 1627
+    },
+    {
+      "km": 3,
+      "elev": 1615
+    },
+    {
+      "km": 3.4,
+      "elev": 1569
+    },
+    {
+      "km": 3.8,
+      "elev": 1518
+    },
+    {
+      "km": 4.2,
+      "elev": 1456
+    },
+    {
+      "km": 4.6,
+      "elev": 1415
+    },
+    {
+      "km": 4.9,
+      "elev": 1376
+    },
+    {
+      "km": 5,
+      "elev": 1364
+    }
+  ]
+}

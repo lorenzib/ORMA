@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Dzoi Severoi, Saint-Nicolas, where waymarked path 29 starts": "Dzoi Severoi, Saint-Nicolas, dove parte il sentiero 29",
-  "Route map of Punta Oilletta from Dzoi Severoi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dzoi Severoi alla Punta Oilletta: il tracciato e la salita, disegnati da ORMA",
+  "A green pond reflecting larches, with a chalet and mountains behind": "Un laghetto verde che riflette i larici, con uno chalet e montagne alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Dzoi Severoi (Saint-Nicolas), at about 1,909 m. The red and white signs for waymarked path 29 start here.": "Parti da Dzoi Severoi (Saint-Nicolas), a circa 1.909 m. Qui partono i segnavia bianco-rossi del sentiero 29.",
   "Follow the signs for waymarked path 29 past Lago di Joux to Punta Oilletta. Come back the same way.": "Segui i segnavia del sentiero 29 passando per Lago di Joux fino alla Punta Oilletta. Torna per la stessa via.",
   "Waymarked path 29 signs at Dzoi Severoi; Lago di Joux; Punta Oilletta; back the same way.": "Segnavia del sentiero 29 a Dzoi Severoi; Lago di Joux; Punta Oilletta; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lac du Joux, which the walk passes": "Il Lago di Joux, che la passeggiata costeggia"
 });

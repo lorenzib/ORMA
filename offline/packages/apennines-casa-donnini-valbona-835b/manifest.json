@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-casa-donnini-valbona-835b",
-  "name": "Valbona from Casa Donnini",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T17:26:57.189Z",
+  "name": "Casa Findone from Casa Donnini",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.077Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 265643,
+  "packageBytes": 265598,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.48669,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Valbona from Casa Donnini OSM offline map",
+      "label": "Casa Findone from Casa Donnini OSM offline map",
       "url": "map.svg",
-      "bytes": 102879,
-      "sha256": "d27d39c6d893fd7e90cb392e1c5f1022e08b1d0fb48aa364fc1a49a2b586c055"
+      "bytes": 102889,
+      "sha256": "29e29c3239311a60ba91967213c9aa2f7cc40c3c646866051614f31b2e6eb61a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Valbona from Casa Donnini route",
+      "label": "Casa Findone from Casa Donnini route",
       "url": "route.geojson",
-      "bytes": 12993,
-      "sha256": "bb024e7ba92a5e6267947fdd2f867757c733b75d4eb9ef09e5a31c8299258d40"
+      "bytes": 12998,
+      "sha256": "2277798c883454a5eb4c8edbc70b8971fcc1e5aaa60c2f6e27ca922c8061e888"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Valbona from Casa Donnini routable footpath corridor",
+      "label": "Casa Findone from Casa Donnini routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 25989,
       "sha256": "9697dca01b6bb2cd3233424acff31760a18a314ef7a344bf74d8e40640863d6a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Valbona from Casa Donnini stored route elevation profile",
+      "label": "Casa Findone from Casa Donnini stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 884,
       "sha256": "e8dd08c89aac3017e3772fa75553d9dbbdfa0838e3cb418150c5ee6ea3f6f930"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Valbona from Casa Donnini safety information",
+      "label": "Casa Findone from Casa Donnini safety information",
       "url": "safety.json",
-      "bytes": 1665,
-      "sha256": "30b33098cca02b8d9cbe975a288a4bda0dfa412bcd2f09f57a7fc72b5abe91dd"
+      "bytes": 1605,
+      "sha256": "9bd5d828fdea3aafd7a081586599a09612e12a141d53e49d28e2ebe895f1f1de"
     }
   ]
 }

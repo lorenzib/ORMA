@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-chalet-molinatico-lago-martino-di-sopra",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.57,
+    "ascentM": 304,
+    "highestPointM": 1350,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 99
+  },
+  "trailhead": {
+    "lat": 44.478657,
+    "lng": 9.859496,
+    "label": "Chalet Molinatico, where path 839A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chalet Molinatico to Lago Martino di Sopra": "Da Chalet Molinatico al Lago Martino di Sopra",
+    "Chalet Molinatico, where path 839A starts": "Chalet Molinatico, dove parte il sentiero 839A",
+    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

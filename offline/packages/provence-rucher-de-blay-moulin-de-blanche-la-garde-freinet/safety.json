@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "trailId": "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet",
-  "generatedAt": "2026-12-19T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 4,
     "ascentM": 180,
-    "highestPointM": 347,
+    "highestPointM": 348,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
-    "shadePercent": 0
+    "shadePercent": 62
   },
   "trailhead": {
-    "lat": 43.328584,
-    "lng": 6.457145,
+    "lat": 43.319574,
+    "lng": 6.467929,
     "label": "The free Saint-Joseph car park in La Garde-Freinet, the published start"
   },
   "waypoints": [],
@@ -38,7 +38,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-19",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],

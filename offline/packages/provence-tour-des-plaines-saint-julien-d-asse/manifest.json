@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-des-plaines-saint-julien-d-asse",
   "name": "Plaines d’Entrevennes loop from Saint-Julien-d’Asse",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:08:03.601Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.510Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 351420,
@@ -233,7 +233,7 @@
       "label": "Plaines d’Entrevennes loop from Saint-Julien-d’Asse safety information",
       "url": "safety.json",
       "bytes": 2487,
-      "sha256": "2db31c27f643bd40c0b1826ba341ac2b069de90bf3d35201c55bf0e33418c9b8"
+      "sha256": "20a5764f6127ce088edb2e4f42967f33ab71076b84fa980e156def47565044c9"
     }
   ]
 }

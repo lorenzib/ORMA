@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Usseglio, where CAI path 140A starts": "Usseglio, dove parte il sentiero CAI 140A",
-  "Route map of Cava di lose from Usseglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Usseglio alla Cava di lose: il tracciato e la salita, disegnati da ORMA",
+  "Old stone houses on a steep green meadow, with larches and a rocky mountainside behind": "Vecchie case in pietra su un ripido prato verde, con larici e un versante roccioso sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Usseglio, at about 1,281 m; there is a car park. The red and white signs for CAI path 140A start here.": "Parti da Usseglio, a circa 1.281 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 140A.",
   "Follow the signs for CAI path 140A past San Michele, Perinera, Puntasat and Culat to Cava di lose. Come back the same way.": "Segui i segnavia del sentiero CAI 140A passando per San Michele, Perinera, Puntasat e Culat fino alla Cava di lose. Torna per la stessa via.",
   "CAI path 140A signs at Usseglio; San Michele; Perinera; Puntasat; Culat; Cava di lose; back the same way.": "Segnavia del sentiero CAI 140A a Usseglio; San Michele; Perinera; Puntasat; Culat; Cava di lose; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Quagliera on its meadows above Usseglio, near the walk": "La frazione di Quagliera sui suoi prati sopra Usseglio, vicino alla passeggiata"
 });

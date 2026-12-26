@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Angrogna, where waymarked path 143 starts": "Angrogna, dove parte il sentiero 143",
-  "Route map of Rifugio Vaccera from Angrogna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Angrogna al Rifugio Vaccera: il tracciato e la salita, disegnati da ORMA",
+  "A rounded mountain covered in golden autumn larches, framed by branches": "Una montagna tondeggiante coperta di larici dorati d’autunno, incorniciata da rami",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Angrogna, at about 761 m; there is a car park. The red and white signs for waymarked path 143 start here.": "Parti da Angrogna, a circa 761 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 143.",
   "Follow the signs for waymarked path 143 past Tempio Valdese, Bastia, Vernè and Piattaforma panoramica sud to Rifugio Vaccera. Come back the same way.": "Segui i segnavia del sentiero 143 passando per Tempio Valdese, Bastia, Vernè e Piattaforma panoramica sud fino al Rifugio Vaccera. Torna per la stessa via.",
   "Waymarked path 143 signs at Angrogna; Tempio Valdese; Bastia; Vernè; Piattaforma panoramica sud; Rifugio Vaccera; back the same way.": "Segnavia del sentiero 143 ad Angrogna; Tempio Valdese; Bastia; Vernè; Piattaforma panoramica sud; Rifugio Vaccera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Castelletto, near the walk to Rifugio Vaccera": "Il Monte Castelletto, vicino al percorso verso il Rifugio Vaccera"
 });

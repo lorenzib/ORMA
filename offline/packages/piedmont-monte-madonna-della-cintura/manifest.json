@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-monte-madonna-della-cintura",
-  "name": "Madonna della Cintura from Monte",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:22.738Z",
+  "name": "Monte to the path VH2 junction",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.481Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 401629,
+  "packageBytes": 401619,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8198,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Madonna della Cintura from Monte OSM offline map",
+      "label": "Monte to the path VH2 junction OSM offline map",
       "url": "map.svg",
-      "bytes": 187856,
-      "sha256": "36ca8ea2421a92f29ed2e9d479eb2ecf2eab756ad969c8220735ccd6ee2cabb6"
+      "bytes": 187852,
+      "sha256": "da6ef0dae0be6ed90218157cc524273761abeeba82ad00f9bc1b23a0b87f6611"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Madonna della Cintura from Monte route",
+      "label": "Monte to the path VH2 junction route",
       "url": "route.geojson",
-      "bytes": 17787,
-      "sha256": "fc79c6b7e18d4402aa987b3545b564389ac28597a38a778095d8e73c94de5d45"
+      "bytes": 17785,
+      "sha256": "8b06544f7b0e52291bbb03421651a57d611e59123a3226be99b22103567844b5"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Madonna della Cintura from Monte routable footpath corridor",
+      "label": "Monte to the path VH2 junction routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 72219,
       "sha256": "6f77554f71faae39b469128b5b7972324e3d777fd632fcebf82eca56c8e0447d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Madonna della Cintura from Monte stored route elevation profile",
+      "label": "Monte to the path VH2 junction stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 923,
       "sha256": "132422973dbc00913bdf4cb22d13dde289bc2a01b0e1b97fe4ba28d504a09521"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Madonna della Cintura from Monte safety information",
+      "label": "Monte to the path VH2 junction safety information",
       "url": "safety.json",
-      "bytes": 1611,
-      "sha256": "05702502bc02fe0a7f2430afeb0e99a74516437764aeb5eea35e5e89b9f3db5b"
+      "bytes": 1607,
+      "sha256": "e9b4bf16eedf3545247d2e7b4f14b69522fd74199e61f64a8d771409b7af0e16"
     }
   ]
 }

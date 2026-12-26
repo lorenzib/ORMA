@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-pioi-oratorio-di-san-rocco",
-  "name": "Oratorio di San Rocco from Pioi",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:54.408Z",
+  "name": "Alpe Baulina from Pioi",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.259Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 275224,
+  "packageBytes": 275106,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10485,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Oratorio di San Rocco from Pioi OSM offline map",
+      "label": "Alpe Baulina from Pioi OSM offline map",
       "url": "map.svg",
-      "bytes": 73722,
-      "sha256": "129100d33811696eb2c90f5778a0fe87ad2d986d6e466237e20b8d87da9e1db9"
+      "bytes": 73704,
+      "sha256": "497bfb339299743db0b7321178ea8980922bb9d1e5feab2ef4892a124b9cddb7"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Oratorio di San Rocco from Pioi route",
+      "label": "Alpe Baulina from Pioi route",
       "url": "route.geojson",
-      "bytes": 39566,
-      "sha256": "6705e0eba81750e0a83e5d6ee15d58ad25247f42b16bc8f02e6b84e42a453049"
+      "bytes": 39557,
+      "sha256": "24c1047a6d78451da8cc98074fd52d61c1e8e714772fa19727065d424b222cac"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Oratorio di San Rocco from Pioi routable footpath corridor",
+      "label": "Alpe Baulina from Pioi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 38035,
       "sha256": "04d60540f86f19ce878f02945d2849755a33f7ee9aa5645672832651a4c94a7d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Oratorio di San Rocco from Pioi stored route elevation profile",
+      "label": "Alpe Baulina from Pioi stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 932,
       "sha256": "097eba9f942faa4221a9e7711b6084e05109d33498c77a1a087f08eb8e6ba5ad"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Oratorio di San Rocco from Pioi safety information",
+      "label": "Alpe Baulina from Pioi safety information",
       "url": "safety.json",
-      "bytes": 1736,
-      "sha256": "6731ed210ad2c3c5071fa6df88f7166c8ee865516061a7ee3fe41609f8451a44"
+      "bytes": 1645,
+      "sha256": "518de978226a31c6a3f4040d6f12ac92eeb2037edea4f0b420739a78af5a06e5"
     }
   ]
 }

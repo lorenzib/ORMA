@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-mazet-lac-artificiel-de-roaffan",
+  "distanceKm": 4,
+  "ascentM": 146,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1065
+    },
+    {
+      "km": 0.3,
+      "elev": 1080
+    },
+    {
+      "km": 0.6,
+      "elev": 1117
+    },
+    {
+      "km": 1,
+      "elev": 1150
+    },
+    {
+      "km": 1.2,
+      "elev": 1172
+    },
+    {
+      "km": 1.5,
+      "elev": 1191
+    },
+    {
+      "km": 1.8,
+      "elev": 1220
+    },
+    {
+      "km": 2.1,
+      "elev": 1223
+    },
+    {
+      "km": 2.4,
+      "elev": 1195
+    },
+    {
+      "km": 2.7,
+      "elev": 1167
+    },
+    {
+      "km": 3.1,
+      "elev": 1145
+    },
+    {
+      "km": 3.3,
+      "elev": 1117
+    },
+    {
+      "km": 3.6,
+      "elev": 1082
+    },
+    {
+      "km": 4,
+      "elev": 1066
+    }
+  ]
+}

@@ -259,6 +259,27 @@
       ],
       "line": "From late June to early September the Val di Rabbi road above Rabbi Bagni is closed to traffic, so cars cannot reach the Fontanon car park where this walk starts. Take the Stelviobus Rabbi shuttle (line 3) to the Fontanon stop, or walk up from Rabbi Bagni in about 1 hour (not in the walk’s figures). The tourist board gives no exact dates.",
       "monthNote": "In {month} the road to the Fontanon car park is closed to cars: take the Stelviobus Rabbi shuttle to the Fontanon stop, or walk up from Rabbi Bagni in about 1 hour."
+    },
+    "giacopiane-road": {
+      "operator": "Comune di Borzonasca",
+      "url": "https://borzonasca.halleyegov.it/novita/notizie/novita_144.html",
+      "accessedAt": "2026-12-25",
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "line": "Cars need a ticket to drive up to Lago di Giacopiane: visitors buy a day ticket online (Geoticket) or at the Borzonasca town offices, €5 in 2026. The road is closed to visitors during red weather, snow or wind alerts.",
+      "monthNote": "In {month} cars need a ticket to drive up to Lago di Giacopiane."
     }
   },
   "trails": {
@@ -485,6 +506,26 @@
     "hautes-alpes-les-ollieux-col-de-la-coupa": {
       "dogRules": [
         "reallon-alpages-summer"
+      ]
+    },
+    "lombardy-zoanno-case-plazzola": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-chiesa-di-san-erasmo-torrente-val-cancano": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-san-martino-serravalle-rocca-di-serravalle": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "liguria-osm-lago-di-giacopiane-loop": {
+      "access": [
+        "giacopiane-road"
       ]
     }
   },

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-piaro-oratorio-di-sant-antonio-abate",
-  "name": "Oratorio di Sant'Antonio Abate from Piaro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:53.259Z",
+  "name": "Piaro to the path E28 junction near Alpe Castelletto Cravile",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.456Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408125,
+  "packageBytes": 408226,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66563,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Oratorio di Sant'Antonio Abate from Piaro OSM offline map",
+      "label": "Piaro to the path E28 junction near Alpe Castelletto Cravile OSM offline map",
       "url": "map.svg",
-      "bytes": 175740,
-      "sha256": "f927940194ea8e66097cd6b6a6bb0c962539878d90c7f4023e91c1c71645cd04"
+      "bytes": 175778,
+      "sha256": "10f422c1b58bec6ad3d0c12b3f52a62c34a0b6b974038e7e558d8ab18b53dc66"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Oratorio di Sant'Antonio Abate from Piaro route",
+      "label": "Piaro to the path E28 junction near Alpe Castelletto Cravile route",
       "url": "route.geojson",
-      "bytes": 23180,
-      "sha256": "b5b5378632e8eec2721f15a6528b091d35469eb6e41fed318abe6d65a994ccbd"
+      "bytes": 23199,
+      "sha256": "296e60432be181b7874e8e147215dec9f6f905deeb5757755dc826b14d6b054a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Oratorio di Sant'Antonio Abate from Piaro routable footpath corridor",
+      "label": "Piaro to the path E28 junction near Alpe Castelletto Cravile routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 85261,
       "sha256": "bf29d833e33af329b52ba19ef0a16bcce12f822a610b0dbbc85bc8c1705c60cf"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Oratorio di Sant'Antonio Abate from Piaro stored route elevation profile",
+      "label": "Piaro to the path E28 junction near Alpe Castelletto Cravile stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 956,
       "sha256": "0a76fdb800be98056ee241a345591ffe02c42bdca60080584741df3ab02cd41c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Oratorio di Sant'Antonio Abate from Piaro safety information",
+      "label": "Piaro to the path E28 junction near Alpe Castelletto Cravile safety information",
       "url": "safety.json",
-      "bytes": 1755,
-      "sha256": "1038e5d2fd6a72ef2907b3df679226756e100a6867043a6041224c84080d4aa4"
+      "bytes": 1799,
+      "sha256": "2df9b51bc697947eaca07de4cdf038a884e7f38bd490d6c602f3023095c2c6dd"
     }
   ]
 }

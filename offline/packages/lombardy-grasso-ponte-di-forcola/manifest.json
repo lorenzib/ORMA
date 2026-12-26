@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-grasso-ponte-di-forcola",
   "name": "Ponte di Forcola from Grasso",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:29.068Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.486Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 669774,
+  "packageBytes": 669701,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89168,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ponte di Forcola from Grasso safety information",
       "url": "safety.json",
-      "bytes": 1732,
-      "sha256": "b97dad46f8bebeba79b718ac63184e4476cb84f993cb5ca0aa9c3752d3e06e33"
+      "bytes": 1659,
+      "sha256": "5772005cfc757ddc39ac8bf814cca51163b6bffecec7ed5d5af15fa2d7aaa3c0"
     }
   ]
 }

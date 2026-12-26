@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-buggiano-s-p-20-il-convento-575",
-  "name": "Il Convento from Buggiano",
-  "version": "2026.12.18-beta.1",
-  "generatedAt": "2026-12-18T04:48:44.830Z",
+  "name": "Fruzzi from Buggiano",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:28:16.137Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 907891,
+  "packageBytes": 907868,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.07238,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Il Convento from Buggiano OSM offline map",
+      "label": "Fruzzi from Buggiano OSM offline map",
       "url": "map.svg",
-      "bytes": 635526,
-      "sha256": "6b3b8a4d2386e6f9bce6ac1db1dc39e1061051247d338da9d1dba3c29d96fde2"
+      "bytes": 635516,
+      "sha256": "d9430c1ad49b597e098a648de3c236beabfaed0fae8a674626d6261b83345da0"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Il Convento from Buggiano route",
+      "label": "Fruzzi from Buggiano route",
       "url": "route.geojson",
-      "bytes": 41890,
-      "sha256": "532a1842d9378f8efffe84b1d644622efe29b33abc4b48fdad84ab16ff400f8b"
+      "bytes": 41885,
+      "sha256": "6ba1bb574b628a68101a93761e1b71d06e82e78c6d17406e723a2ecbbed83eec"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Il Convento from Buggiano routable footpath corridor",
+      "label": "Fruzzi from Buggiano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 106382,
-      "sha256": "6bfc64c74506307e5a8055bb3c56a3d9d24dada319ec0fd16e4c2b0ed90d36d8"
+      "sha256": "7f000430611e1e451b6d765c379845a2baf5618a23243bd14cfbd88bd1f2401f"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Il Convento from Buggiano stored route elevation profile",
+      "label": "Fruzzi from Buggiano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 940,
       "sha256": "4edf2e3c825267c914a1fcc950d7703fcd4fd4bc54d223a13a8f3f65ab9aeaf2"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Il Convento from Buggiano safety information",
+      "label": "Fruzzi from Buggiano safety information",
       "url": "safety.json",
-      "bytes": 1920,
-      "sha256": "d92cc4d1c2554da525a48a7cd1505a31833e44ce76c298733684f979d00f6522"
+      "bytes": 1912,
+      "sha256": "08c9dea3ff1953fbbd20030eafa073183a789a38f1e52c174fafdfe05b978842"
     }
   ]
 }

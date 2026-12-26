@@ -7,12 +7,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Plan de Lognan, Courmayeur, where waymarked path 12 starts": "Plan de Lognan, Courmayeur, dove parte il sentiero 12",
-  "Route map of Rifugio Elisabetta Soldini Montanaro from Plan de Lognan: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Plan de Lognan al Rifugio Elisabetta Soldini Montanaro: il tracciato e la salita, disegnati da ORMA",
+  "Two white streams tumble down green slopes and rocks and join at the bottom.": "Due torrenti bianchi scendono tra pendii verdi e rocce e si uniscono in basso.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan de Lognan (Courmayeur), at about 1,674 m. The red and white signs for waymarked path 12 start here.": "Parti dal Plan de Lognan (Courmayeur), a circa 1.674 m. Qui partono i segnavia bianco-rossi del sentiero 12.",
   "Follow the signs for waymarked path 12 past Lex Blanche to Rifugio Elisabetta Soldini Montanaro. Come back the same way.": "Segui i segnavia del sentiero 12 passando per Lex Blanche fino al Rifugio Elisabetta Soldini Montanaro. Torna per la stessa via.",
   "Waymarked path 12 signs at Plan de Lognan; Lex Blanche; Rifugio Elisabetta Soldini Montanaro; back the same way.": "Segnavia del sentiero 12 al Plan de Lognan; Lex Blanche; Rifugio Elisabetta Soldini Montanaro; ritorno per la stessa via.",
   "Fountain": "Fontana",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountain streams on the way up to Rifugio Elisabetta, near the walk": "Torrenti di montagna sulla salita al Rifugio Elisabetta, vicino al percorso"
 });

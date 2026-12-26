@@ -1,0 +1,15 @@
+// lombardy-baita-san-gemolo-cappella-s-maria-della-croce in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 476 from Baita San Gemolo up through the woods past Passo del Vescovo, Madonna delle Grazie and Montallegro to Cappella S. Maria della Croce, and back the same way": "il sentiero 476 dalla Baita San Gemolo nel bosco passando per Passo del Vescovo, Madonna delle Grazie e Montallegro fino alla Cappella S. Maria della Croce, e ritorno per la stessa via",
+  "Waymarked path 476 from Baita San Gemolo up through the woods past Passo del Vescovo, Madonna delle Grazie and Montallegro to Cappella S. Maria della Croce, and back the same way: 7.4 km there and back with 285 m of climb, about 2 h 35.": "Il sentiero 476 dalla Baita San Gemolo nel bosco passando per Passo del Vescovo, Madonna delle Grazie e Montallegro fino alla Cappella S. Maria della Croce, e ritorno per la stessa via: 7,4 km andata e ritorno con 285 m di dislivello, circa 2 h 35.",
+  "Start at Baita San Gemolo: 3.7 km and about 208 m up to Cappella S. Maria della Croce, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalla Baita San Gemolo: 3,7 km e circa 208 m di salita fino alla Cappella S. Maria della Croce, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "The path crosses or follows a road for about 100 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Baita San Gemolo, Valganna, where waymarked path 476 starts": "Baita San Gemolo, Valganna, dove parte il sentiero 476",
+  "A broad wooded mountain with pale rock bands rises above forested hills.": "Un’ampia montagna boscosa con fasce di roccia chiara si alza sopra colline coperte di boschi.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Baita San Gemolo (Valganna), at about 468 m. The red and white signs for waymarked path 476 start here.": "Parti dalla Baita San Gemolo (Valganna), a circa 468 m. Qui partono i segnavia bianco-rossi del sentiero 476.",
+  "Follow the signs for waymarked path 476 past Passo del Vescovo, Madonna delle Grazie and Montallegro to Cappella S. Maria della Croce. Come back the same way.": "Segui i segnavia del sentiero 476 passando per Passo del Vescovo, Madonna delle Grazie e Montallegro fino alla Cappella S. Maria della Croce. Torna per la stessa via.",
+  "Waymarked path 476 signs at Baita San Gemolo; Passo del Vescovo; Madonna delle Grazie; Montallegro; Cappella S. Maria della Croce; back the same way.": "Segnavia del sentiero 476 alla Baita San Gemolo; Passo del Vescovo; Madonna delle Grazie; Montallegro; Cappella S. Maria della Croce; ritorno per la stessa via.",
+  "Campo dei Fiori seen from Monte Monarco, near the walk": "Il Campo dei Fiori visto dal Monte Monarco, vicino al percorso"
+});

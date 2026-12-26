@@ -1,0 +1,16 @@
+// lombardy-mapello-monte-canto in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 891 from Mapello up through woods and clearings past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto, and back the same way": "il sentiero CAI 891 da Mapello tra boschi e radure passando per Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio e Canto fino al Monte Canto, e ritorno per la stessa via",
+  "CAI path 891 from Mapello up through woods and clearings past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto, and back the same way: 15.2 km there and back with 559 m of climb, about 5 h 15.": "Il sentiero CAI 891 da Mapello tra boschi e radure passando per Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio e Canto fino al Monte Canto, e ritorno per la stessa via: 15,2 km andata e ritorno con 559 m di dislivello, circa 5 h 15.",
+  "Start at Mapello: 7.6 km and about 495 m up to Monte Canto, then the same way back, about 5 h 15 in all, measured by ORMA. Part shaded, part open.": "Parti da Mapello: 7,6 km e circa 495 m di salita fino al Monte Canto, poi ritorno per la stessa via, circa 5 h 15 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 0.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Mapello, where CAI path 891 starts": "Mapello, dove parte il sentiero CAI 891",
+  "A grassy slope above a dark wooded ridge and a wide hazy plain": "Un pendio erboso sopra una cresta boscosa scura e un’ampia pianura velata",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Mapello, at about 253 m. The red and white signs for CAI path 891 start here.": "Parti da Mapello, a circa 253 m. Qui partono i segnavia bianco-rossi del sentiero CAI 891.",
+  "Follow the signs for CAI path 891 past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto. Come back the same way.": "Segui i segnavia del sentiero CAI 891 passando per Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio e Canto fino al Monte Canto. Torna per la stessa via.",
+  "CAI path 891 signs at Mapello; Santuario della Madonna di Prada; Cà Bolis; Abbazia Rettoria di Sant'Egidio; Canto; Monte Canto; back the same way.": "Segnavia del sentiero CAI 891 a Mapello; Santuario della Madonna di Prada; Cà Bolis; Abbazia Rettoria di Sant'Egidio; Canto; Monte Canto; ritorno per la stessa via.",
+  "The wooded ridge of Monte Canto and the plain beyond, near the walk": "La cresta boscosa del Monte Canto e la pianura oltre, vicino al percorso"
+});

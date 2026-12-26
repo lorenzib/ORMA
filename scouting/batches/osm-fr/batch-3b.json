@@ -876,12 +876,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Pra de l'Ase",
+   "name": "Aire du Grand Pré",
    "parking": false
   },
   "dest": {
-   "name": "Aire du Grand Pré",
-   "kind": "to-tag",
+   "name": "Pra de l'Ase",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -915,9 +915,9 @@
   "e0": 786,
   "e1": 782,
   "id": "hautes-alpes-pra-de-l-ase-aire-du-grand-pre",
-  "slug": "aire-du-grand-pre-from-pra-de-l-ase",
+  "slug": "pra-de-l-ase-from-aire-du-grand-pre",
   "valley": "Embrunais – Serre-Ponçon",
-  "area": "Pra de l'Ase – Aire du Grand Pré (Chorges)",
+  "area": "Aire du Grand Pré – Pra de l'Ase (Chorges)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1205,7 +1205,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 43,
   "lanePct": 14,
   "mainm": 0,
   "trackPct": 0,
@@ -1252,7 +1252,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12215356,
@@ -1618,8 +1619,8 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 4.0,
-  "km1": 2.0,
+  "km": 4,
+  "km1": 2,
   "up": 193,
   "up1": 182,
   "timeMin": 92,
@@ -1742,12 +1743,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Col de Barteaux",
+   "name": "Col de Granon",
    "parking": false
   },
   "dest": {
-   "name": "Col de Granon",
-   "kind": "to-tag",
+   "name": "Col de Barteaux",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1776,9 +1777,9 @@
   "e0": 2403,
   "e1": 2383,
   "id": "hautes-alpes-col-de-barteaux-col-de-granon",
-  "slug": "col-de-granon-from-col-de-barteaux",
+  "slug": "col-de-barteaux-from-col-de-granon",
   "valley": "Briançonnais – Guisane",
-  "area": "Col de Barteaux – Col de Granon (Saint-Chaffrey)",
+  "area": "Col de Granon – Col de Barteaux (Saint-Chaffrey)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2080,7 +2081,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 51,
   "lanePct": 18,
   "mainm": 0,
   "trackPct": 36,
@@ -2134,7 +2135,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 19065724,
@@ -2452,8 +2454,8 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 8.0,
-  "km1": 8.0,
+  "km": 8,
+  "km1": 8,
   "up": 468,
   "up1": 468,
   "timeMin": 209,
@@ -2816,12 +2818,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Canal de Rouchas Frach",
+   "name": "Notre Dame du Berceau",
    "parking": false
   },
   "dest": {
-   "name": "Notre Dame du Berceau",
-   "kind": "to-tag",
+   "name": "Canal de Rouchas Frach",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2852,9 +2854,9 @@
   "e0": 2227,
   "e1": 2266,
   "id": "hautes-alpes-canal-de-rouchas-frach-notre-dame-du-berceau",
-  "slug": "notre-dame-du-berceau-from-canal-de-rouchas-frach",
+  "slug": "canal-de-rouchas-frach-from-notre-dame-du-berceau",
   "valley": "Queyras – Guillestrois",
-  "area": "Canal de Rouchas Frach – Notre Dame du Berceau (Molines-en-Queyras)",
+  "area": "Notre Dame du Berceau – Canal de Rouchas Frach (Molines-en-Queyras)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2924,7 +2926,7 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 3.0,
+  "km": 3,
   "km1": 1.5,
   "up": 35,
   "up1": 20,
@@ -3215,12 +3217,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Clot des Naïs",
+   "name": "Les Paras",
    "parking": false
   },
   "dest": {
-   "name": "Les Paras",
-   "kind": "to-tag",
+   "name": "Clot des Naïs",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -3249,9 +3251,9 @@
   "e0": 1623,
   "e1": 1831,
   "id": "hautes-alpes-clot-des-nais-les-paras",
-  "slug": "les-paras-from-clot-des-nais",
+  "slug": "clot-des-nais-from-les-paras",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Clot des Naïs – Les Paras (Ancelle)",
+  "area": "Les Paras – Clot des Naïs (Ancelle)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -3288,12 +3290,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Les Maisons Neuves",
+   "name": "Pont de Rubrent",
    "parking": false
   },
   "dest": {
-   "name": "Pont de Rubrent",
-   "kind": "to-tag",
+   "name": "Les Maisons Neuves",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -3324,9 +3326,9 @@
   "e0": 1566,
   "e1": 1635,
   "id": "hautes-alpes-les-maisons-neuves-pont-de-rubrent",
-  "slug": "pont-de-rubrent-from-les-maisons-neuves",
+  "slug": "les-maisons-neuves-from-pont-de-rubrent",
   "valley": "Queyras – Guillestrois",
-  "area": "Les Maisons Neuves – Pont de Rubrent (Abriès-Ristolas)",
+  "area": "Pont de Rubrent – Les Maisons Neuves (Abriès-Ristolas)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -3694,7 +3696,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 1,
+  "shade": 73,
   "lanePct": 26,
   "mainm": 0,
   "trackPct": 74,
@@ -3743,7 +3745,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 18895468,
@@ -3762,8 +3765,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Villargaudin L'Auche",
-   "kind": "to-tag",
+   "name": "Le Queyron Clos la Chalp",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -3811,9 +3814,9 @@
   "e0": 1616,
   "e1": 1982,
   "id": "hautes-alpes-villargaudin-villargaudin-l-auche",
-  "slug": "villargaudin-l-auche-from-villargaudin",
+  "slug": "le-queyron-clos-la-chalp-from-villargaudin",
   "valley": "Queyras – Guillestrois",
-  "area": "Villargaudin – Villargaudin L'Auche (Arvieux)",
+  "area": "Villargaudin – Le Queyron Clos la Chalp (Arvieux)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",

@@ -31,5 +31,6 @@ module.exports = {
     header: () => 'new-trail Tuscany, waymarked paths (OSM) batch 8',
   },
   countNote: 'with walks on the CAI paths of the Tuscan Apennines.',
+  corrects: ['tuscany-osm-rosia-tonni'], // first built in batch 6, same line and figures
   walks,
 };

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-langra-grangia-dell-orgiera",
   "name": "Grangia dell'Orgiera from Langra",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:44:02.047Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.040Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 305143,
@@ -233,7 +233,7 @@
       "label": "Grangia dell'Orgiera from Langra safety information",
       "url": "safety.json",
       "bytes": 2041,
-      "sha256": "07d349f891919d891b46eb4547e68bb66bb943f2580a48b2f450aff7a49ef2ed"
+      "sha256": "2af54040a6328ab69f692c2eafbeee9ffc230b8a84b5508ece2e40ac8dce19fd"
     }
   ]
 }

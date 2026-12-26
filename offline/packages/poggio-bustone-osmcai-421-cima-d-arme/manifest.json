@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "poggio-bustone-osmcai-421-cima-d-arme",
   "name": "Cima d'Arme from Poggio Bustone",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:25:57.965Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.652Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 642450,
@@ -233,7 +233,7 @@
       "label": "Cima d'Arme from Poggio Bustone safety information",
       "url": "safety.json",
       "bytes": 2427,
-      "sha256": "46d3a78b181527acae3b8ce6747049250869067a3820ebd02571bd1c3e768f36"
+      "sha256": "e3d87d01cf0e07c66d158e1d4bcf72670fb5a564e85be933685722572d6d96f8"
     }
   ]
 }

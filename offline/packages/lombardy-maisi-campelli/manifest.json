@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-maisi-campelli",
   "name": "Campelli from Maisi",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:59.411Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.407Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 603395,
+  "packageBytes": 603396,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12773,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Campelli from Maisi safety information",
       "url": "safety.json",
-      "bytes": 1994,
-      "sha256": "b09df2b3aa9be70d2a3734bc982424ab15f48b51cbe271e48ab00624a6821467"
+      "bytes": 1995,
+      "sha256": "2210faacc3ea5530be245633e266ef7a3e6d1ca231b61d4ced4d05dfdcde98ae"
     }
   ]
 }

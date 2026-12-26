@@ -1086,6 +1086,41 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
+    // Photo requests: one per walk, updated as somebody claims it and finds a
+    // photograph. A ready photo needs a link, a credit and terms of use. The
+    // record publishes nothing; the site changes only through a pull request.
+    match /backofficePhotoRequests/{trailId} {
+      allow get, list: if isModerator();
+      allow create, update: if isModerator()
+        && isTrailId(trailId)
+        && request.resource.data.keys().hasOnly([
+          'contractVersion', 'type', 'trailId', 'trailName', 'status', 'licence',
+          'photoUrl', 'credit', 'note', 'updatedAt', 'updatedBy', 'publicMutationAllowed'
+        ])
+        && request.resource.data.contractVersion == '1.0.0'
+        && request.resource.data.type == 'photo-request'
+        && request.resource.data.trailId == trailId
+        && isShortString(request.resource.data.trailName, 160)
+        && request.resource.data.status in ['open', 'claimed', 'photo-ready', 'cant-get']
+        && request.resource.data.licence in ['', 'own-photo', 'permission', 'cc0', 'cc-by', 'cc-by-sa']
+        && request.resource.data.photoUrl is string
+        && request.resource.data.photoUrl.size() <= 1000
+        && (request.resource.data.photoUrl == ''
+          || request.resource.data.photoUrl.matches('^https://.+'))
+        && request.resource.data.credit is string
+        && request.resource.data.credit.size() <= 200
+        && request.resource.data.note is string
+        && request.resource.data.note.size() <= 1500
+        && (request.resource.data.status != 'photo-ready'
+          || (request.resource.data.photoUrl != ''
+            && request.resource.data.credit != ''
+            && request.resource.data.licence != ''))
+        && request.resource.data.updatedAt == request.time
+        && request.resource.data.updatedBy == request.auth.uid
+        && request.resource.data.publicMutationAllowed == false;
+      allow delete: if false;
+    }
+
     match /backofficeDossierReviews/{reviewId} {
       allow get, list: if isModerator();
       allow create: if isModerator()

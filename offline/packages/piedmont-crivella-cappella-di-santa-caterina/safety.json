@@ -10,7 +10,7 @@
     "highestPointM": 1270,
     "expectedDuration": "1 h 45 min",
     "difficulty": "Hard",
-    "shadePercent": 6
+    "shadePercent": 84
   },
   "trailhead": {
     "lat": 44.269009,
@@ -40,7 +40,7 @@
     }
   ],
   "textIt": {
-    "Cappella di Santa Caterina from Crivella": "Da Crivella alla Cappella di Santa Caterina",
+    "Crivella to the path B02 junction near Rocca Gasa": "Da Crivella al bivio col sentiero B02 presso Rocca Gasa",
     "Crivella, Viola, where waymarked path B02B starts": "Crivella, Viola, dove parte il sentiero B02B",
     "About 3.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }

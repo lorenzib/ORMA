@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-saint-auxile",
   "name": "Chapelle Saint-Auxile loop from Callas",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:12.528Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.622Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 549863,
@@ -233,7 +233,7 @@
       "label": "Chapelle Saint-Auxile loop from Callas safety information",
       "url": "safety.json",
       "bytes": 3419,
-      "sha256": "6477ad138df92ae1232da0b8cf4b8f3829c27b4631cedbdc9469ee360fa0cc18"
+      "sha256": "40bcce568e6b7b8801bb82fcadd2468f13e21e14b8bca75b842c4f3d62f30574"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 7.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 7,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Morca, Varallo, where waymarked path 609 starts": "Morca, Varallo, dove parte il sentiero 609",
-  "Route map of Selletto from Morca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Morca a Selletto: il tracciato e la salita, disegnati da ORMA",
+  "A suspension bridge with stone piers over a river below wooded mountains.": "Un ponte sospeso con pilastri in pietra su un fiume sotto montagne boscose.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Morca (Varallo), at about 496 m. The red and white signs for waymarked path 609 start here.": "Parti da Morca (Varallo), a circa 496 m. Qui partono i segnavia bianco-rossi del sentiero 609.",
   "Follow the signs for waymarked path 609 past Chiesa parrocchiale di San Lorenzo, La Gula, Rondo and Dorcia to Selletto. Come back the same way.": "Segui i segnavia del sentiero 609 passando per Chiesa parrocchiale di San Lorenzo, La Gula, Rondo e Dorcia fino a Selletto. Torna per la stessa via.",
   "Waymarked path 609 signs at Morca; Chiesa parrocchiale di San Lorenzo; La Gula; Rondo; Dorcia; Selletto; back the same way.": "Segnavia del sentiero 609 a Morca; Chiesa parrocchiale di San Lorenzo; La Gula; Rondo; Dorcia; Selletto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Morca suspension bridge over the Sesia at Varallo, near the walk": "Il ponte pensile di Morca sul Sesia a Varallo, vicino al percorso"
 });

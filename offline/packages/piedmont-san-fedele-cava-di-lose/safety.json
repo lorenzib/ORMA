@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-fedele-cava-di-lose",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 426,
+    "highestPointM": 1668,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.232683,
+    "lng": 7.222248,
+    "label": "San Fedele, Usseglio, where CAI path 140 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cava di lose from San Fedele": "Da San Fedele alla Cava di lose",
+    "San Fedele, Usseglio, where CAI path 140 starts": "San Fedele, Usseglio, dove parte il sentiero CAI 140",
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

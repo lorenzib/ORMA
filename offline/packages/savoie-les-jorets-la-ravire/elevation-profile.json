@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-jorets-la-ravire",
+  "distanceKm": 2.7,
+  "ascentM": 62,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1731
+    },
+    {
+      "km": 0.2,
+      "elev": 1737
+    },
+    {
+      "km": 0.4,
+      "elev": 1738
+    },
+    {
+      "km": 0.6,
+      "elev": 1739
+    },
+    {
+      "km": 0.8,
+      "elev": 1768
+    },
+    {
+      "km": 1,
+      "elev": 1771
+    },
+    {
+      "km": 1.2,
+      "elev": 1754
+    },
+    {
+      "km": 1.4,
+      "elev": 1755
+    },
+    {
+      "km": 1.6,
+      "elev": 1769
+    },
+    {
+      "km": 1.7,
+      "elev": 1772
+    },
+    {
+      "km": 1.9,
+      "elev": 1769
+    },
+    {
+      "km": 2,
+      "elev": 1739
+    },
+    {
+      "km": 2.2,
+      "elev": 1730
+    },
+    {
+      "km": 2.3,
+      "elev": 1737
+    },
+    {
+      "km": 2.5,
+      "elev": 1734
+    },
+    {
+      "km": 2.7,
+      "elev": 1733
+    }
+  ]
+}

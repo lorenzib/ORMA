@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazzo-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from Piazzo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:10.102Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.557Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1291826,
+  "packageBytes": 1291827,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75734,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Rocco from Piazzo safety information",
       "url": "safety.json",
-      "bytes": 1620,
-      "sha256": "081d84313edd15bba9f634e199adb379baacc0ab31d112608802272d8d0a9865"
+      "bytes": 1621,
+      "sha256": "4defc447ac68be6a7f9c366b433c0d6afebf8a24b3d16e3669bd5323df900b84"
     }
   ]
 }

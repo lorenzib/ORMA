@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "vallemaio-osmcai-975b-sella-costa-carosa-monte-maio",
   "name": "Sella Costa Carosa from Vallemaio",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:14:58.148Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.374Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 251412,
@@ -233,7 +233,7 @@
       "label": "Sella Costa Carosa from Vallemaio safety information",
       "url": "safety.json",
       "bytes": 1688,
-      "sha256": "78ad50e0abcd77d2786b818280c7cad33ab1900bd04b94a91a07a6cfb0a6c853"
+      "sha256": "5dd8f8477c373f01bb0ae380efcaeae4154199c7ceae2c25c087374c08250e88"
     }
   ]
 }

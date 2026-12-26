@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-beaumont-de-pertuis-collines",
   "name": "Wooded hills and farmland loop from Beaumont-de-Pertuis",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:05:43.071Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.377Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 823137,
+  "packageBytes": 823138,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.73298,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Wooded hills and farmland loop from Beaumont-de-Pertuis safety information",
       "url": "safety.json",
-      "bytes": 2655,
-      "sha256": "7831151332e2498e23d07ac9fc448518cf5d32295e6cf20910a1bd5f800c04b4"
+      "bytes": 2656,
+      "sha256": "7ae7c81c3000a6ec68bfa21191cf918f9201993789b0eeadcf054a998f022fdb"
     }
   ]
 }

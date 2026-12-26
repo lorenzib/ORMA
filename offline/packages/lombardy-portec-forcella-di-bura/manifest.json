@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-portec-forcella-di-bura",
-  "name": "Forcella di Bura from Portec",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:08.859Z",
+  "name": "Portec to the path 592C junction near the Chignolo dam",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:48.238Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 819321,
+  "packageBytes": 819385,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83644,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Forcella di Bura from Portec OSM offline map",
+      "label": "Portec to the path 592C junction near the Chignolo dam OSM offline map",
       "url": "map.svg",
-      "bytes": 547344,
-      "sha256": "f4fa35abe5c5ad697d542a76b99e8b27cbae50d5d1739c4d83d6c6a78d60a09c"
+      "bytes": 547396,
+      "sha256": "45a606267b78bd7b937d47dca8954b00371e4e7706f6ddf539a83f7bed2ab3c6"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Forcella di Bura from Portec route",
+      "label": "Portec to the path 592C junction near the Chignolo dam route",
       "url": "route.geojson",
-      "bytes": 32194,
-      "sha256": "6f143889b9dfbec0ba618b69466e5306b4268f6b7c4fef59075f9a35184a365b"
+      "bytes": 32220,
+      "sha256": "074011b994dc0dc69fe8bd0f3f4a37c355812f843f61346a6db0f794d2c61214"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Forcella di Bura from Portec routable footpath corridor",
+      "label": "Portec to the path 592C junction near the Chignolo dam routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 115831,
       "sha256": "e3470c7bb8730e8542af021e756d9e883c68e7fe1ec89a91495a6d123d797ad0"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Forcella di Bura from Portec stored route elevation profile",
+      "label": "Portec to the path 592C junction near the Chignolo dam stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 971,
       "sha256": "9138e019a4c386aa8c2dc6af213b8ede89e4c69e08311350605e6605976a2b8e"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Forcella di Bura from Portec safety information",
+      "label": "Portec to the path 592C junction near the Chignolo dam safety information",
       "url": "safety.json",
-      "bytes": 1748,
-      "sha256": "ac64dedf7d95078d6a6291096d86d0d173addc36a77c86ffe2873e3e469ef230"
+      "bytes": 1734,
+      "sha256": "f3f6efc394c7dea7f9acefef447ce72ca59323f1753b70cc38b463ea5b698e90"
     }
   ]
 }

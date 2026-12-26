@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-molines-en-queyras-bois-de-l-eyssard",
   "name": "Bois de l'Eyssard from Molines-en-Queyras",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:33.400Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.797Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 367546,
+  "packageBytes": 367547,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.72349,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bois de l'Eyssard from Molines-en-Queyras safety information",
       "url": "safety.json",
-      "bytes": 2085,
-      "sha256": "bf7c9af8477f6fdf3401cdcf66365618d560073718e3ff084d88e1b34aa61a96"
+      "bytes": 2086,
+      "sha256": "070fcb2afbfedcda5f82c7bcfb4d13bf98a169c23c0d803023bedc216744ebca"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Faldello, where path 503 starts": "Faldello, dove parte il sentiero 503",
-  "Route map of Faldello to Monte Gomito: its line and its climb, drawn by ORMA": "Mappa del percorso Da Faldello al Monte Gomito: il tracciato e la salita, disegnati da ORMA",
+  "A metal cross on a rocky summit above mountain ridges": "Una croce di metallo su una cima rocciosa sopra le creste dei monti",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Faldello. Path 503 starts here: follow its red and white waymarks.": "Parti da Faldello. Il sentiero 503 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 503 to Monte Gomito. Come back the same way.": "Segui i segnavia del sentiero 503 fino al Monte Gomito. Torna per la stessa via.",
   "Path 503 waymarks from Faldello; Monte Gomito; back the same way.": "Segnavia del sentiero 503 da Faldello; Monte Gomito; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summit cross on Monte Gomito, which the walk reaches": "La croce di vetta del Monte Gomito, meta del percorso"
 });

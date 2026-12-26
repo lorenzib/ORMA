@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-archero-colle-traversera",
   "name": "Colle Traversera from Archero",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:28:02.216Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.336Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 543348,
+  "packageBytes": 543349,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.43221,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle Traversera from Archero safety information",
       "url": "safety.json",
-      "bytes": 1629,
-      "sha256": "02c9f06b529a06e643b79802b380daa511bc96db3a7c0669d5b07892c1b23fdd"
+      "bytes": 1630,
+      "sha256": "d8f615335e85bca3b3f98138e56fe9c32729567270e6e9cbb8c45594cda04a68"
     }
   ]
 }

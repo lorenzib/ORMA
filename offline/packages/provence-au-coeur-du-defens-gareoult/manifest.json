@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-au-coeur-du-defens-gareoult",
   "name": "Défens forest loop from Garéoult",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:05:52.208Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.110Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 424940,
+  "packageBytes": 424941,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.3385,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Défens forest loop from Garéoult safety information",
       "url": "safety.json",
-      "bytes": 3172,
-      "sha256": "036f48dfc6c63e11e986fb680e7ab39666d8e2a3cee24b114aa46c7ff52ad203"
+      "bytes": 3173,
+      "sha256": "199ee81f727009db758581b1399fc3dd7e806bb95dabf1e5e97669216775244a"
     }
   ]
 }

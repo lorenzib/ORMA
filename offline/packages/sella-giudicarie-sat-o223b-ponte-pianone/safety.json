@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.039928,
     "lng": 10.63197,
-    "label": "The car park at Malga Acquaforta"
+    "label": "The car park at Ponte Pianone"
   },
   "waypoints": [
     {
@@ -57,8 +57,8 @@
     }
   ],
   "textIt": {
-    "Ponte Pianone from Malga Acquaforta": "Ponte Pianone da Malga Acquaforta",
-    "The car park at Malga Acquaforta": "Il parcheggio della Malga Acquaforta",
+    "Malga Acquaforta from Ponte Pianone": "Malga Acquaforta dal Ponte Pianone",
+    "The car park at Ponte Pianone": "Il parcheggio del Ponte Pianone",
     "Sella Giudicarie asks for dogs on a lead in places open to the public.": "Sella Giudicarie chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park.": "Il Parco Naturale Adamello Brenta chiede i cani sempre al guinzaglio in tutto il parco.",
     "Cows may graze around Malga Acquaforte in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Acquaforte: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "forni-avoltri-osmcai-144-passo-volaia",
   "name": "Passo Volaia from Rifugio Tolazzi",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:36:13.482Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.292Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 476718,
+  "packageBytes": 476556,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.58789,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Volaia from Rifugio Tolazzi safety information",
       "url": "safety.json",
-      "bytes": 2590,
-      "sha256": "f05723cba6d49ab654c31ffcf2a8aa250aec42f7fae2cabfa63fdce95f09b0c4"
+      "bytes": 2428,
+      "sha256": "7d357bfc5afd9e0d537d74934c3fc1037b46dd6fe8d53361829f898edb28da4c"
     }
   ]
 }

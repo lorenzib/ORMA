@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-plassacu-le-roche-loop",
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
+    "routeType": "Loop",
     "distanceKm": 5.2,
     "ascentM": 318,
-    "highestPointM": 1477,
-    "expectedDuration": "2 h 5 min",
+    "highestPointM": 1493,
+    "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 69
   },
   "trailhead": {
     "lat": 46.245069,
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-10"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-10",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Le Roche loop from Plassacù": "Anello da Plassacù per Le Roche",
+    "Le Roche from Plassacù": "Da Plassacù a Le Roche",
     "Plassacù, Vezza d'Oglio, where waymarked path 16 starts": "Plassacù, Vezza d'Oglio, dove parte il sentiero 16",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

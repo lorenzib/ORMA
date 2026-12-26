@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-pierre-basse-entrages",
   "name": "Col de Pierre Basse from Entrages",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:31:41.691Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.595Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 287446,
@@ -233,7 +233,7 @@
       "label": "Col de Pierre Basse from Entrages safety information",
       "url": "safety.json",
       "bytes": 1909,
-      "sha256": "e90e0faf4eeb78460f378fa8ce0e695e496383fd7af1b715601e3bb3f4eb0fe5"
+      "sha256": "3dd6dceba462fda223d1c8487d45a6f857963c4e46a24c863f5ec1fc5f53024a"
     }
   ]
 }

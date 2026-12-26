@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.811745,
     "lng": 9.840158,
-    "label": "Vertova, where path 528 starts"
+    "label": "Madonnina di Filanda, where path 528 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Vertova to Dasla": "Da Vertova a Dasla",
-    "Vertova, where path 528 starts": "Vertova, dove parte il sentiero 528",
+    "Madonnina di Filanda to Dasla": "Dalla Madonnina di Filanda a Dasla",
+    "Madonnina di Filanda, where path 528 starts": "Madonnina di Filanda, dove parte il sentiero 528",
     "About 4.0 km of path 528 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 4,0 km del sentiero 528 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
     "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }

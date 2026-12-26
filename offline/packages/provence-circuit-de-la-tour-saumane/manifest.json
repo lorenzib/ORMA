@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-de-la-tour-saumane",
   "name": "Round-the-commune loop from Saumane",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:38:24.499Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.884Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 510307,
@@ -233,7 +233,7 @@
       "label": "Round-the-commune loop from Saumane safety information",
       "url": "safety.json",
       "bytes": 2533,
-      "sha256": "40efbe5a29dc4137eae67328efb21d73fefb0bb82d32c0057459caf948bac191"
+      "sha256": "80749ec77ba911e01938722cd4b4337de480c54af3e22c443c3a2b6d049c29d6"
     }
   ]
 }

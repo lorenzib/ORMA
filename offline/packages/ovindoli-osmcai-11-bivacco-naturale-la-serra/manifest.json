@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "ovindoli-osmcai-11-bivacco-naturale-la-serra",
-  "name": "Bivacco Naturale la Serra from Ovindoli",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:22:28.429Z",
+  "name": "Bivacco Naturale la Serra from Via della Fonte",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.474Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 321878,
+  "packageBytes": 321935,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.09873,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bivacco Naturale la Serra from Ovindoli OSM offline map",
+      "label": "Bivacco Naturale la Serra from Via della Fonte OSM offline map",
       "url": "map.svg",
-      "bytes": 106266,
-      "sha256": "6d596b488fce61208a466d6a02930713dcbdaaf707c752b29abe6d657dd6d8fc"
+      "bytes": 106280,
+      "sha256": "fc98846f8aa6469593049f974d0038bb59c85c751702664ba3f3b385f1467804"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bivacco Naturale la Serra from Ovindoli route",
+      "label": "Bivacco Naturale la Serra from Via della Fonte route",
       "url": "route.geojson",
-      "bytes": 29455,
-      "sha256": "0f271ddbe5dae2b391929982ca43b0409baf1cdc77b322ccbc595f34e5e0a134"
+      "bytes": 29462,
+      "sha256": "e3715469effe8619bbccebb098aa3a200a6da3a8ea92971f08f3b930ec239250"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bivacco Naturale la Serra from Ovindoli routable footpath corridor",
+      "label": "Bivacco Naturale la Serra from Via della Fonte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61416,
       "sha256": "bb5a28157315c795537a26f9564558e3a65de4afacd7b1d15c63f642496b6c7b"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bivacco Naturale la Serra from Ovindoli stored route elevation profile",
+      "label": "Bivacco Naturale la Serra from Via della Fonte stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 960,
       "sha256": "88d0202cd3b4031d43721731dfd6f9827786d0b46d7668afd0c3d69d986c4d79"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Bivacco Naturale la Serra from Ovindoli safety information",
+      "label": "Bivacco Naturale la Serra from Via della Fonte safety information",
       "url": "safety.json",
-      "bytes": 2548,
-      "sha256": "15faf859a08013ba992f7adc144d88e81086726fc29f0ca96f66823f71b8281b"
+      "bytes": 2584,
+      "sha256": "c648c4cb1cb2c6d09dbf437001ed8b50e97e7a90469ddf63ce46e2f81cfdecc3"
     }
   ]
 }

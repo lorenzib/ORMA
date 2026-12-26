@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-deux-sommets-de-la-pigne-seillans",
   "name": "The two summits of La Pigne from the Chapelle Saint-Arnoux, Seillans",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T19:23:24.064Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.092Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 256141,
+  "packageBytes": 256142,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.61629,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "The two summits of La Pigne from the Chapelle Saint-Arnoux, Seillans safety information",
       "url": "safety.json",
-      "bytes": 2961,
-      "sha256": "21a3e3e6f12f4789ebdbfa326ea04cba91787b705273e45c391ba40214af52b1"
+      "bytes": 2962,
+      "sha256": "8838ffddb43029770446bc82493d055279862232bf83e68e8fcd007455875e53"
     }
   ]
 }

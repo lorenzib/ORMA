@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piazzur-ponte-ganda",
+  "distanceKm": 8.9,
+  "ascentM": 581,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 375
+    },
+    {
+      "km": 0.7,
+      "elev": 417
+    },
+    {
+      "km": 1.4,
+      "elev": 594
+    },
+    {
+      "km": 2,
+      "elev": 820
+    },
+    {
+      "km": 2.7,
+      "elev": 874
+    },
+    {
+      "km": 3.4,
+      "elev": 915
+    },
+    {
+      "km": 4.1,
+      "elev": 925
+    },
+    {
+      "km": 4.7,
+      "elev": 924
+    },
+    {
+      "km": 4.8,
+      "elev": 938
+    },
+    {
+      "km": 5.3,
+      "elev": 932
+    },
+    {
+      "km": 6,
+      "elev": 888
+    },
+    {
+      "km": 6.7,
+      "elev": 844
+    },
+    {
+      "km": 7.4,
+      "elev": 701
+    },
+    {
+      "km": 8,
+      "elev": 486
+    },
+    {
+      "km": 8.7,
+      "elev": 379
+    },
+    {
+      "km": 8.9,
+      "elev": 375
+    }
+  ]
+}

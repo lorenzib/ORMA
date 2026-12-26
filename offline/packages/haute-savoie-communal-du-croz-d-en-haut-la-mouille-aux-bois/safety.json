@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-communal-du-croz-d-en-haut-la-mouille-aux-bois",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.1,
+    "ascentM": 102,
+    "highestPointM": 1624,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 4
+  },
+  "trailhead": {
+    "lat": 46.132945,
+    "lng": 6.69581,
+    "label": "Communal du Croz d'En-Haut, Verchaix, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Mouille aux Bois from Communal du Croz d'En-Haut": "Da Communal du Croz d'En-Haut a La Mouille aux Bois",
+    "Communal du Croz d'En-Haut, Verchaix, where the waymarked path starts": "Communal du Croz d'En-Haut, Verchaix, dove parte il sentiero segnato",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

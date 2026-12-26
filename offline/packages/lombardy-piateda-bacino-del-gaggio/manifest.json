@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piateda-bacino-del-gaggio",
   "name": "Bacino del Gaggio from Piateda",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:36:43.683Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.394Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 723769,
+  "packageBytes": 723770,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1373,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bacino del Gaggio from Piateda safety information",
       "url": "safety.json",
-      "bytes": 2209,
-      "sha256": "465a66f2ea46dbcf07aa46b104e743cb3e1f528875e583bdcd91ac8fdc1aa2f3"
+      "bytes": 2210,
+      "sha256": "a8bfd9b634492ed3dd149ca0a161ec61d0556416268f1ac1166c66ed6956ba41"
     }
   ]
 }

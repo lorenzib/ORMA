@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-campo-dei-re-sisola",
-  "name": "Sisola from Campo dei Re",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:49:25.322Z",
+  "name": "Campo dei Re to the Piedmont–Liguria border",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.659Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 461952,
+  "packageBytes": 462061,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.63537,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sisola from Campo dei Re OSM offline map",
+      "label": "Campo dei Re to the Piedmont–Liguria border OSM offline map",
       "url": "map.svg",
-      "bytes": 178222,
-      "sha256": "c54f6186e6ef330b769af26a4f107d1644101a8cdb567c0d43575fd6c624c3df"
+      "bytes": 178264,
+      "sha256": "693c0279c45f20a20109ab69813107d35b86c6c81697cf777ccc5e2cb64bf5b1"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sisola from Campo dei Re route",
+      "label": "Campo dei Re to the Piedmont–Liguria border route",
       "url": "route.geojson",
-      "bytes": 34724,
-      "sha256": "118ec971a624fb7d8e16a1f7976088f429b60d024020cfda0a8d8fa344e776d3"
+      "bytes": 34745,
+      "sha256": "be2b612a0c8ed6459f14af2d318cf5e38c03d41b7f9934b6d64d14358cb7a241"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sisola from Campo dei Re routable footpath corridor",
+      "label": "Campo dei Re to the Piedmont–Liguria border routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 125242,
       "sha256": "398f21c7d8613a3d1f4eaf19cf00d018a24393fb06b9cffcb0d13dc329beb7e4"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sisola from Campo dei Re stored route elevation profile",
+      "label": "Campo dei Re to the Piedmont–Liguria border stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 925,
       "sha256": "19eabe146887531091a15328f95de1d632fda4b36c582f019487bc2542ed7408"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sisola from Campo dei Re safety information",
+      "label": "Campo dei Re to the Piedmont–Liguria border safety information",
       "url": "safety.json",
-      "bytes": 1606,
-      "sha256": "298a3002fcb465e4edc0d78d622d674179e9787289fb3b4a8fec04e529fd042c"
+      "bytes": 1652,
+      "sha256": "9faa4bb66514e218e665cf1a53da42f0d97465b631d79021dd8e7871ce167d54"
     }
   ]
 }

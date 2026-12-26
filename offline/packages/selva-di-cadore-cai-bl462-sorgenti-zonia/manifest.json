@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "selva-di-cadore-cai-bl462-sorgenti-zonia",
-  "name": "Sorgenti Zonia from Forcella Zonia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:22:51.245Z",
+  "name": "Forcella Zonia from Sorgenti Zonia",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.310Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 242393,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sorgenti Zonia from Forcella Zonia OSM offline map",
+      "label": "Forcella Zonia from Sorgenti Zonia OSM offline map",
       "url": "map.svg",
       "bytes": 80679,
-      "sha256": "44c8845548b3a5b67d115f1924baca5a4a8a6b2b48ee48b9c43568832886a640"
+      "sha256": "9bc04e59da5318425ee7281489c6a61f793cae403119b13e9883bf33d284cf93"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sorgenti Zonia from Forcella Zonia route",
+      "label": "Forcella Zonia from Sorgenti Zonia route",
       "url": "route.geojson",
       "bytes": 15347,
-      "sha256": "7660342bc6c9b6bf75cb48a12d1db79cc136a40a712a09da8908f6141e88a418"
+      "sha256": "b6414500253a150d8df7f3ed8b1e40b0ee506321eabd8e2c240ba4cdd859462c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sorgenti Zonia from Forcella Zonia routable footpath corridor",
+      "label": "Forcella Zonia from Sorgenti Zonia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 21817,
       "sha256": "860bdbdd36d88521ab28a714f6ca2ea72d752620c79c16cbd55174e357b55d96"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sorgenti Zonia from Forcella Zonia stored route elevation profile",
+      "label": "Forcella Zonia from Sorgenti Zonia stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 951,
       "sha256": "b82f4030412eb78a210073ea45c06968463f309a27579c730f5359073b8fd498"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sorgenti Zonia from Forcella Zonia safety information",
+      "label": "Forcella Zonia from Sorgenti Zonia safety information",
       "url": "safety.json",
       "bytes": 2366,
-      "sha256": "a4db2850a66fbfba7a93f85a82a0ccb7d7d4971fb98a79771d950dee69738261"
+      "sha256": "165ffa8fb18ba4c85b74ee9511ad6fa0b53f59835d7febd790d856e9a2d36ff2"
     }
   ]
 }

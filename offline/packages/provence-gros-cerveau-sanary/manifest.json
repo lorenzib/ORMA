@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-gros-cerveau-sanary",
   "name": "Gros Cerveau loop from the Jardin Exotique",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:05.056Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:51.054Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 745648,
+  "packageBytes": 745649,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.14254,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Gros Cerveau loop from the Jardin Exotique safety information",
       "url": "safety.json",
-      "bytes": 3092,
-      "sha256": "3476c87b4e000b4a3c1b10cbab4e237088a0a88b9605ae66bc5cabcfa5316d77"
+      "bytes": 3093,
+      "sha256": "b152658d04bd15af380d044eb9ef7b7af41862ac0d14c0c508356f12e34183f7"
     }
   ]
 }

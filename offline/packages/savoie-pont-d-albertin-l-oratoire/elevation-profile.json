@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-pont-d-albertin-l-oratoire",
+  "distanceKm": 8,
+  "ascentM": 312,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 343
+    },
+    {
+      "km": 0.6,
+      "elev": 373
+    },
+    {
+      "km": 1.2,
+      "elev": 368
+    },
+    {
+      "km": 1.8,
+      "elev": 365
+    },
+    {
+      "km": 2.3,
+      "elev": 432
+    },
+    {
+      "km": 3,
+      "elev": 533
+    },
+    {
+      "km": 3.6,
+      "elev": 592
+    },
+    {
+      "km": 3.8,
+      "elev": 601
+    },
+    {
+      "km": 4.2,
+      "elev": 573
+    },
+    {
+      "km": 4.8,
+      "elev": 542
+    },
+    {
+      "km": 5.4,
+      "elev": 502
+    },
+    {
+      "km": 6,
+      "elev": 349
+    },
+    {
+      "km": 6.6,
+      "elev": 329
+    },
+    {
+      "km": 7.2,
+      "elev": 325
+    },
+    {
+      "km": 7.8,
+      "elev": 339
+    },
+    {
+      "km": 8,
+      "elev": 343
+    }
+  ]
+}

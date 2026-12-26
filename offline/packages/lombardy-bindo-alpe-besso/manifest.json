@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bindo-alpe-besso",
   "name": "Alpe Besso from Bindo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:29:55.267Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.434Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 382897,
+  "packageBytes": 382898,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0043,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Besso from Bindo safety information",
       "url": "safety.json",
-      "bytes": 1552,
-      "sha256": "3d557cfa7c7f3c98372cb048a799c6d79d4548cdaa55fe133132c4cd4e1ae3a7"
+      "bytes": 1553,
+      "sha256": "b919a357d9b305f45eeb0be48252ae4cd62382330d59c1f5cc6ed51914f4efd4"
     }
   ]
 }

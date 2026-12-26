@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-panaceto-boscaccio-loop",
-  "name": "Boscaccio loop from Panaceto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:43:55.328Z",
+  "name": "Panaceto to Boscaccio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:02:23.838Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 248970,
+  "packageBytes": 256098,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.2284,
+    "south": 44.22844,
     "west": 9.57809,
-    "north": 44.23918,
-    "east": 9.60316
+    "north": 44.23916,
+    "east": 9.60298
   },
   "image": {
     "width": 1200,
-    "height": 720
+    "height": 722
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 720
+    "height": 722
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 507,
-    "edgeCount": 503,
-    "trailNodeCount": 85,
+    "nodeCount": 502,
+    "edgeCount": 495,
+    "trailNodeCount": 84,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
-    "distanceKm": 1.6,
-    "ascentM": 0,
+    "pointCount": 15,
+    "distanceKm": 3.2,
+    "ascentM": 122,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Boscaccio loop from Panaceto OSM offline map",
+      "label": "Panaceto to Boscaccio OSM offline map",
       "url": "map.svg",
-      "bytes": 95959,
-      "sha256": "ac3989699c089ab4aec4aa808d4b541eed5865499713064b19c5565457053e06"
+      "bytes": 98068,
+      "sha256": "79043aef76e7da2f6099ad550c997270120f9a9303f9cc68f3177987d09d9b29"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Boscaccio loop from Panaceto route",
+      "label": "Panaceto to Boscaccio route",
       "url": "route.geojson",
-      "bytes": 6110,
-      "sha256": "52034fb20c4f2b705cc4011eac0e4299d788dc617395a9cfed9c1a86e598d262"
+      "bytes": 11387,
+      "sha256": "ce6b5cc727ee92a5ea9acaa88c58d1d6f9b25554ae316917beca7ebddbfdfbe2"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Boscaccio loop from Panaceto routable footpath corridor",
+      "label": "Panaceto to Boscaccio routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 23256,
-      "sha256": "7676dd36f538826a12a0e33836ba5006a30a5fd3b7923467713e9b8083d85e99"
+      "bytes": 22962,
+      "sha256": "29a9e744ebab9603bb195ff2befadfd7d40df1bb9c7d945adb25f7139f1b9900"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Boscaccio loop from Panaceto stored route elevation profile",
+      "label": "Panaceto to Boscaccio stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 834,
-      "sha256": "b14757bd7f6cfcf1977d16da75acf1b0a5bf86396cdfe67e765d1619211aa7c5"
+      "bytes": 884,
+      "sha256": "34512430b37b108da8bfba97f3a92db9455f4b8e7fc131b336593daaba96266d"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Boscaccio loop from Panaceto safety information",
+      "label": "Panaceto to Boscaccio safety information",
       "url": "safety.json",
-      "bytes": 1578,
-      "sha256": "9009573bee719cb41f273db02f65b81f56a9ccac5541a62a23eddc55938805ad"
+      "bytes": 1564,
+      "sha256": "47ed9412caefb480eb8f1302f138ceb8d636e6d2afeddb5bc9b27cb65cd61a0b"
     }
   ]
 }

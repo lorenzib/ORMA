@@ -10,12 +10,12 @@
     "highestPointM": 1662,
     "expectedDuration": "4 h 15 min",
     "difficulty": "Hard",
-    "shadePercent": 84
+    "shadePercent": 90
   },
   "trailhead": {
     "lat": 46.111629,
     "lng": 12.438544,
-    "label": "Malga di Col Indes, where CAI path 922 begins"
+    "label": "Pian Canaie, where CAI path 922 begins"
   },
   "waypoints": [
     {
@@ -50,8 +50,8 @@
     }
   ],
   "textIt": {
-    "Pian Canaie from Malga di Col Indes": "Pian Canaie da Malga di Col Indes",
-    "Malga di Col Indes, where CAI path 922 begins": "Malga di Col Indes, dove inizia il sentiero CAI 922",
+    "Sasson de la Madonna from Pian Canaie": "Sasson de la Madonna dal Pian Canaie",
+    "Pian Canaie, where CAI path 922 begins": "Pian Canaie, dove inizia il sentiero CAI 922",
     "About 9.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 9,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
     "Cows may graze around Casera Palantina in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Casera Palantina: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."

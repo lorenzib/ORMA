@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-portec-zucco-di-pralongone",
   "name": "Zucco di Pralongone from Portec",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:50:16.803Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.428Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 901959,
+  "packageBytes": 901960,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85053,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Zucco di Pralongone from Portec safety information",
       "url": "safety.json",
-      "bytes": 2056,
-      "sha256": "fe3a2d87507eec0c3ba2a29f17f8c1fc6075646b7fe101d55f0bc68df78bc3a0"
+      "bytes": 2057,
+      "sha256": "75d1347b51adb5b1bac089eba2244a99f73a1f4501c44f9a305929d56bee2360"
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sulmona-osmcai-357b-colle-savente",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.8,
+    "ascentM": 52,
+    "highestPointM": 503,
+    "expectedDuration": "35 min",
+    "difficulty": "Easy",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 42.03009,
+    "lng": 13.941291,
+    "label": "Impianti sportivi di Sulmona, where CAI path 357B begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle Savente from Impianti sportivi di Sulmona": "Colle Savente dagli Impianti sportivi di Sulmona",
+    "Impianti sportivi di Sulmona, where CAI path 357B begins": "Impianti sportivi di Sulmona, dove inizia il sentiero CAI 357B"
+  }
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Station de Ski de Réallon, Réallon, where the waymarked path starts": "Station de Ski de Réallon, Réallon, dove parte il sentiero segnato",
-  "Route map of Sous Font Guillarde from Station de Ski de Réallon: its line and its climb, drawn by ORMA": "Mappa del percorso Da Station de Ski de Réallon a Sous Font Guillarde: il tracciato e la salita, disegnati da ORMA",
+  "Rocky pinnacles above a slope of conifers under a blue sky with clouds.": "Guglie di roccia sopra un pendio di conifere, con cielo azzurro e nuvole.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Station de Ski de Réallon (Réallon), at about 1,560 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Station de Ski de Réallon (Réallon), a circa 1.560 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sous Font Guillarde. The path climbs about 180 m to Sous Font Guillarde, at about 1,740 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sous Font Guillarde. Si sale di circa 180 m fino a Sous Font Guillarde, a circa 1.740 m. Torna per la stessa via.",
   "The waymarked path signs at Station de Ski de Réallon; Sous Font Guillarde; back the same way.": "Segnavia del sentiero segnato a Station de Ski de Réallon; Sous Font Guillarde; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Aiguilles de Chabrières above Réallon, near the walk": "Le Aiguilles de Chabrières sopra Réallon, vicino al percorso"
 });

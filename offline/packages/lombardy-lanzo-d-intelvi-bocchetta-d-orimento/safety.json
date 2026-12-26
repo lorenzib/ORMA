@@ -10,12 +10,12 @@
     "highestPointM": 1349,
     "expectedDuration": "4 h 50 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 65
   },
   "trailhead": {
     "lat": 45.968435,
     "lng": 9.023176,
-    "label": "Lanzo d'Intelvi, Alta Valle Intelvi, where waymarked path 956 starts"
+    "label": "Crotto Dogana, Alta Valle Intelvi, where waymarked path 956 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Bocchetta d'Orimento from Lanzo d'Intelvi": "Da Lanzo d'Intelvi alla Bocchetta d'Orimento",
-    "Lanzo d'Intelvi, Alta Valle Intelvi, where waymarked path 956 starts": "Lanzo d'Intelvi, Alta Valle Intelvi, dove parte il sentiero 956",
+    "Bocchetta d'Orimento from Crotto Dogana": "Da Crotto Dogana alla Bocchetta d'Orimento",
+    "Crotto Dogana, Alta Valle Intelvi, where waymarked path 956 starts": "Crotto Dogana, Alta Valle Intelvi, dove parte il sentiero 956",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

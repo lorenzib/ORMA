@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pied-marcellin-saint-jacques",
   "name": "Pied Marcellin loop from Saint-Jacques",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T05:18:33.774Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.820Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 256658,
@@ -233,7 +233,7 @@
       "label": "Pied Marcellin loop from Saint-Jacques safety information",
       "url": "safety.json",
       "bytes": 2755,
-      "sha256": "aa22b94635816cf1e7c42f88ad0b6426d5b95aaf4477b16547803132fb8ea57b"
+      "sha256": "6646255bb8a948ee513c78946d4cc424e055c729bf7ad2c78d0f76ba8deb0123"
     }
   ]
 }

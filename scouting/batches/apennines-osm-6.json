@@ -1,0 +1,1816 @@
+[
+ {
+  "rel": 2239314,
+  "ref": "629",
+  "osmName": null,
+  "from_": "Presa Alta",
+  "to": "Rifugio Battisti",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Presa Alta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Cesare Battisti",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 92,
+  "t2m": 550,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 17,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.76,
+  "km1": 5.88,
+  "up": 593,
+  "up1": 539,
+  "timeMin": 278,
+  "emin": 1249,
+  "emax": 1737,
+  "e0": 1252,
+  "e1": 1737,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4030004",
+    "name": "VAL D'OZOLA, MONTE CUSNA",
+    "m": 4000,
+    "dog": null
+   },
+   {
+    "code": "IT4030006",
+    "name": "MONTE PRADO",
+    "m": 1900,
+    "dog": null
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Monte Cipolla - Ligonchio, Reggio Emilia, Italy - June 6, 2020.jpg",
+   "local": "apennines-monte-cipolla-battisti.jpg",
+   "src": "apennines-osm-6/img/apennines-monte-cipolla-battisti.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "28 June 2020",
+   "distance": 473,
+   "credit": "Monte Cipolla above the meadows around the Rifugio Battisti, near the walk",
+   "alt": "A green, pointed mountain above open grassy ridges, with a path crossing the meadows and a small mountain hut on the right",
+   "creditIt": "Il Monte Cipolla sopra i prati intorno al Rifugio Battisti, vicino al percorso",
+   "altIt": "Una montagna verde e appuntita sopra crinali erbosi, con un sentiero che attraversa i prati e un piccolo rifugio sulla destra"
+  },
+  "id": "apennines-presa-alta-rifugio-cesare-battisti-629",
+  "slug": "rifugio-cesare-battisti-from-presa-alta",
+  "area": "Presa Alta – Rifugio Cesare Battisti (Ventasso)"
+ },
+ {
+  "rel": 7875356,
+  "ref": "478",
+  "osmName": null,
+  "from_": "Ca' Tonini",
+  "to": null,
+  "op": "CAI Serramazzoni",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casa Principe",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ca' Severino",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Santi Faustino e Giovita",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 3490
+   },
+   {
+    "name": "Castello di Monfestino",
+    "it": null,
+    "kind": "historic=castle",
+    "at": 3570
+   },
+   {
+    "name": "Cascate del Bucamante",
+    "it": null,
+    "kind": "waterway=waterfall",
+    "at": 4980
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 79,
+  "t2m": 775,
+  "t3m": 0,
+  "lanePct": 25,
+  "mainm": 0,
+  "trackPct": 26,
+  "communes": [
+   "Serramazzoni"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 14.0,
+  "km1": 7.0,
+  "up": 584,
+  "up1": 178,
+  "timeMin": 303,
+  "emin": 575,
+  "emax": 822,
+  "e0": 804,
+  "e1": 575,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Cascate del Bucamante - Serramazzoni, Modena, Italia - 8 Ottobre 2022 01.jpg",
+   "local": "apennines-cascate-del-bucamante.jpg",
+   "src": "apennines-osm-6/img/apennines-cascate-del-bucamante.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "8 October 2022",
+   "distance": 17,
+   "credit": "The Bucamante waterfalls, which the walk passes",
+   "alt": "A thin waterfall running down mossy rock among young trees with light green leaves",
+   "creditIt": "Le cascate del Bucamante, lungo il percorso",
+   "altIt": "Una cascata sottile che scende sulla roccia muschiosa tra giovani alberi dalle foglie verde chiaro"
+  },
+  "id": "apennines-casa-principe-ca-severino-478",
+  "slug": "ca-severino-from-casa-principe",
+  "area": "Casa Principe – Ca' Severino (Serramazzoni)"
+ },
+ {
+  "rel": 8004441,
+  "ref": "697A",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "CAI Castelnovo Ne' Monti",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cà Pavoni",
+   "parking": false
+  },
+  "dest": {
+   "name": "Eremo di Bismantova",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 16,
+  "mainm": 0,
+  "trackPct": 15,
+  "communes": [
+   "Castelnovo ne' Monti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.1,
+  "km1": 2.05,
+  "up": 199,
+  "up1": 180,
+  "timeMin": 95,
+  "emin": 770,
+  "emax": 930,
+  "e0": 770,
+  "e1": 925,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Rocca di Bismantova, Castelnovo dè Monti (RE) - panoramio.jpg",
+   "local": "apennines-pietra-di-bismantova.jpg",
+   "src": "apennines-osm-6/img/apennines-pietra-di-bismantova.jpg",
+   "creator": "Fabio Poggi",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "4 September 2010",
+   "distance": 20,
+   "credit": "The rock walls of the Pietra di Bismantova, near the walk",
+   "alt": "Tall grey sandstone cliffs seen from below, with dark green trees at their foot and a partly cloudy sky",
+   "creditIt": "Le pareti della Pietra di Bismantova, vicino al percorso",
+   "altIt": "Alte pareti di arenaria grigia viste dal basso, con alberi verde scuro ai loro piedi e un cielo in parte nuvoloso"
+  },
+  "id": "apennines-ca-pavoni-eremo-di-bismantova-697a",
+  "slug": "eremo-di-bismantova-from-ca-pavoni",
+  "area": "Cà Pavoni – Eremo di Bismantova (Castelnovo ne' Monti)"
+ },
+ {
+  "rel": 8015292,
+  "ref": "30",
+  "osmName": null,
+  "from_": "Molino Giovannetti",
+  "to": "Il Monte",
+  "op": "Comunità Montana Modena Ovest",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Mulino Giovannetti",
+   "parking": false
+  },
+  "dest": {
+   "name": "Riccovolto Vecchio",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 46,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 27,
+  "mainm": 125,
+  "trackPct": 70,
+  "communes": [
+   "Frassinoro"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.28,
+  "km1": 3.64,
+  "up": 298,
+  "up1": 288,
+  "timeMin": 157,
+  "emin": 866,
+  "emax": 1166,
+  "e0": 879,
+  "e1": 1166,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4040005",
+    "name": "ALPESIGOLA, SASSO TIGNOSO E MONTE CANTIERE",
+    "m": 700,
+    "dog": null
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Torrente Dragone - Frassinoro, Modena, Italia - 25 Giugno 2022.jpg",
+   "local": "apennines-torrente-dragone.jpg",
+   "src": "apennines-osm-6/img/apennines-torrente-dragone.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "25 June 2022",
+   "distance": 24,
+   "credit": "The Dragone stream near Frassinoro, near the walk",
+   "alt": "A shallow stream with a small step of falling water, a stony bed and tall green trees under white clouds",
+   "creditIt": "Il torrente Dragone vicino a Frassinoro, nei pressi del percorso",
+   "altIt": "Un torrente basso con un piccolo salto d’acqua, il letto di sassi e alti alberi verdi sotto nuvole bianche"
+  },
+  "id": "apennines-mulino-giovannetti-riccovolto-vecchio-30",
+  "slug": "riccovolto-vecchio-from-mulino-giovannetti",
+  "area": "Mulino Giovannetti – Riccovolto Vecchio (Frassinoro)"
+ },
+ {
+  "rel": 6336505,
+  "ref": "131A",
+  "osmName": null,
+  "from_": "Pieve di B. Capanne (Percorso 131)",
+  "to": "Granaglione Cimitero (Bivio perc. 103A)",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casa Gattino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lustrola",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 90,
+  "t2m": 2475,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 25,
+  "trackPct": 8,
+  "communes": [
+   "Alto Reno Terme"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 4,
+  "km": 5.96,
+  "km1": 2.98,
+  "up": 316,
+  "up1": 286,
+  "timeMin": 146,
+  "emin": 549,
+  "emax": 804,
+  "e0": 549,
+  "e1": 795,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Campeda - Panorama 1.jpg",
+   "local": "apennines-campeda-woods.jpg",
+   "src": "apennines-osm-6/img/apennines-campeda-woods.jpg",
+   "creator": "Luciano Bernardi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "16 May 2018",
+   "distance": 118,
+   "credit": "The hamlets of Campeda among the woods, seen from near the walk",
+   "alt": "Two small stone hamlets on a steep mountainside covered in green woods",
+   "creditIt": "I borghi di Campeda tra i boschi, visti da vicino al percorso",
+   "altIt": "Due piccoli borghi in pietra su un versante ripido coperto di boschi verdi"
+  },
+  "id": "apennines-casa-gattino-lustrola-131a",
+  "slug": "lustrola-from-casa-gattino",
+  "area": "Casa Gattino – Lustrola (Alto Reno Terme)"
+ },
+ {
+  "rel": 7752850,
+  "ref": "440A",
+  "osmName": "Percorso CAI 440A",
+  "from_": "Montese",
+  "to": "Percorso 440",
+  "op": "Comunità Montana Appennino Modena Est",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Montese",
+   "parking": false
+  },
+  "dest": {
+   "name": "Mingolino di Sopra",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 56,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 24,
+  "mainm": 25,
+  "trackPct": 21,
+  "communes": [
+   "Montese"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 4,
+  "km": 6.96,
+  "km1": 3.48,
+  "up": 228,
+  "up1": 98,
+  "timeMin": 141,
+  "emin": 752,
+  "emax": 866,
+  "e0": 784,
+  "e1": 752,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Campi in Appennino.jpg",
+   "local": "apennines-montese-meadows.jpg",
+   "src": "apennines-osm-6/img/apennines-montese-meadows.jpg",
+   "creator": "Rosapicci",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "15 April 2017",
+   "distance": 123,
+   "credit": "Meadows in flower near Montese, near the walk",
+   "alt": "A green meadow full of yellow flowers beside a round hay bale, with blue hills behind",
+   "creditIt": "Prati in fiore vicino a Montese, nei pressi del percorso",
+   "altIt": "Un prato verde pieno di fiori gialli accanto a una balla di fieno rotonda, con colline azzurre sullo sfondo"
+  },
+  "id": "apennines-montese-mingolino-di-sopra-440a",
+  "slug": "mingolino-di-sopra-from-montese",
+  "area": "Montese – Mingolino di Sopra (Montese)"
+ },
+ {
+  "rel": 7756912,
+  "ref": "192",
+  "osmName": "Castel d'Aiano - Monte della Spe - Famaticcia",
+  "from_": "Castel D'Aiano",
+  "to": "Famaticcia",
+  "op": "CAI Bologna",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Canova",
+   "parking": false
+  },
+  "dest": {
+   "name": "Torre della Famaticcia",
+   "kind": "historic=building",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Trincee Linea Gotica",
+    "it": null,
+    "kind": "historic=battlefield",
+    "at": 1520
+   },
+   {
+    "name": "Monte della Spe",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 1570
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 85,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 18,
+  "mainm": 75,
+  "trackPct": 5,
+  "communes": [
+   "Castel d'Aiano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.7,
+  "km1": 2.85,
+  "up": 265,
+  "up1": 136,
+  "timeMin": 128,
+  "emin": 775,
+  "emax": 913,
+  "e0": 777,
+  "e1": 785,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Anello Linea Gotica sul Monte della Spe abc4.jpg",
+   "local": "apennines-monte-della-spe-woods.jpg",
+   "src": "apennines-osm-6/img/apennines-monte-della-spe-woods.jpg",
+   "creator": "Una tantum",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "25 November 2023",
+   "distance": 68,
+   "credit": "Woods on Monte della Spe, near the walk",
+   "alt": "Bare tree trunks in autumn sunlight, with a thick layer of brown leaves on the ground",
+   "creditIt": "Il bosco del Monte della Spe, vicino al percorso",
+   "altIt": "Tronchi spogli nel sole d’autunno, con uno spesso strato di foglie marroni a terra"
+  },
+  "id": "apennines-canova-torre-della-famaticcia-192",
+  "slug": "torre-della-famaticcia-from-canova",
+  "area": "Canova – Torre della Famaticcia (Castel d'Aiano)"
+ },
+ {
+  "rel": 7757100,
+  "ref": "347",
+  "osmName": null,
+  "from_": "Abetaia",
+  "to": "Gaggio Montano",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Abetaia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Gaggio Montano",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 29,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 39,
+  "mainm": 0,
+  "trackPct": 61,
+  "communes": [
+   "Gaggio Montano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.3,
+  "km1": 5.15,
+  "up": 246,
+  "up1": 42,
+  "timeMin": 194,
+  "emin": 622,
+  "emax": 809,
+  "e0": 783,
+  "e1": 622,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Panorama di Gaggio Montano (30469846606).jpg",
+   "local": "apennines-gaggio-montano-fields.jpg",
+   "src": "apennines-osm-6/img/apennines-gaggio-montano-fields.jpg",
+   "creator": "Roberto Ferrari",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "date": "22 October 2016",
+   "distance": 260,
+   "credit": "Fields below Gaggio Montano, near the walk",
+   "alt": "Rolling green and autumn-coloured fields below a hilltop village with a church tower, and a dark mountain in the distance",
+   "creditIt": "I campi sotto Gaggio Montano, vicino al percorso",
+   "altIt": "Campi ondulati, verdi e dai colori autunnali, sotto un paese in collina con un campanile, e una montagna scura in lontananza"
+  },
+  "id": "apennines-abetaia-gaggio-montano-347",
+  "slug": "gaggio-montano-from-abetaia",
+  "area": "Abetaia – Gaggio Montano (Gaggio Montano)"
+ },
+ {
+  "rel": 7768149,
+  "ref": "186",
+  "osmName": "Percorso CAI 186",
+  "from_": "Famaticcia",
+  "to": "Percorso 201",
+  "op": "CAI Bologna",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Torre della Famaticcia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Boricelle",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 79,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 16,
+  "mainm": 0,
+  "trackPct": 10,
+  "communes": [
+   "Castel d'Aiano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 2,
+  "km": 8.64,
+  "km1": 4.32,
+  "up": 325,
+  "up1": 198,
+  "timeMin": 182,
+  "emin": 746,
+  "emax": 864,
+  "e0": 746,
+  "e1": 815,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Anello Linea Gotica sul Monte della Spe abc20.jpg",
+   "local": "apennines-monte-della-spe-trench.jpg",
+   "src": "apennines-osm-6/img/apennines-monte-della-spe-trench.jpg",
+   "creator": "Una tantum",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "25 November 2023",
+   "distance": 396,
+   "credit": "A Second World War trench in the woods on Monte della Spe, near the walk",
+   "alt": "An old trench running between bare trees across ground covered with fallen leaves, with a wooden fence behind",
+   "creditIt": "Una trincea della Seconda guerra mondiale nel bosco del Monte della Spe, vicino al percorso",
+   "altIt": "Una vecchia trincea tra alberi spogli, su un terreno coperto di foglie cadute, con una staccionata di legno sullo sfondo"
+  },
+  "id": "apennines-torre-della-famaticcia-boricelle-186",
+  "slug": "boricelle-from-torre-della-famaticcia",
+  "area": "Torre della Famaticcia – Boricelle (Castel d'Aiano)"
+ },
+ {
+  "rel": 10402690,
+  "ref": "188",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Laghetti dell'Eden",
+   "parking": false
+  },
+  "dest": {
+   "name": "Fornace",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 75,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 19,
+  "mainm": 125,
+  "trackPct": 24,
+  "communes": [
+   "Castel d'Aiano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 4,
+  "km": 8.48,
+  "km1": 4.24,
+  "up": 384,
+  "up1": 225,
+  "timeMin": 189,
+  "emin": 761,
+  "emax": 884,
+  "e0": 784,
+  "e1": 851,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Anello Linea Gotica sul Monte della Spe abc28.jpg",
+   "local": "apennines-monte-della-spe-clearing.jpg",
+   "src": "apennines-osm-6/img/apennines-monte-della-spe-clearing.jpg",
+   "creator": "Una tantum",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "25 November 2023",
+   "distance": 486,
+   "credit": "A path through the woods on Monte della Spe, near the walk",
+   "alt": "A leaf-covered path between tall bare trees, leading to a low wooden fence under a blue sky",
+   "creditIt": "Un sentiero nel bosco del Monte della Spe, vicino al percorso",
+   "altIt": "Un sentiero coperto di foglie tra alti alberi spogli, che porta a una bassa staccionata sotto un cielo azzurro"
+  },
+  "id": "apennines-laghetti-dell-eden-fornace-188",
+  "slug": "fornace-from-laghetti-dell-eden",
+  "area": "Laghetti dell'Eden – Fornace (Castel d'Aiano)"
+ },
+ {
+  "rel": 10403042,
+  "ref": "176",
+  "osmName": null,
+  "from_": "Ville di Roffeno",
+  "to": "Percorso 201",
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Martino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Vedettola",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Pieve di Roffeno",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 2300
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 30,
+  "mainm": 25,
+  "trackPct": 47,
+  "communes": [
+   "Castel d'Aiano",
+   "Vergato"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.88,
+  "km1": 4.44,
+  "up": 487,
+  "up1": 321,
+  "timeMin": 222,
+  "emin": 535,
+  "emax": 808,
+  "e0": 647,
+  "e1": 808,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Monte Rocca (Rocca di Roffeno) abc1.jpg",
+   "local": "apennines-monte-rocca-view.jpg",
+   "src": "apennines-osm-6/img/apennines-monte-rocca-view.jpg",
+   "creator": "Patafisik",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "18 November 2023",
+   "distance": 404,
+   "credit": "The view from Monte Rocca at Rocca di Roffeno, near the walk",
+   "alt": "Bare rocks in front of a wide autumn landscape of hills, woods and scattered villages",
+   "creditIt": "La vista dal Monte Rocca, a Rocca di Roffeno, vicino al percorso",
+   "altIt": "Rocce nude davanti a un ampio paesaggio autunnale di colline, boschi e paesi sparsi"
+  },
+  "id": "apennines-san-martino-vedettola-176",
+  "slug": "vedettola-from-san-martino",
+  "area": "San Martino – Vedettola (Castel d'Aiano)"
+ },
+ {
+  "rel": 10443390,
+  "ref": "158",
+  "osmName": "Percorso CAI 158",
+  "from_": "La Casella",
+  "to": "Bivio percorso CAI 201",
+  "op": "CAI Bologna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Casella",
+   "parking": false
+  },
+  "dest": {
+   "name": "Fulero",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte della Castellana",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 1790
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 27,
+  "communes": [
+   "Castel d'Aiano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.26,
+  "km1": 5.63,
+  "up": 611,
+  "up1": 346,
+  "timeMin": 280,
+  "emin": 761,
+  "emax": 992,
+  "e0": 761,
+  "e1": 842,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Castel d'Aiano (BO) - Grotte di Labante e Cascata - 2017 A.jpg",
+   "local": "apennines-labante-waterfall.jpg",
+   "src": "apennines-osm-6/img/apennines-labante-waterfall.jpg",
+   "creator": "EvelinaRibarova",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "13 August 2017",
+   "distance": 444,
+   "credit": "The caves and waterfall of Labante, near the walk",
+   "alt": "An overhanging wall of orange-brown rock with trees growing over it, a wooden fence and a sunny path below",
+   "creditIt": "Le grotte e la cascata di Labante, vicino al percorso",
+   "altIt": "Una parete sporgente di roccia bruno-arancio coperta di alberi, con una staccionata e un sentiero al sole"
+  },
+  "id": "apennines-la-casella-fulero-158",
+  "slug": "fulero-from-la-casella",
+  "area": "La Casella – Fulero (Castel d'Aiano)"
+ },
+ {
+  "rel": 10622839,
+  "ref": "178",
+  "osmName": "Percorso CAI 178",
+  "from_": "Carboncina",
+  "to": "Montovolo",
+  "op": "CAI Bologna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Martino di Prada",
+   "parking": false
+  },
+  "dest": {
+   "name": "Santuario di Montovolo",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte della Biscia",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 27,
+  "mainm": 25,
+  "trackPct": 58,
+  "communes": [
+   "Vergato",
+   "Grizzana Morandi"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 13.74,
+  "km1": 6.87,
+  "up": 687,
+  "up1": 687,
+  "timeMin": 323,
+  "emin": 214,
+  "emax": 913,
+  "e0": 222,
+  "e1": 913,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050013",
+    "name": "MONTE VIGESE",
+    "m": 4300,
+    "dog": null
+   }
+  ],
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Il campanile di S. Maria di Montovolo e, sullo sfondo, il Monte Vigese - panoramio.jpg",
+   "local": "apennines-montovolo-monte-vigese.jpg",
+   "src": "apennines-osm-6/img/apennines-montovolo-monte-vigese.jpg",
+   "creator": "Carlo Pelagalli",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "23 June 2007 (original upload)",
+   "distance": 136,
+   "credit": "The bell tower of the Montovolo sanctuary, where the walk ends, with Monte Vigese behind",
+   "alt": "A stone bell tower rising out of green woods, with a steep, wooded mountain behind it",
+   "creditIt": "Il campanile del santuario di Montovolo, dove arriva il percorso, con il Monte Vigese alle spalle",
+   "altIt": "Un campanile in pietra che spunta dal bosco verde, con una montagna ripida e boscosa alle spalle"
+  },
+  "id": "apennines-san-martino-di-prada-santuario-di-montovolo-178",
+  "slug": "santuario-di-montovolo-from-san-martino-di-prada",
+  "area": "San Martino di Prada – Santuario di Montovolo (Vergato)"
+ },
+ {
+  "rel": 5411453,
+  "ref": null,
+  "osmName": "Sentiero Natura Cullacce",
+  "from_": null,
+  "to": null,
+  "op": "Parco Nazionale delle Foreste Casentinesi",
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Campigna",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Cullacce",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fonte di Romolino",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "La Madonnina",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 92,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 95,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 20,
+  "km": 8.8,
+  "km1": 4.4,
+  "up": 603,
+  "up1": 263,
+  "timeMin": 259,
+  "emin": 1004,
+  "emax": 1112,
+  "e0": 1095,
+  "e1": 1018,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4080001",
+    "name": "FORESTA DI CAMPIGNA, FORESTA LA LAMA, MONTE FALCO",
+    "m": 5725,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Foresta di Campigna - panoramio.jpg",
+   "local": "apennines-campigna-beech-forest.jpg",
+   "src": "apennines-osm-6/img/apennines-campigna-beech-forest.jpg",
+   "creator": "ildirettore",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "21 June 2004",
+   "distance": 456,
+   "credit": "The forest of Campigna, near the walk",
+   "alt": "Slender grey trees and moss-covered rocks on a slope covered with fallen leaves",
+   "creditIt": "La foresta di Campigna, vicino al percorso",
+   "altIt": "Alberi grigi e slanciati e rocce coperte di muschio su un pendio pieno di foglie cadute"
+  },
+  "id": "apennines-campigna-le-cullacce-5411453",
+  "slug": "le-cullacce-from-campigna",
+  "area": "Campigna – Le Cullacce (Santa Sofia)"
+ },
+ {
+  "rel": 10157279,
+  "ref": "602B",
+  "osmName": null,
+  "from_": "Castellarano",
+  "to": "Monte Le Malee",
+  "op": "Comune di Castellarano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rocchetta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Le Malee",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 15,
+  "mainm": 125,
+  "trackPct": 20,
+  "communes": [
+   "Castellarano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.5,
+  "km1": 5.75,
+  "up": 280,
+  "up1": 252,
+  "timeMin": 217,
+  "emin": 147,
+  "emax": 388,
+  "e0": 157,
+  "e1": 386,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Secchia River - Castellarano, Reggio Emilia, Italy - May 1, 2022.jpg",
+   "local": "apennines-fiume-secchia-castellarano.jpg",
+   "src": "apennines-osm-6/img/apennines-fiume-secchia-castellarano.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "1 May 2022",
+   "distance": 6,
+   "credit": "The Secchia river near Castellarano, beside the walk",
+   "alt": "A wide green river bending around a wooded, rocky hill, with a slanting rock in the water",
+   "creditIt": "Il fiume Secchia vicino a Castellarano, accanto al percorso",
+   "altIt": "Un largo fiume verde che gira intorno a una collina rocciosa e boscosa, con uno scoglio inclinato nell’acqua"
+  },
+  "id": "apennines-rocchetta-monte-le-malee-602b",
+  "slug": "monte-le-malee-from-rocchetta",
+  "area": "Rocchetta – Monte Le Malee (Castellarano)"
+ },
+ {
+  "rel": 10188459,
+  "ref": "19",
+  "osmName": "Madonna delle Grazie - Corzago - Montefiorino",
+  "from_": null,
+  "to": null,
+  "op": "Comunità Montana Modena Ovest",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Madonna delle Grazie",
+   "parking": false
+  },
+  "dest": {
+   "name": "Montefiorino",
+   "kind": "place=village",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 40,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 30,
+  "mainm": 0,
+  "trackPct": 16,
+  "communes": [
+   "Montefiorino"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.78,
+  "km1": 2.89,
+  "up": 290,
+  "up1": 268,
+  "timeMin": 136,
+  "emin": 503,
+  "emax": 776,
+  "e0": 525,
+  "e1": 776,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "VIsta da Montefiorino - Montefiorino, Modena, Italia - 25 Giugno 2022.jpg",
+   "local": "apennines-montefiorino-view.jpg",
+   "src": "apennines-osm-6/img/apennines-montefiorino-view.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "25 June 2022",
+   "distance": 122,
+   "credit": "The view from Montefiorino, near the walk",
+   "alt": "Green hills with woods, fields and scattered houses, and a long line of mountains behind",
+   "creditIt": "La vista da Montefiorino, vicino al percorso",
+   "altIt": "Colline verdi con boschi, campi e case sparse, e una lunga fila di montagne sullo sfondo"
+  },
+  "id": "apennines-madonna-delle-grazie-montefiorino-19",
+  "slug": "montefiorino-from-madonna-delle-grazie",
+  "area": "Madonna delle Grazie – Montefiorino (Montefiorino)"
+ },
+ {
+  "rel": 11875696,
+  "ref": "618X",
+  "osmName": null,
+  "from_": "Castello delle Carpinete",
+  "to": "Valestra",
+  "op": null,
+  "sc": "E",
+  "network": null,
+  "loop": false,
+  "start": {
+   "name": "Castello delle Carpinete",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valestra",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 50,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 27,
+  "mainm": 0,
+  "trackPct": 50,
+  "communes": [
+   "Carpineti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 13.3,
+  "km1": 6.65,
+  "up": 511,
+  "up1": 223,
+  "timeMin": 281,
+  "emin": 576,
+  "emax": 767,
+  "e0": 745,
+  "e1": 680,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Vista dal Castello delle Carpinete - Carpineti (RE) Italia - 17 Maggio 2015 - panoramio.jpg",
+   "local": "apennines-carpinete-castle-view.jpg",
+   "src": "apennines-osm-6/img/apennines-carpinete-castle-view.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "17 May 2015",
+   "distance": 150,
+   "credit": "The view from the Castello delle Carpinete, near the walk",
+   "alt": "A wooded ridge with pale rock outcrops above a wide valley of fields and hills",
+   "creditIt": "La vista dal Castello delle Carpinete, vicino al percorso",
+   "altIt": "Un crinale boscoso con rocce chiare sopra un’ampia valle di campi e colline"
+  },
+  "id": "apennines-castello-delle-carpinete-valestra-618x",
+  "slug": "valestra-from-castello-delle-carpinete",
+  "area": "Castello delle Carpinete – Valestra (Carpineti)"
+ },
+ {
+  "rel": 11875805,
+  "ref": "618Y",
+  "osmName": null,
+  "from_": "Carpineti",
+  "to": "Tapognana",
+  "op": null,
+  "sc": "E",
+  "network": null,
+  "loop": false,
+  "start": {
+   "name": "Monumento ai Caduti",
+   "parking": false
+  },
+  "dest": {
+   "name": "Tapognana",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Acqua potabile",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 825,
+  "t3m": 0,
+  "lanePct": 25,
+  "mainm": 25,
+  "trackPct": 43,
+  "communes": [
+   "Carpineti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 13.3,
+  "km1": 6.65,
+  "up": 653,
+  "up1": 353,
+  "timeMin": 309,
+  "emin": 567,
+  "emax": 876,
+  "e0": 567,
+  "e1": 619,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Lonely Tree - Carpineti, Reggio Emilia, Italy - October 19, 2014 03.jpg",
+   "local": "apennines-carpineti-lonely-tree.jpg",
+   "src": "apennines-osm-6/img/apennines-carpineti-lonely-tree.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "19 October 2014",
+   "distance": 178,
+   "credit": "A lone tree in the hills around Carpineti, near the walk",
+   "alt": "A single large tree on a grassy slope, with sun rays breaking through dark clouds over the hills",
+   "creditIt": "Un albero solitario sulle colline di Carpineti, vicino al percorso",
+   "altIt": "Un grande albero isolato su un pendio erboso, con i raggi del sole che filtrano tra nuvole scure sopra le colline"
+  },
+  "id": "apennines-monumento-ai-caduti-tapognana-618y",
+  "slug": "tapognana-from-monumento-ai-caduti",
+  "area": "Monumento ai Caduti – Tapognana (Carpineti)"
+ },
+ {
+  "rel": 11982753,
+  "ref": "SDvP",
+  "osmName": "Sentiero dei Ducati Variante Pizzoni",
+  "from_": "Cereggio",
+  "to": "Taviano",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "rwn",
+  "loop": false,
+  "start": {
+   "name": "San Francesco d'Assisi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Taviano",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 95,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.82,
+  "km1": 4.91,
+  "up": 485,
+  "up1": 190,
+  "timeMin": 229,
+  "emin": 527,
+  "emax": 757,
+  "e0": 757,
+  "e1": 654,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Monte Ventasso - Ventasso, Reggio Emilia, Italia - 9 Luglio 2025 01.jpg",
+   "local": "apennines-monte-ventasso.jpg",
+   "src": "apennines-osm-6/img/apennines-monte-ventasso.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "9 July 2025",
+   "distance": 464,
+   "credit": "Monte Ventasso, seen from near the walk",
+   "alt": "A long, wooded mountain with a small pointed top, above green fields and woods",
+   "creditIt": "Il Monte Ventasso, visto da vicino al percorso",
+   "altIt": "Una lunga montagna boscosa con una piccola cima appuntita, sopra campi e boschi verdi"
+  },
+  "id": "apennines-san-francesco-d-assisi-taviano-sdvp",
+  "slug": "taviano-from-san-francesco-d-assisi",
+  "area": "San Francesco d'Assisi – Taviano (Ventasso)"
+ },
+ {
+  "rel": 12347840,
+  "ref": "E1",
+  "osmName": "E1 Toscana 03 Variante 3.1",
+  "from_": "Rifugio Lagdei",
+  "to": "Rifugio Giovanni Mariotti",
+  "op": null,
+  "sc": "E",
+  "network": "iwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio Lagdei",
+   "parking": true
+  },
+  "dest": {
+   "name": "Rifugio Giovanni Mariotti",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 85,
+  "t2m": 2000,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 10,
+  "communes": [
+   "Corniglio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 18,
+  "km": 4.42,
+  "km1": 2.21,
+  "up": 251,
+  "up1": 251,
+  "timeMin": 113,
+  "emin": 1251,
+  "emax": 1516,
+  "e0": 1251,
+  "e1": 1511,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4020020",
+    "name": "CRINALE DELL'APPENNINO PARMENSE",
+    "m": 3100,
+    "dog": [
+     "L’accesso al sito dei cani è consentito solo se condotti al guinzaglio, qualora si ricada anche in Aree Protette (Parchi,"
+    ]
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Lago Santo Parmense - Corniglio, Parma, Italy - July 20, 2019.jpg",
+   "local": "apennines-lago-santo-parmense.jpg",
+   "src": "apennines-osm-6/img/apennines-lago-santo-parmense.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "20 July 2019",
+   "distance": 73,
+   "credit": "Lago Santo Parmense, the lake the walk reaches",
+   "alt": "A dark blue mountain lake with a small hut on the shore, surrounded by green woods",
+   "creditIt": "Il Lago Santo Parmense, dove arriva il percorso",
+   "altIt": "Un lago di montagna blu scuro con un piccolo rifugio sulla riva, circondato da boschi verdi"
+  },
+  "id": "apennines-rifugio-lagdei-rifugio-giovanni-mariotti-e1",
+  "slug": "rifugio-giovanni-mariotti-from-rifugio-lagdei",
+  "area": "Rifugio Lagdei – Rifugio Giovanni Mariotti (Corniglio)"
+ },
+ {
+  "rel": 15916940,
+  "ref": null,
+  "osmName": "Percorso Marrone",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Lago Cerretano",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 88,
+  "t2m": 4750,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 20,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 9.91,
+  "km1": 9.91,
+  "up": 438,
+  "up1": 438,
+  "timeMin": 219,
+  "emin": 1344,
+  "emax": 1646,
+  "e0": 1348,
+  "e1": 1348,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4030003",
+    "name": "MONTE LA NUDA, CIMA BELFIORE, PASSO DEL CERRETO",
+    "m": 8400,
+    "dog": null
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Lago del Cerreto.jpg",
+   "local": "apennines-lago-del-cerreto.jpg",
+   "src": "apennines-osm-6/img/apennines-lago-del-cerreto.jpg",
+   "creator": "Federica110978",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "11 June 2022",
+   "distance": 132,
+   "credit": "The lake at Cerreto Laghi, near the walk",
+   "alt": "A calm green lake with a wooden bench in front, and trees and houses on the far shore",
+   "creditIt": "Il lago di Cerreto Laghi, vicino al percorso",
+   "altIt": "Un lago verde e calmo con una panchina di legno in primo piano, e alberi e case sulla riva opposta"
+  },
+  "id": "apennines-lago-cerretano-round-15916940",
+  "slug": "lago-cerretano-round",
+  "area": "Lago Cerretano (Ventasso)"
+ },
+ {
+  "rel": 15917036,
+  "ref": null,
+  "osmName": "Percorso Verde Chiaro",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Cerreto Laghi",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Passo Crocetta",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 2150
+   },
+   {
+    "name": "Monte Zuccalone",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 5590
+   },
+   {
+    "name": "Lago Vivaio",
+    "it": null,
+    "kind": "natural=water",
+    "at": 7330
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 275,
+  "t3m": 0,
+  "lanePct": 9,
+  "mainm": 250,
+  "trackPct": 19,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 17,
+  "km": 7.84,
+  "km1": 7.84,
+  "up": 243,
+  "up1": 243,
+  "timeMin": 157,
+  "emin": 1176,
+  "emax": 1360,
+  "e0": 1348,
+  "e1": 1348,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4030003",
+    "name": "MONTE LA NUDA, CIMA BELFIORE, PASSO DEL CERRETO",
+    "m": 1900,
+    "dog": null
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Cerreto Laghi (RE) Italy - July 25, 2010 - panoramio.jpg",
+   "local": "apennines-cerreto-laghi-lake.jpg",
+   "src": "apennines-osm-6/img/apennines-cerreto-laghi-lake.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "6 August 2010 (original upload)",
+   "distance": 80,
+   "credit": "The lake at Cerreto Laghi under the wooded ridge, near the walk",
+   "alt": "A lake reflecting green, wooded slopes and dark clouds, with a few buildings on the shore",
+   "creditIt": "Il lago di Cerreto Laghi sotto il crinale boscoso, vicino al percorso",
+   "altIt": "Un lago che riflette versanti verdi e boscosi e nuvole scure, con alcuni edifici sulla riva"
+  },
+  "id": "apennines-cerreto-laghi-round-15917036",
+  "slug": "cerreto-laghi-round",
+  "area": "Cerreto Laghi (Ventasso)"
+ },
+ {
+  "rel": 16462613,
+  "ref": "SP14",
+  "osmName": "Sentiero Partigiani 14 - sentiero di Enrico l'anarchico",
+  "from_": "Costabona",
+  "to": null,
+  "op": "Istoreco",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Chiesa di San Prospero",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Targa Enrico Zambonini",
+    "it": null,
+    "kind": "historic=memorial",
+    "at": 3070
+   },
+   {
+    "name": "Poggio Faggiolo",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 10120
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 67,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 19,
+  "mainm": 100,
+  "trackPct": 50,
+  "communes": [
+   "Villa Minozzo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 13.95,
+  "km1": 13.95,
+  "up": 525,
+  "up1": 525,
+  "timeMin": 296,
+  "emin": 758,
+  "emax": 1241,
+  "e0": 836,
+  "e1": 800,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Pietra di Bismantova - Monte Penna, Villa Minozzo, Reggio Emilia, Italia - 28 Settembre 2026 02.jpg",
+   "local": "apennines-monte-penna-view.jpg",
+   "src": "apennines-osm-6/img/apennines-monte-penna-view.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "28 September 2026",
+   "distance": 15,
+   "credit": "The view from Monte Penna towards the Pietra di Bismantova, on the walk",
+   "alt": "Green hills and valleys under a clear blue sky, with a flat-topped rock on the horizon",
+   "creditIt": "La vista dal Monte Penna verso la Pietra di Bismantova, lungo il percorso",
+   "altIt": "Colline e valli verdi sotto un cielo azzurro e limpido, con una rocca dalla cima piatta all’orizzonte"
+  },
+  "id": "apennines-chiesa-di-san-prospero-round-sp14",
+  "slug": "chiesa-di-san-prospero-round",
+  "area": "Chiesa di San Prospero (Villa Minozzo)"
+ }
+]

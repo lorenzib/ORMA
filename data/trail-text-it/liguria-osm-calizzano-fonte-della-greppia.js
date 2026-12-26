@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Calizzano, where path 359C starts": "Calizzano, dove parte il sentiero 359C",
-  "Route map of Calizzano to Fonte della Greppia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Calizzano alla Fonte della Greppia: il tracciato e la salita, disegnati da ORMA",
+  "A pale stone church with a porch among trees turning yellow in autumn": "Una chiesa in pietra chiara con un portico, tra alberi che ingialliscono in autunno",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Calizzano. Path 359C starts here: follow its red and white waymarks.": "Parti da Calizzano. Il sentiero 359C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 359C to Fonte della Greppia. Come back the same way.": "Segui i segnavia del sentiero 359C fino alla Fonte della Greppia. Torna per la stessa via.",
   "Path 359C waymarks from Calizzano; Fonte della Greppia; back the same way.": "Segnavia del sentiero 359C da Calizzano; Fonte della Greppia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of the Madonna delle Grazie at Calizzano, beside the walk": "Il santuario della Madonna delle Grazie a Calizzano, accanto alla passeggiata"
 });

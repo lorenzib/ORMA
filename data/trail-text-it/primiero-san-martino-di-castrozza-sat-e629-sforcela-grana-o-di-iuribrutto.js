@@ -11,10 +11,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path over open pastures and slopes": "Sentiero di montagna su pascoli e pendii aperti",
   "Ponte sul Rio di Iuribrutto, where SAT path 629 begins": "Il Ponte sul Rio di Iuribrutto, dove inizia il sentiero SAT 629",
-  "Route map of Sforcela Grana - o di Iuribrutto from Ponte sul Rio di Iuribrutto: its line and its climb, drawn by ORMA": "Mappa del percorso Sforcela Grana - o di Iuribrutto da Ponte sul Rio di Iuribrutto: il tracciato e la salita, disegnati da ORMA",
+  "A small still lake in a rocky alpine basin with grassy slopes around it": "Un piccolo lago immobile in una conca alpina rocciosa con pendii erbosi tutt’intorno",
   "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
   "Start at Ponte sul Rio di Iuribrutto (about 1,737 m), where SAT path 629 begins by the road; park with care where parking is allowed.": "Parti dal Ponte sul Rio di Iuribrutto (circa 1.737 m), dove il sentiero SAT 629 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 629 towards Sforcela Grana - o di Iuribrutto. It reaches Sforcela Grana - o di Iuribrutto (about 2,378 m) after 4.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 629 in direzione Sforcela Grana - o di Iuribrutto. Arriva a Sforcela Grana - o di Iuribrutto (circa 2.378 m) dopo 4,4 km. Torna per la stessa via.",
   "SAT 629 signs from Ponte sul Rio di Iuribrutto; on to Sforcela Grana - o di Iuribrutto; back the same way.": "Segnavia SAT 629 dal Ponte sul Rio di Iuribrutto; fino a Sforcela Grana - o di Iuribrutto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Juribrutto, the mountain lake near the walk": "Il Lago di Juribrutto, il lago alpino vicino al percorso"
 });

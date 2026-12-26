@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "coreno-ausonio-osmcai-973-monte-maio",
   "name": "Monte Maio from Coreno Ausonio",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:14:45.041Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.344Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 355396,
@@ -233,7 +233,7 @@
       "label": "Monte Maio from Coreno Ausonio safety information",
       "url": "safety.json",
       "bytes": 1681,
-      "sha256": "20b37cb3e84b78880d079ca8ea9d1e02d88cdc54ec53b9925cb42f1d97afa1e7"
+      "sha256": "9173a9d3bebbc7864b3e18246091482a96287ea64cfffd23d5c88fd1270dc575"
     }
   ]
 }

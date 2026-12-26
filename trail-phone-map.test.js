@@ -34,7 +34,7 @@ describe('the phone trail map: numbered dots with their labels', () => {
     // Right or left first, by which half of the map the dot is in.
     expect(page).toContain("const firstSide = spot.x < frame.left + frame.width / 2 ? ['r', 'l'] : ['l', 'r'];");
     // What a label keeps clear of: the photo, the buttons, the other marks.
-    expect(page).toContain(".tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *,");
+    expect(page).toContain(".tl-phototile, .tl-photo-credit, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *,");
     // Softer: the water, hut and café marks and the place names on screen.
     expect(page).toContain("const marksOn = ['detail-water-layer', 'detail-huts-layer', 'detail-bars-layer'].filter(id => map.getLayer(id));");
     expect(page).toContain("+ soft.reduce((sum, o) => sum + overlap(r, o), 0) * 0.5;");
@@ -207,6 +207,16 @@ describe('the phone trail map: fewer buttons', () => {
     expect(read('app-shell.css')).toContain('html.orma-app body .td2 .tl-phototile{display:none !important;}');
     expect(read('app-shell.css')).toContain('html.orma-app body .td2.app-trail-map .app-trail-thumb{display:none;}');
     expect(read('app-shell.css')).not.toContain('#addReportBtn{display:none');
+  });
+
+  test("the photo's credit shows under the tile without opening the photo, links included (owner, 24 Dec 2026)", () => {
+    expect(page).toContain("caption.className='tl-photo-credit';");
+    expect(page).toContain('caption.append(...creditText.cloneNode(true).childNodes);');
+    expect(page).toContain('tile.after(caption);');
+    // Not for a route map or a drawing: those say "Photo wanted" instead.
+    expect(page).toContain('if(tile && creditText && credit && !credit.notAPhoto && !window.DoloPawsPhotoProvenance.needsPhoto(t)){');
+    expect(read('trail-layout.css')).toContain('html.tl-d .tl-phototile[hidden] + .tl-photo-credit{display:none;}');
+    expect(phoneCss).toContain('html.tl-d .trail-map-box.map-fs .tl-photo-credit{display:none;}');
   });
 
   test('the photo opens in a pop-up that closes on a click outside, the X or Escape', () => {

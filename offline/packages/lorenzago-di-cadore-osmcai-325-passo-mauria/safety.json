@@ -10,12 +10,12 @@
     "highestPointM": 1680,
     "expectedDuration": "2 h 50 min",
     "difficulty": "Hard",
-    "shadePercent": 82
+    "shadePercent": 100
   },
   "trailhead": {
     "lat": 46.454323,
     "lng": 12.513417,
-    "label": "Ricovero Miaron, where CAI path 325 begins"
+    "label": "Passo Mauria, where CAI path 325 begins"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Passo Mauria from Ricovero Miaron": "Passo Mauria da Ricovero Miaron",
-    "Ricovero Miaron, where CAI path 325 begins": "Ricovero Miaron, dove inizia il sentiero CAI 325",
+    "Ricovero Miaron from Passo Mauria": "Ricovero Miaron dal Passo Mauria",
+    "Passo Mauria, where CAI path 325 begins": "Passo Mauria, dove inizia il sentiero CAI 325",
     "Lorenzago di Cadore asks for dogs on a lead in places open to the public.": "Lorenzago di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

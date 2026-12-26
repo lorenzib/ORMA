@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 190 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 190 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Maccari, Paesana, where waymarked path V36 starts": "Maccari, Paesana, dove parte il sentiero V36",
-  "Route map of Rocciaia from Maccari: its line and its climb, drawn by ORMA": "Mappa del percorso Da Maccari a Rocciaia: il tracciato e la salita, disegnati da ORMA",
+  "A long church with an arcaded porch and bell tower on a green meadow below woods": "Una lunga chiesa con portico ad archi e campanile su un prato verde sotto i boschi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Maccari (Paesana), at about 613 m. The red and white signs for waymarked path V36 start here.": "Parti da Maccari (Paesana), a circa 613 m. Qui partono i segnavia bianco-rossi del sentiero V36.",
   "Follow the signs for waymarked path V36 past Chiesa di San Giuseppe, Croesio, Borghini and Salis to Rocciaia. Come back the same way.": "Segui i segnavia del sentiero V36 passando per Chiesa di San Giuseppe, Croesio, Borghini e Salis fino a Rocciaia. Torna per la stessa via.",
   "Waymarked path V36 signs at Maccari; Chiesa di San Giuseppe; Croesio; Borghini; Salis; Rocciaia; back the same way.": "Segnavia del sentiero V36 a Maccari; Chiesa di San Giuseppe; Croesio; Borghini; Salis; Rocciaia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of the Madonna dell’Oriente, which the walk passes": "Il santuario della Madonna dell’Oriente, lungo la passeggiata"
 });

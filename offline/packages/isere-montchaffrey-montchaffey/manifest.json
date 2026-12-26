@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "isere-montchaffrey-montchaffey",
-  "name": "Montchaffey from Montchaffrey",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:58:11.746Z",
+  "name": "Chenevier from Montchaffrey",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.133Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 252161,
+  "packageBytes": 252151,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.08828,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Montchaffey from Montchaffrey OSM offline map",
+      "label": "Chenevier from Montchaffrey OSM offline map",
       "url": "map.svg",
-      "bytes": 72210,
-      "sha256": "bbbdbd176aa38575bb8cb6f7e247eb08901fc6f65f159d8524b59a1d911f2ad8"
+      "bytes": 72206,
+      "sha256": "80bd1367f6cd9f7ab3ff78e21035d309a24e2eb990d37477a56e7a6520286f71"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Montchaffey from Montchaffrey route",
+      "label": "Chenevier from Montchaffrey route",
       "url": "route.geojson",
-      "bytes": 10426,
-      "sha256": "ba4a69610df6145522c804798b1571848ea77f08c54ebd261f3c62fb84116d93"
+      "bytes": 10424,
+      "sha256": "430d35a8159102a4c8a8fe53e93a9fb669ab6a127b6d84a19d6daf1ac704bc16"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Montchaffey from Montchaffrey routable footpath corridor",
+      "label": "Chenevier from Montchaffrey routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 45692,
       "sha256": "b0e5234883d4e01c1d788fb8865d61bf714e75fa1d3246c44062e624019c3e86"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Montchaffey from Montchaffrey stored route elevation profile",
+      "label": "Chenevier from Montchaffrey stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 928,
       "sha256": "e876bf4cc83e347696c682400c88a7b36bfb9aa8ae6a7cf486de46f8a42c73dd"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Montchaffey from Montchaffrey safety information",
+      "label": "Chenevier from Montchaffrey safety information",
       "url": "safety.json",
-      "bytes": 1672,
-      "sha256": "1e0187a7e3c5d596749b8bf5986a276719020b4b42ee50476825cba23624e7cf"
+      "bytes": 1668,
+      "sha256": "c4fd14a406a838ca0d5370599d4ffc99d6771afe467e0756754e7cc78cdf13a9"
     }
   ]
 }

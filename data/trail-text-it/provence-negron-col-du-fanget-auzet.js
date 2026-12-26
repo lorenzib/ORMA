@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The walk starts and ends with a short stretch of the D7 at the Col du Fanget: keep your dog on a short lead there and watch for cars": "Il percorso inizia e finisce con un breve tratto della D7 al Col du Fanget: lì tieni il cane al guinzaglio corto e attento alle auto",
   "Pasture track": "Pista tra gli alpeggi",
   "The Col du Fanget on the D7 (Auzet), the published start": "Il Col du Fanget sulla D7 (Auzet), la partenza ufficiale",
-  "Route map of Négron from the Col du Fanget: its line and its climb, drawn by ORMA": "Mappa del percorso Négron dal Col du Fanget: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open: about a third of the walk has trees, the pastures and the Plateau d’Iroire are in full sun.": "Quasi tutto aperto: circa un terzo del percorso ha alberi, gli alpeggi e il Plateau d’Iroire sono in pieno sole.",
+  "Dark conifers in front of a broad valley of fields and low hills": "Conifere scure davanti a un’ampia valle di campi e basse colline",
+  "Little shade (about 20%): there are trees along part of the walk; the pastures and the Plateau d’Iroire are in full sun.": "Poca ombra (circa il 20%): ci sono alberi lungo una parte del percorso; gli alpeggi e il Plateau d’Iroire sono in pieno sole.",
   "Start at the Col du Fanget on the D7 between Seyne and Auzet, the board’s start.": "Parti dal Col du Fanget sulla D7 tra Seyne e Auzet, la partenza indicata dal Département.",
   "From the Col du Fanget, walk a short way along the D7 and take the Route de Négron, which soon becomes a track. Follow the track across the summer pastures and over the Plateau d’Iroire to Négron, with fine views of the Monges and the Blanche massifs. Come back to the Col du Fanget the same way.": "Dal Col du Fanget percorri un breve tratto della D7 e prendi la Route de Négron, che presto diventa una pista. Segui la pista tra gli alpeggi e sul Plateau d’Iroire fino a Négron, con belle viste sui massicci delle Monges e della Blanche. Torna al Col du Fanget per la stessa strada.",
   "Short way along the D7 from the col; Route de Négron, then the track across the pastures; over the Plateau d’Iroire to Négron; back the same way.": "Breve tratto della D7 dal colle; Route de Négron, poi la pista tra gli alpeggi; sul Plateau d’Iroire fino a Négron; ritorno per la stessa strada.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The fields between Seyne and Selonnet, seen from near the walk": "I campi tra Seyne e Selonnet, visti da vicino al percorso"
 });

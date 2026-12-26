@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-contoleggia-capanna-la-casniella",
   "name": "Capanna la Casniella from Contoleggia",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:44:06.832Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.725Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 390862,
+  "packageBytes": 390863,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.05576,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Capanna la Casniella from Contoleggia safety information",
       "url": "safety.json",
-      "bytes": 2074,
-      "sha256": "6bcef0319be155639bd44df8d090f0adb694ab94fe0ce23104e59c84c213b95f"
+      "bytes": 2075,
+      "sha256": "79462c7f22e4b94974327f67963d366dc012354634dc8602addf413c7aa0ad24"
     }
   ]
 }

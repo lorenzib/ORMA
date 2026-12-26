@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-zoanno-case-plazzola",
+  "distanceKm": 3,
+  "ascentM": 191,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1308
+    },
+    {
+      "km": 0.2,
+      "elev": 1305
+    },
+    {
+      "km": 0.5,
+      "elev": 1327
+    },
+    {
+      "km": 0.7,
+      "elev": 1356
+    },
+    {
+      "km": 0.9,
+      "elev": 1382
+    },
+    {
+      "km": 1.1,
+      "elev": 1437
+    },
+    {
+      "km": 1.4,
+      "elev": 1485
+    },
+    {
+      "km": 1.5,
+      "elev": 1500
+    },
+    {
+      "km": 1.6,
+      "elev": 1480
+    },
+    {
+      "km": 1.9,
+      "elev": 1437
+    },
+    {
+      "km": 2.1,
+      "elev": 1382
+    },
+    {
+      "km": 2.3,
+      "elev": 1360
+    },
+    {
+      "km": 2.6,
+      "elev": 1325
+    },
+    {
+      "km": 2.8,
+      "elev": 1308
+    },
+    {
+      "km": 3,
+      "elev": 1308
+    }
+  ]
+}

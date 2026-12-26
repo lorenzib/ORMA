@@ -472,20 +472,20 @@
     },
     "Emarèse": {
       "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "en": "No dog rule found: the Comune di Emarèse's regulations (site 'Documenti e dati' list and Partout Atti generali) contain no polizia urbana/rurale or animal regulation, and the Albo pretorio has no dog ordinance.",
+      "it": "Nessuna norma sui cani trovata: tra i regolamenti del Comune di Emarèse (elenco 'Documenti e dati' del sito e Atti generali su Partout) non c'è un regolamento di polizia urbana/rurale né sugli animali, e all'Albo pretorio non risultano ordinanze sui cani.",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Emarèse – Documenti e dati",
+        "url": "https://www.comune.emarese.ao.it/amministrazione/documenti-e-dati/"
       }
     },
     "Challand-Saint-Anselme": {
       "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "en": "No dog rule found: the Comune di Challand-Saint-Anselme's regulations page (about 35 regulations by category) has no polizia urbana/rurale or animal regulation, and the Albo pretorio has no dog ordinance.",
+      "it": "Nessuna norma sui cani trovata: la pagina Regolamenti del Comune di Challand-Saint-Anselme (circa 35 regolamenti per categoria) non contiene un regolamento di polizia urbana/rurale né sugli animali, e all'Albo pretorio non risultano ordinanze sui cani.",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Challand-Saint-Anselme – Regolamenti",
+        "url": "https://www.comune.challand-st-anselme.ao.it/it-it/amministrazione/regolamenti"
       }
     },
     "Challand-Saint-Victor": {
@@ -1543,9 +1543,12 @@
     },
     "Grosio": {
       "verdict": "none-found",
-      "en": "",
-      "it": "",
-      "link": null
+      "en": "Comune di Grosio: the Regolamento comunale di polizia rurale (file of 20/07/2022, listed under Amministrazione trasparente > Atti amministrativi generali) still returns 'Documento temporaneamente non disponibile', and the Albo Pretorio is in maintenance, so no commune dog rule could be read; the only dog rule read is Art. 5 of the Sentiero Valtellina cycle-path regulation (dogs on a short lead on the cycle path only).",
+      "it": "Comune di Grosio: il Regolamento comunale di polizia rurale (file del 20/07/2022, in Amministrazione trasparente > Atti amministrativi generali) risulta ancora 'Documento temporaneamente non disponibile' e l'Albo Pretorio è in manutenzione, quindi non è stato possibile leggere alcuna norma comunale sui cani; l'unica norma letta è l'art. 5 del regolamento della ciclabile Sentiero Valtellina (cani al guinzaglio corto solo sulla ciclabile).",
+      "link": {
+        "label": "Atti amministrativi generali (Urbi)",
+        "url": "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200014&NodoSel=83"
+      }
     },
     "Vione": {
       "verdict": "lead",
@@ -2285,8 +2288,8 @@
     },
     "Sernio": {
       "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "en": "Comune di Sernio: no police or animal regulation and no dog ordinance found in the Urbi acts register (council, Giunta, decrees, determinations and ordinances 2018–2026) or on the commune website; the Albo Pretorio was in maintenance and the regulations register could not be located.",
+      "it": "Comune di Sernio: nessun regolamento di polizia o sugli animali e nessuna ordinanza sui cani trovati nel registro atti Urbi (delibere di consiglio e giunta, decreti, determine e ordinanze 2018–2026) né sul sito comunale; l'Albo Pretorio era in manutenzione e il registro dei regolamenti non è stato individuato.",
       "link": null
     },
     "Tremezzina": {
@@ -5175,11 +5178,11 @@
     },
     "Quarna Sopra": {
       "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "en": "No dog rule found: the Comune di Quarna Sopra's 'Regolamenti vigenti' list (19 regulations) has no polizia urbana/rurale or animal regulation, Amministrazione trasparente > Atti generali links only the same list, and the Albo pretorio has no dog ordinance.",
+      "it": "Nessuna norma sui cani trovata: l'elenco 'Regolamenti vigenti' del Comune di Quarna Sopra (19 regolamenti) non contiene un regolamento di polizia urbana/rurale né sugli animali, Amministrazione trasparente > Atti generali rimanda allo stesso elenco e all'Albo pretorio non risultano ordinanze sui cani.",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Quarna Sopra – Regolamenti",
+        "url": "https://www.comune.quarnasopra.vb.it/Regolamentionline"
       }
     },
     "Villanova Mondovì": {
@@ -5417,12 +5420,12 @@
       }
     },
     "Ponzone": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "unconfirmed",
+      "en": "Comune di Ponzone lists a 'Regolamento Polizia Urbana', but its online link opens the Regolamento di Polizia Rurale (no dog article), so the urban police rules on dogs could not be read.",
+      "it": "Il Comune di Ponzone elenca un 'Regolamento Polizia Urbana', ma il collegamento online apre il Regolamento di Polizia Rurale (senza articoli sui cani), quindi le norme di polizia urbana sui cani non sono leggibili.",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Ponzone – Regolamenti",
+        "url": "https://www.comune.ponzone.al.it/Regolamentionline?Tipo=3"
       }
     },
     "Trontano": {
@@ -6029,12 +6032,12 @@
       }
     },
     "Porto Valtravaglia": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "muzzle",
+      "en": "Comune di Porto Valtravaglia, Regolamento Comunale di Polizia Urbana, Art. 39 (\"Museruola e guinzaglio\"): on all public areas, areas in public use and places open to the public, dogs, even small ones, must always be on a lead or wear a suitable muzzle (lead max 3 m when used without a muzzle and people or animals are present); Art. 40 bars letting dogs run free in public parks and gardens, and Art. 48 bars loose dogs on beaches.",
+      "it": "Comune di Porto Valtravaglia, Regolamento Comunale di Polizia Urbana, art. 39 (\"Museruola e guinzaglio\"): sulle aree pubbliche, di uso pubblico e comunque aperte al pubblico gli accompagnatori devono sempre avere i cani, anche di piccola taglia, al guinzaglio o muniti di idonea museruola (guinzaglio max 3 m se usato senza museruola in presenza di persone o animali); l'art. 40 vieta di lasciare liberi i cani in parchi e giardini pubblici e l'art. 48 di lasciarli liberi sulle spiagge.",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Regolamento di Polizia Urbana",
+        "url": "https://comune.portovaltravaglia.va.it/documenti/2122149/regolamento-polizia-urbana"
       }
     },
     "Capizzone": {
@@ -6342,11 +6345,11 @@
     },
     "Preseglie": {
       "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "en": "Comune di Preseglie: the regulations list in Amministrazione trasparente (Atti generali > Regolamenti, about 60 items 1974–2026) has no police or animal regulation, the 2026 igiene urbana regulation has no dog rule, and the Albo Pretorio archive (2018–2026) has no dog ordinance (searched 'cani', 'guinzaglio', 'polizia').",
+      "it": "Comune di Preseglie: l'elenco dei regolamenti in Amministrazione trasparente (Atti generali > Regolamenti, circa 60 voci 1974–2026) non contiene regolamenti di polizia o sugli animali, il regolamento di igiene urbana 2026 non ha norme sui cani e lo storico dell'Albo Pretorio (2018–2026) non contiene ordinanze sui cani (ricerche 'cani', 'guinzaglio', 'polizia').",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Amministrazione trasparente – Regolamenti",
+        "url": "https://trasparenza.comune.preseglie.bs.it/pagina39_regolamenti.html"
       }
     },
     "Galbiate": {
@@ -6622,10 +6625,13 @@
       }
     },
     "Bianzone": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
-      "link": null
+      "verdict": "lead",
+      "en": "Comune di Bianzone, Ordinanza sindacale n. 23 of 26/11/2026 ('Obbligo di conduzione dei cani al guinzaglio…', albo reg. 473/2026), Art. 1: all dogs in public places or places open to the public anywhere in the commune's territory must be on a lead of at most 1.50 m, with a muzzle carried and applied when there is a risk to people or animals.",
+      "it": "Comune di Bianzone, Ordinanza sindacale n. 23 del 26/11/2026 ('Obbligo di conduzione dei cani al guinzaglio…', reg. albo 473/2026), art. 1: tutti i cani condotti in luoghi pubblici o aperti al pubblico sul territorio comunale devono essere tenuti al guinzaglio di lunghezza massima 1,50 m, con museruola al seguito da applicare in caso di rischio per persone o animali.",
+      "link": {
+        "label": "Ordinanza n. 23/2026 – obbligo cani al guinzaglio",
+        "url": "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1191836&DOCORE_versione=1&FNSTR=XEMDSS_FMGQCDF_146585617854750701531231595067157.EDX.N7P&DB_NAME=n201006&ContestoChk=DE&P7M=S"
+      }
     },
     "Borgone Susa": {
       "verdict": "none-found",
@@ -6987,8 +6993,8 @@
     },
     "Vervio": {
       "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "en": "Comune di Vervio: the 'Regolamenti' list and Atti amministrativi generali hold no police or dog regulation, and the Urbi acts register (2018–2026) shows no dog ordinance; the Albo Pretorio was in maintenance, so it could not be searched.",
+      "it": "Comune di Vervio: l'elenco 'Regolamenti' e gli Atti amministrativi generali non contengono regolamenti di polizia o sui cani, e il registro atti Urbi (2018–2026) non riporta ordinanze sui cani; l'Albo Pretorio era in manutenzione e non è stato possibile consultarlo.",
       "link": null
     },
     "Villar Perosa": {
@@ -6998,6 +7004,221 @@
       "link": {
         "label": "Regolamento comunale di polizia rurale",
         "url": "https://comune.villarperosa.to.it/cgi-bin/regolamenti/03302021113110_COMUNE_DI_VILLAR_PEROSA.docx"
+      }
+    },
+    "Mapello": {
+      "verdict": "lead",
+      "en": "Comune di Mapello, Regolamento di Polizia Urbana (D.C.C. n. 24 of 29/04/2019), Art. 8: in any public place or place open to the public, except designated dog areas, dogs must be on a lead, and owners of dangerous dogs must carry a muzzle; the regulation applies to the whole commune (Art. 1(4)).",
+      "it": "Comune di Mapello, Regolamento di Polizia Urbana (D.C.C. n. 24 del 29/04/2019), art. 8: in luogo pubblico o aperto al pubblico, escluse le aree cani appositamente individuate, è obbligatorio l'uso del guinzaglio, e i conduttori di cani pericolosi devono portare con sé la museruola; il regolamento si applica su tutto il territorio comunale (art. 1, c. 4).",
+      "link": {
+        "label": "Regolamento di Polizia Urbana di Mapello",
+        "url": "https://www.comune.mapello.bg.it/export/sites/default/.galleries/documenti/allegati_servizi_mapello/464idc163regolamentodipoliziaurbanamapello_163_464.pdf"
+      }
+    },
+    "Livo": {
+      "verdict": "none-found",
+      "en": "Comune di Livo: Amministrazione trasparente > Atti generali lists 12 regulations (contabilità, economato, prodotti tipici, uso beni comunali, statuto, TARES, funghi, VASP roads, accesso atti, controlli, RSU, IMU) with no police or dog regulation, and the Albo Pretorio, ordinances (2016–2026) and council/Giunta acts have nothing on dogs ('cani', 'guinzaglio', 'animali', 'polizia urbana/rurale').",
+      "it": "Comune di Livo: Amministrazione trasparente > Atti generali elenca 12 regolamenti (contabilità, economato, prodotti tipici, uso beni comunali, statuto, TARES, funghi, strade VASP, accesso atti, controlli, RSU, IMU) senza regolamenti di polizia o sui cani, e Albo Pretorio, ordinanze (2016–2026) e delibere non contengono atti sui cani ('cani', 'guinzaglio', 'animali', 'polizia urbana/rurale').",
+      "link": {
+        "label": "Amministrazione trasparente – Atti generali",
+        "url": "https://www.halleyweb.com/c013130/zf/index.php/atti-generali"
+      }
+    },
+    "San Siro": {
+      "verdict": "none-found",
+      "en": "Comune di San Siro: Amministrazione trasparente > Atti generali (about 55 regulations and plans) has no polizia urbana, rural or animal regulation, and the ordinances archive (2011–2026) has only an individual ordinance (n. 10 of 22/09/2026) on one owner's dogs, no general lead rule; searched 'cani', 'guinzaglio', 'animali'.",
+      "it": "Comune di San Siro: Amministrazione trasparente > Atti generali (circa 55 regolamenti e piani) non contiene regolamenti di polizia urbana, rurale o sugli animali, e l'archivio ordinanze (2011–2026) contiene solo un'ordinanza individuale (n. 10 del 22/09/2026) sui cani di un singolo proprietario, nessun obbligo generale di guinzaglio; ricerche 'cani', 'guinzaglio', 'animali'.",
+      "link": {
+        "label": "Amministrazione trasparente – Atti generali",
+        "url": "https://www.halleyweb.com/c013248/zf/index.php/atti-generali"
+      }
+    },
+    "Molare": {
+      "verdict": "village-only",
+      "en": "Comune di Molare, Regolamento comunale sulla tutela degli animali da affezione, Art. 21: dogs in streets and other public places in the historic centre (and in shared areas of condominiums) must be on a lead, and muzzled if considered biters; Art. 22 lets leashed dogs into all public areas including parks unless signs forbid it.",
+      "it": "Comune di Molare, Regolamento comunale sulla tutela degli animali da affezione, art. 21: i cani circolanti nelle vie e negli altri luoghi aperti al pubblico nel centro storico (e nelle parti comuni dei condomini) sono condotti al guinzaglio, con museruola se considerati mordaci; l'art. 22 consente ai cani al guinzaglio l'accesso a tutte le aree pubbliche, parchi compresi, salvo divieto segnalato.",
+      "link": {
+        "label": "Regolamento comunale sulla tutela degli animali da affezione",
+        "url": "https://www.comune.molare.al.it/portals/2054/SiscomArchivio/7/REGOLAMENTOCOMUNALESUTUTELAANIMALIDAAFFEZIONE.pdf"
+      },
+      "scopeEn": "in the historic centre (centro storico)",
+      "scopeIt": "nel centro storico"
+    },
+    "Maggiora": {
+      "verdict": "muzzle",
+      "en": "Comune di Maggiora, Regolamento di Polizia Urbana (D.C.C. n. 40 of 25/11/1969), Art. 71: in streets and public places dogs must wear a collar with tag and a suitable muzzle (museruola); a lead is required only on fair and market days and whenever there is an unusual crowd.",
+      "it": "Comune di Maggiora, Regolamento di Polizia Urbana (D.C.C. n. 40 del 25/11/1969), art. 71: nelle vie e nei luoghi pubblici o aperti al pubblico i cani devono essere muniti di collare con piastrina e di idonea museruola; nei giorni di fiera e di mercato e quando vi sia concorso straordinario di gente devono essere condotti al guinzaglio.",
+      "link": {
+        "label": "Regolamento di Polizia Urbana",
+        "url": "https://comune.maggiora.no.it/wp-content/uploads/sites/100/2025/02/regolamento-di-polizia-urbana.pdf"
+      }
+    },
+    "San Maurizio d'Opaglio": {
+      "verdict": "none-found",
+      "en": "No dog rule found: the Comune di San Maurizio d'Opaglio's regulations page (49 regulations) has no polizia urbana/rurale or animal regulation, and the Albo pretorio shows only a stray-dog prevention convention.",
+      "it": "Nessuna norma sui cani trovata: la pagina Regolamenti del Comune di San Maurizio d'Opaglio (49 regolamenti) non contiene un regolamento di polizia urbana/rurale né sugli animali, e all'Albo pretorio risulta solo una convenzione per la prevenzione del randagismo.",
+      "link": {
+        "label": "Comune di San Maurizio d'Opaglio – Regolamenti",
+        "url": "https://www.comune.sanmauriziodopaglio.no.it/it-it/amministrazione/regolamenti"
+      }
+    },
+    "Crevacuore": {
+      "verdict": "none-found",
+      "en": "No dog rule found: the Comune di Crevacuore's regulations page (about 25 regulations by category) and Amministrazione trasparente > Atti generali have no polizia urbana/rurale or animal regulation, and the Albo pretorio has no dog ordinance.",
+      "it": "Nessuna norma sui cani trovata: la pagina Regolamenti del Comune di Crevacuore (circa 25 regolamenti per categoria) e Amministrazione trasparente > Atti generali non contengono un regolamento di polizia urbana/rurale né sugli animali, e all'Albo pretorio non risultano ordinanze sui cani.",
+      "link": {
+        "label": "Comune di Crevacuore – Regolamenti",
+        "url": "https://www.comune.crevacuore.bi.it/it-it/amministrazione/regolamenti"
+      }
+    },
+    "Valganna": {
+      "verdict": "none-found",
+      "en": "No dog rule found: the Comune di Valganna regulations page (27 regulations) has no Regolamento di Polizia Urbana, rural police or animal regulation, and its Regolamento del verde pubblico has no dog article; the Albo Pretorio has no dog ordinance.",
+      "it": "Nessuna norma sui cani trovata: la pagina Regolamenti del Comune di Valganna (27 regolamenti) non contiene Regolamento di Polizia Urbana, di polizia rurale o sugli animali, il Regolamento del verde pubblico non ha articoli sui cani e all'Albo Pretorio non risultano ordinanze sui cani.",
+      "link": {
+        "label": "Regolamenti – Comune di Valganna",
+        "url": "https://www.comune.valganna.va.it/Regolamentionline"
+      }
+    },
+    "Viggiù": {
+      "verdict": "village-only",
+      "en": "Comune di Viggiù, Regolamento di Polizia Urbana (approved C.C. 50/2024, published 9 Nov 2024), Art. 36: dogs must be walked with a suitable lead and/or muzzle in urban areas (aree urbane); Art. 36 c. 5 bans dogs from the parks of Villa Borromeo, Via Roma, Via Turconi, Museo Butti and Via Barre Vermont and from all public parks created later.",
+      "it": "Comune di Viggiù, Regolamento di Polizia Urbana (approvato con C.C. 50/2024, pubblicato il 9/11/2024), art. 36: obbligo di idoneo guinzaglio e/o museruola durante la conduzione del cane nelle aree urbane; il c. 5 vieta l'accesso con cani ai parchi di Villa Borromeo, via Roma, via Turconi, Museo Butti e via Barre Vermont e a tutti i parchi pubblici creati successivamente.",
+      "link": {
+        "label": "Regolamento di Polizia Urbana (C.C. 50/2024)",
+        "url": "https://comune.viggiu.va.it/documenti/3118671/regolamento-polizia-urbana"
+      },
+      "scopeEn": "in built-up areas; dogs banned from the town's public parks (Villa Borromeo, Via Roma, Via Turconi, Museo Butti, Via Barre Vermont)",
+      "scopeIt": "nelle aree urbane; cani vietati nei parchi pubblici (Villa Borromeo, via Roma, via Turconi, Museo Butti, via Barre Vermont)"
+    },
+    "Brissago Valtravaglia": {
+      "verdict": "muzzle",
+      "en": "Comune di Brissago Valtravaglia, Regolamento di Polizia Urbana, Art. 56: in public places or places open to public transit dogs may not go about unless on a lead and wearing a suitable muzzle; Art. 37 and Art. 78 also require a lead in public places (Art. 78 adds a basket muzzle for large dogs) and Art. 41 requires lead and muzzle in public gardens.",
+      "it": "Comune di Brissago Valtravaglia, Regolamento di Polizia Urbana, art. 56: nei luoghi pubblici o comunque aperti al pubblico transito è vietato far circolare cani se non assicurati al guinzaglio e muniti di idonea museruola; anche gli artt. 37 e 78 impongono il guinzaglio nei luoghi pubblici (l'art. 78 aggiunge la museruola a paniere per i cani di grossa taglia) e l'art. 41 guinzaglio e museruola nei giardini pubblici.",
+      "link": {
+        "label": "Regolamento di Polizia Urbana",
+        "url": "https://www.comune.brissago-valtravaglia.va.it/portals/2311/SiscomArchivio/7/poliziaurbanabrissago.pdf"
+      }
+    },
+    "Induno Olona": {
+      "verdict": "muzzle",
+      "en": "Comune di Induno Olona, Regolamento di Polizia Urbana (D.C.C. n. 8 of 26/02/2004, Art. 40 amended by D.C.C. n. 3 of 05/03/2015), Art. 40: in public places and places open to the public all dogs must wear a collar and a suitable muzzle and be held on a strong lead; dogs are banned from children's play areas and their immediate surroundings (c. 3-bis).",
+      "it": "Comune di Induno Olona, Regolamento di Polizia Urbana (D.C.C. n. 8 del 26/02/2004, art. 40 integrato con D.C.C. n. 3 del 05/03/2015), art. 40: nei luoghi pubblici e aperti al pubblico tutti i cani devono essere muniti di collare e idonea museruola e tenuti con solido guinzaglio; vietati accesso e stazionamento dei cani nelle aree gioco bimbi e nelle loro immediate vicinanze (c. 3-bis).",
+      "link": {
+        "label": "Regolamento di polizia urbana",
+        "url": "https://comune.induno-olona.va.it/documenti/3083179/regolamento-polizia-urbana"
+      }
+    },
+    "Arcisate": {
+      "verdict": "lead",
+      "en": "Comune di Arcisate, Regolamento di Polizia Urbana (D.C.C. n. 29 of 30/11/2023), Art. 39: in urban areas and places open to the public dogs must be on a lead no longer than 1.5 m and the handler must carry a muzzle to fit if needed; Art. 13(g) bans dogs from children's play areas.",
+      "it": "Comune di Arcisate, Regolamento di Polizia Urbana (D.C.C. n. 29 del 30/11/2023), art. 39: durante la conduzione nelle aree urbane e nei luoghi aperti al pubblico obbligo di guinzaglio non superiore a 1,5 m e di portare con sé una museruola da applicare in caso di rischio; l'art. 13 lett. g) vieta l'introduzione di cani nelle aree gioco bambini.",
+      "link": {
+        "label": "Regolamento di Polizia Urbana (D.C.C. 29/2023)",
+        "url": "https://servizi.comune.arcisate.va.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1233206&NodoSel=83"
+      }
+    },
+    "Argegno": {
+      "verdict": "none-found",
+      "en": "No dog rule found: the Comune di Argegno site's Statuto e regolamenti section lists only a technical-incentives regulation, its Atti amministrativi generali and Riferimenti normativi sections are empty, and the Albo Pretorio has nothing on dogs.",
+      "it": "Nessuna norma sui cani trovata: la sezione Statuto e regolamenti del sito del Comune di Argegno contiene solo il regolamento incentivi per attività tecniche, le sezioni Atti amministrativi generali e Riferimenti normativi sono vuote e all'Albo Pretorio non risulta nulla sui cani.",
+      "link": {
+        "label": "Statuto e regolamenti – Comune di Argegno",
+        "url": "https://www.comune.argegno.co.it/EG0/EGSCHTST54.HBL?en=eg552&MESSA=PUBBLICA&SRL=25"
+      }
+    },
+    "Dizzasco": {
+      "verdict": "none-found",
+      "en": "No dog rule found: Comune di Dizzasco, Amministrazione trasparente > Atti generali > Atti amministrativi generali lists about 25 regulations (statute, IMU, posti auto, occupazione suolo, polizia mortuaria, etc.) but no police, rural or animal regulation; the Albo Pretorio has nothing on dogs.",
+      "it": "Nessuna norma sui cani trovata: in Amministrazione trasparente > Atti generali > Atti amministrativi generali il Comune di Dizzasco pubblica circa 25 regolamenti (statuto, IMU, posti auto, occupazione suolo, polizia mortuaria ecc.) ma nessun regolamento di polizia urbana, rurale o sugli animali; all'Albo Pretorio non risulta nulla sui cani.",
+      "link": {
+        "label": "Atti amministrativi generali – Comune di Dizzasco",
+        "url": "https://www.comune.dizzasco.co.it/c013087/zf/index.php/atti-generali?descrizione=Atti%20amministrativi%20generali&ricerca-atti=1"
+      }
+    },
+    "Parlasco": {
+      "verdict": "none-found",
+      "en": "No dog rule found: Comune di Parlasco's Amministrazione trasparente > Atti generali section is empty (no regulations published) and the Albo Pretorio has no dog ordinance.",
+      "it": "Nessuna norma sui cani trovata: la sezione Amministrazione trasparente > Atti generali del Comune di Parlasco è vuota (nessun regolamento pubblicato) e all'Albo Pretorio non risultano ordinanze sui cani.",
+      "link": {
+        "label": "Atti generali – Comune di Parlasco",
+        "url": "http://www.comune.parlasco.lc.it/c097064_s/zf/index.php/atti-generali"
+      }
+    },
+    "Stresa": {
+      "verdict": "ban-areas",
+      "en": "Città di Stresa, Regolamento comunale di Polizia Urbana (D.C.C. n. 65 of 28/09/2017), Art. 46 c. 6: animals, pets included, may not be taken into cemeteries or the council's children's play areas; Arts. 44–45 set no lead or muzzle rule.",
+      "it": "Città di Stresa, Regolamento comunale di Polizia Urbana (D.C.C. n. 65 del 28/09/2017), art. 46 c. 6: è vietato introdurre animali, anche d'affezione, nei cimiteri e nelle aree comunali adibite a parco giochi; gli artt. 44–45 non prevedono obblighi di guinzaglio o museruola.",
+      "link": {
+        "label": "Regolamento comunale di Polizia Urbana (D.C.C. 65/2017)",
+        "url": "https://www.comune.stresa.vb.it/it-it/download/cc-2017-00065-a1-regolamento-comunale-di-polizia-urbana-pdf-23343-5-235-c4820559cad62e031a036ecc32164be3"
+      }
+    },
+    "Verbania": {
+      "verdict": "unconfirmed",
+      "en": "Città di Verbania, Regolamento comunale di Polizia Urbana (replaces D.C.C. n. 175 of 30/11/2015), Art. 30 c. 4: a lead of at most 1.5 m is required in the built-up area (centro abitato) and wherever people or other animals are present and could be at risk; c. 5 bars dogs from children's play areas and the town's public beaches, except areas set aside for dogs.",
+      "it": "Città di Verbania, Regolamento comunale di Polizia Urbana (sostituisce la D.C.C. n. 175 del 30/11/2015), art. 30 c. 4: è obbligatorio l'uso del guinzaglio (max 1,50 m) nel centro abitato e in ogni situazione in cui vi possa essere pericolo per la pubblica incolumità per la presenza di persone o altri animali; il c. 5 vieta l'accesso dei cani alle aree gioco per bambini e alle spiagge comunali, salvo aree dedicate.",
+      "link": {
+        "label": "Regolamento comunale di Polizia Urbana",
+        "url": "https://www.comune.verbania.it/content/download/3210/68199/file/RegolamentoPoliziaUrbana_2015-11-30.pdf"
+      },
+      "scopeEn": "in the built-up area, and anywhere other people or animals are close by",
+      "scopeIt": "nel centro abitato e ovunque siano vicine altre persone o animali"
+    },
+    "Vignone": {
+      "verdict": "lead",
+      "en": "Comune di Vignone, Regolamento per la tutela degli animali (D.C.C. n. 16 of 16/10/2025), Art. 24 c. 11 and Art. 25 c. 1: dogs may use all public and publicly used areas, gardens and parks included, only on a lead (and muzzled where the law requires), except in dog areas; Art. 25 c. 2 bars them from signed children's play areas.",
+      "it": "Comune di Vignone, Regolamento per la tutela degli animali (D.C.C. n. 16 del 16/10/2025), art. 24 c. 11 e art. 25 c. 1: i cani possono accedere a tutte le aree pubbliche e di uso pubblico, compresi giardini e parchi, solo con il guinzaglio (e la museruola ove prevista dalla normativa), salvo le aree per cani; l'art. 25 c. 2 vieta l'accesso alle aree gioco per bambini segnalate.",
+      "link": {
+        "label": "Regolamento per la tutela degli animali (D.C.C. 16/2025)",
+        "url": "https://www.comune.vignone.vb.it/it-it/download/regolamento-per-la-tutela-degli-animali-pdf-30417-5-245-4c8be6c201a6078ee8f849f2d55d6130"
+      }
+    },
+    "Bee": {
+      "verdict": "village-only",
+      "en": "Comune di Bée, Regolamento comunale per la gestione del patrimonio vegetale e censimento delle aree verdi (D.C.C. n. 6 of 24/03/2015), Art. 12 c. 5: in parks, gardens and other public green spaces dogs are allowed only on a lead and may not use the lawns.",
+      "it": "Comune di Bée, Regolamento comunale per la gestione del patrimonio vegetale e censimento delle aree verdi (D.C.C. n. 6 del 24/03/2015), art. 12 c. 5: nei parchi, giardini e spazi verdi pubblici i cani possono accedere esclusivamente se tenuti al guinzaglio e non possono usare le aree a prato.",
+      "link": {
+        "label": "Regolamento del verde (D.C.C. 6/2015)",
+        "url": "https://www.comune.bee.vb.it/it-it/download/regolamento-verde-pdf-7568-5-180-4bfb2522a647a5916e58c8b592867d7e"
+      },
+      "scopeEn": "in public parks, gardens and green spaces",
+      "scopeIt": "nei parchi, giardini e spazi verdi pubblici"
+    },
+    "Frassinetto": {
+      "verdict": "none-found",
+      "en": "No dog rule found: the Comune di Frassinetto's regolamenti page (15 regulations, all on finance, contracts and offices) and its Atti generali page have no police, rural or animal regulation, and the online notice board has no dog ordinances.",
+      "it": "Nessuna norma sui cani trovata: la pagina Regolamenti del Comune di Frassinetto (15 regolamenti su tributi, contabilità e uffici) e gli Atti generali non contengono regolamenti di polizia urbana, rurale o sugli animali, e l'Albo pretorio non riporta ordinanze sui cani.",
+      "link": {
+        "label": "Regolamenti – Comune di Frassinetto",
+        "url": "https://www.comune.frassinetto.to.it/it-it/amministrazione/atti-pubblicazioni/regolamenti"
+      }
+    },
+    "La Cassa": {
+      "verdict": "muzzle",
+      "en": "Comune di La Cassa, Regolamento di Polizia Urbana, Art. 47 c. 2: outside places set aside for them, dogs must always be on a lead of at most 2 m and wear a muzzle; c. 8 bars them from signed play areas.",
+      "it": "Comune di La Cassa, Regolamento di Polizia Urbana, art. 47 c. 2: i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio (max 2 m) e muniti di museruola; il c. 8 ne vieta l'introduzione nelle aree gioco delimitate.",
+      "link": {
+        "label": "Regolamento di Polizia Urbana",
+        "url": "https://www.comune.la-cassa.to.it/portals/1856/SiscomArchivio/7/Regolamento%20di%20Polizia%20Urbana.pdf"
+      }
+    },
+    "Rivara": {
+      "verdict": "lead",
+      "en": "Comune di Rivara, Regolamento comunale di Polizia Urbana e Rurale (D.C.C. n. 60 of 18/12/2013), Art. 51 c. 5: dogs must be on a lead of at most 1.5 m in all public spaces and private areas open to public use (Art. 7 c. 1); c. 4 bars them from children's play sectors.",
+      "it": "Comune di Rivara, Regolamento comunale di Polizia Urbana e Rurale (D.C.C. n. 60 del 18/12/2013), art. 51 c. 5: è obbligatorio il guinzaglio (max 1,5 m) in tutti gli spazi e aree pubbliche o private ad uso pubblico di cui all'art. 7 c. 1; il c. 4 vieta l'accesso dei cani ai settori giochi per bambini.",
+      "link": {
+        "label": "Regolamento comunale di Polizia Urbana e Rurale (D.C.C. 60/2013)",
+        "url": "https://www.comune.rivara.to.it/it-it/download/regolamento-polizia-urbana-e-rurale-pdf-5340-5-1111-ac5248d3ecfbf131144e0a541d2906ce"
+      }
+    },
+    "Pratiglione": {
+      "verdict": "muzzle",
+      "en": "Comune di Pratiglione, Regolamento di Polizia Urbana (D.C.C. n. 27 of 29/09/2009), Art. 57 c. 2: outside places set aside for them, dogs must always be on a lead of at most 2 m, and medium and large dogs, puppies included, must also wear a muzzle; a mayoral notice of 06/09/2014 repeats the rule.",
+      "it": "Comune di Pratiglione, Regolamento di Polizia Urbana (D.C.C. n. 27 del 29/09/2009), art. 57 c. 2: i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio (max 2 m) e, se di media e grossa taglia, anche cuccioli, muniti di museruola; l'avviso del Sindaco del 06/09/2014 richiama la norma.",
+      "link": {
+        "label": "Regolamento di Polizia Urbana (D.C.C. 27/2009)",
+        "url": "https://www.comune.pratiglione.to.it/it-it/download/100-regolamento-polizia-urbana-pdf-7433-5-1102-b5b36ccdb9f838d567a42d6e4265b9c7"
       }
     }
   },

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pianezze, Camandona, where waymarked path L75 starts": "Pianezze, Camandona, dove parte il sentiero L75",
-  "Route map of Chiesa parrocchiale di San Grato from Pianezze: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pianezze alla Chiesa parrocchiale di San Grato: il tracciato e la salita, disegnati da ORMA",
+  "A small village at the foot of wooded hills, with a snowy peak in the distance": "Un piccolo paese ai piedi di colline boscose, con una cima innevata in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pianezze (Camandona), at about 587 m. The red and white signs for waymarked path L75 start here.": "Parti da Pianezze (Camandona), a circa 587 m. Qui partono i segnavia bianco-rossi del sentiero L75.",
   "Follow the signs for waymarked path L75 past Oratorio della Madonna di Oropa and Rossi to Chiesa parrocchiale di San Grato. Come back the same way.": "Segui i segnavia del sentiero L75 passando per Oratorio della Madonna di Oropa e Rossi fino alla Chiesa parrocchiale di San Grato. Torna per la stessa via.",
   "Waymarked path L75 signs at Pianezze; Oratorio della Madonna di Oropa; Rossi; Chiesa parrocchiale di San Grato; back the same way.": "Segnavia del sentiero L75 a Pianezze; Oratorio della Madonna di Oropa; Rossi; Chiesa parrocchiale di San Grato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Selve Marcone below its wooded hills, near the walk": "Selve Marcone sotto le sue colline boscose, vicino al percorso"
 });

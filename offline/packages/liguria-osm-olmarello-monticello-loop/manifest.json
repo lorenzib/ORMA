@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-olmarello-monticello-loop",
-  "name": "Monticello loop from Olmarello",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:36:37.838Z",
+  "name": "Olmarello to Case Bertella",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:34:46.100Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1257139,
+  "packageBytes": 1283308,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.0809,
@@ -30,14 +30,14 @@
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 7018,
     "edgeCount": 7071,
-    "trailNodeCount": 304,
+    "trailNodeCount": 298,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 6.1,
-    "ascentM": 535,
+    "distanceKm": 12.2,
+    "ascentM": 566,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Monticello loop from Olmarello OSM offline map",
+      "label": "Olmarello to Case Bertella OSM offline map",
       "url": "map.svg",
-      "bytes": 760294,
-      "sha256": "3333df302bc5a729bf2dd504e59f0061c5ceee9351e435dc6ba214b6343aea6f"
+      "bytes": 767732,
+      "sha256": "0074aed218cafc6d3e659c48e0486c1f01ad19be17d013fca18393ca13729da1"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Monticello loop from Olmarello route",
+      "label": "Olmarello to Case Bertella route",
       "url": "route.geojson",
-      "bytes": 19481,
-      "sha256": "3c76a10e6b06ca668f2211f044a487ce678e3118fbfb043514f5ca17199b38a4"
+      "bytes": 38257,
+      "sha256": "8d499201958553c32029e20594fd69c7269f1c48de5733d69b1c18dce5907dba"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Monticello loop from Olmarello routable footpath corridor",
+      "label": "Olmarello to Case Bertella routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 353616,
-      "sha256": "c7361cc84e83505f6ef672bb3368db83545cdc5523fa8f19a57ca9bd7c737ef9"
+      "bytes": 353586,
+      "sha256": "a3493b049845a12ece0e2a9954d5fb6d892ea2b3a33b6fe42d9f46d9c64567b3"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Monticello loop from Olmarello stored route elevation profile",
+      "label": "Olmarello to Case Bertella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 931,
-      "sha256": "8acb1cd0a31e7c886ea98a0d9590bcda7906786f5470d9920e8048a361effe39"
+      "bytes": 933,
+      "sha256": "7dfcb6b1813e69473966def8792660ea85531e6a796542c2994394742bb6e65b"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Monticello loop from Olmarello safety information",
+      "label": "Olmarello to Case Bertella safety information",
       "url": "safety.json",
-      "bytes": 1584,
-      "sha256": "a8d4ff6d63fa95c175dc6c221c93ad8f1c05eb1060962f5dfdba6a7244977053"
+      "bytes": 1567,
+      "sha256": "6a9ee489e0c7895c1e0c940ac32e862da49d9fddd89f55de3fdaea4bba1789b0"
     }
   ]
 }

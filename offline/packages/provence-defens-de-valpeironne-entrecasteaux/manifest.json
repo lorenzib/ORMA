@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-defens-de-valpeironne-entrecasteaux",
   "name": "Défens de Valpeironne loop from Entrecasteaux",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:05:28.285Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.327Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 425780,
+  "packageBytes": 425781,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.51193,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Défens de Valpeironne loop from Entrecasteaux safety information",
       "url": "safety.json",
-      "bytes": 2743,
-      "sha256": "4ba7cd4f8811bb0fd6c79262fb27ba6fefbfe9b433be7ff3bba0d8e623e3a7ab"
+      "bytes": 2744,
+      "sha256": "4480201cd01905997cba2c74bc6a8c61358251c43cd356207138241ff0543d1b"
     }
   ]
 }

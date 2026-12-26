@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.5 km of path 419 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,5 km del sentiero 419 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Velva, where path 419 starts": "Velva, dove parte il sentiero 419",
-  "Route map of Velva to Monte Pietra di Vasca (west side): its line and its climb, drawn by ORMA": "Mappa del percorso Da Velva al Monte Pietra di Vasca (west side): il tracciato e la salita, disegnati da ORMA",
+  "A village of pale houses spread along a green slope below a dark wooded mountain": "Un paese di case chiare sparso su un pendio verde, sotto una montagna scura e boscosa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Velva. Path 419 starts here: follow its red and white waymarks.": "Parti da Velva. Il sentiero 419 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 419 to Monte Pietra di Vasca (west side). Come back the same way.": "Segui i segnavia del sentiero 419 fino al Monte Pietra di Vasca (west side). Torna per la stessa via.",
   "Path 419 waymarks from Velva; Monte Pietra di Vasca (west side); back the same way.": "Segnavia del sentiero 419 da Velva; Monte Pietra di Vasca (west side); ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Velva on its wooded hillside, where the walk begins": "Velva sul suo versante boscoso, dove comincia la passeggiata"
 });

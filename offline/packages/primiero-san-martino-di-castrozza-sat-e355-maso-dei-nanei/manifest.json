@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei",
   "name": "Maso dei Nanei from Nolesca - Ponte sul Torrente Cismon",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:24:15.571Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.753Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 627916,
@@ -233,7 +233,7 @@
       "label": "Maso dei Nanei from Nolesca - Ponte sul Torrente Cismon safety information",
       "url": "safety.json",
       "bytes": 2591,
-      "sha256": "bc4bf59baef94d0f3603dc5a359f911bcca996649d12250af0bcc164c96ca65b"
+      "sha256": "95fa22c89915a6bef6394169257778333f7f1b05caccb1bb57c982e015dcf330"
     }
   ]
 }

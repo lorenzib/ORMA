@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-villard-bas-rochecline-2-415-m",
-  "name": "Rochecline (2 415 m)",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:22:23.049Z",
+  "name": "Rochecline from Villard Bas",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:50:54.216Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 322823,
+  "packageBytes": 345456,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.21736,
@@ -30,14 +30,14 @@
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 1101,
     "edgeCount": 1120,
-    "trailNodeCount": 266,
+    "trailNodeCount": 265,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 16,
-    "distanceKm": 4.6,
-    "ascentM": 701,
+    "pointCount": 17,
+    "distanceKm": 9.2,
+    "ascentM": 758,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Rochecline (2 415 m) OSM offline map",
+      "label": "Rochecline from Villard Bas OSM offline map",
       "url": "map.svg",
-      "bytes": 129969,
-      "sha256": "01fa427b01f515707e76c77dbea3f5152bf95d0f0655c08022e30ffe0f12c95a"
+      "bytes": 136387,
+      "sha256": "bb2571728d1003d3494f327f39579c837fa8f26bcd41edf267a8928ca6b2cee0"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Rochecline (2 415 m) route",
+      "label": "Rochecline from Villard Bas route",
       "url": "route.geojson",
-      "bytes": 16797,
-      "sha256": "f9bc023a15b6b88b2f8145baa83bfa824a5065c4dc2d89571b6b0f1e51f4cff5"
+      "bytes": 32899,
+      "sha256": "e965e46185bf1eb65c7b7de7b41736d2da9ed08a61fb4081b195319b123073e6"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Rochecline (2 415 m) routable footpath corridor",
+      "label": "Rochecline from Villard Bas routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 52201,
-      "sha256": "684a5999b9ba4b5183b4b3a0cb8d0509844baaf0ca18c0b6daa324ee6c104fe0"
+      "bytes": 52197,
+      "sha256": "605d076000d9bb46b8df01d97a83c161c5cbe00d9fd1e1ca2186ccd2089a421e"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Rochecline (2 415 m) stored route elevation profile",
+      "label": "Rochecline from Villard Bas stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 969,
-      "sha256": "19abb53459556fe2ed95cfa31f1083880d8cca54b190b044c47afa832c2d2bfb"
+      "bytes": 1016,
+      "sha256": "a92a69317ef31f1d836df144d5abbb439a4e5447723a08b89fcb85efa08a9b99"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Rochecline (2 415 m) safety information",
+      "label": "Rochecline from Villard Bas safety information",
       "url": "safety.json",
-      "bytes": 1654,
-      "sha256": "16467844936f6b8b0bbec8a3486e6c6567224be7c5a727c2ac315e09988da81e"
+      "bytes": 1724,
+      "sha256": "ae2f9a589428e4086896cefd8b072cce53f41722e8d185d10a96a1f05b0b6e0b"
     }
   ]
 }

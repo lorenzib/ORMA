@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-prato-delle-monache-chiesa-di-san-giovanni-battista-loop",
   "name": "Chiesa di San Giovanni Battista loop from Prato delle Monache",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:43:32.143Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.897Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 726963,
+  "packageBytes": 726964,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72023,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Giovanni Battista loop from Prato delle Monache safety information",
       "url": "safety.json",
-      "bytes": 2115,
-      "sha256": "3e1b30c33822da0304f8fb15d1a870484f114c009bebb584011d3fc1e3feee17"
+      "bytes": 2116,
+      "sha256": "8374f0333053e78f561d01ce7f6525f7fe01dbeb4667f098820dd80609859c5a"
     }
   ]
 }

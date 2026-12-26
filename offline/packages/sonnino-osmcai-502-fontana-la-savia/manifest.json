@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "sonnino-osmcai-502-fontana-la-savia",
   "name": "Fontana la Savia from Cerreto",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:41:54.021Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.889Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 282116,
@@ -233,7 +233,7 @@
       "label": "Fontana la Savia from Cerreto safety information",
       "url": "safety.json",
       "bytes": 1695,
-      "sha256": "eb242ec419e20b5df4b7293f6e647dced215abb302724c508e52450286adea5f"
+      "sha256": "2dbdb98c78b9cfa6aef57f3053da32550cac2302c55e80d7dd0a01de7ab46282"
     }
   ]
 }

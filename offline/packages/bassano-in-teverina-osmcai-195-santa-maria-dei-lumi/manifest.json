@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "bassano-in-teverina-osmcai-195-santa-maria-dei-lumi",
-  "name": "Santa Maria dei Lumi from Bomarzo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:04:37.044Z",
+  "name": "Santa Maria dei Lumi from Chia",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.739Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 367291,
+  "packageBytes": 367267,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.46071,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Santa Maria dei Lumi from Bomarzo OSM offline map",
+      "label": "Santa Maria dei Lumi from Chia OSM offline map",
       "url": "map.svg",
-      "bytes": 130906,
-      "sha256": "8e7797c9518b9908b7de107724a9ea90aed40b11aa7916bfc3ede11b6b9826ab"
+      "bytes": 130900,
+      "sha256": "b19522737aa3a65165423daf29fdf49d28200c8791ef42a1bc8af4ca490816af"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Santa Maria dei Lumi from Bomarzo route",
+      "label": "Santa Maria dei Lumi from Chia route",
       "url": "route.geojson",
-      "bytes": 26196,
-      "sha256": "5112904adb29b72941fae4e225ecc566d7cc262db2a15a4eefaccccd2e484859"
+      "bytes": 26193,
+      "sha256": "069761617e9baab9ed543d45ef9867d4f80f20703567490b4f656496e134b508"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Santa Maria dei Lumi from Bomarzo routable footpath corridor",
+      "label": "Santa Maria dei Lumi from Chia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86039,
       "sha256": "7f2edd6a27a5ab7fb029801292a7524f6e9a1ac3153d9d74411de3a253ae7f60"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Santa Maria dei Lumi from Bomarzo stored route elevation profile",
+      "label": "Santa Maria dei Lumi from Chia stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 942,
       "sha256": "e2b4d66a5e516118dbf99a6e2f7752bbb504bac198973a253f91df08567873bb"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Santa Maria dei Lumi from Bomarzo safety information",
+      "label": "Santa Maria dei Lumi from Chia safety information",
       "url": "safety.json",
-      "bytes": 1975,
-      "sha256": "b342b712c29b0b198fb255de775f00358d12284453f148d271cdb5fd326c1d6e"
+      "bytes": 1960,
+      "sha256": "e1073bc6655311cf1c2952a1e3ba0bb3f07151d4f8acabd0cb4a63a2b9e03f71"
     }
   ]
 }

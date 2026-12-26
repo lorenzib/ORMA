@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rucca-cornella",
   "name": "Cornella from Rucca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:23:33.556Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.693Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 468655,
+  "packageBytes": 468656,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74108,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cornella from Rucca safety information",
       "url": "safety.json",
-      "bytes": 1524,
-      "sha256": "7cc02aa706e46bf803748081e8a1f9a73de83729825ec73c969131c31bea2e19"
+      "bytes": 1525,
+      "sha256": "72585c195abe4f6efc1d5e177bb7930d6db29c14fe83f8d87ed4a7f33284d81a"
     }
   ]
 }

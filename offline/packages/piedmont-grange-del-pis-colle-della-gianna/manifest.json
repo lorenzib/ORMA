@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-grange-del-pis-colle-della-gianna",
   "name": "Colle della Gianna from Grange del Pis",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:52.792Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.224Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 287897,
@@ -233,7 +233,7 @@
       "label": "Colle della Gianna from Grange del Pis safety information",
       "url": "safety.json",
       "bytes": 2108,
-      "sha256": "72a67492b61b3653faa129c806ecc746c8c974ef3cd5c2099017414b31db1069"
+      "sha256": "8684823fa99ff28f697ac5d9e664facaaf4d5124586a3cdb16e2c3e1905b9b98"
     }
   ]
 }

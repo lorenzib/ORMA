@@ -64,6 +64,19 @@ const LINE_TOLERANCE_SHARE=0.10;
 // to the walk is within a kilometre, a different village is not.
 const PHOTO_MAX_OFF_LINE_M=1000;
 
+// A photograph of a named place on or beside the walk -- a lake, a hut, a peak
+// -- is a picture of the walk wherever the camera stood, as long as the place
+// is within this distance of the line (owner's decision of 21 December 2026).
+const PHOTO_PLACE_MAX_OFF_LINE_M=500;
+
+/** Does the photograph's record name a place it shows, close enough to the line? */
+function showsPlaceByTheWalk(trail){
+  const place=trail?.imageSubjectPlace;
+  return Boolean(place&&typeof place.name==='string'&&place.name.trim()
+    &&typeof place.metresFromLine==='number'&&place.metresFromLine>=0
+    &&place.metresFromLine<=PHOTO_PLACE_MAX_OFF_LINE_M);
+}
+
 // Samples along a line for reverse-geocoding: the start, the end, the point
 // farthest from the start (so a loop's far side is always asked about), and
 // one every kilometre between.
@@ -285,13 +298,14 @@ function researchMethodHolds(item,trail,options={}){
     const geotag=trail.imageGeotag||(free?.photo?.status==='located'?free.photo.geotag:null);
     const place=trail.imagePlace;
     const off=geotag?metresFromLine(geotag,trail.path):null;
-    if(Number.isFinite(off)&&off>PHOTO_MAX_OFF_LINE_M){
+    const showsPlace=showsPlaceByTheWalk(trail);
+    if(Number.isFinite(off)&&off>PHOTO_MAX_OFF_LINE_M&&!showsPlace){
       hold('photo-off-the-line',`the photograph was taken ${(off/1000).toFixed(1)} km from the walk`);
     }
     if(place&&communes.length&&!communes.some(commune=>samePlace(commune,place))){
       hold('photo-wrong-place',`the photograph is labelled ${place}, which is not on this walk`);
     }
-    if(!Number.isFinite(off)&&!place){
+    if(!Number.isFinite(off)&&!place&&!showsPlace){
       hold('photo-place-unconfirmed','the photograph carries neither a geotag nor a place label to check against the walk');
     }
   }
@@ -320,6 +334,7 @@ function dogRuleBasis(item){
 }
 
 module.exports={OFFICIAL_FIGURES,OFFICIAL_FIGURE_CLAIM_IDS,COMMUNE_CLAIM_PREFIX,COMMUNE_DOG_RULE_PREFIX,
-  PROTECTED_AREAS_CLAIM,BASES,NATIONAL_DOG_DEFAULT,LINE_TOLERANCE_SHARE,PHOTO_MAX_OFF_LINE_M,SAMPLE_EVERY_KM,
+  PROTECTED_AREAS_CLAIM,BASES,NATIONAL_DOG_DEFAULT,LINE_TOLERANCE_SHARE,PHOTO_MAX_OFF_LINE_M,
+  PHOTO_PLACE_MAX_OFF_LINE_M,showsPlaceByTheWalk,SAMPLE_EVERY_KM,
   NOT_AN_AUTHORITY,EEA_SOURCE,countryOf,samePlace,lineLengthKm,metresFromLine,lineSamples,authoritySource,
   publishedFigure,researchMethodHolds,dogRuleBasis};

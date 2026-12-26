@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path over open pastures and slopes": "Sentiero di montagna su pascoli e pendii aperti",
   "Parcheggio Malga Tuenna at Malga Tuena": "Parcheggio Malga Tuenna alla Malga Tuena",
-  "Route map of Malga Tassulla from Malga Tuena: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Tassulla da Malga Tuena: il tracciato e la salita, disegnati da ORMA",
+  "A wooden picnic table on a rocky pasture with a line of bare mountains behind": "Un tavolo di legno su un pascolo con rocce affioranti e una fila di montagne brulle sullo sfondo",
   "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
   "Start at the car park at Malga Tuena (about 1,747 m), where SAT path 311 begins.": "Parti dal parcheggio della Malga Tuena (circa 1.747 m), dove inizia il sentiero SAT 311.",
   "Follow the red and white signs for SAT path 311 towards Malga Tassulla. It reaches Malga Tassulla (about 2,085 m) after 5.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 311 in direzione della Malga Tassulla. Arriva alla Malga Tassulla (circa 2.085 m) dopo 5,0 km. Torna per la stessa via.",
   "SAT 311 signs from Malga Tuena; on to Malga Tassulla; back the same way.": "Segnavia SAT 311 dalla Malga Tuena; fino alla Malga Tassulla; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cima Nana and Sasso Rosso seen from Malga Tassulla, near the walk": "Cima Nana e Sasso Rosso visti da Malga Tassulla, vicino al percorso"
 });

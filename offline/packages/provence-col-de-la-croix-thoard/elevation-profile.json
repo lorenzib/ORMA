@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-la-croix-thoard",
+  "distanceKm": 8.2,
+  "ascentM": 489,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 786
+    },
+    {
+      "km": 0.6,
+      "elev": 862
+    },
+    {
+      "km": 1.3,
+      "elev": 934
+    },
+    {
+      "km": 1.9,
+      "elev": 1017
+    },
+    {
+      "km": 2.5,
+      "elev": 1096
+    },
+    {
+      "km": 3.1,
+      "elev": 1190
+    },
+    {
+      "km": 3.7,
+      "elev": 1261
+    },
+    {
+      "km": 4,
+      "elev": 1276
+    },
+    {
+      "km": 4.3,
+      "elev": 1264
+    },
+    {
+      "km": 4.9,
+      "elev": 1211
+    },
+    {
+      "km": 5.5,
+      "elev": 1130
+    },
+    {
+      "km": 6.1,
+      "elev": 1040
+    },
+    {
+      "km": 6.8,
+      "elev": 951
+    },
+    {
+      "km": 7.4,
+      "elev": 892
+    },
+    {
+      "km": 8,
+      "elev": 809
+    },
+    {
+      "km": 8.2,
+      "elev": 786
+    }
+  ]
+}

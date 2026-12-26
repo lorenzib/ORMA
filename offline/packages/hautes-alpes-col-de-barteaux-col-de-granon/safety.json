@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.962286,
     "lng": 6.610429,
-    "label": "Col de Barteaux, Saint-Chaffrey, where the waymarked path starts"
+    "label": "Col de Granon, Saint-Chaffrey, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -42,8 +42,8 @@
     }
   ],
   "textIt": {
-    "Col de Granon from Col de Barteaux": "Dal Col de Barteaux al Col de Granon",
-    "Col de Barteaux, Saint-Chaffrey, where the waymarked path starts": "Col de Barteaux, Saint-Chaffrey, dove parte il sentiero segnato",
+    "Col de Barteaux from Col de Granon": "Dal Col de Granon al Col de Barteaux",
+    "Col de Granon, Saint-Chaffrey, where the waymarked path starts": "Col de Granon, Saint-Chaffrey, dove parte il sentiero segnato",
     "About 1.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia.",
     "The path crosses or follows a road for about 70 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 70 m in tutto: lì tieni il cane al guinzaglio."

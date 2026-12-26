@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-borgo-di-valcasotto-cappella-di-san-rocco",
-  "name": "Cappella di San Rocco from Borgo di Valcasotto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:38.936Z",
+  "name": "Colla di Casotto from Borgo di Valcasotto",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.337Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 388286,
+  "packageBytes": 388261,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.21333,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cappella di San Rocco from Borgo di Valcasotto OSM offline map",
+      "label": "Colla di Casotto from Borgo di Valcasotto OSM offline map",
       "url": "map.svg",
-      "bytes": 161427,
-      "sha256": "4fe76bb686ef47e2ea57362959fa858a1586a5d75f0ca1d98bb8691ac5745c8d"
+      "bytes": 161417,
+      "sha256": "7f4a1b762eeab052dab0351f803505f60283acdc36cafbaf0232c5fe153fa78e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cappella di San Rocco from Borgo di Valcasotto route",
+      "label": "Colla di Casotto from Borgo di Valcasotto route",
       "url": "route.geojson",
-      "bytes": 24488,
-      "sha256": "a938006cbd19586e6adfa1f72106bd31165456c999f3c842e69c22069c3286f0"
+      "bytes": 24483,
+      "sha256": "214e8b39341a71dc75d82a8fac9b4eafc094bf1a1e61e2cd7b27fdc9296198d7"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cappella di San Rocco from Borgo di Valcasotto routable footpath corridor",
+      "label": "Colla di Casotto from Borgo di Valcasotto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 78334,
       "sha256": "770c70f757d272608714bc61d3895a8ccf790afc96d11217f4febba61f68601e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cappella di San Rocco from Borgo di Valcasotto stored route elevation profile",
+      "label": "Colla di Casotto from Borgo di Valcasotto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1010,
       "sha256": "99042c4e7621572f9b6b4a9201fac759df53b946f78f2886ee94e27edd28da69"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cappella di San Rocco from Borgo di Valcasotto safety information",
+      "label": "Colla di Casotto from Borgo di Valcasotto safety information",
       "url": "safety.json",
-      "bytes": 1794,
-      "sha256": "2cb8228500f13d8acc4d1ea7f4042ab47ef5a7b35b7125a3900498fe7992b949"
+      "bytes": 1784,
+      "sha256": "d19ad1eaa1585bd7a2a613f9b013e2ee11add2f96e41f1daab07295d0e96f9f6"
     }
   ]
 }

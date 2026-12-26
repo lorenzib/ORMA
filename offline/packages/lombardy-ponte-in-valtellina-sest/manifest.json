@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-in-valtellina-sest",
   "name": "Sest from Ponte in Valtellina",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:36:33.556Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.389Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 573920,
+  "packageBytes": 573921,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17319,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sest from Ponte in Valtellina safety information",
       "url": "safety.json",
-      "bytes": 1637,
-      "sha256": "3a18c8ea03448238728fa756e4e561039669f38e88e4d564385968d17f9f0a15"
+      "bytes": 1638,
+      "sha256": "c80227eff7b5836662c02f518ab07ac1e5b4cb855372b33797e6cd6114a0f88c"
     }
   ]
 }

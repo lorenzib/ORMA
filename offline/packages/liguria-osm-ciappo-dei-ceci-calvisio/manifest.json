@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-ciappo-dei-ceci-calvisio",
-  "name": "Ciappo dei Ceci to Calvisio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:26:03.994Z",
+  "name": "Calvisio to Ciappo dei Ceci",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.193Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 634275,
+  "packageBytes": 634254,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.1841,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ciappo dei Ceci to Calvisio OSM offline map",
+      "label": "Calvisio to Ciappo dei Ceci OSM offline map",
       "url": "map.svg",
       "bytes": 244935,
-      "sha256": "bb3b346764a226dc5772b449c70f1853bd5db879aa24bdb5973e454d69a07870"
+      "sha256": "a0a86d05801a81f3aaef3b4399b89490eeb0d30fc512def4840d11e50f0aeb83"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ciappo dei Ceci to Calvisio route",
+      "label": "Calvisio to Ciappo dei Ceci route",
       "url": "route.geojson",
       "bytes": 38778,
-      "sha256": "ac2e16f10bb82e07d19a7baa28c9153be650b78a4670c304ee177f141cefaf5a"
+      "sha256": "0facf0031fa90f0cfcdbd92324782f66fb549fd99841512fc55678a5630630f0"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ciappo dei Ceci to Calvisio routable footpath corridor",
+      "label": "Calvisio to Ciappo dei Ceci routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 226796,
       "sha256": "39b34ce5200e2130acbf8feb2e881eab5014616d19d917102cd8044d638a7b7b"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ciappo dei Ceci to Calvisio stored route elevation profile",
+      "label": "Calvisio to Ciappo dei Ceci stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 935,
       "sha256": "024a99edcb03e3d4b4695f50ba0247885bf006ad6fcdd0733fa8993d89885c15"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ciappo dei Ceci to Calvisio safety information",
+      "label": "Calvisio to Ciappo dei Ceci safety information",
       "url": "safety.json",
-      "bytes": 1598,
-      "sha256": "4e9bc7520011fe4cced6b3f287205ac8412525c6660fce8b405515ac6c9773a1"
+      "bytes": 1577,
+      "sha256": "09546cd19c3db4af3b7935dc8621ff38ef87090c1e178bb217eae600c57abe40"
     }
   ]
 }
