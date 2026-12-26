@@ -1369,12 +1369,12 @@
           let heatDay = null;
           let coldDay = null;
           fcDays.innerHTML = d.daily.time.map((iso, i) => {
-            const label = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'short' });
+            const label = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { weekday: 'short' });
             const hi = Math.round(d.daily.temperature_2m_max[i]);
             const lo = Math.round(d.daily.temperature_2m_min[i]);
             const b = dayBadge(hi);
-            if (b.t === 'Heat' && !heatDay) heatDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
-            if ((b.t === 'Cold' || b.t === 'Freezing') && !coldDay) coldDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
+            if (b.t === 'Heat' && !heatDay) heatDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { weekday: 'long' });
+            if ((b.t === 'Cold' || b.t === 'Freezing') && !coldDay) coldDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { weekday: 'long' });
             return `<div class="td2-fcday${i ? ' brd' : ''}">`
               + `<span class="d${i ? '' : ' now'}">${label}</span>`
               + `<span class="ic">${iconFor(d.daily.weathercode[i])}</span>`

@@ -4930,7 +4930,7 @@
     if(!value || Number.isNaN(date.getTime())) return tx('date unavailable');
     try{
       return new Intl.DateTimeFormat(
-        document.documentElement.lang || 'en-GB',
+        (typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'),
         { dateStyle: 'medium' }
       ).format(date);
     }catch(error){
