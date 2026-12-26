@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-grande-montagne-sous-le-bec-du-corbeau",
+  "distanceKm": 3.2,
+  "ascentM": 151,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 747
+    },
+    {
+      "km": 0.3,
+      "elev": 779
+    },
+    {
+      "km": 0.5,
+      "elev": 818
+    },
+    {
+      "km": 0.7,
+      "elev": 830
+    },
+    {
+      "km": 1,
+      "elev": 818
+    },
+    {
+      "km": 1.2,
+      "elev": 796
+    },
+    {
+      "km": 1.5,
+      "elev": 752
+    },
+    {
+      "km": 1.6,
+      "elev": 739
+    },
+    {
+      "km": 1.7,
+      "elev": 752
+    },
+    {
+      "km": 1.9,
+      "elev": 796
+    },
+    {
+      "km": 2.2,
+      "elev": 818
+    },
+    {
+      "km": 2.4,
+      "elev": 830
+    },
+    {
+      "km": 2.6,
+      "elev": 825
+    },
+    {
+      "km": 2.9,
+      "elev": 781
+    },
+    {
+      "km": 3.1,
+      "elev": 754
+    },
+    {
+      "km": 3.2,
+      "elev": 747
+    }
+  ]
+}

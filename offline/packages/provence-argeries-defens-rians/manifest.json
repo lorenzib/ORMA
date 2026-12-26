@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-argeries-defens-rians",
   "name": "Les Argéries and Le Défens loop from Rians",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:06:15.075Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.030Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 413191,
+  "packageBytes": 413192,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.58728,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Argéries and Le Défens loop from Rians safety information",
       "url": "safety.json",
-      "bytes": 2702,
-      "sha256": "7d2b678c6a11ff560d9f802c51001fe72c4dc1a160710c8bb501356d640f0893"
+      "bytes": 2703,
+      "sha256": "c99f43e0fcd1a1b01742134a98c5a5686ade2bbb4db03bb0284989a367593897"
     }
   ]
 }

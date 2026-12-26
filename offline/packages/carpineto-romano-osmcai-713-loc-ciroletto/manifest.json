@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "carpineto-romano-osmcai-713-loc-ciroletto",
-  "name": "Ciroletto from Valle della Fota",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:41:24.851Z",
+  "name": "Valle della Fota from Ciroletto",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 461325,
+  "packageBytes": 461304,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.58619,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ciroletto from Valle della Fota OSM offline map",
+      "label": "Valle della Fota from Ciroletto OSM offline map",
       "url": "map.svg",
       "bytes": 183917,
-      "sha256": "46178cb77909a277905df3cab84a44d75947d08df2b4a484504921cb510a22d7"
+      "sha256": "b37af121cc6f666ba4ec18d246a81958a87d8dfee1662d54269f8f5ff371b825"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ciroletto from Valle della Fota route",
+      "label": "Valle della Fota from Ciroletto route",
       "url": "route.geojson",
       "bytes": 53018,
-      "sha256": "a4c5bcccb266c13fb79b2e49dc3b0134d081d28a5808780812f85dab958200de"
+      "sha256": "8e7424744de6edf4819e2469a2eebffc98b84867497d7c21706d8daff768102d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ciroletto from Valle della Fota routable footpath corridor",
+      "label": "Valle della Fota from Ciroletto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 100844,
       "sha256": "4b965ea2410dff9d487f683bf565db0c9f0d2abd778c9a0242c8bf871cebac24"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ciroletto from Valle della Fota stored route elevation profile",
+      "label": "Valle della Fota from Ciroletto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 986,
       "sha256": "eb85521e119f1b4212b8ebd49c61135ca41ef71af634175f233a88175b8088b8"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ciroletto from Valle della Fota safety information",
+      "label": "Valle della Fota from Ciroletto safety information",
       "url": "safety.json",
-      "bytes": 1327,
-      "sha256": "cba298c722aa7c7a4dc054d2c8163581fad8fbf1627e28d566941db555dd10f8"
+      "bytes": 1306,
+      "sha256": "54029d526138fb5052b26d218477fc0037b0c411f3694e461096fc3dfb40e623"
     }
   ]
 }

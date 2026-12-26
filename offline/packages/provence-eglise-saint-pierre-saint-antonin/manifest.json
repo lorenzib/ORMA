@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-eglise-saint-pierre-saint-antonin",
   "name": "Église Saint-Pierre de La Penne from Saint-Antonin",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:19:41.519Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.435Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 467942,
@@ -233,7 +233,7 @@
       "label": "Église Saint-Pierre de La Penne from Saint-Antonin safety information",
       "url": "safety.json",
       "bytes": 3360,
-      "sha256": "517a8226bd411a2f62bbcaf3d6ddfabb157e2e32253b0a702ef0b62077c5bdf7"
+      "sha256": "a7e02169174c1a6a057e35da3311966a5e27c0c71cec278932cbc7181a43c4a2"
     }
   ]
 }

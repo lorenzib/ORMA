@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "calcata-osmcai-13-cerasolo",
   "name": "Cerasolo from Calcata",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:03:48.925Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.686Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 648999,
@@ -233,7 +233,7 @@
       "label": "Cerasolo from Calcata safety information",
       "url": "safety.json",
       "bytes": 1668,
-      "sha256": "ea6d8e7187380ccc8bd62e722a136f6717e6f74f753954f14e12bcdeab5cfbfe"
+      "sha256": "73debb59c41f49c1432545e881e10e5d80165fe55aaa3b19713577b66bbf198b"
     }
   ]
 }

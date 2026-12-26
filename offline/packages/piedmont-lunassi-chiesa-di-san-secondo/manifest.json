@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-lunassi-chiesa-di-san-secondo",
-  "name": "Chiesa di San Secondo from Lunassi",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:26.630Z",
+  "name": "Lunassi to the path 111 junction near Rio Stassone",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.217Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 492550,
+  "packageBytes": 492636,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.71931,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa di San Secondo from Lunassi OSM offline map",
+      "label": "Lunassi to the path 111 junction near Rio Stassone OSM offline map",
       "url": "map.svg",
-      "bytes": 299484,
-      "sha256": "7e90d679ec34a6d44f196e5dc5743d6f688bf9c0eedfe4740b779c5ae5df13a7"
+      "bytes": 299516,
+      "sha256": "09239503e9ebc7ac2ea049dc8a104bce16854f4b6fab0e9e3240ff7770cbe0b9"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa di San Secondo from Lunassi route",
+      "label": "Lunassi to the path 111 junction near Rio Stassone route",
       "url": "route.geojson",
-      "bytes": 23691,
-      "sha256": "cb7dd4e152c9195fc4ec63c6c4c3e75e1463b7546a72a2e1e10ab69fddcd8a52"
+      "bytes": 23707,
+      "sha256": "87d7a7c4b92689e4e02c556fff8ae94ec39a55e6e78bc8a5f860843cc0d27682"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa di San Secondo from Lunassi routable footpath corridor",
+      "label": "Lunassi to the path 111 junction near Rio Stassone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 45587,
       "sha256": "c413c6e06b84cfcbe4636578d4b87d0778636c8eb777a343c816aa319ce5d778"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa di San Secondo from Lunassi stored route elevation profile",
+      "label": "Lunassi to the path 111 junction near Rio Stassone stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 940,
       "sha256": "aa24ad12662a87f5a7ca1fa08c9227e4ada306886cefe28b7db8b1b04f155127"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa di San Secondo from Lunassi safety information",
+      "label": "Lunassi to the path 111 junction near Rio Stassone safety information",
       "url": "safety.json",
-      "bytes": 1615,
-      "sha256": "e9c748c7a58929479b51ae2679632c861f6144b6d4fce4c64a5bc5829a880be1"
+      "bytes": 1653,
+      "sha256": "261f9a21a80aae10da4eca0844825d54a3fa8639216051c7dc93ffe6c503820b"
     }
   ]
 }

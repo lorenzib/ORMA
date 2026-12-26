@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vertova-oretel",
   "name": "Oretel from Vertova",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:46:17.955Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.793Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1596112,
+  "packageBytes": 1596113,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80469,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oretel from Vertova safety information",
       "url": "safety.json",
-      "bytes": 1909,
-      "sha256": "aaefb7caa57cb7851fefb6170ce5f99b43c161743908628bbfc0fdae56aa35d7"
+      "bytes": 1910,
+      "sha256": "7814a38f3f55234953896cd9c9d3fdaa54ffdb7018728fed89e36260e99b77b8"
     }
   ]
 }

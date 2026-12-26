@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-gorges-du-bruyant-le-haut-bruyant",
+  "distanceKm": 3.2,
+  "ascentM": 151,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 905
+    },
+    {
+      "km": 0.3,
+      "elev": 950
+    },
+    {
+      "km": 0.5,
+      "elev": 954
+    },
+    {
+      "km": 0.8,
+      "elev": 993
+    },
+    {
+      "km": 1,
+      "elev": 1008
+    },
+    {
+      "km": 1.2,
+      "elev": 1005
+    },
+    {
+      "km": 1.5,
+      "elev": 1018
+    },
+    {
+      "km": 1.6,
+      "elev": 1061
+    },
+    {
+      "km": 1.7,
+      "elev": 1037
+    },
+    {
+      "km": 1.9,
+      "elev": 1000
+    },
+    {
+      "km": 2.2,
+      "elev": 1009
+    },
+    {
+      "km": 2.4,
+      "elev": 1009
+    },
+    {
+      "km": 2.7,
+      "elev": 951
+    },
+    {
+      "km": 2.9,
+      "elev": 954
+    },
+    {
+      "km": 3.2,
+      "elev": 903
+    }
+  ]
+}

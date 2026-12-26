@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-spessa-pianone",
   "name": "Pianone from La Spessa",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:45:40.453Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.763Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 426342,
+  "packageBytes": 426343,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85152,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pianone from La Spessa safety information",
       "url": "safety.json",
-      "bytes": 1635,
-      "sha256": "f305f9cd5f3f1ac4fb27c7ff7eaec8b97eba59194c2bab3b4971a4f69e66f650"
+      "bytes": 1636,
+      "sha256": "6db19d088f95360178bccb0a291fc31c2b18e2b920738fb17b91f2abcdd87f35"
     }
   ]
 }

@@ -10,12 +10,12 @@
     "highestPointM": 1878,
     "expectedDuration": "4 h",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 19
   },
   "trailhead": {
     "lat": 42.132027,
     "lng": 13.527136,
-    "label": "Ovindoli, where CAI path 11 begins"
+    "label": "Via della Fonte, where CAI path 11 begins"
   },
   "waypoints": [],
   "cautions": [
@@ -43,8 +43,8 @@
     }
   ],
   "textIt": {
-    "Bivacco Naturale la Serra from Ovindoli": "Bivacco Naturale la Serra da Ovindoli",
-    "Ovindoli, where CAI path 11 begins": "Ovindoli, dove inizia il sentiero CAI 11",
+    "Bivacco Naturale la Serra from Via della Fonte": "Bivacco Naturale la Serra da Via della Fonte",
+    "Via della Fonte, where CAI path 11 begins": "Via della Fonte, dove inizia il sentiero CAI 11",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
     "About 1.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
     "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."

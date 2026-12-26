@@ -10,7 +10,7 @@
     "highestPointM": 1660,
     "expectedDuration": "2 h 40 min",
     "difficulty": "Hard",
-    "shadePercent": 37
+    "shadePercent": 64
   },
   "trailhead": {
     "lat": 46.253595,
@@ -41,7 +41,7 @@
     }
   ],
   "textIt": {
-    "Deccia from Alpe Deccia inferiore": "Dall’Alpe Deccia inferiore a Deccia",
+    "Alpe Deccia inferiore to the path H09 junction": "Dall’Alpe Deccia inferiore al bivio col sentiero H09",
     "Alpe Deccia inferiore, Crodo, where waymarked path H09A starts": "Alpe Deccia inferiore, Crodo, dove parte il sentiero H09A",
     "About 4.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."

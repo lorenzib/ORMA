@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-le-palazzine-rifugio-rosa-di-baremone",
-  "name": "Rifugio Rosa di Baremone from Le Palazzine",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:20:00.031Z",
+  "name": "Roccolo Pozze from Rifugio Rosa di Baremone",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.638Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 563573,
+  "packageBytes": 563616,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78837,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Rifugio Rosa di Baremone from Le Palazzine OSM offline map",
+      "label": "Roccolo Pozze from Rifugio Rosa di Baremone OSM offline map",
       "url": "map.svg",
-      "bytes": 246502,
-      "sha256": "f9160a103f23f757f5de315b1e6fae78fcfbfdf665909e38cfa9abdec622291f"
+      "bytes": 246504,
+      "sha256": "75cd2c59cb4233fa3ec8a6bfd001aa484d42c07dc72966e0b28f08dfa6136ba8"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Rifugio Rosa di Baremone from Le Palazzine route",
+      "label": "Roccolo Pozze from Rifugio Rosa di Baremone route",
       "url": "route.geojson",
-      "bytes": 40036,
-      "sha256": "9a9a708e7f878456e49d454eff04f97fb9c5bce241f0c84b5e13f2dab2e2eced"
+      "bytes": 40037,
+      "sha256": "38d5756329816808688ef144319693cf7a11083c5c858548d461e08f4a6dbeda"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Rifugio Rosa di Baremone from Le Palazzine routable footpath corridor",
+      "label": "Roccolo Pozze from Rifugio Rosa di Baremone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 152718,
       "sha256": "1c5f0c262781a3a8d30036d190ee521c42cc5337df29a993624462c58c18e71e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Rifugio Rosa di Baremone from Le Palazzine stored route elevation profile",
+      "label": "Roccolo Pozze from Rifugio Rosa di Baremone stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1011,
       "sha256": "b7cbbec4a4fbef4b323378b42006d8dd48f6c0495a8a0965a484078bee2306db"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Rifugio Rosa di Baremone from Le Palazzine safety information",
+      "label": "Roccolo Pozze from Rifugio Rosa di Baremone safety information",
       "url": "safety.json",
-      "bytes": 2073,
-      "sha256": "36b4bc52a79b41aec40e4cff244938100ec572e44580d29cd7c9e4a3bc28f416"
+      "bytes": 2113,
+      "sha256": "f45f0f80f924aa154620b28d9842bcbf42de187409b647d1fc8ce433738daaa7"
     }
   ]
 }

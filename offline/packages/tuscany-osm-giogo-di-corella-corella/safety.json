@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 43.93892,
     "lng": 11.557525,
-    "label": "Giogo di Corella, where path 316 starts"
+    "label": "Corella, where path 316 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Giogo di Corella to Corella": "Da Giogo di Corella a Corella",
-    "Giogo di Corella, where path 316 starts": "Giogo di Corella, dove parte il sentiero 316",
+    "Corella to Giogo di Corella": "Da Corella al Giogo di Corella",
+    "Corella, where path 316 starts": "Corella, dove parte il sentiero 316",
     "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

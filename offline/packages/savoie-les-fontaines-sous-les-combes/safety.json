@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-fontaines-sous-les-combes",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 365,
+    "highestPointM": 1250,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.207252,
+    "lng": 6.47241,
+    "label": "Les Fontaines, Saint-Michel-de-Maurienne, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.2070153,
+      "lng": 6.472908,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sous les Combes from Les Fontaines": "Da Les Fontaines a Sous les Combes",
+    "Les Fontaines, Saint-Michel-de-Maurienne, where the waymarked path starts": "Les Fontaines, Saint-Michel-de-Maurienne, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

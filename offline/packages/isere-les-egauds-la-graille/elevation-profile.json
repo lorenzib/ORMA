@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-egauds-la-graille",
+  "distanceKm": 4.6,
+  "ascentM": 267,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1271
+    },
+    {
+      "km": 0.3,
+      "elev": 1295
+    },
+    {
+      "km": 0.7,
+      "elev": 1324
+    },
+    {
+      "km": 1,
+      "elev": 1389
+    },
+    {
+      "km": 1.4,
+      "elev": 1411
+    },
+    {
+      "km": 1.7,
+      "elev": 1457
+    },
+    {
+      "km": 2.1,
+      "elev": 1519
+    },
+    {
+      "km": 2.3,
+      "elev": 1546
+    },
+    {
+      "km": 2.4,
+      "elev": 1535
+    },
+    {
+      "km": 2.7,
+      "elev": 1484
+    },
+    {
+      "km": 3.1,
+      "elev": 1435
+    },
+    {
+      "km": 3.4,
+      "elev": 1389
+    },
+    {
+      "km": 3.8,
+      "elev": 1355
+    },
+    {
+      "km": 4.1,
+      "elev": 1309
+    },
+    {
+      "km": 4.5,
+      "elev": 1261
+    },
+    {
+      "km": 4.6,
+      "elev": 1271
+    }
+  ]
+}

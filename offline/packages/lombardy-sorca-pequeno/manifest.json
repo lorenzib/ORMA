@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sorca-pequeno",
   "name": "Pequeno from Sorcà",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:52:58.551Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.083Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 709435,
+  "packageBytes": 709436,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94536,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pequeno from Sorcà safety information",
       "url": "safety.json",
-      "bytes": 2287,
-      "sha256": "1835a31619086c9af6de11bdfb3f4b4577bfefb83cacb2378451ac7ed45c3238"
+      "bytes": 2288,
+      "sha256": "94783ce880785cc256c223580a22c75a62c8285df6a473f1251d924aabd8148f"
     }
   ]
 }

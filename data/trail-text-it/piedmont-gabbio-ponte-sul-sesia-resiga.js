@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Gabbio, Alagna Valsesia, where waymarked path 212B starts": "Gabbio, Alagna Valsesia, dove parte il sentiero 212B",
-  "Route map of Ponte sul Sesia Resiga from Gabbio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gabbio al Ponte sul Sesia Resiga: il tracciato e la salita, disegnati da ORMA",
+  "A village lies on a green valley floor below steep wooded mountains topped by clouds.": "Un paese sul fondovalle verde sotto ripide montagne boscose con le cime tra le nuvole.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gabbio (Alagna Valsesia), at about 1,087 m; there is a car park. The red and white signs for waymarked path 212B start here.": "Parti da Gabbio (Alagna Valsesia), a circa 1.087 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 212B.",
   "Follow the signs for waymarked path 212B past Oratorio di San Pietro, Balma / Balm and Ilma der g'haissung to Ponte sul Sesia Resiga. Come back the same way.": "Segui i segnavia del sentiero 212B passando per Oratorio di San Pietro, Balma e Ilma der g'haissung fino al Ponte sul Sesia Resiga. Torna per la stessa via.",
   "Waymarked path 212B signs at Gabbio; Oratorio di San Pietro; Balma / Balm; Ilma der g'haissung; Ponte sul Sesia Resiga; back the same way.": "Segnavia del sentiero 212B a Gabbio; Oratorio di San Pietro; Balma; Ilma der g'haissung; Ponte sul Sesia Resiga; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Riva Valdobbia where the Vogna valley meets the Sesia, near the walk": "Riva Valdobbia, dove la Val Vogna incontra il Sesia, vicino al percorso"
 });

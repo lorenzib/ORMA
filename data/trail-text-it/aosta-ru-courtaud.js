@@ -20,7 +20,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The pastures may be grazed in summer.": "In estate i pascoli possono essere occupati dal bestiame.",
   "About 40% of the walk.": "Circa il 40% della passeggiata.",
   "Path 5: from the Barmasc car park on the dirt road to Pian Tavela, then on the path along the Rû Courtaud, the old irrigation channel, almost level across the slope through larch woods and pastures, to where it meets the farm track, and on along the channel path to the end of the track. Back the same way.": "Sentiero 5: dal parcheggio di Barmasc sulla strada sterrata fino a Pian Tavela, poi sul sentiero lungo il Rû Courtaud, l'antico canale d'irrigazione, quasi in piano lungo il pendio tra lariceti e pascoli, fino al punto in cui incontra la carrareccia, e avanti sul sentiero del canale fino alla fine della carrareccia. Ritorno per la stessa strada.",
-  "Drinking water": "Acqua potabile",
   "Fonte di devozione": "Fonte di devozione",
+  "Drinking water": "Acqua potabile",
   "The Rû Courtaud in Ayas": "Il Rû Courtaud ad Ayas"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 40 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 40 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Fornovolasco, where path 130 starts": "Fornovolasco, dove parte il sentiero 130",
-  "Route map of Fornovolasco to Foce di Valli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fornovolasco alla Foce di Valli: il tracciato e la salita, disegnati da ORMA",
+  "A narrow white waterfall drops into a rocky stream in a shady green valley.": "Una stretta cascata bianca scende in un torrente sassoso in una valle verde e ombrosa.",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Fornovolasco. Path 130 starts here: follow its red and white waymarks.": "Parti da Fornovolasco. Il sentiero 130 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 130 to Foce di Valli. Come back the same way.": "Segui i segnavia del sentiero 130 fino alla Foce di Valli. Torna per la stessa via.",
   "Path 130 waymarks from Fornovolasco; Foce di Valli; back the same way.": "Segnavia del sentiero 130 da Fornovolasco; Foce di Valli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A waterfall on the Turrite di Gallicano stream at Fornovolasco, near the walk": "Una cascata del torrente Turrite di Gallicano a Fornovolasco, vicino al percorso"
 });

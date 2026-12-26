@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "micigliano-osmcai-443-colle-delle-scangive",
+  "distanceKm": 2,
+  "ascentM": 29,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1640
+    },
+    {
+      "km": 0.1,
+      "elev": 1640
+    },
+    {
+      "km": 0.2,
+      "elev": 1653
+    },
+    {
+      "km": 0.4,
+      "elev": 1650
+    },
+    {
+      "km": 0.6,
+      "elev": 1652
+    },
+    {
+      "km": 0.7,
+      "elev": 1650
+    },
+    {
+      "km": 0.9,
+      "elev": 1669
+    },
+    {
+      "km": 1,
+      "elev": 1676
+    },
+    {
+      "km": 1.2,
+      "elev": 1654
+    },
+    {
+      "km": 1.3,
+      "elev": 1652
+    },
+    {
+      "km": 1.5,
+      "elev": 1649
+    },
+    {
+      "km": 1.7,
+      "elev": 1651
+    },
+    {
+      "km": 1.8,
+      "elev": 1650
+    },
+    {
+      "km": 1.9,
+      "elev": 1640
+    },
+    {
+      "km": 2,
+      "elev": 1639
+    }
+  ]
+}

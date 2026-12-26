@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-la-caserma-pineta-di-scurano-762a",
   "name": "Pineta di Scurano from La Caserma",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:50:41.963Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.155Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 347043,
+  "packageBytes": 346970,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.48067,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pineta di Scurano from La Caserma safety information",
       "url": "safety.json",
-      "bytes": 1729,
-      "sha256": "cc30ed4a7353fc950a28aa523e1ee298d4cbe6398214bc82eaa9f4c0a8228e7a"
+      "bytes": 1656,
+      "sha256": "b1bb678a75183edcb7fcbfcc864f0c1f51031f73dc28b13f7b85e1653c99d9fc"
     }
   ]
 }

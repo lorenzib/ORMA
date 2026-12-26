@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baite-preguzzon-arnoga",
   "name": "Arnoga from Baite Preguzzon",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:13:15.655Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.087Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 306909,
+  "packageBytes": 306910,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.45069,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Arnoga from Baite Preguzzon safety information",
       "url": "safety.json",
-      "bytes": 1735,
-      "sha256": "e3a7e475f438ec7eb8ee642e3f44bb680f7d9b9b4e0ed8e45d4acaa15f339e00"
+      "bytes": 1736,
+      "sha256": "de4dff97d033e9eb277de5b09f05afe9223af781d992dcf8656e4a1731b56d72"
     }
   ]
 }

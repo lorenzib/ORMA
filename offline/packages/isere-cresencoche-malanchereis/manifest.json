@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "isere-cresencoche-malanchereis",
-  "name": "Malanchereis from Crésencoche",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:18:00.492Z",
+  "name": "Malanchereis from Les Guichards",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.139Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 349811,
+  "packageBytes": 349819,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.24003,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Malanchereis from Crésencoche OSM offline map",
+      "label": "Malanchereis from Les Guichards OSM offline map",
       "url": "map.svg",
-      "bytes": 131310,
-      "sha256": "67986e29bea7bf7c9cfbc4d30bf4c38157137013c148180b9675cb83f08c6e26"
+      "bytes": 131312,
+      "sha256": "a6ae8ef4083bb6315a21390d34c81d8e62dbdbe64bb4a3179fcaec0d86e82895"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Malanchereis from Crésencoche route",
+      "label": "Malanchereis from Les Guichards route",
       "url": "route.geojson",
-      "bytes": 26202,
-      "sha256": "cff49074e26f7ccfcd91b1c0d95e647b764a301b6dfaaa24e67e5466c00121df"
+      "bytes": 26203,
+      "sha256": "9c6fd9297d4e8b86002aba18ab6138f4b6c99799c93fc20b7eb8d79306bb1760"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Malanchereis from Crésencoche routable footpath corridor",
+      "label": "Malanchereis from Les Guichards routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68415,
       "sha256": "f8f83fea4ce42da8e77a553f7bd5ee2fde2c386907265264293274a8104f520e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Malanchereis from Crésencoche stored route elevation profile",
+      "label": "Malanchereis from Les Guichards stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 975,
       "sha256": "aa05e20f90184535c9f7e0a2a5ac30c5b4bd07eb33b540ee82c511aece044c62"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Malanchereis from Crésencoche safety information",
+      "label": "Malanchereis from Les Guichards safety information",
       "url": "safety.json",
-      "bytes": 1676,
-      "sha256": "0161ea9a90db4f9b5b2b54aa538750115d6358d4ec2243a140547a4805cc0f5c"
+      "bytes": 1681,
+      "sha256": "35baf05c305595e4da1378d154505249b3b6e72f2cd595f7b06cf046e3a75a70"
     }
   ]
 }

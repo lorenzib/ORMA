@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-teppe-mouton-montgoutoux",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 301,
+    "highestPointM": 861,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 45.368775,
+    "lng": 6.052153,
+    "label": "Teppe Mouton, Crêts-en-Belledonne, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Montgoutoux from Teppe Mouton": "Da Teppe Mouton a Montgoutoux",
+    "Teppe Mouton, Crêts-en-Belledonne, where the waymarked path starts": "Teppe Mouton, Crêts-en-Belledonne, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

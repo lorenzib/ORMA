@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 180 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Prémol, Vaulnaveys-le-Haut, where the waymarked path starts": "Prémol, Vaulnaveys-le-Haut, dove parte il sentiero segnato",
-  "Route map of Lac Luitel from Prémol: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prémol al Lac Luitel: il tracciato e la salita, disegnati da ORMA",
+  "A golden meadow edged with fir trees, with a rocky mountain behind": "Un prato dorato bordato di abeti, con una montagna rocciosa sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prémol (Vaulnaveys-le-Haut), at about 1,089 m. The yellow waymarks for the waymarked path start here.": "Parti da Prémol (Vaulnaveys-le-Haut), a circa 1.089 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Lac Luitel. The path climbs about 170 m to Lac Luitel, at about 1,260 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Lac Luitel. Si sale di circa 170 m fino al Lac Luitel, a circa 1.260 m. Torna per la stessa via.",
   "The waymarked path signs at Prémol; Lac Luitel; back the same way.": "Segnavia del sentiero segnato a Prémol; Lac Luitel; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A meadow in the Lac Luitel nature reserve, near the walk": "Un prato nella riserva naturale del Lac Luitel, vicino al percorso"
 });

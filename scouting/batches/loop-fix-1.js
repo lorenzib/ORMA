@@ -149,5 +149,6 @@ module.exports = {
   countNote: 'no new walks: the shape or the end of 78 live walks is corrected (loop correction 1).',
   // The loops that stay open on purpose (data/loop-gaps.json): how to walk back to the start, in Italian.
   itMore: require('./loop-fix-1/gaps-it.json'),
+  corrects: true, // every walk here is live, built by its own batch
   walks,
 };

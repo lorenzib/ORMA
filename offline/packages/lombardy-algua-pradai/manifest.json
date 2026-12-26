@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-algua-pradai",
   "name": "Pradai from Algua",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:31.259Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.331Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 999451,
+  "packageBytes": 999378,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82112,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pradai from Algua safety information",
       "url": "safety.json",
-      "bytes": 1653,
-      "sha256": "e720f9517575dc615b21e33a768cdef479a404080c4e2662a4f6ea8bc25d260c"
+      "bytes": 1580,
+      "sha256": "40d26f601ed177e7cd70a8e62849202ae8eb8fb45de5cfd30f1e381ef808508a"
     }
   ]
 }

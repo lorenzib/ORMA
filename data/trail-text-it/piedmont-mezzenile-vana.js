@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Mezzenile, where waymarked path 230 starts": "Mezzenile, dove parte il sentiero 230",
-  "Route map of Vana from Mezzenile: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mezzenile a Vana: il tracciato e la salita, disegnati da ORMA",
+  "A village among wooded mountains under a blue sky with white clouds": "Un paese tra montagne coperte di boschi sotto un cielo azzurro con nuvole bianche",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mezzenile, at about 662 m. The red and white signs for waymarked path 230 start here.": "Parti da Mezzenile, a circa 662 m. Qui partono i segnavia bianco-rossi del sentiero 230.",
   "Follow the signs for waymarked path 230 to Vana. Come back the same way.": "Segui i segnavia del sentiero 230 fino a Vana. Torna per la stessa via.",
   "Waymarked path 230 signs at Mezzenile; Vana; back the same way.": "Segnavia del sentiero 230 a Mezzenile; Vana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mezzenile in its wooded valley, near the walk": "Mezzenile nella sua valle boscosa, vicino al percorso"
 });

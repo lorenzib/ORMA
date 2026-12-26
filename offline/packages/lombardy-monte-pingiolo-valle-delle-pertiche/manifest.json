@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-monte-pingiolo-valle-delle-pertiche",
   "name": "Valle delle Pertiche from Monte Pingiolo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:51.632Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.296Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 288227,
+  "packageBytes": 288154,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69368,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Valle delle Pertiche from Monte Pingiolo safety information",
       "url": "safety.json",
-      "bytes": 1746,
-      "sha256": "bda0a408677b31ad44c2d38fe9af101fad020b65526b0222edf5889988fd0748"
+      "bytes": 1673,
+      "sha256": "13c92ee44bb033be5330476f24d533d77491d3087ee1543adb96cf2a7523f70d"
     }
   ]
 }

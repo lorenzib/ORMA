@@ -10,12 +10,12 @@
     "highestPointM": 327,
     "expectedDuration": "2 h 50 min",
     "difficulty": "Moderate",
-    "shadePercent": 25
+    "shadePercent": 35
   },
   "trailhead": {
     "lat": 42.472619,
     "lng": 12.277361,
-    "label": "Parcheggio Piazza Garibaldi at Bomarzo"
+    "label": "Parcheggio Piazza Garibaldi at Chia"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Santa Maria dei Lumi from Bomarzo": "Santa Maria dei Lumi da Bomarzo",
-    "Parcheggio Piazza Garibaldi at Bomarzo": "Parcheggio Piazza Garibaldi a Bomarzo",
+    "Santa Maria dei Lumi from Chia": "Santa Maria dei Lumi da Chia",
+    "Parcheggio Piazza Garibaldi at Chia": "Parcheggio Piazza Garibaldi a Chia",
     "Soriano nel Cimino asks for dogs on a lead on all its hiking trails.": "Soriano nel Cimino chiede i cani al guinzaglio su tutti i suoi sentieri escursionistici.",
     "About 3.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 3,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
   }

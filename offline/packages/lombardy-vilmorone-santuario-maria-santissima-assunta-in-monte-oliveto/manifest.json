@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto",
-  "name": "Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:13.003Z",
+  "name": "Vilmorone to the path 701 junction near Ducone Alto",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.417Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 433023,
+  "packageBytes": 432953,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6955,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone OSM offline map",
+      "label": "Vilmorone to the path 701 junction near Ducone Alto OSM offline map",
       "url": "map.svg",
-      "bytes": 241976,
-      "sha256": "635b9c9b951426467d7e9f8e8e04974a2f9deb7ddaf348e381d582529493e067"
+      "bytes": 241946,
+      "sha256": "bf691612fb018c1798dfd9a0b686a0d4b2389eb5e629218fb40f1e6421a2f2e0"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone route",
+      "label": "Vilmorone to the path 701 junction near Ducone Alto route",
       "url": "route.geojson",
-      "bytes": 21339,
-      "sha256": "5f98248b4b7f4e68842c967554d7d6561c84b199b29ef5fb349d4ca4e04eceec"
+      "bytes": 21324,
+      "sha256": "77037eccdb4144a355e5da22dbb7588178cc082deaa226d21fa01e2995d5b85a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone routable footpath corridor",
+      "label": "Vilmorone to the path 701 junction near Ducone Alto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 45662,
       "sha256": "8030be581af40a9bd1320a2075f1e81ceed5408766711a3321878713c2c44c86"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone stored route elevation profile",
+      "label": "Vilmorone to the path 701 junction near Ducone Alto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 967,
       "sha256": "113dea38443cecf0d31eb261ae3004dd5c1f51f2e5c005fa393830445ba08b6e"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone safety information",
+      "label": "Vilmorone to the path 701 junction near Ducone Alto safety information",
       "url": "safety.json",
-      "bytes": 1846,
-      "sha256": "356ae076ff10938a43074244cebca25db8afa8e57d3a6796051baf2145810707"
+      "bytes": 1821,
+      "sha256": "37bba9cec71da57cb52d18bf90f171e09fb3f5b56da201289abe2aa45066145b"
     }
   ]
 }

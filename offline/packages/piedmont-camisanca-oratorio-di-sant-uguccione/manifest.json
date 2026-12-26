@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-camisanca-oratorio-di-sant-uguccione",
   "name": "Oratorio di Sant' Uguccione from Camisanca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:04:50.437Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.653Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 389708,
+  "packageBytes": 389709,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11717,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oratorio di Sant' Uguccione from Camisanca safety information",
       "url": "safety.json",
-      "bytes": 1622,
-      "sha256": "aca4ffd82479579f54d4900672931b1578e93a4e1887954fc3509932a4e697e4"
+      "bytes": 1623,
+      "sha256": "fba642fa37c1f261019d478ff06e15eaed267514fc79ccb3b2eeb57b29721216"
     }
   ]
 }

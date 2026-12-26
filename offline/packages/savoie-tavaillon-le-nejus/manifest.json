@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-tavaillon-le-nejus",
   "name": "Le Néjus from Tavaillon",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:01:47.176Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.832Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 326603,
@@ -233,7 +233,7 @@
       "label": "Le Néjus from Tavaillon safety information",
       "url": "safety.json",
       "bytes": 1573,
-      "sha256": "cef9b17aabd2f5987f6180058f0bff0870bb27f443b5b09ce63444808fe3330b"
+      "sha256": "759fb7128337aef8008c0ed7490d10c2587232703a5082f56b758089e76a4e36"
     }
   ]
 }

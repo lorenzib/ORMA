@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Selva di Cori: 5.2 km and about 750 m of climbing to Monte Lupone, then the same way back, about 5 h 25 in all, measured by ORMA.": "Parti da Selva di Cori: 5,2 km e circa 750 m di salita fino al Monte Lupone, poi ritorno per la stessa via, circa 5 h 25 in tutto, misurate da ORMA.",
   "Norma asks for dogs on a lead in all public areas": "Norma chiede i cani al guinzaglio in tutte le aree pubbliche",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
+  "Woodland path": "Sentiero nel bosco",
   "Selva di Cori, where CAI path 701 begins": "Selva di Cori, dove inizia il sentiero CAI 701",
   "Route map of Monte Lupone from Selva di Cori: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Lupone da Selva di Cori: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",

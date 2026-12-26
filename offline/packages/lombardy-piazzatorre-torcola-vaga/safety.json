@@ -10,12 +10,12 @@
     "highestPointM": 1709,
     "expectedDuration": "3 h 55 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 40
   },
   "trailhead": {
     "lat": 45.996967,
     "lng": 9.706269,
-    "label": "Piazzatorre, where CAI path 121 starts"
+    "label": "Piazzo, Piazzatorre, where CAI path 121 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Torcola Vaga from Piazzatorre": "Da Piazzatorre a Torcola Vaga",
-    "Piazzatorre, where CAI path 121 starts": "Piazzatorre, dove parte il sentiero CAI 121",
+    "Torcola Vaga from Piazzo": "Da Piazzo a Torcola Vaga",
+    "Piazzo, Piazzatorre, where CAI path 121 starts": "Piazzo, Piazzatorre, dove parte il sentiero CAI 121",
     "About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

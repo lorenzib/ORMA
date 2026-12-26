@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-caberra-round-807",
   "name": "Caberra round",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:50:30.628Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.099Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 338938,
@@ -233,7 +233,7 @@
       "label": "Caberra round safety information",
       "url": "safety.json",
       "bytes": 1579,
-      "sha256": "c5cd83baa068ff6faf6ff4f7b2f1308c9ae7200281476c50c3196c7dcb344a92"
+      "sha256": "857377f9c1e85233ebcd57a2d16142b1c4174311e74ff0caaf12a8d36c67b8e0"
     }
   ]
 }

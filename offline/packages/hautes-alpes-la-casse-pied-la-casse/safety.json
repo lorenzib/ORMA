@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.766013,
     "lng": 6.82493,
-    "label": "La Casse, Château-Ville-Vieille, where the waymarked path starts"
+    "label": "Pied la Casse, Château-Ville-Vieille, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Pied la Casse from La Casse": "Da La Casse a Pied la Casse",
-    "La Casse, Château-Ville-Vieille, where the waymarked path starts": "La Casse, Château-Ville-Vieille, dove parte il sentiero segnato",
+    "Les Bachasses from Pied la Casse": "Da Pied la Casse a Les Bachasses",
+    "Pied la Casse, Château-Ville-Vieille, where the waymarked path starts": "Pied la Casse, Château-Ville-Vieille, dove parte il sentiero segnato",
     "About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

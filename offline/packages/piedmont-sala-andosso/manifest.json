@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-sala-andosso",
   "name": "Andosso from Sala",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:14:41.389Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.105Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 395133,
+  "packageBytes": 395060,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10494,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Andosso from Sala safety information",
       "url": "safety.json",
-      "bytes": 1707,
-      "sha256": "4db5529743f42f4a8ad463367bf2e65dbdd818c023fb24598cdad8672ca9e140"
+      "bytes": 1634,
+      "sha256": "7bd6e3b45f7198f36ac0e8e5664bc0eddeea7f1b5af44df16cb6f0766c4ed9e7"
     }
   ]
 }

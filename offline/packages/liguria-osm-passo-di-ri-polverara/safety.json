@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.160946,
     "lng": 9.79309,
-    "label": "Passo di Ri, where path 241C starts"
+    "label": "Polverara, where path 241C starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Passo di Ri to Polverara": "Da Passo di Ri a Polverara",
-    "Passo di Ri, where path 241C starts": "Passo di Ri, dove parte il sentiero 241C",
+    "Polverara to Passo di Ri": "Da Polverara al Passo di Ri",
+    "Polverara, where path 241C starts": "Polverara, dove parte il sentiero 241C",
     "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "acciano-osmcai-la2-rovine-del-castello-di-beffi",
   "name": "Rovine del Castello di Beffi from Stazione di Acciano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:25:00.080Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 526848,
@@ -233,7 +233,7 @@
       "label": "Rovine del Castello di Beffi from Stazione di Acciano safety information",
       "url": "safety.json",
       "bytes": 2134,
-      "sha256": "4856c3b83c0ccd07244ccbc220ab2921270aa3e92369af6993be6811a3561486"
+      "sha256": "b16ef9b671bb729b9082c3c3f0230ad527acb37af1299233014583afd70c937c"
     }
   ]
 }

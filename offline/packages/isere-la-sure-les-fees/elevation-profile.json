@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-sure-les-fees",
+  "distanceKm": 4.1,
+  "ascentM": 121,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1294
+    },
+    {
+      "km": 0.3,
+      "elev": 1287
+    },
+    {
+      "km": 0.6,
+      "elev": 1311
+    },
+    {
+      "km": 1,
+      "elev": 1308
+    },
+    {
+      "km": 1.3,
+      "elev": 1308
+    },
+    {
+      "km": 1.4,
+      "elev": 1335
+    },
+    {
+      "km": 1.6,
+      "elev": 1317
+    },
+    {
+      "km": 1.9,
+      "elev": 1288
+    },
+    {
+      "km": 2,
+      "elev": 1284
+    },
+    {
+      "km": 2.2,
+      "elev": 1288
+    },
+    {
+      "km": 2.5,
+      "elev": 1317
+    },
+    {
+      "km": 2.8,
+      "elev": 1313
+    },
+    {
+      "km": 3.2,
+      "elev": 1304
+    },
+    {
+      "km": 3.5,
+      "elev": 1312
+    },
+    {
+      "km": 3.8,
+      "elev": 1287
+    },
+    {
+      "km": 4.1,
+      "elev": 1293
+    }
+  ]
+}

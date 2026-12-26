@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ronchetti-dosso-dei-camosci",
   "name": "Dosso dei Camosci from Ronchetti",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:35:44.802Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.752Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 443818,
+  "packageBytes": 443745,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63002,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dosso dei Camosci from Ronchetti safety information",
       "url": "safety.json",
-      "bytes": 1764,
-      "sha256": "f72c1595216fa96b5fc8f83dcb2d4f32d1591762b27148da8266422736d8a1fd"
+      "bytes": 1691,
+      "sha256": "72d0452a1f39c06a2c590de4ae92bb3636a11672f644ebfa14f6420e7f1b4972"
     }
   ]
 }

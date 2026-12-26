@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-scenini-chiesa-di-san-bernardo",
   "name": "Chiesa di San Bernardo from Scenini",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:47:33.563Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.983Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 418966,
+  "packageBytes": 418967,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13862,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Bernardo from Scenini safety information",
       "url": "safety.json",
-      "bytes": 1706,
-      "sha256": "d883e36c545f9073ed127c14c4ff04398756e80ae49c0dc7da2d23985d63aa17"
+      "bytes": 1707,
+      "sha256": "b8f837a7ea8a5cd96910eeef930e875cfba883e8892f953a593ae47a8bf2504f"
     }
   ]
 }

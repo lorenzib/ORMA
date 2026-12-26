@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bracchio-la-croce",
   "name": "La Croce from Bracchio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:30:23.215Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.342Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 556845,
+  "packageBytes": 556846,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96474,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Croce from Bracchio safety information",
       "url": "safety.json",
-      "bytes": 1636,
-      "sha256": "dec03b56af9abd5ef83f1dd7da5813e9e5fb57da20714a640e681a3b82e0bc25"
+      "bytes": 1637,
+      "sha256": "ef130e14d4bb74566106358e212d5657b595d00111a3ab51ba44665a9e153748"
     }
   ]
 }

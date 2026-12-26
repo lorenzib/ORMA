@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "bisegna-osmcai-w5-vicenna",
   "name": "Vicenna from San Sebastiano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:47:58.257Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.974Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 433775,
+  "packageBytes": 433405,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.91758,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vicenna from San Sebastiano safety information",
       "url": "safety.json",
-      "bytes": 2284,
-      "sha256": "b0ecc318eb3964813ea77ea07b2df6e83c8d520e7d1ddc09f744abc7b61795dc"
+      "bytes": 1914,
+      "sha256": "e7bc0c2b0553e38b3c0de9e76d1cf7c0a92afa0d05679b821a33f4f5c4567f30"
     }
   ]
 }

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "hautes-alpes-clot-loubine-arto",
       "properties": {
-        "name": "Arto from Clot Loubine",
+        "name": "Clot Loubine from Arto",
         "distanceKm": 3.9,
         "ascentM": 50,
         "durationHours": 1.08,

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-verbin-les-mans",
+  "distanceKm": 3.1,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 730
+    },
+    {
+      "km": 0.4,
+      "elev": 773
+    },
+    {
+      "km": 0.5,
+      "elev": 808
+    },
+    {
+      "km": 0.7,
+      "elev": 807
+    },
+    {
+      "km": 1,
+      "elev": 839
+    },
+    {
+      "km": 1.2,
+      "elev": 890
+    },
+    {
+      "km": 1.5,
+      "elev": 955
+    },
+    {
+      "km": 1.6,
+      "elev": 976
+    },
+    {
+      "km": 1.9,
+      "elev": 914
+    },
+    {
+      "km": 2.1,
+      "elev": 855
+    },
+    {
+      "km": 2.3,
+      "elev": 804
+    },
+    {
+      "km": 2.6,
+      "elev": 805
+    },
+    {
+      "km": 2.9,
+      "elev": 762
+    },
+    {
+      "km": 3.1,
+      "elev": 738
+    }
+  ]
+}

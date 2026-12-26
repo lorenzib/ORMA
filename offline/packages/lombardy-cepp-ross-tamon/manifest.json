@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cepp-ross-tamon",
   "name": "Tàmon from Cèpp Ross",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:32.155Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.274Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 435297,
+  "packageBytes": 435224,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83644,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tàmon from Cèpp Ross safety information",
       "url": "safety.json",
-      "bytes": 1710,
-      "sha256": "533caf1a6c882d67df988a3a102870ff06dcf49a11ce0233ba72af60e5a15ebd"
+      "bytes": 1637,
+      "sha256": "f058b16554901f00d7917a9e1d1dd59e734767f31dbea58bdcc7b9f12083a7db"
     }
   ]
 }

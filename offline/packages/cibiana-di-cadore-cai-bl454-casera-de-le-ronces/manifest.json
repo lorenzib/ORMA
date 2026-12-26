@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cibiana-di-cadore-cai-bl454-casera-de-le-ronces",
   "name": "Casera de le Ronces from Cibiana - Località Ciarezarego",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:25:06.342Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.811Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 375140,
@@ -233,7 +233,7 @@
       "label": "Casera de le Ronces from Cibiana - Località Ciarezarego safety information",
       "url": "safety.json",
       "bytes": 2670,
-      "sha256": "43dc1548f4cb0c1212759e0532e2d3cb6f512aba72082fbf7ac8187241f3dc05"
+      "sha256": "6ea527bf5bcd447d919220fa990f023fa9d099cfa25f5ed662317ad9929c0f80"
     }
   ]
 }

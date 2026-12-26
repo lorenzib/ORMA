@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-de-mange-tian-goult",
   "name": "Tour de Mange-Tian loop from Goult",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:06:22.448Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.145Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 533367,
+  "packageBytes": 533368,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.8572,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tour de Mange-Tian loop from Goult safety information",
       "url": "safety.json",
-      "bytes": 3021,
-      "sha256": "93f77538ad7a571bec52670abf9d48cff3526271e60a9570222654977c1694bd"
+      "bytes": 3022,
+      "sha256": "7bf010af6df30a547fb76b3d72c3c598df76c913461836a9a8980ab979a54f5f"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cassino-osmcai-802-montecassino",
   "name": "Montecassino from Cassino",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T19:05:13.198Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.040Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 302467,
+  "packageBytes": 302098,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.48185,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Montecassino from Cassino safety information",
       "url": "safety.json",
-      "bytes": 1610,
-      "sha256": "859e338eaec00a1878ede804b825fedd966056c8bd45c85949b676f1d7b1abb1"
+      "bytes": 1241,
+      "sha256": "27b10ef6522e10668146440e38b10569aef5c920e233ee33b8db394fbc159033"
     }
   ]
 }

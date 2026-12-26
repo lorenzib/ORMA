@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gotrosio-baite-presure",
   "name": "Baite Presure from Gotrosio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:04:36.094Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.808Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 300607,
+  "packageBytes": 300608,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42911,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baite Presure from Gotrosio safety information",
       "url": "safety.json",
-      "bytes": 2020,
-      "sha256": "518b46f9f800531d6815e833239598fa8bec8b4c588bbf0a5ba09ae2cecaaca7"
+      "bytes": 2021,
+      "sha256": "65718eaec21a717a8263c144d25530accb2d1aa0b340f989d8bb2aeb7938c7b3"
     }
   ]
 }

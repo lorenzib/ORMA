@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-agaisen-sospel",
   "name": "Mont Agaisen loop from Sospel",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:02:49.274Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.068Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 732708,
@@ -233,7 +233,7 @@
       "label": "Mont Agaisen loop from Sospel safety information",
       "url": "safety.json",
       "bytes": 2711,
-      "sha256": "2550a4317c010bf1c0c1415e3b8209d780d6c1e23ac9ef694e3ca24722318ee2"
+      "sha256": "68cb159458d2af38b6bff014910afde5331ddbdbd1a01822b095d3235e2b9e80"
     }
   ]
 }

@@ -1,0 +1,15 @@
+// isere-col-de-la-croix-perrin-les-trois-communes in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Col de la Croix Perrin up through the woods past Col de la Croix Perrin to Les Trois Communes, and back the same way": "il sentiero segnato dal Col de la Croix Perrin nel bosco passando per Col de la Croix Perrin fino a Les Trois Communes, e ritorno per la stessa via",
+  "The waymarked path from Col de la Croix Perrin up through the woods past Col de la Croix Perrin to Les Trois Communes, and back the same way: 8.4 km there and back with 482 m of climb, about 3 h 35.": "Il sentiero segnato dal Col de la Croix Perrin nel bosco passando per Col de la Croix Perrin fino a Les Trois Communes, e ritorno per la stessa via: 8,4 km andata e ritorno con 482 m di dislivello, circa 3 h 35.",
+  "Start at Col de la Croix Perrin: 4.2 km and about 443 m up to Les Trois Communes, then the same way back, about 3 h 35 in all, measured by ORMA. The top is at about 1,634 m, where snow lies late: a walk for summer and early autumn.": "Parti dal Col de la Croix Perrin: 4,2 km e circa 443 m di salita fino a Les Trois Communes, poi ritorno per la stessa via, circa 3 h 35 in tutto, misurati da ORMA. Il punto più alto è a circa 1.634 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Col de la Croix Perrin, Lans-en-Vercors, where the waymarked path starts": "Col de la Croix Perrin, Lans-en-Vercors, dove parte il sentiero segnato",
+  "Route map of Les Trois Communes from Col de la Croix Perrin: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col de la Croix Perrin a Les Trois Communes: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Col de la Croix Perrin (Lans-en-Vercors), at about 1,226 m. The yellow waymarks for the waymarked path start here.": "Parti dal Col de la Croix Perrin (Lans-en-Vercors), a circa 1.226 m. Qui partono i segnavia gialli del sentiero segnato.",
+  "Follow the signs for the waymarked path past Col de la Croix Perrin to Les Trois Communes. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Col de la Croix Perrin fino a Les Trois Communes. Torna per la stessa via.",
+  "The waymarked path signs at Col de la Croix Perrin; Col de la Croix Perrin; Les Trois Communes; back the same way.": "Segnavia del sentiero segnato al Col de la Croix Perrin; Col de la Croix Perrin; Les Trois Communes; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

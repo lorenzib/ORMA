@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-saint-colomban-piegut",
   "name": "Saint-Colomban loop from Neyrac",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:23:22.777Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.763Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317549,
@@ -233,7 +233,7 @@
       "label": "Saint-Colomban loop from Neyrac safety information",
       "url": "safety.json",
       "bytes": 2280,
-      "sha256": "bd226fa9494e773be0203b614ab7a9bc21ad532b34be8aba78f9bceb356acc55"
+      "sha256": "db173fc7c8796cfa67abed805331f89aaeef6db10de8fefe9a0373f9bbf4f8f3"
     }
   ]
 }

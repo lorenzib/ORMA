@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bicogno-alpe-di-palanzo",
   "name": "Alpe di Palanzo from Bicogno",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:19:47.554Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.633Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 570681,
+  "packageBytes": 570682,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84832,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe di Palanzo from Bicogno safety information",
       "url": "safety.json",
-      "bytes": 1592,
-      "sha256": "11bf9d577cee09773a455edb6d9556f2bf2caf2175cf9ac0badc921051c2ffd7"
+      "bytes": 1593,
+      "sha256": "d7f9b0d6729c22480e6cbb1a253f97e507a45d480b4791defdd7d7f2f9f61778"
     }
   ]
 }

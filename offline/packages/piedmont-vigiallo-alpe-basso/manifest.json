@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-vigiallo-alpe-basso",
   "name": "Alpe Basso from Vigiallo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:47:22.040Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.823Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 793715,
+  "packageBytes": 793716,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0953,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Basso from Vigiallo safety information",
       "url": "safety.json",
-      "bytes": 1652,
-      "sha256": "bdaae4b58f17ea2c42b24d17d42cdb901a2e73a8c77896cac082b71979b7fc0b"
+      "bytes": 1653,
+      "sha256": "8d6ae479f808dc8c67ddc609dd6b92fd7a41a9db623d817ccbffff58fd57a5b1"
     }
   ]
 }

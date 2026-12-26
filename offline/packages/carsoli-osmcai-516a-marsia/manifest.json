@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "carsoli-osmcai-516a-marsia",
-  "name": "Marsia from Cippo Giovanni Nazzaro",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:44:25.568Z",
+  "name": "Cippo Giovanni Nazzaro from Marsia",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.921Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 254814,
+  "packageBytes": 254766,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.06747,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Marsia from Cippo Giovanni Nazzaro OSM offline map",
+      "label": "Cippo Giovanni Nazzaro from Marsia OSM offline map",
       "url": "map.svg",
       "bytes": 93567,
-      "sha256": "6e85866ab6ef03f430ff678ea4af0470822479c1b19acb1c48c9fc9920cf5837"
+      "sha256": "4b618a825f62928d5a1d8d9de665f93616fadeffbef8d0c7e828fd86e340f1cb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Marsia from Cippo Giovanni Nazzaro route",
+      "label": "Cippo Giovanni Nazzaro from Marsia route",
       "url": "route.geojson",
       "bytes": 20367,
-      "sha256": "ca2177a8955046dc43743338f28b663193b563be2ab70b0aa72b8213a2620518"
+      "sha256": "6781182592fbd44f6758466053708024e0e0fe9aeabaa6e59759a03c42f8bb71"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Marsia from Cippo Giovanni Nazzaro routable footpath corridor",
+      "label": "Cippo Giovanni Nazzaro from Marsia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 16869,
       "sha256": "ca72e4678a64e07c35b0ca5af59ad6e7dba768b528051db891e2412cb1a7ccf0"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Marsia from Cippo Giovanni Nazzaro stored route elevation profile",
+      "label": "Cippo Giovanni Nazzaro from Marsia stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 939,
       "sha256": "946ae051cf433d4b9443ff30ca8c5a6e3a57decddf9acb5d9b0628ffadfde96b"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Marsia from Cippo Giovanni Nazzaro safety information",
+      "label": "Cippo Giovanni Nazzaro from Marsia safety information",
       "url": "safety.json",
-      "bytes": 1839,
-      "sha256": "046d282d7ded49706b969dd15e3a9ca0e84e5081ea9a8ea954cf931c5a3130b3"
+      "bytes": 1791,
+      "sha256": "1fa91ce14f5623bdae333eb6da721014d8387562fb0f7983ce7481bdddd27e4f"
     }
   ]
 }

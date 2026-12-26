@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-sant-agata-in-montalto-monte-tiravento-331",
   "name": "Monte Tiravento from Sant'Agata in Montalto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T15:46:47.748Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.002Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 645823,
@@ -233,7 +233,7 @@
       "label": "Monte Tiravento from Sant'Agata in Montalto safety information",
       "url": "safety.json",
       "bytes": 1733,
-      "sha256": "2e20f8c7a0a7bb1e3b5ce72e072c55982eb338dbf832a45b8c987baba289c8f0"
+      "sha256": "15a230a4584a5355b8a9124710405d44d99b2e23124c5523fea7b2d4617f4b2d"
     }
   ]
 }

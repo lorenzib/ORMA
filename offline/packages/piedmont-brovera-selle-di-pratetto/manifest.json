@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-brovera-selle-di-pratetto",
-  "name": "Selle di Pratetto from Brovera",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:24.944Z",
+  "name": "Selle di Pratetto to the path L71 junction near Cascina Monduro",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.772Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 264952,
+  "packageBytes": 265153,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.64114,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Selle di Pratetto from Brovera OSM offline map",
+      "label": "Selle di Pratetto to the path L71 junction near Cascina Monduro OSM offline map",
       "url": "map.svg",
-      "bytes": 81422,
-      "sha256": "d3e54bc89e27e561ac5ffbc6ad7fa91963a090b9288df1e175ceb919d88b1508"
+      "bytes": 81488,
+      "sha256": "c625f3c4db9beebe2d15a1c8bdae81bdd6e9205a63d86d31ac71c8e746117b44"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Selle di Pratetto from Brovera route",
+      "label": "Selle di Pratetto to the path L71 junction near Cascina Monduro route",
       "url": "route.geojson",
-      "bytes": 24070,
-      "sha256": "14ee1777e64c21c724cdccbc55a24d97f2dbc28a613c2c053e39153055ea45f8"
+      "bytes": 24103,
+      "sha256": "722892096e9ed54d5b61bae8f99e490954f7bab997ec85a14c23b1ee105be31c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Selle di Pratetto from Brovera routable footpath corridor",
+      "label": "Selle di Pratetto to the path L71 junction near Cascina Monduro routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35650,
       "sha256": "2bd036e82ff8061dae7f7a01a71ce5001ad7cd4960c7265bb5b8b235587d2d04"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Selle di Pratetto from Brovera stored route elevation profile",
+      "label": "Selle di Pratetto to the path L71 junction near Cascina Monduro stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 987,
       "sha256": "9c2e0f25ed5e56af15c67e8a86389bb0551d168388a08c92fa4aa2508999af39"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Selle di Pratetto from Brovera safety information",
+      "label": "Selle di Pratetto to the path L71 junction near Cascina Monduro safety information",
       "url": "safety.json",
-      "bytes": 1590,
-      "sha256": "cb13041cb88be02a25f8fdc484958becda85ab39f28a22685366db474dd56eb5"
+      "bytes": 1692,
+      "sha256": "6b09a92e9044d7bf77818049bfdcdbce89cff0049146186c7351faa9d19abfe6"
     }
   ]
 }

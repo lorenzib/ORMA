@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "romeno-sat-o535-doss-canestrini-val-verdes",
   "name": "Doss Canestrini - Val Verdès from Salter",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:56:03.900Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.758Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 386187,
@@ -233,7 +233,7 @@
       "label": "Doss Canestrini - Val Verdès from Salter safety information",
       "url": "safety.json",
       "bytes": 2779,
-      "sha256": "12ba7a7af6ceb3c1a2dd079c3ac30c0a98ac292284c7c0748505922e3a2f78e0"
+      "sha256": "03df4824f879b94d6189b90b23038f99f815f9b2dd758fc0aacda3adee4e0281"
     }
   ]
 }

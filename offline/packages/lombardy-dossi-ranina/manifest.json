@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-dossi-ranina",
   "name": "Ranina from Dossi",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:44:34.119Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.193Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 387261,
+  "packageBytes": 387187,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90711,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ranina from Dossi safety information",
       "url": "safety.json",
-      "bytes": 1622,
-      "sha256": "1acdd4ec519d1755e57b8c060fccd14b548301bf76bda9e9dca40c11d958f765"
+      "bytes": 1548,
+      "sha256": "fc3fb8edb552ca3db5784ef8cd29ccf0e2af21607333a126e3c1db8a5e560326"
     }
   ]
 }

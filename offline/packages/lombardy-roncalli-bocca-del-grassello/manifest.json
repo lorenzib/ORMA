@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-roncalli-bocca-del-grassello",
   "name": "Bocca del Grassello from Roncalli",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:35:40.037Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.748Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 735537,
+  "packageBytes": 735538,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86414,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocca del Grassello from Roncalli safety information",
       "url": "safety.json",
-      "bytes": 2056,
-      "sha256": "8219c4be08c2d9f9b036555815b45d4d8025ae3f1c54704e89b048e443a4dfd1"
+      "bytes": 2057,
+      "sha256": "1f11d3bf01f1d80cec45a642a4b7fa2bda42becf2d67b75929616a5524ee1623"
     }
   ]
 }

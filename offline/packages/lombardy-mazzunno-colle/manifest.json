@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mazzunno-colle",
   "name": "Colle from Mazzunno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:42:46.657Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.169Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 413838,
+  "packageBytes": 413765,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89359,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle from Mazzunno safety information",
       "url": "safety.json",
-      "bytes": 1689,
-      "sha256": "9dfe64c7c7d94edd422db2f7d689c2cc563103fb6890f944e70475b00a1914ea"
+      "bytes": 1616,
+      "sha256": "3ddcea80274861ad991ccdc26677f7f4a12279a180a51f0db049945b480661f9"
     }
   ]
 }

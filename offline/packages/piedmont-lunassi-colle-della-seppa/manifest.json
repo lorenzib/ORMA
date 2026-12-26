@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-lunassi-colle-della-seppa",
   "name": "Colle della Seppa from Lunassi",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:13:43.932Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.600Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1014761,
+  "packageBytes": 1014762,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.72,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle della Seppa from Lunassi safety information",
       "url": "safety.json",
-      "bytes": 2053,
-      "sha256": "95b7247007a28d7ee9ea1499910123119eb5faf78b5491c6f43b8e4ecd87f9b1"
+      "bytes": 2054,
+      "sha256": "592a321b1c7264d51b954fec5cc56326ae67628d20107f9b842603dab23f6586"
     }
   ]
 }

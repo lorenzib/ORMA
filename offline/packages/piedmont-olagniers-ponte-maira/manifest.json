@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-olagniers-ponte-maira",
-  "name": "Ponte Maira from Olagniers",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:40.755Z",
+  "name": "Olagniers to the path S16 junction near Saretto",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.949Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 352556,
+  "packageBytes": 352667,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.46931,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ponte Maira from Olagniers OSM offline map",
+      "label": "Olagniers to the path S16 junction near Saretto OSM offline map",
       "url": "map.svg",
-      "bytes": 134422,
-      "sha256": "38d354a96cd5bd1e1249d55a35c5fcd8b8599951d8da4e3426e1931ddc796b50"
+      "bytes": 134464,
+      "sha256": "ce02d54e223e4c6a0e5eca31e4136981424561d305ccd47010c0e1436de35e36"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ponte Maira from Olagniers route",
+      "label": "Olagniers to the path S16 junction near Saretto route",
       "url": "route.geojson",
-      "bytes": 31010,
-      "sha256": "af898551fa63e005ffd0a839f2659f950cb3b25b59a7d9aec599d2d76cbe6adf"
+      "bytes": 31031,
+      "sha256": "e423f90a81929d24034d07559392ead06a11460a867a07acff679e7291249182"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ponte Maira from Olagniers routable footpath corridor",
+      "label": "Olagniers to the path S16 junction near Saretto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 62944,
       "sha256": "b9c5865e90a4f3abf86a8ddcce34b92dfa63993b393480ac0a35adb4ef33b00c"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ponte Maira from Olagniers stored route elevation profile",
+      "label": "Olagniers to the path S16 junction near Saretto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 943,
       "sha256": "3541700901417185e6e4e517dd03d3a34e325af902d7d1a0c0fc631665e93625"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ponte Maira from Olagniers safety information",
+      "label": "Olagniers to the path S16 junction near Saretto safety information",
       "url": "safety.json",
-      "bytes": 2004,
-      "sha256": "f2524975b8421d7d1c4ad3a6220b0f428fd2a754568cf2a5d2238b470537a49c"
+      "bytes": 2052,
+      "sha256": "714d560be6a5c137f33970d94dd7948dde764bc02efa46ece07cddf1615a1dde"
     }
   ]
 }

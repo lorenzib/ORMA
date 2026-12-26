@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "Piazzale Cotonificio triestino at Monfalcone": "Piazzale Cotonificio triestino a Monfalcone",
-  "Route map of Sella Monte Cosici e Monte Deboli from Monfalcone: its line and its climb, drawn by ORMA": "Mappa del percorso Sella Monte Cosici e Monte Deboli da Monfalcone: il tracciato e la salita, disegnati da ORMA",
+  "A winding stone-lined trench among yellow autumn trees": "Una trincea sinuosa rivestita di pietra tra alberi gialli d’autunno",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Monfalcone (about 13 m), where CAI path 82 begins.": "Parti dal parcheggio di Monfalcone (circa 13 m), dove inizia il sentiero CAI 82.",
   "Follow the red and white signs for CAI path 82 towards Sella Monte Cosici e Monte Deboli. It reaches Sella Monte Cosici e Monte Deboli (about 60 m) after 2.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 82 in direzione della Sella Monte Cosici e Monte Deboli. Arriva alla Sella Monte Cosici e Monte Deboli (circa 60 m) dopo 2,2 km. Torna per la stessa via.",
   "CAI 82 signs from Monfalcone; on to Sella Monte Cosici e Monte Deboli; back the same way.": "Segnavia CAI 82 da Monfalcone; fino alla Sella Monte Cosici e Monte Deboli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A First World War trench in the autumn woods of the Carso, near the walk": "Una trincea della Grande Guerra nei boschi autunnali del Carso, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-foret-du-prieure-ganagobie",
   "name": "Forêt du Prieuré loop from Ganagobie",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:07:20.293Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.323Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 475236,
@@ -233,7 +233,7 @@
       "label": "Forêt du Prieuré loop from Ganagobie safety information",
       "url": "safety.json",
       "bytes": 2605,
-      "sha256": "93f9b6e6fa7b2916f96569ff671ad28b16b2dc24ebd40a76c2ccbab25f0b32b9"
+      "sha256": "14000c2eccf69714befaf2b1b085efcf7fc0c952ce25f5075242cbecb7b186ee"
     }
   ]
 }

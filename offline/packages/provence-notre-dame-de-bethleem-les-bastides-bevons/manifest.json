@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-notre-dame-de-bethleem-les-bastides-bevons",
   "name": "Notre-Dame-de-Bethléem from Les Bastides",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:39:15.537Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.199Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 358090,
+  "packageBytes": 358091,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.17445,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Notre-Dame-de-Bethléem from Les Bastides safety information",
       "url": "safety.json",
-      "bytes": 2449,
-      "sha256": "4165f007f0bc56f12b00501ab4dddef4ab21fc6d42e43a5e292e0b02ef94ae67"
+      "bytes": 2450,
+      "sha256": "c530d89e03a75713e3871af237849a9bf84388ad4fb27cb80780a8b37351fdb6"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-serina-corone",
   "name": "Corone from Serina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:52:40.929Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.055Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 610468,
+  "packageBytes": 610469,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86719,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Corone from Serina safety information",
       "url": "safety.json",
-      "bytes": 1906,
-      "sha256": "cc750bcc352b8683f439c8664eb53917741d6ceb1fcc5cea9f77bd8179fa2753"
+      "bytes": 1907,
+      "sha256": "831cc976b6a49dec0e0f8d34c795d367328b944473946116346ffa664d7ddc90"
     }
   ]
 }

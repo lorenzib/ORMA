@@ -1,0 +1,1935 @@
+[
+ {
+  "rel": 18915567,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Theys",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Villette",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Montgoye",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 51
+   },
+   {
+    "name": "L'Adret",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 168
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 6,
+  "lanePct": 38,
+  "mainm": 0,
+  "trackPct": 62,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Theys"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.36,
+  "km1": 3.18,
+  "up": 208,
+  "up1": 182,
+  "timeMin": 129,
+  "emin": 654,
+  "emax": 838,
+  "e0": 654,
+  "e1": 818,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 0.8,
+   "fullKm1": 4.01,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-theys-la-villette",
+  "slug": "la-villette-from-theys",
+  "valley": "Grenoble – Belledonne",
+  "area": "Theys – La Villette (Theys)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Theys": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://theys.fr/documents_administratifs"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 17633565,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Gabelle",
+   "parking": false
+  },
+  "dest": {
+   "name": "Teyssonières",
+   "kind": "signpost",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 25,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Clelles"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.7,
+  "km1": 1.35,
+  "up": 38,
+  "up1": 23,
+  "timeMin": 46,
+  "emin": 792,
+  "emax": 815,
+  "e0": 792,
+  "e1": 793,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.58,
+   "fullKm1": 1.94,
+   "walkEnd": "end"
+  },
+  "from": null,
+  "id": "isere-gabelle-teyssonieres",
+  "slug": "teyssonieres-from-gabelle",
+  "valley": "Vercors",
+  "area": "Gabelle – Teyssonières (Clelles)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Clelles": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 17581185,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Bourg Menu",
+   "parking": false
+  },
+  "dest": {
+   "name": "Serre de la Terre",
+   "kind": "signpost",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 2,
+  "lanePct": 31,
+  "mainm": 50,
+  "trackPct": 65,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Andéol"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.23,
+  "km1": 1.61,
+  "up": 127,
+  "up1": 127,
+  "timeMin": 69,
+  "emin": 1037,
+  "emax": 1165,
+  "e0": 1037,
+  "e1": 1165,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.41,
+   "fullKm1": 2.06,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-bourg-menu-serre-de-la-terre",
+  "slug": "serre-de-la-terre-from-bourg-menu",
+  "valley": "Vercors",
+  "area": "Bourg Menu – Serre de la Terre (Saint-Andéol)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Saint-Andéol": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 17613243,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Côtes de Gerboux",
+   "parking": true
+  },
+  "dest": {
+   "name": "Saint-Michel-les-Portes",
+   "kind": "namefix nearest place=village",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Savouraire",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 90
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 1,
+  "lanePct": 40,
+  "mainm": 40,
+  "trackPct": 50,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Michel-les-Portes"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.94,
+  "km1": 2.97,
+  "up": 163,
+  "up1": 119,
+  "timeMin": 115,
+  "emin": 819,
+  "emax": 938,
+  "e0": 819,
+  "e1": 889,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 0.31,
+   "fullKm1": 3.31,
+   "walkEnd": "end"
+  },
+  "from": null,
+  "id": "isere-cotes-de-gerboux-saint-michel-les-portes",
+  "slug": "saint-michel-les-portes-from-cotes-de-gerboux",
+  "valley": "Vercors",
+  "area": "Côtes de Gerboux – Saint-Michel-les-Portes (Saint-Michel-les-Portes)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Saint-Michel-les-Portes": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 14755484,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Cruz",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col de la Cluse",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 83,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Corbel"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional de Chartreuse"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.83,
+  "km1": 1.42,
+  "up": 166,
+  "up1": 166,
+  "timeMin": 74,
+  "emin": 1002,
+  "emax": 1169,
+  "e0": 1002,
+  "e1": 1169,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 0.57,
+   "fullKm1": 1.99,
+   "walkEnd": "end"
+  },
+  "from": null,
+  "id": "savoie-les-cruz-col-de-la-cluse",
+  "slug": "col-de-la-cluse-from-les-cruz",
+  "valley": "Chambéry – Bauges",
+  "area": "Les Cruz – Col de la Cluse (Corbel)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Corbel": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (25 December 2026)"
+ },
+ {
+  "rel": 17565004,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pey Bousou",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chenevarie",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 1,
+  "lanePct": 19,
+  "mainm": 0,
+  "trackPct": 40,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Château-Bernard"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.73,
+  "km1": 1.36,
+  "up": 24,
+  "up1": 24,
+  "timeMin": 45,
+  "emin": 980,
+  "emax": 1018,
+  "e0": 987,
+  "e1": 1018,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.49,
+   "fullKm1": 1.87,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-pey-bousou-chenevarie",
+  "slug": "chenevarie-from-pey-bousou",
+  "valley": "Vercors",
+  "area": "Pey Bousou – Chenevarie (Château-Bernard)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Château-Bernard": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 14635753,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chevronnet",
+   "parking": false
+  },
+  "dest": {
+   "name": "Champlong",
+   "kind": "signpost",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chapelle de Chevronnet",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 7
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 64,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Mercury"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional du Massif des Bauges"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.42,
+  "km1": 1.21,
+  "up": 142,
+  "up1": 142,
+  "timeMin": 64,
+  "emin": 601,
+  "emax": 745,
+  "e0": 601,
+  "e1": 745,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.16,
+   "fullKm1": 1.4,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "savoie-chevronnet-champlong",
+  "slug": "champlong-from-chevronnet",
+  "valley": "Beaufortain",
+  "area": "Chevronnet – Champlong (Mercury)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Mercury": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 17468892,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Saint-Pierre-de-Chérennes",
+   "parking": false
+  },
+  "dest": {
+   "name": "L'Alevoux",
+   "kind": "signpost",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 73,
+  "lanePct": 11,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Pierre-de-Chérennes"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.3,
+  "km1": 2.65,
+  "up": 479,
+  "up1": 479,
+  "timeMin": 193,
+  "emin": 382,
+  "emax": 861,
+  "e0": 382,
+  "e1": 861,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.17,
+   "fullKm1": 2.85,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-saint-pierre-de-cherennes-l-alevoux",
+  "slug": "l-alevoux-from-saint-pierre-de-cherennes",
+  "valley": "Vercors",
+  "area": "Saint-Pierre-de-Chérennes – L'Alevoux (Saint-Pierre-de-Chérennes)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Saint-Pierre-de-Chérennes": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 16800549,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chinfert",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pinsot",
+   "kind": "place=village",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 71,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 93,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Le Haut-Bréda"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.51,
+  "km1": 1.25,
+  "up": 72,
+  "up1": 48,
+  "timeMin": 49,
+  "emin": 720,
+  "emax": 756,
+  "e0": 720,
+  "e1": 739,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 0.16,
+   "fullKm1": 1.45,
+   "walkEnd": "end"
+  },
+  "from": null,
+  "id": "isere-chinfert-pinsot",
+  "slug": "pinsot-from-chinfert",
+  "valley": "Grenoble – Belledonne",
+  "area": "Chinfert – Pinsot (Le Haut-Bréda)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Le Haut-Bréda": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://www.lehautbreda.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line (25 December 2026)"
+ },
+ {
+  "rel": 17406847,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Communal du Croz d'En-Haut",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Mouille aux Bois",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 4,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Verchaix"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.05,
+  "km1": 1.52,
+  "up": 102,
+  "up1": 51,
+  "timeMin": 62,
+  "emin": 1568,
+  "emax": 1624,
+  "e0": 1619,
+  "e1": 1624,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.69,
+   "fullKm1": 2.23,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "haute-savoie-communal-du-croz-d-en-haut-la-mouille-aux-bois",
+  "slug": "la-mouille-aux-bois-from-communal-du-croz-d-en-haut",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Communal du Croz d'En-Haut – La Mouille aux Bois (Verchaix)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Verchaix": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairie-verchaix.fr/verchaix-au-quotidien/informations-diverses-bruit-divagation-des-chiens-brulage/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 18915934,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Laval-en-Belledonne",
+   "parking": false
+  },
+  "dest": {
+   "name": "Église Sainte-Agnès",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 60,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Laval-en-Belledonne",
+   "Sainte-Agnès"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.35,
+  "km1": 2.17,
+  "up": 258,
+  "up1": 151,
+  "timeMin": 115,
+  "emin": 658,
+  "emax": 794,
+  "e0": 658,
+  "e1": 701,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 1.23,
+   "fullKm1": 3.44,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-laval-en-belledonne-eglise-sainte-agnes",
+  "slug": "eglise-sainte-agnes-from-laval-en-belledonne",
+  "valley": "Grenoble – Belledonne",
+  "area": "Laval-en-Belledonne – Église Sainte-Agnès (Laval-en-Belledonne)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Laval-en-Belledonne": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://laval-en-belledonne.fr/arretes-municipaux/"
+   },
+   "Sainte-Agnès": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.sainte-agnes.fr/images/Reliefs/Relief_2026_Juin_39.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 13830608,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Grand Village",
+   "parking": false
+  },
+  "dest": {
+   "name": "Arechettaz",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Planta",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 10
+   },
+   {
+    "name": "La Vignette",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 37
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 75,
+  "lanePct": 34,
+  "mainm": 0,
+  "trackPct": 42,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Césarches",
+   "Queige"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.47,
+  "km1": 2.23,
+  "up": 140,
+  "up1": 130,
+  "timeMin": 89,
+  "emin": 472,
+  "emax": 601,
+  "e0": 478,
+  "e1": 601,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 0.88,
+   "fullKm1": 3.14,
+   "walkEnd": "end"
+  },
+  "from": null,
+  "id": "savoie-le-grand-village-arechettaz",
+  "slug": "arechettaz-from-le-grand-village",
+  "valley": "Beaufortain",
+  "area": "Le Grand Village – Arechettaz (Césarches)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Césarches": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "Queige": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.queige.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 18015588,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sailles Le Haut",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Levet",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Montrenard",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 38
+   },
+   {
+    "name": "Le Rigard",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 54
+   },
+   {
+    "name": "Le Guillon",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 76
+   },
+   {
+    "name": "Le Béroud",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 102
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 18,
+  "lanePct": 24,
+  "mainm": 110,
+  "trackPct": 17,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Crêts-en-Belledonne"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.6,
+  "km1": 2.3,
+  "up": 299,
+  "up1": 286,
+  "timeMin": 130,
+  "emin": 491,
+  "emax": 764,
+  "e0": 491,
+  "e1": 764,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 1.89,
+   "fullKm1": 4.22,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-sailles-le-haut-le-levet",
+  "slug": "le-levet-from-sailles-le-haut",
+  "valley": "Grenoble – Belledonne",
+  "area": "Sailles Le Haut – Le Levet (Crêts-en-Belledonne)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Crêts-en-Belledonne": {
+    "verdict": "area-not-entered",
+    "en": "Commune de Crêts-en-Belledonne, arrêté municipal n° 153/2026 of 11 December 2026, art. 6: every year while the resort is open, November to April, no animals even on a lead on the nordic and alpine pistes of the Barioz ski area, dogs on a lead allowed on the marked snowshoe trails (“Sur les pistes de ski Nordique et Alpin du domaine skiable du Barioz, l’accès de tout animal, même tenu en laisse, est strictement interdit”); art. 7: dogs on a lead on the whole Crêt du Poulet alpage from May to the end of October (“Du mois de mai à la fin du mois d’octobre, compte-tenu de la présence des troupeaux sur l’ensemble de l’alpage du Crêt du Poulet, les chiens doivent être impérativement tenus en laisse”).",
+    "it": "Comune di Crêts-en-Belledonne, arrêté municipal n° 153/2026 dell'11 dicembre 2026, art. 6: ogni anno durante l'apertura della stazione, da novembre ad aprile, nessun animale nemmeno al guinzaglio sulle piste da fondo e da discesa del comprensorio del Barioz; cani al guinzaglio ammessi sui percorsi da ciaspole segnalati (“Sur les pistes de ski Nordique et Alpin du domaine skiable du Barioz, l’accès de tout animal, même tenu en laisse, est strictement interdit”); art. 7: cani al guinzaglio su tutto l'alpeggio del Crêt du Poulet da maggio a fine ottobre (“Du mois de mai à la fin du mois d’octobre, compte-tenu de la présence des troupeaux sur l’ensemble de l’alpage du Crêt du Poulet, les chiens doivent être impérativement tenus en laisse”).",
+    "url": "https://www.cretsenbelledonne.fr/actu/ndeg1532026-arrete-reglementant-la-circulation-des-animaux-domestiques-et-interdisant-les"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 14315413,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Chatelet",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Fouettaz",
+   "kind": "signpost",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Fosseriers",
+    "it": null,
+    "kind": "place=locality",
+    "at": 13
+   },
+   {
+    "name": "La Fouettaz",
+    "it": null,
+    "kind": "place=locality",
+    "at": 42
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 51,
+  "lanePct": 0,
+  "mainm": 20,
+  "trackPct": 46,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Marthod"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional du Massif des Bauges"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.45,
+  "km1": 1.23,
+  "up": 246,
+  "up1": 246,
+  "timeMin": 97,
+  "emin": 896,
+  "emax": 1149,
+  "e0": 896,
+  "e1": 1149,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 1.22,
+   "fullKm1": 2.45,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "savoie-le-chatelet-la-fouettaz",
+  "slug": "la-fouettaz-from-le-chatelet",
+  "valley": "Beaufortain",
+  "area": "Le Chatelet – La Fouettaz (Marthod)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Marthod": {
+    "verdict": "village-only",
+    "en": "Commune de Marthod, arrêté permanent n° 2021.103 on dog roaming, art. 4: anyone walking a dog must keep it on a lead on the public highway (“tout propriétaire (ou responsable) se promenant avec un chien doit le tenir en laisse sur la voie publique”), and art. 5 bans dogs, even on a lead, from sports and leisure facilities.",
+    "it": "Comune di Marthod, arrêté permanente n. 2021.103 sul vagare dei cani, art. 4: chi passeggia con un cane deve tenerlo al guinzaglio sulla via pubblica (“tout propriétaire (ou responsable) se promenant avec un chien doit le tenir en laisse sur la voie publique”); l'art. 5 vieta i cani, anche al guinzaglio, negli impianti sportivi e ricreativi.",
+    "url": "https://marthod.fr/wp-content/uploads/2022/02/Capture-decran-2022-02-24-a-21.55.59.png"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 12414837,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Peuil",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Blancs",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Cléments",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 13
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 16,
+  "lanePct": 50,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Lans-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.27,
+  "km1": 2.13,
+  "up": 102,
+  "up1": 89,
+  "timeMin": 80,
+  "emin": 1021,
+  "emax": 1097,
+  "e0": 1021,
+  "e1": 1097,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.16,
+   "fullKm1": 2.32,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-le-peuil-les-blancs",
+  "slug": "les-blancs-from-le-peuil",
+  "valley": "Vercors",
+  "area": "Le Peuil – Les Blancs (Lans-en-Vercors)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Lans-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-lansenvercors.fr/fr/mon-quotidien/cadre-de-vie/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 18921939,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pinsot",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chalet du Bout",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 85,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 29,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Le Haut-Bréda"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 4,
+  "why": [],
+  "km": 5.65,
+  "km1": 2.83,
+  "up": 654,
+  "up1": 654,
+  "timeMin": 252,
+  "emin": 748,
+  "emax": 1403,
+  "e0": 748,
+  "e1": 1403,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.37,
+   "fullKm1": 3.22,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-pinsot-chalet-du-bout",
+  "slug": "chalet-du-bout-from-pinsot",
+  "valley": "Grenoble – Belledonne",
+  "area": "Pinsot – Chalet du Bout (Le Haut-Bréda)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Le Haut-Bréda": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://www.lehautbreda.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [
+   {
+    "name": "Zone humide de la forêt du Bout",
+    "en": "Isère Département open data (ENS ouverts au public, Apidae) gives the dog condition for Zone humide de la forêt du Bout: \"Chiens tenus en laisse uniquement\".",
+    "it": "Gli open data del Dipartimento dell'Isère (ENS ouverts au public, Apidae) indicano per Zone humide de la forêt du Bout la condizione per i cani: \"Chiens tenus en laisse uniquement\".",
+    "url": "https://www.data.gouv.fr/datasets/62a289fa33fdc2bde0364d8a"
+   }
+  ],
+  "ensNames": [
+   "Zone humide de la forêt du Bout"
+  ],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 14919810,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Chosalet",
+   "parking": false
+  },
+  "dest": {
+   "name": "Saint-Pancrace",
+   "kind": "namefix nearest place=village",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Église Saint-Pancrace",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 124
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 4,
+  "lanePct": 48,
+  "mainm": 40,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Jean-de-Maurienne",
+   "Saint-Pancrace"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.79,
+  "km1": 1.9,
+  "up": 269,
+  "up1": 269,
+  "timeMin": 115,
+  "emin": 666,
+  "emax": 935,
+  "e0": 666,
+  "e1": 935,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.43,
+   "fullKm1": 2.35,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "savoie-le-chosalet-saint-pancrace",
+  "slug": "saint-pancrace-from-le-chosalet",
+  "valley": "Maurienne",
+  "area": "Le Chosalet – Saint-Pancrace (Saint-Jean-de-Maurienne)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Jean-de-Maurienne": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.saintjeandemaurienne.fr/arretes/"
+   },
+   "Saint-Pancrace": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-saint-pancrace73.fr/fr/il4-mairie,st,pancrace_p135-vivre-ensemble.aspx"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 13595138,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Vignette sous Mollard Gevoudaz",
+   "parking": false
+  },
+  "dest": {
+   "name": "Crêt de la Servitude",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Fontcouverte-la-Toussuire"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.35,
+  "km1": 1.68,
+  "up": 358,
+  "up1": 298,
+  "timeMin": 140,
+  "emin": 840,
+  "emax": 1105,
+  "e0": 852,
+  "e1": 1090,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 0.15,
+   "fullKm1": 1.85,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "savoie-la-vignette-sous-mollard-gevoudaz-cret-de-la-servitude",
+  "slug": "cret-de-la-servitude-from-la-vignette-sous-mollard-gevoudaz",
+  "valley": "Maurienne",
+  "area": "La Vignette sous Mollard Gevoudaz – Crêt de la Servitude (Fontcouverte-la-Toussuire)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Fontcouverte-la-Toussuire": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 12430397,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Marais des Jaumes",
+   "parking": false
+  },
+  "dest": {
+   "name": "Forêt de Jay",
+   "kind": "signpost",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 62,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 61,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Lans-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.35,
+  "km1": 2.17,
+  "up": 275,
+  "up1": 275,
+  "timeMin": 121,
+  "emin": 1013,
+  "emax": 1288,
+  "e0": 1013,
+  "e1": 1288,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.65,
+   "fullKm1": 2.85,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-marais-des-jaumes-foret-de-jay",
+  "slug": "foret-de-jay-from-marais-des-jaumes",
+  "valley": "Vercors",
+  "area": "Marais des Jaumes – Forêt de Jay (Lans-en-Vercors)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Lans-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-lansenvercors.fr/fr/mon-quotidien/cadre-de-vie/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 17789086,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Cernay",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Mollard",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 89,
+  "lanePct": 46,
+  "mainm": 0,
+  "trackPct": 16,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Montsapey"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.6,
+  "km1": 3.8,
+  "up": 495,
+  "up1": 284,
+  "timeMin": 215,
+  "emin": 761,
+  "emax": 1048,
+  "e0": 975,
+  "e1": 1048,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.24,
+   "fullKm1": 4.07,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "savoie-le-cernay-le-mollard",
+  "slug": "le-mollard-from-le-cernay",
+  "valley": "Tarentaise – Vanoise",
+  "area": "Le Cernay – Le Mollard (Montsapey)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Montsapey": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 16087521,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Teppe Mouton",
+   "parking": false
+  },
+  "dest": {
+   "name": "Montgoutoux",
+   "kind": "amenity=shelter",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 71,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 72,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Crêts-en-Belledonne"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.22,
+  "km1": 1.61,
+  "up": 301,
+  "up1": 301,
+  "timeMin": 121,
+  "emin": 557,
+  "emax": 862,
+  "e0": 557,
+  "e1": 862,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 0.73,
+   "fullKm1": 2.37,
+   "walkEnd": "start"
+  },
+  "from": null,
+  "id": "isere-teppe-mouton-montgoutoux",
+  "slug": "montgoutoux-from-teppe-mouton",
+  "valley": "Grenoble – Belledonne",
+  "area": "Teppe Mouton – Montgoutoux (Crêts-en-Belledonne)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Crêts-en-Belledonne": {
+    "verdict": "area-not-entered",
+    "en": "Commune de Crêts-en-Belledonne, arrêté municipal n° 153/2026 of 11 December 2026, art. 6: every year while the resort is open, November to April, no animals even on a lead on the nordic and alpine pistes of the Barioz ski area, dogs on a lead allowed on the marked snowshoe trails (“Sur les pistes de ski Nordique et Alpin du domaine skiable du Barioz, l’accès de tout animal, même tenu en laisse, est strictement interdit”); art. 7: dogs on a lead on the whole Crêt du Poulet alpage from May to the end of October (“Du mois de mai à la fin du mois d’octobre, compte-tenu de la présence des troupeaux sur l’ensemble de l’alpage du Crêt du Poulet, les chiens doivent être impérativement tenus en laisse”).",
+    "it": "Comune di Crêts-en-Belledonne, arrêté municipal n° 153/2026 dell'11 dicembre 2026, art. 6: ogni anno durante l'apertura della stazione, da novembre ad aprile, nessun animale nemmeno al guinzaglio sulle piste da fondo e da discesa del comprensorio del Barioz; cani al guinzaglio ammessi sui percorsi da ciaspole segnalati (“Sur les pistes de ski Nordique et Alpin du domaine skiable du Barioz, l’accès de tout animal, même tenu en laisse, est strictement interdit”); art. 7: cani al guinzaglio su tutto l'alpeggio del Crêt du Poulet da maggio a fine ottobre (“Du mois de mai à la fin du mois d’octobre, compte-tenu de la présence des troupeaux sur l’ensemble de l’alpage du Crêt du Poulet, les chiens doivent être impérativement tenus en laisse”).",
+    "url": "https://www.cretsenbelledonne.fr/actu/ndeg1532026-arrete-reglementant-la-circulation-des-animaux-domestiques-et-interdisant-les"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+ },
+ {
+  "rel": 14318883,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ugine",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Combaz",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 69,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 55,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ugine",
+   "Marthod"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional du Massif des Bauges"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.31,
+  "km1": 2.65,
+  "up": 383,
+  "up1": 371,
+  "timeMin": 162,
+  "emin": 408,
+  "emax": 773,
+  "e0": 408,
+  "e1": 767,
+  "roadcut": {
+   "side": "start",
+   "cutKm": 1.22,
+   "fullKm1": 3.91,
+   "walkEnd": "end"
+  },
+  "from": null,
+  "id": "savoie-ugine-la-combaz",
+  "slug": "la-combaz-from-ugine",
+  "valley": "Beaufortain",
+  "area": "Ugine – La Combaz (Ugine)",
+  "loopName": null,
+  "checked": "22 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Ugine": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.ugine.com/"
+   },
+   "Marthod": {
+    "verdict": "village-only",
+    "en": "Commune de Marthod, arrêté permanent n° 2021.103 on dog roaming, art. 4: anyone walking a dog must keep it on a lead on the public highway (“tout propriétaire (ou responsable) se promenant avec un chien doit le tenir en laisse sur la voie publique”), and art. 5 bans dogs, even on a lead, from sports and leisure facilities.",
+    "it": "Comune di Marthod, arrêté permanente n. 2021.103 sul vagare dei cani, art. 4: chi passeggia con un cane deve tenerlo al guinzaglio sulla via pubblica (“tout propriétaire (ou responsable) se promenant avec un chien doit le tenir en laisse sur la voie publique”); l'art. 5 vieta i cani, anche al guinzaglio, negli impianti sportivi e ricreativi.",
+    "url": "https://marthod.fr/wp-content/uploads/2022/02/Capture-decran-2022-02-24-a-21.55.59.png"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
+ }
+]

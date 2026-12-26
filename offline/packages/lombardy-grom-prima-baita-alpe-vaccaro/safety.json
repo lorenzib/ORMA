@@ -10,12 +10,12 @@
     "highestPointM": 1423,
     "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 77
   },
   "trailhead": {
     "lat": 45.903878,
     "lng": 9.896262,
-    "label": "Grom, Parre, where CAI path 240A starts"
+    "label": "Prima Baita Alpe Vaccaro, Parre, where CAI path 240A starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Prima Baita Alpe Vaccaro from Grom": "Da Grom alla Prima Baita Alpe Vaccaro",
-    "Grom, Parre, where CAI path 240A starts": "Grom, Parre, dove parte il sentiero CAI 240A",
+    "Prima Baita Alpe Vaccaro to the path 240 junction": "Da Grom alla Prima Baita Alpe Vaccaro",
+    "Prima Baita Alpe Vaccaro, Parre, where CAI path 240A starts": "Prima Baita Alpe Vaccaro, Parre, dove parte il sentiero CAI 240A",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

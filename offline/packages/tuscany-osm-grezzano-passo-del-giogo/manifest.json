@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-grezzano-passo-del-giogo",
-  "name": "Grezzano to Passo del Giogo",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:07.169Z",
+  "name": "Risolaia to Passo del Giogo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.802Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 748426,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Grezzano to Passo del Giogo OSM offline map",
+      "label": "Risolaia to Passo del Giogo OSM offline map",
       "url": "map.svg",
       "bytes": 425289,
-      "sha256": "8b7897ef36047fe9b6e812e39b976d8322edc93ce262141963fbb4ba34c2dde4"
+      "sha256": "d56d771de86abb53a38e63ac00ac036e8a0ba973efab9469f7eb9a917f081078"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Grezzano to Passo del Giogo route",
+      "label": "Risolaia to Passo del Giogo route",
       "url": "route.geojson",
       "bytes": 50251,
-      "sha256": "6b5979198c90a9e35d15cacb9857ae59b9a0f0167a549821bee0481a168b5d9b"
+      "sha256": "4296d3edc005610aaeeeaa1cf7f5a8b1beb100a45981db7d0badab73f9f8027d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Grezzano to Passo del Giogo routable footpath corridor",
+      "label": "Risolaia to Passo del Giogo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 149025,
       "sha256": "45483d5c2c9f27b68390ed99511afb91fdc20a87efc1a396b17f0810071906fd"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Grezzano to Passo del Giogo stored route elevation profile",
+      "label": "Risolaia to Passo del Giogo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 887,
       "sha256": "c11858f11f6a8122c9b2c250529d991d65e02b4cd910c2afbbd82d853c3595a3"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Grezzano to Passo del Giogo safety information",
+      "label": "Risolaia to Passo del Giogo safety information",
       "url": "safety.json",
       "bytes": 1741,
-      "sha256": "4c47146fee30ab0edf10e918791be7c5dacc3ed20d30dd46b75e4f8345bdf1c3"
+      "sha256": "77d0c2e2b784cc62bc2388047c921956c132ddf1b3b7ec104c970bf1830653cc"
     }
   ]
 }

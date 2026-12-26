@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Spoccia, Valle Cannobina, where waymarked path S10C starts": "Spoccia, Valle Cannobina, dove parte il sentiero S10C",
-  "Route map of Tre Confini from Spoccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Spoccia a Tre Confini: il tracciato e la salita, disegnati da ORMA",
+  "A long village across a forested slope with low clouds above.": "Un paese allungato su un pendio coperto di bosco, con nuvole basse.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Spoccia (Valle Cannobina), at about 804 m. The red and white signs for waymarked path S10C start here.": "Parti da Spoccia (Valle Cannobina), a circa 804 m. Qui partono i segnavia bianco-rossi del sentiero S10C.",
   "Follow the signs for waymarked path S10C past Ex caserma Guardia di Finanza, Alpe Marano and Prade to Tre Confini. Come back the same way.": "Segui i segnavia del sentiero S10C passando per Ex caserma Guardia di Finanza, Alpe Marano e Prade fino a Tre Confini. Torna per la stessa via.",
   "Waymarked path S10C signs at Spoccia; Ex caserma Guardia di Finanza; Alpe Marano; Prade; Tre Confini; back the same way.": "Segnavia del sentiero S10C a Spoccia; Ex caserma Guardia di Finanza; Alpe Marano; Prade; Tre Confini; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Spoccia on its wooded mountainside, near the walk": "Spoccia sul suo versante boscoso, vicino al percorso"
 });

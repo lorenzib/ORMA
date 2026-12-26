@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "amatrice-osmcai-381f-eremo-della-croce",
   "name": "Eremo della Croce from Casale Gentile",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:26:19.671Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.655Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 276364,
@@ -233,7 +233,7 @@
       "label": "Eremo della Croce from Casale Gentile safety information",
       "url": "safety.json",
       "bytes": 1738,
-      "sha256": "1dbe9f1b7fbec2ccbdf082062caeba9094599c3516671e496cb11cacfa723a9b"
+      "sha256": "ec9031e25080291745d551006cf3967f9e1fecc0a8f23bf18f27182228aaebd3"
     }
   ]
 }

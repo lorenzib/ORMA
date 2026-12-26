@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tesanuova-rifugio-c-a-i-valtrompia",
   "name": "Rifugio C.A.I. Valtrompia from Tesanuova",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:45:47.615Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.223Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 352731,
+  "packageBytes": 352732,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75594,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio C.A.I. Valtrompia from Tesanuova safety information",
       "url": "safety.json",
-      "bytes": 1641,
-      "sha256": "554915282f926055b204e72c8dd01ea1d18d5aaa8bbf8613d52250bb105d8d4e"
+      "bytes": 1642,
+      "sha256": "40bd3b0e45818a1adaa6b4de93d23b273bc8c5bef042c44a5d83232a664e1ad3"
     }
   ]
 }

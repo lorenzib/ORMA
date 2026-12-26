@@ -25,6 +25,8 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 
 // Italian article for "to <place>" / "at <place>" from the place's first word.
 const ART = [
+  [/^(Chiesa in Valmalenco|Rocca Canavese|Monte|Torre de. Busi)$/, 'a '], // villages, not a church, a fort or a peak
+  [/^(bivio|confine) /, 'al '], [/^(incrocio|innesto) /, 'all’'],
   [/^(Laghi|Piani|Monti|Colli|Prati|Tetti)\s/i, 'ai '], [/^(Grange|Grance|Baite|Cascate|Case|Casere|Malghe|Alpi|Miniere|Cave|Rocche)\b/i, 'alle '], [/^(Alpe|Alpeggio|Abbazia|Oratorio|Eremo|Ospizio|Osservatorio)\b/i, 'all’'],
   [/^(Lago|Lac|Rifugio|Bivacco|Monte|Mont|Colle|Col|Passo|Pas|Pizzo|Piz|Pian|Piano|Plan|Santuario|Dosso|Sasso|Ponte|Mulino|Belvedere|Forte|Castello|Roccolo|Torrente|Rio|Bec|Corno|Colletto|Gias|Gouffre|Pilone|Tetto|Santuario|Cuore|Lac|Vallone|Sentiero|Ru|Rû|Canale|Poggio|Prato|Pra|Bric|Bosco|Villaggio|Borgo|Casone|Crot)\b/i, 'al '],
   [/^(Becca|Grangia|Prima|Colla|Barma|Cava|Balma|Tana|Cappelletta|Cascata|Baita|Malga|Casera|Cascina|Bocchetta|Forcella|Sella|Punta|Cima|Croce|Chiesa|Chiesetta|Cappella|Madonna|Torre|Grotta|Capanna|Fonte|Sorgente|Colma|Costa|Testa|Pietra|Rocca|Valle|Val|Conca|Piana|Pozza|Torbiera|Miniera|Casa|Cà|Ca')\b/i, 'alla '],
@@ -45,11 +47,12 @@ function pathLabel(f, it) {
 
 function names(f) {
   const dest = f.dest ? f.dest.name : null, start = f.start.name;
+  const destIt = f.dest && /^the /.test(dest) && f.dest.it ? f.dest.it : dest; // a path junction has no name of its own: its Italian is written out
   if (f.loop) {
     const n = f.loopName || `${start} round`;
     return { name: f.nameEn || n, itName: f.nameIt || `Anello ${daNm(start)}`.replace('Anello da ', 'Anello di ') };
   }
-  return { name: f.nameEn || `${dest} from ${start}`, itName: f.nameIt || `${cap(daNm(start))} ${aIt(dest)}`.replace('’ ', '’') };
+  return { name: f.nameEn || `${dest} from ${start}`, itName: f.nameIt || `${cap(daNm(start))} ${aIt(destIt)}`.replace('’ ', '’') };
 }
 
 const climbWord = (f, it) => (f.e1 - f.e0 > 120 ? (it ? 'sale' : 'climbs') : (f.e0 - f.e1 > 120 ? (it ? 'scende' : 'drops') : (it ? 'corre' : 'runs')));
@@ -117,8 +120,8 @@ function build(f, ctx) {
 
   const startLabel = `${S}${commune && commune !== S ? `, ${commune}` : ''}, where ${P} starts`;
   const startLabelIt = `${Si}${commune && commune !== Si ? `, ${commune}` : ''}, dove parte ${Pi}`;
-  const startG = `Start at ${S}${commune && commune !== S ? ` (${commune})` : ''}, at about ${fmtM(f.e0)} m${f.start.parking ? '; there is a car park' : ''}. The red and white signs for ${P} start here.`;
-  const startGIt = `Parti ${daNm(Si)}${commune && commune !== Si ? ` (${commune})` : ''}, a circa ${fmtM(f.e0, true)} m${f.start.parking ? '; c’è un parcheggio' : ''}. Qui partono i segnavia bianco-rossi del${Pi.replace(/^il /, ' ')}.`.replace(/’ /g, '’');
+  const startG = `Start at ${S}${commune && commune !== S ? ` (${commune})` : ''}, at about ${fmtM(f.e0)} m${f.start.parking ? '; there is a car park' : ''}. The red and white signs for ${P} start here.${f.startNote ? ` ${f.startNote}` : ''}`;
+  const startGIt = `Parti ${daNm(Si)}${commune && commune !== Si ? ` (${commune})` : ''}, a circa ${fmtM(f.e0, true)} m${f.start.parking ? '; c’è un parcheggio' : ''}. Qui partono i segnavia bianco-rossi del${Pi.replace(/^il /, ' ')}.`.replace(/’ /g, '’') + (f.startNoteIt ? ` ${f.startNoteIt}` : '');
   const seq = f.loop
     ? `Follow the signs for ${P} ${through(f)}${via.length ? `, past ${list(via)},` : ''} and round back to ${S}.`
     : `Follow the signs for ${P}${via.length ? ` past ${list(via)}` : ''} to ${D}. Come back the same way.`;
@@ -143,7 +146,7 @@ function build(f, ctx) {
     : (f.ref ? `Follow the red and white signs for ${P} from ${S} to ${D}, as the waymarks number it, and come back the same way.` : `Follow the red and white waymarks from ${S} to ${D} and come back the same way.`);
   const comment = [`Communes: ${communesEn} (${dog.communeNote}).`, dog.areaNote, `Roads: ${f.mainm ? `${f.mainm * (f.loop ? 1 : 2)} m on tertiary or bigger roads (under 300 m)` : 'none tertiary or bigger'}; lanes ${f.lanePct}%; ${f.t2m ? `${fmtKm(f.t2m / 1000 * (f.loop ? 1 : 2))} km OSM mountain_hiking (T2: caution line)` : 'no T2'}${f.t3m ? `; ${f.t3m} m T3 pitch (caution line)` : ''}.`,
     `The line is OSM hiking route ${f.ref || ''} (relation ${f.rel}${f.op ? `, operator ${f.op}` : ''}${f.src ? `, source ${f.src}` : ''}${f.rei ? `, RPE code ${f.rei}` : ''}${f.sc ? `, cai_scale ${f.sc}` : ''}), ${km1} km ${f.loop ? 'round' : 'one way'}, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: ${fmtM(f.emin)}–${fmtM(f.emax)} m; DIN 33466).`,
-    `Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (${f.overlap}% shared cells; ends checked against every catalogue walk). Shade ${f.shade}% on OSM woods.`].join(' ').replace(/\s+/g, ' ');
+    `Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (${f.overlap}% shared cells; ends checked against every catalogue walk). Shade ${f.shade}% ${f.shadeFrom || 'on OSM woods'}.`].join(' ').replace(/\s+/g, ' ');
 
   const more = {};
   for (const n of [S, D, ...via, ...f.communes, ...(f.water || []).map(w => w.name).filter(Boolean)]) if (n && !/\b(fountain|spring|water|drinking|tap|trough|well|source|stream|point)\b/i.test(n)) more[n] = n;

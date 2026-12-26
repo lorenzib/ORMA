@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-blacasse-le-pain-de-sucre",
   "name": "Le Pain de Sucre from La Blacasse",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:19:16.205Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.811Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 306031,
+  "packageBytes": 306032,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.66303,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Pain de Sucre from La Blacasse safety information",
       "url": "safety.json",
-      "bytes": 1671,
-      "sha256": "3092955ec2d6ab41c499cf863935b53ea8026f43906211287517379cec962f54"
+      "bytes": 1672,
+      "sha256": "50dbe9453f10ff0acf3fb508c3837a68845c8269accdd00afcdadd4936ba1419"
     }
   ]
 }

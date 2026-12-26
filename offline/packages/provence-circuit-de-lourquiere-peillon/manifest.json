@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-de-lourquiere-peillon",
   "name": "Peillon and Pointe de Lourquière loop from La Grave de Peille",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:02:56.748Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.117Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 746254,
@@ -233,7 +233,7 @@
       "label": "Peillon and Pointe de Lourquière loop from La Grave de Peille safety information",
       "url": "safety.json",
       "bytes": 3050,
-      "sha256": "58021be5c67ae6471b30716de2a648fff8402f8a4c3059fdf242956863a56b98"
+      "sha256": "bb8a7872cf74a53fc334c8fe1532c366177a34a020e4be7428a70bfcffd0aa29"
     }
   ]
 }

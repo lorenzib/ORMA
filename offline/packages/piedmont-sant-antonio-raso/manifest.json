@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-sant-antonio-raso",
   "name": "Raso from Sant'Antonio",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:41.184Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.614Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 524642,
+  "packageBytes": 524643,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.6885,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Raso from Sant'Antonio safety information",
       "url": "safety.json",
-      "bytes": 2332,
-      "sha256": "d9bee85cff182bc4f8993d01f1755ac4314efd20d4245e449d8c630b850fa044"
+      "bytes": 2333,
+      "sha256": "873175763d2f8c4ba4780d3111fb0eb3d573ed70a74f6f244522526fb5e7c2f1"
     }
   ]
 }

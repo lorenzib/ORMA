@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire",
-  "name": "Chiesa parrocchiale di Sant'Eufemia Martire from Teglio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:25.188Z",
+  "name": "Teglio to the path 388 junction above San Pietro",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.344Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 649860,
+  "packageBytes": 649826,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16861,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa parrocchiale di Sant'Eufemia Martire from Teglio OSM offline map",
+      "label": "Teglio to the path 388 junction above San Pietro OSM offline map",
       "url": "map.svg",
-      "bytes": 396401,
-      "sha256": "4de943723c1987793dcebc0afa09fe66dd2b20dd90ae84bcd455f2c5d8abce24"
+      "bytes": 396387,
+      "sha256": "2104196e263cbab07510c2543aefac5cd3f838bc216b6496c2ff3569f731f4ef"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa parrocchiale di Sant'Eufemia Martire from Teglio route",
+      "label": "Teglio to the path 388 junction above San Pietro route",
       "url": "route.geojson",
-      "bytes": 24211,
-      "sha256": "e2dc36cb719a97e48751b05a8306ba137e6f514dfaf9c8a93e28fbd733b1cca0"
+      "bytes": 24204,
+      "sha256": "b7b26aadf406c75fecb641d13bcc6d912ca07eb6f85e28bc77e26b8cc2220635"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa parrocchiale di Sant'Eufemia Martire from Teglio routable footpath corridor",
+      "label": "Teglio to the path 388 junction above San Pietro routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 105034,
       "sha256": "25ff92c9b2231b65d7623853a2ddf7ea347883bc1d099f528a3e251a942aa780"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa parrocchiale di Sant'Eufemia Martire from Teglio stored route elevation profile",
+      "label": "Teglio to the path 388 junction above San Pietro stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 956,
       "sha256": "a84a1084cf6428512844fe6fed1e5f4222cc2a404e3c113caadc25ca6781b7e8"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa parrocchiale di Sant'Eufemia Martire from Teglio safety information",
+      "label": "Teglio to the path 388 junction above San Pietro safety information",
       "url": "safety.json",
-      "bytes": 2025,
-      "sha256": "8cf1eb1c6bdb2b730297b06a524a1f591647b54d2863e1507f37997a61e340c1"
+      "bytes": 2012,
+      "sha256": "dccf296bbe0e0251eec95909735e9adbc13cc1c9c7ab47abb67d8c1513e2de53"
     }
   ]
 }

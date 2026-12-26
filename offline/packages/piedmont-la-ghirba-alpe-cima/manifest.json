@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-la-ghirba-alpe-cima",
   "name": "Alpe Cima from La Ghirba",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:48:47.501Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.007Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 428034,
+  "packageBytes": 428035,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11437,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Cima from La Ghirba safety information",
       "url": "safety.json",
-      "bytes": 2045,
-      "sha256": "343501976b423f7c32d140090ab40bbcd3a02bdeb3901737e81bda010af6abe5"
+      "bytes": 2046,
+      "sha256": "16faa6bd8d3701def3ab0da2046677091e4abf034cbcb162945914131f2e32c0"
     }
   ]
 }

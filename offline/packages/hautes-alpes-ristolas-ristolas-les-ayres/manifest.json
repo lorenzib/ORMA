@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-ristolas-ristolas-les-ayres",
-  "name": "Ristolas Les Ayres from Ristolas",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:22:38.340Z",
+  "name": "Les Plates from Ristolas",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.113Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 261234,
+  "packageBytes": 261194,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.76189,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ristolas Les Ayres from Ristolas OSM offline map",
+      "label": "Les Plates from Ristolas OSM offline map",
       "url": "map.svg",
-      "bytes": 72730,
-      "sha256": "57bc49ce039dad28ee0b00b67c25220e6dd840d4519d6ea3023fa0613623d5c5"
+      "bytes": 72714,
+      "sha256": "e4d82bf87140eeec7e6d1a15500c6fefc376d227fa3da2817b43407c9856e0d3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ristolas Les Ayres from Ristolas route",
+      "label": "Les Plates from Ristolas route",
       "url": "route.geojson",
-      "bytes": 12991,
-      "sha256": "dc5f030d4ce54bd315e9bbbd2a3a4c27eb48de710ba9febd8f7d9373d85c8603"
+      "bytes": 12983,
+      "sha256": "8a2fe2357c8f1b0fb9caba9bb90b17aab5c3b2214409777fccd53b6773a63514"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ristolas Les Ayres from Ristolas routable footpath corridor",
+      "label": "Les Plates from Ristolas routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 51585,
       "sha256": "2aa2ffdfaf0a86bf8d021f4a2c4130fc7bf7fd5856ae8427daaf5813b0749a04"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ristolas Les Ayres from Ristolas stored route elevation profile",
+      "label": "Les Plates from Ristolas stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 952,
       "sha256": "a5ef902d30375476056619da02755fd64486827dc1ad4633ab20ae41d05cfc9a"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ristolas Les Ayres from Ristolas safety information",
+      "label": "Les Plates from Ristolas safety information",
       "url": "safety.json",
-      "bytes": 1743,
-      "sha256": "5b7a9983b1c8a797c7e654a0e7ad329ac5af2e613c912930f8e1c5cfa0e23a32"
+      "bytes": 1727,
+      "sha256": "d0ddd2c6c3dc4d2c404da2c9f5ab670d96b16a0c43840af1150a0544614fad2b"
     }
   ]
 }

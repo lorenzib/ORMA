@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.709207,
     "lng": 10.019448,
-    "label": "Vigolo, where CAI path 755 starts"
+    "label": "Pressana, Vigolo, where CAI path 755 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Chiesina di San Rocco from Vigolo": "Da Vigolo a Chiesina di San Rocco",
-    "Vigolo, where CAI path 755 starts": "Vigolo, dove parte il sentiero CAI 755",
+    "Vigolo from Pressana": "Da Pressana a Vigolo",
+    "Pressana, Vigolo, where CAI path 755 starts": "Pressana, Vigolo, dove parte il sentiero CAI 755",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

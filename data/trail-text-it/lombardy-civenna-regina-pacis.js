@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 180 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Civenna, Bellagio, where waymarked path 411 starts": "Civenna, Bellagio, dove parte il sentiero 411",
-  "Route map of Regina Pacis from Civenna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Civenna a Regina Pacis: il tracciato e la salita, disegnati da ORMA",
+  "A small village sits on a green, wooded slope above a lake, with mountains beyond.": "Un piccolo paese su un versante verde e boscoso sopra un lago, con le montagne sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Civenna (Bellagio), at about 634 m; there is a car park. The red and white signs for waymarked path 411 start here.": "Parti da Civenna (Bellagio), a circa 634 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 411.",
   "Follow the signs for waymarked path 411 to Regina Pacis. Come back the same way.": "Segui i segnavia del sentiero 411 fino a Regina Pacis. Torna per la stessa via.",
   "Waymarked path 411 signs at Civenna; Regina Pacis; back the same way.": "Segnavia del sentiero 411 a Civenna; Regina Pacis; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Civenna above Lake Como, where the walk starts": "Civenna sopra il lago di Como, dove inizia il percorso"
 });

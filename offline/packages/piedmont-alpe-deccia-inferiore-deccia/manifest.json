@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-deccia-inferiore-deccia",
-  "name": "Deccia from Alpe Deccia inferiore",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:33.236Z",
+  "name": "Alpe Deccia inferiore to the path H09 junction",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.609Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 267620,
+  "packageBytes": 267689,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25001,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Deccia from Alpe Deccia inferiore OSM offline map",
+      "label": "Alpe Deccia inferiore to the path H09 junction OSM offline map",
       "url": "map.svg",
-      "bytes": 85455,
-      "sha256": "b560db7b9a8420863597c475dca8c251278327e03c5d189237e17bbaf1006da9"
+      "bytes": 85481,
+      "sha256": "81156dad502df3faa53538977628d603c4cf67a7b2d0711301c1d1c1e8298f98"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Deccia from Alpe Deccia inferiore route",
+      "label": "Alpe Deccia inferiore to the path H09 junction route",
       "url": "route.geojson",
-      "bytes": 16165,
-      "sha256": "deda3f705dec9d319e84de10f3b4a6df098e1046b5c78cd05bdf4c2c8c282100"
+      "bytes": 16178,
+      "sha256": "d4bf8237c6e0e79466585bd7b6bcbbfb9f9499b729fce810122c63f30c7146b1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Deccia from Alpe Deccia inferiore routable footpath corridor",
+      "label": "Alpe Deccia inferiore to the path H09 junction routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 41675,
       "sha256": "80a8861d5a7251224cbc672f91cb96e5c80d039e57ec95ffeb25f2c1a5548e54"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Deccia from Alpe Deccia inferiore stored route elevation profile",
+      "label": "Alpe Deccia inferiore to the path H09 junction stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1001,
       "sha256": "46ccd334398ab02ef7587a04f0468ed102d33ef6f633a4d4123b59f6f5447df9"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Deccia from Alpe Deccia inferiore safety information",
+      "label": "Alpe Deccia inferiore to the path H09 junction safety information",
       "url": "safety.json",
-      "bytes": 2091,
-      "sha256": "6929873d58ee34ce2f9b60c4f9eb5a8518f1db990c772754322ff7031616fdce"
+      "bytes": 2121,
+      "sha256": "481f2eb88928ef8f4b8d690be9c80ae1c2741eb27c5fce851ce25caa4d5cbfdf"
     }
   ]
 }

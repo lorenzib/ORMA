@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Exilles, where waymarked path 12 starts": "Exilles, dove parte il sentiero 12",
-  "Route map of Grangia Cravassa from Exilles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Exilles alla Grangia Cravassa: il tracciato e la salita, disegnati da ORMA",
+  "A stone hut with a slab roof stands in a clearing with a tall conifer, bare trees and a mountainside behind.": "Una baita in pietra con il tetto in lose in una radura, con un’alta conifera, alberi spogli e un versante montuoso alle spalle.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Exilles, at about 842 m. The red and white signs for waymarked path 12 start here.": "Parti da Exilles, a circa 842 m. Qui partono i segnavia bianco-rossi del sentiero 12.",
   "Follow the signs for waymarked path 12 to Grangia Cravassa. Come back the same way.": "Segui i segnavia del sentiero 12 fino alla Grangia Cravassa. Torna per la stessa via.",
   "Waymarked path 12 signs at Exilles; Grangia Cravassa; back the same way.": "Segnavia del sentiero 12 a Exilles; Grangia Cravassa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Grangia Cravassa above Exilles, the farmstead the walk reaches": "Grangia Cravassa sopra Exilles, la meta del percorso"
 });

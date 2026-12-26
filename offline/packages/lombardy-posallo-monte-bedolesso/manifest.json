@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-posallo-monte-bedolesso",
   "name": "Monte Bedolesso from Posallo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:18.065Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.254Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 459385,
+  "packageBytes": 459312,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10333,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Bedolesso from Posallo safety information",
       "url": "safety.json",
-      "bytes": 1641,
-      "sha256": "4ffe670faf859782de41b1586f17b05b30c0f87b4c7cc105aaeb726afb4c244a"
+      "bytes": 1568,
+      "sha256": "665e241cdcff7aea07be6d645c36f0ac9e3c72f609bba648b8ed7628100a1476"
     }
   ]
 }

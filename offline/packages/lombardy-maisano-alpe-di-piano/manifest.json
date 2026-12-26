@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-maisano-alpe-di-piano",
   "name": "Alpe di Piano from Maisano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:20:38.317Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.651Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 401959,
+  "packageBytes": 401886,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87937,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe di Piano from Maisano safety information",
       "url": "safety.json",
-      "bytes": 1647,
-      "sha256": "02edac12565514bf3e3e335811c8cc1412490a8a28a3d88b678187acb7d40404"
+      "bytes": 1574,
+      "sha256": "4e0f4dd2c11d063b28861b55074c7bde3caa67622215e62c07553541a60e66d4"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pic-du-puy-aiglun",
   "name": "Pic du Puy and Vieil Aiglun from Aiglun",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:05:37.276Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.732Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 605566,
@@ -233,7 +233,7 @@
       "label": "Pic du Puy and Vieil Aiglun from Aiglun safety information",
       "url": "safety.json",
       "bytes": 2637,
-      "sha256": "b8a63ae6591aa89700b4b12a505f34723a1b208f056a7c740873a0c61a3c70a5"
+      "sha256": "d780548053aeb85943e9634fdc08ad8dcfffa301add6c56c5f345c82eea2f04a"
     }
   ]
 }

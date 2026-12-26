@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-roccolo-di-san-zeno-rifugio-enzo-aldo-in-pontogna",
   "name": "Rifugio Enzo Aldo in Pontogna from Roccolo di San Zeno",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:08.773Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.461Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 518845,
+  "packageBytes": 518846,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75589,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Enzo Aldo in Pontogna from Roccolo di San Zeno safety information",
       "url": "safety.json",
-      "bytes": 1800,
-      "sha256": "3dda46f2cc5786eaf6ed7f86fc543d291179b3ea10d84b502c1eea36c8118277"
+      "bytes": 1801,
+      "sha256": "0d13999f9616553fbf01eaf59fcb3e18cb2b5910a5bd01d0074a152377df1abc"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-capo-foppa-passo-baciamorti",
   "name": "Passo Baciamorti from Capo Foppa",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:50:23.581Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.433Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 554660,
+  "packageBytes": 554661,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.91876,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Baciamorti from Capo Foppa safety information",
       "url": "safety.json",
-      "bytes": 2049,
-      "sha256": "1753bf35b7e759ec510208e1619f477a3f3abd43276553ed85aebe0112cdd91d"
+      "bytes": 2050,
+      "sha256": "0c3c35b0a8b6cafdc445c3da4bde0fe261abf33799d2671e4117d9342e25635d"
     }
   ]
 }

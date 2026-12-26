@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-castagna-gobba-croce-di-pezzolo",
   "name": "Croce di Pezzolo from Castagna Gobba",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:18:24.048Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.967Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 455820,
+  "packageBytes": 455747,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68948,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Croce di Pezzolo from Castagna Gobba safety information",
       "url": "safety.json",
-      "bytes": 1806,
-      "sha256": "9fae30dc0657b1fbe7eb3262106275da4bc4cc74a7b08b36e787cf5dc7afd0e4"
+      "bytes": 1733,
+      "sha256": "bd43c2ba749b5323c62783d9cf9ab8c79a6b09240d1b42b848385e506982e3ed"
     }
   ]
 }

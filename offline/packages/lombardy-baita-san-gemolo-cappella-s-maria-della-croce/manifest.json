@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baita-san-gemolo-cappella-s-maria-della-croce",
   "name": "Cappella S. Maria della Croce from Baita San Gemolo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:35:31.505Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.145Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 547772,
+  "packageBytes": 547699,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85599,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella S. Maria della Croce from Baita San Gemolo safety information",
       "url": "safety.json",
-      "bytes": 1760,
-      "sha256": "0f60b0208f14cad00e402796796b773e5bf55812d0299512c8391eb8a5b14698"
+      "bytes": 1687,
+      "sha256": "062f86664641b253fd0cd8d7943c00090690bd1e3ceeb1db70e0ece19d0d95d6"
     }
   ]
 }

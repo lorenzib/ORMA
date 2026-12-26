@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "liguria-osm-san-lorenzo-cambia",
       "properties": {
-        "name": "San Lorenzo to Cambia",
+        "name": "Cambia to San Lorenzo",
         "distanceKm": 7.38,
         "ascentM": 314,
         "durationHours": 2.67,

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-pian-del-monte-casa-crescentini-333",
   "name": "Fosso delle Genghe from Pian del Monte",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:28:33.082Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.159Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 333541,
+  "packageBytes": 333467,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.72167,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fosso delle Genghe from Pian del Monte safety information",
       "url": "safety.json",
-      "bytes": 1698,
-      "sha256": "7a5797fbbd32606c22d5e48b06efeea44bfc7a2a0c720c8493fd2366b7e48d91"
+      "bytes": 1624,
+      "sha256": "8a46ea2f13ca477bf9aba7449a56bfcc6e9a603716b825049da085055f23bf90"
     }
   ]
 }

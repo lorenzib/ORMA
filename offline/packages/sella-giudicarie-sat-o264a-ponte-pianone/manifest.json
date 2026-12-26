@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "sella-giudicarie-sat-o264a-ponte-pianone",
-  "name": "Ponte Pianone from Malga Coel",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:06:07.126Z",
+  "name": "Malga Coel from Ponte Pianone",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.703Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 352098,
+  "packageBytes": 352106,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03637,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ponte Pianone from Malga Coel OSM offline map",
+      "label": "Malga Coel from Ponte Pianone OSM offline map",
       "url": "map.svg",
       "bytes": 203047,
-      "sha256": "4efc124ced533d7ae2949bb51ba36e2db0c366cd235bc8e94b13e6aee06ace15"
+      "sha256": "c9a69f3445bc0760a0aa3f2f245a15872c6cadfcf2c8f16db4f1ce1b6b4674b7"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ponte Pianone from Malga Coel route",
+      "label": "Malga Coel from Ponte Pianone route",
       "url": "route.geojson",
       "bytes": 14265,
-      "sha256": "d0107cbfc1cabde6568a9d17ae0afe575ec33d61db10df05323c3fce04bf3667"
+      "sha256": "695699dcb6ce415cb15d6d91488fb9f743148bd501a5db1c9f958f5a97afeaa1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ponte Pianone from Malga Coel routable footpath corridor",
+      "label": "Malga Coel from Ponte Pianone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 10194,
       "sha256": "6ee6dbedeac2c62f987b132acc282529ca0cb0cd8389fc6dc487e46ef5a57b7e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ponte Pianone from Malga Coel stored route elevation profile",
+      "label": "Malga Coel from Ponte Pianone stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 953,
       "sha256": "048a39a69f2c4395a069d9d2315bcab1d4c5f42b73c634964ba8764df225c93f"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ponte Pianone from Malga Coel safety information",
+      "label": "Malga Coel from Ponte Pianone safety information",
       "url": "safety.json",
-      "bytes": 2406,
-      "sha256": "8efda36bed0989d1ad143db636c5f4ab86e4994f543f6dff8b7c0e967cc4acb5"
+      "bytes": 2414,
+      "sha256": "aca1b20d896a49ab981a199b62a40da53b91b2e2c2b6d3f8a3a0b48b96731e9c"
     }
   ]
 }

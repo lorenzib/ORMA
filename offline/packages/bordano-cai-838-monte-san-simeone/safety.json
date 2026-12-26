@@ -10,7 +10,7 @@
     "highestPointM": 1018,
     "expectedDuration": "5 h 15 min",
     "difficulty": "Hard",
-    "shadePercent": 98
+    "shadePercent": 78
   },
   "trailhead": {
     "lat": 46.32541,
@@ -42,7 +42,7 @@
     }
   ],
   "textIt": {
-    "Monte San Simeone from Interneppo": "Monte San Simeone da Interneppo",
+    "Monte Festa from Interneppo": "Monte Festa da Interneppo",
     "The car park at Interneppo": "Il parcheggio di Interneppo",
     "Bordano asks for dogs on a lead in places open to the public.": "Bordano chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "Cavazzo Carnico asks for dogs on a lead or muzzled in public places.": "Cavazzo Carnico chiede i cani al guinzaglio o con la museruola nei luoghi pubblici.",

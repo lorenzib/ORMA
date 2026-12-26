@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mornico-alpe-set",
   "name": "Alpe Set from Mornico",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:44:58.554Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.676Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 599236,
@@ -233,7 +233,7 @@
       "label": "Alpe Set from Mornico safety information",
       "url": "safety.json",
       "bytes": 1557,
-      "sha256": "12f5e4ee1e6d7fe3898f03f5037526c2c9e1757a5232b04b52baabca50eae445"
+      "sha256": "6e409b18fefd348a21be602d9d925b7107b1cab8624f157191125a0dbad99c15"
     }
   ]
 }

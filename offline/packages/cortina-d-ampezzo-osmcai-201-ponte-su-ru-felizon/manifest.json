@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon",
-  "name": "Ponte Su Ru Felizon from Val Granda",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:10:57.827Z",
+  "name": "Val Granda from Ponte Felizon",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.523Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 290132,
+  "packageBytes": 290109,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.58439,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ponte Su Ru Felizon from Val Granda OSM offline map",
+      "label": "Val Granda from Ponte Felizon OSM offline map",
       "url": "map.svg",
-      "bytes": 99277,
-      "sha256": "ed5e7bb5aef0da873bae997252134a85e7440d5783bcc862adb8b6e4240924e3"
+      "bytes": 99265,
+      "sha256": "268c980217d70a086fa44293025a5b29491e3c8556f8865b44fb0fd4b932203e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ponte Su Ru Felizon from Val Granda route",
+      "label": "Val Granda from Ponte Felizon route",
       "url": "route.geojson",
-      "bytes": 28523,
-      "sha256": "f243c77511b20e9704c991dd7c3a52ab4554362f3afc341d478cd0684dbc9c5c"
+      "bytes": 28517,
+      "sha256": "9935ab3698a6dd6b169b458c7508415b7caacc06a70e28825931a769fb546b79"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ponte Su Ru Felizon from Val Granda routable footpath corridor",
+      "label": "Val Granda from Ponte Felizon routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 37668,
       "sha256": "0882dea26002670f2071c7bf0f3f3aed8d1bc68d71ab67faf45ac0f344e2fcb1"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ponte Su Ru Felizon from Val Granda stored route elevation profile",
+      "label": "Val Granda from Ponte Felizon stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 963,
       "sha256": "e59ed6a87b849e2e208692a9688b4d50b992a9a4e6b564020373dc8af59bba57"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ponte Su Ru Felizon from Val Granda safety information",
+      "label": "Val Granda from Ponte Felizon safety information",
       "url": "safety.json",
-      "bytes": 2468,
-      "sha256": "15592dda6ca4461d8feadda1d00a9314ab3711ff4a1648ac57ed82a8e32dd8a2"
+      "bytes": 2463,
+      "sha256": "5276fd756f8024e839387f02610fa253bbf1f54073e53e31c42e0ad3d7907361"
     }
   ]
 }

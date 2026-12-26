@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-boazzo-piani-d-erna",
   "name": "Piani d'Erna from Boazzo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:08:11.777Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.948Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 528294,
+  "packageBytes": 528295,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8604,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piani d'Erna from Boazzo safety information",
       "url": "safety.json",
-      "bytes": 2331,
-      "sha256": "ffea21310813eac0e1ad5cfe54cf92f7cae8a101afc86d66d6dfa71683056fd4"
+      "bytes": 2332,
+      "sha256": "62e4ff316922d086b6de3c6bc018ef79d01ab83d1a96104eb84959977088bd03"
     }
   ]
 }

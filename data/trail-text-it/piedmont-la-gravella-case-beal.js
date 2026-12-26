@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "La Gravella, Chiomonte, where waymarked path 809 starts": "La Gravella, Chiomonte, dove parte il sentiero 809",
-  "Route map of Case Beal from La Gravella: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Gravella alle Case Beal: il tracciato e la salita, disegnati da ORMA",
+  "A stone farmhouse on a bright green slope among larches": "Una casa di pietra su un pendio verde brillante tra i larici",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Gravella (Chiomonte), at about 666 m. The red and white signs for waymarked path 809 start here.": "Parti da La Gravella (Chiomonte), a circa 666 m. Qui partono i segnavia bianco-rossi del sentiero 809.",
   "Follow the signs for waymarked path 809 past Cappella Sant'Andrea, Baccon, Maison and Verger to Case Beal. Come back the same way.": "Segui i segnavia del sentiero 809 passando per Cappella Sant'Andrea, Baccon, Maison e Verger fino alle Case Beal. Torna per la stessa via.",
   "Waymarked path 809 signs at La Gravella; Cappella Sant'Andrea; Baccon; Maison; Verger; Case Beal; back the same way.": "Segnavia del sentiero 809 a La Gravella; Cappella Sant'Andrea; Baccon; Maison; Verger; Case Beal; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Case Pied du Peon above Chiomonte, near the walk": "Le Case Pied du Peon a Chiomonte, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-poggiolino-corniolo-257",
   "name": "San Paolo in Alpe from Poggiolino",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:18:06.412Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:48.982Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 736430,
@@ -233,7 +233,7 @@
       "label": "San Paolo in Alpe from Poggiolino safety information",
       "url": "safety.json",
       "bytes": 1683,
-      "sha256": "7b10a23c4e293c7c44b67f5128ca284246f9039c8f9845ce7eb92d6f2cc9ed6f"
+      "sha256": "2be0663322136887893a5e86f7ef5ce833296fc4fec659bbaeb6f9bc7039a3a7"
     }
   ]
 }
