@@ -1130,8 +1130,23 @@ describe('the existing-site verification boundary',()=>{
     // (OSM French Alps lane, batch 9).
     // Then 4834 and 4832 with 23 walks on waymarked OSM/CAI paths in the
     // Emilia-Romagna Apennines (Apennines OSM batch 6).
-    expect(catalogue).toHaveLength(4834);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4832);
+    // Then 4851 and 4849 with 17 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 4869 and 4867 with 18 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 4881 and 4879 with 12 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 4941 and 4939 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 10).
+    // Then 5001 and 4999 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 11).
+    // Then 5061 and 5059 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 12).
+    expect(catalogue).toHaveLength(5061);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5059);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland path": "Sentiero nel bosco",
   "Casera Lanza, where CAI path 451 begins": "La Casera Lanza, dove inizia il sentiero CAI 451",
   "Route map of Sella Cordin from Casera Lanza: its line and its climb, drawn by ORMA": "Mappa del percorso Sella Cordin da Casera Lanza: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Casera Lanza (about 1,540 m), where CAI path 451 begins by the road; park with care where parking is allowed.": "Parti dalla Casera Lanza (circa 1.540 m), dove il sentiero CAI 451 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 451 towards Sella Cordin. On the way the path passes Casera Cordin Grande after about 2.5 km. It reaches Sella Cordin (about 1,743 m) after 2.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 451 in direzione della Sella Cordin. Lungo il percorso il sentiero passa per la Casera Cordin Grande dopo circa 2,5 km. Arriva alla Sella Cordin (circa 1.743 m) dopo 2,9 km. Torna per la stessa via.",
   "CAI 451 signs from Casera Lanza; past Casera Cordin Grande; on to Sella Cordin; back the same way.": "Segnavia CAI 451 dalla Casera Lanza; oltre la Casera Cordin Grande; fino alla Sella Cordin; ritorno per la stessa via.",

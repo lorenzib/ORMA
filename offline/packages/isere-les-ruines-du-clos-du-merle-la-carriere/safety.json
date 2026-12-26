@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-ruines-du-clos-du-merle-la-carriere",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 224,
+    "highestPointM": 975,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 45.11795,
+    "lng": 5.843635,
+    "label": "Les ruines du Clos du Merle, Vaulnaveys-le-Haut, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Carrière from Les ruines du Clos du Merle": "Da Les ruines du Clos du Merle a La Carrière",
+    "Les ruines du Clos du Merle, Vaulnaveys-le-Haut, where the waymarked path starts": "Les ruines du Clos du Merle, Vaulnaveys-le-Haut, dove parte il sentiero segnato",
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 31% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

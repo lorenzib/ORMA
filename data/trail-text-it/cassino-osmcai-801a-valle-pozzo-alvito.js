@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "The car park at San Silvestro": "Il parcheggio di San Silvestro",
   "A long, pale abbey crowns a wooded hill under a clear sky.": "Una lunga abbazia chiara in cima a una collina boscosa sotto un cielo limpido.",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at San Silvestro (about 62 m), where CAI path 801A begins.": "Parti dal parcheggio di San Silvestro (circa 62 m), dove inizia il sentiero CAI 801A.",
   "Follow the red and white signs for CAI path 801A towards Valle Pozzo Alvito. It reaches Valle Pozzo Alvito (about 481 m) after 5.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 801A in direzione della Valle Pozzo Alvito. Arriva alla Valle Pozzo Alvito (circa 481 m) dopo 5,7 km. Torna per la stessa via.",
   "CAI 801A signs from San Silvestro; on to Valle Pozzo Alvito; back the same way.": "Segnavia CAI 801A da San Silvestro; fino alla Valle Pozzo Alvito; ritorno per la stessa via.",

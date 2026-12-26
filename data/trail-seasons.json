@@ -82,6 +82,18 @@
         "highPoint": 1525
       }
     },
+    "accumoli-osmcai-390c-forca-san-leonardo": {
+      "highPoint": 1460,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1460
+      }
+    },
     "acquafondata-osmcai-140-monte-monna-acquafondata": {
       "highPoint": 1304,
       "snow": {
@@ -785,6 +797,30 @@
         "highPoint": 1055
       }
     },
+    "amatrice-osmcai-380-ponticello-sp-2-campotosto": {
+      "highPoint": 1355,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1355
+      }
+    },
+    "amatrice-osmcai-381b-localita-colli": {
+      "highPoint": 900,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 900
+      }
+    },
     "amatrice-osmcai-381e-santa-giusta": {
       "highPoint": 978,
       "snow": {
@@ -1019,6 +1055,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2257
+      }
+    },
+    "antrodoco-osmcai-410a-chiesetta-degli-alpini": {
+      "highPoint": 1319,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1319
+      }
+    },
+    "antrodoco-osmcai-461-la-mozza": {
+      "highPoint": 1529,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1529
       }
     },
     "aosta-ampaillan-sainte-colombe": {
@@ -7699,6 +7759,30 @@
         "highPoint": 1172
       }
     },
+    "borgo-velino-osmcai-407a-colonnella": {
+      "highPoint": 870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 870
+      }
+    },
+    "borgo-velino-osmcai-450a-mellitola": {
+      "highPoint": 804,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 804
+      }
+    },
     "bormio-da-arnoga-al-rifugio-federico": {
       "highPoint": 2131,
       "snow": {
@@ -8705,6 +8789,18 @@
         "highPoint": 1137
       }
     },
+    "capranica-prenestina-osmcai-lh20-monte-calo": {
+      "highPoint": 1126,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1126
+      }
+    },
     "capriana-sat-e482-malga-monte-corno": {
       "highPoint": 1715,
       "snow": {
@@ -9028,6 +9124,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1191
+      }
+    },
+    "castel-madama-osmcai-500b-spina-santa": {
+      "highPoint": 1042,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1042
+      }
+    },
+    "castel-madama-osmcai-521-fonte-del-casone": {
+      "highPoint": 403,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 403
+      }
+    },
+    "castel-san-pietro-romano-osmcai-509b-castel-san-pietro-romano-loc-fontana-nuova": {
+      "highPoint": 700,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 700
       }
     },
     "castel-san-vincenzo-osmcai-m6-rifugio-del-falco": {
@@ -9584,6 +9716,18 @@
         }
       }
     },
+    "cervara-di-roma-osmcai-663-campaegli": {
+      "highPoint": 1509,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1509
+      }
+    },
     "cervaro-osmcai-806-rudere-castello-monte-trocchio": {
       "highPoint": 381,
       "snow": {
@@ -9856,6 +10000,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1749
+      }
+    },
+    "ciciliano-osmcai-504-tre-confini": {
+      "highPoint": 1087,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1087
       }
     },
     "cimana-cimarte-land-art": {
@@ -13352,6 +13508,18 @@
         "highPoint": 1472
       }
     },
+    "fiamignano-osmcai-496-lago-del-salto": {
+      "highPoint": 866,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 866
+      }
+    },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "highPoint": 969,
       "snow": {
@@ -15374,6 +15542,48 @@
         }
       }
     },
+    "guarcino-osmcai-603-campocatino": {
+      "highPoint": 1832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1832
+      }
+    },
+    "guarcino-osmcai-692c-bocca-della-selva": {
+      "highPoint": 967,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 967
+      }
+    },
+    "guarcino-osmcai-vf-campo-catino": {
+      "highPoint": 1892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1892
+      }
+    },
     "guardia-monte-finonchio": {
       "highPoint": 1442,
       "snow": {
@@ -15602,6 +15812,20 @@
           "url": "https://www.outdooractive.com/it/r/806310019",
           "accessedAt": "2026-12-03"
         }
+      }
+    },
+    "haute-savoie-alpage-de-cenise-col-de-cenise": {
+      "highPoint": 1722,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1722
       }
     },
     "haute-savoie-araches-la-frasse-boucle-des-alpages": {
@@ -15838,6 +16062,42 @@
         "highPoint": 1266
       }
     },
+    "haute-savoie-les-feuillerats-chasselaz-d-en-haut": {
+      "highPoint": 1086,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1086
+      }
+    },
+    "haute-savoie-les-feuillerats-la-charniaz": {
+      "highPoint": 1138,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1138
+      }
+    },
+    "haute-savoie-les-granges-la-combe-noire": {
+      "highPoint": 1041,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1041
+      }
+    },
     "haute-savoie-les-marllys-les-rutines": {
       "highPoint": 1379,
       "snow": {
@@ -15848,6 +16108,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1379
+      }
+    },
+    "haute-savoie-les-rays-est-mottal": {
+      "highPoint": 1391,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1391
       }
     },
     "haute-savoie-les-troncs-david-kolly": {
@@ -15884,6 +16156,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1437
+      }
+    },
+    "haute-savoie-plaigne-d-etry-les-chats": {
+      "highPoint": 1110,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1110
       }
     },
     "haute-savoie-plateau-des-pres-par-la-balme": {
@@ -15938,6 +16222,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 863
+      }
+    },
+    "haute-savoie-verbin-les-mans": {
+      "highPoint": 976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 976
       }
     },
     "hauteprovence-240749": {
@@ -16034,6 +16330,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2248
+      }
+    },
+    "hautes-alpes-abries-le-fusteit": {
+      "highPoint": 2036,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2036
       }
     },
     "hautes-alpes-abries-le-tioure": {
@@ -16401,6 +16713,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2194
+      }
+    },
+    "hautes-alpes-depasse-l-eau-col-de-furfande": {
+      "highPoint": 2496,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2496
       }
     },
     "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas": {
@@ -16873,6 +17201,18 @@
         "highPoint": 1447
       }
     },
+    "hautes-alpes-latirou-les-audiberts": {
+      "highPoint": 1463,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1463
+      }
+    },
     "hautes-alpes-laval-drayeres": {
       "highPoint": 2168,
       "snow": {
@@ -16905,6 +17245,20 @@
         "highPoint": 2146
       }
     },
+    "hautes-alpes-le-chateau-d-ancelle-coullon-du-chateau": {
+      "highPoint": 1650,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1650
+      }
+    },
     "hautes-alpes-le-clos-chenu-la-montagne": {
       "highPoint": 1781,
       "snow": {
@@ -16934,6 +17288,18 @@
         "highPoint": 1994
       }
     },
+    "hautes-alpes-le-collet-d-ancelle-clot-loubine": {
+      "highPoint": 1519,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1519
+      }
+    },
     "hautes-alpes-le-fein-cabane-forestiere-du-champ-du-comte": {
       "highPoint": 1333,
       "snow": {
@@ -16959,6 +17325,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1951
+      }
+    },
+    "hautes-alpes-le-lauzet-naillaud": {
+      "highPoint": 1888,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1888
       }
     },
     "hautes-alpes-le-moulin-chateau-queyras": {
@@ -17029,6 +17410,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 2005
+      }
+    },
+    "hautes-alpes-le-roux-la-gasque": {
+      "highPoint": 1791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1791
       }
     },
     "hautes-alpes-le-roux-torrent-du-bouchet": {
@@ -17616,6 +18011,18 @@
         "highPoint": 1859
       }
     },
+    "hautes-alpes-pre-long-mareisson": {
+      "highPoint": 900,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 900
+      }
+    },
     "hautes-alpes-pres-ronds-fond-de-chaurionde": {
       "highPoint": 1978,
       "snow": {
@@ -17734,6 +18141,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2018
+      }
+    },
+    "hautes-alpes-saint-hilaire-cote-longue": {
+      "highPoint": 1353,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1353
       }
     },
     "hautes-alpes-saint-veran-draye-de-ville": {
@@ -18309,6 +18728,18 @@
         "highPoint": 1543
       }
     },
+    "isere-aux-fraisses-le-playnet": {
+      "highPoint": 1465,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1465
+      }
+    },
     "isere-bas-meaudret-la-ville": {
       "highPoint": 1003,
       "snow": {
@@ -18321,6 +18752,18 @@
         "highPoint": 1003
       }
     },
+    "isere-basse-valette-belvedere": {
+      "highPoint": 1054,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1054
+      }
+    },
     "isere-batardiere-lavaresse": {
       "highPoint": 927,
       "snow": {
@@ -18331,6 +18774,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 927
+      }
+    },
+    "isere-beauregard-les-grands-bois": {
+      "highPoint": 614,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 614
+      }
+    },
+    "isere-bec-du-cornillon-les-jeux": {
+      "highPoint": 1375,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1375
       }
     },
     "isere-boucle-du-couzon": {
@@ -18355,6 +18822,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1165
+      }
+    },
+    "isere-brion-le-tiroulet": {
+      "highPoint": 778,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 778
+      }
+    },
+    "isere-cascade-de-glesy-bois-de-beaumont": {
+      "highPoint": 892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 892
       }
     },
     "isere-chalais-cabane-de-la-roize": {
@@ -18473,6 +18964,30 @@
         "highPoint": 1780
       }
     },
+    "isere-col-de-chalimont-belvedere-de-chateau-julien": {
+      "highPoint": 1520,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1520
+      }
+    },
+    "isere-col-de-l-allimas-serre-girardet": {
+      "highPoint": 1430,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1430
+      }
+    },
     "isere-col-de-la-croix-perrin-les-trois-communes": {
       "highPoint": 1635,
       "snow": {
@@ -18509,6 +19024,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1372
+      }
+    },
+    "isere-combe-verte-charbonnieres": {
+      "highPoint": 1312,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1312
+      }
+    },
+    "isere-cote-maillet-l-echallance": {
+      "highPoint": 917,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 917
       }
     },
     "isere-cotes-de-gerboux-saint-michel-les-portes": {
@@ -18607,6 +19146,18 @@
         "highPoint": 947
       }
     },
+    "isere-foret-de-rivel-la-bergerie": {
+      "highPoint": 1307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1307
+      }
+    },
     "isere-freydieres-la-pliou-pre-raymond": {
       "highPoint": 1369,
       "snow": {
@@ -18703,6 +19254,54 @@
         "highPoint": 670
       }
     },
+    "isere-haut-meaudret-bouveyron": {
+      "highPoint": 1502,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1502
+      }
+    },
+    "isere-haut-meaudret-haute-valette": {
+      "highPoint": 1188,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1188
+      }
+    },
+    "isere-hautefort-village-col-du-bret": {
+      "highPoint": 717,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 717
+      }
+    },
+    "isere-jean-babois-la-cerisiere": {
+      "highPoint": 1276,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1276
+      }
+    },
     "isere-l-arselle-lac-achard": {
       "highPoint": 1926,
       "snow": {
@@ -18716,6 +19315,66 @@
         ],
         "likelihood": "likely",
         "highPoint": 1926
+      }
+    },
+    "isere-l-epingle-les-gelinottes": {
+      "highPoint": 1412,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1412
+      }
+    },
+    "isere-l-epingle-roche-plate": {
+      "highPoint": 1456,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1456
+      }
+    },
+    "isere-la-balme-de-rencurel-la-mure": {
+      "highPoint": 922,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 922
+      }
+    },
+    "isere-la-batie-ruisseau-de-chauplane": {
+      "highPoint": 1234,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1234
+      }
+    },
+    "isere-la-bourgeat-le-naysord": {
+      "highPoint": 703,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 703
       }
     },
     "isere-la-chapelle-les-pres-mairie": {
@@ -18742,6 +19401,18 @@
         "highPoint": 1284
       }
     },
+    "isere-la-combe-beugnet": {
+      "highPoint": 869,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 869
+      }
+    },
     "isere-la-combe-du-furon-la-carriere": {
       "highPoint": 1269,
       "snow": {
@@ -18752,6 +19423,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1269
+      }
+    },
+    "isere-la-correrie-pont-sarret": {
+      "highPoint": 813,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 813
       }
     },
     "isere-la-cote-croix-chabaud": {
@@ -18766,6 +19449,18 @@
         "highPoint": 1219
       }
     },
+    "isere-la-croix-blanche-les-panissieres": {
+      "highPoint": 652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 652
+      }
+    },
     "isere-la-croix-blanche-montouvrard": {
       "highPoint": 878,
       "snow": {
@@ -18776,6 +19471,54 @@
         ],
         "likelihood": "possible",
         "highPoint": 878
+      }
+    },
+    "isere-la-martiniere-refuge-des-narces": {
+      "highPoint": 1322,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1322
+      }
+    },
+    "isere-la-moliere-les-cinq-chemins": {
+      "highPoint": 1342,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1342
+      }
+    },
+    "isere-la-motte-le-vert": {
+      "highPoint": 727,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 727
+      }
+    },
+    "isere-la-perriere-la-fontaine-eynard": {
+      "highPoint": 1003,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1003
       }
     },
     "isere-la-prairie-croix-chabaud": {
@@ -18802,6 +19545,44 @@
         "highPoint": 1260
       }
     },
+    "isere-la-sierre-combe-oursiere": {
+      "highPoint": 1604,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1604
+      }
+    },
+    "isere-la-sierre-les-virets": {
+      "highPoint": 1492,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1492
+      }
+    },
+    "isere-la-sure-les-fees": {
+      "highPoint": 1335,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1335
+      }
+    },
     "isere-la-tour-du-treuil-les-masures": {
       "highPoint": 616,
       "snow": {
@@ -18812,6 +19593,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 616
+      }
+    },
+    "isere-la-tour-petit-monchardon": {
+      "highPoint": 688,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 688
       }
     },
     "isere-la-truite-pas-de-pertuson": {
@@ -18862,6 +19655,18 @@
         "highPoint": 796
       }
     },
+    "isere-le-calvaire-le-souillet": {
+      "highPoint": 1228,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1228
+      }
+    },
     "isere-le-canal-de-clelles": {
       "highPoint": 892,
       "snow": {
@@ -18886,6 +19691,18 @@
         "highPoint": 735
       }
     },
+    "isere-le-chatelard-champ-des-narces": {
+      "highPoint": 1416,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1416
+      }
+    },
     "isere-le-cohard-l-aup-bernard": {
       "highPoint": 1569,
       "snow": {
@@ -18896,6 +19713,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1569
+      }
+    },
+    "isere-le-coin-collaron": {
+      "highPoint": 1103,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1103
       }
     },
     "isere-le-coing-col-de-montaud": {
@@ -18922,6 +19751,18 @@
         "highPoint": 1494
       }
     },
+    "isere-le-cotel-les-chaberts": {
+      "highPoint": 1061,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1061
+      }
+    },
     "isere-le-couvat-mas-vannier": {
       "highPoint": 665,
       "snow": {
@@ -18932,6 +19773,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 665
+      }
+    },
+    "isere-le-cros-les-fraches": {
+      "highPoint": 1174,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1174
+      }
+    },
+    "isere-le-fayard-beugnet": {
+      "highPoint": 869,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 869
       }
     },
     "isere-le-fort-du-murier": {
@@ -18958,6 +19823,30 @@
         "highPoint": 1367
       }
     },
+    "isere-le-gibergy-cret-de-la-mousse": {
+      "highPoint": 1048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1048
+      }
+    },
+    "isere-le-guinchet-les-combettes": {
+      "highPoint": 1459,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1459
+      }
+    },
     "isere-le-hangar-ravat": {
       "highPoint": 1140,
       "snow": {
@@ -18968,6 +19857,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1140
+      }
+    },
+    "isere-le-haut-bruyant-croix-de-lichou": {
+      "highPoint": 1118,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1118
       }
     },
     "isere-le-mollard-rochetiere": {
@@ -19018,6 +19919,32 @@
         ],
         "likelihood": "occasional",
         "highPoint": 652
+      }
+    },
+    "isere-le-petit-thiervoz-communal-des-violettes": {
+      "highPoint": 1768,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1768
+      }
+    },
+    "isere-le-peuil-grand-buisson": {
+      "highPoint": 1502,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1502
       }
     },
     "isere-le-peuil-les-blancs": {
@@ -19072,6 +19999,20 @@
         "highPoint": 1629
       }
     },
+    "isere-le-recoin-la-grotte": {
+      "highPoint": 1769,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1769
+      }
+    },
     "isere-le-repos-bajin": {
       "highPoint": 934,
       "snow": {
@@ -19084,6 +20025,44 @@
         "highPoint": 934
       }
     },
+    "isere-le-ricou-les-chataigniers": {
+      "highPoint": 976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 976
+      }
+    },
+    "isere-le-rivier-d-allemond-la-berche": {
+      "highPoint": 1674,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1674
+      }
+    },
+    "isere-le-rivier-d-allemond-ruisseau-du-frenet": {
+      "highPoint": 1427,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1427
+      }
+    },
     "isere-le-sautaret-abbatiale-notre-dame-de-chalais": {
       "highPoint": 950,
       "snow": {
@@ -19094,6 +20073,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 950
+      }
+    },
+    "isere-le-serf-l-enversin-d-oz": {
+      "highPoint": 1075,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1075
       }
     },
     "isere-le-tuf-bajin": {
@@ -19132,6 +20123,42 @@
         "highPoint": 1140
       }
     },
+    "isere-les-arnauds-les-grangeons": {
+      "highPoint": 1100,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1100
+      }
+    },
+    "isere-les-arnauds-les-trois-chemins": {
+      "highPoint": 1204,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1204
+      }
+    },
+    "isere-les-ayettes-laval-chateau": {
+      "highPoint": 620,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 620
+      }
+    },
     "isere-les-beylloux-l-arrent": {
       "highPoint": 971,
       "snow": {
@@ -19142,6 +20169,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 971
+      }
+    },
+    "isere-les-blancs-les-pins": {
+      "highPoint": 1428,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1428
+      }
+    },
+    "isere-les-bouchards-le-lauzet": {
+      "highPoint": 1251,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1251
+      }
+    },
+    "isere-les-bouchards-le-rojasset": {
+      "highPoint": 1114,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1114
       }
     },
     "isere-les-bruyeres-arboretum": {
@@ -19168,6 +20231,30 @@
         "highPoint": 1117
       }
     },
+    "isere-les-clements-bois-sigu": {
+      "highPoint": 1115,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1115
+      }
+    },
+    "isere-les-colombets-les-trois-chemins": {
+      "highPoint": 1191,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1191
+      }
+    },
     "isere-les-couteras-mas-roux": {
       "highPoint": 1009,
       "snow": {
@@ -19180,6 +20267,18 @@
         "highPoint": 1009
       }
     },
+    "isere-les-egauds-la-graille": {
+      "highPoint": 1546,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1546
+      }
+    },
     "isere-les-eperouses-la-combe-des-mortes": {
       "highPoint": 1209,
       "snow": {
@@ -19190,6 +20289,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1209
+      }
+    },
+    "isere-les-fontanettes-le-verrier": {
+      "highPoint": 1080,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1080
+      }
+    },
+    "isere-les-forges-barrage-st-bruno": {
+      "highPoint": 1037,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1037
       }
     },
     "isere-les-fourchaux-au-fayard": {
@@ -19216,6 +20339,18 @@
         "highPoint": 1193
       }
     },
+    "isere-les-geymonds-val-moliere": {
+      "highPoint": 1013,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1013
+      }
+    },
     "isere-les-glenats-les-ailes": {
       "highPoint": 1037,
       "snow": {
@@ -19226,6 +20361,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1037
+      }
+    },
+    "isere-les-gorges-du-bruyant-la-combe": {
+      "highPoint": 1004,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1004
+      }
+    },
+    "isere-les-gorges-du-bruyant-le-haut-bruyant": {
+      "highPoint": 1061,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1061
       }
     },
     "isere-les-jaillets-col-du-rousset": {
@@ -19240,6 +20399,42 @@
         "highPoint": 922
       }
     },
+    "isere-les-jailleux-combe-du-cret": {
+      "highPoint": 1277,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1277
+      }
+    },
+    "isere-les-marceaux-le-vivier": {
+      "highPoint": 856,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 856
+      }
+    },
+    "isere-les-merciers-le-solet": {
+      "highPoint": 1464,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1464
+      }
+    },
     "isere-les-michallets-la-sagnie": {
       "highPoint": 1076,
       "snow": {
@@ -19250,6 +20445,46 @@
         ],
         "likelihood": "possible",
         "highPoint": 1076
+      }
+    },
+    "isere-les-orgieres-col-du-sabot": {
+      "highPoint": 2115,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2115
+      }
+    },
+    "isere-les-pellas-les-grands-clos": {
+      "highPoint": 1218,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1218
+      }
+    },
+    "isere-les-petits-deux-le-playnet": {
+      "highPoint": 1346,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1346
       }
     },
     "isere-les-peyrouses-col-du-fau": {
@@ -19276,6 +20511,18 @@
         "highPoint": 1171
       }
     },
+    "isere-les-ruines-du-clos-du-merle-la-carriere": {
+      "highPoint": 975,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 975
+      }
+    },
     "isere-les-seiglieres-chamrousse-1400": {
       "highPoint": 1404,
       "snow": {
@@ -19288,6 +20535,18 @@
         "highPoint": 1404
       }
     },
+    "isere-les-thiebauds-la-madeleine": {
+      "highPoint": 1123,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1123
+      }
+    },
     "isere-les-traverses-chapelle-saint-michel": {
       "highPoint": 782,
       "snow": {
@@ -19298,6 +20557,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 782
+      }
+    },
+    "isere-les-volants-la-tour": {
+      "highPoint": 1166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1166
+      }
+    },
+    "isere-lolette-bec-de-l-aigle": {
+      "highPoint": 1088,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1088
       }
     },
     "isere-malatrait-pied-de-l-arete": {
@@ -19338,6 +20621,44 @@
         "highPoint": 1058
       }
     },
+    "isere-mas-roux-font-du-mas": {
+      "highPoint": 1250,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1250
+      }
+    },
+    "isere-merdaret-embarolin": {
+      "highPoint": 1480,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1480
+      }
+    },
+    "isere-merdaret-le-cret-du-tambour": {
+      "highPoint": 1764,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1764
+      }
+    },
     "isere-moliniere-chateau-d-ars": {
       "highPoint": 767,
       "snow": {
@@ -19360,6 +20681,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 1120
+      }
+    },
+    "isere-montarmand-la-grande-teppe": {
+      "highPoint": 1634,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1634
       }
     },
     "isere-montaud-le-coing": {
@@ -19422,6 +20757,32 @@
         "highPoint": 1271
       }
     },
+    "isere-perquelin-ruisseau-de-rajasse": {
+      "highPoint": 1224,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1224
+      }
+    },
+    "isere-petit-vaujany-le-collet": {
+      "highPoint": 1704,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1704
+      }
+    },
     "isere-pey-bousou-chenevarie": {
       "highPoint": 1018,
       "snow": {
@@ -19460,6 +20821,18 @@
         "highPoint": 1661
       }
     },
+    "isere-pont-de-l-eteiller-les-pellas": {
+      "highPoint": 1115,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1115
+      }
+    },
     "isere-prapoutel-jasse-du-milieu": {
       "highPoint": 1573,
       "snow": {
@@ -19470,6 +20843,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1573
+      }
+    },
+    "isere-prapoutel-plan-cortillets": {
+      "highPoint": 1566,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1566
       }
     },
     "isere-pre-des-fauges-les-bonnets": {
@@ -19496,6 +20881,30 @@
         "highPoint": 1240
       }
     },
+    "isere-pre-marcel-la-balme": {
+      "highPoint": 1512,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1512
+      }
+    },
+    "isere-pre-tardy-la-carriere": {
+      "highPoint": 960,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 960
+      }
+    },
     "isere-premol-lac-luitel": {
       "highPoint": 1260,
       "snow": {
@@ -19506,6 +20915,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1260
+      }
+    },
+    "isere-rencurel-le-collet": {
+      "highPoint": 1075,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1075
+      }
+    },
+    "isere-rencurel-le-hangar": {
+      "highPoint": 983,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 983
       }
     },
     "isere-roche-beranger-col-de-la-balme": {
@@ -19523,6 +20956,30 @@
         "highPoint": 1846
       }
     },
+    "isere-romage-bois-du-fournet": {
+      "highPoint": 704,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 704
+      }
+    },
+    "isere-ruthiere-pont-de-donniere": {
+      "highPoint": 1092,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1092
+      }
+    },
     "isere-sailles-le-haut-le-levet": {
       "highPoint": 761,
       "snow": {
@@ -19533,6 +20990,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 761
+      }
+    },
+    "isere-saint-andeol-ruisseau-rafin": {
+      "highPoint": 1140,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1140
       }
     },
     "isere-saint-martin-de-clelles-les-beylloux": {
@@ -19643,6 +21112,30 @@
         "highPoint": 1235
       }
     },
+    "isere-thorenas-les-vernes": {
+      "highPoint": 1029,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1029
+      }
+    },
+    "isere-tintaine-le-rojasset": {
+      "highPoint": 1135,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1135
+      }
+    },
     "isere-tour-de-chichilianne": {
       "highPoint": 1042,
       "snow": {
@@ -19653,6 +21146,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1042
+      }
+    },
+    "isere-uclaire-pas-du-bru": {
+      "highPoint": 1298,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1298
       }
     },
     "isere-vanaire-la-croix-de-fraisse": {
@@ -20596,6 +22101,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2007
+      }
+    },
+    "leonessa-osmcai-426-monte-terminillo": {
+      "highPoint": 2171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2171
       }
     },
     "lesachtal-obergail-steineckenalm": {
@@ -32095,6 +33616,18 @@
         "highPoint": 1012
       }
     },
+    "longone-sabino-osmcai-01-roccaranieri": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
     "lorenzago-di-cadore-osmcai-325-passo-mauria": {
       "highPoint": 1680,
       "snow": {
@@ -33064,6 +34597,20 @@
         "highPoint": 984
       }
     },
+    "micigliano-osmcai-443-colle-delle-scangive": {
+      "highPoint": 1676,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1676
+      }
+    },
     "misurina-cai-115-rifugio-fonda-savio": {
       "highPoint": 2289,
       "snow": {
@@ -33299,6 +34846,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 858
+      }
+    },
+    "nemi-osmcai-511-cappuccini-di-albano": {
+      "highPoint": 649,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 649
+      }
+    },
+    "nemi-osmcai-515a-nemi": {
+      "highPoint": 503,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 503
       }
     },
     "neukirchen-trattenbachtal-trattenbachalm": {
@@ -33728,6 +35299,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 989
+      }
+    },
+    "orvinio-osmcai-315-orvinio": {
+      "highPoint": 817,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 817
       }
     },
     "osm-10116283": {
@@ -37042,6 +38625,18 @@
         "highPoint": 1538
       }
     },
+    "pescorocchiano-osmcai-478b-brusciari": {
+      "highPoint": 814,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 814
+      }
+    },
     "pescorocchiano-osmcai-478e-colle-staglino": {
       "highPoint": 1111,
       "snow": {
@@ -37052,6 +38647,54 @@
         ],
         "likelihood": "possible",
         "highPoint": 1111
+      }
+    },
+    "pescorocchiano-osmcai-478g-la-rocchetta": {
+      "highPoint": 955,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 955
+      }
+    },
+    "pescorocchiano-osmcai-479c-loc-colle-d-alessio": {
+      "highPoint": 769,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 769
+      }
+    },
+    "petrella-salto-osmcai-499-lago-della-petrella": {
+      "highPoint": 1392,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1392
+      }
+    },
+    "petrella-salto-osmcai-499a-grotta-di-san-nicola": {
+      "highPoint": 982,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 982
       }
     },
     "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
@@ -49427,6 +51070,18 @@
         "highPoint": 1517
       }
     },
+    "poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419": {
+      "highPoint": 1397,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1397
+      }
+    },
     "pomarolo-savignano": {
       "highPoint": 507,
       "snow": {
@@ -54366,6 +56021,18 @@
         "highPoint": 1131
       }
     },
+    "rieti-osmcai-355a-forchetta-delle-vacche": {
+      "highPoint": 1272,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1272
+      }
+    },
     "riva-bastione-santa-maria-maddalena": {
       "highPoint": 298,
       "snow": {
@@ -54440,6 +56107,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1405
+      }
+    },
+    "rocca-di-papa-osmcai-517-la-forcella": {
+      "highPoint": 810,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 810
+      }
+    },
+    "rocca-massima-osmcai-705-monte-lupone": {
+      "highPoint": 1367,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1367
+      }
+    },
+    "rocca-sinibalda-osmcai-373a-forcella-di-posta": {
+      "highPoint": 718,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 718
       }
     },
     "roccantica-osmcai-360b-roccantica": {
@@ -54929,6 +56632,18 @@
         "highPoint": 465
       }
     },
+    "sambuci-osmcai-562-saracinesco": {
+      "highPoint": 832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 832
+      }
+    },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
       "highPoint": 1135,
       "snow": {
@@ -55219,6 +56934,30 @@
         "highPoint": 767
       }
     },
+    "saracinesco-osmcai-561-saracinesco": {
+      "highPoint": 832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 832
+      }
+    },
+    "saracinesco-osmcai-563-saracinesco": {
+      "highPoint": 988,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 988
+      }
+    },
     "sarmede-osmcai-982b-pian-della-loc": {
       "highPoint": 1137,
       "snow": {
@@ -55368,6 +57107,18 @@
         "highPoint": 1830
       }
     },
+    "savoie-beaune-la-mure": {
+      "highPoint": 1341,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1341
+      }
+    },
     "savoie-belle-plagne-aime-2000": {
       "highPoint": 2142,
       "snow": {
@@ -55382,6 +57133,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2142
+      }
+    },
+    "savoie-bellecombe-verney-derriere": {
+      "highPoint": 878,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 878
       }
     },
     "savoie-benetant-col-de-la-torche": {
@@ -55399,6 +57162,30 @@
         "highPoint": 1931
       }
     },
+    "savoie-benetant-le-chatelard": {
+      "highPoint": 1538,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1538
+      }
+    },
+    "savoie-bermond-la-lanche": {
+      "highPoint": 823,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 823
+      }
+    },
     "savoie-bois-vernay-plan-gapard": {
       "highPoint": 1522,
       "snow": {
@@ -55409,6 +57196,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1522
+      }
+    },
+    "savoie-bon-revet-les-pres-du-ban": {
+      "highPoint": 2108,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2108
       }
     },
     "savoie-bonvillard-le-grand-frene": {
@@ -55492,6 +57295,18 @@
           "url": "https://www.explore-savoie.com/randonnees-et-balades/la-boucle-du-replat-5503933/",
           "accessedAt": "2026-12-15"
         }
+      }
+    },
+    "savoie-celliers-dessus-le-petit-mucillon": {
+      "highPoint": 1585,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1585
       }
     },
     "savoie-chaffardon-peintures-rupestres-du-trou-de-la-feclaz": {
@@ -55580,6 +57395,18 @@
         "highPoint": 828
       }
     },
+    "savoie-chaucisse-nanchard": {
+      "highPoint": 1345,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1345
+      }
+    },
     "savoie-chevronnet-champlong": {
       "highPoint": 745,
       "snow": {
@@ -55590,6 +57417,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 745
+      }
+    },
+    "savoie-chignin-les-petits-bois": {
+      "highPoint": 841,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 841
       }
     },
     "savoie-claret-tourmentier": {
@@ -55604,6 +57443,20 @@
         "highPoint": 1278
       }
     },
+    "savoie-col-de-l-arpettaz-les-merdassiers-du-milieu": {
+      "highPoint": 1602,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1602
+      }
+    },
     "savoie-col-de-la-lezette-plan-chardon": {
       "highPoint": 1789,
       "snow": {
@@ -55616,6 +57469,36 @@
         ],
         "likelihood": "likely",
         "highPoint": 1789
+      }
+    },
+    "savoie-col-de-la-madeleine-sommet-madeleine": {
+      "highPoint": 2167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2167
+      }
+    },
+    "savoie-col-du-telegraphe-chapelle-notre-dame-de-la-vie": {
+      "highPoint": 1641,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1641
       }
     },
     "savoie-combe-de-douce-refuge-alpage-de-bellastat": {
@@ -55732,6 +57615,18 @@
         "highPoint": 1157
       }
     },
+    "savoie-fournieux-planvillard": {
+      "highPoint": 614,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 614
+      }
+    },
     "savoie-gerbezet-cascade-de-la-pissoire": {
       "highPoint": 882,
       "snow": {
@@ -55742,6 +57637,45 @@
         ],
         "likelihood": "possible",
         "highPoint": 882
+      }
+    },
+    "savoie-gevoudaz-notre-dame-du-desert": {
+      "highPoint": 1114,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1114
+      }
+    },
+    "savoie-girodiere-pre-abandonne": {
+      "highPoint": 1901,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1901
+      }
+    },
+    "savoie-goutin-l-armera": {
+      "highPoint": 1547,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1547
       }
     },
     "savoie-grande-boucle-villarembert": {
@@ -55813,6 +57747,20 @@
         "highPoint": 1517
       }
     },
+    "savoie-l-archaz-plan-de-la-villette": {
+      "highPoint": 1680,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1680
+      }
+    },
     "savoie-l-avalanche-les-bandets": {
       "highPoint": 866,
       "snow": {
@@ -55839,6 +57787,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2059
+      }
+    },
+    "savoie-la-batie-le-roc-du-petit-essart": {
+      "highPoint": 639,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 639
+      }
+    },
+    "savoie-la-boisserette-rocher-rousset": {
+      "highPoint": 729,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 729
       }
     },
     "savoie-la-chal-col-de-la-chal": {
@@ -55878,6 +57850,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1490
+      }
+    },
+    "savoie-la-combe-le-souailey": {
+      "highPoint": 1092,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1092
       }
     },
     "savoie-la-croisee-col-de-charvan": {
@@ -55989,6 +57973,18 @@
         "highPoint": 830
       }
     },
+    "savoie-la-grangette-roche-etoile": {
+      "highPoint": 1091,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1091
+      }
+    },
     "savoie-la-landeliere-garbet": {
       "highPoint": 1207,
       "snow": {
@@ -55999,6 +57995,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1207
+      }
+    },
+    "savoie-la-lechere-pierre-brune": {
+      "highPoint": 1515,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1515
+      }
+    },
+    "savoie-la-lechere-plan-violet": {
+      "highPoint": 835,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 835
       }
     },
     "savoie-la-penne-baru": {
@@ -56023,6 +58043,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 806
+      }
+    },
+    "savoie-la-petite-charmette-combe-du-claret": {
+      "highPoint": 2023,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2023
       }
     },
     "savoie-la-ramaz-la-belle-etoile": {
@@ -56063,6 +58099,32 @@
         "highPoint": 1539
       }
     },
+    "savoie-la-rochette-sous-le-monthyon": {
+      "highPoint": 1016,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1016
+      }
+    },
+    "savoie-la-ruelle-colombe": {
+      "highPoint": 1685,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1685
+      }
+    },
     "savoie-la-taillee-la-combette": {
       "highPoint": 1092,
       "snow": {
@@ -56073,6 +58135,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1092
+      }
+    },
+    "savoie-la-tour-sous-le-suit": {
+      "highPoint": 952,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 952
       }
     },
     "savoie-la-vignette-sous-mollard-gevoudaz-cret-de-la-servitude": {
@@ -56117,6 +58191,18 @@
         "highPoint": 2574
       }
     },
+    "savoie-lachat-sous-le-suit": {
+      "highPoint": 1412,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1412
+      }
+    },
     "savoie-le-cartherin-les-piffets": {
       "highPoint": 675,
       "snow": {
@@ -56139,6 +58225,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1041
+      }
+    },
+    "savoie-le-champ-du-puit-eglise-saint-andre": {
+      "highPoint": 931,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 931
       }
     },
     "savoie-le-chatelard-le-palatieux": {
@@ -56187,6 +58285,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 935
+      }
+    },
+    "savoie-le-col-bois-du-plan-sud": {
+      "highPoint": 1529,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1529
       }
     },
     "savoie-le-collet-sur-les-brouves": {
@@ -56251,6 +58361,20 @@
         "highPoint": 1137
       }
     },
+    "savoie-le-gateau-tanieuvre": {
+      "highPoint": 1630,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1630
+      }
+    },
     "savoie-le-grand-village-arechettaz": {
       "highPoint": 599,
       "snow": {
@@ -56287,6 +58411,32 @@
         "highPoint": 730
       }
     },
+    "savoie-le-grebau-foret-du-haut-du-pre": {
+      "highPoint": 1721,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1721
+      }
+    },
+    "savoie-le-grebau-roche-etoile": {
+      "highPoint": 1342,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1342
+      }
+    },
     "savoie-le-lard-la-fougere": {
       "highPoint": 660,
       "snow": {
@@ -56309,6 +58459,32 @@
         ],
         "likelihood": "possible",
         "highPoint": 1356
+      }
+    },
+    "savoie-le-mont-montmain": {
+      "highPoint": 834,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 834
+      }
+    },
+    "savoie-le-mont-plan-de-lay": {
+      "highPoint": 1650,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1650
       }
     },
     "savoie-le-passieu-les-sierres": {
@@ -56349,6 +58525,51 @@
         "highPoint": 768
       }
     },
+    "savoie-le-rozet-col-de-la-madeleine": {
+      "highPoint": 1985,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1985
+      }
+    },
+    "savoie-le-suiffet-sous-casse-massion": {
+      "highPoint": 2226,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2226
+      }
+    },
+    "savoie-le-thyl-les-routes-d-en-haut": {
+      "highPoint": 1644,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1644
+      }
+    },
     "savoie-le-verney-chapelle-de-la-turraz": {
       "highPoint": 1625,
       "snow": {
@@ -56363,6 +58584,18 @@
         "highPoint": 1625
       }
     },
+    "savoie-le-villard-champ-des-mollards": {
+      "highPoint": 1471,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1471
+      }
+    },
     "savoie-le-villard-chapelle-saint-sebastien": {
       "highPoint": 1043,
       "snow": {
@@ -56373,6 +58606,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1043
+      }
+    },
+    "savoie-le-villard-le-nant-de-la-gorgeat": {
+      "highPoint": 766,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 766
+      }
+    },
+    "savoie-le-villaret-lachat": {
+      "highPoint": 1338,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1338
       }
     },
     "savoie-le-villaron-le-loup-dessous": {
@@ -56409,6 +58666,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1247
+      }
+    },
+    "savoie-les-avanays-le-megevan": {
+      "highPoint": 1563,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1563
       }
     },
     "savoie-les-avenieres-les-sierres": {
@@ -56462,6 +58731,60 @@
         "highPoint": 940
       }
     },
+    "savoie-les-chandelieres-la-starfu": {
+      "highPoint": 1686,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1686
+      }
+    },
+    "savoie-les-cheseaux-les-batteries": {
+      "highPoint": 777,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 777
+      }
+    },
+    "savoie-les-choseaux-ville-plan-de-la-villette": {
+      "highPoint": 1686,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1686
+      }
+    },
+    "savoie-les-combes-le-signal-du-sac": {
+      "highPoint": 1662,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1662
+      }
+    },
     "savoie-les-cotes-col-d-ornon": {
       "highPoint": 2014,
       "snow": {
@@ -56476,6 +58799,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2014
+      }
+    },
+    "savoie-les-coudrets-cabane-du-bolchu": {
+      "highPoint": 1969,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1969
       }
     },
     "savoie-les-crozets-bois-du-nez": {
@@ -56519,6 +58857,30 @@
           "url": "https://www.explore-savoie.com/randonnees-et-balades/circuit-de-randonnee-les-drains-6367943/",
           "accessedAt": "2026-12-15"
         }
+      }
+    },
+    "savoie-les-fontaines-sous-les-combes": {
+      "highPoint": 1250,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1250
+      }
+    },
+    "savoie-les-gencourt-l-archelle": {
+      "highPoint": 1325,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1325
       }
     },
     "savoie-les-grandes-mortines-les-stallets": {
@@ -56613,6 +58975,58 @@
         "highPoint": 899
       }
     },
+    "savoie-les-marmotieres-la-barriere": {
+      "highPoint": 1409,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1409
+      }
+    },
+    "savoie-les-mottes-saussaz-d-en-haut": {
+      "highPoint": 2052,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2052
+      }
+    },
+    "savoie-les-oches-les-soufflets": {
+      "highPoint": 1273,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1273
+      }
+    },
+    "savoie-les-orserets-bois-des-saisies": {
+      "highPoint": 1477,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1477
+      }
+    },
     "savoie-les-petites-seignieres-combe-richard": {
       "highPoint": 1044,
       "snow": {
@@ -56675,6 +59089,20 @@
         "highPoint": 1705
       }
     },
+    "savoie-les-renforts-la-corne": {
+      "highPoint": 1606,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1606
+      }
+    },
     "savoie-les-rieux-eglise-saint-nicolas": {
       "highPoint": 1436,
       "snow": {
@@ -56713,6 +59141,32 @@
         "highPoint": 808
       }
     },
+    "savoie-les-rosets-peloset": {
+      "highPoint": 1711,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1711
+      }
+    },
+    "savoie-les-rosets-sous-le-treu": {
+      "highPoint": 1562,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1562
+      }
+    },
     "savoie-les-rouelles-col-de-basmont": {
       "highPoint": 1783,
       "snow": {
@@ -56740,6 +59194,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 1908
+      }
+    },
+    "savoie-les-saisies-sangliers": {
+      "highPoint": 1758,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1758
       }
     },
     "savoie-les-stapsets-chalet-du-cure": {
@@ -56794,6 +59262,20 @@
         "highPoint": 1603
       }
     },
+    "savoie-longchamp-sous-rimollard": {
+      "highPoint": 1686,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1686
+      }
+    },
     "savoie-molliessoulaz-marolland": {
       "highPoint": 748,
       "snow": {
@@ -56830,6 +59312,18 @@
         "highPoint": 676
       }
     },
+    "savoie-montgelas-bois-de-la-megne": {
+      "highPoint": 1026,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1026
+      }
+    },
     "savoie-morensto-brichou": {
       "highPoint": 1808,
       "snow": {
@@ -56855,6 +59349,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1020
+      }
+    },
+    "savoie-nannette-sur-le-nant-rouge": {
+      "highPoint": 1212,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1212
       }
     },
     "savoie-notre-dame-des-millieres-les-cotes": {
@@ -56912,6 +59418,18 @@
         "highPoint": 994
       }
     },
+    "savoie-pierre-martine-sous-le-suit": {
+      "highPoint": 965,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 965
+      }
+    },
     "savoie-pierre-rouge-les-rieux": {
       "highPoint": 1320,
       "snow": {
@@ -56922,6 +59440,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1320
+      }
+    },
+    "savoie-pierrepin-maison-blanche": {
+      "highPoint": 1117,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1117
       }
     },
     "savoie-plagne-1800-plagne-bellecote": {
@@ -56939,6 +59469,70 @@
         "highPoint": 1894
       }
     },
+    "savoie-plan-de-la-croix-les-echaux": {
+      "highPoint": 1795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1795
+      }
+    },
+    "savoie-plan-dernier-le-grand-sesteneret": {
+      "highPoint": 1437,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1437
+      }
+    },
+    "savoie-plan-pitton-le-villaret": {
+      "highPoint": 679,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 679
+      }
+    },
+    "savoie-pont-botto-les-gonthiers": {
+      "highPoint": 1633,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1633
+      }
+    },
+    "savoie-pont-botto-plan-du-bas": {
+      "highPoint": 1501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1501
+      }
+    },
     "savoie-pont-d-albertin-l-oratoire": {
       "highPoint": 601,
       "snow": {
@@ -56949,6 +59543,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 601
+      }
+    },
+    "savoie-pragondran-l-allier": {
+      "highPoint": 963,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 963
       }
     },
     "savoie-prasier-combazerou": {
@@ -56975,6 +59581,18 @@
         "highPoint": 1328
       }
     },
+    "savoie-preslette-les-plagnes": {
+      "highPoint": 771,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 771
+      }
+    },
     "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {
       "highPoint": 1585,
       "snow": {
@@ -56985,6 +59603,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1585
+      }
+    },
+    "savoie-refuge-des-bucherons-les-resineux": {
+      "highPoint": 1093,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1093
       }
     },
     "savoie-saint-francois-longchamp-1650-sous-rimollard": {
@@ -56999,6 +59629,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1670
+      }
+    },
+    "savoie-saint-martin-de-la-porte-au-ruisseau-sec": {
+      "highPoint": 754,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 754
       }
     },
     "savoie-saint-thibaud-de-couz-col-du-planet": {
@@ -57029,6 +59671,18 @@
         "highPoint": 2002
       }
     },
+    "savoie-soney-mont-dessous": {
+      "highPoint": 641,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 641
+      }
+    },
     "savoie-sous-la-roche": {
       "highPoint": 926,
       "snow": {
@@ -57039,6 +59693,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 926
+      }
+    },
+    "savoie-sous-le-col-les-soufflets": {
+      "highPoint": 1273,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1273
+      }
+    },
+    "savoie-stiazieux-ruisseau-de-manant": {
+      "highPoint": 1306,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1306
       }
     },
     "savoie-sur-la-lauzaz-cret-morandet": {
@@ -57067,6 +59745,32 @@
         ],
         "likelihood": "possible",
         "highPoint": 1077
+      }
+    },
+    "savoie-teppe-verte-dessus-le-col-du-coin": {
+      "highPoint": 1615,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1615
+      }
+    },
+    "savoie-teppes-rouges-le-fay": {
+      "highPoint": 1474,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1474
       }
     },
     "savoie-teurret-le-mollard": {
@@ -57491,6 +60195,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1342
+      }
+    },
+    "segni-osmcai-702-monte-lupone": {
+      "highPoint": 1341,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1341
+      }
+    },
+    "segni-osmcai-732-chiesa-di-san-pietro-segni": {
+      "highPoint": 649,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 649
       }
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
@@ -58150,6 +60878,57 @@
         ],
         "likelihood": "possible",
         "highPoint": 1298
+      }
+    },
+    "subiaco-osmcai-671c-le-valli": {
+      "highPoint": 1373,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1373
+      }
+    },
+    "subiaco-osmcai-672a-livata": {
+      "highPoint": 1581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1581
+      }
+    },
+    "subiaco-osmcai-672c-livata": {
+      "highPoint": 1440,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1440
+      }
+    },
+    "subiaco-osmcai-673d-monte-autore": {
+      "highPoint": 1829,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1829
       }
     },
     "sulmona-osmcai-353-fonte-sulmontina": {
@@ -63148,6 +65927,18 @@
         "highPoint": 690
       }
     },
+    "vallepietra-osmcai-683b-colle-campitellino": {
+      "highPoint": 1449,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1449
+      }
+    },
     "vallepietra-osmcai-685-piazzale-della-ss-trinita": {
       "highPoint": 1641,
       "snow": {
@@ -63895,6 +66686,30 @@
         }
       }
     },
+    "varco-sabino-osmcai-337-la-cimata": {
+      "highPoint": 1144,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1144
+      }
+    },
+    "velletri-osmcai-523-passo-del-lupo": {
+      "highPoint": 815,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 815
+      }
+    },
     "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
       "highPoint": 867,
       "snow": {
@@ -64192,6 +67007,18 @@
         "highPoint": 1974
       }
     },
+    "veroli-osmcai-616a-forca-palomba": {
+      "highPoint": 1531,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1531
+      }
+    },
     "verona-osmcai-268-contrada-maso": {
       "highPoint": 460,
       "snow": {
@@ -64229,6 +67056,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1938
+      }
+    },
+    "vicovaro-osmcai-519-colle-cerrito-piano": {
+      "highPoint": 784,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 784
       }
     },
     "vigolana-anza-rossa": {

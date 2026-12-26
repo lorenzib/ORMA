@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-suiffet-sous-casse-massion",
+  "distanceKm": 6.1,
+  "ascentM": 536,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1681
+    },
+    {
+      "km": 0.5,
+      "elev": 1782
+    },
+    {
+      "km": 0.9,
+      "elev": 1872
+    },
+    {
+      "km": 1.4,
+      "elev": 1959
+    },
+    {
+      "km": 1.8,
+      "elev": 2029
+    },
+    {
+      "km": 2.3,
+      "elev": 2091
+    },
+    {
+      "km": 2.8,
+      "elev": 2210
+    },
+    {
+      "km": 3.1,
+      "elev": 2226
+    },
+    {
+      "km": 3.2,
+      "elev": 2226
+    },
+    {
+      "km": 3.6,
+      "elev": 2134
+    },
+    {
+      "km": 4.1,
+      "elev": 2043
+    },
+    {
+      "km": 4.5,
+      "elev": 1977
+    },
+    {
+      "km": 5,
+      "elev": 1899
+    },
+    {
+      "km": 5.5,
+      "elev": 1819
+    },
+    {
+      "km": 5.9,
+      "elev": 1690
+    },
+    {
+      "km": 6.1,
+      "elev": 1681
+    }
+  ]
+}

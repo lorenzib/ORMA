@@ -31,7 +31,7 @@ const walks = [
    "switches": "CAI 802 signs from Cassino; on to Montecassino; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 802 and Montecassino from Cassino, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 802 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Cassino and Montecassino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.2 km with 239 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 802 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Cassino and Montecassino. ORMA walks it there and back on the same path: 3.2 km with 239 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 802 (relation 12149707), between Cassino and Montecassino, there and back on the same path: 3.2 km with 239 m of climb in all, about 1 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -106,7 +106,7 @@ const walks = [
    "switches": "CAI 803 signs from Santa Scolastica; on to Cimitero Militare Polacco; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 803 and Cimitero Militare Polacco from Santa Scolastica, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 803 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Santa Scolastica and Cimitero Militare Polacco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.1 km with 334 m of climb, about 2 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 803 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Santa Scolastica and Cimitero Militare Polacco. ORMA walks it there and back on the same path: 5.1 km with 334 m of climb, about 2 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 803 (relation 12252766), between Santa Scolastica and Cimitero Militare Polacco, there and back on the same path: 5.1 km with 334 m of climb in all, about 2 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -186,7 +186,7 @@ const walks = [
    "switches": "CAI 806 signs from Santa Lucia, Cervaro; on to Castello di Monte Trocchio; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 806 and Castello di Monte Trocchio from Santa Lucia, Cervaro, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 806 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Santa Lucia, Cervaro and Castello di Monte Trocchio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 235 m of climb, about 1 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 806 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Santa Lucia, Cervaro and Castello di Monte Trocchio. ORMA walks it there and back on the same path: 4.4 km with 235 m of climb, about 1 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 806 (relation 12255243), between Santa Lucia, Cervaro and Castello di Monte Trocchio, there and back on the same path: 4.4 km with 235 m of climb in all, about 1 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -261,7 +261,7 @@ const walks = [
    "switches": "CAI 357B signs from Impianti sportivi di Sulmona; on to Colle Savente; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 357B and Colle Savente from Impianti sportivi di Sulmona, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 357B is a waymarked path kept by the Club Alpino Italiano (CAI Sez. di Impianti sportivi di Sulmona), between Impianti sportivi di Sulmona and Colle Savente; no length, climb or time is published for it. ORMA walks it there and back on the same path: 1.8 km with 52 m of climb, about 0 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 357B is a waymarked path kept by the Club Alpino Italiano (CAI Sez. di Impianti sportivi di Sulmona), between Impianti sportivi di Sulmona and Colle Savente. ORMA walks it there and back on the same path: 1.8 km with 52 m of climb, about 0 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 357B (relation 11985400), between Impianti sportivi di Sulmona and Colle Savente, there and back on the same path: 1.8 km with 52 m of climb in all, about 0 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -332,7 +332,7 @@ const walks = [
    "switches": "CAI 352D signs from Piscine di Farfa; on to Castelluzzo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 352D and Castelluzzo from Piscine di Farfa, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 352D is a waymarked path kept by the Club Alpino Italiano (Riserva Naturale Nazzano Tevere Farfa), between Piscine di Farfa and Castelluzzo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 1.6 km with 0 m of climb, about 0 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 352D is a waymarked path kept by the Club Alpino Italiano (Riserva Naturale Nazzano Tevere Farfa), between Piscine di Farfa and Castelluzzo. ORMA walks it there and back on the same path: 1.6 km with 0 m of climb, about 0 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 352D (relation 12866368), between Piscine di Farfa and Castelluzzo, there and back on the same path: 1.6 km with 0 m of climb in all, about 0 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -408,7 +408,7 @@ const walks = [
    "switches": "CAI 20B signs from Campana; on to Terranera; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 20B and Terranera from Campana, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 20B is a waymarked path kept by the Club Alpino Italiano (CAI), between Campana and Terranera; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.1 km with 629 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 20B is a waymarked path kept by the Club Alpino Italiano (CAI), between Campana and Terranera. ORMA walks it there and back on the same path: 9.1 km with 629 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 20B (relation 9864584), between Campana and Terranera, there and back on the same path: 9.1 km with 629 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -483,7 +483,7 @@ module.exports = {
     authority: 'Club Alpino Italiano (CAI)',
     tag: 'CAI waymarked paths (OSM)',
     name: 'Sentieri CAI (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: CAI path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the CAI path’s waymarked line`,
     linkLabel: w => `CAI path ${w.code}: ${w.pageName}`,

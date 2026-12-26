@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-croix-blanche-les-panissieres",
+  "distanceKm": 2.8,
+  "ascentM": 156,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 550
+    },
+    {
+      "km": 0.2,
+      "elev": 521
+    },
+    {
+      "km": 0.5,
+      "elev": 542
+    },
+    {
+      "km": 0.6,
+      "elev": 590
+    },
+    {
+      "km": 0.9,
+      "elev": 601
+    },
+    {
+      "km": 1.1,
+      "elev": 621
+    },
+    {
+      "km": 1.3,
+      "elev": 626
+    },
+    {
+      "km": 1.4,
+      "elev": 652
+    },
+    {
+      "km": 1.5,
+      "elev": 628
+    },
+    {
+      "km": 1.7,
+      "elev": 621
+    },
+    {
+      "km": 1.9,
+      "elev": 601
+    },
+    {
+      "km": 2.1,
+      "elev": 593
+    },
+    {
+      "km": 2.4,
+      "elev": 526
+    },
+    {
+      "km": 2.6,
+      "elev": 521
+    },
+    {
+      "km": 2.8,
+      "elev": 549
+    }
+  ]
+}

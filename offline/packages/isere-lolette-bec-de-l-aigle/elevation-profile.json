@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-lolette-bec-de-l-aigle",
+  "distanceKm": 3.4,
+  "ascentM": 91,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 988
+    },
+    {
+      "km": 0.3,
+      "elev": 1021
+    },
+    {
+      "km": 0.5,
+      "elev": 1016
+    },
+    {
+      "km": 0.8,
+      "elev": 1044
+    },
+    {
+      "km": 1,
+      "elev": 1054
+    },
+    {
+      "km": 1.3,
+      "elev": 1052
+    },
+    {
+      "km": 1.6,
+      "elev": 1072
+    },
+    {
+      "km": 1.7,
+      "elev": 1088
+    },
+    {
+      "km": 1.8,
+      "elev": 1083
+    },
+    {
+      "km": 2,
+      "elev": 1065
+    },
+    {
+      "km": 2.3,
+      "elev": 1061
+    },
+    {
+      "km": 2.5,
+      "elev": 1048
+    },
+    {
+      "km": 2.8,
+      "elev": 1025
+    },
+    {
+      "km": 3,
+      "elev": 1019
+    },
+    {
+      "km": 3.3,
+      "elev": 996
+    },
+    {
+      "km": 3.4,
+      "elev": 988
+    }
+  ]
+}

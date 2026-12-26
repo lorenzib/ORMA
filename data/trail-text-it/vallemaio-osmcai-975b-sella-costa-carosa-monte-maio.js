@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Vallemaio": "Il parcheggio di Vallemaio",
   "Route map of Sella Costa Carosa from Vallemaio: its line and its climb, drawn by ORMA": "Mappa del percorso Sella Costa Carosa da Vallemaio: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Vallemaio (about 309 m), where CAI path 975B begins.": "Parti dal parcheggio di Vallemaio (circa 309 m), dove inizia il sentiero CAI 975B.",
   "Follow the red and white signs for CAI path 975B towards Sella Costa Carosa. It reaches Sella Costa Carosa (about 694 m) after 2.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 975B in direzione della Sella Costa Carosa. Arriva alla Sella Costa Carosa (circa 694 m) dopo 2,3 km. Torna per la stessa via.",
   "CAI 975B signs from Vallemaio; on to Sella Costa Carosa; back the same way.": "Segnavia CAI 975B da Vallemaio; fino alla Sella Costa Carosa; ritorno per la stessa via.",

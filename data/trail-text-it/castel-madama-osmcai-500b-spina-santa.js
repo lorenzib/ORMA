@@ -1,0 +1,16 @@
+// castel-madama-osmcai-500b-spina-santa in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 500B from Valle Caprara in the Monti Prenestini, up through the woods, past Costa Mezzagnolo, to Spina Santa, and back the same way": "il sentiero CAI 500B dalla Valle Caprara nella zona Monti Prenestini, su nel bosco, oltre la Costa Mezzagnolo, fino a Spina Santa, e ritorno per la stessa via",
+  "CAI path 500B from Valle Caprara through the woods, past Costa Mezzagnolo, to Spina Santa at about 1,040 m: 10.7 km there and back with 661 m of climb, about 4 h 50.": "Il sentiero CAI 500B dalla Valle Caprara nel bosco, oltre la Costa Mezzagnolo, fino a Spina Santa a circa 1.040 m: 10,7 km andata e ritorno con 661 m di dislivello, circa 4 h 50.",
+  "Start at Valle Caprara: 5.3 km and about 661 m of climbing to Spina Santa, then the same way back, about 4 h 50 in all, measured by ORMA.": "Parti dalla Valle Caprara: 5,3 km e circa 661 m di salita fino a Spina Santa, poi ritorno per la stessa via, circa 4 h 50 in tutto, misurate da ORMA.",
+  "About 6.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 6,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Valle Caprara, where CAI path 500B begins": "La Valle Caprara, dove inizia il sentiero CAI 500B",
+  "Route map of Spina Santa from Valle Caprara: its line and its climb, drawn by ORMA": "Mappa del percorso Spina Santa da Valle Caprara: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Valle Caprara (about 371 m), where CAI path 500B begins by the road; park with care where parking is allowed.": "Parti dalla Valle Caprara (circa 371 m), dove il sentiero CAI 500B inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 500B towards Spina Santa. On the way the path passes Costa Mezzagnolo after about 3.4 km. It reaches Spina Santa (about 1,040 m) after 5.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 500B in direzione Spina Santa. Lungo il percorso il sentiero passa per la Costa Mezzagnolo dopo circa 3,4 km. Arriva a Spina Santa (circa 1.040 m) dopo 5,3 km. Torna per la stessa via.",
+  "CAI 500B signs from Valle Caprara; past Costa Mezzagnolo; on to Spina Santa; back the same way.": "Segnavia CAI 500B dalla Valle Caprara; oltre la Costa Mezzagnolo; fino a Spina Santa; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

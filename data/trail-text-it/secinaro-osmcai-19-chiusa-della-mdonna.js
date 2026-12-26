@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "Secinaro, where CAI path 19 begins": "Secinaro, dove inizia il sentiero CAI 19",
   "Route map of Chiusa della Madonna from Secinaro: its line and its climb, drawn by ORMA": "Mappa del percorso Chiusa della Madonna da Secinaro: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Secinaro (about 877 m), where CAI path 19 begins by the road; park with care where parking is allowed.": "Parti da Secinaro (circa 877 m), dove il sentiero CAI 19 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 19 towards Chiusa della Madonna. It reaches Chiusa della Madonna (about 1,161 m) after 5.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 19 in direzione della Chiusa della Madonna. Arriva alla Chiusa della Madonna (circa 1.161 m) dopo 5,6 km. Torna per la stessa via.",
   "CAI 19 signs from Secinaro; on to Chiusa della Madonna; back the same way.": "Segnavia CAI 19 da Secinaro; fino alla Chiusa della Madonna; ritorno per la stessa via.",

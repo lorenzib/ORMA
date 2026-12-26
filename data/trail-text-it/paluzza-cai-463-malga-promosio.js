@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Cleulis di Laipacco, where CAI path 463 begins": "Cleulis di Laipacco, dove inizia il sentiero CAI 463",
   "Route map of Malga Promosio from Cleulis di Laipacco: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Promosio da Cleulis di Laipacco: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Cleulis di Laipacco (about 826 m), where CAI path 463 begins by the road; park with care where parking is allowed.": "Parti da Cleulis di Laipacco (circa 826 m), dove il sentiero CAI 463 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 463 towards Malga Promosio. It reaches Malga Promosio (about 1,523 m) after 4.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 463 in direzione della Malga Promosio. Arriva alla Malga Promosio (circa 1.523 m) dopo 4,7 km. Torna per la stessa via.",
   "CAI 463 signs from Cleulis di Laipacco; on to Malga Promosio; back the same way.": "Segnavia CAI 463 da Cleulis di Laipacco; fino alla Malga Promosio; ritorno per la stessa via.",

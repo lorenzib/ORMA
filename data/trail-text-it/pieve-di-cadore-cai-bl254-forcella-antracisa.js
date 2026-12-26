@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Nebbiù, Chiesa Vecchia": "Il parcheggio di Nebbiù, Chiesa Vecchia",
   "Route map of Forcella Antracisa from Nebbiù, Chiesa Vecchia: its line and its climb, drawn by ORMA": "Mappa del percorso Forcella Antracisa da Nebbiù, Chiesa Vecchia: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Nebbiù, Chiesa Vecchia (about 995 m), where CAI path 254 begins.": "Parti dal parcheggio di Nebbiù, Chiesa Vecchia (circa 995 m), dove inizia il sentiero CAI 254.",
   "Follow the red and white signs for CAI path 254 towards Forcella Antracisa. On the way the path passes Salto del Mus after about 0.9 km. It reaches Forcella Antracisa (about 1,700 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 254 in direzione della Forcella Antracisa. Lungo il percorso il sentiero passa per Salto del Mus dopo circa 0,9 km. Arriva alla Forcella Antracisa (circa 1.700 m) dopo 2,7 km. Torna per la stessa via.",
   "CAI 254 signs from Nebbiù, Chiesa Vecchia; past Salto del Mus; on to Forcella Antracisa; back the same way.": "Segnavia CAI 254 da Nebbiù, Chiesa Vecchia; oltre Salto del Mus; fino alla Forcella Antracisa; ritorno per la stessa via.",

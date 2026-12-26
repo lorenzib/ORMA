@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland path": "Sentiero nel bosco",
   "The car park at Tremonti": "Il parcheggio di Tremonti",
   "A small village sits in a gap between two rocky, wooded mountains under a blue sky": "Un piccolo paese in una sella tra due montagne rocciose e boscose sotto il cielo azzurro",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Tremonti (about 1,103 m), where CAI path 518A begins.": "Parti dal parcheggio di Tremonti (circa 1.103 m), dove inizia il sentiero CAI 518A.",
   "Follow the red and white signs for CAI path 518A towards Chiesetta di San Quirico. On the way the path passes Chiesetta degli Alpini after about 2.4 km and Area Picnic after about 2.8 km. It reaches Chiesetta di San Quirico (about 1,065 m) after 3.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 518A in direzione della Chiesetta di San Quirico. Lungo il percorso il sentiero passa per la Chiesetta degli Alpini dopo circa 2,4 km e per Area Picnic dopo circa 2,8 km. Arriva alla Chiesetta di San Quirico (circa 1.065 m) dopo 3,1 km. Torna per la stessa via.",
   "CAI 518A signs from Tremonti; past Chiesetta degli Alpini; past Area Picnic; on to Chiesetta di San Quirico; back the same way.": "Segnavia CAI 518A da Tremonti; oltre la Chiesetta degli Alpini; oltre Area Picnic; fino alla Chiesetta di San Quirico; ritorno per la stessa via.",

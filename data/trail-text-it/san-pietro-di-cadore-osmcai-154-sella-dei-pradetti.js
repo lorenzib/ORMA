@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Forcella Zovo, where CAI path 154 begins": "La Forcella Zovo, dove inizia il sentiero CAI 154",
   "A black dog on a lead walking along a white gravel track between spruce woods": "Un cane nero al guinzaglio che cammina su una strada di ghiaia bianca tra boschi di abeti",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Forcella Zovo (about 1,601 m), where CAI path 154 begins by the road; park with care where parking is allowed.": "Parti dalla Forcella Zovo (circa 1.601 m), dove il sentiero CAI 154 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 154 towards Sella dei Pradetti. It reaches Sella dei Pradetti (about 1,762 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 154 in direzione della Sella dei Pradetti. Arriva alla Sella dei Pradetti (circa 1.762 m) dopo 2,7 km. Torna per la stessa via.",
   "CAI 154 signs from Forcella Zovo; on to Sella dei Pradetti; back the same way.": "Segnavia CAI 154 dalla Forcella Zovo; fino alla Sella dei Pradetti; ritorno per la stessa via.",

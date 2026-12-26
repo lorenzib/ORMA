@@ -237,7 +237,7 @@ module.exports = {
     authority: 'Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)',
     tag: 'CAI/SAT waymarked paths (OSM)',
     name: 'Sentieri CAI/SAT (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the path’s waymarked line`,
     linkLabel: w => `Path ${w.code}: ${w.pageName}`,

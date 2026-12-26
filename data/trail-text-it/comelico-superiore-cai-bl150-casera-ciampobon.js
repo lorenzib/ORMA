@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "The car park at Dosoledo - Nellere": "Il parcheggio di Dosoledo - Nellere",
   "Evening light on rocky peaks above autumn forest and a village": "Luce calda sulle cime rocciose sopra il bosco autunnale e un paese",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Dosoledo - Nellere (about 1,235 m), where CAI path 150 begins.": "Parti dal parcheggio di Dosoledo - Nellere (circa 1.235 m), dove inizia il sentiero CAI 150.",
   "Follow the red and white signs for CAI path 150 towards Casera Ciampobon. On the way the path passes Crepa Spìza after about 3.5 km. It reaches Casera Ciampobon (about 1,899 m) after 5.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 150 in direzione della Casera Ciampobon. Lungo il percorso il sentiero passa per Crepa Spìza dopo circa 3,5 km. Arriva alla Casera Ciampobon (circa 1.899 m) dopo 5,1 km. Torna per la stessa via.",
   "CAI 150 signs from Dosoledo - Nellere; past Crepa Spìza; on to Casera Ciampobon; back the same way.": "Segnavia CAI 150 da Dosoledo - Nellere; oltre Crepa Spìza; fino alla Casera Ciampobon; ritorno per la stessa via.",

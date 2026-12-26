@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-hautefort-village-col-du-bret",
+  "distanceKm": 2.8,
+  "ascentM": 159,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 558
+    },
+    {
+      "km": 0.1,
+      "elev": 567
+    },
+    {
+      "km": 0.4,
+      "elev": 594
+    },
+    {
+      "km": 0.6,
+      "elev": 600
+    },
+    {
+      "km": 0.7,
+      "elev": 620
+    },
+    {
+      "km": 1.2,
+      "elev": 683
+    },
+    {
+      "km": 1.4,
+      "elev": 717
+    },
+    {
+      "km": 1.6,
+      "elev": 683
+    },
+    {
+      "km": 2.1,
+      "elev": 620
+    },
+    {
+      "km": 2.2,
+      "elev": 600
+    },
+    {
+      "km": 2.4,
+      "elev": 594
+    },
+    {
+      "km": 2.6,
+      "elev": 567
+    },
+    {
+      "km": 2.8,
+      "elev": 558
+    }
+  ]
+}

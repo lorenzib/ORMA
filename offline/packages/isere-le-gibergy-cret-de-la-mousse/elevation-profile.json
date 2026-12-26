@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-gibergy-cret-de-la-mousse",
+  "distanceKm": 2.5,
+  "ascentM": 128,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 952
+    },
+    {
+      "km": 0.2,
+      "elev": 984
+    },
+    {
+      "km": 0.4,
+      "elev": 1024
+    },
+    {
+      "km": 0.6,
+      "elev": 1015
+    },
+    {
+      "km": 0.8,
+      "elev": 1007
+    },
+    {
+      "km": 1,
+      "elev": 1042
+    },
+    {
+      "km": 1.2,
+      "elev": 1004
+    },
+    {
+      "km": 1.4,
+      "elev": 1013
+    },
+    {
+      "km": 1.5,
+      "elev": 1042
+    },
+    {
+      "km": 1.6,
+      "elev": 1048
+    },
+    {
+      "km": 1.7,
+      "elev": 1007
+    },
+    {
+      "km": 1.9,
+      "elev": 1003
+    },
+    {
+      "km": 2.1,
+      "elev": 1019
+    },
+    {
+      "km": 2.3,
+      "elev": 984
+    },
+    {
+      "km": 2.5,
+      "elev": 951
+    }
+  ]
+}

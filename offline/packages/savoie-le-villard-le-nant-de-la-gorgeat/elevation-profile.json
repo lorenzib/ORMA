@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-villard-le-nant-de-la-gorgeat",
+  "distanceKm": 4.9,
+  "ascentM": 121,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 643
+    },
+    {
+      "km": 0.4,
+      "elev": 673
+    },
+    {
+      "km": 0.8,
+      "elev": 701
+    },
+    {
+      "km": 1.1,
+      "elev": 710
+    },
+    {
+      "km": 1.5,
+      "elev": 710
+    },
+    {
+      "km": 1.9,
+      "elev": 710
+    },
+    {
+      "km": 2.3,
+      "elev": 731
+    },
+    {
+      "km": 2.5,
+      "elev": 766
+    },
+    {
+      "km": 2.6,
+      "elev": 736
+    },
+    {
+      "km": 2.9,
+      "elev": 717
+    },
+    {
+      "km": 3.4,
+      "elev": 710
+    },
+    {
+      "km": 3.7,
+      "elev": 704
+    },
+    {
+      "km": 4.1,
+      "elev": 702
+    },
+    {
+      "km": 4.5,
+      "elev": 678
+    },
+    {
+      "km": 4.8,
+      "elev": 651
+    },
+    {
+      "km": 4.9,
+      "elev": 643
+    }
+  ]
+}

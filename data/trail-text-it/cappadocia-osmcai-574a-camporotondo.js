@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "Camporotondo, where CAI path 574A begins": "Il Camporotondo, dove inizia il sentiero CAI 574A",
   "Route map of Pian delle Scagne from Camporotondo: its line and its climb, drawn by ORMA": "Mappa del percorso Pian delle Scagne da Camporotondo: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Camporotondo (about 1,427 m), where CAI path 574A begins by the road; park with care where parking is allowed.": "Parti da Camporotondo (circa 1.427 m), dove il sentiero CAI 574A inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 574A towards Pian delle Scagne. It reaches Pian delle Scagne (about 1,478 m) after 1.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 574A in direzione del Pian delle Scagne. Arriva al Pian delle Scagne (circa 1.478 m) dopo 1,0 km. Torna per la stessa via.",
   "CAI 574A signs from Camporotondo; on to Pian delle Scagne; back the same way.": "Segnavia CAI 574A da Camporotondo; fino al Pian delle Scagne; ritorno per la stessa via.",

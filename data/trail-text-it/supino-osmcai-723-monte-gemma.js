@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Fonte di Santa Serena": "Il parcheggio di Fonte di Santa Serena",
   "Route map of Monte Gemma from Fonte di Santa Serena: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Gemma da Fonte di Santa Serena: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Fonte di Santa Serena (about 1,100 m), where CAI path 723 begins.": "Parti dal parcheggio di Fonte di Santa Serena (circa 1.100 m), dove inizia il sentiero CAI 723.",
   "Follow the red and white signs for CAI path 723 towards Monte Gemma. It reaches Monte Gemma (about 1,427 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 723 in direzione del Monte Gemma. Arriva al Monte Gemma (circa 1.427 m) dopo 2,7 km. Torna per la stessa via.",
   "CAI 723 signs from Fonte di Santa Serena; on to Monte Gemma; back the same way.": "Segnavia CAI 723 da Fonte di Santa Serena; fino al Monte Gemma; ritorno per la stessa via.",

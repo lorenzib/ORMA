@@ -527,6 +527,11 @@
       "access": [
         "giacopiane-road"
       ]
+    },
+    "haute-savoie-alpage-de-cenise-col-de-cenise": {
+      "dogRules": [
+        "glieres-sosay-summer"
+      ]
     }
   },
   "checked": [
@@ -698,6 +703,24 @@
       "line": "This walk climbs into the Réallon alpages around La Gardette, where the commune bans dogs, even on a lead, during the grazing season from 15 June to 15 October. The rest of the year dogs may come.",
       "shutNote": "In {month} dogs are banned, even on a lead, on the Réallon alpages this walk climbs into: they may come only from 16 October to 14 June.",
       "partNote": "In {month} check the date: dogs may come on this walk only from 16 October to 14 June."
+    },
+    "glieres-sosay-summer": {
+      "operator": "Commune de Glières-Val-de-Borne, arrêté municipal permanent n° 2025-110 of 12 June 2025 (dogs banned on the Sosay alpage)",
+      "url": "https://www.mairie-glieresvaldeborne.fr/IMG/pdf/2025-110_arrete_perm_interdictions_chiens_sosay-2.pdf",
+      "accessedAt": "2026-12-16",
+      "allowed": {
+        "from": {
+          "day": 1,
+          "month": 10
+        },
+        "to": {
+          "day": 31,
+          "month": 5
+        }
+      },
+      "line": "This walk climbs onto the Sosay alpage on the Plateau de Cenise, where Glières-Val-de-Borne bans dogs, even on a lead, from 1 June to 30 September while the herds graze. The rest of the year dogs may come.",
+      "shutNote": "In {month} dogs are banned, even on a lead, on the Sosay alpage this walk climbs onto: they may come only from 1 October to 31 May.",
+      "partNote": "In {month} check the date: dogs may come on this walk only from 1 October to 31 May."
     }
   }
 }

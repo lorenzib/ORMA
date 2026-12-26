@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-col-de-l-arpettaz-les-merdassiers-du-milieu",
+  "distanceKm": 6.4,
+  "ascentM": 216,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1587
+    },
+    {
+      "km": 0.5,
+      "elev": 1539
+    },
+    {
+      "km": 1,
+      "elev": 1514
+    },
+    {
+      "km": 1.5,
+      "elev": 1489
+    },
+    {
+      "km": 2,
+      "elev": 1495
+    },
+    {
+      "km": 2.4,
+      "elev": 1550
+    },
+    {
+      "km": 2.9,
+      "elev": 1576
+    },
+    {
+      "km": 3.3,
+      "elev": 1602
+    },
+    {
+      "km": 3.8,
+      "elev": 1566
+    },
+    {
+      "km": 4.3,
+      "elev": 1504
+    },
+    {
+      "km": 4.8,
+      "elev": 1507
+    },
+    {
+      "km": 5.3,
+      "elev": 1512
+    },
+    {
+      "km": 5.8,
+      "elev": 1538
+    },
+    {
+      "km": 6.3,
+      "elev": 1582
+    },
+    {
+      "km": 6.4,
+      "elev": 1587
+    }
+  ]
+}

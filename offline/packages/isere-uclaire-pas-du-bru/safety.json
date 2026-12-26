@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-uclaire-pas-du-bru",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 57,
+    "highestPointM": 1298,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 44.895254,
+    "lng": 5.576691,
+    "label": "Uclaire, Gresse-en-Vercors, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 40 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pas du Bru from Uclaire": "Da Uclaire al Pas du Bru",
+    "Uclaire, Gresse-en-Vercors, where the waymarked path starts": "Uclaire, Gresse-en-Vercors, dove parte il sentiero segnato",
+    "The path crosses or follows a road for about 40 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

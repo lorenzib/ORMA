@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-plan-pitton-le-villaret",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 113,
+    "highestPointM": 674,
+    "expectedDuration": "55 min",
+    "difficulty": "Easy",
+    "shadePercent": 69
+  },
+  "trailhead": {
+    "lat": 45.715081,
+    "lng": 6.44312,
+    "label": "Plan Pitton, Queige, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Villaret from Plan Pitton": "Dal Plan Pitton a Le Villaret",
+    "Plan Pitton, Queige, where the waymarked path starts": "Plan Pitton, Queige, dove parte il sentiero segnato",
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

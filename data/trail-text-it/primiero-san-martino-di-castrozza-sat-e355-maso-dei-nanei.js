@@ -11,7 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Nolesca - Ponte sul Torrente Cismon": "Il parcheggio di Nolesca - Ponte sul Torrente Cismon",
   "Route map of Maso dei Nanei from Nolesca - Ponte sul Torrente Cismon: its line and its climb, drawn by ORMA": "Mappa del percorso Maso dei Nanei da Nolesca - Ponte sul Torrente Cismon: il tracciato e la salita, disegnati da ORMA",
-  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, tra boschi e radure, con tratti aperti in mezzo.",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Nolesca - Ponte sul Torrente Cismon (about 761 m), where SAT path 355 begins.": "Parti dal parcheggio di Nolesca - Ponte sul Torrente Cismon (circa 761 m), dove inizia il sentiero SAT 355.",
   "Follow the red and white signs for SAT path 355 towards Maso dei Nanei. It reaches Maso dei Nanei (about 1,302 m) after 2.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 355 in direzione del Maso dei Nanei. Arriva al Maso dei Nanei (circa 1.302 m) dopo 2,5 km. Torna per la stessa via.",
   "SAT 355 signs from Nolesca - Ponte sul Torrente Cismon; on to Maso dei Nanei; back the same way.": "Segnavia SAT 355 da Nolesca - Ponte sul Torrente Cismon; fino al Maso dei Nanei; ritorno per la stessa via.",

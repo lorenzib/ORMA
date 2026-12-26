@@ -31,7 +31,7 @@ const walks = [
    "switches": "CAI 196 signs from Viei; on to Casera de Usea; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 196 and Casera de Usea from Viei, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 196 is a waymarked path kept by the Club Alpino Italiano (CAI), between Viei and Casera de Usea; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.6 km with 682 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 196 is a waymarked path kept by the Club Alpino Italiano (CAI), between Viei and Casera de Usea. ORMA walks it there and back on the same path: 6.6 km with 682 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 196 (relation 6457019), between Viei and Casera de Usea, there and back on the same path: 6.6 km with 682 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -117,7 +117,7 @@ const walks = [
    "switches": "CAI 1032 signs from Revine Lago; past Castegne Maor; on to Pian de le Femene; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 1032 and Pian de le Femene from Revine Lago, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 1032 is a waymarked path kept by the Club Alpino Italiano (CAI), between Revine Lago and Pian de le Femene; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.1 km with 768 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 1032 is a waymarked path kept by the Club Alpino Italiano (CAI), between Revine Lago and Pian de le Femene. ORMA walks it there and back on the same path: 6.1 km with 768 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 1032 (relation 19265729), between Revine Lago and Pian de le Femene, there and back on the same path: 6.1 km with 768 m of climb in all, about 4 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -206,7 +206,7 @@ const walks = [
    "switches": "CAI 922 signs from Pian Canaie; past Casera Palantina; past Col de Cuc; on to Sasson de la Madonna; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 922 and Sasson de la Madonna from Pian Canaie, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 922 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pian Canaie and Sasson de la Madonna; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.0 km with 586 m of climb, about 4 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 922 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pian Canaie and Sasson de la Madonna. ORMA walks it there and back on the same path: 9.0 km with 586 m of climb, about 4 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 922 (relation 2967445), between Pian Canaie and Sasson de la Madonna, there and back on the same path: 9.0 km with 586 m of climb in all, about 4 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -290,7 +290,7 @@ const walks = [
    "switches": "CAI 979 signs from Casera Pian Formosa; on to Bivacco Toffolon; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 979 and Bivacco Toffolon from Casera Pian Formosa, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 979 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Pian Formosa and Bivacco Toffolon; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.8 km with 761 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 979 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Pian Formosa and Bivacco Toffolon. ORMA walks it there and back on the same path: 4.8 km with 761 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 979 (relation 8661238), between Casera Pian Formosa and Bivacco Toffolon, there and back on the same path: 4.8 km with 761 m of climb in all, about 4 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -371,7 +371,7 @@ const walks = [
    "switches": "CAI 201 signs from Ponte Felizon; on to Val Granda; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 201 and Val Granda from Ponte Felizon, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 201 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ponte Felizon and Val Granda; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.6 km with 478 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 201 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ponte Felizon and Val Granda. ORMA walks it there and back on the same path: 7.6 km with 478 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 201 (relation 7452205), between Ponte Felizon and Val Granda, there and back on the same path: 7.6 km with 478 m of climb in all, about 3 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -462,7 +462,7 @@ const walks = [
    "switches": "CAI 409 signs from Cadin di Sopra; on to Sotto Passo Posporcora; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 409 and Sotto Passo Posporcora from Cadin di Sopra, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 409 is a waymarked path kept by the Club Alpino Italiano (CAI), between Cadin di Sopra and Sotto Passo Posporcora; no length, climb or time is published for it. ORMA walks it there and back on the same path: 14.3 km with 606 m of climb, about 5 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 409 is a waymarked path kept by the Club Alpino Italiano (CAI), between Cadin di Sopra and Sotto Passo Posporcora. ORMA walks it there and back on the same path: 14.3 km with 606 m of climb, about 5 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 409 (relation 15791296), between Cadin di Sopra and Sotto Passo Posporcora, there and back on the same path: 14.3 km with 606 m of climb in all, about 5 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -556,7 +556,7 @@ const walks = [
    "switches": "CAI 416 signs from Brite de Val; on to Lago Ghedina; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 416 and Lago Ghedina from Brite de Val, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 416 is a waymarked path kept by the Club Alpino Italiano (CAI), between Brite de Val and Lago Ghedina; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.7 km with 182 m of climb, about 1 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 416 is a waymarked path kept by the Club Alpino Italiano (CAI), between Brite de Val and Lago Ghedina. ORMA walks it there and back on the same path: 2.7 km with 182 m of climb, about 1 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 416 (relation 15791301), between Brite de Val and Lago Ghedina, there and back on the same path: 2.7 km with 182 m of climb in all, about 1 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -633,7 +633,7 @@ const walks = [
    "switches": "CAI 413 signs from Ronco; on to Rifugio Col Drusciè; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 413 and Rifugio Col Drusciè from Ronco, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 413 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ronco and Rifugio Col Drusciè; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.2 km with 487 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 413 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ronco and Rifugio Col Drusciè. ORMA walks it there and back on the same path: 6.2 km with 487 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 413 (relation 15791302), between Ronco and Rifugio Col Drusciè, there and back on the same path: 6.2 km with 487 m of climb in all, about 3 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -712,7 +712,7 @@ const walks = [
    "switches": "CAI 410 signs from Ciadin de Sora; past Pian de Ra Zestes; on to Baita Piè Tofana; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 410 and Baita Piè Tofana from Ciadin de Sora, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 410 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ciadin de Sora and Baita Piè Tofana; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.9 km with 411 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 410 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ciadin de Sora and Baita Piè Tofana. ORMA walks it there and back on the same path: 6.9 km with 411 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 410 (relation 15795790), between Ciadin de Sora and Baita Piè Tofana, there and back on the same path: 6.9 km with 411 m of climb in all, about 3 h 05 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -793,7 +793,7 @@ const walks = [
    "switches": "CAI 405 signs from Ristorante Piè Tofana; past Rifugio Duca D'Aosta; round to Ristorante Piè Tofana."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 405 from Ristorante Piè Tofana, round the loop past Rifugio Duca D'Aosta and back to Ristorante Piè Tofana, as the CAI path network numbers it.",
-  "shapeNote": "Path 405 is a waymarked loop from Ristorante Piè Tofana kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 6.9 km with 465 m of climb, about 3 h 20.",
+  "shapeNote": "Path 405 is a waymarked loop from Ristorante Piè Tofana kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 6.9 km with 465 m of climb, about 3 h 20.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 405 (relation 16278501): 6.9 km with 465 m of climb, about 3 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -874,7 +874,7 @@ const walks = [
    "switches": "CAI 147 signs from Casera Silvella; past Pian Tabiè; past Sotto Cavallo; on to Sommo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 147 and Sommo from Casera Silvella, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 147 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Silvella and Sommo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.3 km with 403 m of climb, about 4 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 147 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Silvella and Sommo. ORMA walks it there and back on the same path: 15.3 km with 403 m of climb, about 4 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 147 (relation 13507662), between Casera Silvella and Sommo, there and back on the same path: 15.3 km with 403 m of climb in all, about 4 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -945,7 +945,7 @@ module.exports = {
     authority: 'Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)',
     tag: 'CAI/SAT waymarked paths (OSM)',
     name: 'Sentieri CAI/SAT (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the path’s waymarked line`,
     linkLabel: w => `Path ${w.code}: ${w.pageName}`,
