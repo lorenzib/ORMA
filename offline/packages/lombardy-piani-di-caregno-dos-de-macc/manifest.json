@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piani-di-caregno-dos-de-macc",
   "name": "Dos de Macc from Piani di Caregno",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:19.232Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.472Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1238598,
+  "packageBytes": 1238599,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72082,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dos de Macc from Piani di Caregno safety information",
       "url": "safety.json",
-      "bytes": 2037,
-      "sha256": "8c989e61045577aceeba5b552ad3c22059afc8e427146060af3313bcf6d59880"
+      "bytes": 2038,
+      "sha256": "2ec715600cd938fa28826a2189a1cee81a5794affd9ab17a06087ebbb0220ecd"
     }
   ]
 }

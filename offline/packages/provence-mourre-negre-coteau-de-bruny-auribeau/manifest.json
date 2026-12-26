@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mourre-negre-coteau-de-bruny-auribeau",
   "name": "Mourre Nègre and Coteau de Bruny loop from Auribeau",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:19.452Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.656Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 704339,
@@ -233,7 +233,7 @@
       "label": "Mourre Nègre and Coteau de Bruny loop from Auribeau safety information",
       "url": "safety.json",
       "bytes": 3561,
-      "sha256": "bcbf8cac16ce987d961e036aa45b6639116d40cde471bc58c491d300ab123691"
+      "sha256": "d19c68ac2c02674b1504299e9a7eb12a130ceb97be3ef5f6776e06d1153f5353"
     }
   ]
 }

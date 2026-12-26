@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bolladore-pradaccio",
   "name": "Pradaccio from Bolladore",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:09:30.359Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.037Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 544685,
+  "packageBytes": 544686,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.3134,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pradaccio from Bolladore safety information",
       "url": "safety.json",
-      "bytes": 1563,
-      "sha256": "fa0ad09b869ad7193237fe0275a75bca130534d3a281a5402a1708b8ccf172c7"
+      "bytes": 1564,
+      "sha256": "b4ac65f93c4c8305c0aa279c7d8679971e3ff5074b4f75dd8449878fd72aca1a"
     }
   ]
 }

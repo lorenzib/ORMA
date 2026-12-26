@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casa-principe-ca-severino-478",
+  "distanceKm": 14,
+  "ascentM": 584,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 791
+    },
+    {
+      "km": 1.1,
+      "elev": 791
+    },
+    {
+      "km": 2.1,
+      "elev": 786
+    },
+    {
+      "km": 3.2,
+      "elev": 822
+    },
+    {
+      "km": 3.5,
+      "elev": 824
+    },
+    {
+      "km": 4.3,
+      "elev": 719
+    },
+    {
+      "km": 5.3,
+      "elev": 614
+    },
+    {
+      "km": 6.1,
+      "elev": 573
+    },
+    {
+      "km": 6.4,
+      "elev": 581
+    },
+    {
+      "km": 7.5,
+      "elev": 603
+    },
+    {
+      "km": 8.5,
+      "elev": 601
+    },
+    {
+      "km": 9.6,
+      "elev": 694
+    },
+    {
+      "km": 10.6,
+      "elev": 821
+    },
+    {
+      "km": 11.8,
+      "elev": 775
+    },
+    {
+      "km": 12.8,
+      "elev": 784
+    },
+    {
+      "km": 13.8,
+      "elev": 819
+    },
+    {
+      "km": 14,
+      "elev": 791
+    }
+  ]
+}

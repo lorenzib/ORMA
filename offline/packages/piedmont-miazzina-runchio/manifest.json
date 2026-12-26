@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-miazzina-runchio",
   "name": "Runchio from Miazzina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:42.667Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.456Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 339885,
+  "packageBytes": 339812,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96956,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Runchio from Miazzina safety information",
       "url": "safety.json",
-      "bytes": 1989,
-      "sha256": "37e89f500572e3866e6cc59bda43e67575b7f07fe13da8c5ed4e2786a37c0d63"
+      "bytes": 1916,
+      "sha256": "d903f531b7c02910ed123d7e94d07fb3678cf5e1b5617a2c36977e8ad03086c5"
     }
   ]
 }

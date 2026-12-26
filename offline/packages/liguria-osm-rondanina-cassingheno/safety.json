@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.554042,
     "lng": 9.250192,
-    "label": "Rondanina, where path 630 starts"
+    "label": "Cassingheno, where path 630 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Rondanina to Cassingheno": "Da Rondanina a Cassingheno",
-    "Rondanina, where path 630 starts": "Rondanina, dove parte il sentiero 630",
+    "Cassingheno to Rondanina": "Da Cassingheno a Rondanina",
+    "Cassingheno, where path 630 starts": "Cassingheno, dove parte il sentiero 630",
     "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

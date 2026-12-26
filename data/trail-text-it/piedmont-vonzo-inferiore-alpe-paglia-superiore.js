@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Vonzo Inferiore, Chialamberto, where CAI path 326 starts": "Vonzo Inferiore, Chialamberto, dove parte il sentiero CAI 326",
-  "Route map of Alpe Paglia Superiore from Vonzo Inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vonzo Inferiore all’Alpe Paglia Superiore: il tracciato e la salita, disegnati da ORMA",
+  "A small stone-roofed church on a grassy slope with wooded mountains behind": "Una piccola chiesa con il tetto in pietra su un pendio erboso, con montagne boscose dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vonzo Inferiore (Chialamberto), at about 1,235 m. The red and white signs for CAI path 326 start here.": "Parti da Vonzo Inferiore (Chialamberto), a circa 1.235 m. Qui partono i segnavia bianco-rossi del sentiero CAI 326.",
   "Follow the signs for CAI path 326 past Vonzo Superiore, San Bernardo and Alpe della Paglia Inferiore to Alpe Paglia Superiore. Come back the same way.": "Segui i segnavia del sentiero CAI 326 passando per Vonzo Superiore, San Bernardo e Alpe della Paglia Inferiore fino all’Alpe Paglia Superiore. Torna per la stessa via.",
   "CAI path 326 signs at Vonzo Inferiore; Vonzo Superiore; San Bernardo; Alpe della Paglia Inferiore; Alpe Paglia Superiore; back the same way.": "Segnavia del sentiero CAI 326 a Vonzo Inferiore; Vonzo Superiore; San Bernardo; Alpe della Paglia Inferiore; Alpe Paglia Superiore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of the Madonna del Ciavanis, near the walk": "Il santuario della Madonna del Ciavanis, vicino al percorso"
 });

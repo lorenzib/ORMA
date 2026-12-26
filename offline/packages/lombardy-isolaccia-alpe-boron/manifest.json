@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-isolaccia-alpe-boron",
   "name": "Alpe Boron from Isolaccia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:33:48.987Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.370Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 899713,
+  "packageBytes": 899714,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44431,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Boron from Isolaccia safety information",
       "url": "safety.json",
-      "bytes": 2280,
-      "sha256": "81edd6cb8d54cf069fb4b05cd845d621d87122e8f139fb2020cbfb2e98b9dfaf"
+      "bytes": 2281,
+      "sha256": "016a0a7257fe6499d4a358d213a8cc19aa74e4b97e5fb0b3f560e6839272d034"
     }
   ]
 }

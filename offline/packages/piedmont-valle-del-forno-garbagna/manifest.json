@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-valle-del-forno-garbagna",
-  "name": "Garbagna from Valle del Forno",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:42:07.010Z",
+  "name": "Valle del Forno to the path 200 junction near Monte Trassa",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.671Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 356906,
+  "packageBytes": 357060,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.74935,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Garbagna from Valle del Forno OSM offline map",
+      "label": "Valle del Forno to the path 200 junction near Monte Trassa OSM offline map",
       "url": "map.svg",
-      "bytes": 142816,
-      "sha256": "868a56a31983118f07fc8b9f8ca216d02d9305685a74999257a7123195f47f40"
+      "bytes": 142874,
+      "sha256": "457770dd805645e6a4cc3af318840d45f2b4ded45ae84a45ad69208aaf16cc0a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Garbagna from Valle del Forno route",
+      "label": "Valle del Forno to the path 200 junction near Monte Trassa route",
       "url": "route.geojson",
-      "bytes": 35141,
-      "sha256": "c06b921572ce0e95b8f3cfc0fcba44fe3205af0e4e93b5116de8d2976f3072f3"
+      "bytes": 35170,
+      "sha256": "b540dfd3d75c84909be57792ee1ecd76cdc8926cc8c9b29b8df23a89128d320f"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Garbagna from Valle del Forno routable footpath corridor",
+      "label": "Valle del Forno to the path 200 junction near Monte Trassa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 54864,
       "sha256": "4c8ef507de51abf9b80068f659cdac70b8bcd8b47a9481e0621d37c24bf4524c"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Garbagna from Valle del Forno stored route elevation profile",
+      "label": "Valle del Forno to the path 200 junction near Monte Trassa stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 932,
       "sha256": "33fc83ecd35a53051e7312dcb6274f15539d3300345f648c38cfb20bc99fbb0b"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Garbagna from Valle del Forno safety information",
+      "label": "Valle del Forno to the path 200 junction near Monte Trassa safety information",
       "url": "safety.json",
-      "bytes": 1920,
-      "sha256": "3242f87882e47a43afefbbf8da59faa2d7df910feeafa3d654da1d3367fe34c6"
+      "bytes": 1987,
+      "sha256": "4713181e15aaa40ee127a8a2aabbadc4f1d3aae83d6bf1a129f2a9e7c9612f75"
     }
   ]
 }

@@ -210,7 +210,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 67,
   "lanePct": 7,
   "mainm": 0,
   "trackPct": 7,
@@ -254,7 +254,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 9351068,
@@ -273,8 +274,9 @@
    "parking": true
   },
   "dest": {
-   "name": "Pont Canavese",
-   "kind": "to-tag"
+   "name": "Alpe Piazza",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [
    {
@@ -348,8 +350,8 @@
   "from": "Pont Canavese, Santa Maria",
   "src": "survey:CAI",
   "id": "piedmont-frassinetto-pont-canavese",
-  "slug": "pont-canavese-from-frassinetto",
-  "area": "Frassinetto – Pont Canavese (Frassinetto)",
+  "slug": "alpe-piazza-from-frassinetto",
+  "area": "Frassinetto – Alpe Piazza (Frassinetto)",
   "valley": "Canavese – Gran Paradiso",
   "parkKeys": [],
   "n2k": null,
@@ -387,7 +389,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 42,
   "lanePct": 28,
   "mainm": 0,
   "trackPct": 68,
@@ -428,7 +430,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 15798748,
@@ -459,7 +462,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 43,
   "lanePct": 19,
   "mainm": 0,
   "trackPct": 0,
@@ -499,7 +502,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 9225577,
@@ -688,7 +692,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 68,
   "lanePct": 9,
   "mainm": 20,
   "trackPct": 55,
@@ -728,7 +732,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7645767,
@@ -932,7 +937,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 64,
   "lanePct": 28,
   "mainm": 0,
   "trackPct": 18,
@@ -971,7 +976,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 11174909,
@@ -1172,7 +1178,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 50,
   "trackPct": 56,
@@ -1212,7 +1218,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14467146,
@@ -1260,7 +1267,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 51,
   "lanePct": 24,
   "mainm": 0,
   "trackPct": 67,
@@ -1273,8 +1280,8 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 4.0,
-  "km1": 2.0,
+  "km": 4,
+  "km1": 2,
   "up": 237,
   "up1": 237,
   "timeMin": 106,
@@ -1299,7 +1306,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14468092,
@@ -1355,7 +1363,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 60,
   "lanePct": 14,
   "mainm": 0,
   "trackPct": 42,
@@ -1395,6 +1403,7 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  }
 ]

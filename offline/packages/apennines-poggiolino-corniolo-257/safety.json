@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-poggiolino-corniolo-257",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -10,7 +10,7 @@
     "highestPointM": 1083,
     "expectedDuration": "5 h 15 min",
     "difficulty": "Hard",
-    "shadePercent": 27
+    "shadePercent": 72
   },
   "trailhead": {
     "lat": 43.905523,
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-14"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Corniolo from Poggiolino": "Da Poggiolino a Corniolo",
+    "San Paolo in Alpe from Poggiolino": "Da Poggiolino a San Paolo in Alpe",
     "Poggiolino, Santa Sofia, where CAI path 257 starts": "Poggiolino, Santa Sofia, dove parte il sentiero CAI 257",
     "About 7.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 7,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }

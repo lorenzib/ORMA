@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazzolo-dalco",
   "name": "Dalco from Piazzolo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:38.875Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.451Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1338238,
+  "packageBytes": 1338239,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16972,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dalco from Piazzolo safety information",
       "url": "safety.json",
-      "bytes": 1952,
-      "sha256": "a0fc46f75a4357951275d2e1528602c0b2227011a5e679271e4146846d6eb64c"
+      "bytes": 1953,
+      "sha256": "b36a5f247fdc729b096b1ea2bf34f0b3993e73d763a4ce892ca3ff21ce99828f"
     }
   ]
 }

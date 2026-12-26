@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-selvapiana-rifugio-laguione",
   "name": "Rifugio Laguione from Selvapiana",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:49:20.598Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.013Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1224162,
@@ -233,7 +233,7 @@
       "label": "Rifugio Laguione from Selvapiana safety information",
       "url": "safety.json",
       "bytes": 1734,
-      "sha256": "11a57235a4825b2bba587de4cc909d4a522f1c5bc031d5ccc16e94232cd44c19"
+      "sha256": "5511048a7e894210a5f73f4e6f2f84581d05c860fbb3e1e2c45880226fd4eade"
     }
   ]
 }

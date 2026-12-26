@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-cascina-veirera-rossiglione",
-  "name": "Cascina Veirera to Rossiglione",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:45:05.652Z",
+  "name": "Rossiglione to Cascina Veirera",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.301Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 389463,
+  "packageBytes": 389454,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.5373,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cascina Veirera to Rossiglione OSM offline map",
+      "label": "Rossiglione to Cascina Veirera OSM offline map",
       "url": "map.svg",
       "bytes": 163441,
-      "sha256": "2379bc8eab8e17d2e9b04e189ad5f9cd4e68e5884a48d86667b3974363a74a52"
+      "sha256": "df6593a10c68b8853fc35a6225c159bb67c8ed5aac8fe83630290385bb3cc14f"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cascina Veirera to Rossiglione route",
+      "label": "Rossiglione to Cascina Veirera route",
       "url": "route.geojson",
       "bytes": 25144,
-      "sha256": "b4b7e27add6e083570b93f2c355695ae881419e23ddf7191b677075bed28c593"
+      "sha256": "e3be58ca31fdec1fa21a8a960d865ae26e81bc5f6dd80486bcac328c4fb5610e"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cascina Veirera to Rossiglione routable footpath corridor",
+      "label": "Rossiglione to Cascina Veirera routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76941,
       "sha256": "54eedd1b842e54b76d9153defb495c44a7c52f762f1878249d6149b6f61df4e5"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cascina Veirera to Rossiglione stored route elevation profile",
+      "label": "Rossiglione to Cascina Veirera stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 936,
       "sha256": "953fb53e062ebd84dcc2a00f6695bcca4643ca821fadd545ac78d89d1e49b292"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cascina Veirera to Rossiglione safety information",
+      "label": "Rossiglione to Cascina Veirera safety information",
       "url": "safety.json",
-      "bytes": 1768,
-      "sha256": "56c3c5ad9c32188331cf218a35fdcd45c471879cc9a0c6f355a48640a27be410"
+      "bytes": 1759,
+      "sha256": "caed0ea6386eea5bfd738dec8d98b618da067666b316f466b6d3c58848ed9f35"
     }
   ]
 }

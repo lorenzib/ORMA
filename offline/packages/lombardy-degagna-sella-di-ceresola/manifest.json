@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-degagna-sella-di-ceresola",
   "name": "Sella di Ceresola from Degagna",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:16:28.046Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.962Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 472086,
+  "packageBytes": 472013,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65627,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sella di Ceresola from Degagna safety information",
       "url": "safety.json",
-      "bytes": 1707,
-      "sha256": "75d1418ae1d20bd6ef9f8d2861964986d1462738b62c7945b562d439b5cf9952"
+      "bytes": 1634,
+      "sha256": "a1263a7207860261a33a1f54852a4a1dabbf8e7e34b2470834164a0374176fc2"
     }
   ]
 }

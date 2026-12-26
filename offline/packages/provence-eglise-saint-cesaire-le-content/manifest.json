@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-eglise-saint-cesaire-le-content",
   "name": "Église Saint-Césaire from Le Content",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:23:48.498Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.382Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 950769,
@@ -233,7 +233,7 @@
       "label": "Église Saint-Césaire from Le Content safety information",
       "url": "safety.json",
       "bytes": 3348,
-      "sha256": "1aa99155ecf77d7d396136ea122e14a28dd5e51f3360f04a2ed5836087bba2d7"
+      "sha256": "6d5d3e9574c6794bcff5492e76be4431083acf905525a6658d68a5db10ce6d68"
     }
   ]
 }

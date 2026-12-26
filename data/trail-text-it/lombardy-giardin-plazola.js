@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Giardin, Valfurva, where waymarked path 546A starts": "Giardin, Valfurva, dove parte il sentiero 546A",
-  "Route map of Plazola from Giardin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Giardin a Plazola: il tracciato e la salita, disegnati da ORMA",
+  "Two small trees on a golden grass slope under a clear blue sky": "Due piccoli alberi su un pendio d’erba dorata sotto un cielo sereno",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Giardin (Valfurva), at about 1,616 m. The red and white signs for waymarked path 546A start here.": "Parti da Giardin (Valfurva), a circa 1.616 m. Qui partono i segnavia bianco-rossi del sentiero 546A.",
   "Follow the signs for waymarked path 546A to Plazola. Come back the same way.": "Segui i segnavia del sentiero 546A fino a Plazola. Torna per la stessa via.",
   "Waymarked path 546A signs at Giardin; Plazola; back the same way.": "Segnavia del sentiero 546A a Giardin; Plazola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A sunny slope in Valfurva, near the walk": "Un pendio soleggiato in Valfurva, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pulfero-cai-723-chiesa-di-santandrea",
   "name": "Chiesa di Sant’Andrea from Stupizza",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:45:31.044Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.592Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 665233,
@@ -233,7 +233,7 @@
       "label": "Chiesa di Sant’Andrea from Stupizza safety information",
       "url": "safety.json",
       "bytes": 2248,
-      "sha256": "d9234f708a031d11c87305809d8aafc34b41a4b4c29650e4ed71789e7e818408"
+      "sha256": "1dcda91c016109fc5197de11af65e2d3044a1449166a691bbe80e476e399c4c7"
     }
   ]
 }

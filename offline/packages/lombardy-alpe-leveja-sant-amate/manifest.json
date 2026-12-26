@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-leveja-sant-amate",
   "name": "Sant'Amate from Alpe Leveja",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:52:56.000Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.076Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1253698,
+  "packageBytes": 1253699,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.06789,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sant'Amate from Alpe Leveja safety information",
       "url": "safety.json",
-      "bytes": 2376,
-      "sha256": "22838eb6d7262c23e08444a641b9b30484e1a2bbe981be02eec00d0be80caae5"
+      "bytes": 2377,
+      "sha256": "bbdd76f03ed58832607ce722fc1418a94728727247deb0d99434d54581957a8d"
     }
   ]
 }

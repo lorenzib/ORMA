@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Sorana, where path 254A starts": "Sorana, dove parte il sentiero 254A",
-  "Route map of Sorana to Ponte alla Torbola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sorana al Ponte alla Torbola: il tracciato e la salita, disegnati da ORMA",
+  "A village of stone houses with red roofs stands on a hillside among green woods and terraces": "Un borgo di case di pietra con tetti rossi su una collina tra boschi verdi e terrazzamenti",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Sorana. Path 254A starts here: follow its red and white waymarks.": "Parti da Sorana. Il sentiero 254A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 254A to Ponte alla Torbola. Come back the same way.": "Segui i segnavia del sentiero 254A fino al Ponte alla Torbola. Torna per la stessa via.",
   "Path 254A waymarks from Sorana; Ponte alla Torbola; back the same way.": "Segnavia del sentiero 254A da Sorana; Ponte alla Torbola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Sorana, where the walk starts, seen from Vellano": "Il borgo di Sorana, dove inizia il percorso, visto da Vellano"
 });

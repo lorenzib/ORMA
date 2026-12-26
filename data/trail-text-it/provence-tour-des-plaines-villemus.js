@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Tracks, paths and quiet lanes": "Piste, sentieri e stradine tranquille",
   "The village of Villemus (Villemus), the published start": "Il paese di Villemus (Villemus), la partenza ufficiale",
   "Route map of Ravin des Plaines loop from Villemus: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Ravin des Plaines da Villemus: il tracciato e la salita, disegnati da ORMA",
-  "About a third in shade, in the woods; the fields are open.": "Ombra per circa un terzo del percorso, nei boschi; i campi sono aperti.",
+  "Partly shaded (about 35%): the shade is in the woods; the fields are open.": "In parte all’ombra (circa il 35%): l’ombra è nei boschi; i campi sono aperti.",
   "Start in the village of Villemus, the board’s start.": "Parti dal paese di Villemus, la partenza indicata dal Département.",
   "From Villemus, take the Route du Ravin des Plaines and the Route de l’Amphitryon, then tracks past the locality of Le Plan (about km 1) along the Ravin des Plaines, through woods and across fields in turn, with views back to the village and the foothills of the Montagne de Lure. Come back by the hamlet of Le Teyron to Villemus.": "Da Villemus prendi la Route du Ravin des Plaines e la Route de l’Amphitryon, poi le piste oltre la località Le Plan (km 1 circa) lungo il Ravin des Plaines, alternando boschi e campi, con vista sul paese e sulle pendici della Montagne de Lure. Torna a Villemus passando per la frazione di Le Teyron.",
   "From Villemus along the Ravin des Plaines through woods and fields; back by the hamlet of Le Teyron to Villemus.": "Da Villemus lungo il Ravin des Plaines tra boschi e campi; ritorno per la frazione di Le Teyron fino a Villemus.",

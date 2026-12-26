@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-nembre-malga-aguina",
   "name": "Malga Aguina from Nembre",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:05:42.703Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.682Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 630818,
+  "packageBytes": 630819,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76167,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Aguina from Nembre safety information",
       "url": "safety.json",
-      "bytes": 1542,
-      "sha256": "1f9692d397535983014afa51c7b9f3098fd3fa3628b329591d7b4d48e746b0d9"
+      "bytes": 1543,
+      "sha256": "2125b4cdc0979f5cbc48eec475e5c88df5a124a40e1d88b944355bd8d1d36396"
     }
   ]
 }

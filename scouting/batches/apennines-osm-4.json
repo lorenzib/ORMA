@@ -82,8 +82,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Valico di Castelletta",
-   "kind": "tag",
+   "name": "Gola della Rossa",
+   "kind": "place",
    "it": null
   },
   "via": [
@@ -127,8 +127,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-falaschier-valico-di-castelletta-108",
-  "slug": "valico-di-castelletta-from-falaschier",
-  "area": "Falaschier – Valico di Castelletta (Fabriano)"
+  "slug": "gola-della-rossa-from-falaschier",
+  "area": "Falaschier – Gola della Rossa (Fabriano)"
  },
  {
   "rel": 1958126,
@@ -240,7 +240,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 4,
+  "shade": 45,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 1225,
   "t3m": 0,
   "lanePct": 33,
@@ -360,7 +361,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 8,
+  "shade": 68,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 0,
@@ -1004,7 +1006,8 @@
    }
   ],
   "lakeEnd": true,
-  "shade": 27,
+  "shade": 30,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 3925,
   "t3m": 0,
   "lanePct": 2,
@@ -1074,7 +1077,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 48,
+  "shade": 66,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 45,
@@ -1458,12 +1462,16 @@
   "op": "Club Alpino Italiano",
   "sc": "T",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Forcatura",
    "parking": false
   },
-  "dest": null,
+  "dest": {
+   "name": "Passo la Forcatura",
+   "kind": "natural=saddle",
+   "it": null
+  },
   "via": [],
   "water": [
    {
@@ -1485,11 +1493,11 @@
   "parks": [],
   "parkLead": false,
   "overlap": 0,
-  "km": 5.07,
+  "km": 10.14,
   "km1": 5.07,
   "up": 469,
   "up1": 469,
-  "timeMin": 132,
+  "timeMin": 227,
   "emin": 714,
   "emax": 1185,
   "e0": 714,
@@ -1500,8 +1508,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-forcatura-round-216",
-  "slug": "forcatura-round",
-  "area": "Forcatura (Fiuminata)"
+  "slug": "passo-la-forcatura-from-forcatura",
+  "area": "Forcatura – Passo la Forcatura (Fiuminata)"
  },
  {
   "rel": 7407915,
@@ -1591,18 +1599,19 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Valrapara",
+   "name": "Borgo Tufico",
    "parking": false
   },
   "dest": {
-   "name": "Borgo Tufico",
-   "kind": "tag",
+   "name": "Valrapara",
+   "kind": "place",
    "it": null
   },
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 8,
+  "shade": 47,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 0,
   "t3m": 25,
   "lanePct": 0,
@@ -1633,8 +1642,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-valrapara-borgo-tufico-157",
-  "slug": "borgo-tufico-from-valrapara",
-  "area": "Valrapara – Borgo Tufico (Fabriano)"
+  "slug": "valrapara-from-borgo-tufico",
+  "area": "Borgo Tufico – Valrapara (Fabriano)"
  },
  {
   "rel": 7423229,
@@ -1658,7 +1667,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 11,
+  "shade": 71,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 825,
   "t3m": 25,
   "lanePct": 9,
@@ -1700,32 +1710,17 @@
   "op": "Club Alpino Italiano",
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Caprareccia",
    "parking": false
   },
-  "dest": null,
-  "via": [
-   {
-    "name": "Eremo Dell'Acquarella",
-    "it": null,
-    "kind": "amenity=place_of_worship",
-    "at": 3010
-   },
-   {
-    "name": "Antro del Cavolo",
-    "it": null,
-    "kind": "natural=cave_entrance",
-    "at": 3450
-   },
-   {
-    "name": "Riparo Naturale",
-    "it": null,
-    "kind": "amenity=shelter",
-    "at": 4550
-   }
-  ],
+  "dest": {
+   "name": "Eremo dell'Acquarella",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
   "water": [
    {
     "name": "",
@@ -1745,12 +1740,13 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 9,
+  "shade": 59,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 0,
   "t3m": 0,
-  "lanePct": 0,
+  "lanePct": 1,
   "mainm": 0,
-  "trackPct": 55,
+  "trackPct": 76,
   "communes": [
    "Fabriano"
   ],
@@ -1760,23 +1756,24 @@
   ],
   "parkLead": true,
   "overlap": 0,
-  "km": 5.54,
-  "km1": 5.54,
-  "up": 86,
-  "up1": 86,
-  "timeMin": 147,
-  "emin": 328,
+  "km": 6.02,
+  "km1": 3.01,
+  "up": 316,
+  "up1": 28,
+  "timeMin": 146,
+  "emin": 713,
   "emax": 981,
   "e0": 979,
-  "e1": 328,
+  "e1": 713,
   "n2k": null,
   "pool": "sanvicino",
   "rev": false,
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-caprareccia-round-116",
-  "slug": "caprareccia-round",
-  "area": "Caprareccia (Fabriano)"
+  "slug": "eremo-dell-acquarella-from-caprareccia",
+  "area": "Caprareccia – Eremo dell'Acquarella (Fabriano)",
+  "dn1": 288
  },
  {
   "rel": 7423502,
@@ -1881,7 +1878,8 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 21,
+  "shade": 71,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 1,
@@ -1934,7 +1932,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 51,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 0,
   "t3m": 25,
   "lanePct": 0,
@@ -2094,12 +2093,16 @@
   "op": null,
   "sc": "T",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Varano",
    "parking": false
   },
-  "dest": null,
+  "dest": {
+   "name": "Campodiegoli",
+   "kind": "place",
+   "it": null
+  },
   "via": [
    {
     "name": "Cimetta",
@@ -2132,11 +2135,11 @@
   "parks": [],
   "parkLead": false,
   "overlap": 0,
-  "km": 5.5,
+  "km": 11.0,
   "km1": 5.5,
-  "up": 301,
+  "up": 571,
   "up1": 301,
-  "timeMin": 134,
+  "timeMin": 265,
   "emin": 440,
   "emax": 707,
   "e0": 440,
@@ -2147,8 +2150,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-varano-round-svc",
-  "slug": "varano-round",
-  "area": "Varano (Fabriano)"
+  "slug": "campodiegoli-from-varano",
+  "area": "Varano – Campodiegoli (Fabriano)"
  },
  {
   "rel": 16810278,
@@ -2161,7 +2164,7 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Chiesa Madonna del Monte",
+   "name": "Crossodromo San Pacifico",
    "parking": false
   },
   "dest": {
@@ -2201,8 +2204,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a",
-  "slug": "madonna-della-neve-from-chiesa-madonna-del-monte",
-  "area": "Chiesa Madonna del Monte – Madonna della Neve (San Severino Marche)"
+  "slug": "madonna-della-neve-from-crossodromo-san-pacifico",
+  "area": "Crossodromo San Pacifico – Madonna della Neve (San Severino Marche)"
  },
  {
   "rel": 16810331,

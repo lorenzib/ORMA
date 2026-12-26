@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-navezze-sentiero-della-valle-di-faidolo",
   "name": "Sentiero della Valle di Faidolo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:13:07.491Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.582Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 595671,
+  "packageBytes": 595598,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.60147,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero della Valle di Faidolo safety information",
       "url": "safety.json",
-      "bytes": 1678,
-      "sha256": "3091dc9683ab0025a5996b1352ff9bc34381c107021d2a168264b4631aa220dc"
+      "bytes": 1605,
+      "sha256": "25e61ee9954b9704443f5795ee95b357652d0d23656c72ffa5ab30a4ad4bc291"
     }
   ]
 }

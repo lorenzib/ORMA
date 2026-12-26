@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-vallombraia-baracca-costa-di-malanotte-859",
-  "name": "Baracca (Costa di Malanotte) from Vallombraia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T18:03:59.642Z",
+  "name": "Vallombraria from Baracca di Malanotte",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:26:32.289Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 437758,
+  "packageBytes": 437750,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.4093,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Baracca (Costa di Malanotte) from Vallombraia OSM offline map",
+      "label": "Vallombraria from Baracca di Malanotte OSM offline map",
       "url": "map.svg",
-      "bytes": 224936,
-      "sha256": "dd2cf12fc34f7f336e1f3187e0d8fedaaf77c9bd8dbbad0d3658d5f7de211b92"
+      "bytes": 224922,
+      "sha256": "9e21c94066898960a0ecaef726ab774d6d05124c9b1c4fee6a694eea4badf096"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Baracca (Costa di Malanotte) from Vallombraia route",
+      "label": "Vallombraria from Baracca di Malanotte route",
       "url": "route.geojson",
-      "bytes": 22651,
-      "sha256": "d9805a6b19e8bfd729f073025abe8a6d23da57b8b4cceb0d2f77e1fc978f6391"
+      "bytes": 22644,
+      "sha256": "562a1b2c3f0be63bddd4a84261e8253f86ff30dc8dab9dd2f9ec70a2a6d4250f"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Baracca (Costa di Malanotte) from Vallombraia routable footpath corridor",
+      "label": "Vallombraria from Baracca di Malanotte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65953,
-      "sha256": "7b6303a1c26827b0a84bd3d9d53a055da8dfa47e7678338d33c0391b7d93665c"
+      "sha256": "73c45218df993e63950a553cbdcfc997e875891093f85ed7dbc94bea677b30ef"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Baracca (Costa di Malanotte) from Vallombraia stored route elevation profile",
+      "label": "Vallombraria from Baracca di Malanotte stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 997,
       "sha256": "9a24820862e0c953f0f3d392fb006517834c16134b7a88f74a77fafca8b6a216"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Baracca (Costa di Malanotte) from Vallombraia safety information",
+      "label": "Vallombraria from Baracca di Malanotte safety information",
       "url": "safety.json",
-      "bytes": 1988,
-      "sha256": "ba0a8ff8c8cac4d7b0da1cade9175214d05586407603778b380c96e799a69298"
+      "bytes": 2001,
+      "sha256": "83d59908dafb3fe3e46b71e2bbc7a84b9ecd6f9c23bd4a4ef09ed8ae2b111f1a"
     }
   ]
 }

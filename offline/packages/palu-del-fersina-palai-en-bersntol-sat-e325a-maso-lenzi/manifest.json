@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "palu-del-fersina-palai-en-bersntol-sat-e325a-maso-lenzi",
   "name": "Maso Lenzi from Understoll - Palù del Fèrsina",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:34:00.763Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.713Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 483406,
@@ -233,7 +233,7 @@
       "label": "Maso Lenzi from Understoll - Palù del Fèrsina safety information",
       "url": "safety.json",
       "bytes": 1590,
-      "sha256": "4112ddb5f1a0a7f6afb21476b8bab84e75c8e8c51e562a47bd106ec143552928"
+      "sha256": "0353ef3d07adc875e01a6732d0d01fb900172736e83061ee95a6228c7659af84"
     }
   ]
 }

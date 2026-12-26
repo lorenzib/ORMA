@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.626942,
     "lng": 6.262298,
-    "label": "Clot des Naïs, Ancelle, where the waymarked path starts"
+    "label": "Les Paras, Ancelle, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Les Paras from Clot des Naïs": "Da Clot des Naïs a Les Paras",
-    "Clot des Naïs, Ancelle, where the waymarked path starts": "Clot des Naïs, Ancelle, dove parte il sentiero segnato",
+    "Clot des Naïs from Les Paras": "Da Les Paras a Clot des Naïs",
+    "Les Paras, Ancelle, where the waymarked path starts": "Les Paras, Ancelle, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

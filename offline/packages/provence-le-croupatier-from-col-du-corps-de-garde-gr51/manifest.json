@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-le-croupatier-from-col-du-corps-de-garde-gr51",
   "name": "Le Croupatier from the Col du Corps de Garde",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:05:46.579Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.207Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 313556,
@@ -233,7 +233,7 @@
       "label": "Le Croupatier from the Col du Corps de Garde safety information",
       "url": "safety.json",
       "bytes": 2666,
-      "sha256": "c2fe96a26ddccd693d1d3ad5f4db9c27f0fa0159f2df39e496a24a9873a1bea4"
+      "sha256": "f8ddeb58b8a18b8976ab9f620938a309aced0f20e1c3a7954e749228907040fb"
     }
   ]
 }

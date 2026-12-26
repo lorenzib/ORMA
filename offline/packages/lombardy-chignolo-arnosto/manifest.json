@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-chignolo-arnosto",
   "name": "Arnosto from Chignolo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:39:33.796Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.096Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 714370,
+  "packageBytes": 714371,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8455,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Arnosto from Chignolo safety information",
       "url": "safety.json",
-      "bytes": 1641,
-      "sha256": "f559ea46f24548e23e7c934ffc9d0e2ce73765f972a872821586ad7377f98b4f"
+      "bytes": 1642,
+      "sha256": "d142430741ddbceec316f62556b933930a8416bc27474bd9fd5e52702f7875e3"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-plana-corp-de-guardia",
   "name": "Còrp de Guardia from La Plàna",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:45:32.093Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.243Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 526054,
+  "packageBytes": 526055,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25505,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Còrp de Guardia from La Plàna safety information",
       "url": "safety.json",
-      "bytes": 2032,
-      "sha256": "e6032bc32b3968d298ac72c6ef22826e4b84fc9167eed0f92cd1abd21056f0fc"
+      "bytes": 2033,
+      "sha256": "79143a280721f1b3badf49463b70f9d1d2472a8caa433f8aaba874fcd6663093"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "sulmona-osmcai-353-fonte-sulmontina",
   "name": "Fonte Sulmontina from Cimitero di Sulmona",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:46:53.485Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.952Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1079960,
+  "packageBytes": 1079591,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.99427,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fonte Sulmontina from Cimitero di Sulmona safety information",
       "url": "safety.json",
-      "bytes": 1680,
-      "sha256": "aea385d93bf2c95101e28650d1428006ce6f87bb4339e5961d8d882274e8042a"
+      "bytes": 1311,
+      "sha256": "2cca82b8d4a0be4833881b101fadb9ad3c67ee472d36179188fa28baf1840d63"
     }
   ]
 }

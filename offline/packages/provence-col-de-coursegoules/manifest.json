@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-coursegoules",
   "name": "Baisse de Viériou and Col de Coursegoules loop from Coursegoules",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:32:25.549Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.871Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 402413,
+  "packageBytes": 402414,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.79045,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baisse de Viériou and Col de Coursegoules loop from Coursegoules safety information",
       "url": "safety.json",
-      "bytes": 3180,
-      "sha256": "a123d77e99794c6c9a35cc5e1095085996b489bb715d3a44c9a8ad4d2bc08153"
+      "bytes": 3181,
+      "sha256": "46ed6f90cd0a117b4600421f7907c446eb0dcce2fb57110da9bac60cf531371a"
     }
   ]
 }

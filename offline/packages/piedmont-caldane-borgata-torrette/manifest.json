@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-caldane-borgata-torrette",
-  "name": "Borgata Torrette from Caldane",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:41:04.813Z",
+  "name": "Caldane to the path U07 junction near Sant'Eusebio",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.862Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 493569,
+  "packageBytes": 493680,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.57652,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Borgata Torrette from Caldane OSM offline map",
+      "label": "Caldane to the path U07 junction near Sant'Eusebio OSM offline map",
       "url": "map.svg",
-      "bytes": 299546,
-      "sha256": "ee1f28c16b286cce2455aab47138d46a2f7887cbfc030e9056eac5fb3bc2cd86"
+      "bytes": 299588,
+      "sha256": "a8b13b74fa95c84e705e238747ac22672aff2c6adba201cfdefdf46dcbfb6fbc"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Borgata Torrette from Caldane route",
+      "label": "Caldane to the path U07 junction near Sant'Eusebio route",
       "url": "route.geojson",
-      "bytes": 10173,
-      "sha256": "cd3a159b3e1f8215fbee8229a6188609c665cc160c2d064d05217d218057a218"
+      "bytes": 10194,
+      "sha256": "a974097da9e5bdad420287d93bb89ca498066d3cf596458fc9abb5abce234103"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Borgata Torrette from Caldane routable footpath corridor",
+      "label": "Caldane to the path U07 junction near Sant'Eusebio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 60127,
       "sha256": "b69231c0f94ab736fedfafd1972cad76fa68b213575b7e95a7e42222caa08157"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Borgata Torrette from Caldane stored route elevation profile",
+      "label": "Caldane to the path U07 junction near Sant'Eusebio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 896,
       "sha256": "3a18cdd55e72eaf0c241f83bf2f8d5d3fc330ff10b15ac8bd4ed82074d427916"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Borgata Torrette from Caldane safety information",
+      "label": "Caldane to the path U07 junction near Sant'Eusebio safety information",
       "url": "safety.json",
-      "bytes": 1594,
-      "sha256": "dbfb2893d474181d33c17235d8713498fc9000ffe5e44b6b1b3d99715067dbe6"
+      "bytes": 1642,
+      "sha256": "c84f2c5393725c26fa6f3210f2311ee4582bbdefcb191276f356f5bfdb37e729"
     }
   ]
 }

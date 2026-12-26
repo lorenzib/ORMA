@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vetto-brusada",
   "name": "Brusada from Vetto",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T05:52:18.695Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.895Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 300875,
+  "packageBytes": 300876,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26666,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Brusada from Vetto safety information",
       "url": "safety.json",
-      "bytes": 1998,
-      "sha256": "8672bc1861c9b503d058b4945143cfae0a35c642547017f86f3984df6133eb69"
+      "bytes": 1999,
+      "sha256": "c4962c5da0a3bfb8d07535824a96bc08a92e1fc54f7702304e19298f22cf74eb"
     }
   ]
 }

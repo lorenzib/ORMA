@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.480634,
     "lng": 9.119594,
-    "label": "Sottocolle, where path 401C starts"
+    "label": "Passo della Scoffera, where path 401C starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Sottocolle to Bragalla": "Da Sottocolle a Bragalla",
-    "Sottocolle, where path 401C starts": "Sottocolle, dove parte il sentiero 401C",
+    "Passo della Scoffera to Bragalla": "Dal Passo della Scoffera a Bragalla",
+    "Passo della Scoffera, where path 401C starts": "Passo della Scoffera, dove parte il sentiero 401C",
     "About 0.7 km of path 401C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,7 km del sentiero 401C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
     "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }

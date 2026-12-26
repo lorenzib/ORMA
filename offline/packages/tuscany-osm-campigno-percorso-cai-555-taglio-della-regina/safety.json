@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 3.23,
-    "ascentM": 441,
+    "routeType": "Loop",
+    "distanceKm": 6.46,
+    "ascentM": 477,
     "highestPointM": 1048,
-    "expectedDuration": "1 h 55 min",
+    "expectedDuration": "3 h 20 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -20,7 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 0.8 km of path 523 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
-    "About 0.8 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -31,19 +31,19 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Campigno loop": "Anello di Campigno",
+    "Campigno to Taglio della Regina": "Da Campigno a Taglio della Regina",
     "Campigno, where path 523 starts": "Campigno, dove parte il sentiero 523",
     "About 0.8 km of path 523 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,8 km del sentiero 523 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 0.8 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,8 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

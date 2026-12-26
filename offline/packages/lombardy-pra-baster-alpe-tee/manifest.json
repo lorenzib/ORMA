@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pra-baster-alpe-tee",
   "name": "Alpe Tee from Pra' Baster",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:12.577Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.075Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 447029,
+  "packageBytes": 447030,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96821,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Tee from Pra' Baster safety information",
       "url": "safety.json",
-      "bytes": 2031,
-      "sha256": "d31d46c60cb750c75ec919e4e35441f2bb50ceca100f2df692aaa4ba2d65b801"
+      "bytes": 2032,
+      "sha256": "73a2ebaf3602498ada9cd2a8913294888d4c7cf1bae182209b35b0b78265e186"
     }
   ]
 }

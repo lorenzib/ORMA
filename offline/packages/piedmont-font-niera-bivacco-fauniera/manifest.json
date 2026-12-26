@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-font-niera-bivacco-fauniera",
-  "name": "Bivacco Fauniera from Font Niera",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:05:20.896Z",
+  "name": "Colle dal Nais from Font Niera",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.222Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 212106,
+  "packageBytes": 212096,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.38445,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bivacco Fauniera from Font Niera OSM offline map",
+      "label": "Colle dal Nais from Font Niera OSM offline map",
       "url": "map.svg",
-      "bytes": 42468,
-      "sha256": "510d4e542e99823e8d195afacc87f83a31f3a3a88c1e9ce50aefbd5fea1db9bf"
+      "bytes": 42464,
+      "sha256": "c73e5c5e0ba7faa6924d6e3e9ea5a1926250c852bafbb41f567cfe09d075c04f"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bivacco Fauniera from Font Niera route",
+      "label": "Colle dal Nais from Font Niera route",
       "url": "route.geojson",
-      "bytes": 21135,
-      "sha256": "ce774cd9a500e97fd9e46928e3e432eba67c366b918ffe1368cae92a82f9a375"
+      "bytes": 21133,
+      "sha256": "a4e7239b380de75ff576af17acf76a18c7bc8ff01cb0c5c209e8620a46c176bd"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bivacco Fauniera from Font Niera routable footpath corridor",
+      "label": "Colle dal Nais from Font Niera routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 24260,
       "sha256": "5fe5390b4e6a2679cb552179f4e7476fd9b2493f08912ec5ab0ec62309ab818a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bivacco Fauniera from Font Niera stored route elevation profile",
+      "label": "Colle dal Nais from Font Niera stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 946,
       "sha256": "c41623cdd22343a422885c3f00516b00840a1f546751ec4c1e6c199b377b944e"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Bivacco Fauniera from Font Niera safety information",
+      "label": "Colle dal Nais from Font Niera safety information",
       "url": "safety.json",
-      "bytes": 2064,
-      "sha256": "b48c3ffbaff829d6334c89e260a690474fc07a432db043725f83a20d87149f07"
+      "bytes": 2060,
+      "sha256": "d23ac7c2539a6732bc0a9540e6b280134630fc8e809d568f4e47617ebadb3b1c"
     }
   ]
 }

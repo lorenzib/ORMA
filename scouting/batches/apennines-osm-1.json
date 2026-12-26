@@ -102,7 +102,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 62,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 3325,
   "t3m": 0,
   "lanePct": 1,
@@ -153,12 +154,16 @@
   "op": "Comune di Bagno di Romagna",
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Campitello",
    "parking": false
   },
-  "dest": null,
+  "dest": {
+   "name": "Il Poggiaccio",
+   "kind": "natural=peak",
+   "it": null
+  },
   "via": [],
   "water": [
    {
@@ -180,11 +185,11 @@
   "parks": [],
   "parkLead": false,
   "overlap": 0,
-  "km": 4.02,
+  "km": 8.04,
   "km1": 4.02,
-  "up": 15,
+  "up": 493,
   "up1": 478,
-  "timeMin": 91,
+  "timeMin": 218,
   "emin": 549,
   "emax": 1036,
   "e0": 549,
@@ -202,8 +207,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-campitello-round-185",
-  "slug": "campitello-round",
-  "area": "Campitello (Bagno di Romagna)"
+  "slug": "il-poggiaccio-from-campitello",
+  "area": "Campitello – Il Poggiaccio (Bagno di Romagna)"
  },
  {
   "rel": 2400433,
@@ -305,7 +310,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 50,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 2625,
   "t3m": 0,
   "lanePct": 0,
@@ -393,7 +399,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 99,
+  "shade": 77,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 17,
@@ -444,12 +451,16 @@
   "op": "CAI Faenza",
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
-   "name": "Chiesa Parrocchiale di Molino",
+   "name": "San Benedetto in Alpe",
    "parking": false
   },
-  "dest": null,
+  "dest": {
+   "name": "Colle di Tramazzo",
+   "kind": "natural=peak",
+   "it": null
+  },
   "via": [
    {
     "name": "Abbazia Benedettina",
@@ -488,11 +499,11 @@
   ],
   "parkLead": true,
   "overlap": 0,
-  "km": 6.06,
+  "km": 12.12,
   "km1": 6.06,
-  "up": 115,
+  "up": 705,
   "up1": 590,
-  "timeMin": 139,
+  "timeMin": 316,
   "emin": 504,
   "emax": 1034,
   "e0": 504,
@@ -512,8 +523,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-chiesa-parrocchiale-di-molino-round-415",
-  "slug": "chiesa-parrocchiale-di-molino-round",
-  "area": "Chiesa Parrocchiale di Molino (Portico e San Benedetto)"
+  "slug": "colle-di-tramazzo-from-san-benedetto-in-alpe",
+  "area": "San Benedetto in Alpe – Colle di Tramazzo (Portico e San Benedetto)"
  },
  {
   "rel": 4030079,
@@ -530,8 +541,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Bocconi",
-   "kind": "tag",
+   "name": "Valbura",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -576,8 +587,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-cascata-della-brusia-bocconi-423",
-  "slug": "bocconi-from-cascata-della-brusia",
-  "area": "Cascata della Brusia – Bocconi (Portico e San Benedetto)"
+  "slug": "valbura-from-cascata-della-brusia",
+  "area": "Cascata della Brusia – Valbura (Portico e San Benedetto)"
  },
  {
   "rel": 4030225,
@@ -594,8 +605,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Premilcuore",
-   "kind": "tag",
+   "name": "La Macchia",
+   "kind": "place",
    "it": null
   },
   "via": [
@@ -619,7 +630,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 23,
+  "shade": 54,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 4925,
   "t3m": 0,
   "lanePct": 9,
@@ -658,8 +670,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-palazzo-saitta-premilcuore-313",
-  "slug": "premilcuore-from-palazzo-saitta",
-  "area": "Palazzo Saitta – Premilcuore (Premilcuore)"
+  "slug": "la-macchia-from-palazzo-saitta",
+  "area": "Palazzo Saitta – La Macchia (Premilcuore)"
  },
  {
   "rel": 4030227,
@@ -727,7 +739,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 25,
+  "shade": 64,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 16,
@@ -784,8 +797,8 @@
    "parking": false
   },
   "dest": {
-   "name": "San Benedetto in Alpe",
-   "kind": "tag",
+   "name": "Pian delle Tavole",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -800,7 +813,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 25,
+  "shade": 62,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 3875,
   "t3m": 0,
   "lanePct": 7,
@@ -837,10 +851,23 @@
   "pool": "casentino",
   "rev": true,
   "checked": "14 Dec 2026",
-  "photo": null,
+  "photo": {
+   "platform": "mapillary",
+   "local": "apennines-casetta-san-benedetto-in-alpe-417-san-benedetto-track.jpg",
+   "creator": "mircozorzo",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "sourcePage": "https://www.mapillary.com/app/?pKey=1530787885464051",
+   "date": "2026-07-27",
+   "distance": 2,
+   "alt": "A stony track running between leafy green bushes and trees in summer",
+   "credit": "The track through the woods near San Benedetto in Alpe",
+   "altIt": "Una pista sassosa tra cespugli e alberi verdi e frondosi d’estate",
+   "creditIt": "La pista nel bosco vicino a San Benedetto in Alpe"
+  },
   "id": "apennines-casetta-san-benedetto-in-alpe-417",
-  "slug": "san-benedetto-in-alpe-from-casetta",
-  "area": "Casetta – San Benedetto in Alpe (Portico e San Benedetto)"
+  "slug": "pian-delle-tavole-from-casetta",
+  "area": "Casetta – Pian delle Tavole (Portico e San Benedetto)"
  },
  {
   "rel": 4036898,
@@ -869,7 +896,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 1,
+  "shade": 98,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 4050,
   "t3m": 0,
   "lanePct": 0,
@@ -1044,7 +1072,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 11,
+  "shade": 73,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 2375,
   "t3m": 0,
   "lanePct": 5,
@@ -1109,8 +1138,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Corniolo",
-   "kind": "tag",
+   "name": "San Paolo in Alpe",
+   "kind": "place",
    "it": null
   },
   "via": [
@@ -1129,7 +1158,8 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 27,
+  "shade": 72,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 3625,
   "t3m": 0,
   "lanePct": 0,
@@ -1166,10 +1196,23 @@
   "pool": "casentino",
   "rev": true,
   "checked": "14 Dec 2026",
-  "photo": null,
+  "photo": {
+   "platform": "commons",
+   "local": "apennines-poggiolino-corniolo-257-poggiolino-ridges.jpg",
+   "creator": "Nicola Andrucci",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:San_paolo_in_Alpe_(Santa_Sofia).jpg",
+   "date": "2017-04-24",
+   "distance": 1,
+   "alt": "Wooded hills and a clearing with pines, below a long mountain ridge",
+   "credit": "The wooded ridges above Corniolo from the Poggiolino",
+   "altIt": "Colline boscose e una radura con pini, sotto un lungo crinale montuoso",
+   "creditIt": "I crinali boscosi sopra Corniolo dal Poggiolino"
+  },
   "id": "apennines-poggiolino-corniolo-257",
-  "slug": "corniolo-from-poggiolino",
-  "area": "Poggiolino – Corniolo (Santa Sofia)"
+  "slug": "san-paolo-in-alpe-from-poggiolino",
+  "area": "Poggiolino – San Paolo in Alpe (Santa Sofia)"
  },
  {
   "rel": 4036921,
@@ -1202,7 +1245,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 12,
+  "shade": 61,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 1525,
   "t3m": 0,
   "lanePct": 6,
@@ -1266,7 +1310,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 79,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 2675,
   "t3m": 0,
   "lanePct": 0,
@@ -1330,7 +1375,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 27,
+  "shade": 85,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 3575,
   "t3m": 0,
   "lanePct": 0,
@@ -1407,7 +1453,8 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 74,
+  "shade": 42,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 25,
   "t3m": 0,
   "lanePct": 10,
@@ -1464,8 +1511,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Fantella",
-   "kind": "tag",
+   "name": "Campostroni",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -1499,8 +1546,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-santa-maria-in-fantella-fantella-335",
-  "slug": "fantella-from-santa-maria-in-fantella",
-  "area": "Santa Maria in Fantella – Fantella (Premilcuore)"
+  "slug": "campostroni-from-santa-maria-in-fantella",
+  "area": "Santa Maria in Fantella – Campostroni (Premilcuore)"
  },
  {
   "rel": 4040775,
@@ -1524,7 +1571,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 60,
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)",
   "t2m": 975,
   "t3m": 0,
   "lanePct": 0,
@@ -1583,18 +1631,19 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Molino Pratovecchio",
+   "name": "Cà di Veroli",
    "parking": false
   },
   "dest": {
-   "name": "Cà di Veroli",
-   "kind": "tag",
+   "name": "Rio Petroso",
+   "kind": "place",
    "it": null
   },
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 87,
+  "shade": 69,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 5525,
   "t3m": 0,
   "lanePct": 0,
@@ -1622,8 +1671,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-molino-pratovecchio-ca-di-veroli-203",
-  "slug": "ca-di-veroli-from-molino-pratovecchio",
-  "area": "Molino Pratovecchio – Cà di Veroli (Bagno di Romagna)"
+  "slug": "rio-petroso-from-ca-di-veroli",
+  "area": "Cà di Veroli – Rio Petroso (Bagno di Romagna)"
  },
  {
   "rel": 4041282,
@@ -1640,8 +1689,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Casanova Dell'Alpe",
-   "kind": "tag",
+   "name": "Ridracoli",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -1664,7 +1713,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 97,
+  "shade": 69,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 4875,
   "t3m": 0,
   "lanePct": 2,
@@ -1709,8 +1759,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-chiesa-di-santa-maria-del-carmine-casanova-dell-alpe-231",
-  "slug": "casanova-dell-alpe-from-chiesa-di-santa-maria-del-carmine",
-  "area": "Chiesa di Santa Maria del Carmine – Casanova Dell'Alpe (Bagno di Romagna)"
+  "slug": "ridracoli-from-chiesa-di-santa-maria-del-carmine",
+  "area": "Chiesa di Santa Maria del Carmine – Ridracoli (Bagno di Romagna)"
  },
  {
   "rel": 4847166,
@@ -1789,12 +1839,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Le Valli",
+   "name": "Ponte del Gorgolaio",
    "parking": false
   },
   "dest": {
-   "name": "I Poggioli",
-   "kind": "place=isolated_dwelling",
+   "name": "Le Valli",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1805,7 +1855,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 94,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 0,
@@ -1844,8 +1895,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-le-valli-i-poggioli-339",
-  "slug": "i-poggioli-from-le-valli",
-  "area": "Le Valli – I Poggioli (Premilcuore)"
+  "slug": "le-valli-from-ponte-del-gorgolaio",
+  "area": "Ponte del Gorgolaio – Le Valli (Premilcuore)"
  },
  {
   "rel": 4863941,
@@ -1862,8 +1913,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Pianetto",
-   "kind": "tag",
+   "name": "Montellero di Sotto",
+   "kind": "place",
    "it": null
   },
   "via": [
@@ -1910,8 +1961,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-chiesa-di-santa-maria-dei-miracoli-pianetto-b3i",
-  "slug": "pianetto-from-chiesa-di-santa-maria-dei-miracoli",
-  "area": "Chiesa di Santa Maria dei Miracoli – Pianetto (Galeata)"
+  "slug": "montellero-di-sotto-from-chiesa-di-santa-maria-dei-miracoli",
+  "area": "Chiesa di Santa Maria dei Miracoli – Montellero di Sotto (Galeata)"
  },
  {
   "rel": 4864006,
@@ -1940,7 +1991,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 46,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 25,
   "t3m": 0,
   "lanePct": 16,
@@ -1998,7 +2050,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 86,
+  "shade": 42,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 625,
   "t3m": 0,
   "lanePct": 18,
@@ -2047,7 +2100,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 78,
+  "shade": 33,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 33,
@@ -2146,8 +2200,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Valogna",
-   "kind": "tag",
+   "name": "Poggio Biancarda",
+   "kind": "natural=peak",
    "it": null
   },
   "via": [],
@@ -2181,8 +2235,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-casa-valogna-valogna-171a",
-  "slug": "valogna-from-casa-valogna",
-  "area": "Casa Valogna – Valogna (Verghereto)"
+  "slug": "poggio-biancarda-from-casa-valogna",
+  "area": "Casa Valogna – Poggio Biancarda (Verghereto)"
  },
  {
   "rel": 10040100,
@@ -2321,7 +2375,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 31,
+  "shade": 56,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 10,
@@ -2387,7 +2442,8 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 99,
+  "shade": 58,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 1,
@@ -2433,8 +2489,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Larciano",
-   "kind": "tag",
+   "name": "Bagno di Romagna",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -2468,8 +2524,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-castello-di-larciano-larciano-167b",
-  "slug": "larciano-from-castello-di-larciano",
-  "area": "Castello di Larciano – Larciano (Bagno di Romagna)"
+  "slug": "bagno-di-romagna-from-castello-di-larciano",
+  "area": "Castello di Larciano – Bagno di Romagna (Bagno di Romagna)"
  },
  {
   "rel": 12210948,
@@ -2493,7 +2549,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 31,
+  "shade": 83,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 0,
@@ -2569,7 +2626,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 50,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 200,
   "t3m": 0,
   "lanePct": 32,
@@ -2643,7 +2701,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 64,
+  "shade": 44,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 675,
   "t3m": 0,
   "lanePct": 32,
@@ -2697,7 +2756,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 77,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 3275,
   "t3m": 0,
   "lanePct": 4,
@@ -2831,7 +2891,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 89,
+  "shade": 65,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 25,
   "t3m": 0,
   "lanePct": 24,
@@ -2916,11 +2977,11 @@
   "parks": [],
   "parkLead": false,
   "overlap": 0,
-  "km": 8.03,
-  "km1": 8.03,
+  "km": 8.21,
+  "km1": 8.21,
   "up": 598,
   "up1": 598,
-  "timeMin": 247,
+  "timeMin": 250,
   "emin": 692,
   "emax": 1290,
   "e0": 692,
@@ -2956,8 +3017,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Valbona",
-   "kind": "tag",
+   "name": "Casa Findone",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2968,7 +3029,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 98,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 0,
@@ -3003,8 +3065,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-casa-donnini-valbona-835b",
-  "slug": "valbona-from-casa-donnini",
-  "area": "Casa Donnini – Valbona (Berceto)"
+  "slug": "casa-findone-from-casa-donnini",
+  "area": "Casa Donnini – Casa Findone (Berceto)"
  },
  {
   "rel": 3154793,
@@ -3031,7 +3093,8 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 60,
+  "shade": 71,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 18,
@@ -3276,8 +3339,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Ca' Pittori",
-   "kind": "tag",
+   "name": "Villa Boschini",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -3311,8 +3374,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-maesta-di-varone-ca-pittori-822a",
-  "slug": "ca-pittori-from-maesta-di-varone",
-  "area": "Maestà di Varone – Ca' Pittori (Pellegrino Parmense)"
+  "slug": "villa-boschini-from-maesta-di-varone",
+  "area": "Maestà di Varone – Villa Boschini (Pellegrino Parmense)"
  },
  {
   "rel": 8672552,
@@ -3336,7 +3399,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 50,
+  "shade": 62,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 37,
@@ -3432,12 +3496,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Vallombraia",
+   "name": "Baracca di Malanotte",
    "parking": true
   },
   "dest": {
-   "name": "Baracca (Costa di Malanotte)",
-   "kind": "tag",
+   "name": "Vallombraria",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -3471,8 +3535,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-vallombraia-baracca-costa-di-malanotte-859",
-  "slug": "baracca-costa-di-malanotte-from-vallombraia",
-  "area": "Vallombraia – Baracca (Costa di Malanotte) (Tornolo)"
+  "slug": "vallombraria-from-baracca-di-malanotte",
+  "area": "Baracca di Malanotte – Vallombraria (Tornolo)"
  },
  {
   "rel": 9954217,
@@ -3505,7 +3569,8 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 21,
+  "shade": 50,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 0,
   "t3m": 0,
   "lanePct": 22,
@@ -3558,7 +3623,8 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 10,
+  "shade": 48,
+  "shadeFrom": "judged on official aerial photos (25 December 2026)",
   "t2m": 1075,
   "t3m": 0,
   "lanePct": 0,

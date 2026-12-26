@@ -12,13 +12,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Boleto",
+   "name": "Santuario della Madonna del Sasso",
    "parking": true
   },
   "dest": {
-   "name": "Santuario della Madonna del Sasso",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path T36 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero T36"
   },
   "via": [
    {
@@ -63,15 +63,16 @@
   "e1": 789,
   "src": "survey:CAI",
   "id": "piedmont-boleto-santuario-della-madonna-del-sasso",
-  "slug": "santuario-della-madonna-del-sasso-from-boleto",
-  "area": "Boleto – Santuario della Madonna del Sasso (Madonna del Sasso)",
+  "slug": "santuario-della-madonna-del-sasso-to-path-t36-junction",
+  "area": "Santuario della Madonna del Sasso – path T36 junction (Madonna del Sasso)",
   "valley": "Lago d'Orta",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Santuario della Madonna del Sasso to the path T36 junction"
  },
  {
   "rel": 14674653,
@@ -90,9 +91,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Chiesa di Sant'Antonio Abate",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path 156 junction near Avolasio",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 156 presso Avolasio"
   },
   "via": [
    {
@@ -109,7 +110,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 68,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -133,15 +134,17 @@
   "e1": 727,
   "src": "survey:CAI",
   "id": "lombardy-vedeseta-chiesa-di-sant-antonio-abate",
-  "slug": "chiesa-di-sant-antonio-abate-from-vedeseta",
-  "area": "Vedeseta – Chiesa di Sant'Antonio Abate (Vedeseta)",
+  "slug": "vedeseta-to-path-156-junction-near-avolasio",
+  "area": "Vedeseta – path 156 junction near Avolasio (Vedeseta)",
   "valley": "Val Taleggio",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Vedeseta to the path 156 junction near Avolasio",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 6651125,
@@ -160,9 +163,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Chiesa di San Secondo",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path 111 junction near Rio Stassone",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 111 presso il Rio Stassone"
   },
   "via": [
    {
@@ -198,15 +201,16 @@
   "e1": 1152,
   "src": "Provincia di Alessandria;survey:CAI",
   "id": "piedmont-lunassi-chiesa-di-san-secondo",
-  "slug": "chiesa-di-san-secondo-from-lunassi",
-  "area": "Lunassi – Chiesa di San Secondo (Fabbrica Curone)",
+  "slug": "lunassi-to-path-111-junction-near-rio-stassone",
+  "area": "Lunassi – path 111 junction near Rio Stassone (Fabbrica Curone)",
   "valley": "Val Borbera – Monte Giarolo",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Lunassi to the path 111 junction near Rio Stassone"
  },
  {
   "rel": 15913190,
@@ -454,21 +458,15 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Pian della Palla",
+   "name": "Colle di Zambla",
    "parking": false
   },
   "dest": {
-   "name": "Colle di Zambla",
-   "kind": "nearest-osm natural=saddle",
+   "name": "Pian della Palla",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
-   {
-    "name": "Colle di Zambla",
-    "it": null,
-    "kind": "natural=saddle",
-    "at": 0
-   },
    {
     "name": "Passo della Crocetta",
     "it": null,
@@ -489,7 +487,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 68,
   "lanePct": 6,
   "mainm": 0,
   "trackPct": 94,
@@ -513,15 +511,16 @@
   "e1": 1271,
   "src": "survey:CAI",
   "id": "lombardy-pian-della-palla-colle-di-zambla",
-  "slug": "colle-di-zambla-from-pian-della-palla",
-  "area": "Pian della Palla – Colle di Zambla (Oltre il Colle)",
+  "slug": "pian-della-palla-from-colle-di-zambla",
+  "area": "Colle di Zambla – Pian della Palla (Oltre il Colle)",
   "valley": "Val Serina",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13605557,
@@ -540,8 +539,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella di San Rocco",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Colla di Casotto",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -590,8 +589,8 @@
   "e1": 1359,
   "src": "survey:CAI",
   "id": "piedmont-borgo-di-valcasotto-cappella-di-san-rocco",
-  "slug": "cappella-di-san-rocco-from-borgo-di-valcasotto",
-  "area": "Borgo di Valcasotto – Cappella di San Rocco (Pamparato)",
+  "slug": "colla-di-casotto-from-borgo-di-valcasotto",
+  "area": "Borgo di Valcasotto – Colla di Casotto (Pamparato)",
   "valley": "Val Tanaro",
   "parkKeys": [],
   "n2k": null,
@@ -617,8 +616,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Macugnaga",
-   "kind": "nearest-osm place=village",
+   "name": "Alpe Sonobierg",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -627,12 +626,6 @@
     "it": null,
     "kind": "building",
     "at": 144
-   },
-   {
-    "name": "Alpe Sonobierg",
-    "it": null,
-    "kind": "building",
-    "at": 198
    }
   ],
   "water": [],
@@ -661,8 +654,8 @@
   "e1": 1870,
   "src": "survey:CAI",
   "id": "piedmont-staffa-macugnaga",
-  "slug": "macugnaga-from-staffa",
-  "area": "Staffa – Macugnaga (Macugnaga)",
+  "slug": "alpe-sonobierg-from-staffa",
+  "area": "Staffa – Alpe Sonobierg (Macugnaga)",
   "valley": "Macugnaga – Valle Anzasca",
   "parkKeys": [],
   "n2k": null,
@@ -688,8 +681,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Chiesa parrocchiale di San Tommaso Apostolo",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Alpe Rusa",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -724,8 +717,8 @@
   "e1": 901,
   "src": "survey:CAI",
   "id": "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo",
-  "slug": "chiesa-parrocchiale-di-san-tommaso-apostolo-from-montebuglio",
-  "area": "Montebuglio – Chiesa parrocchiale di San Tommaso Apostolo (Casale Corte Cerro)",
+  "slug": "alpe-rusa-from-montebuglio",
+  "area": "Montebuglio – Alpe Rusa (Casale Corte Cerro)",
   "valley": "Lago di Mergozzo – Lake Maggiore",
   "parkKeys": [],
   "n2k": null,
@@ -751,8 +744,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Cappella di San Giacomo",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Lago di Brusson",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -795,8 +788,8 @@
   "e1": 1281,
   "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
   "id": "aosta-arcesaz-cappella-di-san-giacomo",
-  "slug": "cappella-di-san-giacomo-from-arcesaz",
-  "area": "Arcésaz – Cappella di San Giacomo (Brusson)",
+  "slug": "lago-di-brusson-from-arcesaz",
+  "area": "Arcésaz – Lago di Brusson (Brusson)",
   "valley": "Ayas – Gressoney",
   "parkKeys": [],
   "n2k": null,
@@ -822,9 +815,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Prese di Mezzo",
-   "kind": "nearest-osm place=isolated_dwelling",
-   "it": null
+   "name": "the path 409 junction near Rifugio Brunello",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 409 presso il Rifugio Brunello"
   },
   "via": [
    {
@@ -860,15 +853,16 @@
   "e1": 1105,
   "src": "survey:CAI",
   "id": "piedmont-prese-damon-prese-di-mezzo",
-  "slug": "prese-di-mezzo-from-prese-damon",
-  "area": "Prese Damon – Prese di Mezzo (Giaveno)",
+  "slug": "prese-damon-to-path-409-junction-near-rifugio-brunello",
+  "area": "Prese Damon – path 409 junction near Rifugio Brunello (Giaveno)",
   "valley": "Val di Susa",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Prese Damon to the path 409 junction near Rifugio Brunello"
  },
  {
   "rel": 7760912,
@@ -887,9 +881,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Oratorio di Sant'Antonio Abate",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path E28 junction near Alpe Castelletto Cravile",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero E28 presso l’Alpe Castelletto Cravile"
   },
   "via": [
    {
@@ -940,15 +934,16 @@
   "e1": 1612,
   "src": "survey:CAI",
   "id": "piedmont-piaro-oratorio-di-sant-antonio-abate",
-  "slug": "oratorio-di-sant-antonio-abate-from-piaro",
-  "area": "Piaro – Oratorio di Sant'Antonio Abate (Campiglia Cervo)",
+  "slug": "piaro-to-path-e28-junction-near-alpe-castelletto-cravile",
+  "area": "Piaro – path E28 junction near Alpe Castelletto Cravile (Campiglia Cervo)",
   "valley": "Biella valleys",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Piaro to the path E28 junction near Alpe Castelletto Cravile"
  },
  {
   "rel": 11919408,
@@ -967,9 +962,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Parrocchiale di Sant'Antonio Abate",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path V41 junction near Meire Giaset",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero V41 presso Meire Giaset"
   },
   "via": [
    {
@@ -1020,15 +1015,16 @@
   "e1": 1406,
   "src": "survey:CAI",
   "id": "piedmont-calcinere-parrocchiale-di-sant-antonio-abate",
-  "slug": "parrocchiale-di-sant-antonio-abate-from-calcinere",
-  "area": "Calcinere – Parrocchiale di Sant'Antonio Abate (Paesana)",
+  "slug": "calcinere-to-path-v41-junction-near-meire-giaset",
+  "area": "Calcinere – path V41 junction near Meire Giaset (Paesana)",
   "valley": "Valle Po – Varaita",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Calcinere to the path V41 junction near Meire Giaset"
  },
  {
   "rel": 8028731,
@@ -1047,9 +1043,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella Fina",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path P02 junction below Monte Todum",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero P02 sotto il Monte Todum"
   },
   "via": [
    {
@@ -1066,7 +1062,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 68,
@@ -1091,15 +1087,17 @@
   "e1": 1166,
   "src": "survey:CAI",
   "id": "piedmont-alpe-colletta-cappella-fina",
-  "slug": "cappella-fina-from-alpe-colletta",
-  "area": "Alpe Colletta – Cappella Fina (Miazzina)",
+  "slug": "alpe-colletta-to-path-p02-junction-below-monte-todum",
+  "area": "Alpe Colletta – path P02 junction below Monte Todum (Miazzina)",
   "valley": "Lago di Mergozzo – Lake Maggiore",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Alpe Colletta to the path P02 junction below Monte Todum",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7610968,
@@ -1118,9 +1116,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella Maria Immacolata",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path 569 junction near Le Muande",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 569 presso Le Muande"
   },
   "via": [
    {
@@ -1149,7 +1147,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 84,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -1173,15 +1171,17 @@
   "e1": 1011,
   "src": "survey:CAI",
   "id": "piedmont-pratobotrile-cappella-maria-immacolata",
-  "slug": "cappella-maria-immacolata-from-pratobotrile",
-  "area": "Pratobotrile – Cappella Maria Immacolata (Condove)",
+  "slug": "pratobotrile-to-path-569-junction-near-le-muande",
+  "area": "Pratobotrile – path 569 junction near Le Muande (Condove)",
   "valley": "Val di Susa",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Pratobotrile to the path 569 junction near Le Muande",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12700844,
@@ -1200,8 +1200,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Immacolata Concezione di Maria",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Amburnet",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1270,8 +1270,8 @@
   "e1": 1488,
   "src": "survey:CAI",
   "id": "piedmont-sant-antonio-immacolata-concezione-di-maria",
-  "slug": "immacolata-concezione-di-maria-from-sant-antonio",
-  "area": "Sant'Antonio – Immacolata Concezione di Maria (Chiomonte)",
+  "slug": "amburnet-from-sant-antonio",
+  "area": "Sant'Antonio – Amburnet (Chiomonte)",
   "valley": "Val di Susa",
   "parkKeys": [],
   "n2k": null,
@@ -1297,8 +1297,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Maria Vergine Assunta",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Meira Pritallo",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1356,8 +1356,8 @@
   "e1": 1131,
   "src": "survey:CAI",
   "id": "piedmont-venasca-maria-vergine-assunta",
-  "slug": "maria-vergine-assunta-from-venasca",
-  "area": "Venasca – Maria Vergine Assunta (Venasca)",
+  "slug": "meira-pritallo-from-venasca",
+  "area": "Venasca – Meira Pritallo (Venasca)",
   "valley": "Valle Maira",
   "parkKeys": [],
   "n2k": null,
@@ -1383,8 +1383,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Chiesa parrocchiale di San Pantaleone",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Ollomont",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1449,8 +1449,8 @@
   "e1": 1350,
   "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
   "id": "aosta-valpelline-chiesa-parrocchiale-di-san-pantaleone",
-  "slug": "chiesa-parrocchiale-di-san-pantaleone-from-valpelline",
-  "area": "Valpelline – Chiesa parrocchiale di San Pantaleone (Valpelline)",
+  "slug": "ollomont-from-valpelline",
+  "area": "Valpelline – Ollomont (Valpelline)",
   "valley": "Valpelline – Ollomont",
   "parkKeys": [],
   "n2k": null,
@@ -1476,8 +1476,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Chiesa del Sassello",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Uzza",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1515,8 +1515,8 @@
   "e1": 1319,
   "src": "survey:CAI;REL;survey:CAIOSM",
   "id": "lombardy-piazza-del-santuario-chiesa-del-sassello",
-  "slug": "chiesa-del-sassello-from-piazza-del-santuario",
-  "area": "Piazza del Santuario – Chiesa del Sassello (Bormio)",
+  "slug": "uzza-from-piazza-del-santuario",
+  "area": "Piazza del Santuario – Uzza (Bormio)",
   "valley": "Bormio – Livigno",
   "parkKeys": [],
   "n2k": [],
@@ -1542,9 +1542,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Santuario Maria Santissima Assunta in Monte Oliveto",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path 701 junction near Ducone Alto",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 701 presso Ducone Alto"
   },
   "via": [],
   "water": [],
@@ -1574,15 +1574,16 @@
   "e1": 754,
   "src": "survey:CAI",
   "id": "lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto",
-  "slug": "santuario-maria-santissima-assunta-in-monte-oliveto-from-vilmorone",
-  "area": "Vilmorone – Santuario Maria Santissima Assunta in Monte Oliveto (Adrara San Martino)",
+  "slug": "vilmorone-to-path-701-junction-near-ducone-alto",
+  "area": "Vilmorone – path 701 junction near Ducone Alto (Adrara San Martino)",
   "valley": "Val Cavallina",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Vilmorone to the path 701 junction near Ducone Alto"
  },
  {
   "rel": 7587849,
@@ -1672,9 +1673,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Elva",
-   "kind": "nearest-osm place=village",
-   "it": null
+   "name": "the path T23 junction near Colle Terziere",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero T23 presso il Colle Terziere"
   },
   "via": [],
   "water": [
@@ -1712,15 +1713,16 @@
   "e1": 2271,
   "src": "survey:CAI",
   "id": "piedmont-serre-elva",
-  "slug": "elva-from-serre",
-  "area": "Serre – Elva (Elva)",
+  "slug": "serre-to-path-t23-junction-near-colle-terziere",
+  "area": "Serre – path T23 junction near Colle Terziere (Elva)",
   "valley": "Valle Maira",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Serre to the path T23 junction near Colle Terziere"
  },
  {
   "rel": 15014051,
@@ -1739,8 +1741,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Chiesa parrocchiale Maria Vergine Assunta",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Grange Serri Soprano",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1777,8 +1779,8 @@
   "e1": 1878,
   "src": "survey:CAI",
   "id": "piedmont-acceglio-chiesa-parrocchiale-maria-vergine-assunta",
-  "slug": "chiesa-parrocchiale-maria-vergine-assunta-from-acceglio",
-  "area": "Acceglio – Chiesa parrocchiale Maria Vergine Assunta (Acceglio)",
+  "slug": "grange-serri-soprano-from-acceglio",
+  "area": "Acceglio – Grange Serri Soprano (Acceglio)",
   "valley": "Valle Maira",
   "parkKeys": [],
   "n2k": null,
@@ -1804,9 +1806,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Madonna della Cintura",
-   "kind": "nearest-osm historic=wayside_shrine",
-   "it": null
+   "name": "the path VH2 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero VH2"
   },
   "via": [
    {
@@ -1842,15 +1844,16 @@
   "e1": 655,
   "src": "survey:CAI",
   "id": "piedmont-monte-madonna-della-cintura",
-  "slug": "madonna-della-cintura-from-monte",
-  "area": "Monte – Madonna della Cintura (Massino Visconti)",
+  "slug": "monte-to-path-vh2-junction",
+  "area": "Monte – path VH2 junction (Massino Visconti)",
   "valley": "Lago d'Orta",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Monte to the path VH2 junction"
  },
  {
   "rel": 14982588,
@@ -1869,9 +1872,9 @@
    "parking": true
   },
   "dest": {
-   "name": "Chiesa parrocchiale di Sant'Eufemia Martire",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path 388 junction above San Pietro",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 388 sopra San Pietro"
   },
   "via": [
    {
@@ -1930,15 +1933,16 @@
   "e1": 925,
   "src": "survey:CAI;REL;survey:CAIOSM",
   "id": "lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire",
-  "slug": "chiesa-parrocchiale-di-sant-eufemia-martire-from-teglio",
-  "area": "Teglio – Chiesa parrocchiale di Sant'Eufemia Martire (Teglio)",
+  "slug": "teglio-to-path-388-junction-above-san-pietro",
+  "area": "Teglio – path 388 junction above San Pietro (Teglio)",
   "valley": "Valtellina",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Teglio to the path 388 junction above San Pietro"
  },
  {
   "rel": 16685412,
@@ -1957,9 +1961,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Chiesa di San Marco",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path H53 junction near Villaggio La Baita",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero H53 presso il Villaggio La Baita"
   },
   "via": [
    {
@@ -1971,7 +1975,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 72,
   "lanePct": 11,
   "mainm": 0,
   "trackPct": 2,
@@ -1996,15 +2000,17 @@
   "e1": 1002,
   "src": "survey:CAI",
   "id": "lombardy-miragolo-san-marco-chiesa-di-san-marco",
-  "slug": "chiesa-di-san-marco-from-miragolo-san-marco",
-  "area": "Miragolo San Marco – Chiesa di San Marco (Zogno)",
+  "slug": "miragolo-san-marco-to-path-h53-junction-near-villaggio-la-baita",
+  "area": "Miragolo San Marco – path H53 junction near Villaggio La Baita (Zogno)",
   "valley": "Val Brembana",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Miragolo San Marco to the path H53 junction near Villaggio La Baita",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13329612,
@@ -2023,9 +2029,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella di Santa Caterina",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path B02 junction near Rocca Gasa",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero B02 presso Rocca Gasa"
   },
   "via": [
    {
@@ -2037,7 +2043,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 6,
+  "shade": 84,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 15,
@@ -2061,15 +2067,17 @@
   "e1": 1261,
   "src": "survey:CAI",
   "id": "piedmont-crivella-cappella-di-santa-caterina",
-  "slug": "cappella-di-santa-caterina-from-crivella",
-  "area": "Crivella – Cappella di Santa Caterina (Viola)",
+  "slug": "crivella-to-path-b02-junction-near-rocca-gasa",
+  "area": "Crivella – path B02 junction near Rocca Gasa (Viola)",
   "valley": "Val Tanaro",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Crivella to the path B02 junction near Rocca Gasa",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 9326003,
@@ -2088,8 +2096,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Madonna della Cintura tra Santi",
-   "kind": "nearest-osm historic=wayside_shrine",
+   "name": "Case Ronchi",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2126,8 +2134,8 @@
   "e1": 737,
   "src": "survey:CAI",
   "id": "piedmont-gulo-madonna-della-cintura-tra-santi",
-  "slug": "madonna-della-cintura-tra-santi-from-gulo",
-  "area": "Gulo – Madonna della Cintura tra Santi (Pieve Vergonte)",
+  "slug": "case-ronchi-from-gulo",
+  "area": "Gulo – Case Ronchi (Pieve Vergonte)",
   "valley": "Macugnaga – Valle Anzasca",
   "parkKeys": [],
   "n2k": null,
@@ -2153,8 +2161,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Oratorio della Santissima Trinità",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Ronchi",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2191,8 +2199,8 @@
   "e1": 1094,
   "src": "survey:CAI",
   "id": "piedmont-otra-oratorio-della-santissima-trinita",
-  "slug": "oratorio-della-santissima-trinita-from-otra",
-  "area": "Otra – Oratorio della Santissima Trinità (Campertogno)",
+  "slug": "ronchi-from-otra",
+  "area": "Otra – Ronchi (Campertogno)",
   "valley": "Valsesia",
   "parkKeys": [],
   "n2k": null,
@@ -2218,9 +2226,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Oratorio di San Bernardo",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path L01 junction near Capomosso",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero L01 presso Capomosso"
   },
   "via": [
    {
@@ -2267,15 +2275,16 @@
   "e1": 799,
   "src": "survey:CAI",
   "id": "piedmont-boschi-oratorio-di-san-bernardo",
-  "slug": "oratorio-di-san-bernardo-from-boschi",
-  "area": "Boschi – Oratorio di San Bernardo (Valdilana)",
+  "slug": "boschi-to-path-l01-junction-near-capomosso",
+  "area": "Boschi – path L01 junction near Capomosso (Valdilana)",
   "valley": "Biella valleys",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Boschi to the path L01 junction near Capomosso"
  },
  {
   "rel": 7615762,
@@ -2294,9 +2303,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Rifugio Rocca Sella",
-   "kind": "nearest-osm tourism=alpine_hut",
-   "it": null
+   "name": "the path 571 junction near Le Muande",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 571 presso Le Muande"
   },
   "via": [
    {
@@ -2372,15 +2381,16 @@
   "e1": 966,
   "src": "survey:CAI",
   "id": "piedmont-celle-rifugio-rocca-sella",
-  "slug": "rifugio-rocca-sella-from-celle",
-  "area": "Celle – Rifugio Rocca Sella (Caprie)",
+  "slug": "celle-to-path-571-junction-near-le-muande",
+  "area": "Celle – path 571 junction near Le Muande (Caprie)",
   "valley": "Val di Susa",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Celle to the path 571 junction near Le Muande"
  },
  {
   "rel": 14097794,
@@ -2399,9 +2409,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Immacolata Concezione",
-   "kind": "nearest-osm historic=wayside_shrine",
-   "it": null
+   "name": "the path D98 junction near Alpe Oriaccia",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero D98 presso l’Alpe Oriaccia"
   },
   "via": [],
   "water": [
@@ -2435,15 +2445,16 @@
   "e1": 1615,
   "src": "survey:CAI",
   "id": "piedmont-la-gomba-immacolata-concezione",
-  "slug": "immacolata-concezione-from-la-gomba",
-  "area": "La Gomba – Immacolata Concezione (Bognanco)",
+  "slug": "la-gomba-to-path-d98-junction-near-alpe-oriaccia",
+  "area": "La Gomba – path D98 junction near Alpe Oriaccia (Bognanco)",
   "valley": "Ossola",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "La Gomba to the path D98 junction near Alpe Oriaccia"
  },
  {
   "rel": 16774932,
@@ -2462,8 +2473,8 @@
    "parking": true
   },
   "dest": {
-   "name": "San Sebastiano",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Baciasse",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2505,8 +2516,8 @@
   "e1": 783,
   "src": "survey:CAI",
   "id": "piedmont-arnodera-san-sebastiano",
-  "slug": "san-sebastiano-from-arnodera",
-  "area": "Arnodera – San Sebastiano (Gravere)",
+  "slug": "baciasse-from-arnodera",
+  "area": "Arnodera – Baciasse (Gravere)",
   "valley": "Val di Susa",
   "parkKeys": [],
   "n2k": null,
@@ -2532,9 +2543,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Madonna del Sangue di Re",
-   "kind": "nearest-osm historic=wayside_shrine",
-   "it": null
+   "name": "the path D98 junction near Alpe Oriaccia",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero D98 presso l’Alpe Oriaccia"
   },
   "via": [],
   "water": [
@@ -2572,15 +2583,16 @@
   "e1": 1583,
   "src": "survey:CAI",
   "id": "piedmont-pizzanco-madonna-del-sangue-di-re",
-  "slug": "madonna-del-sangue-di-re-from-pizzanco",
-  "area": "Pizzanco – Madonna del Sangue di Re (Bognanco)",
+  "slug": "pizzanco-to-path-d98-junction-near-alpe-oriaccia",
+  "area": "Pizzanco – path D98 junction near Alpe Oriaccia (Bognanco)",
   "valley": "Ossola",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Pizzanco to the path D98 junction near Alpe Oriaccia"
  },
  {
   "rel": 7576681,
@@ -2599,8 +2611,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Sant'Antonio di Padova",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Ritornato",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2672,8 +2684,8 @@
   "e1": 899,
   "src": "survey:CAI",
   "id": "piedmont-case-forcola-sant-antonio-di-padova",
-  "slug": "sant-antonio-di-padova-from-case-forcola",
-  "area": "Case Forcola – Sant'Antonio di Padova (Corio)",
+  "slug": "ritornato-from-case-forcola",
+  "area": "Case Forcola – Ritornato (Corio)",
   "valley": "Valli di Lanzo",
   "parkKeys": [],
   "n2k": null,
@@ -2699,9 +2711,9 @@
    "parking": true
   },
   "dest": {
-   "name": "Madonna degli Alpini",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path 636 junction near Alpe Falconera",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 636 presso Alpe Falconera"
   },
   "via": [
    {
@@ -2738,15 +2750,16 @@
   "e1": 864,
   "src": "survey:CAI",
   "id": "piedmont-pian-della-valle-madonna-degli-alpini",
-  "slug": "madonna-degli-alpini-from-pian-della-valle",
-  "area": "Pian della Valle – Madonna degli Alpini (Civiasco)",
+  "slug": "pian-della-valle-to-path-636-junction-near-alpe-falconera",
+  "area": "Pian della Valle – path 636 junction near Alpe Falconera (Civiasco)",
   "valley": "Valsesia",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Pian della Valle to the path 636 junction near Alpe Falconera"
  },
  {
   "rel": 12943990,
@@ -2765,8 +2778,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Oratorio di San Rocco",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Alpe Baulina",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2787,17 +2800,11 @@
     "it": null,
     "kind": "place=isolated_dwelling",
     "at": 212
-   },
-   {
-    "name": "Alpe Baulina",
-    "it": null,
-    "kind": "place=locality",
-    "at": 252
    }
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 66,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -2821,15 +2828,16 @@
   "e1": 755,
   "src": "survey:CAI",
   "id": "piedmont-pioi-oratorio-di-san-rocco",
-  "slug": "oratorio-di-san-rocco-from-pioi",
-  "area": "Pioi – Oratorio di San Rocco (Bognanco)",
+  "slug": "alpe-baulina-from-pioi",
+  "area": "Pioi – Alpe Baulina (Bognanco)",
   "valley": "Ossola",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14917571,
@@ -2848,8 +2856,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella San Bernardo",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Motta",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2864,12 +2872,6 @@
     "it": null,
     "kind": "amenity=place_of_worship",
     "at": 116
-   },
-   {
-    "name": "Motta",
-    "it": null,
-    "kind": "place=isolated_dwelling",
-    "at": 120
    }
   ],
   "water": [
@@ -2903,8 +2905,8 @@
   "e1": 1108,
   "src": "survey:CAI",
   "id": "piedmont-nova-cappella-san-bernardo",
-  "slug": "cappella-san-bernardo-from-nova",
-  "area": "Nova – Cappella San Bernardo (Valloriate)",
+  "slug": "motta-from-nova",
+  "area": "Nova – Motta (Valloriate)",
   "valley": "Valle Gesso – Marittime",
   "parkKeys": [],
   "n2k": null,
@@ -2930,8 +2932,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Sant'Anna",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Viviere",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2952,12 +2954,6 @@
     "it": null,
     "kind": "place=hamlet",
     "at": 59
-   },
-   {
-    "name": "Viviere",
-    "it": null,
-    "kind": "place=hamlet",
-    "at": 89
    }
   ],
   "water": [
@@ -2992,7 +2988,7 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 5.0,
+  "km": 5,
   "km1": 2.5,
   "up": 297,
   "up1": 297,
@@ -3003,8 +2999,8 @@
   "e1": 1792,
   "src": "survey:CAI",
   "id": "piedmont-chialvetta-sant-anna",
-  "slug": "sant-anna-from-chialvetta",
-  "area": "Chialvetta – Sant'Anna (Acceglio)",
+  "slug": "viviere-from-chialvetta",
+  "area": "Chialvetta – Viviere (Acceglio)",
   "valley": "Valle Maira",
   "parkKeys": [],
   "n2k": null,
@@ -3030,9 +3026,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Guelpa",
-   "kind": "nearest-osm place=hamlet",
-   "it": null
+   "name": "the path L71 junction near Alpe Carcheggio",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero L71 presso l’Alpe Carcheggio"
   },
   "via": [
    {
@@ -3062,7 +3058,7 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 3.0,
+  "km": 3,
   "km1": 1.5,
   "up": 62,
   "up1": 62,
@@ -3073,15 +3069,16 @@
   "e1": 888,
   "src": "survey:CAI",
   "id": "piedmont-falletti-guelpa",
-  "slug": "guelpa-from-falletti",
-  "area": "Falletti – Guelpa (Camandona)",
+  "slug": "falletti-to-path-l71-junction-near-alpe-carcheggio",
+  "area": "Falletti – path L71 junction near Alpe Carcheggio (Camandona)",
   "valley": "Biella valleys",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Falletti to the path L71 junction near Alpe Carcheggio"
  },
  {
   "rel": 13737639,
@@ -3100,8 +3097,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella Sant'Anna",
-   "kind": "nearest-osm amenity=place_of_worship",
+   "name": "Tetto Ghè",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3153,8 +3150,8 @@
   "e1": 890,
   "src": "survey:CAI",
   "id": "piedmont-tetto-vierm-cappella-sant-anna",
-  "slug": "cappella-sant-anna-from-tetto-vierm",
-  "area": "Tetto Vierm – Cappella Sant'Anna (Robilante)",
+  "slug": "tetto-ghe-from-tetto-vierm",
+  "area": "Tetto Vierm – Tetto Ghè (Robilante)",
   "valley": "Valle Vermenagna",
   "parkKeys": [],
   "n2k": null,
@@ -3194,7 +3191,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 37,
   "lanePct": 21,
   "mainm": 0,
   "trackPct": 6,
@@ -3226,7 +3223,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13685213,
@@ -3245,9 +3243,9 @@
    "parking": false
   },
   "dest": {
-   "name": "San Michele",
-   "kind": "nearest-osm historic=wayside_shrine",
-   "it": null
+   "name": "the path 715B junction near Cappella di Sant’Anna",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 715B presso la Cappella di Sant’Anna"
   },
   "via": [],
   "water": [],
@@ -3276,15 +3274,16 @@
   "e1": 1717,
   "src": "survey:CAI",
   "id": "piedmont-chateau-beaulard-san-michele",
-  "slug": "san-michele-from-chateau-beaulard",
-  "area": "Château Beaulard – San Michele (Oulx)",
+  "slug": "chateau-beaulard-to-path-715b-junction-near-cappella-di-sant-anna",
+  "area": "Château Beaulard – path 715B junction near Cappella di Sant’Anna (Oulx)",
   "valley": "Val di Susa",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Château Beaulard to the path 715B junction near Cappella di Sant’Anna"
  },
  {
   "rel": 7576209,
@@ -3303,9 +3302,9 @@
    "parking": true
   },
   "dest": {
-   "name": "Chiesa Parrocchiale Assunzione di Maria Vergine",
-   "kind": "nearest-osm amenity=place_of_worship",
-   "it": null
+   "name": "the path 418 junction near Madonna della Neve",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 418 presso la Madonna della Neve"
   },
   "via": [],
   "water": [],
@@ -3334,15 +3333,16 @@
   "e1": 859,
   "src": "survey:CAI",
   "id": "piedmont-rocca-canavese-chiesa-parrocchiale-assunzione-di-maria-vergin",
-  "slug": "chiesa-parrocchiale-assunzione-di-maria-vergine-from-rocca-canavese",
-  "area": "Rocca Canavese – Chiesa Parrocchiale Assunzione di Maria Vergine (Rocca Canavese)",
+  "slug": "rocca-canavese-to-path-418-junction-near-madonna-della-neve",
+  "area": "Rocca Canavese – path 418 junction near Madonna della Neve (Rocca Canavese)",
   "valley": "Valli di Lanzo",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Rocca Canavese to the path 418 junction near Madonna della Neve"
  },
  {
   "rel": 7656392,
@@ -3499,8 +3499,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Bivacco Fauniera",
-   "kind": "nearest-osm tourism=wilderness_hut",
+   "name": "Colle dal Nais",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3537,8 +3537,8 @@
   "e1": 2368,
   "src": "survey:CAI",
   "id": "piedmont-font-niera-bivacco-fauniera",
-  "slug": "bivacco-fauniera-from-font-niera",
-  "area": "Font Niera – Bivacco Fauniera (Castelmagno)",
+  "slug": "colle-dal-nais-from-font-niera",
+  "area": "Font Niera – Colle dal Nais (Castelmagno)",
   "valley": "Valle Stura",
   "parkKeys": [],
   "n2k": null,

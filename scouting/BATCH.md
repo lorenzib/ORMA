@@ -23,6 +23,11 @@ Before the tool, each batch needed its own hand-written generator, an Italian sc
 
 Pick steps with `--steps=records,generate`; skip the checks with `--no-checks`.
 
+A walk's id belongs to one batch. Before it draws a line, the tool stops when one of the
+batch's ids is already in another spec, on main or in an open pull request, because it would
+overwrite that walk's text. Give the new walk its own id. A batch that rewrites live walks on
+purpose says so in the spec: `corrects: true`, or `corrects: ['id', …]` for some of them.
+
 ## When main moves
 
 ```bash
@@ -71,7 +76,8 @@ module.exports = {
     startLabel, guidance: { mode, start, sequence, switches | steps },
     routeNumbers, shapeNote, elevationText,
     photo: { platform: 'commons' | 'mapillary', file | key, local, src?, creator, licence, licenceUrl, date, distance, credit, alt },
-    // or photo: null with photoWanted: 'what photo is missing' (owner, 10 Dec 2026): the walk is built with its ORMA
+    // new walks need a photo (owner, 24 Dec 2026). Only batches built before that may still have
+    // photo: null with photoWanted: 'what photo is missing' (owner, 10 Dec 2026): the walk is built with its ORMA
     // route map (line and climb, images/trails/<id>-route-map.jpg, imageSourceType 'orma-route-map') as its picture,
     // and keeps the Verified seal: 'photo' is left out of its graduation lists until a photo is added
     shade, heat, hazards: [...], exposure?,

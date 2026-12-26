@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cortebona-bocchetta-di-val-massa",
   "name": "Bocchetta di Val Massa from Cortebona",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:41.174Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.555Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 399528,
+  "packageBytes": 399529,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26581,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Val Massa from Cortebona safety information",
       "url": "safety.json",
-      "bytes": 2060,
-      "sha256": "3028d400fe8b9656fc7a44ea5e7e7f63b3154239519eeeeab1fa2afa0ee2b58d"
+      "bytes": 2061,
+      "sha256": "88264ddb9ce441cb410de5e9898d95ac680ba8284bfe210611b9223475bf0e28"
     }
   ]
 }

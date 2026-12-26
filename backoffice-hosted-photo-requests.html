@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Photo requests | ORMA Backoffice</title>
+  <link rel="icon" href="favicon-32.png" sizes="32x32">
+  <link rel="stylesheet" href="styles.css?v=20261217-1">
+  <link rel="stylesheet" href="backoffice-review.css?v=20261021-1">
+  <script>document.documentElement.classList.add('bo-auth-pending')</script>
+</head>
+<body class="bo-shell">
+  <header class="bo-header">
+    <a href="backoffice-review.html" class="bo-brand"><span aria-hidden="true">🐾</span><span><strong>ORMA</strong><small>Backoffice</small></span></a>
+    <nav class="bo-primary-nav" aria-label="Backoffice navigation">
+      <a href="backoffice-review.html">Trails</a>
+      <a href="trail-verify-desk.html">Trail desk</a>
+      <a href="backoffice-photo-requests.html" aria-current="page">Photo requests</a>
+      <a href="community-moderation-desk.html">Community</a>
+      <a href="backoffice-system.html">System</a>
+    </nav>
+    <button class="bo-sign-out" type="button" data-backoffice-sign-out>Sign out</button>
+  </header>
+
+  <main class="bo-main tb-main">
+    <div class="tb-titlerow">
+      <div>
+        <h1>Photo requests</h1>
+        <p id="prSubtitle" class="tb-sub">Live walks that show only their route map.</p>
+      </div>
+      <div class="tb-tools">
+        <p id="prUpdated" class="tb-updated">Connecting…</p>
+        <button id="prCopy" type="button" class="tb-refresh" disabled>Copy ready photos</button>
+        <button id="prRefresh" type="button" class="tb-refresh">Refresh</button>
+      </div>
+    </div>
+
+    <div class="tb-flagline">
+      <div id="prFilters" class="tb-flags" role="group" aria-label="Filter by status"></div>
+      <label class="pr-region"><span class="sr-only">Region</span><select id="prRegion"><option value="">All regions</option></select></label>
+      <label class="tb-search"><span class="sr-only">Search walks</span>
+        <input id="prSearch" type="search" placeholder="Search walk or area" autocomplete="off"></label>
+    </div>
+
+    <p id="prNotice" class="tb-notice" role="status" hidden></p>
+
+    <div class="tb-list">
+      <table class="tb-table">
+        <caption class="sr-only">Walks without a photo and the status of each request</caption>
+        <thead><tr><th scope="col">Walk</th><th scope="col">Region</th><th scope="col">Status</th><th scope="col">Photo</th></tr></thead>
+        <tbody id="prRows"><tr><td colspan="4" class="bo-dashboard-loading">Loading the walks…</td></tr></tbody>
+      </table>
+      <p id="prEmpty" class="tb-empty" hidden>No walk matches this filter.</p>
+    </div>
+    <p class="pr-more"><button id="prMore" type="button" class="tb-refresh" hidden>Show 100 more</button></p>
+
+    <p class="tb-legend">A photo must be in colour, taken on or within 500 m of the walk, and in the season the walk is open. Use your own photo, one with an open licence (CC0, CC BY or CC BY-SA), or one the photographer has agreed to. A credit alone is not permission. Saving here does not publish the photo. A walk leaves this list once its photo is live.</p>
+  </main>
+
+  <script type="module" src="backoffice-firebase.js"></script>
+  <script src="backoffice-auth-guard.js?v=20260819-1"></script>
+  <script src="backoffice-session.js?v=20260819-1"></script>
+  <script src="backoffice-photo-requests.js?v=20261224-1"></script>
+</body>
+</html>

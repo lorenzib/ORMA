@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.899902,
     "lng": 9.678957,
-    "label": "Villa, where path 599L starts"
+    "label": "Miniere del Paglio, where path 599L starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Villa to Miniere del Paglio": "Da Villa a Miniere del Paglio",
-    "Villa, where path 599L starts": "Villa, dove parte il sentiero 599L",
+    "Miniere del Paglio to Villa": "Da Miniere del Paglio a Villa",
+    "Miniere del Paglio, where path 599L starts": "Miniere del Paglio, dove parte il sentiero 599L",
     "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

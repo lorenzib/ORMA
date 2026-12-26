@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Farfareta, where path 533 starts": "Farfareta, dove parte il sentiero 533",
-  "Route map of Farfareta to Sella di Monte Lavane: its line and its climb, drawn by ORMA": "Mappa del percorso Da Farfareta alla Sella di Monte Lavane: il tracciato e la salita, disegnati da ORMA",
+  "A meadow of dry grass in low sunlight with wooded mountains behind": "Un prato di erba secca nella luce radente con montagne boscose sullo sfondo",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Farfareta. Path 533 starts here: follow its red and white waymarks.": "Parti da Farfareta. Il sentiero 533 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 533 to Sella di Monte Lavane. Come back the same way.": "Segui i segnavia del sentiero 533 fino alla Sella di Monte Lavane. Torna per la stessa via.",
   "Path 533 waymarks from Farfareta; Sella di Monte Lavane; back the same way.": "Segnavia del sentiero 533 da Farfareta; Sella di Monte Lavane; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows and wooded ridges at Monte Lavane, near the walk": "Prati e crinali boscosi sul Monte Lavane, vicino al percorso"
 });

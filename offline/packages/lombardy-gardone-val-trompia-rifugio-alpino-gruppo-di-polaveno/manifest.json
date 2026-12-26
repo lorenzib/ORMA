@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gardone-val-trompia-rifugio-alpino-gruppo-di-polaveno",
   "name": "Rifugio Alpino Gruppo di Polaveno from Gardone Val Trompia",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:27:11.889Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.723Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 982888,
+  "packageBytes": 982815,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66974,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Alpino Gruppo di Polaveno from Gardone Val Trompia safety information",
       "url": "safety.json",
-      "bytes": 1823,
-      "sha256": "c519b45eb7ab6f212696ce5185f2bae75da64608e96e9ee9ad9de1173f19a091"
+      "bytes": 1750,
+      "sha256": "f35c6f17455a05ecd8101dc751115695f31df999ed52d7143411918eb398500c"
     }
   ]
 }

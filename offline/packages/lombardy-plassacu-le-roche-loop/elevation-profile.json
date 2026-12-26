@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-plassacu-le-roche-loop",
-  "distanceKm": 5.2,
+  "distanceKm": 5.1,
   "ascentM": 318,
   "source": "ORMA route profile",
   "points": [
@@ -27,11 +27,11 @@
     },
     {
       "km": 1.6,
-      "elev": 1363
+      "elev": 1359
     },
     {
       "km": 2,
-      "elev": 1384
+      "elev": 1381
     },
     {
       "km": 2.4,
@@ -39,39 +39,39 @@
     },
     {
       "km": 2.6,
-      "elev": 1477
+      "elev": 1493
     },
     {
-      "km": 2.8,
-      "elev": 1467
+      "km": 2.7,
+      "elev": 1449
     },
     {
       "km": 3.1,
-      "elev": 1414
+      "elev": 1418
     },
     {
       "km": 3.5,
-      "elev": 1398
+      "elev": 1370
     },
     {
       "km": 3.9,
-      "elev": 1389
+      "elev": 1326
     },
     {
       "km": 4.3,
-      "elev": 1378
+      "elev": 1282
     },
     {
-      "km": 4.8,
-      "elev": 1371
+      "km": 4.7,
+      "elev": 1270
+    },
+    {
+      "km": 5,
+      "elev": 1173
     },
     {
       "km": 5.1,
-      "elev": 1336
-    },
-    {
-      "km": 5.2,
-      "elev": 1303
+      "elev": 1163
     }
   ]
 }

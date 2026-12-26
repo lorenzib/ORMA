@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "schio-cai-vi433-ex-cimitero-militare-di-busa-novegno",
-  "name": "Ex Cimitero Militare di Busa Novegno from Busa Novegno",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T10:07:36.649Z",
+  "name": "Ex Cimitero Militare di Busa Novegno from Contrà Cerbaro",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.571Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 472146,
+  "packageBytes": 472167,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75004,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ex Cimitero Militare di Busa Novegno from Busa Novegno OSM offline map",
+      "label": "Ex Cimitero Militare di Busa Novegno from Contrà Cerbaro OSM offline map",
       "url": "map.svg",
-      "bytes": 182836,
-      "sha256": "97d0ffe64ca9ada92ff19da9fb23a53ff8cabf0cb46f12f7f3564fecc4c191af"
+      "bytes": 182842,
+      "sha256": "c7d271f52f0b6fa3c7dcf5190fafc0f191dbe96df2d9a05524296299462be37b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ex Cimitero Militare di Busa Novegno from Busa Novegno route",
+      "label": "Ex Cimitero Militare di Busa Novegno from Contrà Cerbaro route",
       "url": "route.geojson",
-      "bytes": 39790,
-      "sha256": "6ad3ba29d73fc4dcdf699445c739ac40bdd49563ed0a3c9f4f11bed1701c3bc7"
+      "bytes": 39793,
+      "sha256": "b30fafe6c43a233c8756addbef5ccbad7ec5bd067f9c9f1b7f2d2ab6017c9645"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ex Cimitero Militare di Busa Novegno from Busa Novegno routable footpath corridor",
+      "label": "Ex Cimitero Militare di Busa Novegno from Contrà Cerbaro routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 125256,
       "sha256": "288254b7bed882e8eb5d893ce721c856180b40146f6fd1b8b39841dcfe4d6c41"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ex Cimitero Militare di Busa Novegno from Busa Novegno stored route elevation profile",
+      "label": "Ex Cimitero Militare di Busa Novegno from Contrà Cerbaro stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 962,
       "sha256": "1f470fec58e48c0fcc517f66bdf69fd01f821d3e76ac349c3b3cb0be67de8905"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ex Cimitero Militare di Busa Novegno from Busa Novegno safety information",
+      "label": "Ex Cimitero Militare di Busa Novegno from Contrà Cerbaro safety information",
       "url": "safety.json",
-      "bytes": 2069,
-      "sha256": "a4f1a69bf67d4386dbc0bf32fab218fdd4fc1c5766a0c1610441d46ededd9be0"
+      "bytes": 2081,
+      "sha256": "0c1a4924b1138ccd412e03603908fa4f55e5a913d8638f79ab9dc83fb651b27f"
     }
   ]
 }

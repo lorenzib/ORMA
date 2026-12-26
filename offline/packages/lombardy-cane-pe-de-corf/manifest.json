@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-cane-pe-de-corf",
-  "name": "Pè de corf",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:50.608Z",
+  "name": "Cortebona from Canè",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:56:20.249Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 437591,
+  "packageBytes": 453894,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25396,
@@ -36,8 +36,8 @@
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 15,
-    "distanceKm": 3.2,
-    "ascentM": 258,
+    "distanceKm": 6.4,
+    "ascentM": 257,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pè de corf OSM offline map",
+      "label": "Cortebona from Canè OSM offline map",
       "url": "map.svg",
-      "bytes": 214235,
-      "sha256": "781eba30b0f8524931c0519c0700fb7432be3e5eae494d8e01b75b882d59e34b"
+      "bytes": 218819,
+      "sha256": "ba1da7ed081be1b9dfdb374a2fb4059bb621c3d9f4ea0f2f76087cbd6f9ab8e3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pè de corf route",
+      "label": "Cortebona from Canè route",
       "url": "route.geojson",
-      "bytes": 12192,
-      "sha256": "7aaf8515a86ffc36ade694177ffc8492558d6c80597e274cc6b6c2a78a6f802e"
+      "bytes": 23858,
+      "sha256": "e01133a8cef042d942ba9dd5827ea4368bdc4c6ff4fd2e59f524af63846d8fe1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pè de corf routable footpath corridor",
+      "label": "Cortebona from Canè routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 87135,
-      "sha256": "fbe54b66104ccf634672e4006cdf342081a52b008317816a58e6c9afcafbe06a"
+      "sha256": "bcf718522bf322e2413371fd75fc422bc97bee7e478a508e375ca23c0e3ae955"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pè de corf stored route elevation profile",
+      "label": "Cortebona from Canè stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 886,
-      "sha256": "a8d6d95841ad3ae67efddc3ac4fb2fa56d9317bda626de143fe7e870e4a4ed96"
+      "sha256": "edd0e37738ddea12276f41930c507b44bf3a438ad70de5d09026c404d50fe29c"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Pè de corf safety information",
+      "label": "Cortebona from Canè safety information",
       "url": "safety.json",
-      "bytes": 1910,
-      "sha256": "269f07c60b76110d27948f7f73a79a19f2b9de2f1532081644a42c017d982918"
+      "bytes": 1963,
+      "sha256": "23905a3c6f96be6924bb1df890bfde1478412adf02e9717f80ca337e1beb107c"
     }
   ]
 }

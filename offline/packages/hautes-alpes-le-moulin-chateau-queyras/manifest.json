@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-moulin-chateau-queyras",
-  "name": "Château-Queyras from Le Moulin",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:58:19.645Z",
+  "name": "Les Arbourets from Château-Queyras",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.074Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 339415,
+  "packageBytes": 339456,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.75181,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Château-Queyras from Le Moulin OSM offline map",
+      "label": "Les Arbourets from Château-Queyras OSM offline map",
       "url": "map.svg",
-      "bytes": 125202,
-      "sha256": "5cc712b58ae92a34482c3a0bc9880b579a80f156ce10e42bb5f3b2f9bf024982"
+      "bytes": 125210,
+      "sha256": "ebb33bb6710b00c1653e10982d0d327fb28a7ab02b6c332c36b2bd161fea4cfd"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Château-Queyras from Le Moulin route",
+      "label": "Les Arbourets from Château-Queyras route",
       "url": "route.geojson",
-      "bytes": 28879,
-      "sha256": "4763e6830b00b2bfbd64aecce8d07b9ea95461abd1f5a18e0d1f3e8d49655b59"
+      "bytes": 28883,
+      "sha256": "649881b9d0a8b6a6b17178a732751508d308b2b89c1a02328512884b3aa5a911"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Château-Queyras from Le Moulin routable footpath corridor",
+      "label": "Les Arbourets from Château-Queyras routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61124,
       "sha256": "38e95c6afde505542a9191b9c13c176ec1d86b758ad7608850e5f1cf968e34df"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Château-Queyras from Le Moulin stored route elevation profile",
+      "label": "Les Arbourets from Château-Queyras stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 949,
       "sha256": "f73fcdeaaf9da9c2b8a70a43195911f0c0d5e54fdf3b4e7ee702012adf96c1e2"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Château-Queyras from Le Moulin safety information",
+      "label": "Les Arbourets from Château-Queyras safety information",
       "url": "safety.json",
-      "bytes": 2028,
-      "sha256": "20bd1dc80c3753e4b5290c528684ecaa439490c7d60a40c26757438f0bb8df76"
+      "bytes": 2057,
+      "sha256": "36a2623f74c295948a92380019ff25803384d08a7300128d484a2c0f31a08c16"
     }
   ]
 }

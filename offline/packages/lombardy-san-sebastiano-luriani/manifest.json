@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-sebastiano-luriani",
   "name": "Luriani from San Sebastiano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:50:58.554Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.281Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 317034,
+  "packageBytes": 317035,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.27867,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Luriani from San Sebastiano safety information",
       "url": "safety.json",
-      "bytes": 1713,
-      "sha256": "64a0f9dea9309a5c29ce0248505226549674cabe80a911c1bae4b8ab90f6b0da"
+      "bytes": 1714,
+      "sha256": "de90c34cbe635e336f94c81c09957e9d3702d3e093259121991b8008f081ec98"
     }
   ]
 }

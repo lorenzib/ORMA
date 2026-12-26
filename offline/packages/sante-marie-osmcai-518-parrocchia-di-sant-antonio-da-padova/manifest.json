@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova",
-  "name": "Parrocchia di Sant'Antonio da Padova from Tremonti",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:18:39.859Z",
+  "name": "Tremonti from Via delle Dolomiti",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.556Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 659982,
+  "packageBytes": 659922,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.08963,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Parrocchia di Sant'Antonio da Padova from Tremonti OSM offline map",
+      "label": "Tremonti from Via delle Dolomiti OSM offline map",
       "url": "map.svg",
-      "bytes": 289903,
-      "sha256": "2c210df20ddfc37c5bc8a3adecc07f8bdc196b83976cfc2ed29ff1ec97a03e36"
+      "bytes": 289867,
+      "sha256": "98f3d8431cd412dfb8ad46e9df9ed4fa29b0cd133ac3378b607e4fe52e9ce6fa"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Parrocchia di Sant'Antonio da Padova from Tremonti route",
+      "label": "Tremonti from Via delle Dolomiti route",
       "url": "route.geojson",
-      "bytes": 126389,
-      "sha256": "736e597f23801e3dfd0351a14725ec722fefabd24d792e7924216e6fe6a95b69"
+      "bytes": 126371,
+      "sha256": "99003b634f32e1afe8133496cbbbbe0e3067366d0a7fda8b4c564324ba1159a3"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Parrocchia di Sant'Antonio da Padova from Tremonti routable footpath corridor",
+      "label": "Tremonti from Via delle Dolomiti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 119506,
       "sha256": "9caa3116fb953c4e99ff2d44781fd99f1b172b5127fe455b0791183ea6182a3e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Parrocchia di Sant'Antonio da Padova from Tremonti stored route elevation profile",
+      "label": "Tremonti from Via delle Dolomiti stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 973,
       "sha256": "84e115d5ed583c73025ac84e31cdd38d25bf38fd3ccd1781bed8f7d32c98f49f"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Parrocchia di Sant'Antonio da Padova from Tremonti safety information",
+      "label": "Tremonti from Via delle Dolomiti safety information",
       "url": "safety.json",
-      "bytes": 1978,
-      "sha256": "79101fd9a912f6fe95ace196918631be9563376207ad23c852b0f9ba3152b71e"
+      "bytes": 1972,
+      "sha256": "0753771a6efe170ffee4626981ef5e26fb38de6a5109711ce0cc1fd23f4272da"
     }
   ]
 }

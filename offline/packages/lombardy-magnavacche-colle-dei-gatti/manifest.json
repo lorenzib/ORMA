@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-magnavacche-colle-dei-gatti",
   "name": "Colle dei Gatti from Magnavacche",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:49:37.784Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.973Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 528775,
+  "packageBytes": 528702,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80914,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle dei Gatti from Magnavacche safety information",
       "url": "safety.json",
-      "bytes": 2340,
-      "sha256": "70b60981597908769bca143cfd0f8898cf0f5b20af2706c2da1f00633760cb52"
+      "bytes": 2267,
+      "sha256": "c9a98f70f5e705fda4a11b8fe6fbf9cb7db3158bdab9a6ffcddcfa98022af0f8"
     }
   ]
 }

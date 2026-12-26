@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-cascina-barina-sentiero-gruppo-sella-lorenzini",
-  "name": "Sentiero Gruppo Sella Lorenzini",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:19:05.245Z",
+  "name": "Passo di San Bartolomeo from Cascina Barina",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.014Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 353201,
+  "packageBytes": 374058,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 45.91686,
-    "west": 10.12284,
-    "north": 45.93737,
+    "south": 45.9169,
+    "west": 10.12302,
+    "north": 45.93733,
     "east": 10.17199
   },
   "image": {
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1577,
-    "edgeCount": 1587,
-    "trailNodeCount": 237,
+    "nodeCount": 1570,
+    "edgeCount": 1580,
+    "trailNodeCount": 235,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 4.8,
-    "ascentM": 356,
+    "pointCount": 17,
+    "distanceKm": 9.7,
+    "ascentM": 706,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sentiero Gruppo Sella Lorenzini OSM offline map",
+      "label": "Passo di San Bartolomeo from Cascina Barina OSM offline map",
       "url": "map.svg",
-      "bytes": 137984,
-      "sha256": "bdc55c41be29d2c40fd8d8a48d0a7af0b157df6866ab0ac2f2c26b499f754042"
+      "bytes": 143796,
+      "sha256": "0997ed20909062c0e7d2ff5da6c3ffbbb6002f2bfb48044b928b9b66098562cf"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sentiero Gruppo Sella Lorenzini route",
+      "label": "Passo di San Bartolomeo from Cascina Barina route",
       "url": "route.geojson",
-      "bytes": 16046,
-      "sha256": "9a7f2da59efda7c865eea6fabceb930515d859113c18248cd0653c12f8a15351"
+      "bytes": 31246,
+      "sha256": "e5b7aee766036121e0a122d97957f7687a359a2ce14c8a163cadc501d2f57c9c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sentiero Gruppo Sella Lorenzini routable footpath corridor",
+      "label": "Passo di San Bartolomeo from Cascina Barina routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 75334,
-      "sha256": "a859ef4e05aea15b82f80cbca111e596a9ad06ad7e991796e8b2248fea177bde"
+      "bytes": 74986,
+      "sha256": "82ad8e963f1ffc58bd82ed5e4f421a30c3238357452dba691cc93890bce16394"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sentiero Gruppo Sella Lorenzini stored route elevation profile",
+      "label": "Passo di San Bartolomeo from Cascina Barina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 919,
-      "sha256": "b66e0b64d53eb50da9e2d04039c1ca5dff22a65a56d513c304dd211c1c998b34"
+      "bytes": 1019,
+      "sha256": "5ab6fa71efaf9f1a704b9b105fc77c2442f46b97032fdf4c4cc152ced913508c"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Sentiero Gruppo Sella Lorenzini safety information",
+      "label": "Passo di San Bartolomeo from Cascina Barina safety information",
       "url": "safety.json",
-      "bytes": 1685,
-      "sha256": "edacb9da0d1b982369098d74f11a36e25418c8836739776db3dfb2d8dfd590aa"
+      "bytes": 1778,
+      "sha256": "100ffee2ff89003a0196139f8d85d7634049c312bb449874bcb7654a8387c139"
     }
   ]
 }

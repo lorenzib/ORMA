@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-tre-croci-round-141",
-  "generatedAt": "2026-12-17T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 4.8,
-    "ascentM": 172,
-    "highestPointM": 1283,
-    "expectedDuration": "1 h 50 min",
-    "difficulty": "Moderate",
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 519,
+    "highestPointM": 1309,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
     "shadePercent": 100
   },
   "trailhead": {
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-15"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-17",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Tre Croci round": "Anello di Tre Croci",
+    "Casa Pacchioni from Tre Croci": "Da Tre Croci alla Casa Pacchioni",
     "Tre Croci, Alto Reno Terme, where CAI path 141 starts": "Tre Croci, Alto Reno Terme, dove parte il sentiero CAI 141",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }

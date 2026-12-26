@@ -10,12 +10,12 @@
     "highestPointM": 1532,
     "expectedDuration": "2 h 25 min",
     "difficulty": "Hard",
-    "shadePercent": 100
+    "shadePercent": 85
   },
   "trailhead": {
     "lat": 46.5148,
     "lng": 12.131203,
-    "label": "The car park at Ra Sapada"
+    "label": "The car park at Lago de Pianozes"
   },
   "waypoints": [],
   "cautions": [
@@ -42,8 +42,8 @@
     }
   ],
   "textIt": {
-    "Lago de Pianozes from Ra Sapada": "Lago de Pianozes da Ra Sapada",
-    "The car park at Ra Sapada": "Il parcheggio di Ra Sapada",
+    "Ra Sapada from Lago de Pianozes": "Ra Sapada dal Lago de Pianozes",
+    "The car park at Lago de Pianozes": "Il parcheggio del Lago de Pianozes",
     "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "About 188 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 188 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."

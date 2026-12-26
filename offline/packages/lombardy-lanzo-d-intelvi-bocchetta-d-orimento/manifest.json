@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-lanzo-d-intelvi-bocchetta-d-orimento",
-  "name": "Bocchetta d'Orimento from Lanzo d'Intelvi",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:27.135Z",
+  "name": "Bocchetta d'Orimento from Crotto Dogana",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.541Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1204039,
+  "packageBytes": 1204024,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94263,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bocchetta d'Orimento from Lanzo d'Intelvi OSM offline map",
+      "label": "Bocchetta d'Orimento from Crotto Dogana OSM offline map",
       "url": "map.svg",
-      "bytes": 937038,
-      "sha256": "12734f9b302e3e4e98a1d614dd0c282eb026e3b508a17ecae95abd6189a40dde"
+      "bytes": 937034,
+      "sha256": "407840b93f105ab08696588c54807587ef041a9211b17a51477b1aa4208fe4dd"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bocchetta d'Orimento from Lanzo d'Intelvi route",
+      "label": "Bocchetta d'Orimento from Crotto Dogana route",
       "url": "route.geojson",
-      "bytes": 40118,
-      "sha256": "9670515936e9343df3be1c1b5e7b47ee3706922349368026bc63bc9d2170a42b"
+      "bytes": 40116,
+      "sha256": "d06d59c24b02622585ce805e6c4c65f8e41780e0eb39774d23ea0f28b3c2905a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bocchetta d'Orimento from Lanzo d'Intelvi routable footpath corridor",
+      "label": "Bocchetta d'Orimento from Crotto Dogana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 102897,
       "sha256": "1b7fef2370ad1014c98643f9e1338cc9e1bcdd3a69f7dfd9f6955f746de92447"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bocchetta d'Orimento from Lanzo d'Intelvi stored route elevation profile",
+      "label": "Bocchetta d'Orimento from Crotto Dogana stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 960,
       "sha256": "f83da59348062dfd99fdf6d192023ea4f4229a854d5f371337179fb287f89a6c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Bocchetta d'Orimento from Lanzo d'Intelvi safety information",
+      "label": "Bocchetta d'Orimento from Crotto Dogana safety information",
       "url": "safety.json",
-      "bytes": 1793,
-      "sha256": "4cea0396cc81595cbfda623e2b671a03a8f471b90a97b140cb4ece9abc439119"
+      "bytes": 1784,
+      "sha256": "e41a1ed88388b7ce4a2710666ffe835d5fe001fecc53c2d461556a3e6ff7b90a"
     }
   ]
 }

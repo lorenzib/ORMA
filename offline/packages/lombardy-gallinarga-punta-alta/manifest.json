@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gallinarga-punta-alta",
   "name": "Punta Alta from Gallinarga",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:39:57.668Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.529Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 345802,
+  "packageBytes": 345729,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68471,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Punta Alta from Gallinarga safety information",
       "url": "safety.json",
-      "bytes": 1742,
-      "sha256": "13c36760d141d758d12abe37744a29cda506a3a43ae36f11b567538d5c6c6041"
+      "bytes": 1669,
+      "sha256": "0aa97e65cc1c05edd5886466528624eff2edf5989afc28d86142e121db4ae688"
     }
   ]
 }

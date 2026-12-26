@@ -10,12 +10,12 @@
     "highestPointM": 1530,
     "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 97
+    "shadePercent": 92
   },
   "trailhead": {
     "lat": 46.519793,
     "lng": 12.128907,
-    "label": "Pocol, where CAI path 451 begins"
+    "label": "Campo di Sotto, where CAI path 451 begins"
   },
   "waypoints": [],
   "cautions": [
@@ -42,8 +42,8 @@
     }
   ],
   "textIt": {
-    "Campo di Sotto from Pocol": "Campo di Sotto da Pocol",
-    "Pocol, where CAI path 451 begins": "Pocol, dove inizia il sentiero CAI 451",
+    "Pocol from Campo di Sotto": "Pocol da Campo di Sotto",
+    "Campo di Sotto, where CAI path 451 begins": "Campo di Sotto, dove inizia il sentiero CAI 451",
     "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."

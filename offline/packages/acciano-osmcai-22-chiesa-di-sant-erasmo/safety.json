@@ -10,7 +10,7 @@
     "highestPointM": 1153,
     "expectedDuration": "3 h 35 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 31
   },
   "trailhead": {
     "lat": 42.202592,
@@ -19,10 +19,9 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
     "About 174 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "From late autumn to spring the path can hold snow and ice.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -47,6 +46,6 @@
     "Succiano, where CAI path 22 begins": "Succiano, dove inizia il sentiero CAI 22",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
     "About 174 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 174 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }
 }

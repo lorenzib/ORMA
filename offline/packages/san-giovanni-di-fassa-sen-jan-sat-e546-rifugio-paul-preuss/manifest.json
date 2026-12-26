@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "san-giovanni-di-fassa-sen-jan-sat-e546-rifugio-paul-preuss",
   "name": "Rifugio Paul Preuss from Gardecia",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:18:15.577Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.765Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 236675,
+  "packageBytes": 237045,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44334,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Paul Preuss from Gardecia safety information",
       "url": "safety.json",
-      "bytes": 1644,
-      "sha256": "46b80c4d218477b08e9d0042ceea9a2fdfcb78776d740f65f57be9fe7da7d4fd"
+      "bytes": 2014,
+      "sha256": "0f82a39a5def6bd223c95f2ecf188ad140a8b101f0afc52a43c543c0743faa05"
     }
   ]
 }

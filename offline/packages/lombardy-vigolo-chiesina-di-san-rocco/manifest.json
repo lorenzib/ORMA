@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-vigolo-chiesina-di-san-rocco",
-  "name": "Chiesina di San Rocco from Vigolo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:24:45.964Z",
+  "name": "Vigolo from Pressana",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.499Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 342036,
+  "packageBytes": 342001,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70561,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesina di San Rocco from Vigolo OSM offline map",
+      "label": "Vigolo from Pressana OSM offline map",
       "url": "map.svg",
-      "bytes": 158660,
-      "sha256": "27a5e10ecf1e9e135d9debcd2894c3bc84626fea5e4e686cd029eb4e281ec966"
+      "bytes": 158634,
+      "sha256": "e963fe60187d791c5e04d3db055a2aa3401020230c3e68f4dbe309ada6adf2c5"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesina di San Rocco from Vigolo route",
+      "label": "Vigolo from Pressana route",
       "url": "route.geojson",
-      "bytes": 23606,
-      "sha256": "4f8d2492773255f5b561367b4eb4968dbf1ebf265687932a591c65471e2ff535"
+      "bytes": 23593,
+      "sha256": "2344cbec99d1953d539f06fb81112104d0347e00051502da1446b72f0c15a41b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesina di San Rocco from Vigolo routable footpath corridor",
+      "label": "Vigolo from Pressana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36081,
       "sha256": "fc008a1d4636bd54f09187a7395741e2b08b9b9d6f3a440ab4b4b50fee3fc3b4"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesina di San Rocco from Vigolo stored route elevation profile",
+      "label": "Vigolo from Pressana stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 838,
       "sha256": "fe33ed00cc934066e4271518fbb756c2bfc49c2fc7031ff8d9c3010532d29a80"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesina di San Rocco from Vigolo safety information",
+      "label": "Vigolo from Pressana safety information",
       "url": "safety.json",
-      "bytes": 1618,
-      "sha256": "e85658f395daab37638940a5333be8e4aa78b5d9f8d4867501b2eda318662675"
+      "bytes": 1622,
+      "sha256": "3d7d00ae4a8c78f6fe882052fba9e4c023eafbae66030cd084cfb54907f94cb7"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-du-marseillais-from-allauch-grp",
   "name": "Mont du Marseillais from the Parking les Micocouliers",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:14:26.067Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.066Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 529583,
@@ -233,7 +233,7 @@
       "label": "Mont du Marseillais from the Parking les Micocouliers safety information",
       "url": "safety.json",
       "bytes": 3123,
-      "sha256": "f7f312cb4e31801ad30294ba937835eb59d96a898ba624f5c0b57b0ce21b89c3"
+      "sha256": "31ad467b919cfac692eb826553047c5c9d68098b6771cdec68582bf88dc635b0"
     }
   ]
 }

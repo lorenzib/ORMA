@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baite-paluetta-baita-caricc",
   "name": "Baita Caricc from Baite Paluetta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:29.885Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.722Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 367109,
+  "packageBytes": 367110,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.4253,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baita Caricc from Baite Paluetta safety information",
       "url": "safety.json",
-      "bytes": 2054,
-      "sha256": "6fb34d12c03b27dc790d0a5e5368ec64cb270f0f446087d90d44dfdfadbfc38b"
+      "bytes": 2055,
+      "sha256": "7ae2f8f63bd8b3e0afa55ffc7cab6dff48847a087e1fe58d935b88b4531b7d0b"
     }
   ]
 }

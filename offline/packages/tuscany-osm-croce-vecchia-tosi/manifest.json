@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-croce-vecchia-tosi",
-  "name": "Croce Vecchia to Tosi",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:05.852Z",
+  "name": "Croce Vecchia to San Miniato in Alpe",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.965Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 333958,
+  "packageBytes": 334033,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.74015,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Croce Vecchia to Tosi OSM offline map",
+      "label": "Croce Vecchia to San Miniato in Alpe OSM offline map",
       "url": "map.svg",
-      "bytes": 116712,
-      "sha256": "765d8a403f52d9d084ed6903300b84d7c447c55bca9173b9982a2e95703599ae"
+      "bytes": 116742,
+      "sha256": "8ebb9bbb50d11dc780cdc50c0e1c4a6d763a6b0b41596a86e8ae83b11c96eb1f"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Croce Vecchia to Tosi route",
+      "label": "Croce Vecchia to San Miniato in Alpe route",
       "url": "route.geojson",
-      "bytes": 19545,
-      "sha256": "7343a5e77964fe189dc6b392bbb79afbfff461dee388fdfe9dc3411f8e64f014"
+      "bytes": 19560,
+      "sha256": "a4675b53ae80dae4cc519c09984896258785021dfe10c83877c70adce026ca63"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Croce Vecchia to Tosi routable footpath corridor",
+      "label": "Croce Vecchia to San Miniato in Alpe routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 73955,
       "sha256": "c959ffb878421cef93b473539ea36ddc1aecc6839421a64737a62db303080de0"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Croce Vecchia to Tosi stored route elevation profile",
+      "label": "Croce Vecchia to San Miniato in Alpe stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 936,
       "sha256": "b9cef3569fb9db7e40be28e8cd90a3b3fa177078fe63144dd88931099eaf0478"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Croce Vecchia to Tosi safety information",
+      "label": "Croce Vecchia to San Miniato in Alpe safety information",
       "url": "safety.json",
-      "bytes": 1577,
-      "sha256": "ff3b72989380cbba3b296dbd6d62a953ac3928f3a128f95a4e82d0ebd01eff71"
+      "bytes": 1607,
+      "sha256": "6170227b74da3c0006493499f679d91bae0ceb22bd10b10f7aa1df675de587d5"
     }
   ]
 }

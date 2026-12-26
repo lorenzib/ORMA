@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-castello-dell-acqua-piazzola",
   "name": "Piazzola from Castello dell'Acqua",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:10:03.640Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.049Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 411103,
+  "packageBytes": 411104,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13012,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piazzola from Castello dell'Acqua safety information",
       "url": "safety.json",
-      "bytes": 1595,
-      "sha256": "4458f761ddeb4e34336f6f140e508ed887aa3a43bcf665f18fedc8901a069d21"
+      "bytes": 1596,
+      "sha256": "24d98f94a3c782af6ab9f84b44fc014438ac7e03f96bae25dab7efcb7089ab48"
     }
   ]
 }

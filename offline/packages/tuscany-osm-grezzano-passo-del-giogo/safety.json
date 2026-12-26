@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.021416,
     "lng": 11.409825,
-    "label": "Grezzano, where path 338 starts"
+    "label": "Risolaia, where path 338 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Grezzano to Passo del Giogo": "Da Grezzano al Passo del Giogo",
-    "Grezzano, where path 338 starts": "Grezzano, dove parte il sentiero 338",
+    "Risolaia to Passo del Giogo": "Da Risolaia al Passo del Giogo",
+    "Risolaia, where path 338 starts": "Risolaia, dove parte il sentiero 338",
     "About 2.2 km of path 338 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,2 km del sentiero 338 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

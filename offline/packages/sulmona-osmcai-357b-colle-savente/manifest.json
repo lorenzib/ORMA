@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "sulmona-osmcai-357b-colle-savente",
-  "name": "Colle Savente from Sulmona",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T19:05:51.091Z",
+  "name": "Colle Savente from Impianti sportivi di Sulmona",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.856Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 339646,
+  "packageBytes": 339817,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.0265,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Colle Savente from Sulmona OSM offline map",
+      "label": "Colle Savente from Impianti sportivi di Sulmona OSM offline map",
       "url": "map.svg",
-      "bytes": 172754,
-      "sha256": "c88b3413f171ac502a721a5a80e9b7f33d5dccc2d66a0724e6712ee00f967a25"
+      "bytes": 172796,
+      "sha256": "063375462bf4f51178de1871ca6b620aff151752812a2d08cde7fdd3625020f4"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Colle Savente from Sulmona route",
+      "label": "Colle Savente from Impianti sportivi di Sulmona route",
       "url": "route.geojson",
-      "bytes": 11275,
-      "sha256": "5ee31a5e5998babe0323474d3fb00163f922865798fd4f80710fea998308d738"
+      "bytes": 11296,
+      "sha256": "2d1731f03f7bfff1e9a47f02b558e4f48fc0d9d5dae87943cb5a271c0e23e98a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Colle Savente from Sulmona routable footpath corridor",
+      "label": "Colle Savente from Impianti sportivi di Sulmona routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 32225,
       "sha256": "1c5003483779bba5815c7631c39ca0cc70722ea89cceb2b2e8574a21686f5aba"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Colle Savente from Sulmona stored route elevation profile",
+      "label": "Colle Savente from Impianti sportivi di Sulmona stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 883,
       "sha256": "0a43a5989c31fb6a7c7df1c600ca6d866fa752a9cf619b660826256c368c57a9"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Colle Savente from Sulmona safety information",
+      "label": "Colle Savente from Impianti sportivi di Sulmona safety information",
       "url": "safety.json",
-      "bytes": 1276,
-      "sha256": "8a15e78a97fc9a7229afc99802e42c93a99319ebe312743e6f6453e9a1bfdab8"
+      "bytes": 1384,
+      "sha256": "cdb665e2d6754ea5360a8705be22d1565c7770f3515fd056c6525c45ab055d9c"
     }
   ]
 }

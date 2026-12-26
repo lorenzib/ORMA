@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-panoramas-la-croix-valmer",
   "name": "Vineyards and GR51 crest loop from La Croix-Valmer",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:08:22.391Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.004Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 765035,
+  "packageBytes": 765036,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.20325,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vineyards and GR51 crest loop from La Croix-Valmer safety information",
       "url": "safety.json",
-      "bytes": 3164,
-      "sha256": "7df9686c22295e6689b1e6638ad385344ec7db2c7bf479664e3bf73c69fc798a"
+      "bytes": 3165,
+      "sha256": "c54aa8cd64e459bddcbb83b30a864a851b01e13bf7a90e1777e0828d1e1b30cf"
     }
   ]
 }

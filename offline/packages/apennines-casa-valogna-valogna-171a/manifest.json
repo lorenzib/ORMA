@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-casa-valogna-valogna-171a",
-  "name": "Valogna from Casa Valogna",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:14:16.590Z",
+  "name": "Poggio Biancarda from Casa Valogna",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:20:44.875Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 508666,
+  "packageBytes": 508712,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.7851,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Valogna from Casa Valogna OSM offline map",
+      "label": "Poggio Biancarda from Casa Valogna OSM offline map",
       "url": "map.svg",
-      "bytes": 280531,
-      "sha256": "1f8538fc67d33593fb8658ec17a883d90694f49c756a11e5da257dd4a2a1cb15"
+      "bytes": 280549,
+      "sha256": "c1ab73638847fed4a45e8ce59e356d1130fecca8d08c06a72d5db8b179e77e61"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Valogna from Casa Valogna route",
+      "label": "Poggio Biancarda from Casa Valogna route",
       "url": "route.geojson",
-      "bytes": 43267,
-      "sha256": "3f40ff3780fff13fb6cfadd2636aa792c138afe6db1107386ab543cacc13507d"
+      "bytes": 43276,
+      "sha256": "7538803720022fa806f102bdd5a1ee9173f42ac101c1da7cf6cd3733fcd90ce5"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Valogna from Casa Valogna routable footpath corridor",
+      "label": "Poggio Biancarda from Casa Valogna routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61098,
-      "sha256": "c55d624d56da179f1b6767dd688e1cfff204d78e315b9ae2d85298383f06fa44"
+      "sha256": "20b6cc110612218e297dec7424381cc40041aaf44b9594c20fbb49af0cffdcc1"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Valogna from Casa Valogna stored route elevation profile",
+      "label": "Poggio Biancarda from Casa Valogna stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 940,
       "sha256": "6ae97caea9e1ca2c31b751a1498ecf777b4b327364aefbbdb522b275ded69ea7"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Valogna from Casa Valogna safety information",
+      "label": "Poggio Biancarda from Casa Valogna safety information",
       "url": "safety.json",
-      "bytes": 1597,
-      "sha256": "fcb3e49905ee8396b8670912cd3e08b8dc946dc820b0a77791e593ec057abedc"
+      "bytes": 1616,
+      "sha256": "f59db98bd1114cadaf4305735a6bd568495d58d7b5386da26ff33b61bfea242a"
     }
   ]
 }

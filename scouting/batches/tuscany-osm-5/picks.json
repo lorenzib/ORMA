@@ -123,15 +123,15 @@
   "regRef": "LPTN257A",
   "A": "Macchino",
   "B": "Vellano",
-  "loop": true,
+  "loop": false,
   "reversed": false,
-  "km1": 4.99,
-  "km": 4.99,
-  "up": 84,
-  "up1": 84,
-  "din": 103,
+  "km1": 4.81,
+  "km": 9.62,
+  "up": 417,
+  "up1": 332,
+  "din": 211,
   "e0": 752,
-  "e1": 508,
+  "e1": 505,
   "emin": 467,
   "emax": 752,
   "scale": "E",
@@ -142,18 +142,11 @@
   ],
   "protected": {},
   "ground": {
-   "path": 1445,
-   "track": 2979,
-   "road": 172,
-   "roadnames": [
-    "Borgo Giacomo Matteotti"
-   ],
-   "roadrefs": [
-    "SP3bis"
-   ],
-   "lane": 260,
-   "footway": 60,
-   "unpaved": 74
+   "track": 2973,
+   "path": 1443,
+   "unpaved": 74,
+   "lane": 250,
+   "footway": 60
   },
   "shade": 50,
   "via": [
@@ -166,7 +159,6 @@
   "areaNameIt": "delle colline della Valdinievole",
   "area": "Macchino – Vellano (Pescia, Massa e Cozzile)",
   "quote": "257A · Macchino – Vellano · difficoltà E · codice LPTN257A",
-  "official": null,
   "startNote": null,
   "startNoteIt": null,
   "photoWanted": "no openly licensed photo taken on the line yet",
@@ -178,7 +170,8 @@
   "parkNames": [],
   "pageName": "257A: Macchino – Vellano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "slug": "macchino-to-vellano"
  },
  {
   "id": "tuscany-osm-certosa-di-calci-prato-a-giovo",
@@ -684,7 +677,7 @@
   "ref": "112",
   "regRef": "LLUO1120",
   "A": "Massa Pisana",
-  "B": "Pozzuolo",
+  "B": "Meati",
   "loop": false,
   "reversed": true,
   "km1": 6.49,
@@ -717,7 +710,7 @@
   "water": [],
   "areaName": "Monte Pisano",
   "areaNameIt": "del Monte Pisano",
-  "area": "Massa Pisana – Pozzuolo (Lucca)",
+  "area": "Massa Pisana – Meati (Lucca)",
   "quote": "112 · Massa Pisana – Pozzuolo · difficoltà E · 6.5 km · salita 380 m · codice LLUO1120",
   "official": "6.5 km, 380 m of climb",
   "startNote": null,
@@ -957,8 +950,8 @@
   "B": "Croce a Vaccoli",
   "loop": false,
   "reversed": true,
-  "km1": 3.0,
-  "km": 6.0,
+  "km1": 3,
+  "km": 6,
   "up": 587,
   "up1": 428,
   "din": 233,
@@ -1170,7 +1163,7 @@
   "rel": 7562173,
   "ref": "124",
   "regRef": "LLUO1240",
-  "A": "Vorno",
+  "A": "Strada Comunale di Vorno",
   "B": "Campo di Croce",
   "loop": false,
   "reversed": false,
@@ -1202,7 +1195,7 @@
   "water": [],
   "areaName": "Monte Pisano",
   "areaNameIt": "del Monte Pisano",
-  "area": "Vorno – Campo di Croce (Capannori)",
+  "area": "Strada Comunale di Vorno – Campo di Croce (Capannori)",
   "quote": "124 · Vorno – Campo di Croce · difficoltà E · 2.5 km · salita 405 m · codice LLUO1240",
   "official": "2.5 km, 405 m of climb",
   "startNote": null,
@@ -1216,7 +1209,8 @@
   "parkNames": [],
   "pageName": "124: Vorno – Campo di Croce",
   "more": [],
-  "keeperBy": "dal Comune di Capannori"
+  "keeperBy": "dal Comune di Capannori",
+  "itName": "Dalla Strada Comunale di Vorno al Campo di Croce"
  },
  {
   "id": "tuscany-osm-sant-andrea-di-compito-castagnone",

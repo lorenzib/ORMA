@@ -10,7 +10,7 @@
     "highestPointM": 1276,
     "expectedDuration": "1 h 15 min",
     "difficulty": "Easy",
-    "shadePercent": 62
+    "shadePercent": 66
   },
   "trailhead": {
     "lat": 44.582897,
@@ -40,7 +40,7 @@
     }
   ],
   "textIt": {
-    "Borgata Torrette from Caldane": "Da Caldane a Borgata Torrette",
+    "Caldane to the path U07 junction near Sant'Eusebio": "Da Caldane al bivio col sentiero U07 presso Sant'Eusebio",
     "Caldane, Casteldelfino, where waymarked path U07A starts": "Caldane, Casteldelfino, dove parte il sentiero U07A",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }

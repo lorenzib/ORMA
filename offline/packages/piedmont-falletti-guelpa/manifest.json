@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-falletti-guelpa",
-  "name": "Guelpa from Falletti",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:05:03.880Z",
+  "name": "Falletti to the path L71 junction near Alpe Carcheggio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.443Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 273413,
+  "packageBytes": 273593,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63915,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Guelpa from Falletti OSM offline map",
+      "label": "Falletti to the path L71 junction near Alpe Carcheggio OSM offline map",
       "url": "map.svg",
-      "bytes": 98041,
-      "sha256": "617c64d77d400b1eedb5ad5f5a0c0fae032305018a76681231b45e5163db674c"
+      "bytes": 98109,
+      "sha256": "0167c89716d9752232b1b8f38c23f745e6ea57809d7f29b2809595917fb8e35e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Guelpa from Falletti route",
+      "label": "Falletti to the path L71 junction near Alpe Carcheggio route",
       "url": "route.geojson",
-      "bytes": 13617,
-      "sha256": "fef54a00620882a2001aa27d21a23756bc551b350dfa40aab56ecd1af154d9d8"
+      "bytes": 13651,
+      "sha256": "d50075112c4a846e7ce2303b0c75d966702b0861afd42857d4e07f6196cb229a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Guelpa from Falletti routable footpath corridor",
+      "label": "Falletti to the path L71 junction near Alpe Carcheggio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 38094,
       "sha256": "aecbe7a0bc29b2bbcdd368442a8c6b0cda85f57313bde16502eac1b6cbe4162d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Guelpa from Falletti stored route elevation profile",
+      "label": "Falletti to the path L71 junction near Alpe Carcheggio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 822,
       "sha256": "87d08c00bebbb5ce06205060db1acef542e8a1f9e911814a454012efaa585ef2"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Guelpa from Falletti safety information",
+      "label": "Falletti to the path L71 junction near Alpe Carcheggio safety information",
       "url": "safety.json",
-      "bytes": 1606,
-      "sha256": "9ba56c72fa360d3d21e93257e96669a94da72415c4f6c31584468e7df1f5b713"
+      "bytes": 1684,
+      "sha256": "ef394d6eb03bf984f9e2ffdefcabb1d5e7ab358a81ff3b970f3891bd2d474da6"
     }
   ]
 }

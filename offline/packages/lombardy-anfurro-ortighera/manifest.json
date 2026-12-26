@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-anfurro-ortighera",
   "name": "Ortighera from Anfurro",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:11.642Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.532Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 652027,
+  "packageBytes": 651954,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87503,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ortighera from Anfurro safety information",
       "url": "safety.json",
-      "bytes": 1643,
-      "sha256": "729ef46c6ccd9e759315394769c9aab6c906dfe14f2d4e50386f0a9e0c2014e1"
+      "bytes": 1570,
+      "sha256": "6858b8b8e28d14ebcd3bdce7e443a33197979ef75cbe7bf6b4862c2b40ffe8cb"
     }
   ]
 }

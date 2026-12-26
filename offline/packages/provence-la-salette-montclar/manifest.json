@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-la-salette-montclar",
   "name": "La Salette loop from Montclar",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:06:34.212Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.526Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 392330,
@@ -233,7 +233,7 @@
       "label": "La Salette loop from Montclar safety information",
       "url": "safety.json",
       "bytes": 2174,
-      "sha256": "4ffaace6110d9599ef6714891dc99471ae0f80c8ec5c4a5e746648354cb4afe4"
+      "sha256": "dcb905e78f567c1ea426d36b5a7141c80a3173eb5c97aa35c1dd2e7fae85f68c"
     }
   ]
 }

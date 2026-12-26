@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "bomarzo-osmcai-195a-mugnano",
-  "name": "Mugnano from Bomarzo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:05:05.381Z",
+  "name": "Cagnemora from Mugnano",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.743Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 288816,
+  "packageBytes": 288826,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.47761,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Mugnano from Bomarzo OSM offline map",
+      "label": "Cagnemora from Mugnano OSM offline map",
       "url": "map.svg",
-      "bytes": 116313,
-      "sha256": "684e8ac5d3975fbeae35406d5131803f238f762b76cc6ed223695204453396f0"
+      "bytes": 116317,
+      "sha256": "ce87ff2be34c3e224f79e8dc0543d413aa5c481fe99022e90412f15bd85ec04b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Mugnano from Bomarzo route",
+      "label": "Cagnemora from Mugnano route",
       "url": "route.geojson",
-      "bytes": 13161,
-      "sha256": "07fd55ad9225ba4750af6b650a1e10f35728bb35360571fa05895605c8979384"
+      "bytes": 13163,
+      "sha256": "d809f16291f37261b26383f6a7b591fe691a36fc1811105b80a791377fc24d45"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Mugnano from Bomarzo routable footpath corridor",
+      "label": "Cagnemora from Mugnano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35561,
       "sha256": "0664daac028a41e8f6284aa149fb374fc2d3df82f2880a0f637afafe2fd3f781"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Mugnano from Bomarzo stored route elevation profile",
+      "label": "Cagnemora from Mugnano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 876,
       "sha256": "f2ff1b9458e2a3a6bee32908a9663eaa0b4ead3ec86d749bc3585188366aacf6"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Mugnano from Bomarzo safety information",
+      "label": "Cagnemora from Mugnano safety information",
       "url": "safety.json",
-      "bytes": 1672,
-      "sha256": "630577e8eb63feae1e30b9bcafa5e665d9e8c9c414e09ea7760432cc01d91ac8"
+      "bytes": 1676,
+      "sha256": "237eaca4d230e484b6e99def04ad390b64a0fa71f0bb5fdf48ddb394c259cdb1"
     }
   ]
 }

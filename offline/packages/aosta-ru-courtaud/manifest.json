@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-ru-courtaud",
   "name": "Rû Courtaud",
-  "version": "2026.12.09-beta.5",
-  "generatedAt": "2026-12-09T04:48:00.015Z",
+  "version": "2026.12.24-beta.6",
+  "generatedAt": "2026-12-24T18:46:23.004Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 985654,
+  "packageBytes": 985653,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80436,
@@ -201,7 +201,7 @@
       "label": "Rû Courtaud OSM offline map",
       "url": "map.svg",
       "bytes": 463758,
-      "sha256": "fe55882dcd29831a7cc3b4259f8d405d1d27d40d43dbecddf42da560916ba82f"
+      "sha256": "cb98f0fd9fdac3781e14ead9378256692af2fbda768dcbeeafc157fdff99563c"
     },
     {
       "role": "route",
@@ -209,7 +209,7 @@
       "label": "Rû Courtaud route",
       "url": "route.geojson",
       "bytes": 48072,
-      "sha256": "1a88395341b35b937af8ed905c273e270e56c8894acd2adf53500263bd4fc041"
+      "sha256": "a792225d1fa317775af2f125562880533ba97200b6d0c6710b3add8d531ab4ba"
     },
     {
       "role": "footpath-network",
@@ -217,7 +217,7 @@
       "label": "Rû Courtaud routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 349047,
-      "sha256": "aa00cf5fb3f0579aa59c307960c597e91b744e972b2eebeb0b90467d6dfa30f8"
+      "sha256": "d5ce5f0b94cf5e2748c0ff45a08616afba508551268e7570f507b4af42f4d7ee"
     },
     {
       "role": "elevation-profile",
@@ -225,15 +225,15 @@
       "label": "Rû Courtaud stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 928,
-      "sha256": "0505bf0807e397cd4d2ec327466dfe0477026f6ea9d7015475b3c2ad562cacc1"
+      "sha256": "fcfcaa8616c5fe21d242c27110f093771654707adf68bff6aa87458a4bcb5a2d"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Rû Courtaud safety information",
       "url": "safety.json",
-      "bytes": 2616,
-      "sha256": "d9ad903663db32029b34ca9cf90134e084bfebd424f189a3d6e236d13dd79a00"
+      "bytes": 2615,
+      "sha256": "4253c835ccd5eac0f7f8fb7b23fd92136e44d91356be4760e7e51d4bc7a10f5d"
     }
   ]
 }

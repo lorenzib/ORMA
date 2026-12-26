@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-prato-spilla-lago-verdarolo",
-  "generatedAt": "2026-12-21T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 1.57,
+    "routeType": "Loop",
+    "distanceKm": 3.14,
     "ascentM": 178,
     "highestPointM": 1393,
-    "expectedDuration": "45 min",
+    "expectedDuration": "1 h 20 min",
     "difficulty": "Moderate",
     "shadePercent": 100
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-21"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-21",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Prato Spilla loop": "Anello del Prato Spilla",
+    "Prato Spilla to Lago Verdarolo": "Da Prato Spilla al Lago Verdarolo",
     "Prato Spilla, where path 701 starts": "Prato Spilla, dove parte il sentiero 701",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

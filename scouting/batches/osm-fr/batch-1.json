@@ -232,12 +232,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Les Baux",
+   "name": "Le Peyssier",
    "parking": false
   },
   "dest": {
-   "name": "Le Peyssier",
-   "kind": "to-tag",
+   "name": "Serre la Gerle",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -266,9 +266,9 @@
   "e0": 1158,
   "e1": 1092,
   "id": "hautes-alpes-les-baux-le-peyssier",
-  "slug": "le-peyssier-from-les-baux",
+  "slug": "serre-la-gerle-from-le-peyssier",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Les Baux – Le Peyssier (La Roche-des-Arnauds)",
+  "area": "Le Peyssier – Serre la Gerle (La Roche-des-Arnauds)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -311,7 +311,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -355,7 +355,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 19428816,
@@ -592,8 +593,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Le Touret",
-   "kind": "to-tag",
+   "name": "Sous les Estronques",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -631,9 +632,9 @@
   "e0": 1952,
   "e1": 2504,
   "id": "hautes-alpes-serre-piston-le-touret",
-  "slug": "le-touret-from-serre-piston",
+  "slug": "sous-les-estronques-from-serre-piston",
   "valley": "Queyras – Guillestrois",
-  "area": "Serre-Piston – Le Touret (Ceillac)",
+  "area": "Serre-Piston – Sous les Estronques (Ceillac)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -882,7 +883,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 39,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -924,7 +925,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 18795151,
@@ -1033,7 +1035,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 25,
+  "shade": 43,
   "lanePct": 18,
   "mainm": 45,
   "trackPct": 0,
@@ -1075,7 +1077,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 18768425,
@@ -1090,12 +1093,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Les Gontards",
+   "name": "Jardins des Gardes",
    "parking": true
   },
   "dest": {
-   "name": "Jardins des Gardes",
-   "kind": "to-tag",
+   "name": "Les Gontards",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1124,9 +1127,9 @@
   "e0": 1694,
   "e1": 1523,
   "id": "hautes-alpes-les-gontards-jardins-des-gardes",
-  "slug": "jardins-des-gardes-from-les-gontards",
+  "slug": "les-gontards-from-jardins-des-gardes",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Les Gontards – Jardins des Gardes (Chorges)",
+  "area": "Jardins des Gardes – Les Gontards (Chorges)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1688,7 +1691,7 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 5.0,
+  "km": 5,
   "km1": 2.5,
   "up": 383,
   "up1": 383,
@@ -1877,12 +1880,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Pra-Mian",
+   "name": "Bois des Amoureux",
    "parking": false
   },
   "dest": {
-   "name": "Bois des Amoureux",
-   "kind": "to-tag",
+   "name": "Pra-Mian",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1914,9 +1917,9 @@
   "e0": 1970,
   "e1": 2092,
   "id": "hautes-alpes-pra-mian-bois-des-amoureux",
-  "slug": "bois-des-amoureux-from-pra-mian",
+  "slug": "pra-mian-from-bois-des-amoureux",
   "valley": "Queyras – Guillestrois",
-  "area": "Pra-Mian – Bois des Amoureux (Molines-en-Queyras)",
+  "area": "Bois des Amoureux – Pra-Mian (Molines-en-Queyras)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2029,12 +2032,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "La Chalp",
+   "name": "Clot Gauthier",
    "parking": false
   },
   "dest": {
-   "name": "Clot Gauthier",
-   "kind": "to-tag",
+   "name": "Pont de Chanterane",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2065,9 +2068,9 @@
   "e0": 1845,
   "e1": 1909,
   "id": "hautes-alpes-la-chalp-clot-gauthier",
-  "slug": "clot-gauthier-from-la-chalp",
+  "slug": "pont-de-chanterane-from-clot-gauthier",
   "valley": "Queyras – Guillestrois",
-  "area": "La Chalp – Clot Gauthier (Molines-en-Queyras)",
+  "area": "Clot Gauthier – Pont de Chanterane (Molines-en-Queyras)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2573,7 +2576,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 46,
+  "shade": 67,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -2615,7 +2618,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14513167,
@@ -2727,7 +2731,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 81,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 4,
@@ -2769,7 +2773,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13513212,
@@ -2795,7 +2800,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 70,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -2837,7 +2842,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14522051,
@@ -2872,7 +2878,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 78,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 37,
@@ -2923,7 +2929,8 @@
    "Zone humide de la forêt du Bout"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 18765430,
@@ -3024,7 +3031,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 37,
   "lanePct": 18,
   "mainm": 0,
   "trackPct": 33,
@@ -3066,7 +3073,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 21853895,
@@ -3246,7 +3254,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 100,
+  "shade": 38,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -3288,7 +3296,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line (25 December 2026)"
  },
  {
   "rel": 19346106,
@@ -3314,7 +3323,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 60,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -3358,7 +3367,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line (25 December 2026)"
  },
  {
   "rel": 18795074,
@@ -3699,7 +3709,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 24,
+  "shade": 71,
   "lanePct": 5,
   "mainm": 0,
   "trackPct": 12,
@@ -3712,15 +3722,15 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 10.09,
-  "km1": 10.09,
-  "up": 563,
-  "up1": 563,
-  "timeMin": 252,
+  "km": 10.48,
+  "km1": 10.48,
+  "up": 564,
+  "up1": 564,
+  "timeMin": 258,
   "emin": 1393,
   "emax": 1659,
   "e0": 1418,
-  "e1": 1457,
+  "e1": 1418,
   "id": "alpes-de-haute-provence-chasse-panoramique-de-chasse",
   "slug": "panoramique-de-chasse",
   "valley": "Ubaye – Haut-Verdon",
@@ -3743,7 +3753,9 @@
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
   "nameEn": "Panoramique de Chasse",
-  "nameIt": "Panoramique de Chasse"
+  "nameIt": "Panoramique de Chasse",
+  "shape": "lollipop",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 15067774,
@@ -4078,7 +4090,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 57,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 3,
@@ -4120,7 +4132,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 19478634,
@@ -4135,12 +4148,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Folletière",
+   "name": "Col de Gleize",
    "parking": true
   },
   "dest": {
-   "name": "Col de Gleize",
-   "kind": "to-tag",
+   "name": "Folletière",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -4169,9 +4182,9 @@
   "e0": 1695,
   "e1": 1640,
   "id": "hautes-alpes-folletiere-col-de-gleize",
-  "slug": "col-de-gleize-from-folletiere",
+  "slug": "folletiere-from-col-de-gleize",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Folletière – Col de Gleize (Gap)",
+  "area": "Col de Gleize – Folletière (Gap)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-des-champons-allons",
   "name": "Champons streams loop from Allons",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:17:23.042Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.201Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 247100,
@@ -233,7 +233,7 @@
       "label": "Champons streams loop from Allons safety information",
       "url": "safety.json",
       "bytes": 1890,
-      "sha256": "4cd836f5dc39e5e01b4c894a1b8dcb11ca0eea58aa045844317c29213568729a"
+      "sha256": "c843d80d2196e1f3f57dc531e60bab1c6f14b22207fa0fc4047922dcf391eb55"
     }
   ]
 }

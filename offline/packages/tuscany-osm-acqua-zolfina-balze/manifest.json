@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-acqua-zolfina-balze",
   "name": "Acqua Zolfina loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:47.548Z",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:05:54.077Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 532199,
+  "packageBytes": 507272,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.60324,
     "west": 11.53933,
     "north": 43.62476,
-    "east": 11.56961
+    "east": 11.56764
   },
   "image": {
     "width": 1200,
-    "height": 1178
+    "height": 1260
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 1178
+    "height": 1260
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1962,
-    "edgeCount": 1982,
-    "trailNodeCount": 341,
+    "nodeCount": 1808,
+    "edgeCount": 1834,
+    "trailNodeCount": 263,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 16,
-    "distanceKm": 6.2,
-    "ascentM": 179,
+    "pointCount": 17,
+    "distanceKm": 5.3,
+    "ascentM": 113,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,40 +200,40 @@
       "required": true,
       "label": "Acqua Zolfina loop OSM offline map",
       "url": "map.svg",
-      "bytes": 289068,
-      "sha256": "46d02b3548aa66cb391df429e52aa5e023a801bbee18cf01c36420845f942913"
+      "bytes": 276869,
+      "sha256": "d1218fd5cc0d9fcb13850dfc13474f8b6bc8a51a8e0c51f98d4db2dfdc8efd4c"
     },
     {
       "role": "route",
       "required": true,
       "label": "Acqua Zolfina loop route",
       "url": "route.geojson",
-      "bytes": 20479,
-      "sha256": "04dd52bb9722eb570f547ede4983042c9911a93f551397db2415afd20df32d19"
+      "bytes": 15596,
+      "sha256": "0275c087b974b1a55f1db994adedc081f2193f2a18d022602a8cf6609a49a64f"
     },
     {
       "role": "footpath-network",
       "required": true,
       "label": "Acqua Zolfina loop routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 98615,
-      "sha256": "cee7a2aa8bd8ae7c612e9e70afcadad7b2848347399a0e441d83bb33d53c7c06"
+      "bytes": 90720,
+      "sha256": "ba78fa9fd945849044727567a0257d47fd59e3e35211752e3d89aa222f1f8060"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Acqua Zolfina loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 928,
-      "sha256": "e5fc260fc4275b42bad37a8040f4ac261fd2cbd01e071e02d992b3944c6d7912"
+      "bytes": 974,
+      "sha256": "f7b937817e30cd73b50ead1d7b41be636373a6b23c0346c4aae3304aa86ace72"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Acqua Zolfina loop safety information",
       "url": "safety.json",
-      "bytes": 1876,
-      "sha256": "112553682db47ce8e18f29bec5f1b5e6557042655bad662795ad3c5075565247"
+      "bytes": 1880,
+      "sha256": "dc68b2addc17d346ed1f1129252617ffbfb1db96817fcb0e6c7031d9df2bea48"
     }
   ]
 }

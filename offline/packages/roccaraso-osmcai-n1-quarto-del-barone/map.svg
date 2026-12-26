@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1487" role="img" aria-labelledby="title desc">
-  <title id="title">Quarto del Barone from Pietransieri offline trail map</title>
-  <desc id="desc">A locally rendered OpenStreetMap basemap with the Quarto del Barone from Pietransieri route, surrounding paths, roads and useful points.</desc>
+  <title id="title">Pietransieri from Quarto del Barone offline trail map</title>
+  <desc id="desc">A locally rendered OpenStreetMap basemap with the Pietransieri from Quarto del Barone route, surrounding paths, roads and useful points.</desc>
   <defs>
     <filter id="route-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1d2d25" flood-opacity=".35"/></filter>
   </defs>

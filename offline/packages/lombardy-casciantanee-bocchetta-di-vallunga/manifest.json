@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-casciantanee-bocchetta-di-vallunga",
   "name": "Bocchetta di Vallunga from Casciantanée",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T05:46:34.758Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.886Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 323129,
+  "packageBytes": 323056,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84373,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Vallunga from Casciantanée safety information",
       "url": "safety.json",
-      "bytes": 1712,
-      "sha256": "8987436f763771e9b73a6f82711b9d3b3742f441ca1bb1dddd9af66fd830fb5a"
+      "bytes": 1639,
+      "sha256": "204f59a18b1cddc320a5bcb4fe6f6d1090a22772999144535e375bf96eac7d22"
     }
   ]
 }

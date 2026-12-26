@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Lago Pontini, Bagno di Romagna, where CAI path 169 starts": "Lago Pontini, Bagno di Romagna, dove parte il sentiero CAI 169",
-  "Route map of Verghereto from Lago Pontini: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Lago Pontini a Verghereto: il tracciato e la salita, disegnati da ORMA",
+  "A still lake mirrors the clouds, with autumn woods and a low sun on the far shore.": "Un lago immobile riflette le nuvole, con boschi autunnali e il sole basso sulla riva opposta.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Lago Pontini (Bagno di Romagna), at about 755 m. The red and white signs for CAI path 169 start here.": "Parti dal Lago Pontini (Bagno di Romagna), a circa 755 m. Qui partono i segnavia bianco-rossi del sentiero CAI 169.",
   "Follow the signs for CAI path 169 to Verghereto. Come back the same way.": "Segui i segnavia del sentiero CAI 169 fino a Verghereto. Torna per la stessa via.",
   "CAI path 169 signs at Lago Pontini; Verghereto; back the same way.": "Segnavia del sentiero CAI 169 al Lago Pontini; Verghereto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Pontini in autumn, near the walk": "Il lago Pontini in autunno, vicino al percorso"
 });

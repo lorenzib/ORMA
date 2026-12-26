@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-saut-du-moine-simiane-la-rotonde",
   "name": "Saut du Moine loop from the Abbaye de Valsaintes",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:16:17.809Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.439Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 372311,
@@ -233,7 +233,7 @@
       "label": "Saut du Moine loop from the Abbaye de Valsaintes safety information",
       "url": "safety.json",
       "bytes": 2874,
-      "sha256": "f79d77c9a122b1e633636cf5a4dd98825e5d1668de21f153493065e42b2d9ced"
+      "sha256": "70e2ad3d1597bcd1e557602b893bc15888a85a51481b9f2ac0417328176aec82"
     }
   ]
 }

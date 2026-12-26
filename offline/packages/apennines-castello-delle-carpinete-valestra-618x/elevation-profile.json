@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-castello-delle-carpinete-valestra-618x",
+  "distanceKm": 13.3,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 745
+    },
+    {
+      "km": 1,
+      "elev": 711
+    },
+    {
+      "km": 1.7,
+      "elev": 757
+    },
+    {
+      "km": 2,
+      "elev": 718
+    },
+    {
+      "km": 3,
+      "elev": 617
+    },
+    {
+      "km": 4,
+      "elev": 593
+    },
+    {
+      "km": 4.7,
+      "elev": 575
+    },
+    {
+      "km": 5.1,
+      "elev": 598
+    },
+    {
+      "km": 6.1,
+      "elev": 624
+    },
+    {
+      "km": 6.9,
+      "elev": 646
+    },
+    {
+      "km": 7.9,
+      "elev": 604
+    },
+    {
+      "km": 8.9,
+      "elev": 591
+    },
+    {
+      "km": 9.9,
+      "elev": 583
+    },
+    {
+      "km": 11,
+      "elev": 677
+    },
+    {
+      "km": 11.9,
+      "elev": 711
+    },
+    {
+      "km": 12.9,
+      "elev": 719
+    },
+    {
+      "km": 13.3,
+      "elev": 745
+    }
+  ]
+}

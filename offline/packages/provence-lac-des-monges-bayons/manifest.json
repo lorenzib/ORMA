@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-lac-des-monges-bayons",
   "name": "Lac des Monges loop from Esparron-la-Bâtie",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:07:55.527Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.637Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 384120,
@@ -233,7 +233,7 @@
       "label": "Lac des Monges loop from Esparron-la-Bâtie safety information",
       "url": "safety.json",
       "bytes": 2833,
-      "sha256": "a422191d3e81542cc285799aeba8c9e245e626ca3566e8e10691271b4de2b109"
+      "sha256": "31fbd79c0937e5c3033c543b5e66675bd448196a4f05cec4837ec8bb3651e79f"
     }
   ]
 }

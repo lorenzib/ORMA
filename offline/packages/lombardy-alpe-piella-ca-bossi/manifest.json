@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-piella-ca-bossi",
   "name": "Ca' Bossi from Alpe Piella",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:11:57.856Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.542Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 277146,
+  "packageBytes": 277147,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86746,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ca' Bossi from Alpe Piella safety information",
       "url": "safety.json",
-      "bytes": 2027,
-      "sha256": "5cf6659e14be361fe542a310c0646d7ff41a24f3fd3f5720f76add105bb84d2a"
+      "bytes": 2028,
+      "sha256": "298451f46ac90a14263195a593f66b0893736cfd46875670d9ba03a46a0b7892"
     }
   ]
 }

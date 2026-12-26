@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-casteldiaou-les-arcs",
   "name": "Casteldiaou loop from the Tournavelle car park",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:44:53.850Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.404Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 677339,
@@ -233,7 +233,7 @@
       "label": "Casteldiaou loop from the Tournavelle car park safety information",
       "url": "safety.json",
       "bytes": 3204,
-      "sha256": "3aa7ab7a76414699e623d0ba5ff9729e5d338b461fda9ae6b46f8d172dc4b509"
+      "sha256": "2813b30238b2805567e797473829911743a6cc962692a52e7f5f311e39abb566"
     }
   ]
 }
