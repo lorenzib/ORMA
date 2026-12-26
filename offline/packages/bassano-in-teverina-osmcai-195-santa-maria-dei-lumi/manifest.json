@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "bassano-in-teverina-osmcai-195-santa-maria-dei-lumi",
   "name": "Santa Maria dei Lumi from Chia",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.782Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.739Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 367267,
@@ -233,7 +233,7 @@
       "label": "Santa Maria dei Lumi from Chia safety information",
       "url": "safety.json",
       "bytes": 1960,
-      "sha256": "99c6d41f2397f64a9ea09c5aabe95682d11f1a9fc674bb219c2b402190b02b13"
+      "sha256": "e1073bc6655311cf1c2952a1e3ba0bb3f07151d4f8acabd0cb4a63a2b9e03f71"
     }
   ]
 }

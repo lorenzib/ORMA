@@ -1,13 +1,13 @@
 // lombardy-ceppo-rosso-alpe-di-carella in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 328 from Ceppo Rosso up across open slopes and pastures past ---- to Alpe di Carella, and back the same way": "il sentiero 328 da Ceppo Rosso su pendii aperti e pascoli passando per ---- fino all’Alpe di Carella, e ritorno per la stessa via",
-  "Waymarked path 328 from Ceppo Rosso up across open slopes and pastures past ---- to Alpe di Carella, and back the same way: 6.7 km there and back with 494 m of climb, about 3 h 30.": "Il sentiero 328 da Ceppo Rosso su pendii aperti e pascoli passando per ---- fino all’Alpe di Carella, e ritorno per la stessa via: 6,7 km andata e ritorno con 494 m di dislivello, circa 3 h 30.",
-  "Start at Ceppo Rosso: 3.3 km and about 333 m up to Alpe di Carella, then the same way back, about 3 h 30 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Ceppo Rosso: 3,3 km e circa 333 m di salita fino all’Alpe di Carella, poi ritorno per la stessa via, circa 3 h 30 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "waymarked path 328 from Ceppo Rosso up through the woods past ---- to Alpe di Carella, and back the same way": "il sentiero 328 da Ceppo Rosso nel bosco passando per ---- fino all’Alpe di Carella, e ritorno per la stessa via",
+  "Waymarked path 328 from Ceppo Rosso up through the woods past ---- to Alpe di Carella, and back the same way: 6.7 km there and back with 494 m of climb, about 3 h 30.": "Il sentiero 328 da Ceppo Rosso nel bosco passando per ---- fino all’Alpe di Carella, e ritorno per la stessa via: 6,7 km andata e ritorno con 494 m di dislivello, circa 3 h 30.",
+  "Start at Ceppo Rosso: 3.3 km and about 333 m up to Alpe di Carella, then the same way back, about 3 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Ceppo Rosso: 3,3 km e circa 333 m di salita fino all’Alpe di Carella, poi ritorno per la stessa via, circa 3 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ceppo Rosso, Canzo, where waymarked path 328 starts": "Ceppo Rosso, Canzo, dove parte il sentiero 328",
   "A deep blue lake lies between two wooded slopes with the plain in the distance.": "Un lago blu intenso tra due versanti boscosi, con la pianura in lontananza.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ceppo Rosso (Canzo), at about 485 m. The red and white signs for waymarked path 328 start here.": "Parti da Ceppo Rosso (Canzo), a circa 485 m. Qui partono i segnavia bianco-rossi del sentiero 328.",
   "Follow the signs for waymarked path 328 past ---- to Alpe di Carella. Come back the same way.": "Segui i segnavia del sentiero 328 passando per ---- fino all’Alpe di Carella. Torna per la stessa via.",
   "Waymarked path 328 signs at Ceppo Rosso; ----; Alpe di Carella; back the same way.": "Segnavia del sentiero 328 a Ceppo Rosso; ----; Alpe di Carella; ritorno per la stessa via.",

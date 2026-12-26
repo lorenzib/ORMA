@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ovindoli-osmcai-11-bivacco-naturale-la-serra",
   "name": "Bivacco Naturale la Serra from Via della Fonte",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.868Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.474Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 321934,
+  "packageBytes": 321935,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.09873,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bivacco Naturale la Serra from Via della Fonte safety information",
       "url": "safety.json",
-      "bytes": 2583,
-      "sha256": "a33139603ff8e679fc880f444151e97a2f34a468d641c51881ae70a60a679974"
+      "bytes": 2584,
+      "sha256": "c648c4cb1cb2c6d09dbf437001ed8b50e97e7a90469ddf63ce46e2f81cfdecc3"
     }
   ]
 }

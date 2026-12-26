@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-i-ciar-pila",
   "name": "Pila from I Ciar",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:50:40.605Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.446Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 513158,
+  "packageBytes": 513159,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8288,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pila from I Ciar safety information",
       "url": "safety.json",
-      "bytes": 1635,
-      "sha256": "a1bedd0442f7a696f95c9a6c8fb14ab3af6a6a0b3fd6b53525bbeb5eae81b4f4"
+      "bytes": 1636,
+      "sha256": "2d7b1822da5e4bb1d184f43b254ca38b78e68bc07b4046676fd67cfaf12487d6"
     }
   ]
 }

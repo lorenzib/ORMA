@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sopravilla-chiesa-di-san-maurizio",
   "name": "Chiesa di San Maurizio from Sopravilla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:00.974Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.620Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 758419,
+  "packageBytes": 758346,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82238,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Maurizio from Sopravilla safety information",
       "url": "safety.json",
-      "bytes": 1768,
-      "sha256": "a1ef38b84ed7dc6204946138189c9faed6710170c363537ae2375fd3c824eea7"
+      "bytes": 1695,
+      "sha256": "e66b7eb38042e3c1c6d92b4d3965ee6645c68b0107cc0633d4fa9ee08bc232db"
     }
   ]
 }

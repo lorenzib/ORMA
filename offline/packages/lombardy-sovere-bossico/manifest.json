@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sovere-bossico",
   "name": "Bossico from Sovere",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:05:03.797Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.667Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 510623,
+  "packageBytes": 510550,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82022,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bossico from Sovere safety information",
       "url": "safety.json",
-      "bytes": 1598,
-      "sha256": "8dc481d0a4cea12b7667947b0c7c30b2bc3c53697cd712d1ca33519138bd0854"
+      "bytes": 1525,
+      "sha256": "e57d594906e1e72d976c8fbbf0155faef24cc44e229c5f8ffa16e5530d4df504"
     }
   ]
 }

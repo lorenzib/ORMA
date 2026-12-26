@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-piancone-alpe-boscosa",
   "name": "Alpe Boscosa from Piancone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:13.861Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.624Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 451922,
+  "packageBytes": 451923,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69633,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Boscosa from Piancone safety information",
       "url": "safety.json",
-      "bytes": 1572,
-      "sha256": "e88dbf08c90f2543abe2b61d4d4c19d3e5e58b66772e7faa7b68d05edff1f0b8"
+      "bytes": 1573,
+      "sha256": "65829ca22e13a9f6c3e631d58093f46fc65cfe77d296008c893a9293f4c4a198"
     }
   ]
 }

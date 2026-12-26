@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "coreno-ausonio-osmcai-974-localita-colle-vallicella",
   "name": "Colle Vallicella from Piedi di Serra",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:15:11.732Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.399Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 168276,
+  "packageBytes": 167907,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.32937,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle Vallicella from Piedi di Serra safety information",
       "url": "safety.json",
-      "bytes": 1712,
-      "sha256": "b392d9acd844927173ba719fb87c7ab3fdf0b2561cc03b38ad4adce635d6d532"
+      "bytes": 1343,
+      "sha256": "0606926914bc1f9e1a6ff4ed6eb205116de139bba9bd7ca4f82bf6f5713383e6"
     }
   ]
 }

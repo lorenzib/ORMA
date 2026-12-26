@@ -1,13 +1,13 @@
 // lombardy-tre-faggi-bocchetta-piazzacava in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 592D from Mulini up across open slopes and pastures to Bocchetta Piazzacava, and back the same way": "il sentiero 592D da Mulini su pendii aperti e pascoli fino alla Bocchetta Piazzacava, e ritorno per la stessa via",
-  "Waymarked path 592D from Mulini up across open slopes and pastures to Bocchetta Piazzacava, and back the same way: 5.7 km there and back with 500 m of climb, about 3 h 20.": "Il sentiero 592D da Mulini su pendii aperti e pascoli fino alla Bocchetta Piazzacava, e ritorno per la stessa via: 5,7 km andata e ritorno con 500 m di dislivello, circa 3 h 20.",
-  "Start at Mulini: 2.8 km and about 401 m up to Bocchetta Piazzacava, then the same way back, about 3 h 20 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Mulini: 2,8 km e circa 401 m di salita fino alla Bocchetta Piazzacava, poi ritorno per la stessa via, circa 3 h 20 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "waymarked path 592D from Mulini up through the woods to Bocchetta Piazzacava, and back the same way": "il sentiero 592D da Mulini nel bosco fino alla Bocchetta Piazzacava, e ritorno per la stessa via",
+  "Waymarked path 592D from Mulini up through the woods to Bocchetta Piazzacava, and back the same way: 5.7 km there and back with 500 m of climb, about 3 h 20.": "Il sentiero 592D da Mulini nel bosco fino alla Bocchetta Piazzacava, e ritorno per la stessa via: 5,7 km andata e ritorno con 500 m di dislivello, circa 3 h 20.",
+  "Start at Mulini: 2.8 km and about 401 m up to Bocchetta Piazzacava, then the same way back, about 3 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Mulini: 2,8 km e circa 401 m di salita fino alla Bocchetta Piazzacava, poi ritorno per la stessa via, circa 3 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Mulini, Val Brembilla, where waymarked path 592D starts": "Mulini, Val Brembilla, dove parte il sentiero 592D",
   "Route map of Bocchetta Piazzacava from Mulini: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mulini alla Bocchetta Piazzacava: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mulini (Val Brembilla), at about 817 m. The red and white signs for waymarked path 592D start here.": "Parti da Mulini (Val Brembilla), a circa 817 m. Qui partono i segnavia bianco-rossi del sentiero 592D.",
   "Follow the signs for waymarked path 592D to Bocchetta Piazzacava. Come back the same way.": "Segui i segnavia del sentiero 592D fino alla Bocchetta Piazzacava. Torna per la stessa via.",
   "Waymarked path 592D signs at Mulini; Bocchetta Piazzacava; back the same way.": "Segnavia del sentiero 592D a Mulini; Bocchetta Piazzacava; ritorno per la stessa via.",

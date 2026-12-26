@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "imer-sat-e346-chiesa-di-san-gottardo",
   "name": "Chiesa di San Gottardo from Masi d'Imer",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:02:38.311Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.730Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 687738,
@@ -233,7 +233,7 @@
       "label": "Chiesa di San Gottardo from Masi d'Imer safety information",
       "url": "safety.json",
       "bytes": 2809,
-      "sha256": "4c4ffcc7d5d4d728f7f30abd6b73df444289ea5becf675885c61c03d0d206171"
+      "sha256": "3d2a9398bbbe496fa4d1392c8e29bb106f2aea62801b5eee38595764dd8cd6e0"
     }
   ]
 }

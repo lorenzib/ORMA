@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-valpiana-monte-castello",
   "name": "Monte Castello from Valpiana",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:44:55.952Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.908Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 296573,
+  "packageBytes": 296574,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87816,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Castello from Valpiana safety information",
       "url": "safety.json",
-      "bytes": 2036,
-      "sha256": "b430c4823ce1aa43614c85c1f7980e7e1f619e47751fc8d99bb090e1d142af14"
+      "bytes": 2037,
+      "sha256": "cad4a3b4b704eb34508ef3e7ad20ea4a0a6c2b7cf12d3b165f467bf9a66464a3"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-dicinisio-colma-del-bosco",
   "name": "Colma del Bosco from Dicinisio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:03.778Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.091Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 587113,
+  "packageBytes": 587114,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87732,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colma del Bosco from Dicinisio safety information",
       "url": "safety.json",
-      "bytes": 1585,
-      "sha256": "3e47a419c18806a2d09ea576054d418b2b9bc80ee1e157eca34a7f83db75d7f2"
+      "bytes": 1586,
+      "sha256": "ec4314416eece21a40e9611d568b431f3cec724160fd95ee915d61ad51c10547"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vite-rifugio-alpino-gruppo-di-polaveno",
   "name": "Rifugio Alpino Gruppo di Polaveno from Vite",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:54:01.294Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.952Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 504410,
+  "packageBytes": 504337,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65817,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Alpino Gruppo di Polaveno from Vite safety information",
       "url": "safety.json",
-      "bytes": 1684,
-      "sha256": "000da7c0f70ba4b85c18d294b59684e32792318068ed60f8afabad73623af6e6"
+      "bytes": 1611,
+      "sha256": "4d33e0f9ecf0f1a50d2ff00954dbdfcc4dd902f02cd64d75f2f6333bf6f009d2"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-chaffardon-peintures-rupestres-du-trou-de-la-feclaz",
   "name": "Peintures rupestres du Trou de la Féclaz from Chaffardon",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:12:39.266Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.918Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 432318,
+  "packageBytes": 432319,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.58859,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Peintures rupestres du Trou de la Féclaz from Chaffardon safety information",
       "url": "safety.json",
-      "bytes": 1785,
-      "sha256": "aa289a708e53ee9bc09016b2314f49d02c038162cf302aacd47680802b160c6f"
+      "bytes": 1786,
+      "sha256": "4a33a7ebf36888db3a61b0bbc62c81241c4738846010a43e18fe08cd3ead664c"
     }
   ]
 }

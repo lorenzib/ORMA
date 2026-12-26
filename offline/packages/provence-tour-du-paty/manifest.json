@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-du-paty",
   "name": "Tour du Pâty loop from Limans",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:05.418Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.933Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 324749,
+  "packageBytes": 324750,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.98099,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tour du Pâty loop from Limans safety information",
       "url": "safety.json",
-      "bytes": 3223,
-      "sha256": "904b9f9fe81f2de4c476ebd410802402b73ae1cc00aa4034a35df3006889d55e"
+      "bytes": 3224,
+      "sha256": "70a4a36667641a027c6d5e84ef81c21d72da36ade22e5be9b3116efc8903aa06"
     }
   ]
 }

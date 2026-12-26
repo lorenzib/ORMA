@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-chinfert-pinsot",
   "name": "Pinsot from Chinfert",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:06:48.867Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.891Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 318166,
@@ -233,7 +233,7 @@
       "label": "Pinsot from Chinfert safety information",
       "url": "safety.json",
       "bytes": 1566,
-      "sha256": "7fd8586d01516b86912dca24402c69780d1d2dc28c8ec8ec1aa5f3f6b048bf2e"
+      "sha256": "ea3a6fd7fd038e590336ee9c2dfcffaa4b280b825c4e5a23bb3ed843195ad619"
     }
   ]
 }

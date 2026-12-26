@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bormio-giardin",
   "name": "Giardin from Bormio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:14:07.878Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.100Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 633234,
+  "packageBytes": 633235,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.46292,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Giardin from Bormio safety information",
       "url": "safety.json",
-      "bytes": 1943,
-      "sha256": "345501b9f6cf7e60fa7b93ed43dda5fd29aa0e177d7cb74a289cb8e9888c5704"
+      "bytes": 1944,
+      "sha256": "dbfadce17c006a097c4796e3bbe968321826f5596ffa421fd628d7569cba4577"
     }
   ]
 }

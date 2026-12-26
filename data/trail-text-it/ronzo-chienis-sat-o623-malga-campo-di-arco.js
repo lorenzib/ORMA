@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 6.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 6,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
   "Cows may graze around Malga Campo di Arco in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Malga Campo di Arco: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
+  "Woodland path": "Sentiero nel bosco",
   "The car park at Passo Bordala": "Il parcheggio del Passo Bordala",
   "Route map of Malga Campo di Arco from Passo Bordala: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Campo di Arco da Passo Bordala: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",

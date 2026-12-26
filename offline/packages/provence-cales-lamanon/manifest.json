@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-cales-lamanon",
   "name": "Calès loop from Lamanon",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:26.912Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.180Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 884263,
@@ -233,7 +233,7 @@
       "label": "Calès loop from Lamanon safety information",
       "url": "safety.json",
       "bytes": 2499,
-      "sha256": "62a0631d1ea775fe4d41fa8ecc894478de1056549f2f2b9da432d73f7f9eab34"
+      "sha256": "dcd5329a0106e97881c2f18cfe4d6e95c8ea35361a7210222dbdb211c10406db"
     }
   ]
 }

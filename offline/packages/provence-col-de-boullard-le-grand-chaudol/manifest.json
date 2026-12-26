@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-boullard-le-grand-chaudol",
   "name": "Col de Boullard from Le Grand Chaudol",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:03:12.680Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.203Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 381921,
@@ -233,7 +233,7 @@
       "label": "Col de Boullard from Le Grand Chaudol safety information",
       "url": "safety.json",
       "bytes": 1943,
-      "sha256": "40d82176047391ef3d3d0ea5a86c16d7a365957c8dd04913f8de395ba96cdcff"
+      "sha256": "461a4c252063d03d8674f974b2dcd2b76d293990ab47296362b145d4e32f4496"
     }
   ]
 }

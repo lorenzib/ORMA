@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-valroba-forcolino-di-torcola-vaga",
   "name": "Forcolino di Torcola Vaga from Valrobà",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:00.706Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.159Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 538539,
+  "packageBytes": 538540,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98975,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcolino di Torcola Vaga from Valrobà safety information",
       "url": "safety.json",
-      "bytes": 2067,
-      "sha256": "21bfa688a654dafc48117c1bceb3125eee8dd108309428b5c798185da990b56b"
+      "bytes": 2068,
+      "sha256": "ccb188629208336c7434acc9a51f095ced4ce7eccac53cbc4b494473fe2c0541"
     }
   ]
 }

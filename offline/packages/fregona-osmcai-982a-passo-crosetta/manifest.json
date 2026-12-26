@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fregona-osmcai-982a-passo-crosetta",
   "name": "Passo Crosetta from Villa Natalia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:09:06.214Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.219Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 480196,
+  "packageBytes": 480034,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0186,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Crosetta from Villa Natalia safety information",
       "url": "safety.json",
-      "bytes": 2468,
-      "sha256": "59c2a4bc0c4111bc5c11a1aeb2e34e4aa436427a95530735eeb305226f2aa0e1"
+      "bytes": 2306,
+      "sha256": "9364b92003921ca83d2cd96f83eb40cb66111a8ea032530a32c1627f0e991274"
     }
   ]
 }

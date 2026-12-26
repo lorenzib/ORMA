@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-crissolo-frazione-villa",
   "name": "Frazione Borgo from Crissolo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.942Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.962Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 435841,
+  "packageBytes": 435842,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.6947,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Frazione Borgo from Crissolo safety information",
       "url": "safety.json",
-      "bytes": 1983,
-      "sha256": "7bf7013b153b9b614bb56b4439c11b99142df8c29e4267162621c82f8e9145a3"
+      "bytes": 1984,
+      "sha256": "d75214cf5efb85a3c17414c347f820336a5b04b207cb1281a49894c658ab96ab"
     }
   ]
 }

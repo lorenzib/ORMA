@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-montouvrard-ecurie-a-mules",
   "name": "Écurie à Mules from Montouvrard",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:14:31.664Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.925Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 323415,
@@ -233,7 +233,7 @@
       "label": "Écurie à Mules from Montouvrard safety information",
       "url": "safety.json",
       "bytes": 1992,
-      "sha256": "558533a804059cbbacac5a498adc3cc8c691cec1d34d9129070e8db2ee3768e0"
+      "sha256": "fdb12bd29b90cee01283adc359673041d8704111f8dcda0e74d4e2f11016d571"
     }
   ]
 }

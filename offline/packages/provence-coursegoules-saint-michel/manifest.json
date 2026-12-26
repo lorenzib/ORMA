@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-coursegoules-saint-michel",
   "name": "Chapelle Saint-Michel from Coursegoules",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:07:44.329Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.130Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 311890,
+  "packageBytes": 311891,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.79132,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chapelle Saint-Michel from Coursegoules safety information",
       "url": "safety.json",
-      "bytes": 2666,
-      "sha256": "7c7b1d06136bb222684b4d25b831b425223aea060b1e28c6d230c2eaa1707c29"
+      "bytes": 2667,
+      "sha256": "c9006c202d2b23d5e95d72d711fab4ec953ba036294cd173af428fa768287ac1"
     }
   ]
 }

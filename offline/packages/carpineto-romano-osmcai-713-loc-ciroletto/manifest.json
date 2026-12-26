@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "carpineto-romano-osmcai-713-loc-ciroletto",
   "name": "Valle della Fota from Ciroletto",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.778Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 461304,
@@ -233,7 +233,7 @@
       "label": "Valle della Fota from Ciroletto safety information",
       "url": "safety.json",
       "bytes": 1306,
-      "sha256": "2e3f47b331a6dcf0b6038cf21b137731c1381bde14ca7f6cb8b53b6f1fe915ea"
+      "sha256": "54029d526138fb5052b26d218477fc0037b0c411f3694e461096fc3dfb40e623"
     }
   ]
 }

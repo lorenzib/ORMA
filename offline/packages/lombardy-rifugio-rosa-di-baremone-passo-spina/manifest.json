@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rifugio-rosa-di-baremone-passo-spina",
   "name": "Casinello di Baremone from Passo della Spina",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.706Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.738Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 277309,
+  "packageBytes": 277310,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78892,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casinello di Baremone from Passo della Spina safety information",
       "url": "safety.json",
-      "bytes": 1765,
-      "sha256": "1162804d5cb7648de2f2efa0b6c4d2999d3b5038f820830deaaa5f2e29bd447e"
+      "bytes": 1766,
+      "sha256": "6744c20eef1a97009c5cb70930c1bb7cb26213a6a07907a27de7bc3189869b90"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-dosso-di-plai-pozza-di-guccione",
   "name": "Pozza di Guccione from Dosso di Plai",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:25:25.735Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.758Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 266954,
+  "packageBytes": 266955,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9216,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pozza di Guccione from Dosso di Plai safety information",
       "url": "safety.json",
-      "bytes": 1746,
-      "sha256": "91f23fdceed7f4f23355d0803d7d80764ee789f405ca578572038519f64cb8a0"
+      "bytes": 1747,
+      "sha256": "9326d9ba0012355cefc2c9b9de08f004ccad12e9d81f3408320c009e15c0c70b"
     }
   ]
 }

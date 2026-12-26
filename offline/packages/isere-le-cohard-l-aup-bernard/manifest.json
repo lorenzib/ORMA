@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-cohard-l-aup-bernard",
   "name": "L'Aup Bernard from Le Cohard",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:13.457Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.777Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 261167,
+  "packageBytes": 261168,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.33305,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "L'Aup Bernard from Le Cohard safety information",
       "url": "safety.json",
-      "bytes": 2060,
-      "sha256": "f39325799ee23c90ee8db7ce3a4375bf1c7a612bd4973bf9460782637f53092a"
+      "bytes": 2061,
+      "sha256": "ddae6c3875f744a968e655db41f06ceb5ab74f64ecda836f85ef399f635ec25f"
     }
   ]
 }

@@ -110,7 +110,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 68,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -143,7 +143,8 @@
   "loopName": null,
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
-  "nameEn": "Vedeseta to the path 156 junction near Avolasio"
+  "nameEn": "Vedeseta to the path 156 junction near Avolasio",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 6651125,
@@ -486,7 +487,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 68,
   "lanePct": 6,
   "mainm": 0,
   "trackPct": 94,
@@ -518,7 +519,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13605557,
@@ -1060,7 +1062,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 68,
@@ -1094,7 +1096,8 @@
   "loopName": null,
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
-  "nameEn": "Alpe Colletta to the path P02 junction below Monte Todum"
+  "nameEn": "Alpe Colletta to the path P02 junction below Monte Todum",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7610968,
@@ -1144,7 +1147,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 84,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -1177,7 +1180,8 @@
   "loopName": null,
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
-  "nameEn": "Pratobotrile to the path 569 junction near Le Muande"
+  "nameEn": "Pratobotrile to the path 569 junction near Le Muande",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12700844,
@@ -1971,7 +1975,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 72,
   "lanePct": 11,
   "mainm": 0,
   "trackPct": 2,
@@ -2005,7 +2009,8 @@
   "loopName": null,
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
-  "nameEn": "Miragolo San Marco to the path H53 junction near Villaggio La Baita"
+  "nameEn": "Miragolo San Marco to the path H53 junction near Villaggio La Baita",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13329612,
@@ -2038,7 +2043,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 6,
+  "shade": 84,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 15,
@@ -2071,7 +2076,8 @@
   "loopName": null,
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
-  "nameEn": "Crivella to the path B02 junction near Rocca Gasa"
+  "nameEn": "Crivella to the path B02 junction near Rocca Gasa",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 9326003,
@@ -2798,7 +2804,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 66,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -2830,7 +2836,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14917571,
@@ -3184,7 +3191,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 37,
   "lanePct": 21,
   "mainm": 0,
   "trackPct": 6,
@@ -3216,7 +3223,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13685213,

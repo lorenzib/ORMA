@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "capriana-sat-e483-monte-corno",
   "name": "Monte Corno from Capriana - Chiesa",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:15.350Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.718Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 720724,
@@ -233,7 +233,7 @@
       "label": "Monte Corno from Capriana - Chiesa safety information",
       "url": "safety.json",
       "bytes": 3414,
-      "sha256": "def02702df4c2f1a36b3f60b829287199577f601c7b50ea0e23421f8361bb76c"
+      "sha256": "818e2a15440408e2e661e9ea8cca7fbd62c26b3a41a620d959f9f9692176fff8"
     }
   ]
 }

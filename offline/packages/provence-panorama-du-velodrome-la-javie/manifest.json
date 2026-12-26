@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-panorama-du-velodrome-la-javie",
   "name": "Panorama du Vélodrome from the Bès valley",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:44.896Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.186Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 281666,
@@ -233,7 +233,7 @@
       "label": "Panorama du Vélodrome from the Bès valley safety information",
       "url": "safety.json",
       "bytes": 2798,
-      "sha256": "ae168dd6ce7825e6c0c0cdc57b83bf91f404b9df08a519f9411c3c40ee0fab45"
+      "sha256": "da71c35512d6201f2da147ba538400ebdd71c3eda31f3b5465182115c4a9fb44"
     }
   ]
 }

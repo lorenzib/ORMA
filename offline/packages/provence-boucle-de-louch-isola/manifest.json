@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-boucle-de-louch-isola",
   "name": "Louch loop from Isola",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:01:39.629Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.351Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 373909,
@@ -233,7 +233,7 @@
       "label": "Louch loop from Isola safety information",
       "url": "safety.json",
       "bytes": 3011,
-      "sha256": "749a120a21b010fa4286afc515ccae9fb88e2d4d00f2d4d6bdbcb0d204a8422b"
+      "sha256": "c189b2a466a415fd743aafab4b25253ca9eeff3cff99832271f3b0ac58d4092f"
     }
   ]
 }

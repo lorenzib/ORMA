@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-les-romeyeres-mison",
   "name": "Les Romeyères plateau loop from Mison",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:08:58.149Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.057Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318091,
+  "packageBytes": 318092,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.26044,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Romeyères plateau loop from Mison safety information",
       "url": "safety.json",
-      "bytes": 2416,
-      "sha256": "ca52341822c61f108d7610a8e5a31b835fb533774f4ce41b5c1e613a1d017423"
+      "bytes": 2417,
+      "sha256": "76085b189cc6a1a051b3b9e37bf688fbec51dde66107e869339b4899d158696b"
     }
   ]
 }

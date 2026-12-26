@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Fedio Massolo, Demonte, where waymarked path P03 starts": "Fedio Massolo, Demonte, dove parte il sentiero P03",
   "Route map of Borgata Pons from Fedio Massolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fedio Massolo a Borgata Pons: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Fedio Massolo (Demonte), at about 963 m. The red and white signs for waymarked path P03 start here.": "Parti da Fedio Massolo (Demonte), a circa 963 m. Qui partono i segnavia bianco-rossi del sentiero P03.",
   "Follow the signs for waymarked path P03 to Borgata Pons. Come back the same way.": "Segui i segnavia del sentiero P03 fino a Borgata Pons. Torna per la stessa via.",
   "Waymarked path P03 signs at Fedio Massolo; Borgata Pons; back the same way.": "Segnavia del sentiero P03 a Fedio Massolo; Borgata Pons; ritorno per la stessa via.",

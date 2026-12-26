@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "asiago-osmcai-830-malga-galmarara",
   "name": "Malga Galmarara loop from Malga Galmarara",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:53:39.407Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.205Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1355780,
+  "packageBytes": 1355706,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93473,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Galmarara loop from Malga Galmarara safety information",
       "url": "safety.json",
-      "bytes": 2538,
-      "sha256": "77efec02e8fa4988730b021d3f744196b62e35ddd6aabd8276e689bce331586e"
+      "bytes": 2464,
+      "sha256": "84e7fb36bc297527d32761878f6c9f9e5a4fbe305fab455c7ccaffdf1b4ee147"
     }
   ]
 }

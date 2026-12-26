@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-chenevarie-bois-des-mures",
   "name": "Bois des Mûres from La Chenevarie",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:08:35.940Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.900Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 478833,
+  "packageBytes": 478834,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.12702,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bois des Mûres from La Chenevarie safety information",
       "url": "safety.json",
-      "bytes": 1628,
-      "sha256": "a0f5002d7ecb47ebf1c35233ef3ddcf84951e8f4aac1af9e156dbb0d911cb999"
+      "bytes": 1629,
+      "sha256": "25ada16f10b4ecebdec95811f01399f79e72999e6493c5764df242c1c142884a"
     }
   ]
 }

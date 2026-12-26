@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cucinee-passo-del-frecc",
   "name": "Passo del Frecc from Cucinée",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:34:40.895Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.567Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 343860,
+  "packageBytes": 343787,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84197,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Frecc from Cucinée safety information",
       "url": "safety.json",
-      "bytes": 1746,
-      "sha256": "5b568d3951b3ee33a208ec97c5d7dc1a70057a2eac46e1ccf40eed496ce82256"
+      "bytes": 1673,
+      "sha256": "30373f56b21a7c9b2140c733c7bfcc454429d62ee6514b39462c30569a9e6303"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "borbona-osmcai-468-monte-gabbia",
   "name": "Monte Gabbia from Santa Maria del Monte",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:23:05.748Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.485Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 423806,
+  "packageBytes": 423436,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.47915,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Gabbia from Santa Maria del Monte safety information",
       "url": "safety.json",
-      "bytes": 2208,
-      "sha256": "b66d5ad6ed919228f7fe77d522355b26772f86a52f4084be6bc41382dc527a3e"
+      "bytes": 1838,
+      "sha256": "cba34a1ec3a1feab97e7e56006e141bae7f6c4b64b5fe5011376cf0ec2b5c1e9"
     }
   ]
 }

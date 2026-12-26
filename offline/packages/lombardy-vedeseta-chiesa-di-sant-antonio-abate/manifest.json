@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vedeseta-chiesa-di-sant-antonio-abate",
   "name": "Vedeseta to the path 156 junction near Avolasio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.262Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.234Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 358737,
+  "packageBytes": 358664,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88381,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vedeseta to the path 156 junction near Avolasio safety information",
       "url": "safety.json",
-      "bytes": 1769,
-      "sha256": "59ea6f34dc57c02ece12a231cd322fb51a641c276f1f5d2f845f9feb28779ddd"
+      "bytes": 1696,
+      "sha256": "cd03a2cae87ba95d49784eb595abd7de07a0ff580584b8a6513d419045b828d7"
     }
   ]
 }

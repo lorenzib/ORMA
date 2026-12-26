@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lasnigo-chiesa-di-sant-antonio-abate",
   "name": "Chiesa di Sant'Antonio Abate from Lasnigo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:05:30.701Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.826Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 636354,
+  "packageBytes": 636281,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86713,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Antonio Abate from Lasnigo safety information",
       "url": "safety.json",
-      "bytes": 1714,
-      "sha256": "df9835611d1bc0241722c98a6bf16c88d4ea318b63c081e771d7bb24af1d26e4"
+      "bytes": 1641,
+      "sha256": "8043b790454167bafb2788736eebbd998cc0de120288ba5f68c4adb0fac2e029"
     }
   ]
 }

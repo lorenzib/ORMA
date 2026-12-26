@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-bernardo-ca-di-cutri",
   "name": "Cà di Cutri from San Bernardo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:36:21.151Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.588Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 749616,
+  "packageBytes": 749543,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13578,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cà di Cutri from San Bernardo safety information",
       "url": "safety.json",
-      "bytes": 1692,
-      "sha256": "53bc9a7d400b711b5db7f882d812abcbe4e42bf0d6ff364c0485f522148f9877"
+      "bytes": 1619,
+      "sha256": "b2423bf67b58e01682bd8f411f408ced032830932527aff12ed3eb1dff82aeb6"
     }
   ]
 }

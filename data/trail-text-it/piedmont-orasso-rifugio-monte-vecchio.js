@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Orasso, Valle Cannobina, where waymarked path S14 starts": "Orasso, Valle Cannobina, dove parte il sentiero S14",
-  "Route map of Rifugio Monte Vecchio from Orasso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Orasso al Rifugio Monte Vecchio: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of stone-roofed houses on a wooded mountainside": "Un gruppo di case sul fianco boscoso di una montagna",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Orasso (Valle Cannobina), at about 731 m. The red and white signs for waymarked path S14 start here.": "Parti da Orasso (Valle Cannobina), a circa 731 m. Qui partono i segnavia bianco-rossi del sentiero S14.",
   "Follow the signs for waymarked path S14 past Ca' da grà, Ca' du Vécc' and Monte Vecchio to Rifugio Monte Vecchio. Come back the same way.": "Segui i segnavia del sentiero S14 passando per Ca' da grà, Ca' du Vécc' e Monte Vecchio fino al Rifugio Monte Vecchio. Torna per la stessa via.",
   "Waymarked path S14 signs at Orasso; Ca' da grà; Ca' du Vécc'; Monte Vecchio; Rifugio Monte Vecchio; back the same way.": "Segnavia del sentiero S14 a Orasso; Ca' da grà; Ca' du Vécc'; Monte Vecchio; Rifugio Monte Vecchio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Orasso in the Valle Cannobina, near the walk": "Il borgo di Orasso in Valle Cannobina, vicino al percorso"
 });

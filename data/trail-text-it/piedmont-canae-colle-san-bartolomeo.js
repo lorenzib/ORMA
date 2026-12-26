@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Canae, Alto, where waymarked path A43 starts": "Canae, Alto, dove parte il sentiero A43",
-  "Route map of Colle San Bartolomeo from Canae: its line and its climb, drawn by ORMA": "Mappa del percorso Da Canae al Colle San Bartolomeo: il tracciato e la salita, disegnati da ORMA",
+  "A stone church beside a pond with water plants, with trees around it.": "Una chiesa in pietra accanto a uno stagno con piante acquatiche, circondata da alberi.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Canae (Alto), at about 730 m. The red and white signs for waymarked path A43 start here.": "Parti da Canae (Alto), a circa 730 m. Qui partono i segnavia bianco-rossi del sentiero A43.",
   "Follow the signs for waymarked path A43 past Madonna del Lago and Poggio delle Fontane to Colle San Bartolomeo. Come back the same way.": "Segui i segnavia del sentiero A43 passando per Madonna del Lago e Poggio delle Fontane fino al Colle San Bartolomeo. Torna per la stessa via.",
   "Waymarked path A43 signs at Canae; Madonna del Lago; Poggio delle Fontane; Colle San Bartolomeo; back the same way.": "Segnavia del sentiero A43 a Canae; Madonna del Lago; Poggio delle Fontane; Colle San Bartolomeo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Santuario della Madonna del Lago in Alto, which the walk reaches": "Il Santuario della Madonna del Lago ad Alto, raggiunto dal percorso"
 });

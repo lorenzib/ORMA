@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-fregourieres-ponteves",
   "name": "Les Frégourières loop from Pontevès",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:06:09.459Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.879Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 290510,
+  "packageBytes": 290511,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.54242,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Frégourières loop from Pontevès safety information",
       "url": "safety.json",
-      "bytes": 3006,
-      "sha256": "ce20c4cf06f86d04733ffd38a9c2e46519615549682f530455ad380198d6ba13"
+      "bytes": 3007,
+      "sha256": "62ee78e7f9da6632f346e95cde48954688a71d3704f9700db39d2f81261112c0"
     }
   ]
 }

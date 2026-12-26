@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-monte-alpe-zandila-passo-zandila",
   "name": "Alpe zandila passo zandila from Monte",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:23:22.655Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.684Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 268565,
+  "packageBytes": 268566,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.39133,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe zandila passo zandila from Monte safety information",
       "url": "safety.json",
-      "bytes": 2071,
-      "sha256": "5846e69dc2ecadf56a2a659f7992124e4fe841a1d0fe0a115a4d0e1acb541af8"
+      "bytes": 2072,
+      "sha256": "534b5f198dc31df668d4365c149794dc1222a285d2486eea123506fbe3adc83d"
     }
   ]
 }

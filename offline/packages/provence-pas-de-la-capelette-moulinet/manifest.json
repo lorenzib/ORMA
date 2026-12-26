@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pas-de-la-capelette-moulinet",
   "name": "Pas de la Capelette from Moulinet",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:44:12.015Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.760Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 416431,
@@ -233,7 +233,7 @@
       "label": "Pas de la Capelette from Moulinet safety information",
       "url": "safety.json",
       "bytes": 2166,
-      "sha256": "3aa340c3ecdf0aaf0010a9bf97148478a55ec8f2bcd25abde570f6246aff5d25"
+      "sha256": "a9e7e8b056da321d0aaf95c7afc71df00d682899c0fd0a71ac2001a527bde0b8"
     }
   ]
 }

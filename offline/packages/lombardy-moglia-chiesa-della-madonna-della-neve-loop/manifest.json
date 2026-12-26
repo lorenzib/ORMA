@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-moglia-chiesa-della-madonna-della-neve-loop",
   "name": "Chiesa della Madonna della Neve loop from Moglia",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:48:53.193Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.901Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 423869,
+  "packageBytes": 423796,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65502,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa della Madonna della Neve loop from Moglia safety information",
       "url": "safety.json",
-      "bytes": 1752,
-      "sha256": "c623273733ded37816d55cc6c1a6c4f70219c61f71ee02fca207c5fdd9420b0f"
+      "bytes": 1679,
+      "sha256": "871a58fcf3b4c1b08d9275caa0911bc8f74eacb38ac33349cf5f12c66ea8f088"
     }
   ]
 }

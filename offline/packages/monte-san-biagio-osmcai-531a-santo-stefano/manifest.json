@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "monte-san-biagio-osmcai-531a-santo-stefano",
   "name": "Sella Monte Acquasanta from Santo Stefano",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.750Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.885Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 256132,
@@ -233,7 +233,7 @@
       "label": "Sella Monte Acquasanta from Santo Stefano safety information",
       "url": "safety.json",
       "bytes": 1965,
-      "sha256": "d9d770ac0fa15c92c20275807e5163334b6164197b5e1a573e364ce9021b41cd"
+      "sha256": "04a88d8c4afb0082062b732a7bd5f090b50f162a21beede989961d73a8beb8e2"
     }
   ]
 }

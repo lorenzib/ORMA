@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fienili-fobbia-passo-san-rocco",
   "name": "Passo San Rocco from Fienili Fobbia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:36:55.758Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.494Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 901875,
+  "packageBytes": 901876,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72366,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo San Rocco from Fienili Fobbia safety information",
       "url": "safety.json",
-      "bytes": 1942,
-      "sha256": "e99901d1c56816ddb70d031679227a81017eb022472f347e0e9d7af3314cc420"
+      "bytes": 1943,
+      "sha256": "aa101c0ae3fcae4b71629f6c452c388cd1e5f223841cfe31c817a6935ee45dd5"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-petite-camargue-saint-chamas",
   "name": "Petite Camargue loop from the D10 near Saint-Chamas",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:11:50.855Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.258Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 313257,
+  "packageBytes": 313258,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.51986,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Petite Camargue loop from the D10 near Saint-Chamas safety information",
       "url": "safety.json",
-      "bytes": 2753,
-      "sha256": "a781b50f168034a754f52e841c8a0d292ac7b0641f44f49706d089ea1da9d462"
+      "bytes": 2754,
+      "sha256": "671ea8ebd1fcb0a8e9ff56abc16db6817a7c581ae594cd2f1c8bbb2e4d95ee13"
     }
   ]
 }

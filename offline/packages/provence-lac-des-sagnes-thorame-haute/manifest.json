@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-lac-des-sagnes-thorame-haute",
   "name": "Lac des Sagnes from Thorame-Haute",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:16:20.878Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.925Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 342559,
+  "packageBytes": 342560,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.08563,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lac des Sagnes from Thorame-Haute safety information",
       "url": "safety.json",
-      "bytes": 2846,
-      "sha256": "2066498c09a9e52ffb138dc9036322aae8a39e45e64695f3a70bf2230f72c8f3"
+      "bytes": 2847,
+      "sha256": "b70f4a8eaecb04d3b978153cf89a379eb96b0f9b6152c565c510b481aa03ece1"
     }
   ]
 }

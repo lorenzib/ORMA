@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "schio-cai-vi455-busa-novegno",
   "name": "Busa Novegno from Colletto Piccolo di Velo",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:08:36.585Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.789Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 557349,
@@ -233,7 +233,7 @@
       "label": "Busa Novegno from Colletto Piccolo di Velo safety information",
       "url": "safety.json",
       "bytes": 2489,
-      "sha256": "ea6ac3370fe12d4891e50be515bdb155854d96f1ba4dc983a4b4b662dcb98216"
+      "sha256": "01cb38c5b583d51d089472f4bd5f754d509249df8d23e42b34b64048ac5c24ce"
     }
   ]
 }

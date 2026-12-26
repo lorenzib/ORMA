@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-cai-bl430-lago-de-pianozes",
   "name": "Ra Sapada from Lago de Pianozes",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.535Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.826Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 338586,
+  "packageBytes": 338585,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.50938,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ra Sapada from Lago de Pianozes safety information",
       "url": "safety.json",
-      "bytes": 2146,
-      "sha256": "2059ecae8ad541273410992249258c79ccdc50a38cd4300ab86d675f4a54cd0a"
+      "bytes": 2145,
+      "sha256": "a02fadae6112f9616fc900d5b9a18c3d0bc6998fe1b50d0adaf7178593b91364"
     }
   ]
 }

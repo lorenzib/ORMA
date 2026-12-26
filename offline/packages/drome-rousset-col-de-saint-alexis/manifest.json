@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-rousset-col-de-saint-alexis",
   "name": "Col de Saint-Alexis from Rousset",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:43:16.675Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.869Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 283144,
@@ -233,7 +233,7 @@
       "label": "Col de Saint-Alexis from Rousset safety information",
       "url": "safety.json",
       "bytes": 1623,
-      "sha256": "f7676c01f8ca33c3286fc58eb423f7301a0519e27d4c8663e4a3740eb7f9a12d"
+      "sha256": "7278c53a3c0afe99fd0c3c9c591e637bb2053692d3952dda3b01a044176734cb"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caricatore-sentiero-della-valle-gandine",
   "name": "Sentiero della Valle Gandine",
-  "version": "2026.12.24-beta.3",
-  "generatedAt": "2026-12-24T15:12:21.905Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:45.923Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 494321,
+  "packageBytes": 494248,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.60879,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero della Valle Gandine safety information",
       "url": "safety.json",
-      "bytes": 1950,
-      "sha256": "9034c434297b50ec5c9ebd38cb31eb64fdd0429c779d24cde305b6a6b3dba08c"
+      "bytes": 1877,
+      "sha256": "b43bcfce7f828318f99cb8a4ab970c49e3847c389d308648c25faaa88da4ed07"
     }
   ]
 }

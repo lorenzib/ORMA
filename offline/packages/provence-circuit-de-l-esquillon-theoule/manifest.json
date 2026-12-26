@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-de-l-esquillon-theoule",
   "name": "Notre-Dame d’Afrique loop from the Col de l’Esquillon",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:17:46.834Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.156Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 420210,
@@ -233,7 +233,7 @@
       "label": "Notre-Dame d’Afrique loop from the Col de l’Esquillon safety information",
       "url": "safety.json",
       "bytes": 2858,
-      "sha256": "e0dd4d527f1c7c1382f4b9cf33b846ebf792866f58ef62c3693d9888c9933ca7"
+      "sha256": "2e3952507e354c9b4d8fc6d358040c2356d9692bbec492fd0f57d138f315d813"
     }
   ]
 }

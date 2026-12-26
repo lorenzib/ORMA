@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-di-santa-maria-del-carmine-casanova-dell-alpe-231",
   "name": "Ridracoli from Chiesa di Santa Maria del Carmine",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:19:06.088Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.019Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 805172,
@@ -233,7 +233,7 @@
       "label": "Ridracoli from Chiesa di Santa Maria del Carmine safety information",
       "url": "safety.json",
       "bytes": 1833,
-      "sha256": "841338fb39395a04b023105c1b3061ecaf28dc3e85a430453d75f1c334569ec9"
+      "sha256": "267f8bb124ea841bad5892732fddefcf2d37518d724c25985d02bb9ff28dccb9"
     }
   ]
 }

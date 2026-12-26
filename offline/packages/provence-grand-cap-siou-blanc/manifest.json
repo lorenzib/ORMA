@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-grand-cap-siou-blanc",
   "name": "Grand Cap loop from the Siou Blanc forest road",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:44:44.331Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.408Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 383313,
@@ -233,7 +233,7 @@
       "label": "Grand Cap loop from the Siou Blanc forest road safety information",
       "url": "safety.json",
       "bytes": 3164,
-      "sha256": "3c02c58acd4ed78cdb493910d0387295e9df53e168749f9a59a5d695939c271f"
+      "sha256": "c3df18529f6535aeca3f31e831c2e08b074cdb9ee1908904438fb7cc8eb40761"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Pignone, where path 556 starts": "Pignone, dove parte il sentiero 556",
-  "Route map of Pignone to Prato di Corno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pignone al Prato di Corno: il tracciato e la salita, disegnati da ORMA",
+  "A village with a bell tower behind green fields and wooded hills": "Un paese con il campanile tra campi verdi e colline boscose",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pignone. Path 556 starts here: follow its red and white waymarks.": "Parti da Pignone. Il sentiero 556 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 556 to Prato di Corno. Come back the same way.": "Segui i segnavia del sentiero 556 fino al Prato di Corno. Torna per la stessa via.",
   "Path 556 waymarks from Pignone; Prato di Corno; back the same way.": "Segnavia del sentiero 556 da Pignone; Prato di Corno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Pignone above its fields, near the walk": "Il paese di Pignone sopra i suoi campi, vicino al percorso"
 });

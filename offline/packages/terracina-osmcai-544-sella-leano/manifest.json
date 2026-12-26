@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "terracina-osmcai-544-sella-leano",
   "name": "Sella Leano from La Fiora",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:12:54.735Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.270Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 278032,
@@ -233,7 +233,7 @@
       "label": "Sella Leano from La Fiora safety information",
       "url": "safety.json",
       "bytes": 1865,
-      "sha256": "3d84ec16091c2129f0fb315f8cdff92ddaff2e9d295d9ff8cb91cf956ed14f65"
+      "sha256": "fbfc9857653cb5221a64888ad848c497d1c3e6f589a9b836c1f590baae7c471a"
     }
   ]
 }

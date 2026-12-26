@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-galera-alpe-morso-alto",
   "name": "Alpe Morso Alto from Galera",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:18:13.974Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.982Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 633331,
+  "packageBytes": 633332,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99693,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Morso Alto from Galera safety information",
       "url": "safety.json",
-      "bytes": 1584,
-      "sha256": "522529d25d0ec47c2b553351f4044701d62ed78ba6ca9a4b902fec008247c47b"
+      "bytes": 1585,
+      "sha256": "fbf2780e71e3a9f920a3c3a9e722c2575a459ee873914dbdc8416468dd610a0c"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "drome-les-patins-hameau-de-revoulat",
   "name": "Hameau de Revoulat from Les Patins",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:44:29.702Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 273859,
+  "packageBytes": 273860,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.97768,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Hameau de Revoulat from Les Patins safety information",
       "url": "safety.json",
-      "bytes": 1643,
-      "sha256": "7469a4293b6d774d352b7ed9a8ff5b680759f9e173562ba77b41ed125fdae4e2"
+      "bytes": 1644,
+      "sha256": "c022ba43167f06a481ce8d868c1f7d32a77d837d44f70b1467afc004d1b17914"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-leverogne-le-grand-haury",
   "name": "Le Grand-Haury from Leverogne",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:42:06.086Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.892Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 844562,
+  "packageBytes": 844563,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68062,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Grand-Haury from Leverogne safety information",
       "url": "safety.json",
-      "bytes": 2352,
-      "sha256": "af127ca85e3cea8594ac179c22af2461318448ff7ac693481ff803a2b62fdb76"
+      "bytes": 2353,
+      "sha256": "1e47f4ea2ed97517331921bdbe75db996e99201cf7da382f3c140fd93dcd98ea"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-grande-montagne-sous-le-bec-du-corbeau",
   "name": "Sous le Bec du Corbeau from La Grande Montagne",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:08:56.609Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.904Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 324017,
@@ -233,7 +233,7 @@
       "label": "Sous le Bec du Corbeau from La Grande Montagne safety information",
       "url": "safety.json",
       "bytes": 1681,
-      "sha256": "36fde3857eed800965793fe33463e004d7d51f4424dad62202ab3c4f732866bd"
+      "sha256": "3e05fd87ca9a85adf4186814cbfce0b9b08e6879ec63e0b321333ca7fa50638f"
     }
   ]
 }

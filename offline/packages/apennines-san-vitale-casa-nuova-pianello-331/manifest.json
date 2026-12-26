@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-san-vitale-casa-nuova-pianello-331",
   "name": "Casa Crescentini from San Vitale",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:29:17.473Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.165Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 648814,
+  "packageBytes": 648741,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.70444,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casa Crescentini from San Vitale safety information",
       "url": "safety.json",
-      "bytes": 1755,
-      "sha256": "8cb667857e81c55ce999c85b98ee9c7e0fc20e5533b3560f5cb747e2db6d89f3"
+      "bytes": 1682,
+      "sha256": "1b1fb0f69b71ad304b31f636fa009201cc5ed8eb1d08d168986e769bb16fe089"
     }
   ]
 }

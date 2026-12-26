@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-valdieri-madonna-del-colletto",
   "name": "Madonna del Colletto from Valdieri",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:36.149Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.497Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 367469,
+  "packageBytes": 367470,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.27436,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Madonna del Colletto from Valdieri safety information",
       "url": "safety.json",
-      "bytes": 1689,
-      "sha256": "d42aaefa4fab27cbe4ebcbbc505e30e4c5d933306469ac8024687d8dbfb4ec45"
+      "bytes": 1690,
+      "sha256": "d4f434ece0c86edccc000b54fabc4238cd51eb204a2dfd9ff52894c348c3735d"
     }
   ]
 }

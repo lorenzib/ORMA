@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "drome-la-rollandiere-col-de-vassieux",
   "name": "Col de Vassieux from La Rollandière",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:44:02.181Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.878Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 386917,
+  "packageBytes": 386918,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.8022,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de Vassieux from La Rollandière safety information",
       "url": "safety.json",
-      "bytes": 1772,
-      "sha256": "b16e107f7e58de64f8d383ca8f0cdc7b712862af0aef923f40a647c64f0ea600"
+      "bytes": 1773,
+      "sha256": "dc3ec7ce3ebe885e89aac46b783ba94cb3dd5b803fb0f34ad5e5101e58513b52"
     }
   ]
 }

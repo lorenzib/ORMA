@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-costa-del-gavarno-cima-corna-clima",
   "name": "Cima Corna Clima from Costa del Gavarno",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:45:47.646Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.769Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1254455,
+  "packageBytes": 1254382,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71254,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cima Corna Clima from Costa del Gavarno safety information",
       "url": "safety.json",
-      "bytes": 1817,
-      "sha256": "a9ac734a5de1ea8ad2b2a7425da6f249ae2caf06533f785240b36a9758f22647"
+      "bytes": 1744,
+      "sha256": "6d316cd61d436b0294a00f9860b80a555a0fc06b33737a424ac3d304f3222110"
     }
   ]
 }

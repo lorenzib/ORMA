@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-d-anelle-saint-etienne-de-tinee",
   "name": "Bois d’Anelle and Col d’Anelle loop from Saint-Étienne-de-Tinée",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:09.458Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.863Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 449332,
@@ -233,7 +233,7 @@
       "label": "Bois d’Anelle and Col d’Anelle loop from Saint-Étienne-de-Tinée safety information",
       "url": "safety.json",
       "bytes": 3136,
-      "sha256": "81d00af2aa8872a087d8491beda2682bee51d072ed0ee761970907296ff367a0"
+      "sha256": "076c17515d2cf5d78b41622a1826e5b3156e57208d04cc65b692f086ec5bcaba"
     }
   ]
 }

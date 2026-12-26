@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Certosa di Calci, where path 141 starts": "Certosa di Calci, dove parte il sentiero 141",
-  "Route map of Certosa di Calci to Prato a Giovo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Certosa di Calci al Prato a Giovo: il tracciato e la salita, disegnati da ORMA",
+  "A hill hamlet with red roofs among olive groves and woods.": "Un borgo di collina con tetti rossi tra uliveti e boschi.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Certosa di Calci. Path 141 starts here: follow its red and white waymarks.": "Parti da Certosa di Calci. Il sentiero 141 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 141 to Prato a Giovo. Come back the same way.": "Segui i segnavia del sentiero 141 fino al Prato a Giovo. Torna per la stessa via.",
   "Path 141 waymarks from Certosa di Calci; Prato a Giovo; back the same way.": "Segnavia del sentiero 141 da Certosa di Calci; Prato a Giovo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montemagno among its olive slopes, near the walk": "Montemagno tra i suoi pendii di ulivi, vicino al percorso"
 });

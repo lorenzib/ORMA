@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-prati-venzuoli-barchi",
   "name": "Barchi from Prati Venzuoli",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:36:12.725Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.764Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374078,
+  "packageBytes": 374079,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.29085,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Barchi from Prati Venzuoli safety information",
       "url": "safety.json",
-      "bytes": 2086,
-      "sha256": "4ceda3b7aaab32e6e26f267e2f42ca0fe1ddc6809d3ac4e53262c60eae9f600f"
+      "bytes": 2087,
+      "sha256": "88ae0640ce8928608f74930637d0522a9cc63d408d309f6e6eb6638bea7a62f9"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-rocher-de-neuf-heures-digne-les-bains",
   "name": "Rocher de Neuf Heures from Digne-les-Bains",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:22:27.708Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.684Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 615888,
@@ -233,7 +233,7 @@
       "label": "Rocher de Neuf Heures from Digne-les-Bains safety information",
       "url": "safety.json",
       "bytes": 3071,
-      "sha256": "05e36441f49dd8814400ea50881a0567014cba642c790954d62d29499c028b47"
+      "sha256": "a30c110f078b01618c4eedbcdbfe959513a9d789e6e871919556ad3796033ef4"
     }
   ]
 }

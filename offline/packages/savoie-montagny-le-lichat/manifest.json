@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-montagny-le-lichat",
   "name": "Le Lichat from Montagny",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:11:23.371Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.915Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 531393,
+  "packageBytes": 531319,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.58726,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Lichat from Montagny safety information",
       "url": "safety.json",
-      "bytes": 1671,
-      "sha256": "1b24eef98bc2451e66f716db7d5c2d355ac9278b50c9aabc52c71c14eb4a3cdf"
+      "bytes": 1597,
+      "sha256": "1bf256f5aa02c651bd91dc53f1152ffbd64d7425dc2754b33dafe08f8f2289ee"
     }
   ]
 }

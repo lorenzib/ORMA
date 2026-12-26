@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-foret-de-valentin-selonnet",
   "name": "Forêt de Valentin loop from Chabanon",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:03:00.555Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.462Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 292745,
@@ -233,7 +233,7 @@
       "label": "Forêt de Valentin loop from Chabanon safety information",
       "url": "safety.json",
       "bytes": 2387,
-      "sha256": "07475efa30107a20e9aeb983e356dae9a338c0b1b63229eb2479670d0863bfbe"
+      "sha256": "b0ab959cce2460996afd7cf841445396036c0ffeb1132fd398cf4fa795c6fbac"
     }
   ]
 }
