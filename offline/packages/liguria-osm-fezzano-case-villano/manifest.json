@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-fezzano-case-villano",
   "name": "Fezzano to Case Villano",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:25:05.498Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.695Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 425309,
@@ -233,7 +233,7 @@
       "label": "Fezzano to Case Villano safety information",
       "url": "safety.json",
       "bytes": 1553,
-      "sha256": "0f5201ed5322de610add0f1a0c1eaf71f24776c27676010ad47195ccb913cc24"
+      "sha256": "c37bc92710fe8725c32238858589b16aec187acbfee465be3258739eca284995"
     }
   ]
 }

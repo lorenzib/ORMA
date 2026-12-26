@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-martino-a-scopeto-tamburino",
   "name": "San Martino a Scopeto to Tamburino",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:52:09.061Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.755Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 497283,
@@ -233,7 +233,7 @@
       "label": "San Martino a Scopeto to Tamburino safety information",
       "url": "safety.json",
       "bytes": 1625,
-      "sha256": "576424d428c6a957d6d7a09575a226797b6e54a50b7765841af2d739dd8cf551"
+      "sha256": "74ca7df09b596e38cf7fefcb085c7d3bec749ece9024cc8ae979534ab202bf26"
     }
   ]
 }

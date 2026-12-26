@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-santo-stefano-d-aveto-monte-roncalla",
   "name": "Santo Stefano d’Aveto to Monte Roncalla",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:31:43.362Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.111Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 634495,
@@ -233,7 +233,7 @@
       "label": "Santo Stefano d’Aveto to Monte Roncalla safety information",
       "url": "safety.json",
       "bytes": 2424,
-      "sha256": "0735807e54a8430c9e101af4dab6a800dc2f228b6457badace5fc0a76b3d981c"
+      "sha256": "60d98549b60f9fab1749f78a813096ed5d4cfd0d21577b111ff53e43522eaeae"
     }
   ]
 }

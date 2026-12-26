@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-madonna-del-sasso-pratellino",
   "name": "Madonna del Sasso to Pratellino",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:55:51.738Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.821Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 292051,
@@ -233,7 +233,7 @@
       "label": "Madonna del Sasso to Pratellino safety information",
       "url": "safety.json",
       "bytes": 1622,
-      "sha256": "33f892e371c81b7cfe0f35d1f408611b1707b084b309171300ea5d1889a9b65e"
+      "sha256": "373a8614d6409a67c17f37652d3956d6f4331fb1b6cd18bc191f006a75e78048"
     }
   ]
 }

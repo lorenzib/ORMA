@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-alpe-di-cavarzano-loop",
   "name": "Alpe di Cavarzano to Fonte al Romito",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:59:49.990Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.360Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 214937,
@@ -233,7 +233,7 @@
       "label": "Alpe di Cavarzano to Fonte al Romito safety information",
       "url": "safety.json",
       "bytes": 1790,
-      "sha256": "8f9eb05a8bbf4d18a48e497950275902d63d38f77fc2926cc9ea2de3547612b5"
+      "sha256": "88db95fe8e56164214fed366a8aaeb99b8855443e713cdacf6194f105bc68b9c"
     }
   ]
 }

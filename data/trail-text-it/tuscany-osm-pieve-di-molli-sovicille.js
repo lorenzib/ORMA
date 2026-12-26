@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Pieve di Molli, where path 112 starts": "Pieve di Molli, dove parte il sentiero 112",
   "Route map of Pieve di Molli to Sovicille: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pieve di Molli a Sovicille: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Pieve di Molli. Path 112 starts here: follow its red and white waymarks.": "Parti dalla Pieve di Molli. Il sentiero 112 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 112 to Sovicille. Come back the same way.": "Segui i segnavia del sentiero 112 fino a Sovicille. Torna per la stessa via.",
   "Path 112 waymarks from Pieve di Molli; Sovicille; back the same way.": "Segnavia del sentiero 112 dalla Pieve di Molli; Sovicille; ritorno per la stessa via.",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-englar-croce-di-marone",
   "name": "Englar to Croce di Marone",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:24:55.906Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.446Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 706671,
@@ -233,7 +233,7 @@
       "label": "Englar to Croce di Marone safety information",
       "url": "safety.json",
       "bytes": 1559,
-      "sha256": "118ea9acab05d69765b1df35628ccf9b93a153451a0dec28d0d3ec839fa59e42"
+      "sha256": "5c1316636651201b2e4e049a503bb548ffa137aed61320d18c0298c45edbf25c"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-pianca-san-giovanni-bianco-cantiglio",
   "name": "Pianca (San Giovanni Bianco) to Cantiglio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:34:30.383Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.768Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 786048,
@@ -233,7 +233,7 @@
       "label": "Pianca (San Giovanni Bianco) to Cantiglio safety information",
       "url": "safety.json",
       "bytes": 1835,
-      "sha256": "19e56ae8c7bad340ce145ab6c33cf01ca8fdab05a30daa74776fa8919435bb3a"
+      "sha256": "90b0fde4facd41cf979eccfc397964b0ec721d9914ca1a5e04f24f3c3644b122"
     }
   ]
 }

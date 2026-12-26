@@ -33,7 +33,7 @@
    "path": 1994,
    "T2": 1994
   },
-  "shade": 89,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -54,7 +54,8 @@
   "parkNames": [],
   "pageName": "180: Val Seranaia – Orto di Donna",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-vinca-foce-di-giovo",
@@ -90,7 +91,7 @@
    "path": 2823,
    "T2": 2823
   },
-  "shade": 72,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -111,7 +112,8 @@
   "parkNames": [],
   "pageName": "175: Vinca – Foce di Giovo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-ponte-merletti-fociomboli",
@@ -148,7 +150,7 @@
    "path": 1918,
    "T2": 1547
   },
-  "shade": 100,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -169,7 +171,8 @@
   "parkNames": [],
   "pageName": "129: Ponte Merletti – Fociomboli",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-gramolazzo-poggio-baldozzana",
@@ -205,7 +208,7 @@
    "track": 2829,
    "path": 1727
   },
-  "shade": 98,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -226,7 +229,8 @@
   "parkNames": [],
   "pageName": "189: Gramolazzo – Poggio Baldozzana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-fornovolasco-foce-di-valli",
@@ -268,7 +272,7 @@
    "track": 718,
    "T2": 2870
   },
-  "shade": 76,
+  "shade": 55,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -289,7 +293,8 @@
   "parkNames": [],
   "pageName": "130: Fornovolasco – Foce di Valli",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-colle-della-tecchia-passo-della-greppia",
@@ -326,7 +331,7 @@
    "path": 1356,
    "T2": 1356
   },
-  "shade": 89,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -347,7 +352,8 @@
   "parkNames": [],
   "pageName": "188: Colle della Tecchia – Passo della Greppia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-levigliani-foce-di-mosceta",
@@ -385,7 +391,7 @@
    "unpaved": 116,
    "T2": 2023
   },
-  "shade": 65,
+  "shade": 23,
   "via": [
    "Passo dell’Alpino"
   ],
@@ -408,7 +414,8 @@
   "parkNames": [],
   "pageName": "119: Levigliani – Foce di Mosceta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-isola-santa-foce-di-mosceta",
@@ -446,7 +453,7 @@
    "T2": 4606,
    "track": 28
   },
-  "shade": 99,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -467,7 +474,8 @@
   "parkNames": [],
   "pageName": "9: Isola Santa – Foce di Mosceta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-gabellaccia-case-respettolo",
@@ -502,7 +510,7 @@
    "path": 5560,
    "T2": 1132
   },
-  "shade": 100,
+  "shade": 98,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -523,7 +531,8 @@
   "parkNames": [],
   "pageName": "184: Gabellaccia – Case Respettolo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-pizzorno-piglionico",
@@ -556,7 +565,7 @@
    "path": 3105,
    "T2": 2852
   },
-  "shade": 99,
+  "shade": 78,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -577,7 +586,8 @@
   "parkNames": [],
   "pageName": "138: Pizzorno – Piglionico",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-pruno-passo-dell-alpino",
@@ -613,7 +623,7 @@
    "T2": 1645,
    "lane": 208
   },
-  "shade": 87,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -634,7 +644,8 @@
   "parkNames": [],
   "pageName": "122: Pruno – Passo dell’Alpino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-palagnana-foce-del-pallone",
@@ -671,7 +682,7 @@
    "lane": 713,
    "path": 1522
   },
-  "shade": 87,
+  "shade": 63,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -692,7 +703,8 @@
   "parkNames": [],
   "pageName": "113: Palagnana – Foce del Pallone",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-groppa-foce-del-crocione",
@@ -729,7 +741,7 @@
    "T2": 2294,
    "path": 3430
   },
-  "shade": 78,
+  "shade": 63,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -750,7 +762,8 @@
   "parkNames": [],
   "pageName": "103: Groppa – Foce del Crocione",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-fornovolasco-le-rocchette",
@@ -786,7 +799,7 @@
    "path": 3307,
    "lane": 72
   },
-  "shade": 99,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -807,7 +820,8 @@
   "parkNames": [],
   "pageName": "134: Boscaccio (Fornovolasco) – Le Rocchette",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-vergemoli-le-rocchette-loop",
@@ -838,7 +852,7 @@
    "lane": 197,
    "path": 1897
   },
-  "shade": 94,
+  "shade": 78,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -859,7 +873,8 @@
   "pageName": "132: Vergemoli – Le Rocchette (strada del Piglionico)",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "vergemoli-to-le-rocchette"
+  "slug": "vergemoli-to-le-rocchette",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-pascoso-casoli",
@@ -894,7 +909,7 @@
    "lane": 752,
    "path": 3073
   },
-  "shade": 90,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -915,7 +930,8 @@
   "parkNames": [],
   "pageName": "2: Pascoso – Casoli",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-stazzema-alpe-della-grotta",
@@ -950,7 +966,7 @@
    "path": 1703,
    "T2": 1703
   },
-  "shade": 100,
+  "shade": 98,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -971,7 +987,8 @@
   "parkNames": [],
   "pageName": "5a: Stazzema – Alpe della Grotta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-farnocchia-sant-anna-di-stazzema",
@@ -1001,7 +1018,7 @@
    "lane": 247,
    "path": 2764
   },
-  "shade": 98,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1022,7 +1039,8 @@
   "parkNames": [],
   "pageName": "SAV T10: Farnocchia – Sant’Anna di Stazzema",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-retignano-levigliani",
@@ -1058,7 +1076,7 @@
    "path": 3380,
    "track": 112
   },
-  "shade": 92,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1079,7 +1097,8 @@
   "parkNames": [],
   "pageName": "SAV T06: Retignano – Levigliani",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-equi-terme-ugliancaldo",
@@ -1112,7 +1131,7 @@
    "lane": 251,
    "unpaved": 454
   },
-  "shade": 94,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1133,7 +1152,8 @@
   "parkNames": [],
   "pageName": "176: Equi Terme – Ugliancaldo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-mazzola-turlago",
@@ -1168,7 +1188,7 @@
     "Strada Provinciale 16"
    ]
   },
-  "shade": 98,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1189,7 +1209,8 @@
   "parkNames": [],
   "pageName": "Mazzola – Turlago",
   "more": [],
-  "keeperBy": "dal Comune di Fivizzano"
+  "keeperBy": "dal Comune di Fivizzano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-turlago-fivizzano",
@@ -1220,7 +1241,7 @@
    "lane": 370,
    "path": 535
   },
-  "shade": 94,
+  "shade": 65,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1241,7 +1262,8 @@
   "parkNames": [],
   "pageName": "Turlago – Fivizzano",
   "more": [],
-  "keeperBy": "dal Comune di Fivizzano"
+  "keeperBy": "dal Comune di Fivizzano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-stazzema-farnocchia",
@@ -1278,7 +1300,7 @@
    "steps": 38,
    "lane": 216
   },
-  "shade": 93,
+  "shade": 71,
   "via": [
    "Le Mulina"
   ],
@@ -1301,7 +1323,8 @@
   "parkNames": [],
   "pageName": "SAV T09: Stazzema – Farnocchia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-virolo-chiesina-tergagliana",
@@ -1330,7 +1353,7 @@
   "ground": {
    "track": 2027
   },
-  "shade": 100,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1351,7 +1374,8 @@
   "parkNames": [],
   "pageName": "184A: Virolo – Chiesina Tergagliana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-terrinca-levigliani",
@@ -1382,7 +1406,7 @@
    "lane": 761,
    "path": 736
   },
-  "shade": 65,
+  "shade": 46,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1403,7 +1427,8 @@
   "parkNames": [],
   "pageName": "SAV T05: Terrinca – Levigliani",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-basati-minazzana",
@@ -1434,7 +1459,7 @@
    "path": 1575,
    "lane": 279
   },
-  "shade": 91,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1455,7 +1480,8 @@
   "parkNames": [],
   "pageName": "SAV T03: Basati – Minazzana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-basati-terrinca",
@@ -1487,7 +1513,7 @@
    "path": 4899,
    "T2": 4899
   },
-  "shade": 92,
+  "shade": 75,
   "via": [
    "Cave del Giardino"
   ],
@@ -1510,7 +1536,8 @@
   "parkNames": [],
   "pageName": "SAV T04: Basati – Terrinca",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-fabbiano-minazzana",
@@ -1541,7 +1568,7 @@
    "path": 1545,
    "track": 374
   },
-  "shade": 93,
+  "shade": 54,
   "via": [
    "La Cappella"
   ],
@@ -1564,6 +1591,7 @@
   "parkNames": [],
   "pageName": "SAV T02: Fabbiano – Minazzana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

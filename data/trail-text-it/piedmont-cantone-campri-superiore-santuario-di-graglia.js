@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cantone Campri Superiore, Graglia, where waymarked path B08 starts": "Cantone Campri Superiore, Graglia, dove parte il sentiero B08",
-  "Route map of Santuario di Graglia from Cantone Campri Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cantone Campri Superiore al Santuario di Graglia: il tracciato e la salita, disegnati da ORMA",
+  "A village spread among dense woods, with a sanctuary in front": "Un paese sparso tra fitti boschi, con un santuario in primo piano",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cantone Campri Superiore (Graglia), at about 595 m; there is a car park. The red and white signs for waymarked path B08 start here.": "Parti da Cantone Campri Superiore (Graglia), a circa 595 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B08.",
   "Follow the signs for waymarked path B08 past Salvei to Santuario di Graglia. Come back the same way.": "Segui i segnavia del sentiero B08 passando per Salvei fino al Santuario di Graglia. Torna per la stessa via.",
   "Waymarked path B08 signs at Cantone Campri Superiore; Salvei; Santuario di Graglia; back the same way.": "Segnavia del sentiero B08 a Cantone Campri Superiore; Salvei; Santuario di Graglia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Graglia among its woods, near the walk": "Graglia tra i suoi boschi, vicino al percorso"
 });

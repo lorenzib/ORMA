@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Calasca, Calasca-Castiglione, where waymarked path B06 starts": "Calasca, Calasca-Castiglione, dove parte il sentiero B06",
-  "Route map of Alpe Camure from Calasca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Calasca all’Alpe Camure: il tracciato e la salita, disegnati da ORMA",
+  "A tall stone bell tower behind a maize field and a grassy path": "Un alto campanile in pietra dietro un campo di mais e un sentiero erboso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Calasca (Calasca-Castiglione), at about 659 m; there is a car park. The red and white signs for waymarked path B06 start here.": "Parti da Calasca (Calasca-Castiglione), a circa 659 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B06.",
   "Follow the signs for waymarked path B06 past Oratorio dela Beata Panacea and Alpe Quaggiui to Alpe Camure. Come back the same way.": "Segui i segnavia del sentiero B06 passando per Oratorio dela Beata Panacea e Alpe Quaggiui fino all’Alpe Camure. Torna per la stessa via.",
   "Waymarked path B06 signs at Calasca; Oratorio dela Beata Panacea; Alpe Quaggiui; Alpe Camure; back the same way.": "Segnavia del sentiero B06 a Calasca; Oratorio dela Beata Panacea; Alpe Quaggiui; Alpe Camure; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The bell tower of Sant’Antonio Abate at Calasca, near the walk": "Il campanile di Sant’Antonio Abate a Calasca, vicino al percorso"
 });

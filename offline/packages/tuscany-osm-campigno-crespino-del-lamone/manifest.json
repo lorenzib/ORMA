@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-campigno-crespino-del-lamone",
   "name": "Campigno to Crespino del Lamone",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:02:33.614Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.777Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 689854,
@@ -233,7 +233,7 @@
       "label": "Campigno to Crespino del Lamone safety information",
       "url": "safety.json",
       "bytes": 1753,
-      "sha256": "d3b2e78d6f8371162f1e200e17bc88e6f0135dc04368dc02ca546b547fc62aa5"
+      "sha256": "22a961ea1e0d6ffad84bd81feaaff6b2de2d0cd80ea30092eb374e6aad674c3f"
     }
   ]
 }

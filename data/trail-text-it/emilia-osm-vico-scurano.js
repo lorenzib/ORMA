@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Vico, where path 757 starts": "Vico, dove parte il sentiero 757",
   "Route map of Vico to Scurano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vico a Scurano: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vico. Path 757 starts here: follow its red and white waymarks.": "Parti da Vico. Il sentiero 757 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 757 to Scurano. Come back the same way.": "Segui i segnavia del sentiero 757 fino a Scurano. Torna per la stessa via.",
   "Path 757 waymarks from Vico; Scurano; back the same way.": "Segnavia del sentiero 757 da Vico; Scurano; ritorno per la stessa via.",

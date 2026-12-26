@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-lavagna-monte-capenardo",
   "name": "Lavagna to Monte Capenardo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:32:43.301Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.389Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1204673,
@@ -233,7 +233,7 @@
       "label": "Lavagna to Monte Capenardo safety information",
       "url": "safety.json",
       "bytes": 2021,
-      "sha256": "518a9d6dbebbcf2d2431e3b06b738bc29dd248850812e2129d145e77dd11649e"
+      "sha256": "56ecc99f19902f763b7ee5f187c39992d8d3dc7aa914e6baf26700743943ebfa"
     }
   ]
 }

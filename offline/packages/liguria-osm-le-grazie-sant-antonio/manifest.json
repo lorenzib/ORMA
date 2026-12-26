@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-le-grazie-sant-antonio",
   "name": "Le Grazie to Sant’Antonio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:52:14.185Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.574Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 352975,
+  "packageBytes": 353328,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.05615,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Grazie to Sant’Antonio safety information",
       "url": "safety.json",
-      "bytes": 1562,
-      "sha256": "1110edd86cdd19552bbc9b62a2e2157e71061c9e738e99887f1588bd4f43fa6a"
+      "bytes": 1915,
+      "sha256": "af6407f08d68b301803269cd0d9130649a31abf80b795345c8f9a57a8b9b1ffb"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-trescore-balneario-pizzo-casgnola",
   "name": "Trescore Balneario to Pizzo Casgnola",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:59:27.749Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.331Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 974233,
@@ -233,7 +233,7 @@
       "label": "Trescore Balneario to Pizzo Casgnola safety information",
       "url": "safety.json",
       "bytes": 1925,
-      "sha256": "8759feed49838d9fab66385c5870214511dab578c24085aa90605ad30a6f85bd"
+      "sha256": "d352249d2c9cd294a7713157ac5db0149b7877a77de064a5688ed6193e19e7e8"
     }
   ]
 }

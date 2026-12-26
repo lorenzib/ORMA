@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Valdieri, where waymarked path N48 starts": "Valdieri, dove parte il sentiero N48",
-  "Route map of Madonna del Colletto from Valdieri: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valdieri alla Madonna del Colletto: il tracciato e la salita, disegnati da ORMA",
+  "A village below a high grey rock face, a bare field in front": "Un paese sotto un’alta parete grigia, con un campo spoglio davanti",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Valdieri, at about 815 m. The red and white signs for waymarked path N48 start here.": "Parti da Valdieri, a circa 815 m. Qui partono i segnavia bianco-rossi del sentiero N48.",
   "Follow the signs for waymarked path N48 to Madonna del Colletto. Come back the same way.": "Segui i segnavia del sentiero N48 fino alla Madonna del Colletto. Torna per la stessa via.",
   "Waymarked path N48 signs at Valdieri; Madonna del Colletto; back the same way.": "Segnavia del sentiero N48 a Valdieri; Madonna del Colletto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Valdieri below its rock face in winter, near the walk": "Valdieri sotto la sua parete rocciosa in inverno, vicino al percorso"
 });

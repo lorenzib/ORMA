@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-montepegli-monte-pegge",
   "name": "Montepegli to Monte Pegge",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:37:31.460Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.166Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 324505,
@@ -233,7 +233,7 @@
       "label": "Montepegli to Monte Pegge safety information",
       "url": "safety.json",
       "bytes": 1780,
-      "sha256": "18df503c6c48d9bfdc1e5c07445c1f9e8e83de6c7574025883e72971def358d0"
+      "sha256": "b83d3a448129a7291067e71af891e6d18f4710fabe030c2f0912ee86ba533e8c"
     }
   ]
 }

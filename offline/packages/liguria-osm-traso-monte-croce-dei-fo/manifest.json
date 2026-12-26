@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-traso-monte-croce-dei-fo",
   "name": "Traso to Monte Croce dei Fo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:09:00.798Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.858Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 593131,
@@ -233,7 +233,7 @@
       "label": "Traso to Monte Croce dei Fo safety information",
       "url": "safety.json",
       "bytes": 2325,
-      "sha256": "34d5be1fbf7fdc7715e49c35565c3b2db19cef6773260e3ae20c1f7cf8da63c8"
+      "sha256": "0e4d9ceac156a8bb01c728c1e92bada62786b92fa42bae67760da7a00a9586cc"
     }
   ]
 }

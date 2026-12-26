@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Pian Carlin, Chiusa di San Michele, where waymarked path 504 starts": "Pian Carlin, Chiusa di San Michele, dove parte il sentiero 504",
-  "Route map of Cappella del Sacro Cuore di Maria from Pian Carlin: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pian Carlin alla Cappella del Sacro Cuore di Maria: il tracciato e la salita, disegnati da ORMA",
+  "A village with red roofs among fields at the foot of a wooded mountain": "Un paese dai tetti rossi tra i campi ai piedi di una montagna boscosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pian Carlin (Chiusa di San Michele), at about 383 m. The red and white signs for waymarked path 504 start here.": "Parti dal Pian Carlin (Chiusa di San Michele), a circa 383 m. Qui partono i segnavia bianco-rossi del sentiero 504.",
   "Follow the signs for waymarked path 504 past Santa Croce, Bennale, Chiesa di San Rocco and Borgata Folatone to Cappella del Sacro Cuore di Maria. Come back the same way.": "Segui i segnavia del sentiero 504 passando per Santa Croce, Bennale, Chiesa di San Rocco e Borgata Folatone fino alla Cappella del Sacro Cuore di Maria. Torna per la stessa via.",
   "Waymarked path 504 signs at Pian Carlin; Santa Croce; Bennale; Chiesa di San Rocco; Borgata Folatone; Cappella del Sacro Cuore di Maria; back the same way.": "Segnavia del sentiero 504 al Pian Carlin; Santa Croce; Bennale; Chiesa di San Rocco; Borgata Folatone; Cappella del Sacro Cuore di Maria; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chiusa di San Michele in the Susa Valley, near the walk": "Chiusa di San Michele in Val di Susa, vicino al percorso"
 });

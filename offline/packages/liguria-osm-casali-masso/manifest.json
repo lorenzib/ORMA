@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-casali-masso",
   "name": "Casali to Masso",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:22:43.390Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.059Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 353245,
@@ -233,7 +233,7 @@
       "label": "Casali to Masso safety information",
       "url": "safety.json",
       "bytes": 1707,
-      "sha256": "73f59863cc1b842a8f894277f27529e1007a90085f27d5645484b5ad1ba8220e"
+      "sha256": "b5e19b3eb6ecff12bd501d47cdc52f710b2bece7c2a963a1da997972d07d0656"
     }
   ]
 }

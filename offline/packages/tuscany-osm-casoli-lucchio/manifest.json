@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-casoli-lucchio",
   "name": "Casoli to Lucchio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:46:08.690Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.133Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 345922,
@@ -233,7 +233,7 @@
       "label": "Casoli to Lucchio safety information",
       "url": "safety.json",
       "bytes": 1704,
-      "sha256": "bf41c99cb0aca2d194659c45b6d4ce6889d85b991a935753a9e6c668a447e8c4"
+      "sha256": "5801d6c0664d786dd41287abb9165f9142a775f8888a3452343089d5872cd224"
     }
   ]
 }

@@ -34,7 +34,7 @@
    "track": 579,
    "T2": 325
   },
-  "shade": 11,
+  "shade": 6,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -61,7 +61,8 @@
   "pageName": "276: Passo della Doganaccia – Passo della Calanca",
   "more": [],
   "itName": "Dal Passo della Doganaccia al Passo della Calanca",
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-belvedere-la-verginetta",
@@ -112,7 +113,7 @@
     "SS12"
    ]
   },
-  "shade": 97,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -139,7 +140,8 @@
   "pageName": "280: Percorso 502 – Foce delle Verginette",
   "more": [],
   "itName": "Dal Belvedere alla Verginetta",
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-rifugio-cantore-vivo-d-orcia",
@@ -180,7 +182,7 @@
     "SP81"
    ]
   },
-  "shade": 98,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -202,7 +204,8 @@
   "pageName": "682: Rifugio Cantore – Vivo d’Orcia",
   "more": [],
   "itName": "Dal Rifugio Cantore a Vivo d'Orcia",
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-madonna-del-camicione-macinaie",
@@ -232,7 +235,7 @@
    "path": 148,
    "track": 914
   },
-  "shade": 100,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -254,7 +257,8 @@
   "pageName": "647: Madonna del Camicione – Macinaie",
   "more": [],
   "itName": "Dalla Madonna del Camicione alle Macinaie",
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-rifugio-amiatino-pozzo-della-stella",
@@ -306,6 +310,7 @@
   "pageName": "659: Rifugio Amiatino – Pozzo della Stella",
   "more": [],
   "itName": "Dal Rifugio Amiatino al Pozzo della Stella",
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

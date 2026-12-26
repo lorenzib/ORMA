@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-rondanina-cassingheno",
   "name": "Cassingheno to Rondanina",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.211Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:10.793Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 570607,
@@ -233,7 +233,7 @@
       "label": "Cassingheno to Rondanina safety information",
       "url": "safety.json",
       "bytes": 1564,
-      "sha256": "d04579edf920f85cee90bf0624aa899245b477c699e37068c306d03bde473358"
+      "sha256": "2939309c9c6edcb8f56d77f5bd0c5f5eafb85cb36da6b1011df0f3928a95e64b"
     }
   ]
 }

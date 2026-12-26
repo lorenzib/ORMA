@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ponte-sul-chiosina-poggio-leccio",
   "name": "Ponte sul Chiosina to Poggio Leccio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:05.036Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.008Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 735095,
@@ -233,7 +233,7 @@
       "label": "Ponte sul Chiosina to Poggio Leccio safety information",
       "url": "safety.json",
       "bytes": 2082,
-      "sha256": "94895410245079c97c73a24e2b9e0642dd0459388b7a5170faba7681e961c804"
+      "sha256": "f35f41cccaf96afdf901fa2054085f23296e5bab94e9fa6fc3f5c765b2fba8b4"
     }
   ]
 }

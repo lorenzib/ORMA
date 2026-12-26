@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani",
   "name": "Vaiano (località Le Mura) to Poggio Mandrione/Massipiani",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:17.847Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.587Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 326534,
@@ -233,7 +233,7 @@
       "label": "Vaiano (località Le Mura) to Poggio Mandrione/Massipiani safety information",
       "url": "safety.json",
       "bytes": 1710,
-      "sha256": "727543b1d64f3e6b8fba4adf3d017c455e4f03ba7ca08232d0c0ce3cbee8bcc5"
+      "sha256": "4438e4a4c76007ccfd0d874e1f5967cbe9e91b5499c1386a46e4717f7b77746a"
     }
   ]
 }

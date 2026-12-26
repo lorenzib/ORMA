@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cartignano, where waymarked path S57 starts": "Cartignano, dove parte il sentiero S57",
-  "Route map of Colle Teje from Cartignano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cartignano al Colle Teje: il tracciato e la salita, disegnati da ORMA",
+  "A village at the foot of a long wooded mountain": "Un paese ai piedi di una lunga montagna boscosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cartignano, at about 692 m; there is a car park. The red and white signs for waymarked path S57 start here.": "Parti da Cartignano, a circa 692 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero S57.",
   "Follow the signs for waymarked path S57 past Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato and Saretto to Colle Teje. Come back the same way.": "Segui i segnavia del sentiero S57 passando per Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato e Saretto fino al Colle Teje. Torna per la stessa via.",
   "Waymarked path S57 signs at Cartignano; Chiesa parrocchiale San Lorenzo; Santa Cristina; Rua del Prato; Saretto; Colle Teje; back the same way.": "Segnavia del sentiero S57 a Cartignano; Chiesa parrocchiale San Lorenzo; Santa Cristina; Rua del Prato; Saretto; Colle Teje; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cartignano below its wooded mountain, near the walk": "Cartignano sotto la sua montagna boscosa, vicino al percorso"
 });

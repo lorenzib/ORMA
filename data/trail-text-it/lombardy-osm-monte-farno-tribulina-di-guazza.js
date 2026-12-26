@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Monte Farno, where path 549A starts": "Monte Farno, dove parte il sentiero 549A",
   "Route map of Monte Farno to Tribulina di Guazza: its line and its climb, drawn by ORMA": "Mappa del percorso Da Monte Farno a Tribulina di Guazza: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Monte Farno. Path 549A starts here: follow its red and white waymarks.": "Parti dal Monte Farno. Il sentiero 549A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 549A to Tribulina di Guazza. Come back the same way.": "Segui i segnavia del sentiero 549A fino a Tribulina di Guazza. Torna per la stessa via.",
   "Path 549A waymarks from Monte Farno; Tribulina di Guazza; back the same way.": "Segnavia del sentiero 549A dal Monte Farno; Tribulina di Guazza; ritorno per la stessa via.",

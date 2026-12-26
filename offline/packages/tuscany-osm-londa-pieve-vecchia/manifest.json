@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-londa-pieve-vecchia",
   "name": "Londa to Pieve Vecchia",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:59:36.272Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.848Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 639850,
@@ -233,7 +233,7 @@
       "label": "Londa to Pieve Vecchia safety information",
       "url": "safety.json",
       "bytes": 1545,
-      "sha256": "6cee428123589029c1328e4263347dbf305f4821e6886813d7c93e037097804c"
+      "sha256": "95230288def07d827ffffd9f1c990418ed68ddb4fdbf0dd88ef1352b1fe61268"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-scorgiano-casa-giubileo",
   "name": "Scorgiano to Casa Giubileo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:50:33.598Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.824Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349997,
@@ -233,7 +233,7 @@
       "label": "Scorgiano to Casa Giubileo safety information",
       "url": "safety.json",
       "bytes": 1571,
-      "sha256": "e4fbfd88c8b757f88999dc4b0f791217c888bb05df7343afb7fe5974e7cd8e18"
+      "sha256": "b6201ba316bd211293a33162e7db25f140c00182be97728904344cdbab378f8f"
     }
   ]
 }

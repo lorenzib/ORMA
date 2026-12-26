@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-agnano-foce-di-calci",
   "name": "Agnano to Foce di Calci",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:39:06.546Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.531Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 368518,
@@ -233,7 +233,7 @@
       "label": "Agnano to Foce di Calci safety information",
       "url": "safety.json",
       "bytes": 1550,
-      "sha256": "21bdcc08cdb574afc71579a6a4b4f52cbe6cfef9166d810ca9fa5baee66f2358"
+      "sha256": "5f9b582309af275c900eac495af50d13d0ad6ef367de5ec74c1865ffe5a66973"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-fontanigorda-monte-roccabruna",
   "name": "Fontanigorda to Monte Roccabruna",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:12:30.955Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.231Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 531251,
@@ -233,7 +233,7 @@
       "label": "Fontanigorda to Monte Roccabruna safety information",
       "url": "safety.json",
       "bytes": 2054,
-      "sha256": "bd16897088759edbdc3cc65f6e755624a4049f94f37f555f5cce9b8bd4f42dc1"
+      "sha256": "7ea5cd5fa92e0fc35e2583ac23df121e08cfff411195b89ce1494e87cd79febe"
     }
   ]
 }

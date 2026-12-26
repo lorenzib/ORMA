@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 60 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 60 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Cesana Torinese, where waymarked path 601 starts": "Cesana Torinese, dove parte il sentiero 601",
-  "Route map of Colletto Grigio from Cesana Torinese: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cesana Torinese al Colletto Grigio: il tracciato e la salita, disegnati da ORMA",
+  "A high rocky mountain above wooded slopes and a small hamlet": "Un’alta montagna rocciosa sopra versanti boscosi e una piccola borgata",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cesana Torinese, at about 1,344 m. The red and white signs for waymarked path 601 start here.": "Parti da Cesana Torinese, a circa 1.344 m. Qui partono i segnavia bianco-rossi del sentiero 601.",
   "Follow the signs for waymarked path 601 past Fenils to Colletto Grigio. Come back the same way.": "Segui i segnavia del sentiero 601 passando per Fenils fino al Colletto Grigio. Torna per la stessa via.",
   "Waymarked path 601 signs at Cesana Torinese; Fenils; Colletto Grigio; back the same way.": "Segnavia del sentiero 601 a Cesana Torinese; Fenils; Colletto Grigio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Chaberton above the hamlet of Fenils, near the walk": "Il Monte Chaberton sopra la borgata di Fenils, vicino al percorso"
 });

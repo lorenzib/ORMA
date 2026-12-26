@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-sommogroppo-san-matteo",
   "name": "Sommogroppo to San Matteo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:36:29.285Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.093Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 328333,
@@ -233,7 +233,7 @@
       "label": "Sommogroppo to San Matteo safety information",
       "url": "safety.json",
       "bytes": 1582,
-      "sha256": "d0b7694d049d3d22ac17c5595b340129cdf3ffab7825eae8e2692307a7248674"
+      "sha256": "272e035fd419b80d24f34800623e67c3a6f242908d2930beb75de7e5e03217cc"
     }
   ]
 }

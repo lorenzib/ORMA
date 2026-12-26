@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-carpasio-passo-del-maro",
   "name": "Carpasio to Passo del Maro",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:32:03.000Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.361Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 486655,
@@ -233,7 +233,7 @@
       "label": "Carpasio to Passo del Maro safety information",
       "url": "safety.json",
       "bytes": 1744,
-      "sha256": "bed4a378c524c235580457b321a2b1de5ad2751e3fe8187aaa2dfa11bb9bdcae"
+      "sha256": "b4e1f8fb024d3b758cea3dd98082a4e5dc09609bf26ace09db5fb65d91806810"
     }
   ]
 }

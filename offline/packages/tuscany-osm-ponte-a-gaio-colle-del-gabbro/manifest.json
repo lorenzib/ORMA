@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ponte-a-gaio-colle-del-gabbro",
   "name": "Ponte a Gaio to Colle del Gabbro",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:17.481Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.150Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 339912,
@@ -233,7 +233,7 @@
       "label": "Ponte a Gaio to Colle del Gabbro safety information",
       "url": "safety.json",
       "bytes": 1768,
-      "sha256": "72ff7e5de9da83f6c0dcdd316b78874aa1c1597e515cbf83c10e31a0de5fa4ef"
+      "sha256": "1e36b7f1afbbfc40d29a9ee324ae004812c662635a180152fae32312d00ab76c"
     }
   ]
 }

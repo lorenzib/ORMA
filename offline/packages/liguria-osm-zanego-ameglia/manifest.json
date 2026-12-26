@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-zanego-ameglia",
   "name": "Zanego to Ameglia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:33:20.346Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.953Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 361014,
@@ -233,7 +233,7 @@
       "label": "Zanego to Ameglia safety information",
       "url": "safety.json",
       "bytes": 1546,
-      "sha256": "25ce2e2e8d522c6fe19cb6fd5fcd6a30e4399a386e8fbf85453aed4d44e6e794"
+      "sha256": "e3332cf42c6d6fa253e1630f3224c6164c4ddac157bc029725d6f0c8522d2515"
     }
   ]
 }

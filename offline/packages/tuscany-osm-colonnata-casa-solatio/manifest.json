@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-colonnata-casa-solatio",
   "name": "Colonnata to Casa Solatio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:08.624Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.146Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 840887,
@@ -233,7 +233,7 @@
       "label": "Colonnata to Casa Solatio safety information",
       "url": "safety.json",
       "bytes": 1561,
-      "sha256": "4bda2ff758d979de93d96e192d10c4958321e841be0841204b9f87c50cb60840"
+      "sha256": "9988eb6ca5b04b6b980e2f35ab8691b07aafecd40ed41ed241ddcb34dd191c0c"
     }
   ]
 }

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Campigno, where path 539 starts": "Campigno, dove parte il sentiero 539",
   "Route map of Campigno to Crespino del Lamone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campigno a Crespino del Lamone: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Campigno. Path 539 starts here: follow its red and white waymarks.": "Parti da Campigno. Il sentiero 539 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 539 to Crespino del Lamone. Come back the same way.": "Segui i segnavia del sentiero 539 fino a Crespino del Lamone. Torna per la stessa via.",
   "Path 539 waymarks from Campigno; Crespino del Lamone; back the same way.": "Segnavia del sentiero 539 da Campigno; Crespino del Lamone; ritorno per la stessa via.",

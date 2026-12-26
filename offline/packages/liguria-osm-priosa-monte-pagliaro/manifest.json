@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-priosa-monte-pagliaro",
   "name": "Priosa to Monte Pagliaro",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:26:06.114Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.761Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 321524,
@@ -233,7 +233,7 @@
       "label": "Priosa to Monte Pagliaro safety information",
       "url": "safety.json",
       "bytes": 1730,
-      "sha256": "27bb2427a2358ee653ff1a03dcc73e9ab56137273b49056c0a2e032c9b6653f6"
+      "sha256": "cdbeb36782e20ff670a07e320315dc04604aa483e6f7f05a06784ea0aba3c87b"
     }
   ]
 }
