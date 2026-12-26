@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "fagnano-alto-osmcai-20c-pagliare-di-fagnano",
   "name": "Pagliare di Fagnano from Campana",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:49:59.012Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.005Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 504285,
@@ -233,7 +233,7 @@
       "label": "Pagliare di Fagnano from Campana safety information",
       "url": "safety.json",
       "bytes": 1845,
-      "sha256": "821a8e3355f936659b680c3a2b4e236c1de2351171f63cf7788265deff0ec152"
+      "sha256": "c11e9868f8efa9b778f65fb2bc363ba3c04520f0ab092f469300f22339a07027"
     }
   ]
 }

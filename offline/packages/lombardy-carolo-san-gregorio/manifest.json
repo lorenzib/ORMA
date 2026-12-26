@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-carolo-san-gregorio",
   "name": "San Gregorio from Carolo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:45:41.028Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.219Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 447871,
+  "packageBytes": 447798,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14717,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Gregorio from Carolo safety information",
       "url": "safety.json",
-      "bytes": 2050,
-      "sha256": "a6fa90e6dc6d5925c50a4d0853493fbcacbf4e26c483186e57402a20f3897eed"
+      "bytes": 1977,
+      "sha256": "4c4e5097bafb96dd9f7e64da7fec022c8c1d721011f39ff5743b490afbc98e71"
     }
   ]
 }

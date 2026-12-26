@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 100 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 100 m): lì tieni il cane al guinzaglio corto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Rufina, where path CA_RF starts": "Rufina, dove parte il sentiero CA_RF",
-  "Route map of Rufina to Mulino dei Pesci: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rufina al Mulino dei Pesci: il tracciato e la salita, disegnati da ORMA",
+  "A valley with cypresses, a town below and clouds drifting along green hills.": "Una valle con cipressi, un paese in basso e nuvole tra colline verdi.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Rufina. Path CA_RF starts here: follow its red and white waymarks.": "Parti da Rufina. Il sentiero CA_RF parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path CA_RF to Mulino dei Pesci. Come back the same way.": "Segui i segnavia del sentiero CA_RF fino al Mulino dei Pesci. Torna per la stessa via.",
   "Path CA_RF waymarks from Rufina; Mulino dei Pesci; back the same way.": "Segnavia del sentiero CA_RF da Rufina; Mulino dei Pesci; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The wooded hills around Rufina with low clouds, near the walk": "Le colline boscose intorno a Rufina con nuvole basse, vicino al percorso"
 });

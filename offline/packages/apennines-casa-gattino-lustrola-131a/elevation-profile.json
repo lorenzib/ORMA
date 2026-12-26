@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casa-gattino-lustrola-131a",
+  "distanceKm": 5.9,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 548
+    },
+    {
+      "km": 0.5,
+      "elev": 600
+    },
+    {
+      "km": 0.9,
+      "elev": 625
+    },
+    {
+      "km": 1.4,
+      "elev": 689
+    },
+    {
+      "km": 1.8,
+      "elev": 711
+    },
+    {
+      "km": 2.3,
+      "elev": 776
+    },
+    {
+      "km": 2.6,
+      "elev": 803
+    },
+    {
+      "km": 2.9,
+      "elev": 844
+    },
+    {
+      "km": 3.1,
+      "elev": 809
+    },
+    {
+      "km": 3.5,
+      "elev": 770
+    },
+    {
+      "km": 4,
+      "elev": 734
+    },
+    {
+      "km": 4.4,
+      "elev": 665
+    },
+    {
+      "km": 4.9,
+      "elev": 595
+    },
+    {
+      "km": 5.3,
+      "elev": 613
+    },
+    {
+      "km": 5.8,
+      "elev": 569
+    },
+    {
+      "km": 5.9,
+      "elev": 548
+    }
+  ]
+}

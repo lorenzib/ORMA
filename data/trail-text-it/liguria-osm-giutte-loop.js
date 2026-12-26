@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.6 km of the loop is on quiet lanes: keep your dog close where cars may pass": "Circa 1,6 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Giutte, where path 230 starts": "Giutte, dove parte il sentiero 230",
-  "Route map of Giutte loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello delle Giutte: il tracciato e la salita, disegnati da ORMA",
+  "A row of dark pines stands on a slope of grass and heather, with a rocky mountain behind.": "Una fila di pini scuri su un pendio di erba ed erica, con una montagna rocciosa sullo sfondo.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Giutte. Path 230 starts here: follow its red and white waymarks.": "Parti da Giutte. Il sentiero 230 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 230 past Passo del Veleno round the loop and back to Giutte.": "Segui i segnavia del sentiero 230, passando Passo del Veleno, lungo tutto l’anello fino a tornare a Giutte.",
   "Path 230 waymarks from Giutte; Passo del Veleno; back to Giutte.": "Segnavia del sentiero 230 da Giutte; Passo del Veleno; ritorno a Giutte.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A grassy mountainside with pines, near the walk": "Un versante erboso con pini, vicino al percorso"
 });

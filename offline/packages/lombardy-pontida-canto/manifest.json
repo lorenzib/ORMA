@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pontida-canto",
   "name": "Canto from Pontida",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:52:46.231Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.066Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 442991,
+  "packageBytes": 442918,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71932,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Canto from Pontida safety information",
       "url": "safety.json",
-      "bytes": 1577,
-      "sha256": "25f30faf4a9b5a8d4f4235e20523e41ba00264d5dce4d21d3d7229b9f7d69221"
+      "bytes": 1504,
+      "sha256": "9b3763a6477b3157f48cb898e5b3c5838026c099f69fa433245bbbb272a8a43a"
     }
   ]
 }

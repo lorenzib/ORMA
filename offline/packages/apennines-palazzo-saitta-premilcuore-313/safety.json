@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-palazzo-saitta-premilcuore-313",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -10,7 +10,7 @@
     "highestPointM": 1050,
     "expectedDuration": "5 h",
     "difficulty": "Hard",
-    "shadePercent": 23
+    "shadePercent": 54
   },
   "trailhead": {
     "lat": 43.977753,
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-14"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Premilcuore from Palazzo Saitta": "Da Palazzo Saitta a Premilcuore",
+    "La Macchia from Palazzo Saitta": "Da Palazzo Saitta a La Macchia",
     "Palazzo Saitta, Premilcuore, where waymarked path 313 starts": "Palazzo Saitta, Premilcuore, dove parte il sentiero 313",
     "About 9.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 9,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }

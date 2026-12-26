@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.927595,
     "lng": 6.717643,
-    "label": "Montgenèvre, where the waymarked path starts"
+    "label": "Pont de la Durance, Montgenèvre, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Pont de la Durance from Montgenèvre": "Da Montgenèvre al Pont de la Durance",
-    "Montgenèvre, where the waymarked path starts": "Montgenèvre, dove parte il sentiero segnato",
+    "Le Barral from Pont de la Durance": "Dal Pont de la Durance a Le Barral",
+    "Pont de la Durance, Montgenèvre, where the waymarked path starts": "Pont de la Durance, Montgenèvre, dove parte il sentiero segnato",
     "About 1.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

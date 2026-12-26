@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Soraga - Località Pènt: 2.8 km and about 494 m of climbing to Le Pociace - Bivacco Forestale, then the same way back, about 3 h 25 in all, measured by ORMA.": "Parti da Soraga - Località Pènt: 2,8 km e circa 494 m di salita fino a Le Pociace - Bivacco Forestale, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurate da ORMA.",
   "About 144 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 144 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
+  "Woodland path": "Sentiero nel bosco",
   "The car park at Soraga - Località Pènt": "Il parcheggio di Soraga - Località Pènt",
   "Route map of Le Pociace - Bivacco Forestale from Soraga - Località Pènt: its line and its climb, drawn by ORMA": "Mappa del percorso Le Pociace - Bivacco Forestale da Soraga - Località Pènt: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",

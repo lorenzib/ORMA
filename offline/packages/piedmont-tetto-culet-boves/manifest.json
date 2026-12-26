@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-tetto-culet-boves",
-  "name": "Boves from Tetto Culet",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:06:12.498Z",
+  "name": "Pian del Soglio from Colletto del Moro",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.945Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 360242,
+  "packageBytes": 360341,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.29088,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Boves from Tetto Culet OSM offline map",
+      "label": "Pian del Soglio from Colletto del Moro OSM offline map",
       "url": "map.svg",
-      "bytes": 139017,
-      "sha256": "23bf65a98944c3464d73230cb77b776c3b9247bf054ee072163a4475d81c9e0f"
+      "bytes": 139049,
+      "sha256": "c7de361c33c834948a6d4dfe9bc924f93e945b88be09315ec0c40dda2135918a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Boves from Tetto Culet route",
+      "label": "Pian del Soglio from Colletto del Moro route",
       "url": "route.geojson",
-      "bytes": 16169,
-      "sha256": "ac8e20361283d2498bee88874e8f6c7538442b678d2c508513931b580ad82746"
+      "bytes": 16185,
+      "sha256": "392a681ccd61bc2726e25a9ebcd1fdedb7923aa778f79a5aa898c7b43f6caaf8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Boves from Tetto Culet routable footpath corridor",
+      "label": "Pian del Soglio from Colletto del Moro routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81307,
       "sha256": "bd03627069b9bc7d8379ae268e5bbca44dfabe6f524b641b16319a6a5cdf6452"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Boves from Tetto Culet stored route elevation profile",
+      "label": "Pian del Soglio from Colletto del Moro stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 937,
       "sha256": "81d284a1ded59123b98c398284c1e375856f96857a8d949f65d66e3b9a64715b"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Boves from Tetto Culet safety information",
+      "label": "Pian del Soglio from Colletto del Moro safety information",
       "url": "safety.json",
-      "bytes": 1579,
-      "sha256": "0f10a35e634ae12d9346b35d59896677b4280b286274587591518d8f560c68c5"
+      "bytes": 1630,
+      "sha256": "8184b2067553d221a75a0916f7da09f432370f34fed0d091258c158525107e0f"
     }
   ]
 }

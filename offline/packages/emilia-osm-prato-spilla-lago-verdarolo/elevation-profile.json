@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-prato-spilla-lago-verdarolo",
-  "distanceKm": 1.6,
+  "distanceKm": 3.1,
   "ascentM": 178,
   "source": "ORMA route profile",
   "points": [
@@ -10,56 +10,56 @@
       "elev": 1214
     },
     {
-      "km": 0.1,
-      "elev": 1225
-    },
-    {
       "km": 0.2,
-      "elev": 1239
+      "elev": 1247
     },
     {
-      "km": 0.3,
-      "elev": 1258
+      "km": 0.5,
+      "elev": 1296
     },
     {
-      "km": 0.4,
-      "elev": 1291
-    },
-    {
-      "km": 0.6,
-      "elev": 1297
-    },
-    {
-      "km": 0.8,
-      "elev": 1319
-    },
-    {
-      "km": 0.9,
-      "elev": 1319
+      "km": 0.7,
+      "elev": 1316
     },
     {
       "km": 1,
-      "elev": 1326
+      "elev": 1324
     },
     {
       "km": 1.2,
-      "elev": 1340
-    },
-    {
-      "km": 1.3,
-      "elev": 1368
+      "elev": 1350
     },
     {
       "km": 1.4,
-      "elev": 1386
-    },
-    {
-      "km": 1.5,
       "elev": 1393
     },
     {
-      "km": 1.6,
-      "elev": 1392
+      "km": 1.7,
+      "elev": 1393
+    },
+    {
+      "km": 1.9,
+      "elev": 1358
+    },
+    {
+      "km": 2.2,
+      "elev": 1324
+    },
+    {
+      "km": 2.4,
+      "elev": 1316
+    },
+    {
+      "km": 2.7,
+      "elev": 1294
+    },
+    {
+      "km": 2.9,
+      "elev": 1250
+    },
+    {
+      "km": 3.1,
+      "elev": 1216
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-roncacci-sentiero-dei-cervi",
-  "distanceKm": 11.1,
-  "ascentM": 714,
+  "distanceKm": 12.3,
+  "ascentM": 719,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,68 +10,68 @@
       "elev": 1146
     },
     {
-      "km": 0.7,
-      "elev": 1132
-    },
-    {
       "km": 0.9,
-      "elev": 1134
+      "elev": 1146
     },
     {
-      "km": 1.7,
-      "elev": 1249
+      "km": 1.9,
+      "elev": 1293
     },
     {
-      "km": 2.6,
-      "elev": 1400
+      "km": 2.8,
+      "elev": 1465
     },
     {
-      "km": 3.4,
-      "elev": 1533
+      "km": 3.7,
+      "elev": 1564
     },
     {
-      "km": 4.2,
-      "elev": 1658
+      "km": 4.7,
+      "elev": 1673
     },
     {
-      "km": 5.1,
-      "elev": 1711
+      "km": 5.4,
+      "elev": 1790
     },
     {
-      "km": 5.8,
-      "elev": 1825
+      "km": 5.7,
+      "elev": 1823
     },
     {
-      "km": 6,
-      "elev": 1808
+      "km": 6.4,
+      "elev": 1778
     },
     {
-      "km": 6.8,
-      "elev": 1680
+      "km": 7.3,
+      "elev": 1643
     },
     {
-      "km": 7.6,
-      "elev": 1560
+      "km": 8.2,
+      "elev": 1457
     },
     {
-      "km": 8.5,
-      "elev": 1424
-    },
-    {
-      "km": 9.3,
-      "elev": 1310
+      "km": 9.2,
+      "elev": 1333
     },
     {
       "km": 10.1,
-      "elev": 1210
+      "elev": 1227
     },
     {
       "km": 11,
-      "elev": 1161
+      "elev": 1174
     },
     {
-      "km": 11.1,
-      "elev": 1173
+      "km": 11.7,
+      "elev": 1128
+    },
+    {
+      "km": 12,
+      "elev": 1165
+    },
+    {
+      "km": 12.3,
+      "elev": 1146
     }
   ]
 }

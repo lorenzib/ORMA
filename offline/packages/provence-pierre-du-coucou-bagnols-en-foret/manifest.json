@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-pierre-du-coucou-bagnols-en-foret",
   "name": "Pierre du Coucou and the Oppidum de la Forteresse loop from Bagnols-en-Forêt",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:49:13.467Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.025Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 307597,
+  "packageBytes": 307598,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.51683,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pierre du Coucou and the Oppidum de la Forteresse loop from Bagnols-en-Forêt safety information",
       "url": "safety.json",
-      "bytes": 3256,
-      "sha256": "0571f78580cbafd7022bbbb1a1361aac60dadb54d5dcc524bcabd434004281c0"
+      "bytes": 3257,
+      "sha256": "2766eeade85ca2014da20f0e0e2b318561e2dc8473c210193bea8aa1abcb8fc0"
     }
   ]
 }

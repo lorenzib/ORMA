@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-casal-colletto-la-peira",
   "name": "Colletto la Peira from Casal",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:44:07.110Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.572Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 429830,
+  "packageBytes": 429831,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.42018,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colletto la Peira from Casal safety information",
       "url": "safety.json",
-      "bytes": 2033,
-      "sha256": "4b74a8a64f0453b2625a081d7566dc9cc9ce4db5dca161e1f07406445f8f8f36"
+      "bytes": 2034,
+      "sha256": "775e31c54114a214cfd3e5aa370c9812cf5ea11fcd788855c87a5a515854b3f8"
     }
   ]
 }

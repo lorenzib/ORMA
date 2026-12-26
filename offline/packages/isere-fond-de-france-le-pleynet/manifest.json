@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-fond-de-france-le-pleynet",
   "name": "Le Pleynet from Fond de France",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:16.000Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.780Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 295969,
+  "packageBytes": 295970,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.26767,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Pleynet from Fond de France safety information",
       "url": "safety.json",
-      "bytes": 1742,
-      "sha256": "609040d9d812e23007589e7087a8ec53809f51c730860f0a62aa948ea9c1065d"
+      "bytes": 1743,
+      "sha256": "65a1b364133447308c0e73f7d7ba8bbcd50e8098f649d02e158aa4ab51c2dd10"
     }
   ]
 }

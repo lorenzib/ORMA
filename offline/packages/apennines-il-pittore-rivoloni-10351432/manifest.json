@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-il-pittore-rivoloni-10351432",
   "name": "Rivoloni from Il Pittore",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:15:21.122Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.046Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 625396,
+  "packageBytes": 625322,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.83394,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rivoloni from Il Pittore safety information",
       "url": "safety.json",
-      "bytes": 1733,
-      "sha256": "5141013c460eda8a66f45ff8bc548d3aca3e860205d467d53159188c794294f9"
+      "bytes": 1659,
+      "sha256": "8cb9b083934e154683f5db26747d777b1d2b2c8f1cf59f03f66593c5a90ebf92"
     }
   ]
 }

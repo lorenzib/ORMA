@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-canova-torre-della-famaticcia-192",
+  "distanceKm": 5.7,
+  "ascentM": 265,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 774
+    },
+    {
+      "km": 0.1,
+      "elev": 768
+    },
+    {
+      "km": 0.4,
+      "elev": 790
+    },
+    {
+      "km": 0.9,
+      "elev": 899
+    },
+    {
+      "km": 1.3,
+      "elev": 930
+    },
+    {
+      "km": 1.7,
+      "elev": 900
+    },
+    {
+      "km": 2.1,
+      "elev": 849
+    },
+    {
+      "km": 2.5,
+      "elev": 815
+    },
+    {
+      "km": 2.9,
+      "elev": 786
+    },
+    {
+      "km": 3.4,
+      "elev": 861
+    },
+    {
+      "km": 3.8,
+      "elev": 890
+    },
+    {
+      "km": 4,
+      "elev": 932
+    },
+    {
+      "km": 4.2,
+      "elev": 927
+    },
+    {
+      "km": 4.7,
+      "elev": 899
+    },
+    {
+      "km": 5.1,
+      "elev": 814
+    },
+    {
+      "km": 5.5,
+      "elev": 773
+    },
+    {
+      "km": 5.7,
+      "elev": 774
+    }
+  ]
+}

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 210 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 210 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Fé, Noasca, where waymarked path 544 starts": "Fé, Noasca, dove parte il sentiero 544",
-  "Route map of Gere di Sopra from Fé: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fé a Gere di Sopra: il tracciato e la salita, disegnati da ORMA",
+  "A waterfall drops in front of an overhanging rock, with a village and wooded mountains beyond": "Una cascata scende davanti a una roccia sporgente, con un paese e montagne boscose sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fé (Noasca), at about 895 m. The red and white signs for waymarked path 544 start here.": "Parti da Fé (Noasca), a circa 895 m. Qui partono i segnavia bianco-rossi del sentiero 544.",
   "Follow the signs for waymarked path 544 past Prà, Cateri, Borno and Gere di Sotto to Gere di Sopra. Come back the same way.": "Segui i segnavia del sentiero 544 passando per Prà, Cateri, Borno e Gere di Sotto fino a Gere di Sopra. Torna per la stessa via.",
   "Waymarked path 544 signs at Fé; Prà; Cateri; Borno; Gere di Sotto; Gere di Sopra; back the same way.": "Segnavia del sentiero 544 a Fé; Prà; Cateri; Borno; Gere di Sotto; Gere di Sopra; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Noasca waterfall seen from behind, near the walk": "La cascata di Noasca vista da dietro, vicino al percorso"
 });

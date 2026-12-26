@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-vercengio-alpe-agrello",
   "name": "Alpe Agrello from Vercengio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:08:22.382Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.398Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317265,
@@ -233,7 +233,7 @@
       "label": "Alpe Agrello from Vercengio safety information",
       "url": "safety.json",
       "bytes": 2047,
-      "sha256": "435afe8d9147d3f039d8ed696d81a3f71e906661c3e7d3ad390b7bea33437538"
+      "sha256": "723687eaa513187fc498d2371e6f2409a2275de7aee16d5799bb89c0e01a6389"
     }
   ]
 }

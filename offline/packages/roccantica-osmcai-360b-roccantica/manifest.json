@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "roccantica-osmcai-360b-roccantica",
-  "name": "Roccantica from Colle Orselli",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:49:42.467Z",
+  "name": "Colle Orselli from Roccantica",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:50.001Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 407112,
+  "packageBytes": 407102,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.31672,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Roccantica from Colle Orselli OSM offline map",
+      "label": "Colle Orselli from Roccantica OSM offline map",
       "url": "map.svg",
       "bytes": 200845,
-      "sha256": "b7af0abcef31b4206036f010a266ffffdd62f1b19f262b4673070283b1557b33"
+      "sha256": "eb224cfde5aaa695eb9f54bb185bf987a444d6ca5bbd05ec45972d8b80bc851f"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Roccantica from Colle Orselli route",
+      "label": "Colle Orselli from Roccantica route",
       "url": "route.geojson",
       "bytes": 23348,
-      "sha256": "cf677ccba08b4da07f60c6a423f79203352fe6c0f2ed6fd033b7cfe0b5355898"
+      "sha256": "ab7927d271719796842664b23113b16833bfd88e951f368957b2335f726d026a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Roccantica from Colle Orselli routable footpath corridor",
+      "label": "Colle Orselli from Roccantica routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 59488,
       "sha256": "63c510159bfc7831b5667eb02942e64986133103504cf7fa5f6906765e9c2881"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Roccantica from Colle Orselli stored route elevation profile",
+      "label": "Colle Orselli from Roccantica stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 928,
       "sha256": "c87e7a051eab6174f7c55b7432b1eba35e175eac5a961b10413401278075c895"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Roccantica from Colle Orselli safety information",
+      "label": "Colle Orselli from Roccantica safety information",
       "url": "safety.json",
-      "bytes": 1270,
-      "sha256": "fb586b4a125dba718c4790929457be3b96231794c474b93a0a9c36141f871ac6"
+      "bytes": 1260,
+      "sha256": "7f7352af45e7f5faddf03c8d93e0e244abbbee9582b18f80a47c9e7914c69305"
     }
   ]
 }

@@ -50,6 +50,7 @@
 
 const fs = require('fs/promises');
 const path = require('path');
+const { boardLinesText } = require('./board-lines-file');
 
 const ROOT = path.resolve(__dirname, '..');
 const ROUTES_FILE = path.join('data', 'board-line-routes.geojson');
@@ -648,7 +649,7 @@ async function main(options = {}) {
   }
   collection.features.push(feature);
   await fs.mkdir(path.dirname(target), { recursive: true });
-  await fs.writeFile(target, `${JSON.stringify(collection, null, 1)}\n`, 'utf8');
+  await fs.writeFile(target, boardLinesText(collection), 'utf8');
   say(`[board-line] Added ${args.id} to ${ROUTES_FILE}. Run \`node scripts/promote-osm-trails.js --region board\` to give it a record.`);
   return { status: 'added', feature, verdict };
 }

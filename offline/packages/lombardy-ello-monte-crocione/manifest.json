@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ello-monte-crocione",
   "name": "Monte Crocione from Ello",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:45:51.816Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.916Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 470320,
+  "packageBytes": 470247,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76813,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Crocione from Ello safety information",
       "url": "safety.json",
-      "bytes": 1944,
-      "sha256": "97e6318f98d1992b984e1d5729fcae9e81a011ecc38f2cd90008dfab7c1b9b54"
+      "bytes": 1871,
+      "sha256": "aecda8d68986da8763dee7530d5aad4c9fa46dfc808d43066a6441ae1291dca8"
     }
   ]
 }

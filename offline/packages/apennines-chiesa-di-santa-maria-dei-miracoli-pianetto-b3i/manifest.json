@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-di-santa-maria-dei-miracoli-pianetto-b3i",
-  "name": "Pianetto from Chiesa di Santa Maria dei Miracoli",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:08:47.120Z",
+  "name": "Montellero di Sotto from Chiesa di Santa Maria dei Miracoli",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:19:39.005Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 628874,
+  "packageBytes": 628929,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.96591,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pianetto from Chiesa di Santa Maria dei Miracoli OSM offline map",
+      "label": "Montellero di Sotto from Chiesa di Santa Maria dei Miracoli OSM offline map",
       "url": "map.svg",
-      "bytes": 373831,
-      "sha256": "22d3fd0317c994cc47e1a96e4f9002484dcfdc3a979db68d9c1f8943c1595887"
+      "bytes": 373853,
+      "sha256": "e20062ee4f5d33ec436adb61d242c990f7634abd982ade6b709510b1ff8c2baf"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pianetto from Chiesa di Santa Maria dei Miracoli route",
+      "label": "Montellero di Sotto from Chiesa di Santa Maria dei Miracoli route",
       "url": "route.geojson",
-      "bytes": 19584,
-      "sha256": "479e136f5a5ccaa3abf7ec6afbc98dcb6c69237b76cac75eeb369a37ff905efa"
+      "bytes": 19595,
+      "sha256": "0123421a26edf0d2b6cd1aaa252952ba370f3edc82f0010d53d1a551567ab534"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pianetto from Chiesa di Santa Maria dei Miracoli routable footpath corridor",
+      "label": "Montellero di Sotto from Chiesa di Santa Maria dei Miracoli routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 111162,
-      "sha256": "9deed7cb442755a3632788d59c78b3554b0f54d17fbc13b0aaa3713fe71fb015"
+      "sha256": "2e3e6ca1a5c6105a7a2e14710b7af2f630d071f72bc8b421e6c7410504d4733c"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pianetto from Chiesa di Santa Maria dei Miracoli stored route elevation profile",
+      "label": "Montellero di Sotto from Chiesa di Santa Maria dei Miracoli stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 952,
       "sha256": "b18a1f55f186a6d42c672b1b079c2afff07280459efe3dd660cfb774c2839962"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Pianetto from Chiesa di Santa Maria dei Miracoli safety information",
+      "label": "Montellero di Sotto from Chiesa di Santa Maria dei Miracoli safety information",
       "url": "safety.json",
-      "bytes": 2112,
-      "sha256": "decb478448c5778a4416b294598fdd7819cd1c310d4d0bcf0a6deee99e25488f"
+      "bytes": 2134,
+      "sha256": "825a7bb73cc8a7117fc8e3a15db36cc364540037d51c73b10876aaac4148c36f"
     }
   ]
 }

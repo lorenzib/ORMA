@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-clusone-cappella-alpini-monte-blum",
   "name": "Cappella Alpini Monte Blum from Clusone",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:48:14.412Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.003Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 919953,
+  "packageBytes": 919954,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88549,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella Alpini Monte Blum from Clusone safety information",
       "url": "safety.json",
-      "bytes": 1964,
-      "sha256": "00aaf3a02d3cc30a2aa5d9b4db6f1a396821410e83a54c8e146082f0e23a2fe4"
+      "bytes": 1965,
+      "sha256": "b18c94235e396ae1f9144d18549f4ee74e4f9b7fdcf8d71b8616fc97d49c2167"
     }
   ]
 }

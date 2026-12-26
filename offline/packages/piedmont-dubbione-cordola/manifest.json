@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-dubbione-cordola",
   "name": "Cordola from Dubbione",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:51:27.294Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.033Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1063265,
+  "packageBytes": 1063266,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.93681,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cordola from Dubbione safety information",
       "url": "safety.json",
-      "bytes": 1634,
-      "sha256": "93ffbfad73851d226baf3329de711306c09fe917be0c83f09472285c69f85cd0"
+      "bytes": 1635,
+      "sha256": "446aa789711d4e83755f9d619ec9c915f07896ff4ff2d24293a94690f3492cb0"
     }
   ]
 }

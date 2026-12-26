@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-du-cap-d-antibes",
   "name": "Tour du Cap d’Antibes from the Plage de la Garoupe",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:17:39.785Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.971Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 452908,
+  "packageBytes": 452909,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.54058,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tour du Cap d’Antibes from the Plage de la Garoupe safety information",
       "url": "safety.json",
-      "bytes": 3010,
-      "sha256": "b3ead457757d360e1c25a3e557fdbf7938031835b5f65af7360ea9dd04aadcf6"
+      "bytes": 3011,
+      "sha256": "9ae2c89b2ae136322fcf46ef26accfdf56fc807963c514ea3c7fa1484d7d0580"
     }
   ]
 }

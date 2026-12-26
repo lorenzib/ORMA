@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-montese-mingolino-di-sopra-440a",
+  "distanceKm": 7,
+  "ascentM": 228,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 776
+    },
+    {
+      "km": 0.6,
+      "elev": 817
+    },
+    {
+      "km": 1.1,
+      "elev": 820
+    },
+    {
+      "km": 1.6,
+      "elev": 854
+    },
+    {
+      "km": 2,
+      "elev": 893
+    },
+    {
+      "km": 2.1,
+      "elev": 866
+    },
+    {
+      "km": 2.7,
+      "elev": 830
+    },
+    {
+      "km": 3.1,
+      "elev": 766
+    },
+    {
+      "km": 3.3,
+      "elev": 721
+    },
+    {
+      "km": 3.6,
+      "elev": 727
+    },
+    {
+      "km": 4.2,
+      "elev": 811
+    },
+    {
+      "km": 4.7,
+      "elev": 855
+    },
+    {
+      "km": 5.2,
+      "elev": 868
+    },
+    {
+      "km": 5.7,
+      "elev": 837
+    },
+    {
+      "km": 6.3,
+      "elev": 831
+    },
+    {
+      "km": 6.8,
+      "elev": 805
+    },
+    {
+      "km": 7,
+      "elev": 776
+    }
+  ]
+}

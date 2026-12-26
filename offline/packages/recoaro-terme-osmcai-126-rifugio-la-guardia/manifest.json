@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "recoaro-terme-osmcai-126-rifugio-la-guardia",
   "name": "Rifugio la Guardia from Staro Mille",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:34:59.233Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.197Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 683114,
@@ -233,7 +233,7 @@
       "label": "Rifugio la Guardia from Staro Mille safety information",
       "url": "safety.json",
       "bytes": 2845,
-      "sha256": "b5730aa37acc992a1e27e6fd8e84c4c8180ccef5cef3dcac05be79137ebccf2a"
+      "sha256": "5daeb89ec4e08a34b6ca210c1a51608691ba4289e194b5dc00a13c82b6df4f98"
     }
   ]
 }

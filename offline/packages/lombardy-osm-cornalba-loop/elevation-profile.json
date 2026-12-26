@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-cornalba-loop",
-  "distanceKm": 7.9,
-  "ascentM": 698,
+  "distanceKm": 8.5,
+  "ascentM": 711,
   "source": "ORMA route profile",
   "points": [
     {
@@ -11,59 +11,63 @@
     },
     {
       "km": 0.6,
-      "elev": 939
+      "elev": 951
     },
     {
-      "km": 1.2,
-      "elev": 1086
+      "km": 1.3,
+      "elev": 1094
     },
     {
-      "km": 1.8,
-      "elev": 1180
+      "km": 2,
+      "elev": 1238
     },
     {
-      "km": 2.4,
-      "elev": 1302
+      "km": 2.6,
+      "elev": 1315
     },
     {
-      "km": 3,
-      "elev": 1446
+      "km": 3.2,
+      "elev": 1454
     },
     {
-      "km": 3.6,
-      "elev": 1526
+      "km": 3.9,
+      "elev": 1573
     },
     {
-      "km": 4.2,
-      "elev": 1559
+      "km": 4.3,
+      "elev": 1590
     },
     {
-      "km": 4.7,
-      "elev": 1570
+      "km": 4.5,
+      "elev": 1577
     },
     {
-      "km": 5.3,
-      "elev": 1460
+      "km": 5.1,
+      "elev": 1501
     },
     {
-      "km": 5.9,
-      "elev": 1341
+      "km": 5.7,
+      "elev": 1366
     },
     {
-      "km": 6.5,
-      "elev": 1205
+      "km": 6.4,
+      "elev": 1265
     },
     {
-      "km": 7.1,
-      "elev": 1049
+      "km": 7,
+      "elev": 1131
     },
     {
       "km": 7.7,
-      "elev": 952
+      "elev": 956
     },
     {
-      "km": 7.9,
-      "elev": 939
+      "km": 8.3,
+      "elev": 922
+    },
+    {
+      "km": 8.5,
+      "elev": 897
     }
   ]
 }

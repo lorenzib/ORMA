@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-bale-di-sopra-la-colma",
-  "name": "La Colma from Balè di sopra",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:03:58.754Z",
+  "name": "Passo della Colma to the path T34 junction",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.968Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 292344,
+  "packageBytes": 292428,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79891,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "La Colma from Balè di sopra OSM offline map",
+      "label": "Passo della Colma to the path T34 junction OSM offline map",
       "url": "map.svg",
-      "bytes": 107492,
-      "sha256": "9217542b7fed0253b50e01df19988dedb843c6394f241010ef9a9ba14b408e32"
+      "bytes": 107520,
+      "sha256": "c7b80422338e527b927ad40d426388e1b82b0c3c1670346ba8456068cd8eb325"
     },
     {
       "role": "route",
       "required": true,
-      "label": "La Colma from Balè di sopra route",
+      "label": "Passo della Colma to the path T34 junction route",
       "url": "route.geojson",
-      "bytes": 24743,
-      "sha256": "1b2ec5f82cd421c44a9075f7a654d1485d3a39d8f5abe086f09d9716f00e7acd"
+      "bytes": 24757,
+      "sha256": "0442b15bbcab6a100d32d61c61c465571413705c49acfb72684882a2c865336c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "La Colma from Balè di sopra routable footpath corridor",
+      "label": "Passo della Colma to the path T34 junction routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35969,
       "sha256": "6bd923fd6596ba76749b867880d5d0938997f078fa9c12a18839b5bac04e0a08"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "La Colma from Balè di sopra stored route elevation profile",
+      "label": "Passo della Colma to the path T34 junction stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 928,
       "sha256": "ab8ee8b091747a188bf6b180ca0c9f77fa4ef70702c26a01c32c16564ca31a4d"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "La Colma from Balè di sopra safety information",
+      "label": "Passo della Colma to the path T34 junction safety information",
       "url": "safety.json",
-      "bytes": 1979,
-      "sha256": "085bf4ef813f1092cf4ca86127456f42b8224c8aa7eef9f95dc80873cae81aef"
+      "bytes": 2021,
+      "sha256": "f8a5dc2318c4f12a8dc8113cea7fffb85e4a135d731f56bde0ab5ebc317aaf55"
     }
   ]
 }

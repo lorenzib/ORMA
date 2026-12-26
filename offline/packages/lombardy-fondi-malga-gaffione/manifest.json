@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fondi-malga-gaffione",
   "name": "Malga Gaffione from Fondi",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:14:26.481Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.958Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 291869,
+  "packageBytes": 291870,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01476,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Gaffione from Fondi safety information",
       "url": "safety.json",
-      "bytes": 1681,
-      "sha256": "60ec3c8569c008e530ea29719e157c26d3e9470b7d1c5701a63418985677414f"
+      "bytes": 1682,
+      "sha256": "cf1acd73e02c1b1ee80ddc3eebea3f9dc8a96fd7575c96461d27b5591999d293"
     }
   ]
 }

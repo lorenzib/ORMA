@@ -28,7 +28,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 69,
   "lanePct": 21,
   "mainm": 0,
   "trackPct": 20,
@@ -60,7 +60,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 15919677,
@@ -193,7 +194,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 70,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 5,
@@ -226,7 +227,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13605609,
@@ -1289,7 +1291,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 69,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -1322,7 +1324,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14986432,
@@ -1368,7 +1371,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 29,
+  "shade": 50,
   "lanePct": 37,
   "mainm": 20,
   "trackPct": 27,
@@ -1400,7 +1403,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7521806,
@@ -2103,7 +2107,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 2,
+  "shade": 43,
   "lanePct": 12,
   "mainm": 0,
   "trackPct": 37,
@@ -2135,7 +2139,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7535192,
@@ -2500,8 +2505,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Lago artificiale di Castello",
-   "kind": "natural=water",
+   "name": "Pontechianale",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2543,8 +2548,8 @@
   "e1": 1598,
   "src": "survey:CAI",
   "id": "piedmont-castello-di-pontechianale-lago-artificiale-di-castello",
-  "slug": "lago-artificiale-di-castello-from-castello-di-pontechianale",
-  "area": "Castello di Pontechianale – Lago artificiale di Castello (Pontechianale)",
+  "slug": "pontechianale-from-castello-di-pontechianale",
+  "area": "Castello di Pontechianale – Pontechianale (Pontechianale)",
   "valley": "Valle Po – Varaita",
   "parkKeys": [],
   "n2k": null,
@@ -2621,7 +2626,7 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 9.0,
+  "km": 9,
   "km1": 4.5,
   "up": 421,
   "up1": 332,
@@ -2763,7 +2768,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 79,
   "lanePct": 30,
   "mainm": 0,
   "trackPct": 70,
@@ -2795,7 +2800,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12720396,
@@ -2969,8 +2975,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella di San Rocco",
-   "kind": "amenity=place_of_worship",
+   "name": "Alpette",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3020,8 +3026,8 @@
   "e1": 969,
   "src": null,
   "id": "piedmont-gera-cappella-di-san-rocco",
-  "slug": "cappella-di-san-rocco-from-gera",
-  "area": "Gera – Cappella di San Rocco (Sparone)",
+  "slug": "alpette-from-gera",
+  "area": "Gera – Alpette (Sparone)",
   "valley": "Canavese – Gran Paradiso",
   "parkKeys": [],
   "n2k": null,
@@ -3054,7 +3060,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 69,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -3086,7 +3092,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14640771,
@@ -3221,7 +3228,7 @@
   "overlap": 0,
   "why": [],
   "km": 3.99,
-  "km1": 2.0,
+  "km1": 2,
   "up": 214,
   "up1": 186,
   "timeMin": 98,
@@ -3583,7 +3590,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 52,
+  "shade": 61,
   "lanePct": 15,
   "mainm": 0,
   "trackPct": 0,
@@ -3616,7 +3623,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 16398932,
@@ -3649,7 +3657,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 38,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 54,
@@ -3681,7 +3689,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14180614,
@@ -3700,14 +3709,14 @@
    "parking": false
   },
   "dest": {
-   "name": "Deccia",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path H09 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero H09"
   },
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 37,
+  "shade": 64,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -3732,15 +3741,17 @@
   "e1": 1311,
   "src": "survey:CAI",
   "id": "piedmont-alpe-deccia-inferiore-deccia",
-  "slug": "deccia-from-alpe-deccia-inferiore",
-  "area": "Alpe Deccia inferiore – Deccia (Crodo)",
+  "slug": "alpe-deccia-inferiore-to-path-h09-junction",
+  "area": "Alpe Deccia inferiore – path H09 junction (Crodo)",
   "valley": "Val Formazza – Antigorio",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Alpe Deccia inferiore to the path H09 junction",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 15509762,
@@ -4008,7 +4019,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 40,
   "lanePct": 23,
   "mainm": 0,
   "trackPct": 0,
@@ -4040,7 +4051,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7563382,
@@ -4156,7 +4168,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 47,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -4188,7 +4200,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 8448230,
@@ -4214,7 +4227,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 67,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -4246,7 +4259,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 6294876,

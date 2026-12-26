@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-bausson-col-de-la-coupiere",
   "name": "Col de Bausson from the Col de la Coupière",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:33:08.127Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.339Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 752676,
@@ -233,7 +233,7 @@
       "label": "Col de Bausson from the Col de la Coupière safety information",
       "url": "safety.json",
       "bytes": 2696,
-      "sha256": "50f424134fbaa6e7dfc01eb9513416d3c64e810b68052f35bf86af518d9e54a4"
+      "sha256": "9571564feef4b025a05d4a8d1d5c909a5c96c00ec906bb8358ef07376a88ff77"
     }
   ]
 }

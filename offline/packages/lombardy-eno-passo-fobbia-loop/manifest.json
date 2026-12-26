@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-eno-passo-fobbia-loop",
   "name": "Passo Fobbia loop from Eno",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:53:25.570Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.915Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 742422,
+  "packageBytes": 742423,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7021,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Fobbia loop from Eno safety information",
       "url": "safety.json",
-      "bytes": 1950,
-      "sha256": "07d4b76eca788664ab7978dabeffb196ee724ddf6691208ab66504a860be86ca"
+      "bytes": 1951,
+      "sha256": "bdf4b74ac9faf72497bfbb645cbf3b43627d758b4b6d4342370d51bb42ececb6"
     }
   ]
 }

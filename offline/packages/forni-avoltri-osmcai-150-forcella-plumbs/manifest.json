@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "forni-avoltri-osmcai-150-forcella-plumbs",
   "name": "Forcella Plumbs from Località Edelweiss",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:39:36.456Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.303Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 624875,
@@ -233,7 +233,7 @@
       "label": "Forcella Plumbs from Località Edelweiss safety information",
       "url": "safety.json",
       "bytes": 2437,
-      "sha256": "6f7ac25de45edc42a6379028a56f377f5a34c585654718ed625c413b792cee1e"
+      "sha256": "68b4e01d8f5c94b621d50504165b1786a1ac55ffd2fa3cb2cfc86e6090288097"
     }
   ]
 }

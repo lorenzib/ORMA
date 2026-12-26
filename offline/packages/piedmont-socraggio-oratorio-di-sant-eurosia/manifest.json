@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-socraggio-oratorio-di-sant-eurosia",
   "name": "Oratorio di Sant'Eurosia from Socraggio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:51.934Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.224Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 513539,
@@ -233,7 +233,7 @@
       "label": "Oratorio di Sant'Eurosia from Socraggio safety information",
       "url": "safety.json",
       "bytes": 1703,
-      "sha256": "8b0e1e4734fa14a1497e4e10e7ba9c88f37925d3bcd801bc6c7eabc71d35c70d"
+      "sha256": "401664e63299215a2d4031ebbc99994d398b16cd8a022e89a443fdb89c6af5b8"
     }
   ]
 }

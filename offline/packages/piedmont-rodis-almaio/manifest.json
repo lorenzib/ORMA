@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-rodis-almaio",
   "name": "Almaio from Rodis",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:37:47.656Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.406Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 447550,
+  "packageBytes": 447551,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26506,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Almaio from Rodis safety information",
       "url": "safety.json",
-      "bytes": 1614,
-      "sha256": "501247e95d7d02cc20529b6250192d1eef64ccfba9e6b8fe5703acc98fd70323"
+      "bytes": 1615,
+      "sha256": "404331ae11cb723fce4cd16b112d5b41cb25df2d24f32bd9746f1079c28f762b"
     }
   ]
 }

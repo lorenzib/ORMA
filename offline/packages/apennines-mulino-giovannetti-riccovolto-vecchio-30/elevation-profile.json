@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-mulino-giovannetti-riccovolto-vecchio-30",
+  "distanceKm": 7.3,
+  "ascentM": 298,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 860
+    },
+    {
+      "km": 0.5,
+      "elev": 856
+    },
+    {
+      "km": 0.6,
+      "elev": 875
+    },
+    {
+      "km": 1.1,
+      "elev": 912
+    },
+    {
+      "km": 1.7,
+      "elev": 949
+    },
+    {
+      "km": 2.2,
+      "elev": 999
+    },
+    {
+      "km": 2.8,
+      "elev": 1071
+    },
+    {
+      "km": 3.3,
+      "elev": 1135
+    },
+    {
+      "km": 3.6,
+      "elev": 1174
+    },
+    {
+      "km": 3.8,
+      "elev": 1145
+    },
+    {
+      "km": 4.3,
+      "elev": 1092
+    },
+    {
+      "km": 4.9,
+      "elev": 1013
+    },
+    {
+      "km": 5.4,
+      "elev": 957
+    },
+    {
+      "km": 6,
+      "elev": 904
+    },
+    {
+      "km": 6.6,
+      "elev": 869
+    },
+    {
+      "km": 7.1,
+      "elev": 865
+    },
+    {
+      "km": 7.3,
+      "elev": 860
+    }
+  ]
+}

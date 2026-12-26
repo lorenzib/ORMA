@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-major",
   "name": "Mont Major from Rians",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:45.936Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.645Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 384470,
@@ -233,7 +233,7 @@
       "label": "Mont Major from Rians safety information",
       "url": "safety.json",
       "bytes": 3096,
-      "sha256": "c2857b69ea98edc6de34bbb112a9c8b94c704aabf2a6b3b0dce47a4798302b5a"
+      "sha256": "bff0e53e7a24d10b77a0176a4d31328d3ac0821c98fe81d0eb60bf231cf6924b"
     }
   ]
 }

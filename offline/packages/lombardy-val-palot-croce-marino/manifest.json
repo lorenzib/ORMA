@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-val-palot-croce-marino",
   "name": "Croce Marino from Val Palot",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:34:47.918Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.711Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 282283,
+  "packageBytes": 282284,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79129,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Croce Marino from Val Palot safety information",
       "url": "safety.json",
-      "bytes": 1634,
-      "sha256": "db68526bd8e990037b56fdd7ca973bf563ec19255cdbf70c467d1e1e07a08e39"
+      "bytes": 1635,
+      "sha256": "f1d2050bbd58a0b77c6abdcd90f279ced27b5226f6362bffedf74725df7e9241"
     }
   ]
 }

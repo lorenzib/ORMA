@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pompegnino-fobiet",
   "name": "Fobiet from Pompegnino",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:43:05.631Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.544Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 657508,
+  "packageBytes": 657435,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.62287,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fobiet from Pompegnino safety information",
       "url": "safety.json",
-      "bytes": 1721,
-      "sha256": "8025203b0a3b30afb8b1dc8310e74064bb14e0d07af525b0daefeb46b56fc2f3"
+      "bytes": 1648,
+      "sha256": "47972ba9ae13bd3880c8643d4e74a0f52e4cfbd86d9e49c136908dbde5c8bc85"
     }
   ]
 }

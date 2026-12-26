@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Vallombrosa, where path 911 starts": "Vallombrosa, dove parte il sentiero 911",
-  "Route map of Vallombrosa to Bocca di Lupo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vallombrosa a Bocca di Lupo: il tracciato e la salita, disegnati da ORMA",
+  "Tall, straight conifers rise towards a small patch of blue sky, seen from below": "Conifere alte e dritte si alzano verso uno scorcio di cielo azzurro, viste dal basso",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vallombrosa. Path 911 starts here: follow its red and white waymarks.": "Parti da Vallombrosa. Il sentiero 911 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 911 to Bocca di Lupo. Come back the same way.": "Segui i segnavia del sentiero 911 fino a Bocca di Lupo. Torna per la stessa via.",
   "Path 911 waymarks from Vallombrosa; Bocca di Lupo; back the same way.": "Segnavia del sentiero 911 da Vallombrosa; Bocca di Lupo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tall Lambert pines at Vallombrosa, near the walk": "Alti pini di Lambert a Vallombrosa, vicino al percorso"
 });

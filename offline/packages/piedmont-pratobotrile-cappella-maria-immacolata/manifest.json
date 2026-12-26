@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-pratobotrile-cappella-maria-immacolata",
-  "name": "Cappella Maria Immacolata from Pratobotrile",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:00.910Z",
+  "name": "Pratobotrile to the path 569 junction near Le Muande",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.246Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 293117,
+  "packageBytes": 293166,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14356,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cappella Maria Immacolata from Pratobotrile OSM offline map",
+      "label": "Pratobotrile to the path 569 junction near Le Muande OSM offline map",
       "url": "map.svg",
-      "bytes": 91440,
-      "sha256": "74c9bf20a2d2925c4d26d52734b48f61d66f17ce0a5a8c8fd44c2639bc687bff"
+      "bytes": 91458,
+      "sha256": "6d92665b50479bf81fa65ea21789ac9d12f664c05a09788750991e4f9581ab99"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cappella Maria Immacolata from Pratobotrile route",
+      "label": "Pratobotrile to the path 569 junction near Le Muande route",
       "url": "route.geojson",
-      "bytes": 21564,
-      "sha256": "b2ff29cc601026daf0698aeeca7edbec2c6073dfc41ff696de9cb307aa82e0ca"
+      "bytes": 21573,
+      "sha256": "3be26db0406b94519dad5261b0fa813caccd33b960eec18a22c4fceea83dd485"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cappella Maria Immacolata from Pratobotrile routable footpath corridor",
+      "label": "Pratobotrile to the path 569 junction near Le Muande routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56209,
       "sha256": "a27f85c94d5ee9df5699dab9368a2e702008d418730c6b5c477aaf1e88020cd3"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cappella Maria Immacolata from Pratobotrile stored route elevation profile",
+      "label": "Pratobotrile to the path 569 junction near Le Muande stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 957,
       "sha256": "6458e02fa159cfb2b5ad380fe1b202502a6112435350e5f2778a48dd8c37d06c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cappella Maria Immacolata from Pratobotrile safety information",
+      "label": "Pratobotrile to the path 569 junction near Le Muande safety information",
       "url": "safety.json",
-      "bytes": 1714,
-      "sha256": "015851297716ee53184ca0598b0ea4101f51692c91e06597a8761cc88de4e79b"
+      "bytes": 1736,
+      "sha256": "04f294501404f68a1be770b70f1cc2527f32ee2bba6d7f328ada1b5f7382be30"
     }
   ]
 }

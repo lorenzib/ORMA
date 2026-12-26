@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-du-courradour-thorame-haute",
   "name": "Courradour loop from Peyresq",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:28:52.774Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.794Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 294628,
@@ -233,7 +233,7 @@
       "label": "Courradour loop from Peyresq safety information",
       "url": "safety.json",
       "bytes": 2546,
-      "sha256": "2f085da8f4bc8a0b1d085d4ccf915109e92eb9108457005e7aecaab4569d50ed"
+      "sha256": "139b75b18472a4cf931290e3d34fd823896ed196b873c09efc6588bed04138c7"
     }
   ]
 }

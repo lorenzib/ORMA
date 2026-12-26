@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-castagnola-cappella-del-crocefisso",
   "name": "Cappella del Crocefisso from Castagnola",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:08:03.613Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.381Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 461948,
+  "packageBytes": 461875,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71249,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella del Crocefisso from Castagnola safety information",
       "url": "safety.json",
-      "bytes": 1693,
-      "sha256": "be2c8a26fdfa4c9d7f2d62d5974dc3605e2609911e517f8506932934e05d09cf"
+      "bytes": 1620,
+      "sha256": "55840b65a4e2cba33051e5fe358efc50635c237542ff440d1d265edba3f6c86d"
     }
   ]
 }

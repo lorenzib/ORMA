@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-negron-selonnet",
   "name": "Négron from the Station de Chabanon",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:33:33.957Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.599Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 296745,
@@ -233,7 +233,7 @@
       "label": "Négron from the Station de Chabanon safety information",
       "url": "safety.json",
       "bytes": 2381,
-      "sha256": "88506c069da74916201fc89ebc7c1652149527134386ed256f6502182323a893"
+      "sha256": "441e28ef68340d53968ca009f2b26ff0417480cdd64bf7cbefa723b4a3e7d864"
     }
   ]
 }

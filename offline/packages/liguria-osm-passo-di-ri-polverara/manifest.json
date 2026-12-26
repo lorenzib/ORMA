@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-di-ri-polverara",
-  "name": "Passo di Ri to Polverara",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:12:27.927Z",
+  "name": "Polverara to Passo di Ri",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.615Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 463223,
+  "packageBytes": 463218,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.14445,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Passo di Ri to Polverara OSM offline map",
+      "label": "Polverara to Passo di Ri OSM offline map",
       "url": "map.svg",
       "bytes": 196178,
-      "sha256": "93e272a7272accdffad8c1d65431c6bc072c94d2be9f432c5bd10eb90585e267"
+      "sha256": "a14ec5e17b71b94bc6b0a6c3a79c8a30d0e138794d1f5c4497734a4cb937cec3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Passo di Ri to Polverara route",
+      "label": "Polverara to Passo di Ri route",
       "url": "route.geojson",
       "bytes": 50901,
-      "sha256": "a93b4a177426ab306efc62cf8f45fd0846078a1fc28e4e8a027b72be4d211936"
+      "sha256": "9e0c557a326fabfb03ad3af34282d26cae5f94d9bfac5a6b5016b08aeab4f397"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Passo di Ri to Polverara routable footpath corridor",
+      "label": "Polverara to Passo di Ri routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 92461,
       "sha256": "11faba64a03de4bdac5c6a544244060d003daec24afdba88e9d596fde1b59530"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Passo di Ri to Polverara stored route elevation profile",
+      "label": "Polverara to Passo di Ri stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 880,
       "sha256": "6ff3c09d43ffd04ccffd5ea7d57cd54135fa1d2cf41aca73e31f98a7425ebf38"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Passo di Ri to Polverara safety information",
+      "label": "Polverara to Passo di Ri safety information",
       "url": "safety.json",
-      "bytes": 1570,
-      "sha256": "5c81c9cfdbd34f769b1929c6b036891c201e496703d2b883970e9bdc6f2c565c"
+      "bytes": 1565,
+      "sha256": "602cea94afad3a920a364ac1d86e72924b43daba6ad285c414e22317819546f2"
     }
   ]
 }

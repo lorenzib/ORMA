@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-montemale-di-cuneo-passo-della-piatta",
   "name": "Passo della Piatta from Montemale di Cuneo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:44:35.976Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.582Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 601923,
@@ -233,7 +233,7 @@
       "label": "Passo della Piatta from Montemale di Cuneo safety information",
       "url": "safety.json",
       "bytes": 2277,
-      "sha256": "09b3bb16d408a07cfaeaf5a41a3009a84ff31271961612850b845ea24071d23d"
+      "sha256": "8711dda488ff29d91a1a489b4564fb07c753669e783fddc99e0d2f9db7d3dfe0"
     }
   ]
 }

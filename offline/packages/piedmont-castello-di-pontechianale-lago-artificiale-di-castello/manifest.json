@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-castello-di-pontechianale-lago-artificiale-di-castello",
-  "name": "Lago artificiale di Castello from Castello di Pontechianale",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:01.700Z",
+  "name": "Pontechianale from Castello di Pontechianale",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.527Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 436366,
+  "packageBytes": 436290,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.60778,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lago artificiale di Castello from Castello di Pontechianale OSM offline map",
+      "label": "Pontechianale from Castello di Pontechianale OSM offline map",
       "url": "map.svg",
-      "bytes": 252288,
-      "sha256": "471440a6afa2cffe971df9b70cc8f579c195a788b5a162119c4560221cce7f2f"
+      "bytes": 252258,
+      "sha256": "603107b13d5d5b7b844cb3ad8bce801e457b4b7955741db96bfca185f67cc1e0"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lago artificiale di Castello from Castello di Pontechianale route",
+      "label": "Pontechianale from Castello di Pontechianale route",
       "url": "route.geojson",
-      "bytes": 19588,
-      "sha256": "83110cd746206dd97b4fc1066c1db8ed06d97ca347dff620c1176074e34c4a55"
+      "bytes": 19573,
+      "sha256": "de122c39b6f5166c2dfe870ac6d10459396e4dc7c39a206922470df38d009ff1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lago artificiale di Castello from Castello di Pontechianale routable footpath corridor",
+      "label": "Pontechianale from Castello di Pontechianale routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40099,
       "sha256": "a29410a083f54b285c326ce1395e7b844536df549152f967b8a8b0fd52fb5e66"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lago artificiale di Castello from Castello di Pontechianale stored route elevation profile",
+      "label": "Pontechianale from Castello di Pontechianale stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1027,
       "sha256": "69567be928ee09128d6b1075a0bf5266915d1c4434f09c208e221459ef8964d4"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Lago artificiale di Castello from Castello di Pontechianale safety information",
+      "label": "Pontechianale from Castello di Pontechianale safety information",
       "url": "safety.json",
-      "bytes": 2131,
-      "sha256": "b96494196ec83fb95c6a40204ad085ae1b77094e4e4b9eb8bee77bc14b79f3d7"
+      "bytes": 2100,
+      "sha256": "c0a9e318b5d7774e17e58ae12011b13c74a8eb7b119a42b896cc5e74d7cacac9"
     }
   ]
 }

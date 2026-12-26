@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-galleria-oratorio-di-san-michele",
   "name": "Oratorio di San Michele from Galleria",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:45:25.455Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.939Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 796861,
+  "packageBytes": 796787,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70607,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oratorio di San Michele from Galleria safety information",
       "url": "safety.json",
-      "bytes": 1739,
-      "sha256": "e4e24cda99e147c3a3c3a8b10bf66f4064566484ba7b79bb173bad8a4640e0b0"
+      "bytes": 1665,
+      "sha256": "3d349451f418b575149fe5b8d888ddb4dc39404fb8da6c54788e5ca66ef4de86"
     }
   ]
 }

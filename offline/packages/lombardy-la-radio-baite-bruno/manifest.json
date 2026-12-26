@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-radio-baite-bruno",
   "name": "Baite Brunò from La Radio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:52:05.044Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.515Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 252001,
+  "packageBytes": 252002,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15011,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baite Brunò from La Radio safety information",
       "url": "safety.json",
-      "bytes": 1700,
-      "sha256": "943a0a41d05942e888899fe0873f57c4b7d7c3365d1507ed87b100985e585e66"
+      "bytes": 1701,
+      "sha256": "2808429fa7e1bef89114e04b05b26f1343566b09d25b7257c86c75362d626867"
     }
   ]
 }

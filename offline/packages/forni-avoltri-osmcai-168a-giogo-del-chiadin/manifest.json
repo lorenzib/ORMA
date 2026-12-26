@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "forni-avoltri-osmcai-168a-giogo-del-chiadin",
   "name": "Giogo del Chiadin from Pierabech",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:37:45.342Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.296Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 424443,
@@ -233,7 +233,7 @@
       "label": "Giogo del Chiadin from Pierabech safety information",
       "url": "safety.json",
       "bytes": 2461,
-      "sha256": "1dcdf1d4b006a492f76e96737010184716ce58e2a16b46eab4975a6a09aa8bc1"
+      "sha256": "70312e39f99bf0c2ec71eb79cbd5bbc0c36da11ff62981a1cf55cd86ab7f80aa"
     }
   ]
 }

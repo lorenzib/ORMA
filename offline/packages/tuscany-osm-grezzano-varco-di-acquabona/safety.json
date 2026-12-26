@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.022121,
     "lng": 11.410282,
-    "label": "Grezzano, where path 336 starts"
+    "label": "Risolaia, where path 336 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Grezzano to Varco di Acquabona": "Da Grezzano al Varco di Acquabona",
-    "Grezzano, where path 336 starts": "Grezzano, dove parte il sentiero 336",
+    "Risolaia to Varco di Acquabona": "Da Risolaia al Varco di Acquabona",
+    "Risolaia, where path 336 starts": "Risolaia, dove parte il sentiero 336",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }

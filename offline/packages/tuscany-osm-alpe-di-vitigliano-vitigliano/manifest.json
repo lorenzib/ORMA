@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-alpe-di-vitigliano-vitigliano",
-  "name": "Alpe di Vitigliano to Vitigliano",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:56.627Z",
+  "name": "Vitigliano to Alpe di Vitigliano",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T21:33:32.616Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 587080,
+  "packageBytes": 587060,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.97095,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Alpe di Vitigliano to Vitigliano OSM offline map",
+      "label": "Vitigliano to Alpe di Vitigliano OSM offline map",
       "url": "map.svg",
       "bytes": 285559,
-      "sha256": "072820ebababf62c896c2dc9d6be0740ce02217b381d138a86a8aef0d1c2c030"
+      "sha256": "5c80672ac6985630b5bc0ef21f22256989a2d154ce277578073cf96c8b3d3443"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Alpe di Vitigliano to Vitigliano route",
+      "label": "Vitigliano to Alpe di Vitigliano route",
       "url": "route.geojson",
       "bytes": 72569,
-      "sha256": "81d8f3660f61f11c80b27010ece0cffe10fb633f012ba1d827c8297ec1b03b2b"
+      "sha256": "bb0bd43a454434f1a3c3e8190e1e1a081e42355e8e679feff3596fccc01eabf8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Alpe di Vitigliano to Vitigliano routable footpath corridor",
+      "label": "Vitigliano to Alpe di Vitigliano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 104991,
       "sha256": "c2fedb4017582f26694a283f2812caa9f52b2ddac21739958dc87650399e1030"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Alpe di Vitigliano to Vitigliano stored route elevation profile",
+      "label": "Vitigliano to Alpe di Vitigliano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 941,
       "sha256": "3866452e3bb53ced645b3486d56e17845f10939c06f370e26728cea43beb8c2f"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Alpe di Vitigliano to Vitigliano safety information",
+      "label": "Vitigliano to Alpe di Vitigliano safety information",
       "url": "safety.json",
-      "bytes": 1787,
-      "sha256": "63202b1f426cece2c8831972bd1f03500dd5d5e8e83092d47d1e421ad03fff98"
+      "bytes": 1767,
+      "sha256": "58d4900e80e5cd89d0d527c14490faae8d020f77bd3b2bca685f909c1df4b6e0"
     }
   ]
 }

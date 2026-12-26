@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-rocca-canavese-chiesa-parrocchiale-assunzione-di-maria-vergin",
-  "name": "Chiesa Parrocchiale Assunzione di Maria Vergine from Rocca Canavese",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:05:13.453Z",
+  "name": "Rocca Canavese to the path 418 junction near Madonna della Neve",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.330Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 511648,
+  "packageBytes": 511631,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.30593,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa Parrocchiale Assunzione di Maria Vergine from Rocca Canavese OSM offline map",
+      "label": "Rocca Canavese to the path 418 junction near Madonna della Neve OSM offline map",
       "url": "map.svg",
-      "bytes": 249428,
-      "sha256": "7ef328655b6e4aba708b513b78a099f3c55726a3d122667ed5c4a02f5ad95b12"
+      "bytes": 249420,
+      "sha256": "94b24746510d4333d12bfd037fc597f0dd26176fe7b588120546694edd5b7ab7"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa Parrocchiale Assunzione di Maria Vergine from Rocca Canavese route",
+      "label": "Rocca Canavese to the path 418 junction near Madonna della Neve route",
       "url": "route.geojson",
-      "bytes": 29999,
-      "sha256": "a636034232e85d6285b18c03a9ee020310d1d35e59a7dcb570801005a747f404"
+      "bytes": 29995,
+      "sha256": "6624e5f8770088ec5e3ce3c771b2453d5e3b7d218fcd8db729c6a636985a8e4c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa Parrocchiale Assunzione di Maria Vergine from Rocca Canavese routable footpath corridor",
+      "label": "Rocca Canavese to the path 418 junction near Madonna della Neve routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 108289,
       "sha256": "0ffcaae1a672db329b4a92dcf7c002a4051c3efcba11277d7c4fe2470bc987ac"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa Parrocchiale Assunzione di Maria Vergine from Rocca Canavese stored route elevation profile",
+      "label": "Rocca Canavese to the path 418 junction near Madonna della Neve stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 967,
       "sha256": "79449e5baf5115139bdac48f6885be294ec40c8d48c33c26caff20e9a35a9b99"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa Parrocchiale Assunzione di Maria Vergine from Rocca Canavese safety information",
+      "label": "Rocca Canavese to the path 418 junction near Madonna della Neve safety information",
       "url": "safety.json",
-      "bytes": 1732,
-      "sha256": "8eab77be394e6fb6539a003cfdbe546acf751ba02eb72ff91a5fa94f99694196"
+      "bytes": 1727,
+      "sha256": "ad3ccf445247c2a3eff4f48e68c1dab2e515f33a9b7262fb92a5205e9e488a5e"
     }
   ]
 }

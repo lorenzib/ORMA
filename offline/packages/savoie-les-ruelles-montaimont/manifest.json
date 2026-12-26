@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-ruelles-montaimont",
   "name": "Montaimont from Les Ruelles",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:04:00.735Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.837Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 364822,
@@ -233,7 +233,7 @@
       "label": "Montaimont from Les Ruelles safety information",
       "url": "safety.json",
       "bytes": 1901,
-      "sha256": "5071acee7bef9ba6a3590fa73b93f8354116c64daa6c3f742e61270859cbaf6f"
+      "sha256": "ed2a0cbd9c73339f26238ea5fc95457b6a2dcaa753914bda315e6db025b45994"
     }
   ]
 }

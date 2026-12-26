@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Case Monte Tavianella, where path 429 starts": "Case Monte Tavianella, dove parte il sentiero 429",
-  "Route map of Case Monte Tavianella to Quattro Strade: its line and its climb, drawn by ORMA": "Mappa del percorso Da Case Monte Tavianella a Quattro Strade: il tracciato e la salita, disegnati da ORMA",
+  "A calm green lake between dark conifers and leafy trees under a blue sky": "Un lago verde e calmo tra conifere scure e latifoglie sotto un cielo azzurro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Case Monte Tavianella. Path 429 starts here: follow its red and white waymarks.": "Parti da Case Monte Tavianella. Il sentiero 429 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 429 to Quattro Strade. Come back the same way.": "Segui i segnavia del sentiero 429 fino a Quattro Strade. Torna per la stessa via.",
   "Path 429 waymarks from Case Monte Tavianella; Quattro Strade; back the same way.": "Segnavia del sentiero 429 da Case Monte Tavianella; Quattro Strade; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Tavianella among its woods, near the walk": "Il Lago di Tavianella tra i boschi, vicino al percorso"
 });

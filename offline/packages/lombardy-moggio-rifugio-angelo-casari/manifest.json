@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-moggio-rifugio-angelo-casari",
   "name": "Rifugio Angelo Casari from Moggio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:45:52.191Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.050Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1061034,
+  "packageBytes": 1061035,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92351,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Angelo Casari from Moggio safety information",
       "url": "safety.json",
-      "bytes": 2017,
-      "sha256": "782e5de2159a36fd8ac7c05733dca96814451e62727513ef2062d6b634f43bd2"
+      "bytes": 2018,
+      "sha256": "6ac6744e7880e4c7ad66f77f60cc04c463b20c5da716a009c9c1a81f8178adec"
     }
   ]
 }

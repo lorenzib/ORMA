@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-di-crinco-rifugio-bugone",
   "name": "Rifugio Bugone from Alpe di Crinco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:36.469Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.445Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 268866,
+  "packageBytes": 268867,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87144,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Bugone from Alpe di Crinco safety information",
       "url": "safety.json",
-      "bytes": 1630,
-      "sha256": "e3cb9a5c64b9b9fe8ed62defa8ecd79c8d1394b56d554fe13564e44b25a9349c"
+      "bytes": 1631,
+      "sha256": "97b7367f467615e7da6159bfc36080469083019cb563568f4a3c6200e4ed1b19"
     }
   ]
 }

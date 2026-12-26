@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-giogo-della-presolana-rifugio-carlo-medici-ai-cassinelli",
   "name": "Rifugio Carlo Medici ai Cassinelli from Giogo della Presolana",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:39:52.006Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.100Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 404228,
+  "packageBytes": 404229,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92612,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Carlo Medici ai Cassinelli from Giogo della Presolana safety information",
       "url": "safety.json",
-      "bytes": 1872,
-      "sha256": "d42abf07f203e6d9dd07ab061f748716c5788665652e795a08fdc3d16a4768c6"
+      "bytes": 1873,
+      "sha256": "3a558469ae0f9c42ad7cf1fb45139de9971882b4033ad3c50bf9e70735827fbf"
     }
   ]
 }

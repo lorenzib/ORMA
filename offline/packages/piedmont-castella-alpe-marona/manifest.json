@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-castella-alpe-marona",
   "name": "Alpe Marona from Castella",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:08:02.081Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.377Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 373059,
+  "packageBytes": 372986,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01252,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Marona from Castella safety information",
       "url": "safety.json",
-      "bytes": 1725,
-      "sha256": "9361f5cdc809c80aaa0fd530ceecbb39be9c0d4c4e0c9eb049996b6800579b47"
+      "bytes": 1652,
+      "sha256": "0e203aed01143be6c1c3d27bf22114e5b099cb87834ef0f4788e73706f267802"
     }
   ]
 }

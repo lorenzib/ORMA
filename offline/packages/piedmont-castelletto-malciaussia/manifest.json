@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-castelletto-malciaussia",
-  "name": "Malciaussia from Castelletto",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:43:18.407Z",
+  "name": "Castelletto to the path 118 junction",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.626Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 526324,
+  "packageBytes": 526368,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2039,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Malciaussia from Castelletto OSM offline map",
+      "label": "Castelletto to the path 118 junction OSM offline map",
       "url": "map.svg",
-      "bytes": 226980,
-      "sha256": "7ad4df599066c87df7de8021b5730267190e82c99fa880edf3c8501a5d3cd525"
+      "bytes": 226996,
+      "sha256": "e8112b38c20bb523d17454ab681ab572fe1b8774419b0d5c8f52c92c3a9d92cb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Malciaussia from Castelletto route",
+      "label": "Castelletto to the path 118 junction route",
       "url": "route.geojson",
-      "bytes": 44391,
-      "sha256": "e4b73fa8bee635676551239bcd5cf20de8ef2ccb8f71307fc9771db9ae0a4363"
+      "bytes": 44399,
+      "sha256": "eb0cff3a0a927fe92eda4c393896eb6a1a319149837114c70b731bbae3e07033"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Malciaussia from Castelletto routable footpath corridor",
+      "label": "Castelletto to the path 118 junction routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 131068,
       "sha256": "5593e4b270b537449e496fd5082bfecea46c5428ada4c78234eb6c298df88a3a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Malciaussia from Castelletto stored route elevation profile",
+      "label": "Castelletto to the path 118 junction stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 945,
       "sha256": "74b254f97899c788e900b117997be599359c832eccdfbfaa51c1550cd69cbc9f"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Malciaussia from Castelletto safety information",
+      "label": "Castelletto to the path 118 junction safety information",
       "url": "safety.json",
-      "bytes": 1707,
-      "sha256": "4a03fa3417d3eda78e14e747e893617819047bb19db7af42c1a28bba8e573d60"
+      "bytes": 1727,
+      "sha256": "cb5f3801ad48ec7c523d807d59031992547feee4e35e3497871ef8a2ae290550"
     }
   ]
 }

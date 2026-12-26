@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caricatore-crusal",
   "name": "Crusal from Caricatore",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:16.235Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.628Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 473650,
+  "packageBytes": 473577,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.61794,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crusal from Caricatore safety information",
       "url": "safety.json",
-      "bytes": 1731,
-      "sha256": "18fbb66fbdafb948e18a5e0177c6e74cdf3ee4cfac6d15d28dd4db99b4bee2ee"
+      "bytes": 1658,
+      "sha256": "b2a61f4af78aabe8bfddfe24739417e4309d83595b8c1e4a9ac18d05d7a6c1bf"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.554931,
     "lng": 8.67212,
-    "label": "Cascina Veirera, where path 124 starts"
+    "label": "Rossiglione, where path 124 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Cascina Veirera to Rossiglione": "Da Cascina Veirera a Rossiglione",
-    "Cascina Veirera, where path 124 starts": "Cascina Veirera, dove parte il sentiero 124",
+    "Rossiglione to Cascina Veirera": "Da Rossiglione alla Cascina Veirera",
+    "Rossiglione, where path 124 starts": "Rossiglione, dove parte il sentiero 124",
     "About 2.9 km of path 124 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,9 km del sentiero 124 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

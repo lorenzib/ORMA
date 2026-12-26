@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "La Clusaz, Avise, where waymarked path 21 starts": "La Clusaz, Avise, dove parte il sentiero 21",
-  "Route map of Fond from La Clusaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Clusaz a Fond: il tracciato e la salita, disegnati da ORMA",
+  "A clear stream winding through green grass towards rocks and snow-covered peaks": "Un ruscello limpido tra l'erba verde, verso rocce e cime innevate",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Clusaz (Avise), at about 1,670 m; there is a car park. The red and white signs for waymarked path 21 start here.": "Parti da La Clusaz (Avise), a circa 1.670 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 21.",
   "Follow the signs for waymarked path 21 to Fond. Come back the same way.": "Segui i segnavia del sentiero 21 fino a Fond. Torna per la stessa via.",
   "Waymarked path 21 signs at La Clusaz; Fond; back the same way.": "Segnavia del sentiero 21 a La Clusaz; Fond; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A stream near the Fond pasture, below snowy peaks, near the walk": "Un ruscello vicino all'alpeggio di Fond, sotto cime innevate, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-de-l-aqueduc-valbonne",
   "name": "Aqueduc de Clausonnes loop from Clausonnes",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:09:35.843Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.371Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 834893,
@@ -233,7 +233,7 @@
       "label": "Aqueduc de Clausonnes loop from Clausonnes safety information",
       "url": "safety.json",
       "bytes": 2832,
-      "sha256": "ec878051df86bf07c9b83f1495f55b7d415ec060152e9c982c31ae371dceedaf"
+      "sha256": "dd3195cd4cfa0f4f30b38de6c7c06a2e4109e9d6b9cb5974efe6e9bdbdea544d"
     }
   ]
 }

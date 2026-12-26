@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Chaume Froide, Ancelle, where the waymarked path starts": "Chaume Froide, Ancelle, dove parte il sentiero segnato",
-  "Route map of Le Collet d'Ancelle from Chaume Froide: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chaume Froide a Le Collet d'Ancelle: il tracciato e la salita, disegnati da ORMA",
+  "A wide meadow with a row of green trees and two rocky mountains behind": "Un ampio prato con una fila di alberi verdi e due montagne rocciose sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chaume Froide (Ancelle), at about 1,410 m. The yellow waymarks for the waymarked path start here.": "Parti da Chaume Froide (Ancelle), a circa 1.410 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Collet d'Ancelle. The path keeps roughly level to Le Collet d'Ancelle, at about 1,424 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Collet d'Ancelle. Il percorso resta più o meno in quota fino a Le Collet d'Ancelle, a circa 1.424 m. Torna per la stessa via.",
   "The waymarked path signs at Chaume Froide; Le Collet d'Ancelle; back the same way.": "Segnavia del sentiero segnato a Chaume Froide; Le Collet d'Ancelle; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Petite Autane and the peaks above Ancelle, seen from the walk": "La Petite Autane e le cime sopra Ancelle, viste dal percorso"
 });

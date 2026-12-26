@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-casate-lago-rovenzola",
   "name": "Rovenzola from Casate Lago",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:28:03.246Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.731Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 546340,
+  "packageBytes": 546267,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93539,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rovenzola from Casate Lago safety information",
       "url": "safety.json",
-      "bytes": 1735,
-      "sha256": "63f51b05b55fdeeee3ac0a940a989724c6a91a6af1ea1777caafb81cee83142e"
+      "bytes": 1662,
+      "sha256": "0ed22be5f17c4d5d07e2ab6a2dd67b1e6c3a408984c4a4f0e39f6f205f297a15"
     }
   ]
 }

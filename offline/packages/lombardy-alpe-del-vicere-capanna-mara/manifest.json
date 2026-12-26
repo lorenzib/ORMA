@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-del-vicere-capanna-mara",
   "name": "Capanna Mara from Alpe del Vicerè",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:30:39.643Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.755Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 388587,
+  "packageBytes": 388588,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82293,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Capanna Mara from Alpe del Vicerè safety information",
       "url": "safety.json",
-      "bytes": 1662,
-      "sha256": "d4bc2bf307a256c27305c3e9a5a8392d636c32c081e361c5b9443add0473d935"
+      "bytes": 1663,
+      "sha256": "7dda94314cafa4ae114527b38d5c4d2565904a2ab56db8a515187139b47db219"
     }
   ]
 }

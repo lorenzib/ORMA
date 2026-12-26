@@ -6,9 +6,9 @@
       "id": "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta",
       "properties": {
         "name": "Sorgenti di Firenze Trekking loop",
-        "distanceKm": 10.03,
-        "ascentM": 484,
-        "durationHours": 3.83,
+        "distanceKm": 10.31,
+        "ascentM": 494,
+        "durationHours": 3.92,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },
@@ -2810,6 +2810,66 @@
           [
             11.42094,
             44.0735
+          ],
+          [
+            11.42122,
+            44.07369
+          ],
+          [
+            11.42152,
+            44.07391
+          ],
+          [
+            11.42189,
+            44.07404
+          ],
+          [
+            11.42264,
+            44.07418
+          ],
+          [
+            11.42268,
+            44.07419
+          ],
+          [
+            11.4231,
+            44.07426
+          ],
+          [
+            11.42312,
+            44.07427
+          ],
+          [
+            11.42328,
+            44.07429
+          ],
+          [
+            11.42345,
+            44.0743
+          ],
+          [
+            11.42356,
+            44.07431
+          ],
+          [
+            11.42365,
+            44.07431
+          ],
+          [
+            11.42385,
+            44.07427
+          ],
+          [
+            11.42395,
+            44.07427
+          ],
+          [
+            11.42398,
+            44.07429
+          ],
+          [
+            11.42408,
+            44.07443
           ]
         ]
       }

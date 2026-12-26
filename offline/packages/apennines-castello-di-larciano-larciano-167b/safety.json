@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-castello-di-larciano-larciano-167b",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-14"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Larciano from Castello di Larciano": "Dal Castello di Larciano a Larciano",
+    "Bagno di Romagna from Castello di Larciano": "Dal Castello di Larciano a Bagno di Romagna",
     "Castello di Larciano, Bagno di Romagna, where CAI path 167B starts": "Castello di Larciano, Bagno di Romagna, dove parte il sentiero CAI 167B",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-cascina-barina-sentiero-gruppo-sella-lorenzini",
-  "distanceKm": 4.8,
-  "ascentM": 356,
+  "distanceKm": 9.7,
+  "ascentM": 706,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,60 +10,68 @@
       "elev": 1145
     },
     {
-      "km": 0.4,
-      "elev": 1247
-    },
-    {
       "km": 0.8,
       "elev": 1319
     },
     {
-      "km": 1.1,
-      "elev": 1431
-    },
-    {
       "km": 1.5,
-      "elev": 1450
-    },
-    {
-      "km": 1.8,
-      "elev": 1424
+      "elev": 1463
     },
     {
       "km": 2.2,
       "elev": 1449
     },
     {
-      "km": 2.6,
-      "elev": 1479
-    },
-    {
       "km": 2.7,
-      "elev": 1483
+      "elev": 1496
     },
     {
-      "km": 3,
-      "elev": 1469
-    },
-    {
-      "km": 3.4,
-      "elev": 1403
+      "km": 2.9,
+      "elev": 1475
     },
     {
       "km": 3.7,
       "elev": 1343
     },
     {
-      "km": 4.1,
-      "elev": 1268
-    },
-    {
-      "km": 4.5,
-      "elev": 1177
+      "km": 4.4,
+      "elev": 1192
     },
     {
       "km": 4.8,
-      "elev": 1138
+      "elev": 1127
+    },
+    {
+      "km": 5.1,
+      "elev": 1170
+    },
+    {
+      "km": 5.8,
+      "elev": 1331
+    },
+    {
+      "km": 6.5,
+      "elev": 1430
+    },
+    {
+      "km": 7.2,
+      "elev": 1474
+    },
+    {
+      "km": 7.9,
+      "elev": 1425
+    },
+    {
+      "km": 8.7,
+      "elev": 1425
+    },
+    {
+      "km": 9.4,
+      "elev": 1234
+    },
+    {
+      "km": 9.7,
+      "elev": 1145
     }
   ]
 }

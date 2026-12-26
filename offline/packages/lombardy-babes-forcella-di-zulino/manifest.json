@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-babes-forcella-di-zulino",
   "name": "Forcella di Zulino from Babes",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:30:52.542Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.346Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 414036,
+  "packageBytes": 414037,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94757,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcella di Zulino from Babes safety information",
       "url": "safety.json",
-      "bytes": 2021,
-      "sha256": "d7e6bc6c258970b83d3a5316ade273eadf58b8f303d83585763156dd4afaecdf"
+      "bytes": 2022,
+      "sha256": "0eda66b938912330ecc1cdde34df3a193f2058d6c549fcf25a26890dc8101b3d"
     }
   ]
 }

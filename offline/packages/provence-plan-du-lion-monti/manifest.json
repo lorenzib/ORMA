@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-plan-du-lion-monti",
   "name": "Plan du Lion from Monti",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:33:36.520Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.710Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 655056,
@@ -233,7 +233,7 @@
       "label": "Plan du Lion from Monti safety information",
       "url": "safety.json",
       "bytes": 2608,
-      "sha256": "7307a5e39afc13aa510b92ccecbe9f0316d8f2918a393d3ee706d386ae74957a"
+      "sha256": "017d427f8519414d8339889f7642067803e9ed8f695de2baf39b7ede9011026f"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.250427,
     "lng": 5.800724,
-    "label": "Crésencoche, Biviers, where the waymarked path starts"
+    "label": "Les Guichards, Biviers, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Malanchereis from Crésencoche": "Da Crésencoche a Malanchereis",
-    "Crésencoche, Biviers, where the waymarked path starts": "Crésencoche, Biviers, dove parte il sentiero segnato",
+    "Malanchereis from Les Guichards": "Da Les Guichards a Malanchereis",
+    "Les Guichards, Biviers, where the waymarked path starts": "Les Guichards, Biviers, dove parte il sentiero segnato",
     "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-gerolamo-val-palot",
   "name": "Val Palot from San Gerolamo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:51:56.595Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.844Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 989140,
@@ -233,7 +233,7 @@
       "label": "Val Palot from San Gerolamo safety information",
       "url": "safety.json",
       "bytes": 1633,
-      "sha256": "8dcbbfab74e295fa8cfcd468e6a47c4601d8921e42c88c006c898c47f7ff3078"
+      "sha256": "be36ce983cd923868c939bde402a658e16dfeb50962ec4c728443423e6e71dd0"
     }
   ]
 }

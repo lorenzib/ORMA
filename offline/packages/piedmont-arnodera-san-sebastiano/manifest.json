@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-arnodera-san-sebastiano",
-  "name": "San Sebastiano from Arnodera",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:44.571Z",
+  "name": "Baciasse from Arnodera",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.183Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 469817,
+  "packageBytes": 469787,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.11914,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "San Sebastiano from Arnodera OSM offline map",
+      "label": "Baciasse from Arnodera OSM offline map",
       "url": "map.svg",
-      "bytes": 224877,
-      "sha256": "db1651cf07136218fdaf624d31216485bc8fcbad4cd297d1ccbe07aed846d466"
+      "bytes": 224865,
+      "sha256": "9f6bd4ac4adc6d66cadee39f68731fc3a5e0da44ec9bce0accec50fc0e9da2bc"
     },
     {
       "role": "route",
       "required": true,
-      "label": "San Sebastiano from Arnodera route",
+      "label": "Baciasse from Arnodera route",
       "url": "route.geojson",
-      "bytes": 28612,
-      "sha256": "bb1f12f807a7fb287863dd17de731660835954b1564e969d31663d7722f16ce0"
+      "bytes": 28606,
+      "sha256": "008fa6d69ef40bad8d884b87478148c56651d8afda4e06c98fb8d6582a5844a8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "San Sebastiano from Arnodera routable footpath corridor",
+      "label": "Baciasse from Arnodera routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 92239,
       "sha256": "2fe1f02f6017269774b09894f0d6dfba3aef0f946fda7d4b489d4041fdda0a47"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "San Sebastiano from Arnodera stored route elevation profile",
+      "label": "Baciasse from Arnodera stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 883,
       "sha256": "ec6dd74c803294c9f910dd0f6a3a85fd21a6f3c93120a785a55582f354b534fe"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "San Sebastiano from Arnodera safety information",
+      "label": "Baciasse from Arnodera safety information",
       "url": "safety.json",
-      "bytes": 1973,
-      "sha256": "71f0130e70803d944699d0bbab59ba92d3ba0d70fe2ee7b39351ec0971d976a4"
+      "bytes": 1961,
+      "sha256": "3cf6a88388d52fad2a82af5947438017d810e89c1d85790f62a6977aa4909cf5"
     }
   ]
 }

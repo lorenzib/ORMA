@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-carosso-la-passata",
   "name": "La Passata from Carosso",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:31.293Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.284Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1022083,
+  "packageBytes": 1022084,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82783,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Passata from Carosso safety information",
       "url": "safety.json",
-      "bytes": 1651,
-      "sha256": "6ff383040ccd88c443536cadb7c5b2f4c17e7a9478fe5976cc50299b61a620ba"
+      "bytes": 1652,
+      "sha256": "f53a90926532ddf337c4145a65c15470da59cd0c0591d3d90529087da3afc2cb"
     }
   ]
 }

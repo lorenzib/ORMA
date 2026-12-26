@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-bastia-bric-ciappe-loop",
-  "distanceKm": 2.7,
-  "ascentM": 177,
+  "distanceKm": 5.3,
+  "ascentM": 231,
   "source": "ORMA route profile",
   "points": [
     {
@@ -14,64 +14,60 @@
       "elev": 622
     },
     {
-      "km": 0.2,
-      "elev": 640
-    },
-    {
       "km": 0.4,
       "elev": 667
     },
     {
-      "km": 0.6,
-      "elev": 672
-    },
-    {
       "km": 0.8,
-      "elev": 683
-    },
-    {
-      "km": 1,
-      "elev": 711
+      "elev": 684
     },
     {
       "km": 1.2,
-      "elev": 741
-    },
-    {
-      "km": 1.4,
       "elev": 739
     },
     {
       "km": 1.6,
-      "elev": 760
-    },
-    {
-      "km": 1.8,
-      "elev": 768
-    },
-    {
-      "km": 1.9,
-      "elev": 776
+      "elev": 756
     },
     {
       "km": 2,
       "elev": 752
     },
     {
-      "km": 2.2,
-      "elev": 742
-    },
-    {
-      "km": 2.5,
-      "elev": 754
-    },
-    {
-      "km": 2.6,
-      "elev": 751
-    },
-    {
-      "km": 2.7,
+      "km": 2.4,
       "elev": 753
+    },
+    {
+      "km": 2.8,
+      "elev": 756
+    },
+    {
+      "km": 3.2,
+      "elev": 749
+    },
+    {
+      "km": 3.6,
+      "elev": 774
+    },
+    {
+      "km": 4,
+      "elev": 744
+    },
+    {
+      "km": 4.4,
+      "elev": 696
+    },
+    {
+      "km": 4.8,
+      "elev": 672
+    },
+    {
+      "km": 5.2,
+      "elev": 622
+    },
+    {
+      "km": 5.3,
+      "elev": 629
     }
   ]
 }

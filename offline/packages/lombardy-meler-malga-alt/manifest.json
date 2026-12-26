@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-meler-malga-alt",
   "name": "Malga Alt from Meler",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:13:40.932Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.096Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 389562,
+  "packageBytes": 389563,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.33798,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Alt from Meler safety information",
       "url": "safety.json",
-      "bytes": 1978,
-      "sha256": "02668e696506a96f52eb4b2f43782f7eeda5c0d52baa337cecc990b5c6f9fc3b"
+      "bytes": 1979,
+      "sha256": "f9c0b609033aa1e900dfca33bab421ed77094a8a0044afc2edaa9cc8890ad71b"
     }
   ]
 }

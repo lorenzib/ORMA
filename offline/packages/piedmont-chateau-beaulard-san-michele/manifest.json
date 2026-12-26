@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-chateau-beaulard-san-michele",
-  "name": "San Michele from Château Beaulard",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:05:10.951Z",
+  "name": "Château Beaulard to the path 715B junction near Cappella di Sant’Anna",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.358Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 262253,
+  "packageBytes": 262452,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.0226,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "San Michele from Château Beaulard OSM offline map",
+      "label": "Château Beaulard to the path 715B junction near Cappella di Sant’Anna OSM offline map",
       "url": "map.svg",
-      "bytes": 90148,
-      "sha256": "897cab37baf22a3ca85a3ec55502229fdd3c995b32cadecf63c2c6945a8eb2b4"
+      "bytes": 90224,
+      "sha256": "f2be9765b37dca97294ace40799176b4fa5a7c36d42ac91c9214012688fe3e2c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "San Michele from Château Beaulard route",
+      "label": "Château Beaulard to the path 715B junction near Cappella di Sant’Anna route",
       "url": "route.geojson",
-      "bytes": 7512,
-      "sha256": "a242646073596c4a3ed8aadb28ebf6915e9946e6a9022e4fd7a0f38e9a491c74"
+      "bytes": 7550,
+      "sha256": "967f280affe04f2c591a0949dcb2237cb9f56f9f7558a9a221185103a28d2e6c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "San Michele from Château Beaulard routable footpath corridor",
+      "label": "Château Beaulard to the path 715B junction near Cappella di Sant’Anna routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40395,
       "sha256": "4fecf6cbacca381f44a84b86c8235401f0f217d736f0f1e77423d81a6ceaad78"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "San Michele from Château Beaulard stored route elevation profile",
+      "label": "Château Beaulard to the path 715B junction near Cappella di Sant’Anna stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 899,
       "sha256": "5a698eede20dd878a5600ece6b1927979b3e5c475842b1dbc4f9130f1a728190"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "San Michele from Château Beaulard safety information",
+      "label": "Château Beaulard to the path 715B junction near Cappella di Sant’Anna safety information",
       "url": "safety.json",
-      "bytes": 2066,
-      "sha256": "f14997a23015c4186efe951706b6297ebaed35ea928e86267d115fbbc888e67d"
+      "bytes": 2151,
+      "sha256": "5446e4d766e32b39c850145ae457997d2b668b3e11ab62ae3f2e92185614b000"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cendraro-monte-bocchetta-di-lezzeno",
   "name": "Bocchetta di Lezzeno from Cendraro Monte",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:39:08.636Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.091Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 530469,
+  "packageBytes": 530470,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93261,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Lezzeno from Cendraro Monte safety information",
       "url": "safety.json",
-      "bytes": 2023,
-      "sha256": "bed8befb5110727b427cef5fdaba7206923c670d6fe860cf3a4ad813be315e1a"
+      "bytes": 2024,
+      "sha256": "78aebbf73047b30a3cb6d415cec4cfcec6d668a030b0ec67a795921496ee0579"
     }
   ]
 }

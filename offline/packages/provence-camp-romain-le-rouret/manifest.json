@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-camp-romain-le-rouret",
   "name": "Camp Romain loop from Le Rouret",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:03:10.998Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.837Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 837871,
@@ -233,7 +233,7 @@
       "label": "Camp Romain loop from Le Rouret safety information",
       "url": "safety.json",
       "bytes": 2680,
-      "sha256": "d59292a584473b07103b47405b579c7323e8bb4031d6446b0b067f8e0b6778a5"
+      "sha256": "a7678f444d13fd8480e438f8b50f067bcc247aeaba55fecb8bf4295200328a2c"
     }
   ]
 }

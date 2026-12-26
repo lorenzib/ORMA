@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazza-brembana-roccolo-di-calche",
   "name": "Roccolo di Calche from Piazza Brembana",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:07:46.796Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.340Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 675195,
+  "packageBytes": 675196,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94594,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccolo di Calche from Piazza Brembana safety information",
       "url": "safety.json",
-      "bytes": 1676,
-      "sha256": "58c253594ed8c0b4dcbbd981094f2589625848bbc1fbb84b0bfc1fc697012bb4"
+      "bytes": 1677,
+      "sha256": "9d74010122abcb9699dd09f5b3cc7cc4e243f6839b37f0f2ed6ecd28b9366998"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-cornalba-loop",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 7.86,
-    "ascentM": 698,
-    "highestPointM": 1570,
-    "expectedDuration": "4 h 35 min",
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 711,
+    "highestPointM": 1590,
+    "expectedDuration": "4 h 50 min",
     "difficulty": "Hard",
     "shadePercent": 86
   },
@@ -20,6 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 5.8 km of path 503 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.4 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -30,18 +31,19 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-11"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
     "Cornalba loop": "Anello di Cornalba",
     "Cornalba, where path 503 starts": "Cornalba, dove parte il sentiero 503",
-    "About 5.8 km of path 503 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 5,8 km del sentiero 503 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+    "About 5.8 km of path 503 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 5,8 km del sentiero 503 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.4 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,4 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

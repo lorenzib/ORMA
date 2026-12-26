@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-albino-forcella-di-pradalunga",
   "name": "Forcella di Pradalunga from Albino",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:04:46.714Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.648Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 833801,
+  "packageBytes": 833728,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7319,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcella di Pradalunga from Albino safety information",
       "url": "safety.json",
-      "bytes": 2012,
-      "sha256": "68008bf1ce12c6284b9b413e9ef9a36445c8588c343a41b585a591e449f13a64"
+      "bytes": 1939,
+      "sha256": "72d6b6eca672d5f235c47bf67cc4016ccf931e5d0a06b3c48c4c035417ef77ff"
     }
   ]
 }

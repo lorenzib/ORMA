@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Tuvo, where path 571 starts": "Tuvo, dove parte il sentiero 571",
-  "Route map of Tuvo to Monte Focone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tuvo al Monte Focone: il tracciato e la salita, disegnati da ORMA",
+  "A blue bay with a beach and a seaside town below a green mountain.": "Una baia azzurra con una spiaggia e un paese di mare ai piedi di una montagna verde.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Tuvo. Path 571 starts here: follow its red and white waymarks.": "Parti da Tuvo. Il sentiero 571 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 571 to Monte Focone. Come back the same way.": "Segui i segnavia del sentiero 571 fino al Monte Focone. Torna per la stessa via.",
   "Path 571 waymarks from Tuvo; Monte Focone; back the same way.": "Segnavia del sentiero 571 da Tuvo; Monte Focone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The bay of Levanto and the hills behind it, near the walk": "La baia di Levanto e le colline alle sue spalle, vicino al percorso"
 });

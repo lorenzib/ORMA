@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "San Nicandro, where CAI path 536 begins": "San Nicandro, dove inizia il sentiero CAI 536",
-  "Route map of Castel Camponeschi from San Nicandro: its line and its climb, drawn by ORMA": "Mappa del percorso Castel Camponeschi da San Nicandro: il tracciato e la salita, disegnati da ORMA",
+  "Old stone walls and towers on a hill above a belt of trees.": "Antiche mura e torri in pietra su un colle sopra una fascia di alberi.",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at San Nicandro (about 849 m), where CAI path 536 begins by the road; park with care where parking is allowed.": "Parti da San Nicandro (circa 849 m), dove il sentiero CAI 536 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 536 towards Castel Camponeschi. It reaches Castel Camponeschi (about 869 m) after 5.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 536 in direzione del Castel Camponeschi. Arriva al Castel Camponeschi (circa 869 m) dopo 5,1 km. Torna per la stessa via.",
   "CAI 536 signs from San Nicandro; on to Castel Camponeschi; back the same way.": "Segnavia CAI 536 da San Nicandro; fino al Castel Camponeschi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Castel Camponeschi, the walled village the walk reaches": "Castel Camponeschi, il borgo fortificato che il percorso raggiunge"
 });

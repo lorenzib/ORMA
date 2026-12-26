@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-azzano-cava-delle-cervaiole",
-  "name": "Azzano loop",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:29:08.047Z",
+  "name": "Azzano to Foce del Giardino",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:47:49.387Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 378705,
+  "packageBytes": 367108,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.01563,
-    "west": 10.22274,
-    "north": 44.04232,
-    "east": 10.25058
+    "west": 10.22366,
+    "north": 44.03944,
+    "east": 10.24851
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1658,
-    "edgeCount": 1670,
-    "trailNodeCount": 156,
+    "nodeCount": 1497,
+    "edgeCount": 1511,
+    "trailNodeCount": 121,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 2.9,
-    "ascentM": 671,
+    "pointCount": 16,
+    "distanceKm": 5,
+    "ascentM": 557,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Azzano loop OSM offline map",
+      "label": "Azzano to Foce del Giardino OSM offline map",
       "url": "map.svg",
-      "bytes": 163342,
-      "sha256": "08409b5684dfae1f4bd2934d0c0bd2806d1a45f4a06dd3551da17976f7017aac"
+      "bytes": 154528,
+      "sha256": "b866d36ab0d8b66a5a0279de379c00f4b374f1cc02dc5ba8d200ae8fb641ebf5"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Azzano loop route",
+      "label": "Azzano to Foce del Giardino route",
       "url": "route.geojson",
-      "bytes": 10238,
-      "sha256": "997c3276f1def7913fc94eba6eb49b29efea38514908456c76ddc61989f32acc"
+      "bytes": 15337,
+      "sha256": "580940881e7e88bb1ac8c435bf0f11ed471ab5f7623dea31a8f5d685bcfc9005"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Azzano loop routable footpath corridor",
+      "label": "Azzano to Foce del Giardino routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 81291,
-      "sha256": "53e9c900e2b85b6714d3d125338f557b6bd064a37bb557fb726f2489a5eda78a"
+      "bytes": 73338,
+      "sha256": "c327854b0205519d2401270a10f3d94acb799686fbb661d6b1d41cf6150c5f8d"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Azzano loop stored route elevation profile",
+      "label": "Azzano to Foce del Giardino stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 890,
-      "sha256": "ebce03b8f2e210b5edd70395784144e764817c995615a92b177ffff3b3a26954"
+      "bytes": 932,
+      "sha256": "1812f105590dbed7dc1d1c79b209b97e223e5a8d9344721f5c6bd6498b507a15"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Azzano loop safety information",
+      "label": "Azzano to Foce del Giardino safety information",
       "url": "safety.json",
-      "bytes": 1711,
-      "sha256": "21d4b6e83de38e816b61fa17a6e92f6ecfea055c5c7db0d0857b552703179292"
+      "bytes": 1740,
+      "sha256": "06f915a69d7c9b6cb97fba40721f96e56600f7f8da33501561b85e033e780c80"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-saint-pierre-saint-geniez",
   "name": "Chapelle Saint-Pierre from Saint-Geniez",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:00:17.292Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.358Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 378014,
+  "packageBytes": 378015,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.21454,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chapelle Saint-Pierre from Saint-Geniez safety information",
       "url": "safety.json",
-      "bytes": 3001,
-      "sha256": "1951d8b310341b0a0ae8dd061fc7b656902b04108e22089ce284f5579ca206b2"
+      "bytes": 3002,
+      "sha256": "156c0d81a4f5f0db4257414d24c07a317cfe686e5f1164f13d986ac7a6c4e68a"
     }
   ]
 }

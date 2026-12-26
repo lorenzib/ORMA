@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "prossedi-osmcai-739-fontana-dei-papi-prossedi",
   "name": "Giro di Costa La Grilla from Prossedi",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:13:49.671Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.333Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 311692,
+  "packageBytes": 313402,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.51159,
@@ -30,14 +30,14 @@
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 1414,
     "edgeCount": 1432,
-    "trailNodeCount": 533,
+    "trailNodeCount": 530,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 11.2,
-    "ascentM": 499,
+    "distanceKm": 11.6,
+    "ascentM": 471,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,24 +200,24 @@
       "required": true,
       "label": "Giro di Costa La Grilla from Prossedi OSM offline map",
       "url": "map.svg",
-      "bytes": 81295,
-      "sha256": "5a5493c7efa79e509e09e29abed7a9b9897aac37669b2d00e7fa54d956afddfb"
+      "bytes": 81835,
+      "sha256": "612305e7fa4bcef53fc9ae59586e4b42a200e461e21587ea833efba1b3bf0d10"
     },
     {
       "role": "route",
       "required": true,
       "label": "Giro di Costa La Grilla from Prossedi route",
       "url": "route.geojson",
-      "bytes": 35422,
-      "sha256": "7f254883a8a7ea20f0fd9d86d1e5c42302222e0c27cee2eebf779476e4e641e9"
+      "bytes": 36644,
+      "sha256": "90dfe3d1c8e5fb233d54e7b5ba0fcca25c4566ebe811f2028cd40ee327d6cea9"
     },
     {
       "role": "footpath-network",
       "required": true,
       "label": "Giro di Costa La Grilla from Prossedi routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 71514,
-      "sha256": "145c1353a88a765ca13bcd71735429a74ad00237d33995e971bf6a3e13055a82"
+      "bytes": 71465,
+      "sha256": "bd3d6839ed3879c7fa7c22d4076fdc0d647af96ea485b0f0e4dd050ba0559d0d"
     },
     {
       "role": "elevation-profile",
@@ -225,15 +225,15 @@
       "label": "Giro di Costa La Grilla from Prossedi stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 946,
-      "sha256": "283259e7c425424bd162c35dbf1501785a101b67778186bb09c29108cbd8343e"
+      "sha256": "b9a2e7082e13e4fc2564c4614570d6dc0abc20da33bcc990a70c5b8f654921c8"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Giro di Costa La Grilla from Prossedi safety information",
       "url": "safety.json",
-      "bytes": 1282,
-      "sha256": "9a17224048b60adc3bfb755e7473348f9ca5feb39ffcdcaa43ec66e6d9e2776d"
+      "bytes": 1279,
+      "sha256": "c72e547146df8699ef0dbee8fb9ba115e5b47e632a22eddaaae0e32fab80b711"
     }
   ]
 }

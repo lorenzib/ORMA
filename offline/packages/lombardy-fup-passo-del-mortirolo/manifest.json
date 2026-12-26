@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fup-passo-del-mortirolo",
   "name": "Passo del Mortirolo from Fup",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:28:34.351Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.735Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 473814,
+  "packageBytes": 473815,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.24395,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Mortirolo from Fup safety information",
       "url": "safety.json",
-      "bytes": 1717,
-      "sha256": "4f758f39520fd943cdfa12f958a473957d05b5a39de4b7698feb926393f893da"
+      "bytes": 1718,
+      "sha256": "1ffc81b82dd3af8136b3146fc9af96af6d019d3de9f8358e7414ca046d6622a3"
     }
   ]
 }

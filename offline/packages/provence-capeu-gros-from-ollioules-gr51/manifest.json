@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-capeu-gros-from-ollioules-gr51",
   "name": "Capeu Gros from Ollioules",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:05:11.823Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.344Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 855747,
@@ -233,7 +233,7 @@
       "label": "Capeu Gros from Ollioules safety information",
       "url": "safety.json",
       "bytes": 3234,
-      "sha256": "97f30664c73c68e75cf6e1a3be42047f43b3338fe707db36a1e4fc26fd84ed7e"
+      "sha256": "b1c0ab354d53934ad2c92fbf68af4220d150f14869ee6b8b999b63c95da41d58"
     }
   ]
 }

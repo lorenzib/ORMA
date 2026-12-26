@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-gregorio-case-del-monte",
   "name": "Case del Monte from San Gregorio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:06:06.115Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.694Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 517548,
+  "packageBytes": 517475,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6786,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Case del Monte from San Gregorio safety information",
       "url": "safety.json",
-      "bytes": 1666,
-      "sha256": "c64d9b85bfccc37ffa35e8e15b181e6f39eb5ab4b33f5211ccd42b6933df9e95"
+      "bytes": 1593,
+      "sha256": "da9cdf82c76cbf612d8cb3bba7f21bfaf81374afc1243794c28232fd93cd0c7a"
     }
   ]
 }

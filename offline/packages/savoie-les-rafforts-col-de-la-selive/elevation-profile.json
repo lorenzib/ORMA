@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-rafforts-col-de-la-selive",
+  "distanceKm": 3.9,
+  "ascentM": 498,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1201
+    },
+    {
+      "km": 0.3,
+      "elev": 1244
+    },
+    {
+      "km": 0.6,
+      "elev": 1265
+    },
+    {
+      "km": 0.9,
+      "elev": 1350
+    },
+    {
+      "km": 1.2,
+      "elev": 1444
+    },
+    {
+      "km": 1.5,
+      "elev": 1566
+    },
+    {
+      "km": 1.8,
+      "elev": 1667
+    },
+    {
+      "km": 2,
+      "elev": 1705
+    },
+    {
+      "km": 2.1,
+      "elev": 1679
+    },
+    {
+      "km": 2.4,
+      "elev": 1579
+    },
+    {
+      "km": 2.7,
+      "elev": 1461
+    },
+    {
+      "km": 3,
+      "elev": 1363
+    },
+    {
+      "km": 3.3,
+      "elev": 1279
+    },
+    {
+      "km": 3.6,
+      "elev": 1238
+    },
+    {
+      "km": 3.9,
+      "elev": 1203
+    }
+  ]
+}

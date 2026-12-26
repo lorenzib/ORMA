@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-saint-antoine-du-desert-la-madone",
   "name": "Chapelle Saint-Antoine du Désert from La Madone",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:27:22.787Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.372Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 360727,
+  "packageBytes": 360728,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.87664,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chapelle Saint-Antoine du Désert from La Madone safety information",
       "url": "safety.json",
-      "bytes": 3116,
-      "sha256": "fb0f30b3885df73149b7e3535dc0541ce26c4a52178b17923c0ed909bce281ce"
+      "bytes": 3117,
+      "sha256": "1e111c75f321985c3493d8603f73809efb44dd739b1a8ef5010345a5fe6f0ffd"
     }
   ]
 }

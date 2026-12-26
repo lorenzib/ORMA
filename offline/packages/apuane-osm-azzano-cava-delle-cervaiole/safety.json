@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-azzano-cava-delle-cervaiole",
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 2.87,
-    "ascentM": 671,
-    "highestPointM": 1114,
-    "expectedDuration": "2 h 35 min",
+    "routeType": "Loop",
+    "distanceKm": 4.98,
+    "ascentM": 557,
+    "highestPointM": 1000,
+    "expectedDuration": "3 h 35 min",
     "difficulty": "Hard",
     "shadePercent": 84
   },
@@ -19,7 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "About 2.6 km of path 142 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 2.2 km of path 142 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -30,18 +30,18 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-19"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-20",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Azzano loop": "Anello di Azzano",
+    "Azzano to Foce del Giardino": "Da Azzano alla Foce del Giardino",
     "Azzano, where path 142 starts": "Azzano, dove parte il sentiero 142",
-    "About 2.6 km of path 142 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,6 km del sentiero 142 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+    "About 2.2 km of path 142 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,2 km del sentiero 142 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Località Resga, Carcoforo, where waymarked path 111A starts": "Località Resga, Carcoforo, dove parte il sentiero 111A",
-  "Route map of Alpe Colmetto from Località Resga: its line and its climb, drawn by ORMA": "Mappa del percorso Da Località Resga all’Alpe Colmetto: il tracciato e la salita, disegnati da ORMA",
+  "Stone roofs and a church spire in a green valley below wooded slopes": "Tetti di pietra e un campanile in una valle verde sotto pendii boscosi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Località Resga (Carcoforo), at about 1,285 m; there is a car park. The red and white signs for waymarked path 111A start here.": "Parti da Località Resga (Carcoforo), a circa 1.285 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 111A.",
   "Follow the signs for waymarked path 111A past Alpe Schenaccia to Alpe Colmetto. Come back the same way.": "Segui i segnavia del sentiero 111A passando per Alpe Schenaccia fino all’Alpe Colmetto. Torna per la stessa via.",
   "Waymarked path 111A signs at Località Resga; Alpe Schenaccia; Alpe Colmetto; back the same way.": "Segnavia del sentiero 111A a Località Resga; Alpe Schenaccia; Alpe Colmetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Carcoforo in its valley, near the walk": "Il paese di Carcoforo nella sua valle, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-campsirago-monte-di-san-genesio",
   "name": "Monte di San Genesio from Campsirago",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:47.055Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.364Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 396924,
+  "packageBytes": 396851,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75128,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte di San Genesio from Campsirago safety information",
       "url": "safety.json",
-      "bytes": 2096,
-      "sha256": "39e5e6aead4a529239024ed233d7ea077e907a1d819d35a3a2ef6f03f9f0c0c1"
+      "bytes": 2023,
+      "sha256": "e8a0cdb2b2ad078e45840be91d9fb667546521f07d67b9270c6398496c31883b"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-boffalora-narro",
   "name": "Narro from Boffalora",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:54:12.232Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.854Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 561160,
+  "packageBytes": 561161,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98136,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Narro from Boffalora safety information",
       "url": "safety.json",
-      "bytes": 2024,
-      "sha256": "2904bef6f0002b8291a9df0ec68576a9eba7df1fff1f10852c7d401e68b7046a"
+      "bytes": 2025,
+      "sha256": "d8d198acf6206cd8890b90d7adbc20b6e0a576e6b106c63ca125fc49e66f67b3"
     }
   ]
 }

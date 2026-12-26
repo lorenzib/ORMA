@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-giacomo-costigliolo",
-  "name": "San Giacomo to Costigliolo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:54:27.851Z",
+  "name": "Costigliolo to San Giacomo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.727Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 448393,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "San Giacomo to Costigliolo OSM offline map",
+      "label": "Costigliolo to San Giacomo OSM offline map",
       "url": "map.svg",
       "bytes": 253789,
-      "sha256": "4ed72846e8b82b84010fb81e32414e97bce236e3e537199a1a4ee323c3aa9f97"
+      "sha256": "a92447f8c61749b55810ebae7b6bf8b693ed047324bce47f7916a161ee9d352c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "San Giacomo to Costigliolo route",
+      "label": "Costigliolo to San Giacomo route",
       "url": "route.geojson",
       "bytes": 13647,
-      "sha256": "95640bc9186b25d630b6a14d04a660b85cf5332886fc407b3f074d4c52e13c1e"
+      "sha256": "bb52bcfb78bd74206f9f11800c8d8adeef7c48dd4b14a76e8d7c55c653bdac84"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "San Giacomo to Costigliolo routable footpath corridor",
+      "label": "Costigliolo to San Giacomo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56782,
       "sha256": "530db6f2b890ac4989a08c507ccbc510a7bcc99ded0275f2a08b5316d32d4b97"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "San Giacomo to Costigliolo stored route elevation profile",
+      "label": "Costigliolo to San Giacomo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 886,
       "sha256": "8fab17f6f85e7da5f2ec0c7fb56053b1bfdd98be793389621a3eb05cab0acc37"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "San Giacomo to Costigliolo safety information",
+      "label": "Costigliolo to San Giacomo safety information",
       "url": "safety.json",
       "bytes": 2056,
-      "sha256": "29d95e3d4e18693c376c2a84c7dd89f4dd4866ec40daaeb9805e3c4f5247e7f0"
+      "sha256": "9a81645ee3be90b5df21597cb9ac865264441cc0cbc707258c77fd3c9d3ded51"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-dossena-monte-vaccareggio",
   "name": "Monte Vaccareggio from Dossena",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:33.470Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.547Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 731126,
+  "packageBytes": 731127,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87866,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Vaccareggio from Dossena safety information",
       "url": "safety.json",
-      "bytes": 2007,
-      "sha256": "304161eefa2f191b07ee9355cdcc2a968b633c67bd5394ba83ba421638c55af2"
+      "bytes": 2008,
+      "sha256": "bb4579b50f67b96cbfe0c4985136983717c320686149c9be76a4af36eec6f7cd"
     }
   ]
 }

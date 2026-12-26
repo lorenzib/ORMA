@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-valsecca-capanna-alpinisti-monzesi",
   "name": "Capanna Alpinisti Monzesi from Valsecca",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:42.871Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.390Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1044250,
+  "packageBytes": 1044251,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82348,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Capanna Alpinisti Monzesi from Valsecca safety information",
       "url": "safety.json",
-      "bytes": 2036,
-      "sha256": "4cb92807c094ea767f0d838479a1431c9ea09432cccaf2d87a5f880ed369df50"
+      "bytes": 2037,
+      "sha256": "19993fec8fa3a23d79a844270f25eecd584f734739d0d397839501e5b633df27"
     }
   ]
 }

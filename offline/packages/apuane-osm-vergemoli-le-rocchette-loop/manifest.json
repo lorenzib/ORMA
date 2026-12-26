@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-vergemoli-le-rocchette-loop",
-  "name": "Vergemoli and Le Rocchette loop",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:43:46.703Z",
+  "name": "Vergemoli to Le Rocchette",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:59:31.913Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 354501,
+  "packageBytes": 360786,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.04845,
-    "west": 10.35828,
-    "north": 44.06129,
+    "south": 44.0485,
+    "west": 10.3585,
+    "north": 44.06124,
     "east": 10.38805
   },
   "image": {
@@ -28,15 +28,15 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1048,
-    "edgeCount": 1040,
-    "trailNodeCount": 107,
+    "nodeCount": 1023,
+    "edgeCount": 1015,
+    "trailNodeCount": 106,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 15,
-    "distanceKm": 2.1,
+    "distanceKm": 4.1,
     "ascentM": 378,
     "source": "ORMA route profile",
     "demPackaged": false
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Vergemoli and Le Rocchette loop OSM offline map",
+      "label": "Vergemoli to Le Rocchette OSM offline map",
       "url": "map.svg",
-      "bytes": 171703,
-      "sha256": "f821e72aa201f1d483fcd0448f5506adbf489aaf32ad9d946597ef7a5ef6a953"
+      "bytes": 172430,
+      "sha256": "c5149ce1c8b52c3f544f88e7ae0ae4a284d68c679fd510c9c9dbeb3967134eb5"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Vergemoli and Le Rocchette loop route",
+      "label": "Vergemoli to Le Rocchette route",
       "url": "route.geojson",
-      "bytes": 7557,
-      "sha256": "c54466e75c6b95a67ebb0107fea96f9e4684e901bd4d15c58341e920e347fc03"
+      "bytes": 14403,
+      "sha256": "f9646c79e30c3ba2bd51004a9e986f9cfae670d24fcca58f7ea8da5250642195"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Vergemoli and Le Rocchette loop routable footpath corridor",
+      "label": "Vergemoli to Le Rocchette routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 51524,
-      "sha256": "21d8018088077e79644a0bd8d14fd2da57b4c5d5fdf75929f93cb7330f9bc620"
+      "bytes": 50255,
+      "sha256": "fc13a004d80f647429ea4e224c24f173dd689a5d120a10a54a715460fff9ec78"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Vergemoli and Le Rocchette loop stored route elevation profile",
+      "label": "Vergemoli to Le Rocchette stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 885,
-      "sha256": "5ed12991d3c949dcb0f51f0c465cefa3c945266c320c2756bd545a84212887fe"
+      "sha256": "86149ef656ebdc3ebd5bcefa35d7b245042009b13a01e00fb6e3a4f26e082b74"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Vergemoli and Le Rocchette loop safety information",
+      "label": "Vergemoli to Le Rocchette safety information",
       "url": "safety.json",
-      "bytes": 1599,
-      "sha256": "a8a9c03b571b0bd5689d4923b8f70a133ef912aee0f1da1982f59491aded53cb"
+      "bytes": 1580,
+      "sha256": "fe9b01f227909393f2eb4fd0cb815ddaa0eba646489e1b41c236c9bab0372ed1"
     }
   ]
 }
