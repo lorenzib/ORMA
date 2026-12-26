@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rifugio-chiesetta-eremo-di-serrasanta-207",
+  "distanceKm": 6.8,
+  "ascentM": 453,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1010
+    },
+    {
+      "km": 0.5,
+      "elev": 1089
+    },
+    {
+      "km": 1.1,
+      "elev": 1177
+    },
+    {
+      "km": 1.5,
+      "elev": 1282
+    },
+    {
+      "km": 2.1,
+      "elev": 1360
+    },
+    {
+      "km": 2.6,
+      "elev": 1406
+    },
+    {
+      "km": 3.1,
+      "elev": 1396
+    },
+    {
+      "km": 3.6,
+      "elev": 1396
+    },
+    {
+      "km": 3.9,
+      "elev": 1421
+    },
+    {
+      "km": 4.1,
+      "elev": 1405
+    },
+    {
+      "km": 4.6,
+      "elev": 1360
+    },
+    {
+      "km": 5.1,
+      "elev": 1301
+    },
+    {
+      "km": 5.7,
+      "elev": 1177
+    },
+    {
+      "km": 6.2,
+      "elev": 1089
+    },
+    {
+      "km": 6.7,
+      "elev": 1011
+    },
+    {
+      "km": 6.8,
+      "elev": 1010
+    }
+  ]
+}

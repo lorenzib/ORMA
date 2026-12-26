@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-monumento-ai-caduti-monte-maggio-124",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 810,
+    "highestPointM": 1335,
+    "expectedDuration": "5 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 43.279147,
+    "lng": 12.84222,
+    "label": "Monumento ai Caduti, Fabriano, where CAI path 124 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 8.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Maggio from Monumento ai Caduti": "Da Monumento ai Caduti al Monte Maggio",
+    "Monumento ai Caduti, Fabriano, where CAI path 124 starts": "Monumento ai Caduti, Fabriano, dove parte il sentiero CAI 124",
+    "About 8.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 8,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

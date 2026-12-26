@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-forcatura-round-216",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.1,
+    "ascentM": 469,
+    "highestPointM": 1186,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 43.14376,
+    "lng": 12.883542,
+    "label": "Forcatura, Fiuminata, where CAI path 216 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 50 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo la Forcatura from Forcatura": "Da Forcatura al Passo la Forcatura",
+    "Forcatura, Fiuminata, where CAI path 216 starts": "Forcatura, Fiuminata, dove parte il sentiero CAI 216",
+    "The path crosses or follows a road for about 50 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-del-santissimo-crocifisso-caspucce-242e",
+  "distanceKm": 6.9,
+  "ascentM": 550,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 488
+    },
+    {
+      "km": 0.5,
+      "elev": 539
+    },
+    {
+      "km": 1,
+      "elev": 585
+    },
+    {
+      "km": 1.6,
+      "elev": 729
+    },
+    {
+      "km": 2.1,
+      "elev": 780
+    },
+    {
+      "km": 2.6,
+      "elev": 891
+    },
+    {
+      "km": 3.1,
+      "elev": 989
+    },
+    {
+      "km": 3.4,
+      "elev": 1064
+    },
+    {
+      "km": 3.6,
+      "elev": 1031
+    },
+    {
+      "km": 4.1,
+      "elev": 904
+    },
+    {
+      "km": 4.6,
+      "elev": 838
+    },
+    {
+      "km": 5.1,
+      "elev": 722
+    },
+    {
+      "km": 5.7,
+      "elev": 623
+    },
+    {
+      "km": 6.2,
+      "elev": 546
+    },
+    {
+      "km": 6.7,
+      "elev": 518
+    },
+    {
+      "km": 6.9,
+      "elev": 488
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-cassiano-sella-monte-pratiozzo-127a",
+  "distanceKm": 6.8,
+  "ascentM": 577,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 492
+    },
+    {
+      "km": 0.5,
+      "elev": 512
+    },
+    {
+      "km": 1,
+      "elev": 582
+    },
+    {
+      "km": 1.6,
+      "elev": 663
+    },
+    {
+      "km": 2.1,
+      "elev": 771
+    },
+    {
+      "km": 2.6,
+      "elev": 887
+    },
+    {
+      "km": 3.1,
+      "elev": 1005
+    },
+    {
+      "km": 3.3,
+      "elev": 1089
+    },
+    {
+      "km": 3.5,
+      "elev": 1074
+    },
+    {
+      "km": 4,
+      "elev": 914
+    },
+    {
+      "km": 4.6,
+      "elev": 800
+    },
+    {
+      "km": 5.1,
+      "elev": 713
+    },
+    {
+      "km": 5.6,
+      "elev": 603
+    },
+    {
+      "km": 6.1,
+      "elev": 514
+    },
+    {
+      "km": 6.6,
+      "elev": 504
+    },
+    {
+      "km": 6.8,
+      "elev": 492
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-genga-passo-di-monte-frasassi-121",
+  "distanceKm": 9.1,
+  "ascentM": 373,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 265
+    },
+    {
+      "km": 0.5,
+      "elev": 244
+    },
+    {
+      "km": 0.7,
+      "elev": 263
+    },
+    {
+      "km": 1.4,
+      "elev": 387
+    },
+    {
+      "km": 2.1,
+      "elev": 388
+    },
+    {
+      "km": 2.8,
+      "elev": 495
+    },
+    {
+      "km": 3.5,
+      "elev": 561
+    },
+    {
+      "km": 4.1,
+      "elev": 643
+    },
+    {
+      "km": 4.2,
+      "elev": 620
+    },
+    {
+      "km": 4.7,
+      "elev": 603
+    },
+    {
+      "km": 5.5,
+      "elev": 540
+    },
+    {
+      "km": 6.1,
+      "elev": 523
+    },
+    {
+      "km": 6.8,
+      "elev": 426
+    },
+    {
+      "km": 7.5,
+      "elev": 397
+    },
+    {
+      "km": 8.2,
+      "elev": 289
+    },
+    {
+      "km": 8.9,
+      "elev": 248
+    },
+    {
+      "km": 9.1,
+      "elev": 265
+    }
+  ]
+}

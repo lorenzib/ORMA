@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-stele-del-soldato-ripetitore-vvf-212",
+  "distanceKm": 8.3,
+  "ascentM": 636,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 585
+    },
+    {
+      "km": 0.6,
+      "elev": 662
+    },
+    {
+      "km": 1.3,
+      "elev": 766
+    },
+    {
+      "km": 1.9,
+      "elev": 855
+    },
+    {
+      "km": 2.5,
+      "elev": 954
+    },
+    {
+      "km": 3.2,
+      "elev": 1051
+    },
+    {
+      "km": 3.8,
+      "elev": 1169
+    },
+    {
+      "km": 4.1,
+      "elev": 1230
+    },
+    {
+      "km": 4.4,
+      "elev": 1196
+    },
+    {
+      "km": 5.1,
+      "elev": 1065
+    },
+    {
+      "km": 5.7,
+      "elev": 963
+    },
+    {
+      "km": 6.3,
+      "elev": 862
+    },
+    {
+      "km": 7,
+      "elev": 787
+    },
+    {
+      "km": 7.6,
+      "elev": 671
+    },
+    {
+      "km": 8.2,
+      "elev": 605
+    },
+    {
+      "km": 8.3,
+      "elev": 585
+    }
+  ]
+}

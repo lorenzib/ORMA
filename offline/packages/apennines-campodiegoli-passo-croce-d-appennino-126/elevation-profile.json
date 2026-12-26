@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-campodiegoli-passo-croce-d-appennino-126",
+  "distanceKm": 5.2,
+  "ascentM": 291,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 480
+    },
+    {
+      "km": 0.4,
+      "elev": 498
+    },
+    {
+      "km": 0.8,
+      "elev": 542
+    },
+    {
+      "km": 1.2,
+      "elev": 541
+    },
+    {
+      "km": 1.6,
+      "elev": 621
+    },
+    {
+      "km": 2,
+      "elev": 682
+    },
+    {
+      "km": 2.3,
+      "elev": 769
+    },
+    {
+      "km": 2.4,
+      "elev": 754
+    },
+    {
+      "km": 2.7,
+      "elev": 754
+    },
+    {
+      "km": 3.1,
+      "elev": 699
+    },
+    {
+      "km": 3.5,
+      "elev": 621
+    },
+    {
+      "km": 3.9,
+      "elev": 570
+    },
+    {
+      "km": 4.3,
+      "elev": 528
+    },
+    {
+      "km": 4.6,
+      "elev": 511
+    },
+    {
+      "km": 5.1,
+      "elev": 482
+    },
+    {
+      "km": 5.2,
+      "elev": 480
+    }
+  ]
+}

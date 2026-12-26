@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-jabron-trigance",
+  "distanceKm": 13.1,
+  "ascentM": 339,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 707
+    },
+    {
+      "km": 1,
+      "elev": 718
+    },
+    {
+      "km": 2,
+      "elev": 785
+    },
+    {
+      "km": 3,
+      "elev": 800
+    },
+    {
+      "km": 4,
+      "elev": 763
+    },
+    {
+      "km": 5,
+      "elev": 852
+    },
+    {
+      "km": 5.3,
+      "elev": 876
+    },
+    {
+      "km": 6,
+      "elev": 820
+    },
+    {
+      "km": 6.8,
+      "elev": 794
+    },
+    {
+      "km": 7.8,
+      "elev": 873
+    },
+    {
+      "km": 8.8,
+      "elev": 768
+    },
+    {
+      "km": 9.8,
+      "elev": 786
+    },
+    {
+      "km": 10.8,
+      "elev": 781
+    },
+    {
+      "km": 11.7,
+      "elev": 736
+    },
+    {
+      "km": 12.8,
+      "elev": 711
+    },
+    {
+      "km": 13.1,
+      "elev": 707
+    }
+  ]
+}

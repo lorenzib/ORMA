@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cesana-bassa-san-lazzaro-342",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 415,
+    "highestPointM": 557,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 43.700728,
+    "lng": 12.777241,
+    "label": "Cesana Bassa, Fossombrone, where CAI path 342 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Lazzaro from Cesana Bassa": "Da Cesana Bassa a San Lazzaro",
+    "Cesana Bassa, Fossombrone, where CAI path 342 starts": "Cesana Bassa, Fossombrone, dove parte il sentiero CAI 342",
+    "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

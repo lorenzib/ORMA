@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-belvedere-la-verginetta",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.21,
+    "ascentM": 357,
+    "highestPointM": 1492,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 44.130121,
+    "lng": 10.679854,
+    "label": "Belvedere, where path 280 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there.",
+    "African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2).",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Belvedere to La Verginetta": "Dal Belvedere alla Verginetta",
+    "Belvedere, where path 280 starts": "Belvedere, dove parte il sentiero 280",
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 80 m): lì tieni il cane al guinzaglio corto.",
+    "African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2).": "Zona di peste suina africana: resta sul sentiero segnato (Regione Toscana, Ordinanza 4/2026, Allegato 2)."
+  }
+}

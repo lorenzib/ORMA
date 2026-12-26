@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-monumento-ai-caduti-valle-di-campolungo-220a",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.6,
+    "ascentM": 325,
+    "highestPointM": 778,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 43.178512,
+    "lng": 12.984589,
+    "label": "Monumento ai Caduti, Pioraco, where CAI path 220A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 200 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Valle di Campolungo from Monumento ai Caduti": "Da Monumento ai Caduti alla Valle di Campolungo",
+    "Monumento ai Caduti, Pioraco, where CAI path 220A starts": "Monumento ai Caduti, Pioraco, dove parte il sentiero CAI 220A",
+    "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 45% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 200 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}
