@@ -5061,7 +5061,7 @@
     },
     "switzerland": {
       "trailCount": 156,
-      "trails": "data/regions/switzerland-trails.js?v=ae6c3d1bc7c4",
+      "trails": "data/regions/switzerland-trails.js?v=eb8bccb9ec70",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",
@@ -5218,7 +5218,7 @@
         "swiss-wysswasser-path-from-fiesch": "data/trail-details/swiss-wysswasser-path-from-fiesch.js?v=d88032681289",
         "swiss-la-garde-from-la-douay": "data/trail-details/swiss-la-garde-from-la-douay.js?v=ce1d523ababc",
         "swiss-les-avants-narcissus-path": "data/trail-details/swiss-les-avants-narcissus-path.js?v=164d939744d4",
-        "swiss-la-crevasse-from-col-des-planches": "data/trail-details/swiss-la-crevasse-from-col-des-planches.js?v=34770c0da488"
+        "swiss-la-crevasse-from-col-des-planches": "data/trail-details/swiss-la-crevasse-from-col-des-planches.js?v=d27e024f4d5a"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
