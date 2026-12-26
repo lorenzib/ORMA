@@ -1,7 +1,7 @@
 // lombardy-montegrande-stalle-di-villa-mora in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 413V from Montegrande along through the woods to Stalle di Villa Mora, and back the same way": "il sentiero 413V da Montegrande nel bosco fino a Stalle di Villa Mora, e ritorno per la stessa via",
-  "Waymarked path 413V from Montegrande along through the woods to Stalle di Villa Mora, and back the same way: 4.0 km there and back with 139 m of climb, about 1 h 25.": "Il sentiero 413V da Montegrande nel bosco fino a Stalle di Villa Mora, e ritorno per la stessa via: 4,0 km andata e ritorno con 139 m di dislivello, circa 1 h 25.",
+  "waymarked path 413V from Montegrande through the woods to Stalle di Villa Mora, and back the same way": "il sentiero 413V da Montegrande nel bosco fino a Stalle di Villa Mora, e ritorno per la stessa via",
+  "Waymarked path 413V from Montegrande through the woods to Stalle di Villa Mora, and back the same way: 4.0 km there and back with 139 m of climb, about 1 h 25.": "Il sentiero 413V da Montegrande nel bosco fino a Stalle di Villa Mora, e ritorno per la stessa via: 4,0 km andata e ritorno con 139 m di dislivello, circa 1 h 25.",
   "Start at Montegrande: 2.0 km and about 66 m up to Stalle di Villa Mora, then the same way back, about 1 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Montegrande: 2,0 km e circa 66 m di salita fino a Stalle di Villa Mora, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

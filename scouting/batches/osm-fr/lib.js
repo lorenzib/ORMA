@@ -77,7 +77,7 @@ function build(f, ctx) {
 
   const gloss = f.loop
     ? `${f.ref ? `${P}, a waymarked loop` : 'a waymarked loop'} from ${S} ${through(f)}${pastEn}, back to the start`
-    : `${P} from ${S} ${climbWord(f) === 'runs' ? 'along' : climbWord(f) === 'climbs' ? 'up' : 'down'} ${through(f)}${pastEn} to ${D}, and back the same way`;
+    : `${P} from ${S} ${climbWord(f) === 'runs' ? '' : climbWord(f) === 'climbs' ? 'up ' : 'down '}${through(f)}${pastEn} to ${D}, and back the same way`;
   const glossIt = f.loop
     ? `${f.ref ? `${Pi}, un anello segnato` : 'un anello segnato'} ${daNm(Si)} ${through(f, true)}${pastIt}, fino al punto di partenza`
     : `${Pi} ${daNm(Si)} ${through(f, true)}${pastIt} fino ${artIt(Di) === 'a ' ? 'a ' : artIt(Di)}${Di}, e ritorno per la stessa via`.replace('’ ', '’');

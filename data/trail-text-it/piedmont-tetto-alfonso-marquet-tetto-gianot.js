@@ -1,7 +1,7 @@
 // piedmont-tetto-alfonso-marquet-tetto-gianot in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path L41A from Tetto Alfonso Marquet along through the woods to Tetto Gianot, and back the same way": "il sentiero L41A dal Tetto Alfonso Marquet nel bosco fino al Tetto Gianot, e ritorno per la stessa via",
-  "Waymarked path L41A from Tetto Alfonso Marquet along through the woods to Tetto Gianot, and back the same way: 4.2 km there and back with 144 m of climb, about 1 h 25.": "Il sentiero L41A dal Tetto Alfonso Marquet nel bosco fino al Tetto Gianot, e ritorno per la stessa via: 4,2 km andata e ritorno con 144 m di dislivello, circa 1 h 25.",
+  "waymarked path L41A from Tetto Alfonso Marquet through the woods to Tetto Gianot, and back the same way": "il sentiero L41A dal Tetto Alfonso Marquet nel bosco fino al Tetto Gianot, e ritorno per la stessa via",
+  "Waymarked path L41A from Tetto Alfonso Marquet through the woods to Tetto Gianot, and back the same way: 4.2 km there and back with 144 m of climb, about 1 h 25.": "Il sentiero L41A dal Tetto Alfonso Marquet nel bosco fino al Tetto Gianot, e ritorno per la stessa via: 4,2 km andata e ritorno con 144 m di dislivello, circa 1 h 25.",
   "Start at Tetto Alfonso Marquet: 2.1 km and about 131 m up to Tetto Gianot, then the same way back, about 1 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Tetto Alfonso Marquet: 2,1 km e circa 131 m di salita fino al Tetto Gianot, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

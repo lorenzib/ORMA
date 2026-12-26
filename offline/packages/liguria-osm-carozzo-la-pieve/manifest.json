@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-carozzo-la-pieve",
   "name": "Carozzo to La Pieve",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:45:13.493Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.302Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 496834,
+  "packageBytes": 497187,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.11988,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Carozzo to La Pieve safety information",
       "url": "safety.json",
-      "bytes": 1539,
-      "sha256": "b846056a4073c555a31c002264673cc41d43d3417d87d7ba032e49280e35f0f0"
+      "bytes": 1892,
+      "sha256": "fdce568f03ce8f28d547cf85c66a10dd76fe19137c66eee8c7d9518d0bc7cc16"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-torpiana-costa-cavallara-loop",
   "name": "Torpiana to Foce di Cavagina by Costa Cavallara",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:58:14.464Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.049Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 480120,
+  "packageBytes": 480427,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.30798,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Torpiana to Foce di Cavagina by Costa Cavallara safety information",
       "url": "safety.json",
-      "bytes": 1606,
-      "sha256": "5dad1b696aa892361932c8e429ad2cb32018948da21e84a736d15f4e8a2f4bbb"
+      "bytes": 1913,
+      "sha256": "6856658e8eb888c1fb9afccaa1d3277cc5c95f3e819796e48b1e6c585fb56f9e"
     }
   ]
 }

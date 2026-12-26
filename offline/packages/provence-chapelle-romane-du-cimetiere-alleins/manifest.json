@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-romane-du-cimetiere-alleins",
   "name": "Chapelle romane du Cimetière from Alleins",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:19:42.220Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.709Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 833550,
@@ -233,7 +233,7 @@
       "label": "Chapelle romane du Cimetière from Alleins safety information",
       "url": "safety.json",
       "bytes": 3156,
-      "sha256": "ff1f2a76fe810c9b6395b04d33a14e44beffe3b8a11538c345c3d7cff2c975ce"
+      "sha256": "c58a4fd4132114bac1e3f1e3ef49065337984353dc82c3471b14b4ea80970358"
     }
   ]
 }

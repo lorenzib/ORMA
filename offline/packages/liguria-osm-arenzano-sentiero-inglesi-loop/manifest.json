@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-arenzano-sentiero-inglesi-loop",
   "name": "Sentiero degli Inglesi loop from Arenzano",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:11:49.419Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.955Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1319505,
@@ -233,7 +233,7 @@
       "label": "Sentiero degli Inglesi loop from Arenzano safety information",
       "url": "safety.json",
       "bytes": 2066,
-      "sha256": "5c122bb27e3020e3d5df72a76e2429aa712e6f45076e223cd7be076a76584711"
+      "sha256": "dc694dac91e010d8dbb614d6a1fa7888d9bd466da8a77cbc1a746b7dfa3721e0"
     }
   ]
 }

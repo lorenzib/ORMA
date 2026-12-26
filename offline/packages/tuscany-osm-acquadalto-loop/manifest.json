@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-acquadalto-loop",
   "name": "Acquadalto loop",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:31.577Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.015Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 775859,
@@ -233,7 +233,7 @@
       "label": "Acquadalto loop safety information",
       "url": "safety.json",
       "bytes": 2005,
-      "sha256": "fb69f8d9cc8f3ec6f7b232148c67ec07cc35904a9f344e02d29d72c1f0cc1254"
+      "sha256": "d621e54c0903ea10eb79b4a64ec3f4c770cc4a25a2a89882cd4a6e21e5629e5c"
     }
   ]
 }

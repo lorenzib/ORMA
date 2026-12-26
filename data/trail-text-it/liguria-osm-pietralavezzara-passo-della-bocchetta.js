@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Pietralavezzara, where path 258C starts": "Pietralavezzara, dove parte il sentiero 258C",
-  "Route map of Pietralavezzara to Passo della Bocchetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pietralavezzara al Passo della Bocchetta: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Village along a green ridge with wooded slopes below": "Paese lungo un crinale verde, con pendii boscosi sotto",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pietralavezzara. Path 258C starts here: follow its red and white waymarks.": "Parti da Pietralavezzara. Il sentiero 258C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 258C to Passo della Bocchetta. Come back the same way.": "Segui i segnavia del sentiero 258C fino al Passo della Bocchetta. Torna per la stessa via.",
   "Path 258C waymarks from Pietralavezzara; Passo della Bocchetta; back the same way.": "Segnavia del sentiero 258C da Pietralavezzara; Passo della Bocchetta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pietralavezzara seen from Monte Carlo, near the walk": "Pietralavezzara vista dal Monte Carlo, vicino al percorso"
 });

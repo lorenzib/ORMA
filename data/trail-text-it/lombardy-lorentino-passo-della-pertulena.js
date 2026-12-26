@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 35% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 35% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Lorentino, Calolziocorte, where waymarked path 812 starts": "Lorentino, Calolziocorte, dove parte il sentiero 812",
-  "Route map of Passo della Pertulena from Lorentino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lorentino al Passo della Pertulena: il tracciato e la salita, disegnati da ORMA",
+  "A pale country chapel on grass below a steep, thickly wooded hill": "Una chiara chiesetta di campagna sull’erba, sotto un ripido monte coperto di boschi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lorentino (Calolziocorte), at about 371 m. The red and white signs for waymarked path 812 start here.": "Parti da Lorentino (Calolziocorte), a circa 371 m. Qui partono i segnavia bianco-rossi del sentiero 812.",
   "Follow the signs for waymarked path 812 past Carenno, Oratorio di San Domenico and Baitello Del Genepì to Passo della Pertulena. Come back the same way.": "Segui i segnavia del sentiero 812 passando per Carenno, Oratorio di San Domenico e Baitello Del Genepì fino al Passo della Pertulena. Torna per la stessa via.",
   "Waymarked path 812 signs at Lorentino; Carenno; Oratorio di San Domenico; Baitello Del Genepì; Passo della Pertulena; back the same way.": "Segnavia del sentiero 812 a Lorentino; Carenno; Oratorio di San Domenico; Baitello Del Genepì; Passo della Pertulena; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Domenico at Carenno, near the walk": "L’oratorio di San Domenico a Carenno, vicino al percorso"
 });

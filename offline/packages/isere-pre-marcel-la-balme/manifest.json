@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-pre-marcel-la-balme",
   "name": "La Balme from Pré Marcel",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:15:47.887Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.551Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 257913,
+  "packageBytes": 257912,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.20523,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Balme from Pré Marcel safety information",
       "url": "safety.json",
-      "bytes": 2059,
-      "sha256": "25a462db1b75db30924f85b4660872b2fd5d28108a5524cf1c2767be00296274"
+      "bytes": 2058,
+      "sha256": "905d9b2e56bdd3118952a2d6d1d017f34e20cb979f64b1e45b9d1d89e03b271e"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Mesenzana, where waymarked path 250A starts": "Mesenzana, dove parte il sentiero 250A",
-  "Route map of Osservatorio Buco di Diavolo from Mesenzana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mesenzana all’Osservatorio Buco di Diavolo: il tracciato e la salita, disegnati da ORMA",
+  "A woodland floor covered in red-brown leaves, with bare trees, orange foliage and a mountain behind": "Un sottobosco coperto di foglie rossastre, con alberi spogli, fronde arancioni e una montagna alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mesenzana, at about 293 m; there is a car park. The red and white signs for waymarked path 250A start here.": "Parti da Mesenzana, a circa 293 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 250A.",
   "Follow the signs for waymarked path 250A past Cavojasca to Osservatorio Buco di Diavolo. Come back the same way.": "Segui i segnavia del sentiero 250A passando per Cavojasca fino all’Osservatorio Buco di Diavolo. Torna per la stessa via.",
   "Waymarked path 250A signs at Mesenzana; Cavojasca; Osservatorio Buco di Diavolo; back the same way.": "Segnavia del sentiero 250A a Mesenzana; Cavojasca; Osservatorio Buco di Diavolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn woods on the slopes near Vallalta, near the walk": "Boschi d’autunno sui pendii vicino a Vallalta, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 790 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 790 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Parcheggio Belvedere at Palestrina": "Parcheggio Belvedere a Palestrina",
-  "Route map of Fontana Nuova from Palestrina: its line and its climb, drawn by ORMA": "Mappa del percorso Fontana Nuova da Palestrina: il tracciato e la salita, disegnati da ORMA",
+  "A cobbled lane with a wooden rail curves above a wide plain as the sun sets behind hills": "Una stradina acciottolata con staccionata curva sopra un’ampia pianura mentre il sole tramonta dietro le colline",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Palestrina (about 587 m), where CAI path 509B begins.": "Parti dal parcheggio di Palestrina (circa 587 m), dove inizia il sentiero CAI 509B.",
   "Follow the red and white signs for CAI path 509B towards Fontana Nuova. On the way the path passes Chiesetta rurale dell'Addolorata after about 0.6 km. It reaches Fontana Nuova (about 696 m) after 1.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 509B in direzione del Fontana Nuova. Lungo il percorso il sentiero passa per la Chiesetta rurale dell'Addolorata dopo circa 0,6 km. Arriva al Fontana Nuova (circa 696 m) dopo 1,8 km. Torna per la stessa via.",
   "CAI 509B signs from Palestrina; past Chiesetta rurale dell'Addolorata; on to Fontana Nuova; back the same way.": "Segnavia CAI 509B da Palestrina; oltre la Chiesetta rurale dell'Addolorata; fino al Fontana Nuova; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sunset over the plain at Castel San Pietro, near the walk": "Tramonto sulla pianura a Castel San Pietro, vicino al percorso"
 });

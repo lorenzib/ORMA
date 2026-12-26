@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Bernezzo, where waymarked path R41 starts": "Bernezzo, dove parte il sentiero R41",
-  "Route map of Rinerme from Bernezzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bernezzo a Rinerme: il tracciato e la salita, disegnati da ORMA",
+  "A village beyond a green meadow with fruit trees": "Un paese oltre un prato verde con alberi da frutto",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Bernezzo, at about 584 m. The red and white signs for waymarked path R41 start here.": "Parti da Bernezzo, a circa 584 m. Qui partono i segnavia bianco-rossi del sentiero R41.",
   "Follow the signs for waymarked path R41 past La Confraternita della B.V. Annunziata and Tetto Giordana to Rinerme. Come back the same way.": "Segui i segnavia del sentiero R41 passando per La Confraternita della B.V. Annunziata e Tetto Giordana fino a Rinerme. Torna per la stessa via.",
   "Waymarked path R41 signs at Bernezzo; La Confraternita della B.V. Annunziata; Tetto Giordana; Rinerme; back the same way.": "Segnavia del sentiero R41 a Bernezzo; La Confraternita della B.V. Annunziata; Tetto Giordana; Rinerme; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bernezzo below its wooded hills, near the walk": "Bernezzo sotto le sue colline boscose, vicino al percorso"
 });

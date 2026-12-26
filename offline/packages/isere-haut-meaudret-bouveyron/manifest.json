@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-haut-meaudret-bouveyron",
   "name": "Bouveyron from Haut Méaudret",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:19:41.663Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.654Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 310147,
@@ -233,7 +233,7 @@
       "label": "Bouveyron from Haut Méaudret safety information",
       "url": "safety.json",
       "bytes": 1742,
-      "sha256": "198a15e3ec8bc2d9c28e4fcd2e12df7c4dcaa5d653dfa4489d5ac9bec409d0d9"
+      "sha256": "d865847d37933f143fcef04105c21b01b737fdc31206c2d2cac4487e1c30a7e1"
     }
   ]
 }

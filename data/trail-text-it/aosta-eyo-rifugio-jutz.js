@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Eyo, Gressoney-La-Trinité, where waymarked path 9 starts": "Eyo, Gressoney-La-Trinité, dove parte il sentiero 9",
-  "Route map of Rifugio Jutz from Eyo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Eyo al Rifugio Jutz: il tracciato e la salita, disegnati da ORMA",
+  "A person seen from behind sits on a rock beside a small cairn, looking down a green valley between high mountains": "Una persona di spalle siede su una roccia accanto a un ometto di pietre e guarda una valle verde tra alte montagne",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Eyo (Gressoney-La-Trinité), at about 1,649 m; there is a car park. The red and white signs for waymarked path 9 start here.": "Parti da Eyo (Gressoney-La-Trinité), a circa 1.649 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 9.",
   "Follow the signs for waymarked path 9 past Batt and Oratorio di Sant'Anna to Rifugio Jutz. Come back the same way.": "Segui i segnavia del sentiero 9 passando per Batt e Oratorio di Sant'Anna fino al Rifugio Jutz. Torna per la stessa via.",
   "Waymarked path 9 signs at Eyo; Batt; Oratorio di Sant'Anna; Rifugio Jutz; back the same way.": "Segnavia del sentiero 9 a Eyo; Batt; Oratorio di Sant'Anna; Rifugio Jutz; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View down a green mountain valley at Sant’Anna, near the walk": "Vista su una verde valle di montagna a Sant’Anna, vicino al percorso"
 });

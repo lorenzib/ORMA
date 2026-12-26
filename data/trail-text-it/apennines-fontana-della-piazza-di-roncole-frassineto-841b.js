@@ -1,7 +1,7 @@
 // apennines-fontana-della-piazza-di-roncole-frassineto-841b in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 841B from Fontana di Roncole along through the woods to Frassineto, and back the same way": "il sentiero 841B da Fontana di Roncole nel bosco fino a Frassineto, e ritorno per la stessa via",
-  "Waymarked path 841B from Fontana di Roncole along through the woods to Frassineto, and back the same way: 5.6 km there and back with 153 m of climb, about 1 h 50.": "Il sentiero 841B da Fontana di Roncole nel bosco fino a Frassineto, e ritorno per la stessa via: 5,6 km andata e ritorno con 153 m di dislivello, circa 1 h 50.",
+  "waymarked path 841B from Fontana di Roncole through the woods to Frassineto, and back the same way": "il sentiero 841B da Fontana di Roncole nel bosco fino a Frassineto, e ritorno per la stessa via",
+  "Waymarked path 841B from Fontana di Roncole through the woods to Frassineto, and back the same way: 5.6 km there and back with 153 m of climb, about 1 h 50.": "Il sentiero 841B da Fontana di Roncole nel bosco fino a Frassineto, e ritorno per la stessa via: 5,6 km andata e ritorno con 153 m di dislivello, circa 1 h 50.",
   "Start at Fontana di Roncole: 2.8 km and about 115 m up to Frassineto, then the same way back, about 1 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Fontana di Roncole: 2,8 km e circa 115 m di salita fino a Frassineto, poi ritorno per la stessa via, circa 1 h 50 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

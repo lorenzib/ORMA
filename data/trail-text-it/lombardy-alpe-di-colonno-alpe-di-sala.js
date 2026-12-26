@@ -1,7 +1,7 @@
 // lombardy-alpe-di-colonno-alpe-di-sala in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Alpe di Colonno along through the woods to Alpe di Sala, and back the same way": "il sentiero segnato dall’Alpe di Colonno nel bosco fino all’Alpe di Sala, e ritorno per la stessa via",
-  "The waymarked path from Alpe di Colonno along through the woods to Alpe di Sala, and back the same way: 2.5 km there and back with 118 m of climb, about 0 h 55.": "Il sentiero segnato dall’Alpe di Colonno nel bosco fino all’Alpe di Sala, e ritorno per la stessa via: 2,5 km andata e ritorno con 118 m di dislivello, circa 0 h 55.",
+  "the waymarked path from Alpe di Colonno through the woods to Alpe di Sala, and back the same way": "il sentiero segnato dall’Alpe di Colonno nel bosco fino all’Alpe di Sala, e ritorno per la stessa via",
+  "The waymarked path from Alpe di Colonno through the woods to Alpe di Sala, and back the same way: 2.5 km there and back with 118 m of climb, about 0 h 55.": "Il sentiero segnato dall’Alpe di Colonno nel bosco fino all’Alpe di Sala, e ritorno per la stessa via: 2,5 km andata e ritorno con 118 m di dislivello, circa 0 h 55.",
   "Start at Alpe di Colonno: 1.2 km and about 28 m up to Alpe di Sala, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dall’Alpe di Colonno: 1,2 km e circa 28 m di salita fino all’Alpe di Sala, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

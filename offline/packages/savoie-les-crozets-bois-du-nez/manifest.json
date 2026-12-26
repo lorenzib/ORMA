@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-crozets-bois-du-nez",
   "name": "Bois du Nez from Les Crozets",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:12:24.663Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.636Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 331416,
@@ -233,7 +233,7 @@
       "label": "Bois du Nez from Les Crozets safety information",
       "url": "safety.json",
       "bytes": 1732,
-      "sha256": "eab0d599c2ed37e646990884515f8d17323b0c30400d89ca65ab2e5c34a699c4"
+      "sha256": "bf1e7d7a6dcd8e4ac050f11dd0522f08d121fb73d7e910c9c72c7d8512986455"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-ballabio-rifugio-rocca-locatelli",
   "name": "Ballabio to Rifugio Rocca Locatelli",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:15:39.902Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.122Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1061593,
@@ -233,7 +233,7 @@
       "label": "Ballabio to Rifugio Rocca Locatelli safety information",
       "url": "safety.json",
       "bytes": 2045,
-      "sha256": "98431d084d71064f3df872edde771be07843baafd88c2732c9a913624f056f39"
+      "sha256": "cbb9146789b7cefe8d5ffb39130eaa7aebcf7b30180b43c94bb751adaae54731"
     }
   ]
 }

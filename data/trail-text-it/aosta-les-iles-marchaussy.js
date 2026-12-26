@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Îles, Pollein, where waymarked path 1 starts": "Les Îles, Pollein, dove parte il sentiero 1",
-  "Route map of Marchaussy from Les Îles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Îles a Marchaussy: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "A village below a wooded slope, with snow on the peaks above": "Un paese sotto un versante boscoso, con neve sulle cime",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Les Îles (Pollein), at about 557 m. The red and white signs for waymarked path 1 start here.": "Parti da Les Îles (Pollein), a circa 557 m. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Chiesa di San Giorgio, Les Crêtes, Gorrettaz and La Barmaz to Marchaussy. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Chiesa di San Giorgio, Les Crêtes, Gorrettaz e La Barmaz fino a Marchaussy. Torna per la stessa via.",
   "Waymarked path 1 signs at Les Îles; Chiesa di San Giorgio; Les Crêtes; Gorrettaz; La Barmaz; Marchaussy; back the same way.": "Segnavia del sentiero 1 a Les Îles; Chiesa di San Giorgio; Les Crêtes; Gorrettaz; La Barmaz; Marchaussy; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pollein at the foot of its wooded slope, near the walk": "Pollein ai piedi del suo versante boscoso, vicino al percorso"
 });

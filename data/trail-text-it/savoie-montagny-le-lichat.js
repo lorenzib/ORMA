@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Montagny, Saint-Jean-d'Arvey, where the waymarked path starts": "Montagny, Saint-Jean-d'Arvey, dove parte il sentiero segnato",
-  "Route map of Le Lichat from Montagny: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montagny a Le Lichat: il tracciato e la salita, disegnati da ORMA",
+  "Long pale cliff above green meadows and thick forest": "Lunga parete rocciosa chiara sopra prati verdi e un bosco fitto",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Montagny (Saint-Jean-d'Arvey), at about 774 m. The yellow waymarks for the waymarked path start here.": "Parti da Montagny (Saint-Jean-d'Arvey), a circa 774 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Lichat. The path climbs about 130 m to Le Lichat, at about 901 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Lichat. Si sale di circa 130 m fino a Le Lichat, a circa 901 m. Torna per la stessa via.",
   "The waymarked path signs at Montagny; Le Lichat; back the same way.": "Segnavia del sentiero segnato a Montagny; Le Lichat; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Margeriaz seen from Saint-Jean-d’Arvey, near the walk": "Il Mont Margeriaz visto da Saint-Jean-d’Arvey, vicino al percorso"
 });

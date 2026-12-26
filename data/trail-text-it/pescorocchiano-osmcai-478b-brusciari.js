@@ -1,6 +1,6 @@
 // pescorocchiano-osmcai-478b-brusciari in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 478B from Aringo in the Cicolano, along through woods and clearings to Brusciari, and back the same way": "il sentiero CAI 478B da Aringo nel Cicolano, tra boschi e radure fino a Brusciari, e ritorno per la stessa via",
+  "CAI path 478B from Aringo in the Cicolano, through woods and clearings to Brusciari, and back the same way": "il sentiero CAI 478B da Aringo nel Cicolano, tra boschi e radure fino a Brusciari, e ritorno per la stessa via",
   "CAI path 478B from Aringo through woods and clearings to Brusciari at about 762 m: 2.2 km there and back with 44 m of climb, about 0 h 40.": "Il sentiero CAI 478B da Aringo tra boschi e radure fino a Brusciari a circa 762 m: 2,2 km andata e ritorno con 44 m di dislivello, circa 0 h 40.",
   "Start at Aringo: 1.1 km and about 0 m of climbing to Brusciari, then the same way back, about 0 h 40 in all, measured by ORMA.": "Parti da Aringo: 1,1 km e circa 0 m di salita fino a Brusciari, poi ritorno per la stessa via, circa 0 h 40 in tutto, misurate da ORMA.",
   "Woodland path": "Sentiero nel bosco",

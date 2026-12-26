@@ -2671,11 +2671,6 @@
       "noSunShare": 0,
       "points": 12
     },
-    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "barcis-cai-974a-san-daniele-del-monte": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -2704,11 +2699,6 @@
     "bayrischzell-bayrischzeller-hoehenweg": {
       "hours": 3.2,
       "noSunShare": 0.25,
-      "points": 20
-    },
-    "bayrischzell-path-660c-bergcafe-siglhof": {
-      "hours": 5.4,
-      "noSunShare": 0,
       "points": 20
     },
     "bayrischzell-soinsee-ursprungtal": {
@@ -2928,11 +2918,6 @@
     },
     "bramberg-smaragdweg-habachtal": {
       "hours": 1.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "brannenburg-path-7-kirchbach": {
-      "hours": 5.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -5006,11 +4991,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "fischbachau-path-665-breitenstein": {
-      "hours": 5.5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
       "hours": 8.3,
       "noSunShare": 0,
@@ -5498,11 +5478,6 @@
     },
     "gmuend-stubeck-frido-kordon-huette": {
       "hours": 7.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "gmund-path-683-neureuth": {
-      "hours": 4.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -13084,16 +13059,6 @@
     "oa-802918288": {
       "hours": 5.1,
       "noSunShare": 0,
-      "points": 20
-    },
-    "oberaudorf-path-5c-wildbarren": {
-      "hours": 5.1,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "obermaiselstein-path-pwb-beslerrunde": {
-      "hours": 2.7,
-      "noSunShare": 0.6,
       "points": 20
     },
     "obwalden-haldimattstock": {
@@ -20991,31 +20956,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "ramsau-bei-berchtesgaden-path-61-seeklause": {
-      "hours": 0.9,
-      "noSunShare": 0.3,
-      "points": 20
-    },
-    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
-      "hours": 2.9,
-      "noSunShare": 0,
-      "points": 12
-    },
-    "ramsau-bei-berchtesgaden-path-63-halsalm": {
-      "hours": 3.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
-      "hours": 5.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 16
-    },
     "rauris-bucheben-steinalm-feldereralm": {
       "hours": 3.4,
       "noSunShare": 0,
@@ -21191,11 +21131,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "ruhpolding-path-33-kaitlalm": {
-      "hours": 3.3,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -21283,11 +21218,6 @@
     },
     "sambuci-osmcai-562-saracinesco": {
       "hours": 6.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "samerberg-path-216d-hochries": {
-      "hours": 4.5,
       "noSunShare": 0,
       "points": 20
     },

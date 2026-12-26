@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Chesio, Loreglia, where waymarked path Z04 starts": "Chesio, Loreglia, dove parte il sentiero Z04",
-  "Route map of Boccchetta Frera from Chesio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chesio a Boccchetta Frera: il tracciato e la salita, disegnati da ORMA",
+  "A small village with red roofs in the middle of green woods": "Un piccolo paese dai tetti rossi in mezzo a boschi verdi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Chesio (Loreglia), at about 690 m. The red and white signs for waymarked path Z04 start here.": "Parti da Chesio (Loreglia), a circa 690 m. Qui partono i segnavia bianco-rossi del sentiero Z04.",
   "Follow the signs for waymarked path Z04 past Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia and Alpe Frera to Boccchetta Frera. Come back the same way.": "Segui i segnavia del sentiero Z04 passando per Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia e Alpe Frera fino a Boccchetta Frera. Torna per la stessa via.",
   "Waymarked path Z04 signs at Chesio; Alpe Loccia Inferiore; Chiesa della Visitazione; Alpe Vecchia; Alpe Frera; Boccchetta Frera; back the same way.": "Segnavia del sentiero Z04 a Chesio; Alpe Loccia Inferiore; Chiesa della Visitazione; Alpe Vecchia; Alpe Frera; Boccchetta Frera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chesio seen from Alpe Collapiana, near the walk": "Chesio vista dall’Alpe Collapiana, vicino al percorso"
 });

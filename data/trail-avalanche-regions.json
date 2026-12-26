@@ -1773,13 +1773,6 @@
       ],
       "highPoint": 1292
     },
-    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
-      "regions": [
-        "DE-BY-10",
-        "DE-BY-11"
-      ],
-      "highPoint": 1139
-    },
     "barcis-cai-974a-san-daniele-del-monte": {
       "regions": [
         "IT-36-PN-01"
@@ -1799,13 +1792,6 @@
         "DE-BY-43"
       ],
       "highPoint": 1225
-    },
-    "bayrischzell-path-660c-bergcafe-siglhof": {
-      "regions": [
-        "DE-BY-40",
-        "DE-BY-43"
-      ],
-      "highPoint": 991
     },
     "bayrischzell-soinsee-ursprungtal": {
       "regions": [
@@ -2030,13 +2016,6 @@
         "AT-05-11"
       ],
       "highPoint": 1414
-    },
-    "brannenburg-path-7-kirchbach": {
-      "regions": [
-        "DE-BY-40",
-        "DE-BY-43"
-      ],
-      "highPoint": 800
     },
     "breggia-gole-castel-san-pietro-morbio": {
       "regions": [
@@ -3662,13 +3641,6 @@
       ],
       "highPoint": 1200
     },
-    "fischbachau-path-665-breitenstein": {
-      "regions": [
-        "DE-BY-40",
-        "DE-BY-43"
-      ],
-      "highPoint": 1582
-    },
     "folgaria-giro-dell-orrido": {
       "regions": [
         "IT-32-TN-06"
@@ -4053,13 +4025,6 @@
         "AT-02-03-02"
       ],
       "highPoint": 2356
-    },
-    "gmund-path-683-neureuth": {
-      "regions": [
-        "DE-BY-40",
-        "DE-BY-42"
-      ],
-      "highPoint": 1242
     },
     "goms-kneippweg-blitzingen": {
       "regions": [
@@ -9296,20 +9261,6 @@
         "IT-23-AO-08"
       ],
       "highPoint": 2274
-    },
-    "oberaudorf-path-5c-wildbarren": {
-      "regions": [
-        "DE-BY-40",
-        "DE-BY-43"
-      ],
-      "highPoint": 1432
-    },
-    "obermaiselstein-path-pwb-beslerrunde": {
-      "regions": [
-        "DE-BY-10",
-        "DE-BY-11"
-      ],
-      "highPoint": 1652
     },
     "obwalden-haldimattstock": {
       "regions": [
@@ -16696,36 +16647,6 @@
       ],
       "highPoint": 2297
     },
-    "ramsau-bei-berchtesgaden-path-61-seeklause": {
-      "regions": [
-        "DE-BY-60"
-      ],
-      "highPoint": 1007
-    },
-    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
-      "regions": [
-        "DE-BY-60"
-      ],
-      "highPoint": 809
-    },
-    "ramsau-bei-berchtesgaden-path-63-halsalm": {
-      "regions": [
-        "DE-BY-60"
-      ],
-      "highPoint": 1228
-    },
-    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
-      "regions": [
-        "DE-BY-60"
-      ],
-      "highPoint": 1372
-    },
-    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
-      "regions": [
-        "DE-BY-60"
-      ],
-      "highPoint": 1019
-    },
     "rauris-bucheben-steinalm-feldereralm": {
       "regions": [
         "AT-05-05",
@@ -16847,13 +16768,6 @@
       ],
       "highPoint": 1578
     },
-    "ruhpolding-path-33-kaitlalm": {
-      "regions": [
-        "DE-BY-50",
-        "DE-BY-52"
-      ],
-      "highPoint": 973
-    },
     "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
       "regions": [
         "IT-32-TN-20"
@@ -16951,13 +16865,6 @@
         "CH-4223"
       ],
       "highPoint": 1632
-    },
-    "samerberg-path-216d-hochries": {
-      "regions": [
-        "DE-BY-50",
-        "DE-BY-51"
-      ],
-      "highPoint": 1546
     },
     "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie": {
       "regions": [

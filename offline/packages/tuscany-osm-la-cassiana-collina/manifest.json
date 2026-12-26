@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-la-cassiana-collina",
   "name": "La Cassiana to Collina",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:25.065Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.929Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 485334,
@@ -233,7 +233,7 @@
       "label": "La Cassiana to Collina safety information",
       "url": "safety.json",
       "bytes": 1561,
-      "sha256": "a155e34f8d196c243dafb31129c2512e4bd4fc01343d4b196ea3c1ad0ced8941"
+      "sha256": "2971efcdaffbbf82f897e2410006ff2d895e4e4651a0f6766f49a4916dc36e8b"
     }
   ]
 }

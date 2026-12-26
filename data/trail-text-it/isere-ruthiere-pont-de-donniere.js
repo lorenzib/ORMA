@@ -1,7 +1,7 @@
 // isere-ruthiere-pont-de-donniere in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Ruthière along through the woods to Pont de Donnière, and back the same way": "il sentiero segnato da Ruthière nel bosco fino al Pont de Donnière, e ritorno per la stessa via",
-  "The waymarked path from Ruthière along through the woods to Pont de Donnière, and back the same way: 4.1 km there and back with 144 m of climb, about 1 h 25.": "Il sentiero segnato da Ruthière nel bosco fino al Pont de Donnière, e ritorno per la stessa via: 4,1 km andata e ritorno con 144 m di dislivello, circa 1 h 25.",
+  "the waymarked path from Ruthière through the woods to Pont de Donnière, and back the same way": "il sentiero segnato da Ruthière nel bosco fino al Pont de Donnière, e ritorno per la stessa via",
+  "The waymarked path from Ruthière through the woods to Pont de Donnière, and back the same way: 4.1 km there and back with 144 m of climb, about 1 h 25.": "Il sentiero segnato da Ruthière nel bosco fino al Pont de Donnière, e ritorno per la stessa via: 4,1 km andata e ritorno con 144 m di dislivello, circa 1 h 25.",
   "Start at Ruthière: 2.1 km and about 76 m up to Pont de Donnière, then the same way back, about 1 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Ruthière: 2,1 km e circa 76 m di salita fino al Pont de Donnière, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

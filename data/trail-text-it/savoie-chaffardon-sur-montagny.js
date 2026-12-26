@@ -1,7 +1,7 @@
 // savoie-chaffardon-sur-montagny in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Chaffardon along through the woods to Sur Montagny, and back the same way": "il sentiero segnato da Chaffardon nel bosco fino a Sur Montagny, e ritorno per la stessa via",
-  "The waymarked path from Chaffardon along through the woods to Sur Montagny, and back the same way: 3.1 km there and back with 132 m of climb, about 1 h 10.": "Il sentiero segnato da Chaffardon nel bosco fino a Sur Montagny, e ritorno per la stessa via: 3,1 km andata e ritorno con 132 m di dislivello, circa 1 h 10.",
+  "the waymarked path from Chaffardon through the woods to Sur Montagny, and back the same way": "il sentiero segnato da Chaffardon nel bosco fino a Sur Montagny, e ritorno per la stessa via",
+  "The waymarked path from Chaffardon through the woods to Sur Montagny, and back the same way: 3.1 km there and back with 132 m of climb, about 1 h 10.": "Il sentiero segnato da Chaffardon nel bosco fino a Sur Montagny, e ritorno per la stessa via: 3,1 km andata e ritorno con 132 m di dislivello, circa 1 h 10.",
   "Start at Chaffardon: 1.6 km and about 92 m up to Sur Montagny, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Chaffardon: 1,6 km e circa 92 m di salita fino a Sur Montagny, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

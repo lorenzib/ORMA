@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Case Peroni, where path 611 starts": "Case Peroni, dove parte il sentiero 611",
   "Route map of Case Peroni to Colli di Valletti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Case Peroni a Colli di Valletti: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Case Peroni. Path 611 starts here: follow its red and white waymarks.": "Parti da Case Peroni. Il sentiero 611 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 611 to Colli di Valletti. Come back the same way.": "Segui i segnavia del sentiero 611 fino a Colli di Valletti. Torna per la stessa via.",
   "Path 611 waymarks from Case Peroni; Colli di Valletti; back the same way.": "Segnavia del sentiero 611 da Case Peroni; Colli di Valletti; ritorno per la stessa via.",

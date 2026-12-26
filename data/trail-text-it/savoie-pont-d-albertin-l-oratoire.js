@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pont d'Albertin, Grignon, where the waymarked path starts": "Pont d'Albertin, Grignon, dove parte il sentiero segnato",
   "Route map of L'Oratoire: its line and its climb, drawn by ORMA": "Mappa del percorso L'Oratoire: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pont d'Albertin (Grignon), at about 341 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti dal Pont d'Albertin (Grignon), a circa 341 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through the woods, past L'Oratoire, and round back to Pont d'Albertin.": "Segui i segnavia del sentiero segnato nel bosco, passando per L'Oratoire, e torna al Pont d'Albertin.",
   "The waymarked path signs at Pont d'Albertin; L'Oratoire; back to Pont d'Albertin.": "Segnavia del sentiero segnato al Pont d'Albertin; L'Oratoire; ritorno al Pont d'Albertin.",

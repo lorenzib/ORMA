@@ -1,7 +1,7 @@
 // piedmont-martinetti-certosa-di-banda in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 512B from Martinetti along through the woods to Certosa di Banda, and back the same way": "il sentiero 512B da Martinetti nel bosco fino a Certosa di Banda, e ritorno per la stessa via",
-  "Waymarked path 512B from Martinetti along through the woods to Certosa di Banda, and back the same way: 7.6 km there and back with 200 m of climb, about 2 h 25.": "Il sentiero 512B da Martinetti nel bosco fino a Certosa di Banda, e ritorno per la stessa via: 7,6 km andata e ritorno con 200 m di dislivello, circa 2 h 25.",
+  "waymarked path 512B from Martinetti through the woods to Certosa di Banda, and back the same way": "il sentiero 512B da Martinetti nel bosco fino a Certosa di Banda, e ritorno per la stessa via",
+  "Waymarked path 512B from Martinetti through the woods to Certosa di Banda, and back the same way: 7.6 km there and back with 200 m of climb, about 2 h 25.": "Il sentiero 512B da Martinetti nel bosco fino a Certosa di Banda, e ritorno per la stessa via: 7,6 km andata e ritorno con 200 m di dislivello, circa 2 h 25.",
   "Start at Martinetti: 3.8 km and about 120 m up to Certosa di Banda, then the same way back, about 2 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Martinetti: 3,8 km e circa 120 m di salita fino a Certosa di Banda, poi ritorno per la stessa via, circa 2 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

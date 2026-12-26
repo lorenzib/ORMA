@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-rosets-sous-le-treu",
   "name": "Sous le Treu from Les Rosets",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:10:26.628Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.770Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 221542,
@@ -233,7 +233,7 @@
       "label": "Sous le Treu from Les Rosets safety information",
       "url": "safety.json",
       "bytes": 1761,
-      "sha256": "918974efbddfd9519646f57fbd339f0329720b615b0af415f3a872d6b00a530a"
+      "sha256": "eefb53bf7867e588a524b6f72adf28cced5cf5ce6bf41df639a9079c4ffa5d42"
     }
   ]
 }

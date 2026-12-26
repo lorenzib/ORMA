@@ -1,7 +1,7 @@
 // apennines-castello-di-larciano-larciano-167b in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 167B from Castello di Larciano along through the woods to Bagno di Romagna, and back the same way": "il sentiero CAI 167B dal Castello di Larciano nel bosco fino a Bagno di Romagna, e ritorno per la stessa via",
-  "CAI path 167B from Castello di Larciano along through the woods to Bagno di Romagna, and back the same way: 6.5 km there and back with 388 m of climb, about 2 h 55.": "Il sentiero CAI 167B dal Castello di Larciano nel bosco fino a Bagno di Romagna, e ritorno per la stessa via: 6,5 km andata e ritorno con 388 m di dislivello, circa 2 h 55.",
+  "CAI path 167B from Castello di Larciano through the woods to Bagno di Romagna, and back the same way": "il sentiero CAI 167B dal Castello di Larciano nel bosco fino a Bagno di Romagna, e ritorno per la stessa via",
+  "CAI path 167B from Castello di Larciano through the woods to Bagno di Romagna, and back the same way: 6.5 km there and back with 388 m of climb, about 2 h 55.": "Il sentiero CAI 167B dal Castello di Larciano nel bosco fino a Bagno di Romagna, e ritorno per la stessa via: 6,5 km andata e ritorno con 388 m di dislivello, circa 2 h 55.",
   "Start at Castello di Larciano: 3.3 km and about 177 m up to Bagno di Romagna, then the same way back, about 2 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Castello di Larciano: 3,3 km e circa 177 m di salita fino a Bagno di Romagna, poi ritorno per la stessa via, circa 2 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

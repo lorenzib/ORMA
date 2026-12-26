@@ -1,7 +1,7 @@
 // lombardy-monte-pingiolo-valle-delle-pertiche in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 731B from Monte Pingiolo along through the woods to Valle delle Pertiche, and back the same way": "il sentiero 731B dal Monte Pingiolo nel bosco fino alla Valle delle Pertiche, e ritorno per la stessa via",
-  "Waymarked path 731B from Monte Pingiolo along through the woods to Valle delle Pertiche, and back the same way: 2.7 km there and back with 134 m of climb, about 1 h 05.": "Il sentiero 731B dal Monte Pingiolo nel bosco fino alla Valle delle Pertiche, e ritorno per la stessa via: 2,7 km andata e ritorno con 134 m di dislivello, circa 1 h 05.",
+  "waymarked path 731B from Monte Pingiolo through the woods to Valle delle Pertiche, and back the same way": "il sentiero 731B dal Monte Pingiolo nel bosco fino alla Valle delle Pertiche, e ritorno per la stessa via",
+  "Waymarked path 731B from Monte Pingiolo through the woods to Valle delle Pertiche, and back the same way: 2.7 km there and back with 134 m of climb, about 1 h 05.": "Il sentiero 731B dal Monte Pingiolo nel bosco fino alla Valle delle Pertiche, e ritorno per la stessa via: 2,7 km andata e ritorno con 134 m di dislivello, circa 1 h 05.",
   "Start at Monte Pingiolo: 1.4 km and about 55 m up to Valle delle Pertiche, then the same way back, about 1 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Monte Pingiolo: 1,4 km e circa 55 m di salita fino alla Valle delle Pertiche, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

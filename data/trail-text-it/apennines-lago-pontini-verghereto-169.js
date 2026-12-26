@@ -1,7 +1,7 @@
 // apennines-lago-pontini-verghereto-169 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 169 from Lago Pontini along through the woods to Verghereto, and back the same way": "il sentiero CAI 169 dal Lago Pontini nel bosco fino a Verghereto, e ritorno per la stessa via",
-  "CAI path 169 from Lago Pontini along through the woods to Verghereto, and back the same way: 15.3 km there and back with 718 m of climb, about 5 h 45.": "Il sentiero CAI 169 dal Lago Pontini nel bosco fino a Verghereto, e ritorno per la stessa via: 15,3 km andata e ritorno con 718 m di dislivello, circa 5 h 45.",
+  "CAI path 169 from Lago Pontini through the woods to Verghereto, and back the same way": "il sentiero CAI 169 dal Lago Pontini nel bosco fino a Verghereto, e ritorno per la stessa via",
+  "CAI path 169 from Lago Pontini through the woods to Verghereto, and back the same way: 15.3 km there and back with 718 m of climb, about 5 h 45.": "Il sentiero CAI 169 dal Lago Pontini nel bosco fino a Verghereto, e ritorno per la stessa via: 15,3 km andata e ritorno con 718 m di dislivello, circa 5 h 45.",
   "Start at Lago Pontini: 7.7 km and about 398 m up to Verghereto, then the same way back, about 5 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Lago Pontini: 7,7 km e circa 398 m di salita fino a Verghereto, poi ritorno per la stessa via, circa 5 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

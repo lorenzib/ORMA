@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-casa-rossa-case-castiglione",
   "name": "Casa Rossa to Case Castiglione",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:58.270Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.194Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 410974,
@@ -233,7 +233,7 @@
       "label": "Casa Rossa to Case Castiglione safety information",
       "url": "safety.json",
       "bytes": 1587,
-      "sha256": "dd937ad61ee534ba63d93d7f0607677f1ae57e9eec9e9a191cd0839af7ec57d5"
+      "sha256": "72ec050615b9690a08276508a352c7effc6bdae68a3d24b34fccf0fb1353952f"
     }
   ]
 }

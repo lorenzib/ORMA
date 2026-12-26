@@ -444,7 +444,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/15791296",
   "name": "Sotto Passo Posporcora from Cadin di Sopra",
   "slug": "sotto-passo-posporcora-cadin-di-sopra",
-  "gloss": "CAI path 409 from Cadin di Sopra in the Ampezzo, along through the woods to Sotto Passo Posporcora, and back the same way",
+  "gloss": "CAI path 409 from Cadin di Sopra in the Ampezzo, through the woods to Sotto Passo Posporcora, and back the same way",
   "pageName": "Cadin di Sopra – Sotto Passo Posporcora",
   "loop": false,
   "quote": "Club Alpino Italiano · sentiero 409 · A monte Lago Ghedina – sotto Passo Posporcora - innesto sentiero 401",

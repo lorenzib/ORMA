@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 170 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 170 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Rigosa, Algua, where waymarked path H53 starts": "Rigosa, Algua, dove parte il sentiero H53",
-  "Route map of La Passata from Rigosa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rigosa a La Passata: il tracciato e la salita, disegnati da ORMA",
+  "Waterfall dropping over dark rock into a turquoise pool between wooded banks": "Cascata che scende su roccia scura in una pozza turchese tra rive boscose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Rigosa (Algua), at about 650 m. The red and white signs for waymarked path H53 start here.": "Parti da Rigosa (Algua), a circa 650 m. Qui partono i segnavia bianco-rossi del sentiero H53.",
   "Follow the signs for waymarked path H53 past Molino, Chiesa di San Pietro Apostolo e Martire, Sambusita and Case di Sopra to La Passata. Come back the same way.": "Segui i segnavia del sentiero H53 passando per Molino, Chiesa di San Pietro Apostolo e Martire, Sambusita e Case di Sopra fino a La Passata. Torna per la stessa via.",
   "Waymarked path H53 signs at Rigosa; Molino; Chiesa di San Pietro Apostolo e Martire; Sambusita; Case di Sopra; La Passata; back the same way.": "Segnavia del sentiero H53 a Rigosa; Molino; Chiesa di San Pietro Apostolo e Martire; Sambusita; Case di Sopra; La Passata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Waterfall with a turquoise pool near Sambusita, near the walk": "Cascata con pozza turchese vicino a Sambusita, vicino al percorso"
 });

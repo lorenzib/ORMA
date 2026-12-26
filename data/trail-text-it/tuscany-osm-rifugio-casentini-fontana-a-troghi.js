@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Rifugio Casentini, where path 14 starts": "Rifugio Casentini, dove parte il sentiero 14",
   "Route map of Rifugio Casentini to Fontana a Troghi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rifugio Casentini a Fontana a Troghi: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Rifugio Casentini. Path 14 starts here: follow its red and white waymarks.": "Parti dal Rifugio Casentini. Il sentiero 14 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 14 to Fontana a Troghi. Come back the same way.": "Segui i segnavia del sentiero 14 fino a Fontana a Troghi. Torna per la stessa via.",
   "Path 14 waymarks from Rifugio Casentini; Fontana a Troghi; back the same way.": "Segnavia del sentiero 14 dal Rifugio Casentini; Fontana a Troghi; ritorno per la stessa via.",

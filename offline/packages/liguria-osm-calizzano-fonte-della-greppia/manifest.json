@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-calizzano-fonte-della-greppia",
   "name": "Calizzano to Fonte della Greppia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:39:09.148Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.844Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 632205,
@@ -233,7 +233,7 @@
       "label": "Calizzano to Fonte della Greppia safety information",
       "url": "safety.json",
       "bytes": 2054,
-      "sha256": "4107c702e87f13a53c5f43bc94b5e767dbb724dbcdb81a93bc75093657c67cdc"
+      "sha256": "ee80cfe3e9cb6b63845d702d0ff03b4920f6fbbcdaeefe20b2e3a852be1c77cd"
     }
   ]
 }

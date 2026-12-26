@@ -1,7 +1,7 @@
 // savoie-l-avalanche-les-bandets in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from L'Avalanche along through the woods to Les Bandets, and back the same way": "il sentiero segnato da L'Avalanche nel bosco fino a Les Bandets, e ritorno per la stessa via",
-  "The waymarked path from L'Avalanche along through the woods to Les Bandets, and back the same way: 2.6 km there and back with 104 m of climb, about 0 h 55.": "Il sentiero segnato da L'Avalanche nel bosco fino a Les Bandets, e ritorno per la stessa via: 2,6 km andata e ritorno con 104 m di dislivello, circa 0 h 55.",
+  "the waymarked path from L'Avalanche through the woods to Les Bandets, and back the same way": "il sentiero segnato da L'Avalanche nel bosco fino a Les Bandets, e ritorno per la stessa via",
+  "The waymarked path from L'Avalanche through the woods to Les Bandets, and back the same way: 2.6 km there and back with 104 m of climb, about 0 h 55.": "Il sentiero segnato da L'Avalanche nel bosco fino a Les Bandets, e ritorno per la stessa via: 2,6 km andata e ritorno con 104 m di dislivello, circa 0 h 55.",
   "Start at L'Avalanche: 1.3 km and about 89 m up to Les Bandets, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da L'Avalanche: 1,3 km e circa 89 m di salita fino a Les Bandets, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

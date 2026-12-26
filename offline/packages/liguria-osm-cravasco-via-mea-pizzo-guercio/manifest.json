@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-cravasco-via-mea-pizzo-guercio",
   "name": "Cravasco (Via Mea) to Pizzo Guercio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:42:53.308Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.307Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 678889,
@@ -233,7 +233,7 @@
       "label": "Cravasco (Via Mea) to Pizzo Guercio safety information",
       "url": "safety.json",
       "bytes": 2081,
-      "sha256": "9d04e98697889c55d6cb383e8e3997400e7856a269b75e56218491f68f7f642e"
+      "sha256": "5b8fa495b459fd2d85136dade45d72a4dd07f63bd231470663439520bfe51764"
     }
   ]
 }

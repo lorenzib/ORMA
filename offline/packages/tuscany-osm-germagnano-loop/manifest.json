@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-germagnano-loop",
   "name": "Germagnano to La Spinella",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:56:56.361Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.715Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 323620,
@@ -233,7 +233,7 @@
       "label": "Germagnano to La Spinella safety information",
       "url": "safety.json",
       "bytes": 1573,
-      "sha256": "92b9f2122721962d0bf1445511a9e0f1a0efc8cbde6bf3c94d663e1d2fc41530"
+      "sha256": "cbaf528650e25b714e2a660416235cf7a9f1a442558e0ce31938c1bbce1dc7db"
     }
   ]
 }

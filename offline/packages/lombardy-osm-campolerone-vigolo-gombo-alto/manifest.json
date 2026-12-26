@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-campolerone-vigolo-gombo-alto",
   "name": "Campolerone (Vigolo) to Gombo Alto",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:23:47.307Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.526Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 371029,
@@ -233,7 +233,7 @@
       "label": "Campolerone (Vigolo) to Gombo Alto safety information",
       "url": "safety.json",
       "bytes": 1636,
-      "sha256": "a83e5b42036ecb818dceb391cdca5a35082cc68daa63fb082265b63e3d1ecb7f"
+      "sha256": "73cf1d020d0e44dcca30d407f2d3e76a78835b233ba2086f7cd77131c119bb0a"
     }
   ]
 }

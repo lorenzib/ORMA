@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-nervi-monte-cordona",
   "name": "Nervi to Monte Cordona",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:06:40.574Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.355Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1256722,
+  "packageBytes": 1257075,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.38006,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Nervi to Monte Cordona safety information",
       "url": "safety.json",
-      "bytes": 2025,
-      "sha256": "e159e3e8709419c3c314e50b975ebf5748d269b826a95d9ce1cb5b45c6f2a431"
+      "bytes": 2378,
+      "sha256": "b362aeebc7a40c494ddc74cdea0cf5b4a42b249ab0cc838d19bab764b346901b"
     }
   ]
 }

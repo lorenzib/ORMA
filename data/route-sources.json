@@ -40298,6 +40298,94 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
     },
+    "savoie-la-pissoire-les-rousses": {
+      "url": "https://www.openstreetmap.org/relation/14510860",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Pissoire – Les Rousses",
+      "quote": "OpenStreetMap hiking route 14510860 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-riperts-au-fontaniou": {
+      "url": "https://www.openstreetmap.org/relation/17503936",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Riperts – Au Fontaniou",
+      "quote": "OpenStreetMap hiking route 17503936 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-3-fontaines-les-quatres-pierres": {
+      "url": "https://www.openstreetmap.org/relation/17464952",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les 3 Fontaines – Les Quatres Pierres",
+      "quote": "OpenStreetMap hiking route 17464952 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-monts-le-cuchet": {
+      "url": "https://www.openstreetmap.org/relation/17456065",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Monts – Le Cuchet",
+      "quote": "OpenStreetMap hiking route 17456065 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-chapelles-les-batteries": {
+      "url": "https://www.openstreetmap.org/relation/13831526",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Chapelles – Les Batteries",
+      "quote": "OpenStreetMap hiking route 13831526 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-chargeoir-les-gelinottes": {
+      "url": "https://www.openstreetmap.org/relation/17468121",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Chargeoir – Les Gelinottes",
+      "quote": "OpenStreetMap hiking route 17468121 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-trou-du-veau-pas-de-la-chevre": {
+      "url": "https://www.openstreetmap.org/relation/17464293",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Trou du Veau – Pas de la Chèvre",
+      "quote": "OpenStreetMap hiking route 17464293 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-la-bonnetiere-collaron": {
+      "url": "https://www.openstreetmap.org/relation/17459083",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Bonnetière – Collaron",
+      "quote": "OpenStreetMap hiking route 17459083 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-cochette-le-villard-sambuis": {
+      "url": "https://www.openstreetmap.org/relation/13611018",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Cochette – Le Villard Sambuis",
+      "quote": "OpenStreetMap hiking route 13611018 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-celliers-dessus-sous-les-charmettes": {
+      "url": "https://www.openstreetmap.org/relation/14981403",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Celliers Dessus – Sous les Charmettes",
+      "quote": "OpenStreetMap hiking route 14981403 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-calypso-la-conduite-forcee": {
+      "url": "https://www.openstreetmap.org/relation/12153052",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Calypso – La Conduite Forcée",
+      "quote": "OpenStreetMap hiking route 12153052 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
     "brannenburg-path-7-kirchbach": {
       "url": "https://www.openstreetmap.org/relation/1107368",
       "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",

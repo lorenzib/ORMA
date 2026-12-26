@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-buti-piavola",
   "name": "Buti to Piavola",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:44:47.809Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.489Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 507269,
@@ -233,7 +233,7 @@
       "label": "Buti to Piavola safety information",
       "url": "safety.json",
       "bytes": 1531,
-      "sha256": "18875a50eeb794f2e619638b00836d2b3957544c0fa0112b93d767786b8d7c25"
+      "sha256": "2c4edb070968bd9666d7f176e108346c6d45f274ffc6508ad2f6861c12a23b5d"
     }
   ]
 }

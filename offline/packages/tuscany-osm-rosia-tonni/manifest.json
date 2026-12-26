@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-rosia-tonni",
   "name": "Rosia to Tonni",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:47:17.297Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.902Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 533369,
@@ -233,7 +233,7 @@
       "label": "Rosia to Tonni safety information",
       "url": "safety.json",
       "bytes": 1514,
-      "sha256": "b0ddccd2437070058783bc50fc52124682f609c1fcda4c3dac1e4f171156b7a5"
+      "sha256": "dcdf24ac09aa5b50d37325223569749a7af5ab7545cc4622422dff1b3401f5b3"
     }
   ]
 }

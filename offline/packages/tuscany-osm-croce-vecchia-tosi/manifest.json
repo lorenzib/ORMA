@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-croce-vecchia-tosi",
   "name": "Croce Vecchia to San Miniato in Alpe",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.965Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.838Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 334033,
@@ -233,7 +233,7 @@
       "label": "Croce Vecchia to San Miniato in Alpe safety information",
       "url": "safety.json",
       "bytes": 1607,
-      "sha256": "6170227b74da3c0006493499f679d91bae0ceb22bd10b10f7aa1df675de587d5"
+      "sha256": "8de8f8db270730d1e74310dda364795b407a4d94f467d11dfe920a46683e2f27"
     }
   ]
 }

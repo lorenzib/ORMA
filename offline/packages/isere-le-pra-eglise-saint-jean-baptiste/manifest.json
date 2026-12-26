@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-pra-eglise-saint-jean-baptiste",
   "name": "Église Saint-Jean-Baptiste from Le Pra",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:16:52.666Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.111Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 723346,
+  "packageBytes": 723272,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.12253,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Église Saint-Jean-Baptiste from Le Pra safety information",
       "url": "safety.json",
-      "bytes": 1713,
-      "sha256": "5c9e0415b1083d8725319974ea71bc2f48f140d69b8c176632cde5f05fffb999"
+      "bytes": 1639,
+      "sha256": "c5e06f8ec23d4f7b615b32d15040cda794d6116778b62dfebf9abb57e8b92109"
     }
   ]
 }

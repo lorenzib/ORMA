@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Savogna": "Il parcheggio di Savogna",
-  "Route map of Monte San Canziano from Savogna: its line and its climb, drawn by ORMA": "Mappa del percorso Monte San Canziano da Savogna: il tracciato e la salita, disegnati da ORMA",
+  "A shallow stream runs over pale stones between autumn trees": "Un torrente basso scorre su sassi chiari tra alberi autunnali",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Savogna (about 214 m), where CAI path 755 begins.": "Parti dal parcheggio di Savogna (circa 214 m), dove inizia il sentiero CAI 755.",
   "Follow the red and white signs for CAI path 755 towards Monte San Canziano. On the way the path passes Chiesa dei Santi Ermacora e Fortunato after about 0.3 km and santi Primo e Feliciano after about 1.8 km. It reaches Monte San Canziano (about 700 m) after 3.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 755 in direzione del Monte San Canziano. Lungo il percorso il sentiero passa per la Chiesa dei Santi Ermacora e Fortunato dopo circa 0,3 km e per santi Primo e Feliciano dopo circa 1,8 km. Arriva al Monte San Canziano (circa 700 m) dopo 3,0 km. Torna per la stessa via.",
   "CAI 755 signs from Savogna; past Chiesa dei Santi Ermacora e Fortunato; past santi Primo e Feliciano; on to Monte San Canziano; back the same way.": "Segnavia CAI 755 da Savogna; oltre la Chiesa dei Santi Ermacora e Fortunato; oltre santi Primo e Feliciano; fino al Monte San Canziano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Alberone stream at Savogna, near the walk": "Il torrente Alberone a Savogna, vicino al percorso"
 });

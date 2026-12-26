@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-fontcouverte-la-toussuire-champlong",
   "name": "Champlong from Fontcouverte-la-Toussuire",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:20:45.221Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.358Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 226548,
@@ -233,7 +233,7 @@
       "label": "Champlong from Fontcouverte-la-Toussuire safety information",
       "url": "safety.json",
       "bytes": 1630,
-      "sha256": "df2d9d3b471645d69f64f61659cd6cec9927bccfeb371a617488b52cff083e70"
+      "sha256": "86add9634949920702dd7fd8608b4dd55552b2bf6601a11317cdd7c92275a040"
     }
   ]
 }

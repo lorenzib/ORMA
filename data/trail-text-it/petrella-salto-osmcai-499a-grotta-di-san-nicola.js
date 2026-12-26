@@ -1,6 +1,6 @@
 // petrella-salto-osmcai-499a-grotta-di-san-nicola in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 499A from Staffoli in the Cicolano, along through the woods to Grotta di San Nicola, and back the same way": "il sentiero CAI 499A da Staffoli nel Cicolano, nel bosco fino alla Grotta di San Nicola, e ritorno per la stessa via",
+  "CAI path 499A from Staffoli in the Cicolano, through the woods to Grotta di San Nicola, and back the same way": "il sentiero CAI 499A da Staffoli nel Cicolano, nel bosco fino alla Grotta di San Nicola, e ritorno per la stessa via",
   "CAI path 499A from Staffoli through the woods to Grotta di San Nicola at about 972 m: 3.1 km there and back with 158 m of climb, about 1 h 15.": "Il sentiero CAI 499A da Staffoli nel bosco fino alla Grotta di San Nicola a circa 972 m: 3,1 km andata e ritorno con 158 m di dislivello, circa 1 h 15.",
   "Start at Staffoli: 1.6 km and about 82 m of climbing to Grotta di San Nicola, then the same way back, about 1 h 15 in all, measured by ORMA.": "Parti da Staffoli: 1,6 km e circa 82 m di salita fino alla Grotta di San Nicola, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurate da ORMA.",
   "Woodland path": "Sentiero nel bosco",

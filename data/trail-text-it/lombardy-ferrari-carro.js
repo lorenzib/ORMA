@@ -1,7 +1,7 @@
 // lombardy-ferrari-carro in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 373A from Ferrari along through the woods to Carro, and back the same way": "il sentiero 373A da Ferrari nel bosco fino a Carro, e ritorno per la stessa via",
-  "Waymarked path 373A from Ferrari along through the woods to Carro, and back the same way: 3.4 km there and back with 149 m of climb, about 1 h 15.": "Il sentiero 373A da Ferrari nel bosco fino a Carro, e ritorno per la stessa via: 3,4 km andata e ritorno con 149 m di dislivello, circa 1 h 15.",
+  "waymarked path 373A from Ferrari through the woods to Carro, and back the same way": "il sentiero 373A da Ferrari nel bosco fino a Carro, e ritorno per la stessa via",
+  "Waymarked path 373A from Ferrari through the woods to Carro, and back the same way: 3.4 km there and back with 149 m of climb, about 1 h 15.": "Il sentiero 373A da Ferrari nel bosco fino a Carro, e ritorno per la stessa via: 3,4 km andata e ritorno con 149 m di dislivello, circa 1 h 15.",
   "Start at Ferrari: 1.7 km and about 94 m up to Carro, then the same way back, about 1 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Ferrari: 1,7 km e circa 94 m di salita fino a Carro, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

@@ -1,7 +1,7 @@
 // hautes-alpes-ancelle-mestrinquier in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Ancelle along through the woods to Le Gourgeon, and back the same way": "il sentiero segnato da Ancelle nel bosco fino a Le Gourgeon, e ritorno per la stessa via",
-  "The waymarked path from Ancelle along through the woods to Le Gourgeon, and back the same way: 3.7 km there and back with 83 m of climb, about 1 h 10.": "Il sentiero segnato da Ancelle nel bosco fino a Le Gourgeon, e ritorno per la stessa via: 3,7 km andata e ritorno con 83 m di dislivello, circa 1 h 10.",
+  "the waymarked path from Ancelle through the woods to Le Gourgeon, and back the same way": "il sentiero segnato da Ancelle nel bosco fino a Le Gourgeon, e ritorno per la stessa via",
+  "The waymarked path from Ancelle through the woods to Le Gourgeon, and back the same way: 3.7 km there and back with 83 m of climb, about 1 h 10.": "Il sentiero segnato da Ancelle nel bosco fino a Le Gourgeon, e ritorno per la stessa via: 3,7 km andata e ritorno con 83 m di dislivello, circa 1 h 10.",
   "Start at Ancelle: 1.9 km and about 83 m up to Le Gourgeon, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Ancelle: 1,9 km e circa 83 m di salita fino a Le Gourgeon, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

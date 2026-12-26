@@ -1,7 +1,7 @@
 // isere-l-epingle-les-gelinottes in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from L'Épingle along through the woods to Les Gelinottes, and back the same way": "il sentiero segnato da L'Épingle nel bosco fino a Les Gelinottes, e ritorno per la stessa via",
-  "The waymarked path from L'Épingle along through the woods to Les Gelinottes, and back the same way: 3.8 km there and back with 56 m of climb, about 1 h 05.": "Il sentiero segnato da L'Épingle nel bosco fino a Les Gelinottes, e ritorno per la stessa via: 3,8 km andata e ritorno con 56 m di dislivello, circa 1 h 05.",
+  "the waymarked path from L'Épingle through the woods to Les Gelinottes, and back the same way": "il sentiero segnato da L'Épingle nel bosco fino a Les Gelinottes, e ritorno per la stessa via",
+  "The waymarked path from L'Épingle through the woods to Les Gelinottes, and back the same way: 3.8 km there and back with 56 m of climb, about 1 h 05.": "Il sentiero segnato da L'Épingle nel bosco fino a Les Gelinottes, e ritorno per la stessa via: 3,8 km andata e ritorno con 56 m di dislivello, circa 1 h 05.",
   "Start at L'Épingle: 1.9 km and about 0 m up to Les Gelinottes, then the same way back, about 1 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da L'Épingle: 1,9 km e circa 0 m di salita fino a Les Gelinottes, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

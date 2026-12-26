@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-matraia-marlia",
   "name": "Matraia to Marlia",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:43:57.012Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.906Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1010772,
+  "packageBytes": 1011125,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.89135,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Matraia to Marlia safety information",
       "url": "safety.json",
-      "bytes": 1529,
-      "sha256": "fee481024aebdbf2340bab23410fac813c9867209d5eeb8b4dd2e0378d3c2607"
+      "bytes": 1882,
+      "sha256": "872b6520c2ffc65dfff9b38ea24ca863a98771a1bc75ae997b2733b956dc8d83"
     }
   ]
 }

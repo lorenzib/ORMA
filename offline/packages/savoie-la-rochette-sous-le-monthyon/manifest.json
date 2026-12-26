@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-rochette-sous-le-monthyon",
   "name": "Sous le Monthyon from La Rochette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:21:41.443Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.098Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 270546,
@@ -233,7 +233,7 @@
       "label": "Sous le Monthyon from La Rochette safety information",
       "url": "safety.json",
       "bytes": 1806,
-      "sha256": "35af3ed624387f23be04a3e5e3c3b36f45fc8e62e0cd08e01eaecafdb8bde405"
+      "sha256": "386a7d107a9e264cdadde6e2a518f4f3b74d1caa67ecf08ed72324dc1b860bcd"
     }
   ]
 }

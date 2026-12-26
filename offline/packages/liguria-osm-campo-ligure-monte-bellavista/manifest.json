@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-campo-ligure-monte-bellavista",
   "name": "Campo Ligure to Monte Bellavista",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T09:47:52.799Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:10.998Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 566877,
@@ -233,7 +233,7 @@
       "label": "Campo Ligure to Monte Bellavista safety information",
       "url": "safety.json",
       "bytes": 2058,
-      "sha256": "69ee60bf6b700dc2e75987f14882d2ce0abd2fa326a0c3a5ebd610c5af9f66fb"
+      "sha256": "f59bd7480ab47c016dbbc9a5a06751373948576bb7fa0315317e2300a1d65692"
     }
   ]
 }

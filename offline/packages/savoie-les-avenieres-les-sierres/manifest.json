@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-avenieres-les-sierres",
   "name": "Les Sierres from Les Avenières",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:39.764Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.387Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 283744,
+  "packageBytes": 283745,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79968,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Sierres from Les Avenières safety information",
       "url": "safety.json",
-      "bytes": 1778,
-      "sha256": "0d30b7dfb3b39fbf030b82b5a62357a85570df3a36bcb8b5335ff7d84cb42526"
+      "bytes": 1779,
+      "sha256": "ae652dfec4425f83aa2c2175b279f1bb8c5f293bc13626e8419175af607f7edc"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-quinto-monte-fasce",
   "name": "Quinto to Monte Fasce",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T09:47:19.684Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.295Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 924044,
+  "packageBytes": 924397,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.38504,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Quinto to Monte Fasce safety information",
       "url": "safety.json",
-      "bytes": 2001,
-      "sha256": "466ac66bbc99b8fa57bf386e44ba5d2782f949feea22bea7b8d71188bd435b03"
+      "bytes": 2354,
+      "sha256": "11959926085aa6bffeb71de13a495c4fd2588a5d4e5dae17ada0d7622751c1cd"
     }
   ]
 }

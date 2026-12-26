@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-deiva-marina-sughere-loop",
   "name": "Anello delle Sughere from Deiva Marina",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:37:20.746Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.409Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 323459,
@@ -233,7 +233,7 @@
       "label": "Anello delle Sughere from Deiva Marina safety information",
       "url": "safety.json",
       "bytes": 1599,
-      "sha256": "918cd845887610f3a65e17591b4e19f4053a2bbfe777676418d9b0edb350a41f"
+      "sha256": "01df5f696a8a5f343a6bcb3fdd0792b157242e460fcdc047880fe4675a99c809"
     }
   ]
 }

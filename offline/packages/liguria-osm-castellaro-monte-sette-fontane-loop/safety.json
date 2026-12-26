@@ -10,7 +10,7 @@
     "highestPointM": 763,
     "expectedDuration": "3 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 10
   },
   "trailhead": {
     "lat": 43.866892,
@@ -19,7 +19,9 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "The path crosses or briefly follows a road (about 300 m): keep your dog on a short lead there.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +44,7 @@
   "textIt": {
     "Monte Sette Fontane loop from Castellaro": "Anello del Monte Sette Fontane da Castellaro",
     "Castellaro, where path 253 starts": "Castellaro, dove parte il sentiero 253",
-    "The path crosses or briefly follows a road (about 300 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 300 m): lì tieni il cane al guinzaglio corto."
+    "The path crosses or briefly follows a road (about 300 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 300 m): lì tieni il cane al guinzaglio corto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

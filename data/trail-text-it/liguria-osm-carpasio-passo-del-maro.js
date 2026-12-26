@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Carpasio, where path 217C starts": "Carpasio, dove parte il sentiero 217C",
   "Route map of Carpasio to Passo del Maro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carpasio al Passo del Maro: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Carpasio. Path 217C starts here: follow its red and white waymarks.": "Parti da Carpasio. Il sentiero 217C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 217C to Passo del Maro. Come back the same way.": "Segui i segnavia del sentiero 217C fino al Passo del Maro. Torna per la stessa via.",
   "Path 217C waymarks from Carpasio; Passo del Maro; back the same way.": "Segnavia del sentiero 217C da Carpasio; Passo del Maro; ritorno per la stessa via.",

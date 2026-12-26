@@ -2103,7 +2103,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/19286726",
   "name": "Agai from Castello di Andraz",
   "slug": "agai-castello-di-andraz",
-  "gloss": "CAI path 37 from Castello di Andraz in the Fodom (Livinallongo), along through woods and clearings to Agai, and back the same way",
+  "gloss": "CAI path 37 from Castello di Andraz in the Fodom (Livinallongo), through woods and clearings to Agai, and back the same way",
   "pageName": "Castello di Andraz – Agai",
   "loop": false,
   "quote": "Club Alpino Italiano · sentiero 37 · Castello di Andraz – Agai",

@@ -1,7 +1,7 @@
 // piedmont-la-rana-madonna-del-rosario in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path VF1 from La Rana along through the woods to Madonna del Rosario, and back the same way": "il sentiero VF1 da La Rana nel bosco fino alla Madonna del Rosario, e ritorno per la stessa via",
-  "Waymarked path VF1 from La Rana along through the woods to Madonna del Rosario, and back the same way: 3.9 km there and back with 59 m of climb, about 1 h 10.": "Il sentiero VF1 da La Rana nel bosco fino alla Madonna del Rosario, e ritorno per la stessa via: 3,9 km andata e ritorno con 59 m di dislivello, circa 1 h 10.",
+  "waymarked path VF1 from La Rana through the woods to Madonna del Rosario, and back the same way": "il sentiero VF1 da La Rana nel bosco fino alla Madonna del Rosario, e ritorno per la stessa via",
+  "Waymarked path VF1 from La Rana through the woods to Madonna del Rosario, and back the same way: 3.9 km there and back with 59 m of climb, about 1 h 10.": "Il sentiero VF1 da La Rana nel bosco fino alla Madonna del Rosario, e ritorno per la stessa via: 3,9 km andata e ritorno con 59 m di dislivello, circa 1 h 10.",
   "Start at La Rana: 2.0 km and about 47 m up to Madonna del Rosario, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da La Rana: 2,0 km e circa 47 m di salita fino alla Madonna del Rosario, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

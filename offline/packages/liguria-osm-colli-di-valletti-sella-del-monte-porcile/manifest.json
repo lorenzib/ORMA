@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-colli-di-valletti-sella-del-monte-porcile",
   "name": "Colli di Valletti to Sella del Monte Porcile",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:48:23.640Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.110Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 787053,
@@ -233,7 +233,7 @@
       "label": "Colli di Valletti to Sella del Monte Porcile safety information",
       "url": "safety.json",
       "bytes": 2416,
-      "sha256": "71e68c7e0a7395265724e196c1cba8fc367fecc098e3b6880879407a9d98050c"
+      "sha256": "05e2092eeeb7dae9d62f2fd48e340e5ea4c371e9cbff7dcf654578896a4b650a"
     }
   ]
 }

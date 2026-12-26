@@ -10,7 +10,7 @@
     "highestPointM": 734,
     "expectedDuration": "5 h 40 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 34
   },
   "trailhead": {
     "lat": 43.851545,
@@ -21,6 +21,7 @@
   "cautions": [
     "About 3.0 km of path 103 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +45,7 @@
     "Dolceacqua to Cima Tramontina": "Da Dolceacqua alla Cima Tramontina",
     "Dolceacqua, where path 103 starts": "Dolceacqua, dove parte il sentiero 103",
     "About 3.0 km of path 103 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,0 km del sentiero 103 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto."
+    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

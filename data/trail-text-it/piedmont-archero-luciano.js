@@ -1,7 +1,7 @@
 // piedmont-archero-luciano in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path S58 from Archero along through the woods to Luciano, and back the same way": "il sentiero S58 da Archero nel bosco fino a Luciano, e ritorno per la stessa via",
-  "Waymarked path S58 from Archero along through the woods to Luciano, and back the same way: 5.7 km there and back with 379 m of climb, about 2 h 45.": "Il sentiero S58 da Archero nel bosco fino a Luciano, e ritorno per la stessa via: 5,7 km andata e ritorno con 379 m di dislivello, circa 2 h 45.",
+  "waymarked path S58 from Archero through the woods to Luciano, and back the same way": "il sentiero S58 da Archero nel bosco fino a Luciano, e ritorno per la stessa via",
+  "Waymarked path S58 from Archero through the woods to Luciano, and back the same way: 5.7 km there and back with 379 m of climb, about 2 h 45.": "Il sentiero S58 da Archero nel bosco fino a Luciano, e ritorno per la stessa via: 5,7 km andata e ritorno con 379 m di dislivello, circa 2 h 45.",
   "Start at Archero: 2.9 km and about 227 m up to Luciano, then the same way back, about 2 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Archero: 2,9 km e circa 227 m di salita fino a Luciano, poi ritorno per la stessa via, circa 2 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

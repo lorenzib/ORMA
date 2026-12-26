@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Casoli, where path 386 starts": "Casoli, dove parte il sentiero 386",
   "Stone houses on a steep wooded hillside with a rugged rocky mountain behind": "Case in pietra su un ripido pendio boscoso, con un’aspra montagna rocciosa dietro",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Casoli. Path 386 starts here: follow its red and white waymarks.": "Parti da Casoli. Il sentiero 386 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 386 to Lucchio. Come back the same way.": "Segui i segnavia del sentiero 386 fino a Lucchio. Torna per la stessa via.",
   "Path 386 waymarks from Casoli; Lucchio; back the same way.": "Segnavia del sentiero 386 da Casoli; Lucchio; ritorno per la stessa via.",

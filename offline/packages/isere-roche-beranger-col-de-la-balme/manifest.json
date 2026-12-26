@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-roche-beranger-col-de-la-balme",
   "name": "Col de la Balme from Roche Béranger",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:26.926Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.379Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 788127,
+  "packageBytes": 788128,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.10867,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de la Balme from Roche Béranger safety information",
       "url": "safety.json",
-      "bytes": 1754,
-      "sha256": "707506f343ad3576f0640fb2fd36fa24f618be8e500211196b2556000a251c3c"
+      "bytes": 1755,
+      "sha256": "8cf5fee5fa23b4b90f5494920d8ae7cb6b5da3346806a452dc10fdd26685ecb1"
     }
   ]
 }
