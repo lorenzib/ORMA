@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-marasino-croce-di-pezzolo",
   "name": "Croce di Pezzolo from Marasino",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:42:39.147Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.165Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 569137,
+  "packageBytes": 569064,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69714,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Croce di Pezzolo from Marasino safety information",
       "url": "safety.json",
-      "bytes": 1763,
-      "sha256": "8e37236e8baa7c5a18e751b860b0871dcd31c928cad81b2d00b5a0386c3be18b"
+      "bytes": 1690,
+      "sha256": "c743bd7627d0c719c2b8eb6d3807323e07e97e6b249ff3884695f819d22ab38e"
     }
   ]
 }

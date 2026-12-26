@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-ca-petriccio-bivacco-fratta-311",
   "name": "Bivacco Fratta from Ca' Petriccio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T15:46:29.652Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.997Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 669106,
@@ -233,7 +233,7 @@
       "label": "Bivacco Fratta from Ca' Petriccio safety information",
       "url": "safety.json",
       "bytes": 1708,
-      "sha256": "8e665c0de5ccc80ffdf622eeafe1efa699d703df71cdd7372cb6f58e63421219"
+      "sha256": "22e203bb9beb5a513333254956999b19061377105ff00fa60a7eaad50f16851f"
     }
   ]
 }

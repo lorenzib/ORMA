@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pregno-monte-bianco",
   "name": "Monte Bianco from Pregno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:43:41.754Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.181Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 592433,
+  "packageBytes": 592360,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.62821,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Bianco from Pregno safety information",
       "url": "safety.json",
-      "bytes": 1694,
-      "sha256": "7a1d58ad673e9ef7bab6a37a7d4e8a8d29a213d2be6f46b869b2a203d835f37d"
+      "bytes": 1621,
+      "sha256": "23135a5ac0f7a0a39cd194b9df32ad03ad40ed411181fd88fc2451d9e0910ba9"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "highestPointM": 51,
     "expectedDuration": "45 min",
     "difficulty": "Easy",
-    "shadePercent": 70
+    "shadePercent": 31
   },
   "trailhead": {
     "lat": 43.335958,
@@ -21,7 +21,7 @@
   "cautions": [
     "Heat risk is high on this walk: start early and carry extra water.",
     "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.",
-    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -45,6 +45,6 @@
     "Sentier botanique de la Roselière loop at Sausset-les-Pins": "Anello del Sentier botanique de la Roselière a Sausset-les-Pins",
     "The start of the Sentier botanique de la Roselière (Sausset-les-Pins)": "L’inizio del Sentier botanique de la Roselière (Sausset-les-Pins)",
     "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.": "Dal 1° giugno al 30 settembre la prefettura delle Bouches-du-Rhône chiude i massicci nei giorni di forte rischio incendi (rosso): controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/bouches-du-rhone prima di partire.",
-    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
   }
 }

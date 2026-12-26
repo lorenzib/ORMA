@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zocche-alpe-canale",
   "name": "Alpe Canale from Zocche",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:05:43.564Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.849Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 382843,
+  "packageBytes": 382844,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21431,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Canale from Zocche safety information",
       "url": "safety.json",
-      "bytes": 2367,
-      "sha256": "35e298f26f88fd651f06eff3ee1b138135a39ccc57dd59379f047a3c5ff9c161"
+      "bytes": 2368,
+      "sha256": "eedb5ea1dc0a89fdd939426a1a3e9e1abc83fb6ab070a73f6f0f37a6a34f2c98"
     }
   ]
 }

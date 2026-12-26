@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "castelnuovo-di-farfa-osmcai-352c-fonte-cisterna",
   "name": "Fonte Cisterna from Ponticello Fosso di Rasciano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:49:12.309Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.992Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 430092,
@@ -233,7 +233,7 @@
       "label": "Fonte Cisterna from Ponticello Fosso di Rasciano safety information",
       "url": "safety.json",
       "bytes": 1823,
-      "sha256": "1843e3d45f7487da1815bb97f9264674f913fa7570a208c332a511a5dc6d505b"
+      "sha256": "e2515c5fb3031125c0c2f85d1b49d2b00bdeef0d87592158d799c9b035d9c4a4"
     }
   ]
 }

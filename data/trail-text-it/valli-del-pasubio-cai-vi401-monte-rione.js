@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Valli del Pasubio asks for dogs on a lead along all its paths": "Valli del Pasubio chiede i cani al guinzaglio lungo tutti i sentieri",
   "About 8.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 8,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
+  "Woodland path": "Sentiero nel bosco",
   "Colle Xomo, where CAI path 401 begins": "Il Colle Xomo, dove inizia il sentiero CAI 401",
   "Route map of Monte Rione from Colle Xomo: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Rione da Colle Xomo: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro",
       "properties": {
-        "name": "Scala della Forcella to Rifugio Monte Vaccaro",
+        "name": "Rifugio Monte Vaccaro to Scala della Forcella",
         "distanceKm": 4.94,
         "ascentM": 247,
         "durationHours": 1.92,

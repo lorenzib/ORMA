@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-nova-cappella-san-bernardo",
-  "name": "Cappella San Bernardo from Nova",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:59.092Z",
+  "name": "Motta from Nova",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.368Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 353962,
+  "packageBytes": 353879,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.33792,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cappella San Bernardo from Nova OSM offline map",
+      "label": "Motta from Nova OSM offline map",
       "url": "map.svg",
-      "bytes": 171190,
-      "sha256": "a052c7dd4a1989ad16f289a12f0d166929d54b405dd1aef3b73d1be5908946ce"
+      "bytes": 171158,
+      "sha256": "b939df81ae6cd73f10f233ac95e333183556bc487ee4a22c50beb0daca1639ab"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cappella San Bernardo from Nova route",
+      "label": "Motta from Nova route",
       "url": "route.geojson",
-      "bytes": 18080,
-      "sha256": "e8dcbf52d090e48dd4e1ed4953bbc64d0f82c73a4ae919f63e8dda454872a289"
+      "bytes": 18064,
+      "sha256": "d242c8e2d28948cf97a70b5898d23cf99aa692c03b361247d8f0d31ee05d4bf3"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cappella San Bernardo from Nova routable footpath corridor",
+      "label": "Motta from Nova routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40830,
       "sha256": "13ab2b5c5ee1fc5248834f9ca1cba26d637777a0e8552bca2b345e05ea70fac5"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cappella San Bernardo from Nova stored route elevation profile",
+      "label": "Motta from Nova stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 988,
       "sha256": "1a1a8694c187f7bacc38a5da12cd6912e88f9243cda1ddc4eb191d899bdbb8d0"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cappella San Bernardo from Nova safety information",
+      "label": "Motta from Nova safety information",
       "url": "safety.json",
-      "bytes": 1641,
-      "sha256": "d93838542dd5ff79e15270309b3619e9fa084360ffc10c142659aec3deb14f9a"
+      "bytes": 1606,
+      "sha256": "63bf8612bb1480b5d670c18d54665269a806c96e756dd3b5d836f962a4d2162b"
     }
   ]
 }

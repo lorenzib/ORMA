@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-torre-piezometrica-campeggi-865b",
   "name": "Campeggi from Torre Piezometrica",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T18:04:51.791Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.096Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 401698,
@@ -233,7 +233,7 @@
       "label": "Campeggi from Torre Piezometrica safety information",
       "url": "safety.json",
       "bytes": 1718,
-      "sha256": "1154ada6c0f36d551870e48d4be3609a5ad4a5213ef1903ecd0411345b00d6df"
+      "sha256": "884406e7cdd673735b70a98e4da8069352c1508426a92ce3f17bb308dc6c7861"
     }
   ]
 }

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpeggio Chatelan, Bardonecchia, where waymarked path 728 starts": "Alpeggio Chatelan, Bardonecchia, dove parte il sentiero 728",
-  "Route map of Lago Patarè from Alpeggio Chatelan: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpeggio Chatelan al Lago Patarè: il tracciato e la salita, disegnati da ORMA",
+  "Pale gravel tracks wind through a wide grassy valley below bare mountains and a deep blue sky": "Piste sterrate chiare serpeggiano in un’ampia valle erbosa, sotto montagne spoglie e un cielo blu intenso",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpeggio Chatelan (Bardonecchia), at about 2,144 m. The red and white signs for waymarked path 728 start here.": "Parti dall’Alpeggio Chatelan (Bardonecchia), a circa 2.144 m. Qui partono i segnavia bianco-rossi del sentiero 728.",
   "Follow the signs for waymarked path 728 past Rifugio Scarfiotti to Lago Patarè. Come back the same way.": "Segui i segnavia del sentiero 728 passando per Rifugio Scarfiotti fino al Lago Patarè. Torna per la stessa via.",
   "Waymarked path 728 signs at Alpeggio Chatelan; Rifugio Scarfiotti; Lago Patarè; back the same way.": "Segnavia del sentiero 728 all’Alpeggio Chatelan; Rifugio Scarfiotti; Lago Patarè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley below the Colle Sommeiller road, near the walk": "La valle sotto la strada del Colle Sommeiller, vicino al percorso"
 });

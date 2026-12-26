@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "The car park at Amblar": "Il parcheggio di Amblar",
-  "Route map of Ex Malga di Amblar - Bivacco from Amblar: its line and its climb, drawn by ORMA": "Mappa del percorso Ex Malga di Amblar - Bivacco da Amblar: il tracciato e la salita, disegnati da ORMA",
+  "A village among meadows below a forested hill": "Un paese tra i prati sotto una collina coperta di boschi",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Amblar (about 983 m), where SAT path 531 begins.": "Parti dal parcheggio di Amblar (circa 983 m), dove inizia il sentiero SAT 531.",
   "Follow the red and white signs for SAT path 531 towards Ex Malga di Amblar - Bivacco. On the way the path passes La Ciaseta after about 3.9 km. It reaches Ex Malga di Amblar - Bivacco (about 1,730 m) after 6.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 531 in direzione dell'Ex Malga di Amblar - Bivacco. Lungo il percorso il sentiero passa per La Ciaseta dopo circa 3,9 km. Arriva all'Ex Malga di Amblar - Bivacco (circa 1.730 m) dopo 6,2 km. Torna per la stessa via.",
   "SAT 531 signs from Amblar; past La Ciaseta; on to Ex Malga di Amblar - Bivacco; back the same way.": "Segnavia SAT 531 da Amblar; oltre La Ciaseta; fino all'Ex Malga di Amblar - Bivacco; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Amblar and its woods seen from Don, near the walk": "Amblar e i suoi boschi visti da Don, vicino al percorso"
 });

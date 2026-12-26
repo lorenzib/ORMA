@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-collio-colomba",
   "name": "Colomba from Collio",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:26:36.717Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.712Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 685747,
+  "packageBytes": 685748,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63645,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colomba from Collio safety information",
       "url": "safety.json",
-      "bytes": 1596,
-      "sha256": "7675075dea8b58aa3c779b3a0cc2c02e48a498825de8e4eff2997d4b59c5a5d1"
+      "bytes": 1597,
+      "sha256": "5956d951597cde233cec6651dc1be81a6eca805aad77c487b330242c3ba57f39"
     }
   ]
 }

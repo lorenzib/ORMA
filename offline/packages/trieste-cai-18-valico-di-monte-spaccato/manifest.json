@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "trieste-cai-18-valico-di-monte-spaccato",
-  "name": "Valico di Monte Spaccato from Sella di Banne",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:25:05.057Z",
+  "name": "Sella di Banne from Valico di Monte Spaccato",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.543Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1599063,
+  "packageBytes": 1599092,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6495,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Valico di Monte Spaccato from Sella di Banne OSM offline map",
+      "label": "Sella di Banne from Valico di Monte Spaccato OSM offline map",
       "url": "map.svg",
       "bytes": 945008,
-      "sha256": "84213a1fd725adf12e20c38fb2e7d9ac23c2ba7bbbcce9bae0f69d08a84e3e7a"
+      "sha256": "600c48fc8246f6689d7236513290d10e74cce33c58f3b7143853523e9252cba9"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Valico di Monte Spaccato from Sella di Banne route",
+      "label": "Sella di Banne from Valico di Monte Spaccato route",
       "url": "route.geojson",
       "bytes": 22388,
-      "sha256": "03eac57255c34444ce2402717ef29e6c20bce298d2bd5dc156b1d0d9da5fa244"
+      "sha256": "3fb8343f620b4026df12807f46f1588bbdf8eda2b360ce6bcec143f77362e851"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Valico di Monte Spaccato from Sella di Banne routable footpath corridor",
+      "label": "Sella di Banne from Valico di Monte Spaccato routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 507929,
       "sha256": "9fded843cd81b081b3d6c94a17d8c4bd1fae356ad215af032d5f0c6b37f1fa3a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Valico di Monte Spaccato from Sella di Banne stored route elevation profile",
+      "label": "Sella di Banne from Valico di Monte Spaccato stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 986,
       "sha256": "7907e1c2e7da39538f7fcfc2b659340b850a4745dd3ff51fa9408fee98b38f7b"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Valico di Monte Spaccato from Sella di Banne safety information",
+      "label": "Sella di Banne from Valico di Monte Spaccato safety information",
       "url": "safety.json",
-      "bytes": 1519,
-      "sha256": "967dcaf719511985a7ea0505768f1ae39aa6e1f63de54ae4f1e7f5e1131d636a"
+      "bytes": 1548,
+      "sha256": "df6ebd912cefea345d6a0acd2c62ca95b79f6ec81673c1ed9986194e4c022e35"
     }
   ]
 }

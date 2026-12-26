@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "claut-cai-960a-rifugio-pradut",
   "name": "Rifugio Pradut from Lesis",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:33:06.239Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.571Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 397873,
@@ -233,7 +233,7 @@
       "label": "Rifugio Pradut from Lesis safety information",
       "url": "safety.json",
       "bytes": 1888,
-      "sha256": "2d09c36746c5de858091188298ee818cdbb57a7c10c2f8975a5a3ed26e84d17e"
+      "sha256": "33d3876203be9850cbc10f45bcde976369221b2c00ae387581b036ceeeaf46c8"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-dell-acqua-ca-san-marco",
   "name": "Ca' San Marco from Ponte dell'Acqua",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:41.372Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.297Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 470693,
+  "packageBytes": 470694,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0291,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ca' San Marco from Ponte dell'Acqua safety information",
       "url": "safety.json",
-      "bytes": 2074,
-      "sha256": "e2d35355109ddd801cf9309853e165ebaebf416c3d98be4b10a6189a94c2bfdc"
+      "bytes": 2075,
+      "sha256": "04ee0408d7c55a2a496813a96cb2348b336b80aa76b73e23f092afbb4a6d0227"
     }
   ]
 }

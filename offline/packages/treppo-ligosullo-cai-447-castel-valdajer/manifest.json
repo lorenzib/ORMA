@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "treppo-ligosullo-cai-447-castel-valdajer",
   "name": "Castel Valdajer from Casera Ramaz",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:52:58.926Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.602Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 583532,
@@ -233,7 +233,7 @@
       "label": "Castel Valdajer from Casera Ramaz safety information",
       "url": "safety.json",
       "bytes": 1736,
-      "sha256": "1670a30d274bddf709da248567e8734a781b32671cf7efe545d0ab2203ec15a8"
+      "sha256": "e16ead0ae467fc01dbc1ea6d48c470db3210aee51eb09f07b87162f9a21ef962"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sovere-possa-de-paei",
   "name": "Possa de Paéi from Sovere",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:46:12.702Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.814Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 513762,
+  "packageBytes": 513763,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80769,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Possa de Paéi from Sovere safety information",
       "url": "safety.json",
-      "bytes": 1613,
-      "sha256": "56dae3892b3c6969652dd6b8440cf9346cd44372826c7ddf0635f0424d3aaadd"
+      "bytes": 1614,
+      "sha256": "900550ff4f3205ef5a9b8182f0ca567c36d39b9a0b13c528c9674872c8fe73b6"
     }
   ]
 }

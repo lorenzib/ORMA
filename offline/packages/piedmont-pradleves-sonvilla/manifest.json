@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-pradleves-sonvilla",
   "name": "Sonvilla from Pradleves",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:13:54.225Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.607Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 593474,
+  "packageBytes": 593475,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.38827,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sonvilla from Pradleves safety information",
       "url": "safety.json",
-      "bytes": 1535,
-      "sha256": "6a74fc99248a018f98379628bd9b8acf48672e38c811296de5aef5d9dd65cdbd"
+      "bytes": 1536,
+      "sha256": "2ac31f58aaf35bfdd9b12c66cfa95543b6f0d7a1730b302c249b92afc5c8d82f"
     }
   ]
 }

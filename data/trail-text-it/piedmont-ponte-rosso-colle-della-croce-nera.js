@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 20 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Ponte Rosso, Chiusa di San Michele, where waymarked path 503 starts": "Ponte Rosso, Chiusa di San Michele, dove parte il sentiero 503",
-  "Route map of Colle della Croce Nera from Ponte Rosso: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte Rosso al Colle della Croce Nera: il tracciato e la salita, disegnati da ORMA",
+  "A distant abbey on a ridge of autumn woods, framed by branches": "Un’abbazia lontana su un crinale di boschi autunnali, incorniciata dai rami",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Ponte Rosso (Chiusa di San Michele), at about 367 m. The red and white signs for waymarked path 503 start here.": "Parti dal Ponte Rosso (Chiusa di San Michele), a circa 367 m. Qui partono i segnavia bianco-rossi del sentiero 503.",
   "Follow the signs for waymarked path 503 past Capella di San Giuseppe, San Pietro Apostolo, Pra Paschetto and Croce Rossa to Colle della Croce Nera. Come back the same way.": "Segui i segnavia del sentiero 503 passando per Capella di San Giuseppe, San Pietro Apostolo, Pra Paschetto e Croce Rossa fino al Colle della Croce Nera. Torna per la stessa via.",
   "Waymarked path 503 signs at Ponte Rosso; Capella di San Giuseppe; San Pietro Apostolo; Pra Paschetto; Croce Rossa; Colle della Croce Nera; back the same way.": "Segnavia del sentiero 503 al Ponte Rosso; Capella di San Giuseppe; San Pietro Apostolo; Pra Paschetto; Croce Rossa; Colle della Croce Nera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Sacra di San Michele seen through autumn woods, near the walk": "La Sacra di San Michele vista tra i boschi d’autunno, vicino al percorso"
 });

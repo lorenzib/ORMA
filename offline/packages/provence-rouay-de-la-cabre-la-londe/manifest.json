@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-rouay-de-la-cabre-la-londe",
   "name": "Rouay de la Cabre loop from the Vallon de Tamary, La Londe-les-Maures",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:27:54.103Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.104Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 472461,
+  "packageBytes": 472462,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.15504,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rouay de la Cabre loop from the Vallon de Tamary, La Londe-les-Maures safety information",
       "url": "safety.json",
-      "bytes": 3524,
-      "sha256": "6a5ab5ad1e750e343ade4d92420d27e29cabdd709dbbb192791b411379f75bec"
+      "bytes": 3525,
+      "sha256": "a39999abd37863ecaadeffc597f9746d9cdbb264c848782741d4fb3912389fe2"
     }
   ]
 }

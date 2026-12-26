@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-el-dryz-del-lyn-chiesa-di-san-benedetto-in-val-perlana",
   "name": "Chiesa di San Benedetto in Val Perlana from el Dryz del Lyn",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:44:06.074Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.656Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1360344,
+  "packageBytes": 1360271,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9734,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Benedetto in Val Perlana from el Dryz del Lyn safety information",
       "url": "safety.json",
-      "bytes": 2160,
-      "sha256": "5148ab62005237533635ef0000a6070f0b086218ea852540f9e95ac4229e44d0"
+      "bytes": 2087,
+      "sha256": "220d1bd71712e348f2439b4ed58663b8c327823e0649054693705bcefc021079"
     }
   ]
 }

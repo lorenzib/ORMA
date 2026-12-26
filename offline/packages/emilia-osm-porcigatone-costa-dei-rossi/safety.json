@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.49595,
     "lng": 9.710607,
-    "label": "Porcigatone, where path 840B starts"
+    "label": "Costa dei Rossi, where path 840B starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Porcigatone to Costa dei Rossi": "Da Porcigatone alla Costa dei Rossi",
-    "Porcigatone, where path 840B starts": "Porcigatone, dove parte il sentiero 840B",
+    "Costa dei Rossi to Porcigatone": "Da Costa dei Rossi a Porcigatone",
+    "Costa dei Rossi, where path 840B starts": "Costa dei Rossi, dove parte il sentiero 840B",
     "About 2.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 2,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

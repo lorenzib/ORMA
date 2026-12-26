@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-loveno-malga-camposecco",
   "name": "Malga Camposecco from Loveno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:37:58.575Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.409Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 289849,
+  "packageBytes": 289850,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.06059,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Camposecco from Loveno safety information",
       "url": "safety.json",
-      "bytes": 1712,
-      "sha256": "fd2d48f3dae67fab68069735514f7a4d96d5b36a517eb1b205692f464be52d7f"
+      "bytes": 1713,
+      "sha256": "5a0eb39a6ad26727335da3374fe96acff90ea9a94dc9bf8760de5d78d2d31ad8"
     }
   ]
 }

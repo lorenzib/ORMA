@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "folgaria-guardia-paese-dipinto",
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -13,11 +13,18 @@
     "shadePercent": 75
   },
   "trailhead": {
-    "lat": 45.906628,
-    "lng": 11.134612,
+    "lat": 45.914461,
+    "lng": 11.165767,
     "label": "The free car park beside the military cemetery on Via Trento in Folgaria, the published start"
   },
   "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9118776,
+      "lng": 11.1577828,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
     {
       "type": "water",
       "lat": 45.9066973,
@@ -29,13 +36,6 @@
       "type": "water",
       "lat": 45.9071766,
       "lng": 11.133412,
-      "label": "Water point mapped in OpenStreetMap",
-      "reliability": "Not field-verified"
-    },
-    {
-      "type": "water",
-      "lat": 45.9118776,
-      "lng": 11.1577828,
       "label": "Water point mapped in OpenStreetMap",
       "reliability": "Not field-verified"
     }
@@ -57,7 +57,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-10",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],

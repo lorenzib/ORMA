@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pas-d-entrages-digne",
   "name": "Pas d’Entrages from Digne-les-Bains",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:33:15.111Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.399Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1296773,
@@ -233,7 +233,7 @@
       "label": "Pas d’Entrages from Digne-les-Bains safety information",
       "url": "safety.json",
       "bytes": 2544,
-      "sha256": "d40d8e5cd7828f0c94e1612354e9d2591c7798a750aa8f1db5c1861e34df2ebf"
+      "sha256": "eda7381e5da3e015cf7812a951842dc5534faf3491f20cd0a6f0b8436195ed20"
     }
   ]
 }

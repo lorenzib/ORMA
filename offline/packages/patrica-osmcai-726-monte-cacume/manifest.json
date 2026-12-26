@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "patrica-osmcai-726-monte-cacume",
   "name": "Monte Cacume from Patrica",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:10:48.317Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.244Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 260095,
@@ -233,7 +233,7 @@
       "label": "Monte Cacume from Patrica safety information",
       "url": "safety.json",
       "bytes": 2426,
-      "sha256": "94d12b1b732999bd6e78373e5a6b8eeae9e868e8b01aded3de51a7f0d152c4ee"
+      "sha256": "07ec8131432be53303edde075b11ad282db14bd7fffffc3931a76fb491d5ec0c"
     }
   ]
 }

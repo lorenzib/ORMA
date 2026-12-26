@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ca-di-zocc-pian-della-mussa",
   "name": "Pian della Mussa from Cà di Zocc",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:07.714Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.164Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 375035,
+  "packageBytes": 375036,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87577,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pian della Mussa from Cà di Zocc safety information",
       "url": "safety.json",
-      "bytes": 1721,
-      "sha256": "9026a5737b91bdbd7b2121cdecf7362b95225013884fcdb91807b068e50d95fb"
+      "bytes": 1722,
+      "sha256": "4234f5645aa5402a95b85edfc50adea4c5d1c4110a4f16bb7add3516ed765fb5"
     }
   ]
 }

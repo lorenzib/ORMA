@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-des-plaines-villemus",
   "name": "Ravin des Plaines loop from Villemus",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T05:13:13.159Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.849Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317525,
@@ -233,7 +233,7 @@
       "label": "Ravin des Plaines loop from Villemus safety information",
       "url": "safety.json",
       "bytes": 2432,
-      "sha256": "014347b2a9d417f4cbdf50bc1ba95530fb14845683272c9362500a8f01f2b9f2"
+      "sha256": "f77ad1305eaf05603c3c4b1c66cc8e2d8fda96a55fd9a4c7a368bb9afa1f063e"
     }
   ]
 }

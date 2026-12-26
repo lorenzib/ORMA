@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cane-corni-della-torre",
   "name": "Corni della Torre from Canè",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:35.457Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.552Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 485972,
+  "packageBytes": 485973,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25336,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Corni della Torre from Canè safety information",
       "url": "safety.json",
-      "bytes": 1673,
-      "sha256": "d8a2e1163fdbac73b437badbaed4ca8d7dda7926a4923217d464309bb4c2dfa2"
+      "bytes": 1674,
+      "sha256": "5b336106a68513fbddcf226dfe1354d84edb67008e0497dfb770f71c1ba3dd42"
     }
   ]
 }

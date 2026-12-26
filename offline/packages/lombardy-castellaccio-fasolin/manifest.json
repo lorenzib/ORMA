@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-castellaccio-fasolin",
   "name": "Fasolin from Castellaccio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:34:36.736Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.121Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 351272,
+  "packageBytes": 351273,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20389,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fasolin from Castellaccio safety information",
       "url": "safety.json",
-      "bytes": 1660,
-      "sha256": "4bdab91536dc797acb7ef6d9fe81f9a7e859bd0bb30f74a62d6c1511d8c899d0"
+      "bytes": 1661,
+      "sha256": "91943f4a2ffb0ba6a9a8dc8a5e7e48669e583a96f1d3105072e07d64b453524a"
     }
   ]
 }

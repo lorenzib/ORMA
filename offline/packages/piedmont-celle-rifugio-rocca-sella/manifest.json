@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-celle-rifugio-rocca-sella",
-  "name": "Rifugio Rocca Sella from Celle",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:39.705Z",
+  "name": "Celle to the path 571 junction near Le Muande",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.276Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 653661,
+  "packageBytes": 653741,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.12815,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Rifugio Rocca Sella from Celle OSM offline map",
+      "label": "Celle to the path 571 junction near Le Muande OSM offline map",
       "url": "map.svg",
-      "bytes": 253605,
-      "sha256": "75c7c1a426d72a9e31b528eb60c41500ee21b5978c3b8ecef6d641862e2819df"
+      "bytes": 253635,
+      "sha256": "d13c9c725b5e8d7fdd5f905d7ab1e63e6056fa970e32a8ba576cdcf2e48edf0d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Rifugio Rocca Sella from Celle route",
+      "label": "Celle to the path 571 junction near Le Muande route",
       "url": "route.geojson",
-      "bytes": 59731,
-      "sha256": "1200033a444db0c857db67b3e9cf36bdfff51f000fe9ecc0b50bef1b793e65cf"
+      "bytes": 59746,
+      "sha256": "27a80d34fa30d34f8e6f711091403f3add975063af7dbd800f8640ebfc363a22"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Rifugio Rocca Sella from Celle routable footpath corridor",
+      "label": "Celle to the path 571 junction near Le Muande routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 216446,
       "sha256": "98e215b27a34cb01690481d772115704bc154ca24e86a99c3db9d55b1ca0f659"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Rifugio Rocca Sella from Celle stored route elevation profile",
+      "label": "Celle to the path 571 junction near Le Muande stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 998,
       "sha256": "18d0818ca47cc3549dcc43043e65275a6199274b22c321675ed68cf321135c21"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Rifugio Rocca Sella from Celle safety information",
+      "label": "Celle to the path 571 junction near Le Muande safety information",
       "url": "safety.json",
-      "bytes": 1648,
-      "sha256": "f704e0f75d6c3ebf5539ea471c25d3a891b8c2985d5acd37b54f5f872628cd72"
+      "bytes": 1683,
+      "sha256": "70c887731fc0f053d0e02de3761f16eaba46265500dba148b7d3c575954ce5a0"
     }
   ]
 }

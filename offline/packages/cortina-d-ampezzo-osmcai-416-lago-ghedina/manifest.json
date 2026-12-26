@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-416-lago-ghedina",
   "name": "Lago Ghedina from Brite de Val",
-  "version": "2026.12.20-beta.2",
-  "generatedAt": "2026-12-20T04:45:49.791Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.527Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 288256,
@@ -233,7 +233,7 @@
       "label": "Lago Ghedina from Brite de Val safety information",
       "url": "safety.json",
       "bytes": 1761,
-      "sha256": "2d848191525cbda4257dd1cc74df83c190c3e7cc31aa84b2768bd9e65cfccc4f"
+      "sha256": "ae67b5a805d9262823834aedf935c9424e667e26d0bcf90ceddfc9963e68cea0"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-baux-le-peyssier",
-  "name": "Le Peyssier from Les Baux",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:31.412Z",
+  "name": "Serre la Gerle from Le Peyssier",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.081Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 257754,
+  "packageBytes": 257793,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.56851,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Le Peyssier from Les Baux OSM offline map",
+      "label": "Serre la Gerle from Le Peyssier OSM offline map",
       "url": "map.svg",
-      "bytes": 82156,
-      "sha256": "7d521d160fd49b19845df3093fbbf676ae43086786573509bb5573e53dc112ec"
+      "bytes": 82168,
+      "sha256": "cd921aadfe338bd72b631a690debe97e07b49bcf05f18ae34fe6acfc6feedb44"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Le Peyssier from Les Baux route",
+      "label": "Serre la Gerle from Le Peyssier route",
       "url": "route.geojson",
-      "bytes": 7901,
-      "sha256": "c4fae8575b653c11f40aab3ea797df94b2cebd0059bdc53a17e82e962d52b961"
+      "bytes": 7907,
+      "sha256": "0c0de8879ed69bc084706bc343e5c66bb0f8a29690b2e59628c1663df8f031b9"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Le Peyssier from Les Baux routable footpath corridor",
+      "label": "Serre la Gerle from Le Peyssier routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 43960,
       "sha256": "c7451e42d85eb2f593eb7997e1747a238ad45bee39ae08eabf385f5f1724f8bf"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Le Peyssier from Les Baux stored route elevation profile",
+      "label": "Serre la Gerle from Le Peyssier stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 894,
       "sha256": "8a5363999f17acee0ef7e67feddb5db7a5f3cad2836c273eb7d9300e5c8f6eae"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Le Peyssier from Les Baux safety information",
+      "label": "Serre la Gerle from Le Peyssier safety information",
       "url": "safety.json",
-      "bytes": 1610,
-      "sha256": "73cf08d864bb5de9d606fecf987d839e9e890c49b0b3368c1fca8e0d3d615e9d"
+      "bytes": 1631,
+      "sha256": "fec203c8bf5fea2a0688abec01cc9823207975e6a5a5b3091a27ec9c378e70e4"
     }
   ]
 }

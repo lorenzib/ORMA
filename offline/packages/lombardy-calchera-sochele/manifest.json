@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-calchera-sochele",
   "name": "Söchèle from Calchera",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:28.065Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.325Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 756647,
+  "packageBytes": 756648,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85109,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Söchèle from Calchera safety information",
       "url": "safety.json",
-      "bytes": 1631,
-      "sha256": "bcd4cb69d3345e4974ad943649f3c3d155e871ae8d36e31bf8c519a76755f538"
+      "bytes": 1632,
+      "sha256": "d5b94c6304b051901cb21338302099cc4c66ff48a78a32e9b004af581926da42"
     }
   ]
 }

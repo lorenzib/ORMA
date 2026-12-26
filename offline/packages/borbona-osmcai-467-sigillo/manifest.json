@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "borbona-osmcai-467-sigillo",
-  "name": "Sigillo from Vallemare",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:49:25.640Z",
+  "name": "Vallemare from Sigillo",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.997Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 598388,
+  "packageBytes": 598382,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.47952,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sigillo from Vallemare OSM offline map",
+      "label": "Vallemare from Sigillo OSM offline map",
       "url": "map.svg",
       "bytes": 409554,
-      "sha256": "d6edaf9b041abd2d612791b3835388f3162a778187520d0beb9b47c85e2b03cc"
+      "sha256": "9e5a09b38a2648fc3f33bdf7af1583347ce19e0820a96dca6638e9fbd72af31d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sigillo from Vallemare route",
+      "label": "Vallemare from Sigillo route",
       "url": "route.geojson",
       "bytes": 22089,
-      "sha256": "688a97e38c1eb8af99ae4b744644d8bef81e77368feff28839dc95a2dbe94559"
+      "sha256": "cb0eb41804586129723c268e812fec06c7af7ecb6a32ea320978e56c718a3bf6"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sigillo from Vallemare routable footpath corridor",
+      "label": "Vallemare from Sigillo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42262,
       "sha256": "38330d5a2bb0917cfb0932dcdecd43aa94a0e201d6fba3f13093310ac8a75342"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sigillo from Vallemare stored route elevation profile",
+      "label": "Vallemare from Sigillo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 923,
       "sha256": "cd2817877fd2af89c5b6af0fc8369a65c3410ffd7d725250632745a0e6af65fd"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sigillo from Vallemare safety information",
+      "label": "Vallemare from Sigillo safety information",
       "url": "safety.json",
-      "bytes": 2327,
-      "sha256": "3eaa5024b40513a84ea0744b7dc7f95febd2684b9e2ead8bc3a3e4b7554dac6a"
+      "bytes": 2321,
+      "sha256": "61e96133f95f47c9187fb8f517e42b37df537ce388ecd3cd12c2f335843df877"
     }
   ]
 }

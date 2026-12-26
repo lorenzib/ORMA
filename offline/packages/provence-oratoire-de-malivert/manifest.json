@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-oratoire-de-malivert",
   "name": "Oratoire de Malivert from the Parking du Puits d’Auzon",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:25.458Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.458Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 264894,
@@ -233,7 +233,7 @@
       "label": "Oratoire de Malivert from the Parking du Puits d’Auzon safety information",
       "url": "safety.json",
       "bytes": 2635,
-      "sha256": "9d6d86e8e20a1cb4f33369013a0ecbf317bcca6986d1ebd3ceea90736c642f42"
+      "sha256": "0af3be8754fe062f593bd8be69ebc4af995dc50f569211afb9485b2c760fac16"
     }
   ]
 }

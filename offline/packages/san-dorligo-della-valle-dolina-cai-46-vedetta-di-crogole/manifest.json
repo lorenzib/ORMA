@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole",
   "name": "Vedetta di Crogole from Rifugio Premuda",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:30:24.105Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.566Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 682367,
@@ -233,7 +233,7 @@
       "label": "Vedetta di Crogole from Rifugio Premuda safety information",
       "url": "safety.json",
       "bytes": 2333,
-      "sha256": "f328ad37013194185bd451246094dda53fa7ba5d9e24703e2dd5350feb3e16c0"
+      "sha256": "59d31ae784497cbc71630f89bf86f09c743f71124a4e5ab11a23696f2a4951cf"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.907697,
     "lng": 9.895068,
-    "label": "Scala della Forcella, where path 240B starts"
+    "label": "Rifugio Monte Vaccaro, where path 240B starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Scala della Forcella to Rifugio Monte Vaccaro": "Da Scala della Forcella al Rifugio Monte Vaccaro",
-    "Scala della Forcella, where path 240B starts": "Scala della Forcella, dove parte il sentiero 240B",
+    "Rifugio Monte Vaccaro to Scala della Forcella": "Da Rifugio Monte Vaccaro a Scala della Forcella",
+    "Rifugio Monte Vaccaro, where path 240B starts": "Rifugio Monte Vaccaro, dove parte il sentiero 240B",
     "About 2.2 km of path 240B is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,2 km del sentiero 240B sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
     "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }

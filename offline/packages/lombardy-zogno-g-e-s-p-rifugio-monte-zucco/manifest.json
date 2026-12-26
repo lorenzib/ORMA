@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zogno-g-e-s-p-rifugio-monte-zucco",
   "name": "G.E.S.P. Rifugio Monte Zucco from Zogno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:43:21.760Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.176Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1106776,
+  "packageBytes": 1106777,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79144,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "G.E.S.P. Rifugio Monte Zucco from Zogno safety information",
       "url": "safety.json",
-      "bytes": 1951,
-      "sha256": "2e0ab56940be36d89594013efaf4c2943240ff83ebbf9ed9f2727c872ca2a7d6"
+      "bytes": 1952,
+      "sha256": "d3d5bbdefc03294e98b925a6a188f0876081a9b82fd672dd5499b5c628eca5cb"
     }
   ]
 }

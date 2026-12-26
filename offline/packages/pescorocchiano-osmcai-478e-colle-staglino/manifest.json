@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pescorocchiano-osmcai-478e-colle-staglino",
   "name": "Colle Staglino from Santa Lucia Giove Rotondo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:21:35.156Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 252720,
+  "packageBytes": 252719,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.17552,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle Staglino from Santa Lucia Giove Rotondo safety information",
       "url": "safety.json",
-      "bytes": 2001,
-      "sha256": "2822fcab553262c1879bfa43779355c01121f4b56e6cbc7ac3b0c211bfcbab6b"
+      "bytes": 2000,
+      "sha256": "a37b0a1a3803f91f6c979950a3750890bca539a3927ca32de18ac5b57be40272"
     }
   ]
 }

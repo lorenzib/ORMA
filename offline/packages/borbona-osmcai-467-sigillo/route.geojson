@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "borbona-osmcai-467-sigillo",
       "properties": {
-        "name": "Sigillo from Vallemare",
+        "name": "Vallemare from Sigillo",
         "distanceKm": 6.6,
         "ascentM": 417,
         "durationHours": 3.05,

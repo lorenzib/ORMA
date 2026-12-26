@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-molini-corone",
   "name": "Corone from Molini",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:51.304Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.573Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 567084,
+  "packageBytes": 567085,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86642,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Corone from Molini safety information",
       "url": "safety.json",
-      "bytes": 1931,
-      "sha256": "a5ebc91ac7c8b9601ab370e020c0cc5d08d1c64096f451d82331ff1ba0a60584"
+      "bytes": 1932,
+      "sha256": "d1478f1f24bc89f53b8f747a023ba5512007bd65ee1dffbf769e8ddf9c32e5d1"
     }
   ]
 }

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi",
   "Botanical hill path, quiet lanes at the start": "Sentiero botanico in collina, stradine tranquille alla partenza",
   "The village centre of Bras-d’Asse, the published start": "Il centro del paese di Bras-d’Asse, la partenza ufficiale",
-  "Route map of Vieux-Bras from Bras-d’Asse: its line and its climb, drawn by ORMA": "Mappa del percorso Vieux-Bras da Bras-d’Asse: il tracciato e la salita, disegnati da ORMA",
-  "No shade: an open hillside path.": "Niente ombra: un sentiero su un pendio aperto.",
+  "A calm river bends between pebble banks, with autumn trees behind.": "Un fiume calmo curva tra rive di ciottoli, con alberi autunnali sullo sfondo.",
+  "Little shade (about 30%): some trees along the way; most of the hillside path is open.": "Poca ombra (circa il 30%): qualche albero lungo il percorso; gran parte del sentiero sul pendio è aperta.",
   "Start in the centre of the village of Bras-d’Asse, the board’s start.": "Parti dal centro del paese di Bras-d’Asse, la partenza indicata dal Département.",
   "From the village centre follow the Route des Oraisonis and the Chemin du Brusquet to the start of the Chemin du Vieux Village. This botanical path climbs over grass, rock and earth past the Saint-Nicolas wayside shrine (about km 0.4) to the old village of Vieux-Bras and the église Saint-Nicolas-de-Myre (about km 1.1), with wide views. Come back the same way.": "Dal centro del paese segui la Route des Oraisonis e il Chemin du Brusquet fino all’inizio del Chemin du Vieux Village. Questo sentiero botanico sale su erba, roccia e terra oltre l’edicola di Saint-Nicolas (circa al km 0,4) fino al vecchio borgo di Vieux-Bras e all’église Saint-Nicolas-de-Myre (circa al km 1,1), con ampi panorami. Torna per la stessa via.",
   "Route des Oraisonis; Chemin du Brusquet; Chemin du Vieux Village up past the Saint-Nicolas shrine to Vieux-Bras and its church; back the same way.": "Route des Oraisonis; Chemin du Brusquet; Chemin du Vieux Village su oltre l’edicola di Saint-Nicolas fino a Vieux-Bras e alla sua chiesa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Asse river at Bras-d’Asse, near the walk": "Il fiume Asse a Bras-d’Asse, vicino al percorso"
 });

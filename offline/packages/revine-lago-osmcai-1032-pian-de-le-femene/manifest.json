@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "revine-lago-osmcai-1032-pian-de-le-femene",
   "name": "Pian de le Femene from Revine Lago",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:08:43.964Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.511Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 606555,
@@ -233,7 +233,7 @@
       "label": "Pian de le Femene from Revine Lago safety information",
       "url": "safety.json",
       "bytes": 1982,
-      "sha256": "888799785e5e87e69acbb41abf583926e3e64ac414f0df9201c9d3905031ed7e"
+      "sha256": "8efe50de304ba65d90193e2539bb72c60344d0a55a59979a70f244abe32581c9"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-isola-tesa-567",
   "name": "Tesa from Isola",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:24:24.865Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.140Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 559438,
+  "packageBytes": 559437,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.03908,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tesa from Isola safety information",
       "url": "safety.json",
-      "bytes": 1581,
-      "sha256": "1d32992aad7118f08a7ccf829805cc43afe1e4111533bf70e43864c630b20462"
+      "bytes": 1580,
+      "sha256": "934e91cfb18b64c2095388628d93ef5a1417c93fc3951e669ab1dc4d121cba5b"
     }
   ]
 }

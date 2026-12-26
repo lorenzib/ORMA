@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-le-creux-du-verney-la-suandaz",
   "name": "La Suandaz from Le Creux du Verney",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:09:09.254Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.842Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318571,
+  "packageBytes": 318572,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10755,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Suandaz from Le Creux du Verney safety information",
       "url": "safety.json",
-      "bytes": 1681,
-      "sha256": "1e8ada605fe08e3f67b97b0526e96dcc89186f2f25b11f746f94695a3c83ad83"
+      "bytes": 1682,
+      "sha256": "8072c7c178c9861e553a2e515e456da32907af59ced521617d22b731313f08ab"
     }
   ]
 }

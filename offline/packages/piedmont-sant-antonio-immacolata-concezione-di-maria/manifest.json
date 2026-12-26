@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-sant-antonio-immacolata-concezione-di-maria",
-  "name": "Immacolata Concezione di Maria from Sant'Antonio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:03.274Z",
+  "name": "Amburnet from Sant'Antonio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.250Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 395425,
+  "packageBytes": 395316,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.1187,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Immacolata Concezione di Maria from Sant'Antonio OSM offline map",
+      "label": "Amburnet from Sant'Antonio OSM offline map",
       "url": "map.svg",
-      "bytes": 144562,
-      "sha256": "ff9c7f0a0211f0b73e548ce1305f9abf7ecc8614531c387248f72f45b549e378"
+      "bytes": 144518,
+      "sha256": "e55e99e75c59f3bd41e729282ab05a86653a31dff387b0a03d3d251031b12aaf"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Immacolata Concezione di Maria from Sant'Antonio route",
+      "label": "Amburnet from Sant'Antonio route",
       "url": "route.geojson",
-      "bytes": 27291,
-      "sha256": "879d3f57c310ae74e982bccd1d85fe8f384d134af3f788bc30628b6ff0d62952"
+      "bytes": 27269,
+      "sha256": "0bf7c07a7791355f2a91eb2761a512428807bb678fc538a73e2ffecbbabb1ea3"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Immacolata Concezione di Maria from Sant'Antonio routable footpath corridor",
+      "label": "Amburnet from Sant'Antonio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 99257,
       "sha256": "5f685d429ad0f5b28cc1cd3be7df7d57b2fa5eb8640369b29864be7338b41dcc"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Immacolata Concezione di Maria from Sant'Antonio stored route elevation profile",
+      "label": "Amburnet from Sant'Antonio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 965,
       "sha256": "fbc4040b1a52df372a40c6d0983758d208535ba1f300301849228143a2273cdf"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Immacolata Concezione di Maria from Sant'Antonio safety information",
+      "label": "Amburnet from Sant'Antonio safety information",
       "url": "safety.json",
-      "bytes": 2117,
-      "sha256": "78db0ed9c9e1090552d9c6db78a9c6c881dde468d114a7791dfc32ec7ecb4c13"
+      "bytes": 2074,
+      "sha256": "6c1e137bf7ba44e163f0e384a382dd6747c19bd7e568de1b6cd0fb8a6067b23f"
     }
   ]
 }

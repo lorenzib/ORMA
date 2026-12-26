@@ -10,7 +10,7 @@
     "highestPointM": 1649,
     "expectedDuration": "1 h 35 min",
     "difficulty": "Moderate",
-    "shadePercent": 32
+    "shadePercent": 17
   },
   "trailhead": {
     "lat": 45.710349,
@@ -19,9 +19,10 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "About 1.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
     "About 250 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
-    "From late autumn to spring the path can hold snow and ice.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -46,6 +47,6 @@
     "The car park at Novezza": "Il parcheggio di Novezza",
     "About 1.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
     "About 250 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 250 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
-    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
   }
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-crocetta-percorso-dell-acqua",
   "name": "Percorso dell'acqua",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:12:58.381Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.681Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 772085,
+  "packageBytes": 772086,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9261,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Percorso dell'acqua safety information",
       "url": "safety.json",
-      "bytes": 1828,
-      "sha256": "981c2c81f11f9cb2d3e643bdb9d79327c616178e009c49b3c5a94f56601374b8"
+      "bytes": 1829,
+      "sha256": "08e7071477ceca44d2f81e150e46709696d7d8481f737fa0bc211c59726a5ee6"
     }
   ]
 }

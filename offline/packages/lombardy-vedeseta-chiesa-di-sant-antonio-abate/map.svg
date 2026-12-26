@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
-  <title id="title">Chiesa di Sant'Antonio Abate from Vedeseta offline trail map</title>
-  <desc id="desc">A locally rendered OpenStreetMap basemap with the Chiesa di Sant'Antonio Abate from Vedeseta route, surrounding paths, roads and useful points.</desc>
+  <title id="title">Vedeseta to the path 156 junction near Avolasio offline trail map</title>
+  <desc id="desc">A locally rendered OpenStreetMap basemap with the Vedeseta to the path 156 junction near Avolasio route, surrounding paths, roads and useful points.</desc>
   <defs>
     <filter id="route-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1d2d25" flood-opacity=".35"/></filter>
   </defs>

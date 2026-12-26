@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-clue-de-la-melle-senez",
   "name": "Clue and Chapelle de la Melle from Senez",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:31:14.422Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.471Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 456291,
@@ -233,7 +233,7 @@
       "label": "Clue and Chapelle de la Melle from Senez safety information",
       "url": "safety.json",
       "bytes": 2813,
-      "sha256": "e579d901648c130d778caa503b46d736f5683d07a965b0eef3e386e656e67ea3"
+      "sha256": "19d9548a8e6350b3506cb24db785fbdaa17ed712b1e9f3fbf6211c9db24219f2"
     }
   ]
 }

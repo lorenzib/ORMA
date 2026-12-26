@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-la-forestiere-seyne",
   "name": "Ravin des Clapes from the Maison forestière de Bellevue",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:31:31.905Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.149Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 340976,
+  "packageBytes": 340975,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.35481,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ravin des Clapes from the Maison forestière de Bellevue safety information",
       "url": "safety.json",
-      "bytes": 2519,
-      "sha256": "1ac04173aa7ca177c364590560f79cc834db75a61a584f8449eef13fabd088e0"
+      "bytes": 2518,
+      "sha256": "36cb2bcbb7dce8cbaa86a88a7ab2a6f349c6693f7ac731b15b0fc89eb866dc19"
     }
   ]
 }

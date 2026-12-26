@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-codogna-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from Codogna",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T16:14:31.697Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.162Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1994968,
+  "packageBytes": 1994895,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.02754,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Rocco from Codogna safety information",
       "url": "safety.json",
-      "bytes": 2086,
-      "sha256": "584d425d4f75dc7c763853a3618739da32d598a5c4c28d5238059debb170dd51"
+      "bytes": 2013,
+      "sha256": "d20425422be8f2543fe43c05359520e85cb58a4f22b68bd55d8fb234760307b0"
     }
   ]
 }

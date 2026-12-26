@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "itri-osmcai-949-santuario-madonna-della-civita",
   "name": "Santuario Madonna della Civita from Contrada Raino",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:11:01.868Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.249Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 220092,
+  "packageBytes": 219723,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.31367,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santuario Madonna della Civita from Contrada Raino safety information",
       "url": "safety.json",
-      "bytes": 2104,
-      "sha256": "b89cda1943cdec401ddeade10a55c8f9d9633126f9aa6c76fe19b141b7da0f67"
+      "bytes": 1735,
+      "sha256": "60c8cc0bc70fe1d3acbfc5da366d09fda3a71e41df7f4b1422a83094cb0b46fc"
     }
   ]
 }

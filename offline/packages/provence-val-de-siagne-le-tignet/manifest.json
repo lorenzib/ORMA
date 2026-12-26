@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-val-de-siagne-le-tignet",
   "name": "Val de Siagne loop from Le Tignet",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:03:17.084Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.444Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 637836,
@@ -233,7 +233,7 @@
       "label": "Val de Siagne loop from Le Tignet safety information",
       "url": "safety.json",
       "bytes": 3089,
-      "sha256": "dcdbb0ed5339dc9aad6d70ec113a72834a2e46fed306e81ecda3da785c119b2e"
+      "sha256": "19b7252c6ad9e29b4e13a460a5ad96fd708222b92587e4283aab9be6dce01543"
     }
   ]
 }

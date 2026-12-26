@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tre-capitelli-passo-di-costa-verde",
   "name": "Passo di Costa Verde from Tre Capitelli",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:29:53.407Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.746Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 346205,
+  "packageBytes": 346132,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74762,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di Costa Verde from Tre Capitelli safety information",
       "url": "safety.json",
-      "bytes": 1768,
-      "sha256": "e200c071414abbe4394a39a42541a383ff112a0fcdb67b8d8e220a743fcc97e3"
+      "bytes": 1695,
+      "sha256": "910c514f3125ff6298595f9fff66ce7c0585ce5eedc4756b2a7eb658828f26af"
     }
   ]
 }

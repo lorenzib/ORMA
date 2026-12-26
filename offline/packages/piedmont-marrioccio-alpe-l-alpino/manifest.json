@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-marrioccio-alpe-l-alpino",
   "name": "Alpe l'Alpino from Marrioccio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:27:27.590Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.331Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 517348,
@@ -233,7 +233,7 @@
       "label": "Alpe l'Alpino from Marrioccio safety information",
       "url": "safety.json",
       "bytes": 1572,
-      "sha256": "28ad828561c54c1b979557ff052ce226d6215a22f947735da73d40e19bae268e"
+      "sha256": "a556f4ef135b5153d1fd8c71e4c82d9b3efaa9abfb8b72a37894bfad2d671919"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Valli, where path 118 starts": "Valli, dove parte il sentiero 118",
-  "Route map of Valli to Piazza ai Lecci: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valli a Piazza ai Lecci: il tracciato e la salita, disegnati da ORMA",
+  "A brick and stone hermitage with a tower and cypresses among dark wooded hills": "Un eremo in mattoni e pietra con una torre e cipressi, tra colline boscose scure",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Valli. Path 118 starts here: follow its red and white waymarks.": "Parti da Valli. Il sentiero 118 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 118 to Piazza ai Lecci. Come back the same way.": "Segui i segnavia del sentiero 118 fino a Piazza ai Lecci. Torna per la stessa via.",
   "Path 118 waymarks from Valli; Piazza ai Lecci; back the same way.": "Segnavia del sentiero 118 da Valli; Piazza ai Lecci; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hermitage of Lecceto among its woods, near the walk": "L’eremo di Lecceto tra i boschi, vicino al percorso"
 });

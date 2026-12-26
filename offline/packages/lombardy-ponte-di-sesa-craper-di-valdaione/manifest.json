@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-di-sesa-craper-di-valdaione",
   "name": "Crapèr di Valdaione from Ponte di Sesa",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:38:59.020Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.514Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 468017,
+  "packageBytes": 468018,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86927,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crapèr di Valdaione from Ponte di Sesa safety information",
       "url": "safety.json",
-      "bytes": 1735,
-      "sha256": "65ad262a011e83c25a116cb920aad8e180a4fe5dfedc88e70a1f76ae92f4b81a"
+      "bytes": 1736,
+      "sha256": "4a18a80d9dce3fbb46851eb9583d338ebf818e2c69f27646f5319aa31f7a4eb5"
     }
   ]
 }

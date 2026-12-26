@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-foret-royale-saint-paul-en-foret",
   "name": "Forêt Royale and the Fontcounille valley from the D55 near Saint-Paul-en-Forêt",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:48:28.078Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.296Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 416811,
+  "packageBytes": 416812,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.54354,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forêt Royale and the Fontcounille valley from the D55 near Saint-Paul-en-Forêt safety information",
       "url": "safety.json",
-      "bytes": 2934,
-      "sha256": "69065d10e67f7455c04b02b19d2e64fed2f642749d7724563952aefbe840312e"
+      "bytes": 2935,
+      "sha256": "dcf6bf5266280c00f7c725181e667aeccca50e32f6a5c224fa5a12e1386d9e36"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-airuno-monte-di-san-genesio",
   "name": "Monte di San Genesio from Airuno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:35:06.806Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.732Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 732034,
+  "packageBytes": 731961,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75083,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte di San Genesio from Airuno safety information",
       "url": "safety.json",
-      "bytes": 2019,
-      "sha256": "65bd6120633b4bf5ae0e9d1552a80a33dc70686e04de1c78acd8184bc4d8f1ec"
+      "bytes": 1946,
+      "sha256": "9932df4e93315927e782dea6d0b951fc754e8a8e8aca601ad93a1016b5559708"
     }
   ]
 }

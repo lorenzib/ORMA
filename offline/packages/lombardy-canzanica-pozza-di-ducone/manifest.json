@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-canzanica-pozza-di-ducone",
   "name": "Pozza di Ducone from Canzanica",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:47:44.639Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.057Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 405130,
+  "packageBytes": 405057,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69026,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pozza di Ducone from Canzanica safety information",
       "url": "safety.json",
-      "bytes": 1769,
-      "sha256": "36cded9640f31f6573183c34ca6cd8dd2fd96694805bcce99d5ca6d3a5ae6ac0"
+      "bytes": 1696,
+      "sha256": "16a368cc0a95b75b255c5f62f30c9d5a15e276505464c09ecbf7c2db5d425b4f"
     }
   ]
 }

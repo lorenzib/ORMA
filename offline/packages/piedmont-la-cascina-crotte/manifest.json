@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-la-cascina-crotte",
   "name": "Crotte from La Cascina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:13:22.593Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.590Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359300,
+  "packageBytes": 359301,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.08601,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crotte from La Cascina safety information",
       "url": "safety.json",
-      "bytes": 1650,
-      "sha256": "d2ff71b89badf4d9682c945e692b8db439bbdb8d8c4da407bea9bdaf7c5ed9d2"
+      "bytes": 1651,
+      "sha256": "4ef662422d1af7708c9ac715d80f4cb3c470942de4ee152f7635e21a403f1bd1"
     }
   ]
 }

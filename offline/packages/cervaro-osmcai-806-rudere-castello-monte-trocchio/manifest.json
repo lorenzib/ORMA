@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cervaro-osmcai-806-rudere-castello-monte-trocchio",
   "name": "Castello di Monte Trocchio from Santa Lucia, Cervaro",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T19:05:38.845Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.048Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 220746,
+  "packageBytes": 220747,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.45487,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Castello di Monte Trocchio from Santa Lucia, Cervaro safety information",
       "url": "safety.json",
-      "bytes": 1743,
-      "sha256": "b486fdd0be76bce68fa3a58bb4268b84209854e3954d71d3f741de1eed480142"
+      "bytes": 1744,
+      "sha256": "3b1ae72d33c5374d0062d97d3bcc75d79559800e46619fd627a5f5a16d9a6b18"
     }
   ]
 }

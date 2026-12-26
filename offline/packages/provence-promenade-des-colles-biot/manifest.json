@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-promenade-des-colles-biot",
   "name": "Promenade des Colles loop from the Chemin de Vallauris",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:17.196Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.219Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 506069,
@@ -233,7 +233,7 @@
       "label": "Promenade des Colles loop from the Chemin de Vallauris safety information",
       "url": "safety.json",
       "bytes": 3390,
-      "sha256": "ad82028670180bec921b8288c7093d132cca43d7a4f50b6d6bb3593475880239"
+      "sha256": "8833453f664a938ac01dd933a8246fa85181466518789dcad4ec7449e5cfea34"
     }
   ]
 }

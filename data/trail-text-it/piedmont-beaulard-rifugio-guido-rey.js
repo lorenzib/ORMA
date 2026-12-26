@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Beaulard, Oulx, where waymarked path 702 starts": "Beaulard, Oulx, dove parte il sentiero 702",
-  "Route map of Rifugio Guido Rey from Beaulard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Beaulard al Rifugio Guido Rey: il tracciato e la salita, disegnati da ORMA",
+  "A village in a green valley below dense forest and grey rocky summits": "Un paese in una valle verde sotto fitti boschi e cime di roccia grigia",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Beaulard (Oulx), at about 1,196 m; there is a car park. The red and white signs for waymarked path 702 start here.": "Parti da Beaulard (Oulx), a circa 1.196 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 702.",
   "Follow the signs for waymarked path 702 past Grangia Pleynet to Rifugio Guido Rey. Come back the same way.": "Segui i segnavia del sentiero 702 passando per Grangia Pleynet fino al Rifugio Guido Rey. Torna per la stessa via.",
   "Waymarked path 702 signs at Beaulard; Grangia Pleynet; Rifugio Guido Rey; back the same way.": "Segnavia del sentiero 702 a Beaulard; Grangia Pleynet; Rifugio Guido Rey; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Beaulard below its forests and rocky peaks, where the walk starts": "Beaulard sotto i boschi e le cime rocciose, dove parte il percorso"
 });

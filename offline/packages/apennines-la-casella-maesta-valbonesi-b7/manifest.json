@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-la-casella-maesta-valbonesi-b7",
   "name": "Maestà Valbonesi from La Casella",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:10:46.388Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.027Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 622887,
+  "packageBytes": 622886,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.88624,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Maestà Valbonesi from La Casella safety information",
       "url": "safety.json",
-      "bytes": 1677,
-      "sha256": "cf4b42e884324698d43e2ef7380a4f566f18a39563f668f664da14ab6082f15b"
+      "bytes": 1676,
+      "sha256": "4ab4783ef4692a835ee1fb9bea6236dc013cac2a9ae2e98bc10b37472fc0694b"
     }
   ]
 }

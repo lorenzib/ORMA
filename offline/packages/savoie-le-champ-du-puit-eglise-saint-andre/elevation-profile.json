@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-champ-du-puit-eglise-saint-andre",
+  "distanceKm": 3.6,
+  "ascentM": 326,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 625
+    },
+    {
+      "km": 0.3,
+      "elev": 686
+    },
+    {
+      "km": 0.6,
+      "elev": 745
+    },
+    {
+      "km": 0.8,
+      "elev": 815
+    },
+    {
+      "km": 1.1,
+      "elev": 869
+    },
+    {
+      "km": 1.4,
+      "elev": 905
+    },
+    {
+      "km": 1.6,
+      "elev": 917
+    },
+    {
+      "km": 1.9,
+      "elev": 920
+    },
+    {
+      "km": 2,
+      "elev": 931
+    },
+    {
+      "km": 2.1,
+      "elev": 916
+    },
+    {
+      "km": 2.4,
+      "elev": 888
+    },
+    {
+      "km": 2.7,
+      "elev": 818
+    },
+    {
+      "km": 2.9,
+      "elev": 770
+    },
+    {
+      "km": 3.2,
+      "elev": 707
+    },
+    {
+      "km": 3.5,
+      "elev": 642
+    },
+    {
+      "km": 3.6,
+      "elev": 625
+    }
+  ]
+}

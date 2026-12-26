@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-salmezza-forcella-monte-di-nese",
-  "name": "Forcella Monte di Nese from Salmezza",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:44:04.026Z",
+  "name": "Forcella Monte di Nese from Nese",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.687Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 789966,
+  "packageBytes": 789934,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74529,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Forcella Monte di Nese from Salmezza OSM offline map",
+      "label": "Forcella Monte di Nese from Nese OSM offline map",
       "url": "map.svg",
-      "bytes": 448436,
-      "sha256": "e2ae6085acbdb42342cd0eefd90b14b9ad48f8a0e4357c1819446b83d510974d"
+      "bytes": 448428,
+      "sha256": "276b049d9ae664b139af800769afbc9124c59a67ee68e3ec89a7b599a630e333"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Forcella Monte di Nese from Salmezza route",
+      "label": "Forcella Monte di Nese from Nese route",
       "url": "route.geojson",
-      "bytes": 54502,
-      "sha256": "086d1e946c615f5c7a29cccf75d52b1ad1d04e5fd032d8f5eccc1cf207ac583d"
+      "bytes": 54498,
+      "sha256": "a24c457b90b57fb166fe6951bbc506ba4e68d05a253557f4a1993a28e946a966"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Forcella Monte di Nese from Salmezza routable footpath corridor",
+      "label": "Forcella Monte di Nese from Nese routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 163119,
       "sha256": "729adb18053c053fc94cb09985835db7e68f7507e78de3b1745a20819792cc02"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Forcella Monte di Nese from Salmezza stored route elevation profile",
+      "label": "Forcella Monte di Nese from Nese stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 935,
       "sha256": "1ab670fc894a5be685aa4891cb5f937f98b9c77d3243d09279f20b99906ac10c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Forcella Monte di Nese from Salmezza safety information",
+      "label": "Forcella Monte di Nese from Nese safety information",
       "url": "safety.json",
-      "bytes": 1741,
-      "sha256": "30967f23c64ba7fdad9ce3471f5832b5920b0e6fc8b8af5b598f7954a1fa2a6e"
+      "bytes": 1721,
+      "sha256": "7f3818caad7bea821e43c70063f27cc4a126199e9fc1986b4fbf355aad839a5f"
     }
   ]
 }

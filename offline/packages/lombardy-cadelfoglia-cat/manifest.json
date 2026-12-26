@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cadelfoglia-cat",
   "name": "CAT from Cadelfoglia",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:27:51.440Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.405Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 751843,
+  "packageBytes": 751770,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81471,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "CAT from Cadelfoglia safety information",
       "url": "safety.json",
-      "bytes": 1729,
-      "sha256": "ea5ebcabaa793c136c668412761f85cedf1c25b512bf1b32342b3cfe0b59f0a4"
+      "bytes": 1656,
+      "sha256": "0d821d0f03607eafdec355bfdd013a586dc44a367908a6eaf49adbee191959fe"
     }
   ]
 }

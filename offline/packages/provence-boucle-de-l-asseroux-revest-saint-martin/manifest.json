@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-boucle-de-l-asseroux-revest-saint-martin",
   "name": "Asséroux loop from Le Revest",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:07:51.200Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.322Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 283854,
@@ -233,7 +233,7 @@
       "label": "Asséroux loop from Le Revest safety information",
       "url": "safety.json",
       "bytes": 2471,
-      "sha256": "baa80205ad61a760d4b8a9bc742bffb215a81f9dcb9974f942c0c0b736d4e9fc"
+      "sha256": "5c9d466c76702cff9e148c317e85bec867c668761b536a67f1ac16b0f37bd1aa"
     }
   ]
 }

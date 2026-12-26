@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-roccaccia-poggio-pian-delle-riti-10351437",
   "name": "Poggio Pian delle Riti from Roccaccia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:15:43.485Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.052Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 914041,
@@ -233,7 +233,7 @@
       "label": "Poggio Pian delle Riti from Roccaccia safety information",
       "url": "safety.json",
       "bytes": 1646,
-      "sha256": "77d4310fba5873e678df29da7bb97c8316a2ac06b2cd27ad0e5b51f45435ae10"
+      "sha256": "535792ed296a18117078305305c11296bb005f879aa5d51701cc2bdb356e0bf6"
     }
   ]
 }

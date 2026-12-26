@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-sarledi-lisangorto",
   "name": "Lisangorto from Alpe Sarledi",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T14:00:23.406Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.876Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 270334,
+  "packageBytes": 270335,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93846,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lisangorto from Alpe Sarledi safety information",
       "url": "safety.json",
-      "bytes": 1648,
-      "sha256": "7b9d392f4aac990660ac49a86592a60daa3c20918e2ae0b80e0ea072089b7a8c"
+      "bytes": 1649,
+      "sha256": "041639d224285780424754c6dca2476737f84809cbb00935d68cfcdf33e0bcac"
     }
   ]
 }

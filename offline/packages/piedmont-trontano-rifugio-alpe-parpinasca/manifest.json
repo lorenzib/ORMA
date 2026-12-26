@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-trontano-rifugio-alpe-parpinasca",
   "name": "Rifugio Alpe Parpinasca from Trontano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:41:22.841Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.136Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 742416,
+  "packageBytes": 742417,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10157,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Alpe Parpinasca from Trontano safety information",
       "url": "safety.json",
-      "bytes": 1660,
-      "sha256": "4356d52a56ff023d165b0eeb41ea71986e694ff97aabf5de31a5b584050134b7"
+      "bytes": 1661,
+      "sha256": "a877b85a9afa5c8c3640dcb352ce6c663e5455c06c9b54c7938f52fa84ad630b"
     }
   ]
 }

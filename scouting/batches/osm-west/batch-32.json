@@ -89,8 +89,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Lavenone",
-   "kind": "to-tag",
+   "name": "Monte Zovo",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -128,8 +128,8 @@
   "from": "Lavenone",
   "src": "survey:CAI",
   "id": "lombardy-claone-lavenone",
-  "slug": "lavenone-from-claone",
-  "area": "Claone – Lavenone (Lavenone)",
+  "slug": "monte-zovo-from-claone",
+  "area": "Claone – Monte Zovo (Lavenone)",
   "valley": "Lago d'Idro – Valle Sabbia",
   "parkKeys": [],
   "n2k": [],
@@ -204,7 +204,7 @@
   "e1": 699,
   "roadcut": {
    "side": "start",
-   "cutKm": 1.0,
+   "cutKm": 1,
    "fullKm1": 4.48,
    "walkEnd": "start"
   },
@@ -238,8 +238,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Ponte Maira",
-   "kind": "to-tag"
+   "name": "the path S16 junction near Saretto",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero S16 presso Saretto"
   },
   "via": [
    {
@@ -251,7 +252,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 75,
   "lanePct": 12,
   "mainm": 0,
   "trackPct": 86,
@@ -282,15 +283,17 @@
   "from": "Acceglio, Ponte Maira, bivio CNAS12, CNAS44",
   "src": "survey:CAI",
   "id": "piedmont-olagniers-ponte-maira",
-  "slug": "ponte-maira-from-olagniers",
-  "area": "Olagniers – Ponte Maira (Acceglio)",
+  "slug": "olagniers-to-path-s16-junction-near-saretto",
+  "area": "Olagniers – path S16 junction near Saretto (Acceglio)",
   "valley": "Valle Maira",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Olagniers to the path S16 junction near Saretto",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14533264,
@@ -395,8 +398,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Trappa di Sordevolo",
-   "kind": "to-tag"
+   "name": "the path C19 junction near Alpe Verney",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero C19 presso l’Alpe Verney"
   },
   "via": [],
   "water": [],
@@ -432,15 +436,16 @@
   "from": "Trappa di Sordevolo, bivio BIAC20-BIAC01A",
   "src": "survey:CAI",
   "id": "piedmont-gioset-trappa-di-sordevolo",
-  "slug": "trappa-di-sordevolo-from-gioset",
-  "area": "Gioset – Trappa di Sordevolo (Sordevolo)",
+  "slug": "gioset-to-path-c19-junction-near-alpe-verney",
+  "area": "Gioset – path C19 junction near Alpe Verney (Sordevolo)",
   "valley": "Biella valleys",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Gioset to the path C19 junction near Alpe Verney"
  },
  {
   "rel": 11002736,
@@ -473,7 +478,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 62,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 17,
@@ -512,7 +517,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 6691403,
@@ -1028,7 +1034,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 77,
   "lanePct": 3,
   "mainm": 0,
   "trackPct": 47,
@@ -1067,7 +1073,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 16774918,
@@ -1086,8 +1093,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Susa",
-   "kind": "to-tag"
+   "name": "Piana delle Balme",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [],
   "water": [
@@ -1132,8 +1140,8 @@
   "from": "Susa, bivio TOS831-TOS831A",
   "src": "survey:CAI",
   "id": "piedmont-morelli-susa",
-  "slug": "susa-from-morelli",
-  "area": "Morelli – Susa (Gravere)",
+  "slug": "piana-delle-balme-from-morelli",
+  "area": "Morelli – Piana delle Balme (Gravere)",
   "valley": "Val di Susa",
   "parkKeys": [],
   "n2k": null,
@@ -1159,8 +1167,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Terme di Saint-Vincent",
-   "kind": "to-tag",
+   "name": "Banqueun",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1222,8 +1230,8 @@
   "from": "Terme di Saint-Vincent",
   "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
   "id": "aosta-moron-terme-di-saint-vincent",
-  "slug": "terme-di-saint-vincent-from-moron",
-  "area": "Moron – Terme di Saint-Vincent (Saint-Vincent)",
+  "slug": "banqueun-from-moron",
+  "area": "Moron – Banqueun (Saint-Vincent)",
   "valley": "Ayas – Gressoney",
   "parkKeys": [],
   "n2k": null,
@@ -1360,8 +1368,9 @@
    "parking": true
   },
   "dest": {
-   "name": "Frazione Villa",
-   "kind": "to-tag"
+   "name": "Frazione Borgo",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [
    {
@@ -1378,7 +1387,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 30,
   "lanePct": 26,
   "mainm": 0,
   "trackPct": 0,
@@ -1409,15 +1418,16 @@
   "from": "Crissolo, frazione Villa, bivio CNAV41-CNAV41A",
   "src": "survey:CAI",
   "id": "piedmont-crissolo-frazione-villa",
-  "slug": "frazione-villa-from-crissolo",
-  "area": "Crissolo – Frazione Villa (Crissolo)",
+  "slug": "frazione-borgo-from-crissolo",
+  "area": "Crissolo – Frazione Borgo (Crissolo)",
   "valley": "Valle Po – Varaita",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 19531487,
@@ -1730,7 +1740,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 65,
   "lanePct": 9,
   "mainm": 0,
   "trackPct": 0,
@@ -1771,7 +1781,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 13621011,
@@ -2066,7 +2077,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 38,
   "lanePct": 10,
   "mainm": 65,
   "trackPct": 0,
@@ -2105,6 +2116,7 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  }
 ]

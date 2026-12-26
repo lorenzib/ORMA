@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-margno-alpe-ortighera",
   "name": "Alpe Ortighera from Margno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:38:03.566Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.509Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427912,
+  "packageBytes": 427913,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01818,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Ortighera from Margno safety information",
       "url": "safety.json",
-      "bytes": 1996,
-      "sha256": "0a7ea332ff7a2efe48fa02cbca9c1d73cc41a84e32b6cd544991c5135bba4ef3"
+      "bytes": 1997,
+      "sha256": "199766e3799803620d89af8eeca7f65c57e24848ba958270b07451f0b14e3bb1"
     }
   ]
 }

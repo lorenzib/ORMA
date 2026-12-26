@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lasnigo-chiesa-dei-santi-cosma-e-damiano",
   "name": "Chiesa dei Santi Cosma e Damiano from Lasnigo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:29.439Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.199Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 916444,
@@ -233,7 +233,7 @@
       "label": "Chiesa dei Santi Cosma e Damiano from Lasnigo safety information",
       "url": "safety.json",
       "bytes": 1914,
-      "sha256": "58fbfd3d8e32dd2ecb6b77872ab5a676d1d18e8bcd941c109c84efcf81a6f3de"
+      "sha256": "cc87e8d91d619dfd160c7b4c3578fc93a26f241387b3b1da101840d4cee1a933"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Argentera, where waymarked path P41 starts": "Argentera, dove parte il sentiero P41",
-  "Route map of Lago Superiore di Roburent from Argentera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Argentera al Lago Superiore di Roburent: il tracciato e la salita, disegnati da ORMA",
+  "A mountain lake among green pastures and rocks, with rocky peaks in the distance": "Un lago di montagna tra pascoli verdi e rocce, con cime rocciose in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Argentera, at about 1,697 m; there is a car park. The red and white signs for waymarked path P41 start here.": "Parti da Argentera, a circa 1.697 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero P41.",
   "Follow the signs for waymarked path P41 past San Pietro, La Tinetta, Lago Mediano di Roburent and Le Trune to Lago Superiore di Roburent. Come back the same way.": "Segui i segnavia del sentiero P41 passando per San Pietro, La Tinetta, Lago Mediano di Roburent e Le Trune fino al Lago Superiore di Roburent. Torna per la stessa via.",
   "Waymarked path P41 signs at Argentera; San Pietro; La Tinetta; Lago Mediano di Roburent; Le Trune; Lago Superiore di Roburent; back the same way.": "Segnavia del sentiero P41 ad Argentera; San Pietro; La Tinetta; Lago Mediano di Roburent; Le Trune; Lago Superiore di Roburent; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago Superiore di Roburent, near the walk": "Il Lago Superiore di Roburent, vicino al percorso"
 });

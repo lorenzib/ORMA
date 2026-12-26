@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallepietra-osmcai-683b-colle-campitellino",
+  "distanceKm": 12,
+  "ascentM": 701,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 751
+    },
+    {
+      "km": 0.9,
+      "elev": 769
+    },
+    {
+      "km": 1.8,
+      "elev": 832
+    },
+    {
+      "km": 2.7,
+      "elev": 964
+    },
+    {
+      "km": 3.5,
+      "elev": 1105
+    },
+    {
+      "km": 4.4,
+      "elev": 1278
+    },
+    {
+      "km": 5.3,
+      "elev": 1421
+    },
+    {
+      "km": 6.1,
+      "elev": 1449
+    },
+    {
+      "km": 6.3,
+      "elev": 1420
+    },
+    {
+      "km": 7.1,
+      "elev": 1385
+    },
+    {
+      "km": 8,
+      "elev": 1172
+    },
+    {
+      "km": 8.9,
+      "elev": 1021
+    },
+    {
+      "km": 9.8,
+      "elev": 880
+    },
+    {
+      "km": 10.7,
+      "elev": 795
+    },
+    {
+      "km": 11.7,
+      "elev": 757
+    },
+    {
+      "km": 11.8,
+      "elev": 743
+    },
+    {
+      "km": 12,
+      "elev": 751
+    }
+  ]
+}

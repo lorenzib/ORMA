@@ -10,7 +10,7 @@
     "highestPointM": 1389,
     "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 16
+    "shadePercent": 45
   },
   "trailhead": {
     "lat": 41.938137,
@@ -19,9 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "From late autumn to spring the path can hold snow and ice.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
@@ -46,7 +44,6 @@
     "Vicenna from San Sebastiano": "Vicenna da San Sebastiano",
     "San Sebastiano, where CAI path W5 begins": "San Sebastiano, dove inizia il sentiero CAI W5",
     "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.": "Il Parco Nazionale d’Abruzzo, Lazio e Molise ammette i cani su questo sentiero solo al guinzaglio, e li esclude da molti altri suoi sentieri.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "monte-san-biagio-osmcai-536-mandra-di-riccitiello",
   "name": "Jo Caturo from Mandra di Riccitiello",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:06:38.174Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.866Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 373641,
+  "packageBytes": 373272,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.38401,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Jo Caturo from Mandra di Riccitiello safety information",
       "url": "safety.json",
-      "bytes": 1688,
-      "sha256": "8929753e70c7340a7de097ed7e0a4c657f632576291b61f61298b7e5e7a308f2"
+      "bytes": 1319,
+      "sha256": "55c67fba3d0f68a2fd01d419dc8c10c49def3b8934253963676a3a665ce29708"
     }
   ]
 }

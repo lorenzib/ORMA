@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-toulourenc-saint-leger-du-ventoux",
   "name": "Toulourenc valley heritage path from Saint-Léger-du-Ventoux",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:09:23.301Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.244Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 479990,
+  "packageBytes": 479991,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.19831,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Toulourenc valley heritage path from Saint-Léger-du-Ventoux safety information",
       "url": "safety.json",
-      "bytes": 3256,
-      "sha256": "bcdee5195fc69426d578c6d62821656571da0d86bf95f1ec1e24b56b1865bf00"
+      "bytes": 3257,
+      "sha256": "19d47cc350e56c18ac65f9d77e7f24fa84bfd0e334c846aeb68643658ff35df2"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire",
   "Forest tracks and paths, a wooded ridge": "Piste e sentieri nel bosco, una cresta boscosa",
   "The Col du Fanget (Seyne, Auzet), the published start": "Il Col du Fanget (Seyne, Auzet), la partenza ufficiale",
-  "Route map of Clairière de Fissac loop from the Col du Fanget: its line and its climb, drawn by ORMA": "Mappa del percorso Anello della Clairière de Fissac dal Col du Fanget: il tracciato e la salita, disegnati da ORMA",
-  "Mostly in the shade (about 80%): the walk is in the forest, with open views from the ridge.": "Per lo più all’ombra (circa l’80%): il percorso è nel bosco, con vedute aperte dalla cresta.",
+  "Green and yellow fields and wooded hills, with a line of distant mountains": "Campi verdi e gialli e colline boscose, con una fila di montagne lontane",
+  "In the shade for more than half of the walk (about 60%): the walk is in the forest, with open views from the ridge.": "All’ombra per più di metà del percorso (circa il 60%): il percorso è nel bosco, con vedute aperte dalla cresta.",
   "Start at the Col du Fanget on the D7 above Seyne, the board’s start.": "Parti dal Col du Fanget sulla D7 sopra Seyne, la partenza indicata dal Département.",
   "From the Col du Fanget, follow the route through the forest to the clearing of Fissac, with its shelter and picnic area. From the clearing, come back to the Col du Fanget along the ridge, with a wide view over the Blanche massif.": "Dal Col du Fanget segui il percorso nel bosco fino alla radura di Fissac, con il suo riparo e l’area picnic. Dalla radura torna al Col du Fanget lungo la cresta, con un’ampia vista sul massiccio della Blanche.",
   "Col du Fanget; through the forest to the clearing of Fissac (shelter, picnic area); back along the ridge to the col.": "Col du Fanget; nel bosco fino alla radura di Fissac (riparo, area picnic); ritorno lungo la cresta fino al colle.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Blanche valley, seen from near the walk": "La valle della Blanche, vista da vicino al percorso"
 });

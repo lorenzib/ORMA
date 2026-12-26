@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-montgenevre-pont-de-la-durance",
-  "name": "Pont de la Durance from Montgenèvre",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:16:36.693Z",
+  "name": "Le Barral from Pont de la Durance",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.151Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 395449,
+  "packageBytes": 395494,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.91347,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pont de la Durance from Montgenèvre OSM offline map",
+      "label": "Le Barral from Pont de la Durance OSM offline map",
       "url": "map.svg",
-      "bytes": 141574,
-      "sha256": "ce5e467cec2d5d814dac006af4a8879162e517623dd8470a918e1ffc3e17f273"
+      "bytes": 141568,
+      "sha256": "0618a51ae78ecd85c752d273e78dbde72e70b881aa5e544f039b858d48387fe8"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pont de la Durance from Montgenèvre route",
+      "label": "Le Barral from Pont de la Durance route",
       "url": "route.geojson",
-      "bytes": 26319,
-      "sha256": "01d78bce2e2e469b27132cdc01d324d799042bb0a61b0fd0a897dd7f5de0fbd8"
+      "bytes": 26316,
+      "sha256": "35294ba32562fbe0ab9fc840b81439c2a0bb347dfce488014b7a80b08b7063a3"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pont de la Durance from Montgenèvre routable footpath corridor",
+      "label": "Le Barral from Pont de la Durance routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 103312,
       "sha256": "d2e43c48145b19fc092fb34fbec4ee4b426e089a5eee388fd020d1dcbdd0df69"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pont de la Durance from Montgenèvre stored route elevation profile",
+      "label": "Le Barral from Pont de la Durance stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 954,
       "sha256": "122a1cca384a463fabca73012e7ce058c6642cc3d0d9b1d52c15b0a3ffe5c149"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Pont de la Durance from Montgenèvre safety information",
+      "label": "Le Barral from Pont de la Durance safety information",
       "url": "safety.json",
-      "bytes": 2057,
-      "sha256": "1039c450b5aa91622cc71d690eb27d45d55f16e07246d9c3708aa86c5dc5b769"
+      "bytes": 2111,
+      "sha256": "d7691f8d24f2ffd1493450d6f213878d1e7a0ce80efe378355fdea3ec35ffb92"
     }
   ]
 }

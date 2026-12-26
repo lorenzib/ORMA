@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-oncino-paschie",
   "name": "Paschie from Oncino",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:50:30.184Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.436Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 324136,
+  "packageBytes": 324137,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.67,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Paschie from Oncino safety information",
       "url": "safety.json",
-      "bytes": 1978,
-      "sha256": "d04a090628a734418ea0abe8b620ecf5579c9a9de641aca65087f8b815398048"
+      "bytes": 1979,
+      "sha256": "1becf1135423d7eadd98daf03da884fe1d41b34bc9234a8b7609b1a6217bae86"
     }
   ]
 }

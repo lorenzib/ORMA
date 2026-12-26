@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Champ Piala, Château-Bernard, where the waymarked path starts": "Champ Piala, Château-Bernard, dove parte il sentiero segnato",
-  "Route map of La Soldanelle from Champ Piala: its line and its climb, drawn by ORMA": "Mappa del percorso Da Champ Piala a La Soldanelle: il tracciato e la salita, disegnati da ORMA",
+  "Two pale rock peaks rising behind a dry meadow and bare trees": "Due cime di roccia chiara dietro un prato secco e alberi spogli",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Champ Piala (Château-Bernard), at about 1,243 m. The yellow waymarks for the waymarked path start here.": "Parti da Champ Piala (Château-Bernard), a circa 1.243 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Soldanelle. The path climbs about 260 m to La Soldanelle, at about 1,500 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Soldanelle. Si sale di circa 260 m fino a La Soldanelle, a circa 1.500 m. Torna per la stessa via.",
   "The waymarked path signs at Champ Piala; La Soldanelle; back the same way.": "Segnavia del sentiero segnato a Champ Piala; La Soldanelle; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Deux Sœurs peaks, near the walk": "Le cime delle Deux Sœurs, vicino al percorso"
 });

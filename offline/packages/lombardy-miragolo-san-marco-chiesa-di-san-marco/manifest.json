@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-miragolo-san-marco-chiesa-di-san-marco",
-  "name": "Chiesa di San Marco from Miragolo San Marco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:27.576Z",
+  "name": "Miragolo San Marco to the path H53 junction near Villaggio La Baita",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.250Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 486535,
+  "packageBytes": 486662,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7967,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa di San Marco from Miragolo San Marco OSM offline map",
+      "label": "Miragolo San Marco to the path H53 junction near Villaggio La Baita OSM offline map",
       "url": "map.svg",
-      "bytes": 230317,
-      "sha256": "eccd213fdfef3c8da9719cb78734b01536dc4f03de34de618d19faf45956a1f7"
+      "bytes": 230365,
+      "sha256": "8f2925d8f1b70427ecd8cb38c77471b6c8b7b28ecb629b0aeef4669768d3f467"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa di San Marco from Miragolo San Marco route",
+      "label": "Miragolo San Marco to the path H53 junction near Villaggio La Baita route",
       "url": "route.geojson",
-      "bytes": 21436,
-      "sha256": "1a6ab35d3b6033b363d9899a701e1011d1b4cb4a639cc4eac74971b36b702ea7"
+      "bytes": 21460,
+      "sha256": "8e564923a00694506948c1fa3bf6dcb3f5c48e7d4ee4baf7d5299a77989e1f7d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa di San Marco from Miragolo San Marco routable footpath corridor",
+      "label": "Miragolo San Marco to the path H53 junction near Villaggio La Baita routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 110567,
       "sha256": "6af55d6c246a1e8afc3d5e13e37a6c5514273cddb5a3f4d4995f6ad9522512af"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa di San Marco from Miragolo San Marco stored route elevation profile",
+      "label": "Miragolo San Marco to the path H53 junction near Villaggio La Baita stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 946,
       "sha256": "264ed5e42659010cfec8d94237769543d175e3737a0a77f75b738b40819b285c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa di San Marco from Miragolo San Marco safety information",
+      "label": "Miragolo San Marco to the path H53 junction near Villaggio La Baita safety information",
       "url": "safety.json",
-      "bytes": 2036,
-      "sha256": "bb8051351e87546e8ee43539e22166acd46efcfdba3eacf5ffc571c6b62f22c7"
+      "bytes": 2091,
+      "sha256": "727156e7572cd1e6be6fd089d4468ecb249cb7dea86267f222fa4f55b29e0648"
     }
   ]
 }

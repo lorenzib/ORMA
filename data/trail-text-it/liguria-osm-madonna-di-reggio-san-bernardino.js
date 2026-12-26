@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 160 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 160 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Madonna di Reggio, where path 581 starts": "Madonna di Reggio, dove parte il sentiero 581",
-  "Route map of Madonna di Reggio to San Bernardino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Madonna di Reggio a San Bernardino: il tracciato e la salita, disegnati da ORMA",
+  "Steep hillsides covered in trees and scrub under a bright sky with some cloud.": "Ripidi pendii coperti di alberi e macchia sotto un cielo luminoso con qualche nuvola.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Madonna di Reggio. Path 581 starts here: follow its red and white waymarks.": "Parti dalla Madonna di Reggio. Il sentiero 581 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 581 to San Bernardino. Come back the same way.": "Segui i segnavia del sentiero 581 fino a San Bernardino. Torna per la stessa via.",
   "Path 581 waymarks from Madonna di Reggio; San Bernardino; back the same way.": "Segnavia del sentiero 581 dalla Madonna di Reggio; San Bernardino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The green slopes between Corniglia and Vernazza, near the walk": "I versanti verdi tra Corniglia e Vernazza, vicino al percorso"
 });

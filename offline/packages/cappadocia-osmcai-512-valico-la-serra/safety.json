@@ -10,12 +10,12 @@
     "highestPointM": 1594,
     "expectedDuration": "4 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 42
+    "shadePercent": 27
   },
   "trailhead": {
     "lat": 41.997553,
     "lng": 13.270764,
-    "label": "Le Fossette, where CAI path 512 begins"
+    "label": "Valico la Serra, where CAI path 512 begins"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Valico la Serra from Le Fossette": "Valico la Serra da Le Fossette",
-    "Le Fossette, where CAI path 512 begins": "Le Fossette, dove inizia il sentiero CAI 512",
+    "Le Fossette from Valico la Serra": "Le Fossette dal Valico la Serra",
+    "Valico la Serra, where CAI path 512 begins": "Valico la Serra, dove inizia il sentiero CAI 512",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

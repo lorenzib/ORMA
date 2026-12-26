@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-foppa-rifugio-cesare-mitta",
   "name": "Rifugio Cesare Mitta from Foppa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:14:08.648Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.610Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 255789,
+  "packageBytes": 255790,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.29855,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Cesare Mitta from Foppa safety information",
       "url": "safety.json",
-      "bytes": 1700,
-      "sha256": "246dd2dc4697eea16ad30be857089c7f12e71f5b62ce51d5597b26d240c91e97"
+      "bytes": 1701,
+      "sha256": "877e17f95658a8b665f7eb4f90c415b29028a2a7ee8a43405c25e3c650d5108f"
     }
   ]
 }

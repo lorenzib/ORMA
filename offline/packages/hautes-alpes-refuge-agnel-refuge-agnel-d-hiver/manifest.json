@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-refuge-agnel-refuge-agnel-d-hiver",
-  "name": "Refuge Agnel d'hiver from Refuge Agnel",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:59:22.689Z",
+  "name": "Refuge Agnel from Canal de Rouchas Frach",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.158Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 366671,
+  "packageBytes": 366710,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.68333,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Refuge Agnel d'hiver from Refuge Agnel OSM offline map",
+      "label": "Refuge Agnel from Canal de Rouchas Frach OSM offline map",
       "url": "map.svg",
-      "bytes": 117609,
-      "sha256": "473401d6055afc5d8a8c51c69f02a699b66a70d185f7490b891a86da8f0dfddb"
+      "bytes": 117613,
+      "sha256": "0c899da73e271fa7124798183218768ccf639538de59c86e5ea0babe0efe0765"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Refuge Agnel d'hiver from Refuge Agnel route",
+      "label": "Refuge Agnel from Canal de Rouchas Frach route",
       "url": "route.geojson",
-      "bytes": 57886,
-      "sha256": "2230ecc8cdeacadc8c7f747c4e643c5adac99cda5056b8da989ab33b072baf64"
+      "bytes": 57888,
+      "sha256": "da6a8c3847dbf9733ff6b5d93241a71b26c0e21d29aadfb0ac66ccc01f8e3f61"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Refuge Agnel d'hiver from Refuge Agnel routable footpath corridor",
+      "label": "Refuge Agnel from Canal de Rouchas Frach routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 67197,
       "sha256": "37130194089caf407cec00b65f88dafeaf98d1b5917e4b7d8238c976c4ae0cfd"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Refuge Agnel d'hiver from Refuge Agnel stored route elevation profile",
+      "label": "Refuge Agnel from Canal de Rouchas Frach stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 961,
       "sha256": "12e95b7375e86d1c050ad59226e111f808b1c03bd6ec70cca56d429a081edd20"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Refuge Agnel d'hiver from Refuge Agnel safety information",
+      "label": "Refuge Agnel from Canal de Rouchas Frach safety information",
       "url": "safety.json",
-      "bytes": 1785,
-      "sha256": "88623cd0eb9d6b90767903d08eca3d29ee490a9090db0dda62cebaf0f458e53a"
+      "bytes": 1818,
+      "sha256": "bccb192304cb755d464578ed9f9ac6201ef7c7c4fdbcc94a417cfb67bc380222"
     }
   ]
 }

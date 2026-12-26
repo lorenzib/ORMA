@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-des-3-lacs-puget-sur-argens",
   "name": "Three lakes loop from the Aire Guy Manganelli, Puget-sur-Argens",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T22:08:55.892Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.310Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 384618,
+  "packageBytes": 384619,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.49311,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Three lakes loop from the Aire Guy Manganelli, Puget-sur-Argens safety information",
       "url": "safety.json",
-      "bytes": 2901,
-      "sha256": "a67e4f79c4dd746628bbbefa528605672061c73f1234b065e97d9d41425c40b2"
+      "bytes": 2902,
+      "sha256": "afd5febfbedd71d35a8f0cb12a0929cc492e819666387a86cf0a09c785fc9169"
     }
   ]
 }

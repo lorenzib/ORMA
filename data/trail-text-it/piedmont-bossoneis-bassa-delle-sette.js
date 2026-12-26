@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Bossoneis, Val della Torre, where waymarked path AC starts": "Bossoneis, Val della Torre, dove parte il sentiero AC",
-  "Route map of Bassa delle Sette from Bossoneis: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bossoneis a Bassa delle Sette: il tracciato e la salita, disegnati da ORMA",
+  "A broad, rounded mountain with sparse trees, framed by green woods under a blue sky.": "Una montagna ampia e arrotondata con alberi radi, incorniciata da boschi verdi sotto un cielo blu.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bossoneis (Val della Torre), at about 617 m. The red and white signs for waymarked path AC start here.": "Parti da Bossoneis (Val della Torre), a circa 617 m. Qui partono i segnavia bianco-rossi del sentiero AC.",
   "Follow the signs for waymarked path AC past San Martino, Burlera, Ciaine and Case Fontanabruna to Bassa delle Sette. Come back the same way.": "Segui i segnavia del sentiero AC passando per San Martino, Burlera, Ciaine e Case Fontanabruna fino a Bassa delle Sette. Torna per la stessa via.",
   "Waymarked path AC signs at Bossoneis; San Martino; Burlera; Ciaine; Case Fontanabruna; Bassa delle Sette; back the same way.": "Segnavia del sentiero AC a Bossoneis; San Martino; Burlera; Ciaine; Case Fontanabruna; Bassa delle Sette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Rosselli seen from Givoletto, near the walk": "Il Monte Rosselli visto da Givoletto, vicino al percorso"
 });

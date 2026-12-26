@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno",
   "name": "Rifugio Alpino Gruppo di Polaveno from Gabbiato",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:31.374Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.196Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 641846,
+  "packageBytes": 641773,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66706,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Alpino Gruppo di Polaveno from Gabbiato safety information",
       "url": "safety.json",
-      "bytes": 1794,
-      "sha256": "fc2ec9dbd61da7d1ff25bc257131842ff8a2445398704c80dc08c8a96e2cd42f"
+      "bytes": 1721,
+      "sha256": "2da98835c2a1f6e1b8ef7d658de32479872e9dc013b38f7fd25c881d0bb1bb75"
     }
   ]
 }

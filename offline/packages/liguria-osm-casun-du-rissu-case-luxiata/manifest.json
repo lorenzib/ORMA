@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-casun-du-rissu-case-luxiata",
-  "name": "Casun du Rissu to Case Luxiata",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:52:11.965Z",
+  "name": "Case Luxiata to Casun du Rissu",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T21:33:32.603Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 238418,
+  "packageBytes": 238412,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.2557,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casun du Rissu to Case Luxiata OSM offline map",
+      "label": "Case Luxiata to Casun du Rissu OSM offline map",
       "url": "map.svg",
       "bytes": 66827,
-      "sha256": "635a20bdab490a1885fbac3da774b85f70e9c80b2e44ee5a5930bc1068ed194b"
+      "sha256": "630e4821916d9a5930d3daf65b27c1112cbec035d73f3bb799ecc061b559b9d0"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casun du Rissu to Case Luxiata route",
+      "label": "Case Luxiata to Casun du Rissu route",
       "url": "route.geojson",
       "bytes": 14456,
-      "sha256": "0b61b18d272cf2d9d8e8fa87c849f73d47166822e8e97859e2621f7827275e1f"
+      "sha256": "0a3265bb78266d0de593c435267c1edb8469d9a34b0f8916520f4f330684fbcf"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casun du Rissu to Case Luxiata routable footpath corridor",
+      "label": "Case Luxiata to Casun du Rissu routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 33364,
       "sha256": "52e2f49dc215e82497d78fc066089e24a27ec706ce81009228842a48fd8f055c"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casun du Rissu to Case Luxiata stored route elevation profile",
+      "label": "Case Luxiata to Casun du Rissu stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 935,
       "sha256": "56fa09a3e6d1ed43e7bc2fa481297fa92ddaf91d68724e6e17006e0314669afb"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casun du Rissu to Case Luxiata safety information",
+      "label": "Case Luxiata to Casun du Rissu safety information",
       "url": "safety.json",
-      "bytes": 1603,
-      "sha256": "d8c44fafecbf30f4ca959e60f37ddd9d32c30dc0b9a2078c75da92528986f22e"
+      "bytes": 1597,
+      "sha256": "7d1535187ff394ab0a8147ae480f02928e43b7084ed24c053a268707b265e206"
     }
   ]
 }

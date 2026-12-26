@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-gioset-trappa-di-sordevolo",
-  "name": "Trappa di Sordevolo from Gioset",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:51.908Z",
+  "name": "Gioset to the path C19 junction near Alpe Verney",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.712Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 237184,
+  "packageBytes": 237279,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.59425,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Trappa di Sordevolo from Gioset OSM offline map",
+      "label": "Gioset to the path C19 junction near Alpe Verney OSM offline map",
       "url": "map.svg",
-      "bytes": 64126,
-      "sha256": "d9a9f56d34471f2ca3f6921b9f0a0aed1818e6ee6753f290a4d94f9728c73eb2"
+      "bytes": 64160,
+      "sha256": "7272db046579f618d8a3e10590891ba14a0b7e9dea5702b7bc285c548efee5b9"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Trappa di Sordevolo from Gioset route",
+      "label": "Gioset to the path C19 junction near Alpe Verney route",
       "url": "route.geojson",
-      "bytes": 17130,
-      "sha256": "b1373fa902b29ac743e6d3361f3a9aeb4b6db27780615fe3c5bac3db893fc9bb"
+      "bytes": 17147,
+      "sha256": "24724aede9a169bbaed0611f63017445c423a7e0080b62926165e8773e5f4ced"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Trappa di Sordevolo from Gioset routable footpath corridor",
+      "label": "Gioset to the path C19 junction near Alpe Verney routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 32213,
       "sha256": "0c7b1f15e7207546e407e46395b1cacdc07e592079c6df1681553dbbdf9dc805"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Trappa di Sordevolo from Gioset stored route elevation profile",
+      "label": "Gioset to the path C19 junction near Alpe Verney stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 897,
       "sha256": "21ca775121be0c1457b57f931e58774606508dfcc9cc7191281efa5a61bdb2ca"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Trappa di Sordevolo from Gioset safety information",
+      "label": "Gioset to the path C19 junction near Alpe Verney safety information",
       "url": "safety.json",
-      "bytes": 1585,
-      "sha256": "548bf4e268c5bf1dfb2d4df81f6bc30ce6c2e43c75365b4fa7c000fa83925103"
+      "bytes": 1629,
+      "sha256": "8ae6895ee7a1272a49c72b6c165b3bf588fdd0cc7a883174b393e28f4a2a25c8"
     }
   ]
 }

@@ -346,8 +346,8 @@
   "rel": 6818282,
   "ref": "406",
   "regRef": "GGEB40607PE",
-  "A": "Passo del Bocco di Bargone",
-  "B": "Bargone",
+  "A": "Bargone",
+  "B": "Passo del Bocco di Bargone",
   "loop": false,
   "reversed": false,
   "km1": 4.33,
@@ -380,7 +380,7 @@
   "water": [],
   "areaName": "the hills behind Moneglia",
   "areaNameIt": "delle colline dietro Moneglia",
-  "area": "Passo del Bocco di Bargone – Bargone (Casarza Ligure)",
+  "area": "Bargone – Passo del Bocco di Bargone (Casarza Ligure)",
   "quote": "406 · Passo del Bocco di Bargone – Bargone · difficoltà E · 4.3 km · salita 610 m · tempo 2:00 · codice GGEB40607PE",
   "official": "4.3 km, 610 m of climb, 2:00 h one way",
   "startNote": null,
@@ -394,7 +394,7 @@
   "parkNames": [],
   "pageName": "406: Passo del Bocco di Bargone – Bargone",
   "more": [],
-  "itName": "Dal Passo del Bocco di Bargone a Bargone",
+  "itName": "Da Bargone al Passo del Bocco di Bargone",
   "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
  }
 ]

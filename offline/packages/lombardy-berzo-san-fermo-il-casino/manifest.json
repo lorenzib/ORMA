@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-berzo-san-fermo-il-casino",
   "name": "Il Casino from Berzo San Fermo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:18:39.846Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.991Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 623644,
+  "packageBytes": 623571,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69702,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Il Casino from Berzo San Fermo safety information",
       "url": "safety.json",
-      "bytes": 2029,
-      "sha256": "4b8b68e197c928546dbf02fcc97a2413eb57b5b72eaac95d657b8b67ff43774e"
+      "bytes": 1956,
+      "sha256": "fcb8d3ae5b8e687bc0fcecd8f92f064e0ff45705cc6569c6eae55418df851d46"
     }
   ]
 }

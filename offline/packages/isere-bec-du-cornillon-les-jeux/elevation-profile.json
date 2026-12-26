@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-bec-du-cornillon-les-jeux",
+  "distanceKm": 3.8,
+  "ascentM": 292,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1081
+    },
+    {
+      "km": 0.3,
+      "elev": 1111
+    },
+    {
+      "km": 0.6,
+      "elev": 1117
+    },
+    {
+      "km": 0.9,
+      "elev": 1168
+    },
+    {
+      "km": 1.2,
+      "elev": 1241
+    },
+    {
+      "km": 1.5,
+      "elev": 1283
+    },
+    {
+      "km": 1.8,
+      "elev": 1361
+    },
+    {
+      "km": 1.9,
+      "elev": 1375
+    },
+    {
+      "km": 2,
+      "elev": 1365
+    },
+    {
+      "km": 2.3,
+      "elev": 1304
+    },
+    {
+      "km": 2.6,
+      "elev": 1256
+    },
+    {
+      "km": 2.9,
+      "elev": 1174
+    },
+    {
+      "km": 3.2,
+      "elev": 1127
+    },
+    {
+      "km": 3.5,
+      "elev": 1112
+    },
+    {
+      "km": 3.7,
+      "elev": 1102
+    },
+    {
+      "km": 3.8,
+      "elev": 1081
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-tre-faggi-bocchetta-piazzacava",
-  "name": "Bocchetta Piazzacava from Tre Faggi",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:51:02.126Z",
+  "name": "Bocchetta Piazzacava from Mulini",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.839Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 551402,
+  "packageBytes": 551379,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84463,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bocchetta Piazzacava from Tre Faggi OSM offline map",
+      "label": "Bocchetta Piazzacava from Mulini OSM offline map",
       "url": "map.svg",
-      "bytes": 306762,
-      "sha256": "a2d85246eaa39694b2b5d6dcb63ef1fb6d489d0cee61ca0ebf566ec01f612e29"
+      "bytes": 306756,
+      "sha256": "9056f9524ff204a88f8f970db01ec6643f2dbe7495a086ced3a85ba87c219f9a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bocchetta Piazzacava from Tre Faggi route",
+      "label": "Bocchetta Piazzacava from Mulini route",
       "url": "route.geojson",
-      "bytes": 43066,
-      "sha256": "469852483c54761c0c50420033081db9e6f033ec1ea8a8d4fe3030be7990f86e"
+      "bytes": 43063,
+      "sha256": "40656fdb1a6e38c4853b27f0eb77c09b50c823e42446a3dd4e72a4f83e864dec"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bocchetta Piazzacava from Tre Faggi routable footpath corridor",
+      "label": "Bocchetta Piazzacava from Mulini routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 77687,
       "sha256": "3e08c2cf471d0d4fccd323c4dab338dc4e36ffb77982bb5db40751dffc929f7b"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bocchetta Piazzacava from Tre Faggi stored route elevation profile",
+      "label": "Bocchetta Piazzacava from Mulini stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 947,
       "sha256": "ccb53f92f263869c820fcd69918ce4aa95475bc9c44f9fc367521570f301252e"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Bocchetta Piazzacava from Tre Faggi safety information",
+      "label": "Bocchetta Piazzacava from Mulini safety information",
       "url": "safety.json",
-      "bytes": 1707,
-      "sha256": "622fafbc23eebf4dce75cd8949271b9eed77311663774794a563fccec7d2b3f0"
+      "bytes": 1693,
+      "sha256": "5509f8ab6542c38920339ca3f72ec357f93429e24a3e0783b6ca580443f30fc9"
     }
   ]
 }

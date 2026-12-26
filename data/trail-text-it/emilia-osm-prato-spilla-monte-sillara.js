@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia",
   "Path": "Sentiero",
   "Prato Spilla, where path 705 starts": "Prato Spilla, dove parte il sentiero 705",
-  "Route map of Prato Spilla to Monte Sillara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prato Spilla al Monte Sillara: il tracciato e la salita, disegnati da ORMA",
+  "Two dark mountain lakes in a grassy hollow with long ridges fading into the distance": "Due laghi di montagna scuri in una conca erbosa, con lunghe creste che sfumano in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Prato Spilla. Path 705 starts here: follow its red and white waymarks.": "Parti dal Prato Spilla. Il sentiero 705 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 705 to Monte Sillara. Come back the same way.": "Segui i segnavia del sentiero 705 fino al Monte Sillara. Torna per la stessa via.",
   "Path 705 waymarks from Prato Spilla; Monte Sillara; back the same way.": "Segnavia del sentiero 705 dal Prato Spilla; Monte Sillara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Laghi del Sillara, near the walk": "I Laghi del Sillara, vicino al percorso"
 });

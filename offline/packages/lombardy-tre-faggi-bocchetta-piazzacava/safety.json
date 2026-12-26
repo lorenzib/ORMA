@@ -10,12 +10,12 @@
     "highestPointM": 1167,
     "expectedDuration": "3 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 69
   },
   "trailhead": {
     "lat": 45.851984,
     "lng": 9.563647,
-    "label": "Tre Faggi, Val Brembilla, where waymarked path 592D starts"
+    "label": "Mulini, Val Brembilla, where waymarked path 592D starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Bocchetta Piazzacava from Tre Faggi": "Da Tre Faggi alla Bocchetta Piazzacava",
-    "Tre Faggi, Val Brembilla, where waymarked path 592D starts": "Tre Faggi, Val Brembilla, dove parte il sentiero 592D",
+    "Bocchetta Piazzacava from Mulini": "Da Mulini alla Bocchetta Piazzacava",
+    "Mulini, Val Brembilla, where waymarked path 592D starts": "Mulini, Val Brembilla, dove parte il sentiero 592D",
     "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

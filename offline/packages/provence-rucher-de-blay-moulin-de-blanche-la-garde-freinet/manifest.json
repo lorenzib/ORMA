@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet",
   "name": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:11:23.972Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:50.115Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427129,
+  "packageBytes": 427128,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.31597,
@@ -201,7 +201,7 @@
       "label": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet OSM offline map",
       "url": "map.svg",
       "bytes": 223992,
-      "sha256": "dd7cfda4fef5ac6485b867fd70c5ac4868b881444d56b5745bdbd4f0ce3c0dc6"
+      "sha256": "80e6b74c582a06f6df11f1d5190a3f1f9c6db83256f74fa3161e3dcec0c79c18"
     },
     {
       "role": "route",
@@ -209,7 +209,7 @@
       "label": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet route",
       "url": "route.geojson",
       "bytes": 17163,
-      "sha256": "97f06f806f80f55b674c694a99c0cc2a152fe5b7fa9e98aa6b04b0d9fb6bb24e"
+      "sha256": "fcbabeecea7be2d835f536af623ea227a37c5034284f9bce6fbd3a1e74834b8e"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 60852,
-      "sha256": "50e000d20d6b20c037b3e17761e3fafa667a99c894e88dfd34033d4f97b4c9a1"
+      "sha256": "9db167dbd8bb29f196a8952897a35887fb2da92421145797acbb9b56576bcfcd"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 953,
-      "sha256": "139de29d4716d19d59fe5842e3f096cb99c500fb51e9ac6ab60248f101db1654"
+      "bytes": 951,
+      "sha256": "8f69d968e27805a065aef0c72134ce787c8e70aa66f6fc63682f00b27629db99"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet safety information",
       "url": "safety.json",
-      "bytes": 2936,
-      "sha256": "9250ff39e66e767b24c6529dac78ab9bac537a3cd1c263327ebb94c3591b8c02"
+      "bytes": 2937,
+      "sha256": "39c8071d37f14182b4e4f69458bc7e88d9074c3f41a7985cef17c779acf58195"
     }
   ]
 }

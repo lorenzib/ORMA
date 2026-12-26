@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-urbano-culin",
   "name": "Culin from Urbano",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:42:22.908Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.928Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 258663,
+  "packageBytes": 258664,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.52122,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Culin from Urbano safety information",
       "url": "safety.json",
-      "bytes": 1622,
-      "sha256": "4cbb8833fad1472c5d945a75ed91b26b202fc49266fb6377be8840643a9e05ea"
+      "bytes": 1623,
+      "sha256": "277487581e0789b4716e9e1fb6602732c8db12d1a01176fb6ae7b9443cc676f4"
     }
   ]
 }

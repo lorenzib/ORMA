@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-promontoire-de-l-escu-from-col-de-sormiou-gr51",
   "name": "Promontoire de l’Escu from the Col de Sormiou",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:09:34.724Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.126Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 409337,
+  "packageBytes": 409338,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.20834,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Promontoire de l’Escu from the Col de Sormiou safety information",
       "url": "safety.json",
-      "bytes": 3282,
-      "sha256": "a5e7785ecd9e710e2dd58f971bd8c718bcf146b50fe13ca30f1c369e236edc04"
+      "bytes": 3283,
+      "sha256": "8c05e64e4c29cdc26abbafc9c6d0c9ea8f16a5bdd7aa267f45345aa01844faae"
     }
   ]
 }
