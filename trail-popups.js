@@ -264,7 +264,7 @@
       </div>
       <div class="orma-pop__thumbs" data-photo-grid></div>
       <p class="orma-pop__note" data-photo-count></p>
-      <label class="orma-pop__q"><span class="orma-pop__lab">${esc(tx('Caption'))} <small>${esc(tx('Optional'))}</small></span><input type="text" maxlength="140" data-photo-caption placeholder="${esc(tx('What is happening in this photo?'))}"></label>
+      <label class="orma-pop__q"><span class="orma-pop__lab">${esc(tx('Caption'))} <small>${esc(tx('(optional)'))}</small></span><input type="text" maxlength="140" data-photo-caption placeholder="${esc(tx('What is happening in this photo?'))}"></label>
       <p class="orma-pop__status" data-pop-status role="alert" hidden></p>`,
       `<button type="button" class="orma-pop__btn orma-pop__btn--primary" data-photo-submit disabled></button><button type="button" class="orma-pop__link" data-pop-close>${esc(tx('Cancel'))}</button>`
     );
@@ -423,11 +423,11 @@
       root.dispatchEvent(new CustomEvent('orma-review-sent', { detail:{ trailId:trail.id, queued:!!result.queued } }));
       if(!handle.isOpen()) return;
       sent(handle, {
-        title: tx('Write a review'),
-        heading: tx('Review sent'),
+        title: tx('Review sent'),
+        heading: tx('Thank you'),
         text: result.queued
           ? (result.message || tx('Review saved on this device, waiting to sync when you reconnect.'))
-          : tx('Thank you. It appears here once we have checked it.'),
+          : tx('Your review appears here once we have checked it.'),
       });
     });
     paint(state.rating);
