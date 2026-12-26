@@ -1,0 +1,17 @@
+// telfes-im-stubai-path-leithensteig-gallhof in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the “Leithensteig” trail from Gerstbichl in the Stubai valley, down through the woods, past Arzlannen, to Gallhof, and back the same way": "il percorso “Leithensteig” da Gerstbichl nella valle dello Stubai, giù nel bosco, oltre Arzlannen, fino a Gallhof, e ritorno per la stessa via",
+  "The “Leithensteig” trail from Gerstbichl through the woods, past Arzlannen, to Gallhof at about 881 m: 5.7 km there and back with 257 m of climb, about 2 h 05.": "Il percorso “Leithensteig” da Gerstbichl nel bosco, oltre Arzlannen, fino a Gallhof a circa 881 m: 5,7 km andata e ritorno con 257 m di dislivello, circa 2 h 05.",
+  "Start at Gerstbichl: 2.8 km and about 78 m of climbing to Gallhof, then the same way back, about 2 h 05 in all, measured by ORMA.": "Parti da Gerstbichl: 2,8 km e circa 78 m di salita fino a Gallhof, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto",
+  "About 4.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 4,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 198 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 198 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Woodland path": "Sentiero nel bosco",
+  "Gerstbichl, where the “Leithensteig” trail begins": "Gerstbichl, dove inizia il percorso “Leithensteig”",
+  "A village lies between green meadows and woods, with a jagged snow-streaked peak above": "Un paese tra prati verdi e boschi, con una cima frastagliata striata di neve in alto",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Gerstbichl (about 983 m), where the “Leithensteig” trail begins by the road; park with care where parking is allowed.": "Parti da Gerstbichl (circa 983 m), dove il percorso “Leithensteig” inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the waymark signs for the “Leithensteig” trail towards Gallhof. On the way the path passes Arzlannen after about 0.5 km. It reaches Gallhof (about 881 m) after 2.8 km. Come back the same way.": "Segui i segnavia del percorso “Leithensteig” in direzione Gallhof. Lungo il percorso il sentiero passa per Arzlannen dopo circa 0,5 km. Arriva a Gallhof (circa 881 m) dopo 2,8 km. Torna per la stessa via.",
+  "“Leithensteig” signs from Gerstbichl; past Arzlannen; on to Gallhof; back the same way.": "Segnavia “Leithensteig” da Gerstbichl; oltre Arzlannen; fino a Gallhof; ritorno per la stessa via.",
+  "Mieders and the Serles in the Stubaital, seen from near the walk, in May": "Mieders e la Serles nella Stubaital, viste da vicino al percorso, a maggio"
+});

@@ -25616,6 +25616,96 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "soelden-path-brunnenbergalm": {
+      "name": "Brunnenbergalm from Windaustraße, Sölden",
+      "slug": "brunnenbergalm-windaustrasse-solden",
+      "gloss": "the “Sölden – Brunnbergalm” trail from Windaustraße, Sölden above Sölden in the Ötztal, up through the woods to Brunnenbergalm, and back the same way"
+    },
+    "untertilliach-path-457-mitterkar-biwak": {
+      "name": "Mitterkar-Biwak from Soldhäuser",
+      "slug": "mitterkar-biwak-soldhauser",
+      "gloss": "Alpenverein path 457 from Soldhäuser in the Tyrolean Gail valley, up through woods and open meadows, past Raabtal, to Mitterkar-Biwak, and back the same way"
+    },
+    "kartitsch-path-463-oberer-stuckensee": {
+      "name": "Oberer Stuckensee from Leiten",
+      "slug": "oberer-stuckensee-leiten",
+      "gloss": "Alpenverein path 463 from Leiten in the Tyrolean Gail valley, up over open pastures and slopes to Oberer Stuckensee, and back the same way"
+    },
+    "kartitsch-path-465-tscharre": {
+      "name": "Tscharre from Neuwinkl",
+      "slug": "tscharre-neuwinkl",
+      "gloss": "Alpenverein path 465 from Neuwinkl in the Tyrolean Gail valley, up through woods and open meadows, past Erschbaumer Tal, to Tscharre, and back the same way"
+    },
+    "assling-path-21-assling": {
+      "name": "Assling from Thal Bruggerhäuser",
+      "slug": "assling-thal-bruggerhauser",
+      "gloss": "path 21 from Thal Bruggerhäuser in the Tyrolean Puster valley, up through woods and clearings to Assling, and back the same way"
+    },
+    "assling-path-15-kontriner-kaser": {
+      "name": "Kontriner Kaser from Bichl",
+      "slug": "kontriner-kaser-bichl",
+      "gloss": "path 15 from Bichl above the Tyrolean Puster valley, up through woods and open meadows to Kontriner Kaser, and back the same way"
+    },
+    "schmirn-path-64-schmirner-berg": {
+      "name": "Schmirner Berg from Holzebensiedlung",
+      "slug": "schmirner-berg-holzebensiedlung",
+      "gloss": "Alpenverein path 64 from Holzebensiedlung in the Schmirn valley, up through woods and open meadows to Schmirner Berg, and back the same way"
+    },
+    "telfes-im-stubai-path-leithensteig-gallhof": {
+      "name": "Gallhof from Gerstbichl",
+      "slug": "gallhof-gerstbichl",
+      "gloss": "the “Leithensteig” trail from Gerstbichl in the Stubai valley, down through the woods, past Arzlannen, to Gallhof, and back the same way"
+    },
+    "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
+      "name": "Gasthof Vergör from Neustift im Stubaital",
+      "slug": "gasthof-vergor-neustift-im-stubaital",
+      "gloss": "the “Sunnseit'n Weg” trail from Neustift im Stubaital in the Stubai valley, up through woods and clearings, past Rückhaltebecken Bachertal and Hängebrücke Sonnenweg, to Gasthof Vergör, and back the same way"
+    },
+    "matrei-in-osttirol-path-512-grunsee": {
+      "name": "Grünsee from Matreier Tauernhaus",
+      "slug": "grunsee-matreier-tauernhaus",
+      "gloss": "Alpenverein path 512 from Matreier Tauernhaus in the Tauern valley above Matrei, up over open pastures and slopes, past Grünseehütte (2,235 m), to Grünsee, and back the same way"
+    },
+    "volders-path-largoz": {
+      "name": "Largoz from Krepperhütte",
+      "slug": "largoz-krepperhutte",
+      "gloss": "the “Krepperhütte – Largoz” trail from Krepperhütte in the Tux Alps above Volders, up through woods and clearings to Largoz, and back the same way"
+    },
+    "nussdorf-debant-path-lienzer-hutte": {
+      "name": "Lienzer Hütte from Seichenbrunn",
+      "slug": "lienzer-hutte-seichenbrunn",
+      "gloss": "the “Natur- und Kulturlehrweg Debanttal” trail from Seichenbrunn in the Debant valley, up through woods and open meadows to Lienzer Hütte, and back the same way"
+    },
+    "wildschonau-path-19-rosskopfhutte": {
+      "name": "Rosskopfhütte from Kirchen",
+      "slug": "rosskopfhutte-kirchen",
+      "gloss": "path 19 from Kirchen in the Wildschönau, up through woods and clearings, past Riedlhof, to Rosskopfhütte, and back the same way"
+    },
+    "gerlos-path-6-grundhaus": {
+      "name": "Grundhaus from Wimmertal",
+      "slug": "grundhaus-wimmertal",
+      "gloss": "path 6 from Wimmertal in the Wimmertal, above Gerlos, up over open ground, past Klammer's Jausenhütte, to Grundhaus, and back the same way"
+    },
+    "schonberg-im-stubaital-path-stollensteig-kirchbrucke": {
+      "name": "Kirchbrücke from Europabrücke",
+      "slug": "kirchbrucke-europabrucke",
+      "gloss": "the “Stollensteig” trail from Europabrücke above the Ruetz gorge, at the mouth of the Stubaital, through the woods, past Antoniuskapelle, to Kirchbrücke, and back the same way"
+    },
+    "achenkirch-path-oberau-kaserstattalm": {
+      "name": "Kaserstattalm from Oberautal",
+      "slug": "kaserstattalm-oberautal",
+      "gloss": "the “Oberau” trail from Oberautal above Achenkirch, in the Karwendel, up through woods and clearings, past Schrambachalm (1,092 m), to Kaserstattalm, and back the same way"
+    },
+    "schwendau-path-2c-gasthaus-zimmereben": {
+      "name": "Gasthaus Zimmereben from Burgstall",
+      "slug": "gasthaus-zimmereben-burgstall",
+      "gloss": "path 2c from Burgstall above the Ziller, by Mayrhofen, up through the woods to Gasthaus Zimmereben, and back the same way"
+    },
+    "gerlos-path-4-seestuberl": {
+      "name": "Seestüberl from Krummbachtal",
+      "slug": "seestuberl-krummbachtal",
+      "gloss": "path 4 from Krummbachtal above Gerlos, by the Durlassboden reservoir, up through woods and open meadows to Seestüberl, and back the same way"
     }
   }
 }

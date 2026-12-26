@@ -114,6 +114,23 @@
       }
     },
     {
+      "id": "achenkirch-path-oberau-kaserstattalm",
+      "approvedReviewId": "commons-achenkirch-path-oberau-kaserstattalm-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/achenkirch-path-oberau-kaserstattalm.jpg",
+        "heroImage": "images/trails/achenkirch-path-oberau-kaserstattalm.jpg",
+        "imageAlt": "A shallow clear stream runs over a wide bed of pale stones below spruce trees",
+        "imageCredit": "The Oberaubach at Achenkirch, close to the start of the walk",
+        "imageCreditText": "The Oberaubach at Achenkirch, close to the start of the walk by Ricardalovesmonuments",
+        "imageCreator": "Ricardalovesmonuments",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Oberaubach_sw_Stodkapelle_(Achenkirch).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "acquafondata-osmcai-140-monte-monna-acquafondata",
       "approvedReviewId": "orma-route-map-acquafondata-osmcai-140-monte-monna-acquafondata",
       "approvedAt": "2026-12-19T12:50:00.000Z",
@@ -8106,6 +8123,40 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "assling-path-15-kontriner-kaser",
+      "approvedReviewId": "commons-assling-path-15-kontriner-kaser-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/assling-path-15-kontriner-kaser.jpg",
+        "heroImage": "images/trails/assling-path-15-kontriner-kaser.jpg",
+        "imageAlt": "Wooden farmhouses line the top of a steep green meadow under a blue sky",
+        "imageCredit": "The hamlet of Bichl, where the walk starts, in July",
+        "imageCreditText": "The hamlet of Bichl, where the walk starts, in July by Michael Kranewitter",
+        "imageCreator": "Michael Kranewitter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Assling_-_Ortschaft_Bichl_von_Osten_c.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "assling-path-21-assling",
+      "approvedReviewId": "commons-assling-path-21-assling-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/assling-path-21-assling.jpg",
+        "heroImage": "images/trails/assling-path-21-assling.jpg",
+        "imageAlt": "Green terraces with farms climb one side of a deep valley, facing steep grey mountains",
+        "imageCredit": "The Drau valley towards Assling, in May",
+        "imageCreditText": "The Drau valley towards Assling, in May by Steinsplitter",
+        "imageCreator": "Steinsplitter",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_von_Lienz_richtung_Assling.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -16245,6 +16296,23 @@
       }
     },
     {
+      "id": "fulpmes-path-sunnseitn-weg-gasthof-vergor",
+      "approvedReviewId": "commons-fulpmes-path-sunnseitn-weg-gasthof-vergor-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fulpmes-path-sunnseitn-weg-gasthof-vergor.jpg",
+        "heroImage": "images/trails/fulpmes-path-sunnseitn-weg-gasthof-vergor.jpg",
+        "imageAlt": "A long narrow suspension bridge hangs along a steep wooded slope, high above a green valley",
+        "imageCredit": "The suspension bridge on the Sunnseitn-Weg above Neustift, in July",
+        "imageCreditText": "The suspension bridge on the Sunnseitn-Weg above Neustift, in July by Pilote2022",
+        "imageCreator": "Pilote2022",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stubaital_H%C3%A4ngebr%C3%BCcke_Sunnseitnweg_2024.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fvg-anello-casera-vas-monte-buoi",
       "approvedReviewId": "mapillary-fvg-anello-casera-vas-monte-buoi-on-route",
       "approvedAt": "2026-10-28T12:00:00.000Z",
@@ -17255,6 +17323,40 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "gerlos-path-4-seestuberl",
+      "approvedReviewId": "commons-gerlos-path-4-seestuberl-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gerlos-path-4-seestuberl.jpg",
+        "heroImage": "images/trails/gerlos-path-4-seestuberl.jpg",
+        "imageAlt": "A blue mountain lake with bare stony banks below dark spruce slopes and white clouds",
+        "imageCredit": "The Durlassboden reservoir above Gerlos, beside path 4",
+        "imageCreditText": "The Durlassboden reservoir above Gerlos, beside path 4 by Hänsel und Gretel",
+        "imageCreator": "Hänsel und Gretel",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Durla%C3%9Fboden_Stausee_Gerlos_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "gerlos-path-6-grundhaus",
+      "approvedReviewId": "commons-gerlos-path-6-grundhaus-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gerlos-path-6-grundhaus.jpg",
+        "heroImage": "images/trails/gerlos-path-6-grundhaus.jpg",
+        "imageAlt": "A gravel track curves through green pastures with wooden huts, between steep valley sides under cloud",
+        "imageCredit": "The Wimmertalalm on the walk, in May",
+        "imageCreditText": "The Wimmertalalm on the walk, in May by sony@100",
+        "imageCreator": "sony@100",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wimmertalalm_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -24370,6 +24472,40 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "kartitsch-path-463-oberer-stuckensee",
+      "approvedReviewId": "commons-kartitsch-path-463-oberer-stuckensee-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kartitsch-path-463-oberer-stuckensee.jpg",
+        "heroImage": "images/trails/kartitsch-path-463-oberer-stuckensee.jpg",
+        "imageAlt": "A deep blue mountain lake lies between grassy slopes and boulders, below a dark rocky peak",
+        "imageCredit": "The Oberer Stuckensee in the Leitental, in September",
+        "imageCreditText": "The Oberer Stuckensee in the Leitental, in September by Felsigel",
+        "imageCreator": "Felsigel",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Leitental_Oberer-Stuckensee.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kartitsch-path-465-tscharre",
+      "approvedReviewId": "commons-kartitsch-path-465-tscharre-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kartitsch-path-465-tscharre.jpg",
+        "heroImage": "images/trails/kartitsch-path-465-tscharre.jpg",
+        "imageAlt": "A yellow church with a pointed tower stands below green meadows and a cloudy mountain",
+        "imageCredit": "St Leonard's church in Kartitsch, near the walk, in September",
+        "imageCreditText": "St Leonard's church in Kartitsch, near the walk, in September by Jacquesverlaeken",
+        "imageCreator": "Jacquesverlaeken",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kartitsch_Church_50303.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -40807,6 +40943,23 @@
       }
     },
     {
+      "id": "matrei-in-osttirol-path-512-grunsee",
+      "approvedReviewId": "commons-matrei-in-osttirol-path-512-grunsee-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/matrei-in-osttirol-path-512-grunsee.jpg",
+        "heroImage": "images/trails/matrei-in-osttirol-path-512-grunsee.jpg",
+        "imageAlt": "Clouds are mirrored in a shallow mountain lake with rocks and grass, below a line of peaks",
+        "imageCredit": "The Grünsee, where the walk ends, in August",
+        "imageCreditText": "The Grünsee, where the walk ends, in August by Michael Burgholzer",
+        "imageCreator": "Michael Burgholzer",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCner_See_am_9.8.2025.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mavignola-valchestria",
       "approvedReviewId": "orma-route-map-mavignola-valchestria",
       "approvedAt": "2026-12-12T20:00:00.000Z",
@@ -41591,6 +41744,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lavarone-lake_Lavarone_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "nussdorf-debant-path-lienzer-hutte",
+      "approvedReviewId": "commons-nussdorf-debant-path-lienzer-hutte-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/nussdorf-debant-path-lienzer-hutte.jpg",
+        "heroImage": "images/trails/nussdorf-debant-path-lienzer-hutte.jpg",
+        "imageAlt": "A dark shingled mountain hut stands beside a gravel path with a red and white flag, in light mist",
+        "imageCredit": "The Lienzer Hütte in the Debanttal, in July",
+        "imageCreditText": "The Lienzer Hütte in the Debanttal, in July by Michael Kranewitter",
+        "imageCreator": "Michael Kranewitter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lienzer_H%C3%BCtte.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -71452,6 +71622,57 @@
       }
     },
     {
+      "id": "schmirn-path-64-schmirner-berg",
+      "approvedReviewId": "commons-schmirn-path-64-schmirner-berg-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schmirn-path-64-schmirner-berg.jpg",
+        "heroImage": "images/trails/schmirn-path-64-schmirner-berg.jpg",
+        "imageAlt": "Golden larches and green meadows fill a valley with scattered houses, framed by dark spruces",
+        "imageCredit": "The Schmirn valley from the mountainside, in November",
+        "imageCreditText": "The Schmirn valley from the mountainside, in November by Kritzolina",
+        "imageCreator": "Kritzolina",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schmirn,_Tyrol_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "schonberg-im-stubaital-path-stollensteig-kirchbrucke",
+      "approvedReviewId": "commons-schonberg-im-stubaital-path-stollensteig-kirchbrucke-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schonberg-im-stubaital-path-stollensteig-kirchbrucke.jpg",
+        "heroImage": "images/trails/schonberg-im-stubaital-path-stollensteig-kirchbrucke.jpg",
+        "imageAlt": "A narrow path runs along the edge of a wood beside green meadows, with a long grey mountain range behind",
+        "imageCredit": "The Inntalkette from the path near Schönberg im Stubaital, in October",
+        "imageCreditText": "The Inntalkette from the path near Schönberg im Stubaital, in October by Tournasol7",
+        "imageCreator": "Tournasol7",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Inntalkette_from_Schoenberg_im_Stubaital_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "schwendau-path-2c-gasthaus-zimmereben",
+      "approvedReviewId": "commons-schwendau-path-2c-gasthaus-zimmereben-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schwendau-path-2c-gasthaus-zimmereben.jpg",
+        "heroImage": "images/trails/schwendau-path-2c-gasthaus-zimmereben.jpg",
+        "imageAlt": "A white chapel with a small dome stands among tall trees above a green meadow, with wooded mountains behind",
+        "imageCredit": "The chapel on the wooded Burgstallschrofen in Schwendau, near the start of the walk",
+        "imageCreditText": "The chapel on the wooded Burgstallschrofen in Schwendau, near the start of the walk by Haeferl",
+        "imageCreator": "Haeferl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schwendau_-_gesch%C3%BCtzter_Landschaftsteil_Burgstallschrofen_mit_Kreuzweg_und_Kalvarienbergkapelle_zum_gekreuzigten_Heiland.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "seceda",
       "approvedReviewId": "commons-seceda",
       "approvedAt": "2026-09-06T10:40:40.582Z",
@@ -72240,6 +72461,23 @@
       }
     },
     {
+      "id": "soelden-path-brunnenbergalm",
+      "approvedReviewId": "commons-soelden-path-brunnenbergalm-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/soelden-path-brunnenbergalm.jpg",
+        "heroImage": "images/trails/soelden-path-brunnenbergalm.jpg",
+        "imageAlt": "Weathered wooden barns and a hut stand on a steep green meadow under a blue sky",
+        "imageCredit": "The Stabelealm above Sölden, beside the walk, in August",
+        "imageCreditText": "The Stabelealm above Sölden, beside the walk, in August by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stabelealm_3.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "sonnino-osmcai-502-fontana-la-savia",
       "approvedReviewId": "orma-route-map-sonnino-osmcai-502-fontana-la-savia",
       "approvedAt": "2026-12-20T11:12:00.000Z",
@@ -72876,6 +73114,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riedersteinkapelle_vom_Berggasthaus_Riederstein_am_Galaun_aus_2024-05-20.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "telfes-im-stubai-path-leithensteig-gallhof",
+      "approvedReviewId": "commons-telfes-im-stubai-path-leithensteig-gallhof-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/telfes-im-stubai-path-leithensteig-gallhof.jpg",
+        "heroImage": "images/trails/telfes-im-stubai-path-leithensteig-gallhof.jpg",
+        "imageAlt": "A village lies between green meadows and woods, with a jagged snow-streaked peak above",
+        "imageCredit": "Mieders and the Serles in the Stubaital, seen from near the walk, in May",
+        "imageCreditText": "Mieders and the Serles in the Stubaital, seen from near the walk, in May by Hafelekar",
+        "imageCreator": "Hafelekar",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mieders-ansicht.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -76870,6 +77125,23 @@
       }
     },
     {
+      "id": "untertilliach-path-457-mitterkar-biwak",
+      "approvedReviewId": "commons-untertilliach-path-457-mitterkar-biwak-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/untertilliach-path-457-mitterkar-biwak.jpg",
+        "heroImage": "images/trails/untertilliach-path-457-mitterkar-biwak.jpg",
+        "imageAlt": "A shingled chapel turret stands against a blue sky, with snowy mountains behind",
+        "imageCredit": "The roof of St Joseph's chapel in Untertilliach, near the start of the walk, in March",
+        "imageCreditText": "The roof of St Joseph's chapel in Untertilliach, near the start of the walk, in March by Thoodor",
+        "imageCreator": "Thoodor",
+        "imageLicence": "CC BY-SA 3.0 AT",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kapelle_hl_Josef_Untertilliach_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "val-borbera-monte-giarolo",
       "approvedReviewId": "commons-val-borbera-monte-giarolo-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",
@@ -79842,6 +80114,23 @@
       }
     },
     {
+      "id": "volders-path-largoz",
+      "approvedReviewId": "commons-volders-path-largoz-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/volders-path-largoz.jpg",
+        "heroImage": "images/trails/volders-path-largoz.jpg",
+        "imageAlt": "Wooden alpine huts stand on a steep sunny pasture, with a grey mountain range across the valley",
+        "imageCredit": "The Largozalm with the Karwendel behind, in September",
+        "imageCreditText": "The Largozalm with the Karwendel behind, in September by Hermann Hammer",
+        "imageCreator": "Hermann Hammer",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Largozalm.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "voltago-agordino-cai-bl772-malga-luna",
       "approvedReviewId": "orma-route-map-voltago-agordino-cai-bl772-malga-luna",
       "approvedAt": "2026-12-11T01:00:00.000Z",
@@ -80319,6 +80608,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wildschonau-path-19-rosskopfhutte",
+      "approvedReviewId": "commons-wildschonau-path-19-rosskopfhutte-on-route",
+      "approvedAt": "2026-12-24T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildschonau-path-19-rosskopfhutte.jpg",
+        "heroImage": "images/trails/wildschonau-path-19-rosskopfhutte.jpg",
+        "imageAlt": "A track crosses a green hillside above a wide valley with farms, woods and rounded mountains",
+        "imageCredit": "The valley at Oberau in the Wildschönau, where the walk starts, in June",
+        "imageCreditText": "The valley at Oberau in the Wildschönau, where the walk starts, in June by Ironbernietyrol",
+        "imageCreator": "Ironbernietyrol",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Oberau_Wildsch%C3%B6nau.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {

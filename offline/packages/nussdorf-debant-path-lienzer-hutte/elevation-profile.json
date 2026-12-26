@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nussdorf-debant-path-lienzer-hutte",
+  "distanceKm": 7,
+  "ascentM": 279,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1689
+    },
+    {
+      "km": 0.5,
+      "elev": 1727
+    },
+    {
+      "km": 1.1,
+      "elev": 1754
+    },
+    {
+      "km": 1.6,
+      "elev": 1807
+    },
+    {
+      "km": 2.2,
+      "elev": 1823
+    },
+    {
+      "km": 2.7,
+      "elev": 1905
+    },
+    {
+      "km": 3.2,
+      "elev": 1962
+    },
+    {
+      "km": 3.5,
+      "elev": 1971
+    },
+    {
+      "km": 3.7,
+      "elev": 1969
+    },
+    {
+      "km": 4.2,
+      "elev": 1926
+    },
+    {
+      "km": 4.7,
+      "elev": 1839
+    },
+    {
+      "km": 5.3,
+      "elev": 1809
+    },
+    {
+      "km": 5.8,
+      "elev": 1758
+    },
+    {
+      "km": 6.3,
+      "elev": 1730
+    },
+    {
+      "km": 6.8,
+      "elev": 1699
+    },
+    {
+      "km": 7,
+      "elev": 1689
+    }
+  ]
+}

@@ -40297,6 +40297,150 @@
       "quote": "OpenStreetMap hiking route 14036377 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "soelden-path-brunnenbergalm": {
+      "url": "https://www.openstreetmap.org/relation/12095728",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Windaustraße, Sölden – Brunnenbergalm",
+      "quote": "ÖTK Österreichischer Touristenklub · Weg Sölden – Brunnbergalm · Sölden – Brunnbergalm",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "untertilliach-path-457-mitterkar-biwak": {
+      "url": "https://www.openstreetmap.org/relation/15488755",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Soldhäuser – Mitterkar-Biwak",
+      "quote": "ÖAV Austria · Weg 457 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "kartitsch-path-463-oberer-stuckensee": {
+      "url": "https://www.openstreetmap.org/relation/15488770",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Leiten – Oberer Stuckensee",
+      "quote": "ÖAV Austria · Weg 463 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "kartitsch-path-465-tscharre": {
+      "url": "https://www.openstreetmap.org/relation/15488818",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Neuwinkl – Tscharre",
+      "quote": "ÖAV Austria · Weg 465 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "assling-path-21-assling": {
+      "url": "https://www.openstreetmap.org/relation/16448310",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Thal Bruggerhäuser – Assling",
+      "quote": "Tourismusverband Assling · Weg 21 · [21] Malikerweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "assling-path-15-kontriner-kaser": {
+      "url": "https://www.openstreetmap.org/relation/16448345",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bichl – Kontriner Kaser",
+      "quote": "Tourismusverband Assling · Weg 15 · [15] Compedalweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "schmirn-path-64-schmirner-berg": {
+      "url": "https://www.openstreetmap.org/relation/16523620",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Holzebensiedlung – Schmirner Berg",
+      "quote": "ÖAV · Weg 64 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "telfes-im-stubai-path-leithensteig-gallhof": {
+      "url": "https://www.openstreetmap.org/relation/17353140",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gerstbichl – Gallhof",
+      "quote": "TVB Stubai · Weg Leithensteig · Leithensteig",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
+      "url": "https://www.openstreetmap.org/relation/17808422",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Neustift im Stubaital – Gasthof Vergör",
+      "quote": "TVB Stubai · Weg Sunnseit'n Weg · Sunnseit'n Weg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "matrei-in-osttirol-path-512-grunsee": {
+      "url": "https://www.openstreetmap.org/relation/18089858",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Matreier Tauernhaus – Grünsee",
+      "quote": "ÖAV Sektion St. Pölten · Weg 512 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "volders-path-largoz": {
+      "url": "https://www.openstreetmap.org/relation/18305245",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Krepperhütte – Largoz",
+      "quote": "ÖAV Hall in Tirol · Weg Krepperhütte – Largoz · Krepperhütte – Largoz",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "nussdorf-debant-path-lienzer-hutte": {
+      "url": "https://www.openstreetmap.org/relation/1951072",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Seichenbrunn – Lienzer Hütte",
+      "quote": "Nationalpark Hohe Tauern · Weg Natur- und Kulturlehrweg Debanttal · Natur- und Kulturlehrweg Debanttal",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "wildschonau-path-19-rosskopfhutte": {
+      "url": "https://www.openstreetmap.org/relation/21068342",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Kirchen – Rosskopfhütte",
+      "quote": "Wildschönau Tourismus · Weg 19 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "gerlos-path-6-grundhaus": {
+      "url": "https://www.openstreetmap.org/relation/5528475",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wimmertal – Grundhaus",
+      "quote": "TVB Gerlos · Weg 6 · - Gerlos",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "schonberg-im-stubaital-path-stollensteig-kirchbrucke": {
+      "url": "https://www.openstreetmap.org/relation/15795160",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Europabrücke – Kirchbrücke",
+      "quote": "TVB Stubai · Weg Stollensteig · Stollensteig",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "achenkirch-path-oberau-kaserstattalm": {
+      "url": "https://www.openstreetmap.org/relation/15798207",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oberautal – Kaserstattalm",
+      "quote": "ÖAV Jenbach · Weg Oberau · Oberau",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "schwendau-path-2c-gasthaus-zimmereben": {
+      "url": "https://www.openstreetmap.org/relation/18157998",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Burgstall – Gasthaus Zimmereben",
+      "quote": "TVB Mayrhofen-Hippach · Weg 2c ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
+    },
+    "gerlos-path-4-seestuberl": {
+      "url": "https://www.openstreetmap.org/relation/5528474",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Krummbachtal – Seestüberl",
+      "quote": "TVB Zell-Gerlos · Weg 4 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T19:00:00.000Z"
     }
   }
 }

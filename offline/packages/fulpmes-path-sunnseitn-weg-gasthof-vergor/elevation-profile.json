@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fulpmes-path-sunnseitn-weg-gasthof-vergor",
+  "distanceKm": 10.5,
+  "ascentM": 595,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1035
+    },
+    {
+      "km": 0.8,
+      "elev": 1190
+    },
+    {
+      "km": 1.6,
+      "elev": 1312
+    },
+    {
+      "km": 2.4,
+      "elev": 1301
+    },
+    {
+      "km": 2.8,
+      "elev": 1374
+    },
+    {
+      "km": 3.2,
+      "elev": 1346
+    },
+    {
+      "km": 4,
+      "elev": 1294
+    },
+    {
+      "km": 4.8,
+      "elev": 1296
+    },
+    {
+      "km": 5.5,
+      "elev": 1284
+    },
+    {
+      "km": 6.3,
+      "elev": 1292
+    },
+    {
+      "km": 7,
+      "elev": 1318
+    },
+    {
+      "km": 7.9,
+      "elev": 1349
+    },
+    {
+      "km": 8.6,
+      "elev": 1318
+    },
+    {
+      "km": 9.4,
+      "elev": 1242
+    },
+    {
+      "km": 10.2,
+      "elev": 1092
+    },
+    {
+      "km": 10.5,
+      "elev": 1035
+    }
+  ]
+}

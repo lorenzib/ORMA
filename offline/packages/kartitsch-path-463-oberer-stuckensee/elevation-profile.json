@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kartitsch-path-463-oberer-stuckensee",
+  "distanceKm": 13.1,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1456
+    },
+    {
+      "km": 1.1,
+      "elev": 1485
+    },
+    {
+      "km": 2,
+      "elev": 1505
+    },
+    {
+      "km": 3,
+      "elev": 1571
+    },
+    {
+      "km": 4,
+      "elev": 1663
+    },
+    {
+      "km": 5,
+      "elev": 1899
+    },
+    {
+      "km": 6,
+      "elev": 1987
+    },
+    {
+      "km": 6.6,
+      "elev": 2039
+    },
+    {
+      "km": 6.8,
+      "elev": 2007
+    },
+    {
+      "km": 7.9,
+      "elev": 1940
+    },
+    {
+      "km": 8.8,
+      "elev": 1745
+    },
+    {
+      "km": 9.8,
+      "elev": 1588
+    },
+    {
+      "km": 10.8,
+      "elev": 1527
+    },
+    {
+      "km": 11.8,
+      "elev": 1501
+    },
+    {
+      "km": 12.8,
+      "elev": 1449
+    },
+    {
+      "km": 13.1,
+      "elev": 1456
+    }
+  ]
+}

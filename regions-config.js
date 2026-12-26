@@ -425,6 +425,18 @@
     // centres from the OSM place nodes.
     ['Sölden', 46.9686, 11.0076, 'Ötztal – Sölden', 'tyrol', 'imst'],
     ['Obergurgl', 46.8705, 11.0272, 'Ötztal – Obergurgl', 'tyrol', 'imst'],
+    // Tyrol (OSM Austria lane, 24 Dec 2026)
+    ['Untertilliach – Soldhäuser', 46.6990, 12.6589, 'Tiroler Gailtal', 'tyrol', 'osttirol'],
+    ['Matreier Tauernhaus', 47.1204, 12.4940, 'Matrei – Tauerntal', 'tyrol', 'osttirol'],
+    ['Seichenbrunn / Debanttal', 46.9164, 12.7741, 'Debanttal', 'tyrol', 'osttirol'],
+    ['Schmirn – Holzebensiedlung', 47.0842, 11.5696, 'Wipptal – Schmirntal', 'tyrol', 'innsbruck-land'],
+    ['Telfes im Stubai', 47.1674, 11.3639, 'Stubaital – Telfes', 'tyrol', 'innsbruck-land'],
+    ['Neustift im Stubaital', 47.1109, 11.3017, 'Stubaital – Neustift', 'tyrol', 'innsbruck-land'],
+    ['Krepperhütte / Großvolderberg', 47.2572, 11.5746, 'Tuxer Alpen – Wattental', 'tyrol', 'innsbruck-land'],
+    ['Gerlos – Wimmertal', 47.2108, 12.0034, 'Zillertal – Gerlos', 'tyrol', 'schwaz'],
+    ['Schönberg / Europabrücke', 47.1977, 11.3967, 'Stubaital – Schönberg', 'tyrol', 'innsbruck-land'],
+    ['Achenkirch / Oberautal', 47.5031, 11.6932, 'Achental – Achenkirch', 'tyrol', 'schwaz'],
+    ['Schwendau – Burgstall', 47.1737, 11.8620, 'Zillertal – Mayrhofen', 'tyrol', 'schwaz'],
     // Ötztal batch 2 (10 Dec 2026): the Kühtai road above Oetz (OSM place node).
     ['Ochsengarten', 47.2285, 10.9355, 'Ötztal – Ochsengarten (Kühtai road)', 'tyrol', 'imst'],
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is

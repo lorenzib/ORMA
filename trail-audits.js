@@ -389971,6 +389971,1227 @@
       ],
       startPoint: { lat: 45.326084, lng: 6.27779, label: "La Rochette, Saint-Étienne-de-Cuines, where the waymarked path starts" },
       desc: "The waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way: 2.6 km there and back with 343 m of climb, about 2 h 10."
+    },
+    'soelden-path-brunnenbergalm': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Windaustraße, Sölden – Brunnenbergalm”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sölden. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Sölden: no lead order of its own; Ruhegebiet Stubaier Alpen: no dog clause; Naturpark Ötztal: no dog clause. Protected areas on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026): Stubaier Alpen [Ruhegebiet], Ötztal [Naturpark]. Roads: 0 m of tertiary or bigger road in all, 132 m of quiet lanes in all; no T2 or harder grade. the “Sölden – Brunnbergalm” trail (ÖTK Österreichischer Touristenklub), in no published register: OSM hiking relation 12095728 (ref rot, operator ÖTK Österreichischer Touristenklub, sac_scale -), chained 2521 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 597 m up and 0 m down one way, high point 1964 m. Start access: public road within 200 m (OSM). Shade 77% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 31%. Photo: Wikimedia Commons, 65 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Windaustraße, Sölden – Brunnenbergalm (Sölden, Ötztal – Sölden)",
+      distance: 5,
+      elevation: 597,
+      hours: '3.82',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Sölden – Brunnbergalm” trail is a waymarked route kept by the Austrian Tourist Club (ÖTK), between Windaustraße, Sölden and Brunnenbergalm. ORMA walks it there and back on the same path: 5.0 km with 597 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Windaustraße, Sölden (about 1,367 m), where the “Sölden – Brunnbergalm” trail begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for the “Sölden – Brunnbergalm” trail towards Brunnenbergalm. It reaches Brunnenbergalm (about 1,958 m) after 2.5 km. Come back the same way.",
+        "switches": "“Sölden – Brunnbergalm” signs from Windaustraße, Sölden; on to Brunnenbergalm; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Sölden – Brunnbergalm” trail (relation 12095728), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12095728",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Stabelealm above Sölden, beside the walk, in August (Tiia Monto on Wikimedia Commons, CC BY-SA 3.0), 1 August 2017, 65 m from the line.",
+        route: "Official one-way walk of 2.5 km from Windaustraße, Sölden, where the “Sölden – Brunnbergalm” trail begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Sölden – Brunnbergalm” trail and Brunnenbergalm from Windaustraße, Sölden, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Sölden – Brunnbergalm” trail (relation 12095728), between Windaustraße, Sölden and Brunnenbergalm, there and back on the same path: 5.0 km with 597 m of climb in all, about 3 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12095728: The “Sölden – Brunnbergalm” trail “Windaustraße, Sölden – Brunnenbergalm”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Sölden: no lead or muzzle order beyond Tyrolean law (oesterreich.gv.at commune page, https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/1/8/Seite.3120739; RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
+          "Ruhegebiet Stubaier Alpen (LGBl. 45/2006): no dog clause (read 24 December 2026)",
+          "Naturpark Ötztal (LGBl. 30/2024): no dog clause (read 24 December 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 132 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Stabelealm and Brunnenbergalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked trail above Sölden in the Ötztal: from Windaustraße, Sölden (about 1,367 m) through the woods to Brunnenbergalm (about 1,958 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Sölden has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. Keep it on a short lead near grazing cows.",
+      tips: "Start at Windaustraße, Sölden: 2.5 km and about 597 m of climbing to Brunnenbergalm, then the same way back, about 3 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Sölden – Brunnbergalm” trail: Windaustraße, Sölden – Brunnenbergalm", url: "https://www.openstreetmap.org/relation/12095728" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.961764, lng: 11.011978, label: "Windaustraße, Sölden, where the “Sölden – Brunnbergalm” trail begins" },
+      desc: "The “Sölden – Brunnbergalm” trail from Windaustraße, Sölden through the woods to Brunnenbergalm at about 1,958 m: 5.0 km there and back with 597 m of climb, about 3 h 50."
+    },
+    'untertilliach-path-457-mitterkar-biwak': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Soldhäuser – Mitterkar-Biwak”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Untertilliach. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Untertilliach: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 457 (ÖAV Austria), in no published register: OSM hiking relation 15488755 (ref 457, operator ÖAV Austria, sac_scale -), chained 6212 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 731 m up and 15 m down one way, high point 1950 m. Start access: public road within 200 m (OSM). Shade 44% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 205 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Soldhäuser – Mitterkar-Biwak (Untertilliach, Tiroler Gailtal)",
+      distance: 12.4,
+      elevation: 746,
+      hours: '5.53',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Alpenverein path 457 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Austria section, between Soldhäuser and Mitterkar-Biwak. ORMA walks it there and back on the same path: 12.4 km with 746 m of climb, about 5 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Soldhäuser (about 1,235 m), where Alpenverein path 457 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red-white-red signs for Alpenverein path 457 towards Mitterkar-Biwak. On the way the path passes Raabtal after about 2.6 km. It reaches Mitterkar-Biwak (about 1,950 m) after 6.2 km. Come back the same way.",
+        "switches": "Alpenverein 457 signs from Soldhäuser; past Raabtal; on to Mitterkar-Biwak; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Alpenverein path 457 (relation 15488755), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15488755",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The roof of St Joseph's chapel in Untertilliach, near the start of the walk, in March (Thoodor on Wikimedia Commons, CC BY-SA 3.0 AT), 31 March 2012, 205 m from the line.",
+        route: "Official one-way walk of 6.2 km from Soldhäuser, where Alpenverein path 457 begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 12.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-white-red signs for Alpenverein path 457 and Mitterkar-Biwak from Soldhäuser, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of Alpenverein path 457 (relation 15488755), between Soldhäuser and Mitterkar-Biwak, there and back on the same path: 12.4 km with 746 m of climb in all, about 5 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15488755: Alpenverein path 457 “Soldhäuser – Mitterkar-Biwak”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Untertilliach: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet Alpenverein path in the Tyrolean Gail valley: from Soldhäuser (about 1,235 m) through woods and open meadows, past Raabtal, to Mitterkar-Biwak (about 1,950 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 6.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Untertilliach has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Soldhäuser: 6.2 km and about 731 m of climbing to Mitterkar-Biwak, then the same way back, about 5 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Alpenverein path 457: Soldhäuser – Mitterkar-Biwak", url: "https://www.openstreetmap.org/relation/15488755" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.699035, lng: 12.658873, label: "Soldhäuser, where Alpenverein path 457 begins" },
+      desc: "Alpenverein path 457 from Soldhäuser through woods and open meadows, past Raabtal, to Mitterkar-Biwak at about 1,950 m: 12.4 km there and back with 746 m of climb, about 5 h 30."
+    },
+    'kartitsch-path-463-oberer-stuckensee': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Leiten – Oberer Stuckensee”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Kartitsch, Obertilliach. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Kartitsch: no lead or muzzle order found; Obertilliach: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 463 (ÖAV Austria), in no published register: OSM hiking relation 15488770 (ref 463, operator ÖAV Austria, sac_scale -), chained 6589 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 610 m up and 30 m down one way, high point 2039 m. Start access: public road within 200 m (OSM). Shade 24% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Oberer Stuckensee, 50 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Leiten – Oberer Stuckensee (Kartitsch, Obertilliach, Tiroler Gailtal)",
+      distance: 13.2,
+      elevation: 639,
+      hours: '5.06',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Alpenverein path 463 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Austria section, between Leiten and Oberer Stuckensee. ORMA walks it there and back on the same path: 13.2 km with 639 m of climb, about 5 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Leiten (about 1,456 m), where Alpenverein path 463 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red-white-red signs for Alpenverein path 463 towards Oberer Stuckensee. It reaches Oberer Stuckensee (about 2,039 m) after 6.6 km. Come back the same way.",
+        "switches": "Alpenverein 463 signs from Leiten; on to Oberer Stuckensee; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Alpenverein path 463 (relation 15488770), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15488770",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Oberer Stuckensee in the Leitental, in September (Felsigel on Wikimedia Commons, CC BY 3.0), 9 September 2008, no position recorded; it shows Oberer Stuckensee, 50 m from the line.",
+        route: "Official one-way walk of 6.6 km from Leiten, where Alpenverein path 463 begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 13.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-white-red signs for Alpenverein path 463 and Oberer Stuckensee from Leiten, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of Alpenverein path 463 (relation 15488770), between Leiten and Oberer Stuckensee, there and back on the same path: 13.2 km with 639 m of climb in all, about 5 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15488770: Alpenverein path 463 “Leiten – Oberer Stuckensee”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Kartitsch: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "Obertilliach: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Little shade: most of the walk is in the open, much of it above the tree line.",
+      terrainDescription: "A quiet Alpenverein path in the Tyrolean Gail valley: from Leiten (about 1,456 m) over open pastures and slopes to Oberer Stuckensee (about 2,039 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Kartitsch and Obertilliach have no published lead order of their own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Leiten: 6.6 km and about 610 m of climbing to Oberer Stuckensee, then the same way back, about 5 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Alpenverein path 463: Leiten – Oberer Stuckensee", url: "https://www.openstreetmap.org/relation/15488770" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.71436, lng: 12.562043, label: "Leiten, where Alpenverein path 463 begins" },
+      desc: "Alpenverein path 463 from Leiten over open pastures and slopes to Oberer Stuckensee at about 2,039 m: 13.2 km there and back with 639 m of climb, about 5 h 05."
+    },
+    'kartitsch-path-465-tscharre': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Neuwinkl – Tscharre”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Kartitsch. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Kartitsch: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 300 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 465 (ÖAV Austria), in no published register: OSM hiking relation 15488818 (ref 465, operator ÖAV Austria, sac_scale -), chained 5702 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 559 m up and 0 m down one way, high point 1923 m. Start access: car park within 200 m (OSM). Shade 49% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 367 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Neuwinkl – Tscharre (Kartitsch, Tiroler Gailtal)",
+      distance: 11.4,
+      elevation: 559,
+      hours: '4.41',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Alpenverein path 465 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Austria section, between Neuwinkl and Tscharre. ORMA walks it there and back on the same path: 11.4 km with 559 m of climb, about 4 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Neuwinkl (about 1,355 m), where Alpenverein path 465 begins.",
+        "sequence": "Follow the red-white-red signs for Alpenverein path 465 towards Tscharre. On the way the path passes Erschbaumer Tal after about 3.2 km. It reaches Tscharre (about 1,920 m) after 5.7 km. Come back the same way.",
+        "switches": "Alpenverein 465 signs from Neuwinkl; past Erschbaumer Tal; on to Tscharre; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Alpenverein path 465 (relation 15488818), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15488818",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "St Leonard's church in Kartitsch, near the walk, in September (Jacquesverlaeken on Wikimedia Commons, CC BY-SA 3.0), 11 September 2013, 367 m from the line.",
+        route: "Official one-way walk of 5.7 km from The car park at Neuwinkl, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-white-red signs for Alpenverein path 465 and Tscharre from Neuwinkl, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of Alpenverein path 465 (relation 15488818), between Neuwinkl and Tscharre, there and back on the same path: 11.4 km with 559 m of climb in all, about 4 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15488818: Alpenverein path 465 “Neuwinkl – Tscharre”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Kartitsch: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 300 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet Alpenverein path in the Tyrolean Gail valley: from Neuwinkl (about 1,355 m) through woods and open meadows, past Erschbaumer Tal, to Tscharre (about 1,920 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Kartitsch has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Neuwinkl: 5.7 km and about 559 m of climbing to Tscharre, then the same way back, about 4 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Alpenverein path 465: Neuwinkl – Tscharre", url: "https://www.openstreetmap.org/relation/15488818" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.722321, lng: 12.501193, label: "The car park at Neuwinkl" },
+      desc: "Alpenverein path 465 from Neuwinkl through woods and open meadows, past Erschbaumer Tal, to Tscharre at about 1,920 m: 11.4 km there and back with 559 m of climb, about 4 h 25."
+    },
+    'assling-path-21-assling': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Thal Bruggerhäuser – Assling”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Assling. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Assling: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,840 m of quiet lanes in all; no T2 or harder grade. path 21 (Tourismusverband Assling), in no published register: OSM hiking relation 16448310 (ref 21, operator Tourismusverband Assling, sac_scale -), chained 2266 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 283 m up and 32 m down one way, high point 1104 m. Start access: bus stop within 200 m (OSM). Shade 50% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Assling, 91 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Thal Bruggerhäuser – Assling (Assling, Hochpustertal)",
+      distance: 4.5,
+      elevation: 315,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 21 is a waymarked route kept by the Assling tourist board, between Thal Bruggerhäuser and Assling. ORMA walks it there and back on the same path: 4.5 km with 315 m of climb, about 2 h 15, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Thal Bruggerhäuser (about 853 m), where path 21 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 21 towards Assling. It reaches Assling (about 1,104 m) after 2.3 km. Come back the same way.",
+        "switches": "21 signs from Thal Bruggerhäuser; on to Assling; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 21 (relation 16448310), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/16448310",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Drau valley towards Assling, in May (Steinsplitter on Wikimedia Commons, CC BY-SA 3.0), 18 May 2013, no position recorded; it shows Assling, 91 m from the line.",
+        route: "Official one-way walk of 2.3 km from Thal Bruggerhäuser, where path 21 begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 21 and Assling from Thal Bruggerhäuser, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 21 (relation 16448310), between Thal Bruggerhäuser and Assling, there and back on the same path: 4.5 km with 315 m of climb in all, about 2 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 16448310: Path 21 “Thal Bruggerhäuser – Assling”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Assling: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 1.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path in the Tyrolean Puster valley: from Thal Bruggerhäuser (about 853 m) through woods and clearings to Assling (about 1,104 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Assling has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Thal Bruggerhäuser: 2.3 km and about 283 m of climbing to Assling, then the same way back, about 2 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 21: Thal Bruggerhäuser – Assling", url: "https://www.openstreetmap.org/relation/16448310" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.776889, lng: 12.629602, label: "Thal Bruggerhäuser, where path 21 begins" },
+      desc: "Path 21 from Thal Bruggerhäuser through woods and clearings to Assling at about 1,104 m: 4.5 km there and back with 315 m of climb, about 2 h 15."
+    },
+    'assling-path-15-kontriner-kaser': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Bichl – Kontriner Kaser”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Assling. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Assling: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,270 m of quiet lanes in all; no T2 or harder grade. path 15 (Tourismusverband Assling), in no published register: OSM hiking relation 16448345 (ref 15, operator Tourismusverband Assling, sac_scale -), chained 5001 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 526 m up and 18 m down one way, high point 1938 m. Start access: bus stop within 200 m (OSM). Shade 32% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Bichl, 205 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bichl – Kontriner Kaser (Assling, Hochpustertal)",
+      distance: 10,
+      elevation: 544,
+      hours: '4.15',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 15 is a waymarked route kept by the Assling tourist board, between Bichl and Kontriner Kaser. ORMA walks it there and back on the same path: 10.0 km with 544 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bichl (about 1,431 m), where path 15 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 15 towards Kontriner Kaser. It reaches Kontriner Kaser (about 1,938 m) after 5.0 km. Come back the same way.",
+        "switches": "15 signs from Bichl; on to Kontriner Kaser; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 15 (relation 16448345), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/16448345",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The hamlet of Bichl, where the walk starts, in July (Michael Kranewitter on Wikimedia Commons, CC BY-SA 4.0), 29 July 2024, no position recorded; it shows Bichl, 205 m from the line.",
+        route: "Official one-way walk of 5 km from Bichl, where path 15 begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 15 and Kontriner Kaser from Bichl, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 15 (relation 16448345), between Bichl and Kontriner Kaser, there and back on the same path: 10.0 km with 544 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 16448345: Path 15 “Bichl – Kontriner Kaser”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Assling: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 32,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path above the Tyrolean Puster valley: from Bichl (about 1,431 m) through woods and open meadows to Kontriner Kaser (about 1,938 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 3.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Assling has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Bichl: 5.0 km and about 526 m of climbing to Kontriner Kaser, then the same way back, about 4 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 15: Bichl – Kontriner Kaser", url: "https://www.openstreetmap.org/relation/16448345" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.789113, lng: 12.62728, label: "Bichl, where path 15 begins" },
+      desc: "Path 15 from Bichl through woods and open meadows to Kontriner Kaser at about 1,938 m: 10.0 km there and back with 544 m of climb, about 4 h 10."
+    },
+    'schmirn-path-64-schmirner-berg': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Holzebensiedlung – Schmirner Berg”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Schmirn. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Schmirn: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 64 (ÖAV), in no published register: OSM hiking relation 16523620 (ref 64, operator ÖAV, sac_scale -), chained 1975 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 206 m up and 0 m down one way, high point 1671 m. Start access: bus stop within 200 m (OSM). Shade 44% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Schmirn, 133 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Holzebensiedlung – Schmirner Berg (Schmirn, Wipptal – Schmirntal)",
+      distance: 4,
+      elevation: 206,
+      hours: '1.59',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Alpenverein path 64 is a waymarked route kept by the Austrian Alpine Club (ÖAV), between Holzebensiedlung and Schmirner Berg. ORMA walks it there and back on the same path: 4.0 km with 206 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Holzebensiedlung (about 1,457 m), where Alpenverein path 64 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red-white-red signs for Alpenverein path 64 towards Schmirner Berg. It reaches Schmirner Berg (about 1,660 m) after 2.0 km. Come back the same way.",
+        "switches": "Alpenverein 64 signs from Holzebensiedlung; on to Schmirner Berg; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Alpenverein path 64 (relation 16523620), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/16523620",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Schmirn valley from the mountainside, in November (Kritzolina on Wikimedia Commons, CC BY-SA 4.0), 1 November 2021, no position recorded; it shows Schmirn, 133 m from the line.",
+        route: "Official one-way walk of 2 km from Holzebensiedlung, where Alpenverein path 64 begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-white-red signs for Alpenverein path 64 and Schmirner Berg from Holzebensiedlung, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of Alpenverein path 64 (relation 16523620), between Holzebensiedlung and Schmirner Berg, there and back on the same path: 4.0 km with 206 m of climb in all, about 1 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 16523620: Alpenverein path 64 “Holzebensiedlung – Schmirner Berg”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Schmirn: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet Alpenverein path in the Schmirn valley: from Holzebensiedlung (about 1,457 m) through woods and open meadows to Schmirner Berg (about 1,660 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Schmirn has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Holzebensiedlung: 2.0 km and about 206 m of climbing to Schmirner Berg, then the same way back, about 1 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Alpenverein path 64: Holzebensiedlung – Schmirner Berg", url: "https://www.openstreetmap.org/relation/16523620" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.084178, lng: 11.569637, label: "Holzebensiedlung, where Alpenverein path 64 begins" },
+      desc: "Alpenverein path 64 from Holzebensiedlung through woods and open meadows to Schmirner Berg at about 1,660 m: 4.0 km there and back with 206 m of climb, about 1 h 35."
+    },
+    'telfes-im-stubai-path-leithensteig-gallhof': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Gerstbichl – Gallhof”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Telfes im Stubai. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Telfes: map-based lead order on the commune site, map not seen: lead throughout; Ruhegebiet Kalkkögel: no dog clause. Protected areas on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026): Kalkkögel [Ruhegebiet]. Roads: 0 m of tertiary or bigger road in all, 198 m of quiet lanes in all; 4.4 km OSM sac_scale mountain_hiking (T2): caution line. the “Leithensteig” trail (TVB Stubai), in no published register: OSM hiking relation 17353140 (ref None, operator TVB Stubai, sac_scale mountain_hiking), chained 2837 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 78 m up and 179 m down one way, high point 983 m. Start access: public road within 200 m (OSM). Shade 85% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 402 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gerstbichl – Gallhof (Telfes im Stubai, Stubaital – Telfes)",
+      distance: 5.7,
+      elevation: 257,
+      hours: '2.10',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Leithensteig” trail is a waymarked route kept by the Stubai tourist board, between Gerstbichl and Gallhof. ORMA walks it there and back on the same path: 5.7 km with 257 m of climb, about 2 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gerstbichl (about 983 m), where the “Leithensteig” trail begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for the “Leithensteig” trail towards Gallhof. On the way the path passes Arzlannen after about 0.5 km. It reaches Gallhof (about 881 m) after 2.8 km. Come back the same way.",
+        "switches": "“Leithensteig” signs from Gerstbichl; past Arzlannen; on to Gallhof; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Leithensteig” trail (relation 17353140), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17353140",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Mieders and the Serles in the Stubaital, seen from near the walk, in May (Hafelekar on Wikimedia Commons, CC BY-SA 3.0), 17 May 2009, 402 m from the line.",
+        route: "Official one-way walk of 2.8 km from Gerstbichl, where the “Leithensteig” trail begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Leithensteig” trail and Gallhof from Gerstbichl, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Leithensteig” trail (relation 17353140), between Gerstbichl and Gallhof, there and back on the same path: 5.7 km with 257 m of climb in all, about 2 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 17353140: The “Leithensteig” trail “Gerstbichl – Gallhof”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Telfes im Stubai: the commune has a lead order with a map on its own site (oesterreich.gv.at commune page 3120720, read 24 December 2026); the map was not seen, so the walk says lead throughout",
+          "Ruhegebiet Kalkkögel (LGBl. 56/1983): no dog clause (read 24 December 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 4.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 198 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked trail in the Stubai valley: from Gerstbichl (about 983 m) through the woods, past Arzlannen, to Gallhof (about 881 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Telfes im Stubai has its own lead order for mapped areas. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Gerstbichl: 2.8 km and about 78 m of climbing to Gallhof, then the same way back, about 2 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Leithensteig” trail: Gerstbichl – Gallhof", url: "https://www.openstreetmap.org/relation/17353140" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.16738, lng: 11.363893, label: "Gerstbichl, where the “Leithensteig” trail begins" },
+      desc: "The “Leithensteig” trail from Gerstbichl through the woods, past Arzlannen, to Gallhof at about 881 m: 5.7 km there and back with 257 m of climb, about 2 h 05."
+    },
+    'fulpmes-path-sunnseitn-weg-gasthof-vergor': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Neustift im Stubaital – Gasthof Vergör”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Fulpmes, Neustift im Stubaital. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Fulpmes: lead on the mapped paths outside the village; Neustift: lead of 2 m at most in the villages and on named paths. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,012 m of quiet lanes in all; 0.8 km OSM sac_scale mountain_hiking (T2): caution line. the “Sunnseit'n Weg” trail (TVB Stubai), in no published register: OSM hiking relation 17808422 (ref None, operator TVB Stubai, sac_scale -), chained 5262 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 428 m up and 167 m down one way, high point 1374 m. Start access: public road within 200 m (OSM). Shade 57% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 12 m from the line. Suspension bridge: OSM way 1292105208, 110 m, on the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Neustift im Stubaital – Gasthof Vergör (Fulpmes, Neustift im Stubaital, Stubaital – Neustift)",
+      distance: 10.5,
+      elevation: 595,
+      hours: '4.49',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Sunnseit'n Weg” trail is a waymarked route kept by the Stubai tourist board, between Neustift im Stubaital and Gasthof Vergör. ORMA walks it there and back on the same path: 10.5 km with 595 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Neustift im Stubaital (about 1,035 m), where the “Sunnseit'n Weg” trail begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for the “Sunnseit'n Weg” trail towards Gasthof Vergör. On the way the path passes Rückhaltebecken Bachertal after about 0.3 km, Hängebrücke Sonnenweg after about 2.3 km and Michaelskapelle after about 3.5 km. It reaches Gasthof Vergör (about 1,296 m) after 5.3 km. Come back the same way.",
+        "switches": "“Sunnseit'n Weg” signs from Neustift im Stubaital; past Rückhaltebecken Bachertal; past Hängebrücke Sonnenweg; past Michaelskapelle; on to Gasthof Vergör; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Sunnseit'n Weg” trail (relation 17808422), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17808422",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The suspension bridge on the Sunnseitn-Weg above Neustift, in July (Pilote2022 on Wikimedia Commons, CC0 1.0), 26 July 2024, 12 m from the line.",
+        route: "Official one-way walk of 5.3 km from Neustift im Stubaital, where the “Sunnseit'n Weg” trail begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 10.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Sunnseit'n Weg” trail and Gasthof Vergör from Neustift im Stubaital, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Sunnseit'n Weg” trail (relation 17808422), between Neustift im Stubaital and Gasthof Vergör, there and back on the same path: 10.5 km with 595 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 17808422: The “Sunnseit'n Weg” trail “Neustift im Stubaital – Gasthof Vergör”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Fulpmes: Verordnung über die Pflichten der Hundehalter of 9 September 2025 (VBl. 5/2025), § 1: lead on the paths marked red on its map outside the village (RIS, GEMREA_TI_70310_20250910_5 with map, read 24 December 2026)",
+          "Neustift im Stubaital: short lead, 2 m at most, in all built-up areas and on the riverside and named commune paths (oesterreich.gv.at commune page 3120756, read 24 December 2026)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","After about 2.3 km the walk crosses a narrow suspension bridge about 110 m long, high above the slope: keep your dog on a short lead beside you, and turn back there if your dog won't cross","About 0.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked trail in the Stubai valley: from Neustift im Stubaital (about 1,035 m) through woods and clearings, past Rückhaltebecken Bachertal and Hängebrücke Sonnenweg, to Gasthof Vergör (about 1,296 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Fulpmes orders a lead on mapped paths outside the village. Neustift im Stubaital orders a lead of 2 m at most in its villages and on named paths. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Neustift im Stubaital: 5.3 km and about 428 m of climbing to Gasthof Vergör, then the same way back, about 4 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Sunnseit'n Weg” trail: Neustift im Stubaital – Gasthof Vergör", url: "https://www.openstreetmap.org/relation/17808422" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.110931, lng: 11.301695, label: "Neustift im Stubaital, where the “Sunnseit'n Weg” trail begins" },
+      desc: "The “Sunnseit'n Weg” trail from Neustift im Stubaital through woods and clearings, past Rückhaltebecken Bachertal and Hängebrücke Sonnenweg, to Gasthof Vergör at about 1,296 m: 10.5 km there and back with 595 m of climb, about 4 h 30."
+    },
+    'matrei-in-osttirol-path-512-grunsee': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Matreier Tauernhaus – Grünsee”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Matrei in Osttirol. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Matrei in Osttirol: its order of 30 October 2025 covers only dog mess. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 6.8 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 512 (ÖAV Sektion St. Pölten), in no published register: OSM hiking relation 18089858 (ref 512, operator ÖAV Sektion St. Pölten, sac_scale -), chained 3395 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 724 m up and 0 m down one way, high point 2243 m. Start access: car park within 200 m (OSM). Shade 23% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 9%. Photo: Wikimedia Commons, 322 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Matreier Tauernhaus – Grünsee (Matrei in Osttirol, Matrei – Tauerntal)",
+      distance: 6.8,
+      elevation: 724,
+      hours: '4.71',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Alpenverein path 512 is a waymarked route kept by the Austrian Alpine Club (ÖAV), St. Pölten section, between Matreier Tauernhaus and Grünsee. ORMA walks it there and back on the same path: 6.8 km with 724 m of climb, about 4 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Matreier Tauernhaus (about 1,510 m), where Alpenverein path 512 begins.",
+        "sequence": "Follow the red-white-red signs for Alpenverein path 512 towards Grünsee. On the way the path passes Grünseehütte (2,235 m) after about 3.2 km. It reaches Grünsee (about 2,243 m) after 3.4 km. Come back the same way.",
+        "switches": "Alpenverein 512 signs from Matreier Tauernhaus; past Grünseehütte; on to Grünsee; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Alpenverein path 512 (relation 18089858), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18089858",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Grünsee, where the walk ends, in August (Michael Burgholzer on Wikimedia Commons, CC BY-SA 4.0), 9 August 2025, 322 m from the line.",
+        route: "Official one-way walk of 3.4 km from The car park at Matreier Tauernhaus, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-white-red signs for Alpenverein path 512 and Grünsee from Matreier Tauernhaus, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of Alpenverein path 512 (relation 18089858), between Matreier Tauernhaus and Grünsee, there and back on the same path: 6.8 km with 724 m of climb in all, about 4 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18089858: Alpenverein path 512 “Matreier Tauernhaus – Grünsee”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Matrei in Osttirol: its order of 30 October 2025 covers only dog mess (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 6.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path over open pastures and slopes",
+      shadeDescription: "Little shade: most of the walk is in the open, much of it above the tree line.",
+      terrainDescription: "A quiet Alpenverein path in the Tauern valley above Matrei: from Matreier Tauernhaus (about 1,510 m) over open pastures and slopes, past Grünseehütte (2,235 m), to Grünsee (about 2,243 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Matrei in Osttirol has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Matreier Tauernhaus: 3.4 km and about 724 m of climbing to Grünsee, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Alpenverein path 512: Matreier Tauernhaus – Grünsee", url: "https://www.openstreetmap.org/relation/18089858" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.120421, lng: 12.494023, label: "The car park at Matreier Tauernhaus" },
+      desc: "Alpenverein path 512 from Matreier Tauernhaus over open pastures and slopes, past Grünseehütte (2,235 m), to Grünsee at about 2,243 m: 6.8 km there and back with 724 m of climb, about 4 h 45."
+    },
+    'volders-path-largoz': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Krepperhütte – Largoz”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Volders, Wattenberg. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Volders: lead of 5 m at most everywhere outside buildings; Wattenberg: no lead order of its own. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 6.2 km OSM sac_scale mountain_hiking (T2): caution line. the “Krepperhütte – Largoz” trail (ÖAV Hall in Tirol), in no published register: OSM hiking relation 18305245 (ref None, operator ÖAV Hall in Tirol, sac_scale -), chained 3161 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 791 m up and 0 m down one way, high point 2182 m. Start access: car park within 200 m (OSM). Shade 62% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 39 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Krepperhütte – Largoz (Volders, Wattenberg, Tuxer Alpen – Wattental)",
+      distance: 6.3,
+      elevation: 791,
+      hours: '5.01',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Krepperhütte – Largoz” trail is a waymarked route kept by the Austrian Alpine Club (ÖAV), Hall in Tirol section, between Krepperhütte and Largoz. ORMA walks it there and back on the same path: 6.3 km with 791 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Krepperhütte (about 1,386 m), where the “Krepperhütte – Largoz” trail begins.",
+        "sequence": "Follow the waymark signs for the “Krepperhütte – Largoz” trail towards Largoz. It reaches Largoz (about 2,182 m) after 3.2 km. Come back the same way.",
+        "switches": "“Krepperhütte – Largoz” signs from Krepperhütte; on to Largoz; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Krepperhütte – Largoz” trail (relation 18305245), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18305245",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Largozalm with the Karwendel behind, in September (Hermann Hammer on Wikimedia Commons, CC BY-SA 4.0), 25 September 2023, 39 m from the line.",
+        route: "Official one-way walk of 3.2 km from The car park at Krepperhütte, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Krepperhütte – Largoz” trail and Largoz from Krepperhütte, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Krepperhütte – Largoz” trail (relation 18305245), between Krepperhütte and Largoz, there and back on the same path: 6.3 km with 791 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18305245: The “Krepperhütte – Largoz” trail “Krepperhütte – Largoz”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Volders: dogs on a lead, 5 m at most, everywhere outside buildings and fenced plots (oesterreich.gv.at commune page 3120743, read 24 December 2026)",
+          "Wattenberg: no lead or muzzle order beyond Tyrolean law (oesterreich.gv.at commune page, https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/1/8/Seite.3120731; RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 6.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Largozalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked trail in the Tux Alps above Volders: from Krepperhütte (about 1,386 m) through woods and clearings to Largoz (about 2,182 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 2.2 and 2.2 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Volders orders a lead, 5 m at most, everywhere outdoors. Wattenberg has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. Keep it on a short lead near grazing cows.",
+      tips: "Start at Krepperhütte: 3.2 km and about 791 m of climbing to Largoz, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Krepperhütte – Largoz” trail: Krepperhütte – Largoz", url: "https://www.openstreetmap.org/relation/18305245" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.257225, lng: 11.5746, label: "The car park at Krepperhütte" },
+      desc: "The “Krepperhütte – Largoz” trail from Krepperhütte through woods and clearings to Largoz at about 2,182 m: 6.3 km there and back with 791 m of climb, about 5 h."
+    },
+    'nussdorf-debant-path-lienzer-hutte': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Seichenbrunn – Lienzer Hütte”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Nußdorf-Debant. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Nußdorf-Debant: no lead order of its own; Hohe Tauern NP outer zone: no dog rule in the order; the park asks for a lead; Natura 2000 Hohe Tauern, Tirol: no dog clause. Protected areas on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026): Hohe Tauern Außenzone [Nationalpark Außenzone], Hohe Tauern, Tirol [Natura 2000 (birds)], Hohe Tauern, Tirol [Natura 2000 (habitats)]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.5 km OSM sac_scale mountain_hiking (T2): caution line. the “Natur- und Kulturlehrweg Debanttal” trail (Nationalpark Hohe Tauern), in no published register: OSM hiking relation 1951072 (ref None, operator Nationalpark Hohe Tauern, sac_scale -), chained 3536 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 279 m up and 0 m down one way, high point 1973 m. Start access: car park within 200 m (OSM). Shade 31% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Lienzer Hütte, 14 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Seichenbrunn – Lienzer Hütte (Nußdorf-Debant, Debanttal)",
+      distance: 7.1,
+      elevation: 279,
+      hours: '2.51',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Natur- und Kulturlehrweg Debanttal” trail is a waymarked route kept by the Hohe Tauern National Park, between Seichenbrunn and Lienzer Hütte. ORMA walks it there and back on the same path: 7.1 km with 279 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Seichenbrunn (about 1,689 m), where the “Natur- und Kulturlehrweg Debanttal” trail begins.",
+        "sequence": "Follow the waymark signs for the “Natur- und Kulturlehrweg Debanttal” trail towards Lienzer Hütte. It reaches Lienzer Hütte (about 1,973 m) after 3.5 km. Come back the same way.",
+        "switches": "“Natur- und Kulturlehrweg Debanttal” signs from Seichenbrunn; on to Lienzer Hütte; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Natur- und Kulturlehrweg Debanttal” trail (relation 1951072), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1951072",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Lienzer Hütte in the Debanttal, in July (Michael Kranewitter on Wikimedia Commons, CC BY-SA 4.0), 11 July 2018, no position recorded; it shows Lienzer Hütte, 14 m from the line.",
+        route: "Official one-way walk of 3.5 km from Seichenbrunn at Seichenbrunn, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Natur- und Kulturlehrweg Debanttal” trail and Lienzer Hütte from Seichenbrunn, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Natur- und Kulturlehrweg Debanttal” trail (relation 1951072), between Seichenbrunn and Lienzer Hütte, there and back on the same path: 7.1 km with 279 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1951072: The “Natur- und Kulturlehrweg Debanttal” trail “Seichenbrunn – Lienzer Hütte”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Nußdorf-Debant: no lead or muzzle order beyond Tyrolean law (oesterreich.gv.at commune page, https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/1/8/Seite.3120749; RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
+          "Nationalpark Hohe Tauern, outer zone (LGBl. 103/1991): no dog clause; the park’s visitor code asks „Im gesamten Nationalpark: Hunde an die Leine!“ (read 24 December 2026)",
+          "Natura 2000 Hohe Tauern, Tirol (conservation aims, LGBl. 27/2009): no dog clause (read 24 December 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Gaimberger Alm and Hofalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked trail in the Debant valley: from Seichenbrunn (about 1,689 m) through woods and open meadows to Lienzer Hütte (about 1,973 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Lienzer Hütte serves drinks in its open season.",
+      dogNotes: "Nußdorf-Debant has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. The Hohe Tauern National Park asks for dogs on a lead everywhere in the park. Keep it on a short lead near grazing cows.",
+      tips: "Start at Seichenbrunn: 3.5 km and about 279 m of climbing to Lienzer Hütte, then the same way back, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Natur- und Kulturlehrweg Debanttal” trail: Seichenbrunn – Lienzer Hütte", url: "https://www.openstreetmap.org/relation/1951072" },
+        { label: undefined, url: undefined },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.916421, lng: 12.774143, label: "Seichenbrunn at Seichenbrunn" },
+      desc: "The “Natur- und Kulturlehrweg Debanttal” trail from Seichenbrunn through woods and open meadows to Lienzer Hütte at about 1,973 m: 7.1 km there and back with 279 m of climb, about 2 h 30."
+    },
+    'wildschonau-path-19-rosskopfhutte': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Kirchen – Rosskopfhütte”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Wildschönau. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Wildschönau: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,002 m of quiet lanes in all; no T2 or harder grade. path 19 (Wildschönau Tourismus), in no published register: OSM hiking relation 21068342 (ref None, operator Wildschönau Tourismus, sac_scale -), chained 2681 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 551 m up and 12 m down one way, high point 1478 m. Start access: car park within 200 m (OSM). Shade 53% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 3%. Photo: Wikimedia Commons, no position recorded; it shows Oberau, 238 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kirchen – Rosskopfhütte (Wildschönau, Wildschönau)",
+      distance: 5.4,
+      elevation: 563,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 19 is a waymarked route kept by the Wildschönau tourist board, between Kirchen and Rosskopfhütte. ORMA walks it there and back on the same path: 5.4 km with 563 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Kirchen (about 932 m), where path 19 begins.",
+        "sequence": "Follow the waymark signs for path 19 towards Rosskopfhütte. On the way the path passes Riedlhof after about 0.8 km. It reaches Rosskopfhütte (about 1,478 m) after 2.7 km. Come back the same way.",
+        "switches": "19 signs from Kirchen; past Riedlhof; on to Rosskopfhütte; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 19 (relation 21068342), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21068342",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The valley at Oberau in the Wildschönau, where the walk starts, in June (Ironbernietyrol on Wikimedia Commons, CC BY-SA 4.0), 19 June 2021, no position recorded; it shows Oberau, 238 m from the line.",
+        route: "Official one-way walk of 2.7 km from The car park at Kirchen, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 19 and Rosskopfhütte from Kirchen, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 19 (relation 21068342), between Kirchen and Rosskopfhütte, there and back on the same path: 5.4 km with 563 m of climb in all, about 3 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 21068342: Path 19 “Kirchen – Rosskopfhütte”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Wildschönau: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 1.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path in the Wildschönau: from Kirchen (about 932 m) through woods and clearings, past Riedlhof, to Rosskopfhütte (about 1,478 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Wildschönau has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Kirchen: 2.7 km and about 551 m of climbing to Rosskopfhütte, then the same way back, about 3 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 19: Kirchen – Rosskopfhütte", url: "https://www.openstreetmap.org/relation/21068342" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.443224, lng: 12.049256, label: "The car park at Kirchen" },
+      desc: "Path 19 from Kirchen through woods and clearings, past Riedlhof, to Rosskopfhütte at about 1,478 m: 5.4 km there and back with 563 m of climb, about 3 h 40."
+    },
+    'gerlos-path-6-grundhaus': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Wimmertal – Grundhaus”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Gerlos. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Gerlos: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 90 m of quiet lanes in all; no T2 or harder grade. path 6 (TVB Gerlos), in no published register: OSM hiking relation 5528475 (ref 6, operator TVB Gerlos, sac_scale -), chained 6306 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 475 m up and 0 m down one way, high point 1686 m. Start access: car park within 200 m (OSM). Shade 15% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 36 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wimmertal – Grundhaus (Gerlos, Zillertal – Gerlos)",
+      distance: 12.6,
+      elevation: 475,
+      hours: '4.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 6 is a waymarked route kept by the Gerlos tourist board, between Wimmertal and Grundhaus. ORMA walks it there and back on the same path: 12.6 km with 475 m of climb, about 4 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Wimmertal (about 1,206 m), where path 6 begins.",
+        "sequence": "Follow the waymark signs for path 6 towards Grundhaus. On the way the path passes Klammer's Jausenhütte after about 2.2 km. It reaches Grundhaus (about 1,686 m) after 6.3 km. Come back the same way.",
+        "switches": "6 signs from Wimmertal; past Klammer's Jausenhütte; on to Grundhaus; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 6 (relation 5528475), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/5528475",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wimmertalalm on the walk, in May (sony@100 on Wikimedia Commons, CC BY 3.0), 12 May 2010, 36 m from the line.",
+        route: "Official one-way walk of 6.3 km from Tagesparkplatz Jausenstation Wimmertal at Wimmertal, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 6 and Grundhaus from Wimmertal, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 6 (relation 5528475), between Wimmertal and Grundhaus, there and back on the same path: 12.6 km with 475 m of climb in all, about 4 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 5528475: Path 6 “Wimmertal – Grundhaus”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Gerlos: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","Cows may graze around Wimmertalalm in summer: keep your dog on a short lead near the herd and walk calmly past","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet waymarked path in the Wimmertal, above Gerlos: from Wimmertal (about 1,206 m) over open ground, past Klammer's Jausenhütte, to Grundhaus (about 1,686 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Klammer's Jausenhütte serves drinks in its open season.",
+      dogNotes: "Gerlos has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. Keep it on a short lead near grazing cows.",
+      tips: "Start at Wimmertal: 6.3 km and about 475 m of climbing to Grundhaus, then the same way back, about 4 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 6: Wimmertal – Grundhaus", url: "https://www.openstreetmap.org/relation/5528475" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.210784, lng: 12.003388, label: "Tagesparkplatz Jausenstation Wimmertal at Wimmertal" },
+      desc: "Path 6 from Wimmertal over open ground, past Klammer's Jausenhütte, to Grundhaus at about 1,686 m: 12.6 km there and back with 475 m of climb, about 4 h 25."
+    },
+    'schonberg-im-stubaital-path-stollensteig-kirchbrucke': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Europabrücke – Kirchbrücke”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Schönberg im Stubaital, Mieders. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Schönberg: lead of 2 m at most in public grounds and by grazed pasture, 1 April to 30 November; Mieders: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 25 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 10.5 km OSM sac_scale mountain_hiking (T2): caution line. the “Stollensteig” trail (TVB Stubai), in no published register: OSM hiking relation 15795160 (ref None, operator TVB Stubai, sac_scale -), chained 5941 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 196 m up and 214 m down one way, high point 912 m. Start access: car park within 200 m (OSM). Shade 88% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 474 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Europabrücke – Kirchbrücke (Schönberg im Stubaital, Mieders, Stubaital – Schönberg)",
+      distance: 11.9,
+      elevation: 411,
+      hours: '4.07',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Stollensteig” trail is a waymarked route kept by the Stubai tourist board, between Europabrücke and Kirchbrücke. ORMA walks it there and back on the same path: 11.9 km with 411 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Europabrücke (about 892 m), where the “Stollensteig” trail begins.",
+        "sequence": "Follow the waymark signs for the “Stollensteig” trail towards Kirchbrücke. On the way the path passes Antoniuskapelle after about 5.1 km. It reaches Kirchbrücke (about 877 m) after 5.9 km. Come back the same way.",
+        "switches": "“Stollensteig” signs from Europabrücke; past Antoniuskapelle; on to Kirchbrücke; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Stollensteig” trail (relation 15795160), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15795160",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Inntalkette from the path near Schönberg im Stubaital, in October (Tournasol7 on Wikimedia Commons, CC BY-SA 4.0), 6 October 2026, 474 m from the line.",
+        route: "Official one-way walk of 5.9 km from The car park at Europabrücke, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Stollensteig” trail and Kirchbrücke from Europabrücke, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Stollensteig” trail (relation 15795160), between Europabrücke and Kirchbrücke, there and back on the same path: 11.9 km with 411 m of climb in all, about 4 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15795160: The “Stollensteig” trail “Europabrücke – Kirchbrücke”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Schönberg im Stubaital: commune order, a lead of 2 m at most in public buildings and grounds and by grazed pasture from 1 April to 30 November (oesterreich.gv.at commune page 3120741, read 25 December 2026)",
+          "Mieders: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 10.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked trail above the Ruetz gorge, at the mouth of the Stubaital: from Europabrücke (about 892 m) through the woods, past Antoniuskapelle, to Kirchbrücke (about 877 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Schönberg orders a lead of 2 m at most by grazed pasture from April to November. Mieders has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Europabrücke: 5.9 km and about 196 m of climbing to Kirchbrücke, then the same way back, about 4 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Stollensteig” trail: Europabrücke – Kirchbrücke", url: "https://www.openstreetmap.org/relation/15795160" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.197709, lng: 11.39666, label: "The car park at Europabrücke" },
+      desc: "The “Stollensteig” trail from Europabrücke through the woods, past Antoniuskapelle, to Kirchbrücke at about 877 m: 11.9 km there and back with 411 m of climb, about 4 h 05."
+    },
+    'achenkirch-path-oberau-kaserstattalm': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Oberautal – Kaserstattalm”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Achenkirch. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Achenkirch: lead (2 m at most) or muzzle in the whole commune, walking paths included; Ruhegebiet Achental-West: no dog clause; Karwendel: no dog clause. Protected areas on the line (Land Tirol tiris layers, wildlife quiet zones included, 25 Dec 2026): Achental-West [Ruhegebiet], Karwendel [Natura 2000 (birds)], Karwendel [Natura 2000 (habitats)], Karwendel [Naturpark]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. the “Oberau” trail (ÖAV Jenbach), in no published register: OSM hiking relation 15798207 (ref None, operator ÖAV Jenbach, sac_scale -), chained 5297 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 454 m up and 0 m down one way, high point 1434 m. Start access: public road within 200 m (OSM). Shade 56% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 180 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Oberautal – Kaserstattalm (Achenkirch, Achental – Achenkirch)",
+      distance: 10.6,
+      elevation: 454,
+      hours: '3.86',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Oberau” trail is a waymarked route kept by the Austrian Alpine Club (ÖAV), Jenbach section, between Oberautal and Kaserstattalm. ORMA walks it there and back on the same path: 10.6 km with 454 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Oberautal (about 973 m), where the “Oberau” trail begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for the “Oberau” trail towards Kaserstattalm. On the way the path passes Schrambachalm (1,092 m) after about 2.8 km. It reaches Kaserstattalm (about 1,434 m) after 5.3 km. Come back the same way.",
+        "switches": "“Oberau” signs from Oberautal; past Schrambachalm; on to Kaserstattalm; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Oberau” trail (relation 15798207), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15798207",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Oberaubach at Achenkirch, close to the start of the walk (Ricardalovesmonuments on Wikimedia Commons, CC BY-SA 4.0), 26 September 2023, 180 m from the line.",
+        route: "Official one-way walk of 5.3 km from Oberautal, where the “Oberau” trail begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 10.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Oberau” trail and Kaserstattalm from Oberautal, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Oberau” trail (relation 15798207), between Oberautal and Kaserstattalm, there and back on the same path: 10.6 km with 454 m of climb in all, about 3 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15798207: The “Oberau” trail “Oberautal – Kaserstattalm”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Achenkirch: lead of 2 m at most or a muzzle in the whole commune, walking paths included (Achensee Tourismus, „Hunde am Achensee“, November 2022, read 25 December 2026)",
+          "Ruhegebiet Achental-West: no dog clause (read 24 December 2026)",
+          "Karwendel protected area: no dog clause (read 24 December 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","Cows may graze around Schrambachalm and Kaserstattalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked trail above Achenkirch, in the Karwendel: from Oberautal (about 973 m) through woods and clearings, past Schrambachalm (1,092 m), to Kaserstattalm (about 1,434 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Achenkirch asks for a lead of 2 m at most, or a muzzle, in the whole commune. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot. Keep it on a short lead near grazing cows.",
+      tips: "Start at Oberautal: 5.3 km and about 454 m of climbing to Kaserstattalm, then the same way back, about 3 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Oberau” trail: Oberautal – Kaserstattalm", url: "https://www.openstreetmap.org/relation/15798207" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.503088, lng: 11.693169, label: "Oberautal, where the “Oberau” trail begins" },
+      desc: "The “Oberau” trail from Oberautal through woods and clearings, past Schrambachalm (1,092 m), to Kaserstattalm at about 1,434 m: 10.6 km there and back with 454 m of climb, about 3 h 50."
+    },
+    'schwendau-path-2c-gasthaus-zimmereben': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Burgstall – Gasthaus Zimmereben”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Schwendau. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Schwendau: no lead or muzzle order found. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 25 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.6 km OSM sac_scale mountain_hiking (T2): caution line. path 2c (TVB Mayrhofen-Hippach), in no published register: OSM hiking relation 18157998 (ref 2c, operator TVB Mayrhofen-Hippach, sac_scale -), chained 817 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 210 m up and 29 m down one way, high point 816 m. Start access: car park within 200 m (OSM). Shade 88% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 270 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Burgstall – Gasthaus Zimmereben (Schwendau, Zillertal – Mayrhofen)",
+      distance: 1.6,
+      elevation: 240,
+      hours: '1.48',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 2c is a waymarked route kept by the Mayrhofen-Hippach tourist board, between Burgstall and Gasthaus Zimmereben. ORMA walks it there and back on the same path: 1.6 km with 240 m of climb, about 1 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Burgstall (about 634 m), where path 2c begins.",
+        "sequence": "Follow the waymark signs for path 2c towards Gasthaus Zimmereben. It reaches Gasthaus Zimmereben (about 814 m) after 0.8 km. Come back the same way.",
+        "switches": "2c signs from Burgstall; on to Gasthaus Zimmereben; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 2c (relation 18157998), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18157998",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The chapel on the wooded Burgstallschrofen in Schwendau, near the start of the walk (Haeferl on Wikimedia Commons, CC BY-SA 4.0), 23 August 2015, 270 m from the line.",
+        route: "Official one-way walk of 0.8 km from The car park at Burgstall, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 2c and Gasthaus Zimmereben from Burgstall, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 2c (relation 18157998), between Burgstall and Gasthaus Zimmereben, there and back on the same path: 1.6 km with 240 m of climb in all, about 1 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18157998: Path 2c “Burgstall – Gasthaus Zimmereben”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Schwendau: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 1.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","The path is short but steep, with some steps, and via ferrata climbs start from the same place: follow the 2c signs"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked path above the Ziller, by Mayrhofen: from Burgstall (about 634 m) through the woods to Gasthaus Zimmereben (about 814 m).",
+      waterDescription: "OpenStreetMap shows a drinking-water tap near the start; check it is running, and bring water and a bowl for your dog.",
+      dogNotes: "Schwendau has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Burgstall: 0.8 km and about 210 m of climbing to Gasthaus Zimmereben, then the same way back, about 1 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 2c: Burgstall – Gasthaus Zimmereben", url: "https://www.openstreetmap.org/relation/18157998" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.173705, lng: 11.862006, label: "The car park at Burgstall" },
+      desc: "Path 2c from Burgstall through the woods to Gasthaus Zimmereben at about 814 m: 1.6 km there and back with 240 m of climb, about 1 h 30."
+    },
+    'gerlos-path-4-seestuberl': {
+      // Hand audit: 24 December 2026, verified on arrival (OSM Austria lane, Tyrol batch 1: waymarked paths of the Alpine Club, tourist boards and communes in East Tyrol, the Stubaital, the Schmirntal, the Tux Alps, the Ötztal, the Wildschönau, the Mieming plateau, at Achenkirch, Mayrhofen, Gerlos and Ebbs).
+      // waymarked paths in the Tyrol as mapped in OpenStreetMap: “Krummbachtal – Seestüberl”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Gerlos, Krimml. Dog rules: Austrian standard, Tyrol: lead for the whole walk, muzzle carried (LPolG § 6a, Almschutzverordnung § 2); Gerlos: no lead or muzzle order found; Krimml (Salzburg): no commune lead order found; Salzburg default, lead and muzzle carried. No protected area on the line (Land Tirol tiris layers, wildlife quiet zones included, 25 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,270 m of quiet lanes in all; no T2 or harder grade. path 4 (TVB Zell-Gerlos), in no published register: OSM hiking relation 5528474 (ref 4, operator TVB Zell-Gerlos, sac_scale -), chained 2531 m one way (cut at the Seestüberl; the relation goes on to an unnamed junction, 4.4 km). Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 149 m up and 0 m down one way, high point 1423 m. Start access: public road within 200 m (OSM). Shade 46% judged by eye on basemap.at aerial photos (27 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 11 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Krummbachtal – Seestüberl (Gerlos, Krimml, Zillertal – Gerlos)",
+      distance: 5.1,
+      elevation: 149,
+      hours: '1.66',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 4 is a waymarked route kept by the Zell-Gerlos tourist board, between Krummbachtal and Seestüberl. ORMA walks it there and back on the same path: 5.1 km with 149 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Krummbachtal (about 1,273 m), where path 4 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 4 towards Seestüberl. It reaches Seestüberl (about 1,418 m) after 2.5 km. Path 4 goes on from there; turn back at the inn. Come back the same way.",
+        "switches": "4 signs from Krummbachtal; on to Seestüberl; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 4 (relation 5528474), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/5528474",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Durlassboden reservoir above Gerlos, beside path 4 (Hänsel und Gretel on Wikimedia Commons, CC BY-SA 3.0), 1 September 2006, 11 m from the line.",
+        route: "Official one-way walk of 2.5 km from Krummbachtal, where path 4 begins, as waymarked paths in the Tyrol as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 4 and Seestüberl from Krummbachtal, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 4 (relation 5528474), between Krummbachtal and Seestüberl, there and back on the same path: 5.1 km with 149 m of climb in all, about 1 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 5528474: Path 4 “Krummbachtal – Seestüberl”",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport; Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed; Tiroler Jagdgesetz § 35: a dog out of control that endangers game may be killed (RIS, read 24 December 2026)",
+          "Gerlos: no lead or muzzle order found (RIS Gemeinderecht authentisch Tirol, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026; the commune has no page in the oesterreich.gv.at commune list)",
+          "Krimml (Salzburg): no commune lead order found (RIS, Salzburg commune law, and the oesterreich.gv.at commune list, read 25 December 2026)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead","About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path above Gerlos, by the Durlassboden reservoir: from Krummbachtal (about 1,273 m) through woods and open meadows to Seestüberl (about 1,418 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Gerlos and Krimml have no published lead order of their own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at Krummbachtal: 2.5 km and about 149 m of climbing to Seestüberl, then the same way back, about 1 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 4: Krummbachtal – Seestüberl", url: "https://www.openstreetmap.org/relation/5528474" },
+        { label: undefined, url: undefined },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.234591, lng: 12.055341, label: "Krummbachtal, where path 4 begins" },
+      desc: "Path 4 from Krummbachtal through woods and open meadows to Seestüberl at about 1,418 m: 5.1 km there and back with 149 m of climb, about 1 h 40."
     }
   };
 

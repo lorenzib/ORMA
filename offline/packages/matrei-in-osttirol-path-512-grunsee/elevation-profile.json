@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "matrei-in-osttirol-path-512-grunsee",
+  "distanceKm": 6.8,
+  "ascentM": 724,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1510
+    },
+    {
+      "km": 0.5,
+      "elev": 1627
+    },
+    {
+      "km": 1,
+      "elev": 1759
+    },
+    {
+      "km": 1.5,
+      "elev": 1872
+    },
+    {
+      "km": 2.1,
+      "elev": 1988
+    },
+    {
+      "km": 2.6,
+      "elev": 2087
+    },
+    {
+      "km": 3.1,
+      "elev": 2191
+    },
+    {
+      "km": 3.4,
+      "elev": 2244
+    },
+    {
+      "km": 3.5,
+      "elev": 2237
+    },
+    {
+      "km": 4,
+      "elev": 2131
+    },
+    {
+      "km": 4.6,
+      "elev": 1995
+    },
+    {
+      "km": 5.1,
+      "elev": 1910
+    },
+    {
+      "km": 5.6,
+      "elev": 1809
+    },
+    {
+      "km": 6.1,
+      "elev": 1674
+    },
+    {
+      "km": 6.6,
+      "elev": 1554
+    },
+    {
+      "km": 6.8,
+      "elev": 1510
+    }
+  ]
+}

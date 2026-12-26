@@ -94,6 +94,18 @@
         "highPoint": 1460
       }
     },
+    "achenkirch-path-oberau-kaserstattalm": {
+      "highPoint": 1437,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1437
+      }
+    },
     "acquafondata-osmcai-140-monte-monna-acquafondata": {
       "highPoint": 1304,
       "snow": {
@@ -6853,6 +6865,33 @@
         ],
         "likelihood": "likely",
         "highPoint": 2060
+      }
+    },
+    "assling-path-15-kontriner-kaser": {
+      "highPoint": 1937,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1937
+      }
+    },
+    "assling-path-21-assling": {
+      "highPoint": 1098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1098
       }
     },
     "attimis-path-a11-sentiero-dei-folletti": {
@@ -14274,6 +14313,18 @@
         "highPoint": 1131
       }
     },
+    "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
+      "highPoint": 1374,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1374
+      }
+    },
     "fvg-anello-casera-vas-monte-buoi": {
       "highPoint": 1724,
       "snow": {
@@ -15209,6 +15260,32 @@
         ],
         "likelihood": "likely",
         "highPoint": 1929
+      }
+    },
+    "gerlos-path-4-seestuberl": {
+      "highPoint": 1423,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1423
+      }
+    },
+    "gerlos-path-6-grundhaus": {
+      "highPoint": 1686,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1686
       }
     },
     "gioia-dei-marsi-osmcai-481-fonte-di-vico": {
@@ -21194,6 +21271,37 @@
         ],
         "likelihood": "occasional",
         "highPoint": 657
+      }
+    },
+    "kartitsch-path-463-oberer-stuckensee": {
+      "highPoint": 2039,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2039
+      }
+    },
+    "kartitsch-path-465-tscharre": {
+      "highPoint": 1928,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1928
       }
     },
     "katschberg-herzerlweg": {
@@ -34176,6 +34284,22 @@
         }
       }
     },
+    "matrei-in-osttirol-path-512-grunsee": {
+      "highPoint": 2244,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2244
+      }
+    },
     "mavignola-valchestria": {
       "highPoint": 1883,
       "snow": {
@@ -34924,6 +35048,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1166
+      }
+    },
+    "nussdorf-debant-path-lienzer-hutte": {
+      "highPoint": 1971,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1971
       }
     },
     "nuvolau": {
@@ -59938,6 +60077,44 @@
         "highPoint": 1551
       }
     },
+    "schmirn-path-64-schmirner-berg": {
+      "highPoint": 1672,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1672
+      }
+    },
+    "schonberg-im-stubaital-path-stollensteig-kirchbrucke": {
+      "highPoint": 909,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 909
+      }
+    },
+    "schwendau-path-2c-gasthaus-zimmereben": {
+      "highPoint": 816,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 816
+      }
+    },
     "seceda": {
       "highPoint": 2426,
       "snow": {
@@ -60706,6 +60883,21 @@
         }
       }
     },
+    "soelden-path-brunnenbergalm": {
+      "highPoint": 1956,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1956
+      }
+    },
     "sonnino-osmcai-502-fontana-la-savia": {
       "highPoint": 788,
       "snow": {
@@ -61237,6 +61429,18 @@
           "url": "https://www.outdooractive.com/de/r/1379455",
           "accessedAt": "2026-12-10"
         }
+      }
+    },
+    "telfes-im-stubai-path-leithensteig-gallhof": {
+      "highPoint": 983,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 983
       }
     },
     "telve-sat-e310a-malga-cadinello-alta": {
@@ -64633,6 +64837,21 @@
         }
       }
     },
+    "untertilliach-path-457-mitterkar-biwak": {
+      "highPoint": 1943,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1943
+      }
+    },
     "val-borbera-monte-giarolo": {
       "highPoint": 1431,
       "snow": {
@@ -67496,6 +67715,22 @@
         "highPoint": 2159
       }
     },
+    "volders-path-largoz": {
+      "highPoint": 2178,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2178
+      }
+    },
     "voltago-agordino-cai-bl772-malga-luna": {
       "highPoint": 1652,
       "snow": {
@@ -68000,6 +68235,18 @@
           "url": "https://www.outdooractive.com/de/r/802753820",
           "accessedAt": "2026-12-14"
         }
+      }
+    },
+    "wildschonau-path-19-rosskopfhutte": {
+      "highPoint": 1478,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1478
       }
     },
     "winter-carezza-baita-haeusler-sam": {

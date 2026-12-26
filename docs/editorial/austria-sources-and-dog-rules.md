@@ -200,6 +200,34 @@ Land rules that mention dogs.
 | Kufstein | Lead round the Hechtsee and in named parks |
 | Scharnitz | Lead in the village and public grounds |
 
+### Tyrol commune orders in RIS (added 24 December 2026)
+
+Tyrolean communes publish new orders in RIS under "Gemeinderecht authentisch"
+(API `Applikation=GrA`, `Bundesland=Tirol`; the documents are under
+`ogd.ris.bka.gv.at/Dokumente/GemeinderechtAuth/`). The older "Gemeinderecht"
+application (`Gr`) returns an error for Tyrol, not an empty list. It holds
+orders from mid-2025 on, so oesterreich.gv.at is still read as well.
+
+| Commune | Rule found (RIS, read 24 December 2026) |
+|---|---|
+| Fulpmes | 9 September 2025: lead on the paths marked red on its map outside the village. oesterreich.gv.at still gives an older lead order for the whole commune |
+| Innervillgraten | 20 January 2026: lead in the village and on farmed land outside it |
+| Sillian, Heinfels, Kitzbühel | Lead on the areas and paths marked on the commune's map (Kitzbühel: 2 m at most) |
+| Kramsach | July 2026: lead or muzzle in named places, among them the whole Reintaler See shore path, the path to the Berglsteiner See and the Pletzach and Ludoi pastures |
+| Matrei in Osttirol | 30 October 2025: dog mess only, no lead order |
+| Schönberg im Stubaital | oesterreich.gv.at: lead of 2 m at most by grazed pasture, 1 April to 30 November |
+| Achenkirch | Lead of 2 m at most, or a muzzle, in the whole commune, walking paths included (Achensee Tourismus, „Hunde am Achensee“, November 2022) |
+| Innsbruck | 16 July 2020: lead on the paths marked on its two maps (Nordkette, Vill/Igls); lead of 2 m at most by farmed land, 1 March to 15 October |
+| Telfes im Stubai | Nothing in RIS; oesterreich.gv.at points to a map on the commune's site: state "lead throughout" |
+
+**Protected areas:** the layers are in `Service_Public/ogd_natur` (8, 9, 13, 14,
+15) and the wildlife quiet zones in `Service_Public/ogd_wald` (22), with the
+legal text linked. Read on 24 December 2026, with no dog clause: Karwendel,
+Kaisergebirge, the Ruhegebiete Kalkkögel, Stubaier Alpen and Achental-West, and
+the landscape areas Mieminger Plateau, Patscherkofel-Zirmberg,
+Serles-Habicht-Zuckerhütl, Falzthurntal-Gerntal, Fellhorn-Sonnenberg,
+Martinswand-Solstein, Nordkette and Nösslachjoch-Obernberger See.
+
 ### Carinthia (Gailtal, Lesachtal)
 
 - **K-HHWS-VO § 1** (LGBl. 62/2025, in force 29 October 2025): in hunting

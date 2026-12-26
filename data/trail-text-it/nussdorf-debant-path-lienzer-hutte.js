@@ -1,0 +1,18 @@
+// nussdorf-debant-path-lienzer-hutte in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the “Natur- und Kulturlehrweg Debanttal” trail from Seichenbrunn in the Debant valley, up through woods and open meadows to Lienzer Hütte, and back the same way": "il percorso “Natur- und Kulturlehrweg Debanttal” da Seichenbrunn nella valle di Debant, su tra boschi e prati aperti fino a Lienzer Hütte, e ritorno per la stessa via",
+  "The “Natur- und Kulturlehrweg Debanttal” trail from Seichenbrunn through woods and open meadows to Lienzer Hütte at about 1,973 m: 7.1 km there and back with 279 m of climb, about 2 h 30.": "Il percorso “Natur- und Kulturlehrweg Debanttal” da Seichenbrunn tra boschi e prati aperti fino a Lienzer Hütte a circa 1.973 m: 7,1 km andata e ritorno con 279 m di dislivello, circa 2 h 30.",
+  "Start at Seichenbrunn: 3.5 km and about 279 m of climbing to Lienzer Hütte, then the same way back, about 2 h 30 in all, measured by ORMA.": "Parti da Seichenbrunn: 3,5 km e circa 279 m di salita fino a Lienzer Hütte, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto",
+  "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 2,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "Cows may graze around Gaimberger Alm and Hofalm in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno a Gaimberger Alm e a Hofalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
+  "Seichenbrunn at Seichenbrunn": "Seichenbrunn a Seichenbrunn",
+  "A dark shingled mountain hut stands beside a gravel path with a red and white flag, in light mist": "Un rifugio scuro rivestito di scandole accanto a un sentiero ghiaioso con una bandiera bianca e rossa, nella nebbia leggera",
+  "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+  "Start at the car park at Seichenbrunn (about 1,689 m), where the “Natur- und Kulturlehrweg Debanttal” trail begins.": "Parti dal parcheggio di Seichenbrunn (circa 1.689 m), dove inizia il percorso “Natur- und Kulturlehrweg Debanttal”.",
+  "Follow the waymark signs for the “Natur- und Kulturlehrweg Debanttal” trail towards Lienzer Hütte. It reaches Lienzer Hütte (about 1,973 m) after 3.5 km. Come back the same way.": "Segui i segnavia del percorso “Natur- und Kulturlehrweg Debanttal” in direzione Lienzer Hütte. Arriva a Lienzer Hütte (circa 1.973 m) dopo 3,5 km. Torna per la stessa via.",
+  "“Natur- und Kulturlehrweg Debanttal” signs from Seichenbrunn; on to Lienzer Hütte; back the same way.": "Segnavia “Natur- und Kulturlehrweg Debanttal” da Seichenbrunn; fino a Lienzer Hütte; ritorno per la stessa via.",
+  "The Lienzer Hütte in the Debanttal, in July": "La Lienzer Hütte nel Debanttal, a luglio"
+});
