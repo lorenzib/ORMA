@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-pont-botto-plan-du-bas",
   "name": "Plan du Bas from Pont Botto",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:11:46.767Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.810Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 313032,
@@ -233,7 +233,7 @@
       "label": "Plan du Bas from Pont Botto safety information",
       "url": "safety.json",
       "bytes": 1985,
-      "sha256": "ae459837998b4bd4c89821ac0d7acdb1ac37077ef90c3b7ca190b2efec002bde"
+      "sha256": "c649fbe4916cc0424888438de341ac16442044b830dfa759edc7bf03c7b3fa89"
     }
   ]
 }

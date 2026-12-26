@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-rencurel-le-hangar",
   "name": "Le Hangar from Rencurel",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:13:13.830Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.856Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 298746,
+  "packageBytes": 298672,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.1019,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Hangar from Rencurel safety information",
       "url": "safety.json",
-      "bytes": 1660,
-      "sha256": "508b4bda36e7d4067d39594baf04e13a6468fb921f996f87ee7d944ff1049617"
+      "bytes": 1586,
+      "sha256": "2335eea135be15caa38f97a6f14879ecfab9165027f233b207a3db2b806b68cb"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-hautefort-village-col-du-bret",
   "name": "Col du Bret from Hautefort-Village",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:13.017Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.729Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 223719,
@@ -233,7 +233,7 @@
       "label": "Col du Bret from Hautefort-Village safety information",
       "url": "safety.json",
       "bytes": 1728,
-      "sha256": "4c679705a50f4286965b3fe84c99bbcbeb2447e64b0468c999999673df2f7587"
+      "sha256": "70355a6eeac7e452ef0c61488d798d481a456ae6a229a547d6718f3cb452be90"
     }
   ]
 }

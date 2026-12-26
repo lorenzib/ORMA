@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-recoin-la-grotte",
   "name": "La Grotte from Le Recoin",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:59.935Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.760Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 352263,
@@ -233,7 +233,7 @@
       "label": "La Grotte from Le Recoin safety information",
       "url": "safety.json",
       "bytes": 1697,
-      "sha256": "bc1b90dcc0a7be97bc0d1af255fd1bc8b62b0e8879bdab3a9cfb908b999e0ffd"
+      "sha256": "9f97a774f321dc94542b5f8f6d0129663fe2d34d02b0678b48d54607d5bb3162"
     }
   ]
 }

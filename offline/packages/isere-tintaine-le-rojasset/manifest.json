@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-tintaine-le-rojasset",
   "name": "Le Rojasset from Tintaine",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:07:18.731Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.677Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 475830,
@@ -233,7 +233,7 @@
       "label": "Le Rojasset from Tintaine safety information",
       "url": "safety.json",
       "bytes": 1636,
-      "sha256": "20ef638dcec0aafca7138331af9b1f7eae109ad628da74de04a114c0968d3e4f"
+      "sha256": "8a84f2f4b38ce55906b2be0c43a759c7ca8c3d2fa7cbd1496fdc708a23526e9c"
     }
   ]
 }

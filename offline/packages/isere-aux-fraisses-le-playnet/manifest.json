@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-aux-fraisses-le-playnet",
   "name": "Le Playnet from Aux Fraisses",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:10:06.555Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.763Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 242613,
@@ -233,7 +233,7 @@
       "label": "Le Playnet from Aux Fraisses safety information",
       "url": "safety.json",
       "bytes": 2079,
-      "sha256": "5c28aedb8b77398ce01d33d1520d15232b2b258225f0711901a1f191a9d5af44"
+      "sha256": "6ddc20edbd44b2b698b950110410604fab48601e5e40a0db27a1c8dc9682d0da"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-rouelles-col-de-basmont",
   "name": "Col de Basmont from Les Rouelles",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:16:57.161Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.114Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 250682,
+  "packageBytes": 250683,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.53901,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de Basmont from Les Rouelles safety information",
       "url": "safety.json",
-      "bytes": 2066,
-      "sha256": "80c853a79e3d6c76917a103e9c205cd2f3a1bb1adee334bf4eea979dc0ba428c"
+      "bytes": 2067,
+      "sha256": "f9036ae1c933f0017feefdbdcb28b16e4bc4eae977aef5c511f9b115124d8aa9"
     }
   ]
 }

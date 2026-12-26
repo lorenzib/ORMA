@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-saint-martin-de-la-porte-au-ruisseau-sec",
   "name": "Au Ruisseau Sec from Saint-Martin-de-la-Porte",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:07:38.751Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.686Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 404108,
@@ -233,7 +233,7 @@
       "label": "Au Ruisseau Sec from Saint-Martin-de-la-Porte safety information",
       "url": "safety.json",
       "bytes": 1643,
-      "sha256": "ca5f35eea787081005f7f72def7e079c322754ab92debb6a6427549db266947c"
+      "sha256": "84c0e74db4c69dc4f0263c8f6f690a5096c1127e1a128fbd2dcf76da89f6f3fd"
     }
   ]
 }

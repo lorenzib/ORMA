@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-beauregard-les-grands-bois",
   "name": "Les Grands Bois from Beauregard",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:46.607Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.752Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 281005,
@@ -233,7 +233,7 @@
       "label": "Les Grands Bois from Beauregard safety information",
       "url": "safety.json",
       "bytes": 1641,
-      "sha256": "9bafb407e1b163797d94de9cc64a56215d8db8b62ca1d742a4b17a3852db497e"
+      "sha256": "df1630e18f892d33a16432b9c085346bb5e259a0234436ea13c7f2fb00a684fd"
     }
   ]
 }

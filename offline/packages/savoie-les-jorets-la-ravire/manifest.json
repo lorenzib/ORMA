@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-jorets-la-ravire",
   "name": "La Ravire from Les Jorets",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:14:55.632Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.677Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 290763,
@@ -233,7 +233,7 @@
       "label": "La Ravire from Les Jorets safety information",
       "url": "safety.json",
       "bytes": 1697,
-      "sha256": "eaa2d090c84015700f01d0a3c2b5e0a875f15dc8b250b9f992afd26910c1c279"
+      "sha256": "90b3cbf84c1f784a33ff0b5fab76741005ae57ae4327d3c4566c16858da79338"
     }
   ]
 }

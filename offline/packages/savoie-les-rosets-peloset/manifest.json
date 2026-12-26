@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-rosets-peloset",
   "name": "Peloset from Les Rosets",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:10:39.912Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.779Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 284804,
+  "packageBytes": 284805,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82357,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Peloset from Les Rosets safety information",
       "url": "safety.json",
-      "bytes": 1747,
-      "sha256": "fdc1861bb1462ba3cdcff51009616e0f88ff6dd334e66d5c83f8e76f09c18832"
+      "bytes": 1748,
+      "sha256": "fc777dbfa797876f12e64951fac445f78a366a979d54f0abc143c89b691fda4f"
     }
   ]
 }

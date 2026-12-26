@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-gresse-en-vercors-pas-du-serpaton",
   "name": "Pas du Serpaton from Gresse-en-Vercors",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:38.378Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.408Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349810,
@@ -233,7 +233,7 @@
       "label": "Pas du Serpaton from Gresse-en-Vercors safety information",
       "url": "safety.json",
       "bytes": 2371,
-      "sha256": "a8fc17f32d8e02fe5ee2c0b5257d546d62950cb7b6e8d6ca14a4c74b88ec58bc"
+      "sha256": "b84480377fdafc45fbc7d1f44958f002f78d016f5c10f0599f18bee0c87e74c3"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-latirou-les-audiberts",
   "name": "Les Audiberts from Latirou",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:53.615Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.844Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 263065,
@@ -233,7 +233,7 @@
       "label": "Les Audiberts from Latirou safety information",
       "url": "safety.json",
       "bytes": 1697,
-      "sha256": "c15ddae91f39dd15503c22d3c1f1fe724c78da19e5102129c64130045265c181"
+      "sha256": "8850868eaee044c9eef4c903ae3912cec7453edb43104b4bc32f75524e03f860"
     }
   ]
 }

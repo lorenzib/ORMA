@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-roche-ecroulee-ravin-souches-du-colombier",
   "name": "Ravin Souches du Colombier from La Roche Écroulée",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:58:58.898Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.273Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 248665,
+  "packageBytes": 248666,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.73247,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ravin Souches du Colombier from La Roche Écroulée safety information",
       "url": "safety.json",
-      "bytes": 1830,
-      "sha256": "38fc590b0070b46f25d476ee51cc1f5494c828df537b6513ac2f73c2342b9c6d"
+      "bytes": 1831,
+      "sha256": "c671b2a3102f6a11de75849b02017316a5b55fc8c3bf4aa71f72ec5747718e4f"
     }
   ]
 }

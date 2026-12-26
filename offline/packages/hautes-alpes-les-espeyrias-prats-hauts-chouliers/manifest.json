@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-espeyrias-prats-hauts-chouliers",
   "name": "Prats Hauts Chouliers from Les Espeyrias",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:13:35.010Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.663Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 335447,
@@ -233,7 +233,7 @@
       "label": "Prats Hauts Chouliers from Les Espeyrias safety information",
       "url": "safety.json",
       "bytes": 1788,
-      "sha256": "c28b3f7c5af50b3e1e3edf8a6195c98735591058bbb39df567b714934bb0c489"
+      "sha256": "510b7794a7f6fb171104596769f31580ec49169697b595c060cdef8ab6870cb3"
     }
   ]
 }

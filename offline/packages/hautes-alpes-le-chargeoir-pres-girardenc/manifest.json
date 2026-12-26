@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-chargeoir-pres-girardenc",
   "name": "Pres-Girardenc from Le Chargeoir",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:04.103Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.391Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 263690,
+  "packageBytes": 263691,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.62961,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pres-Girardenc from Le Chargeoir safety information",
       "url": "safety.json",
-      "bytes": 1732,
-      "sha256": "21073fb32bf01cf97e988c117840ab8c18dc3ad0704c52bc7c5b3884154c26f2"
+      "bytes": 1733,
+      "sha256": "6db5b690fad21dc345fb22c6be22b63d4ac8fae11f7aa1e102a3508dc240329d"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-bruyeres-arboretum",
   "name": "Arboretum from Les Bruyères",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:13:26.815Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.659Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 251978,
+  "packageBytes": 251979,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.08718,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Arboretum from Les Bruyères safety information",
       "url": "safety.json",
-      "bytes": 1607,
-      "sha256": "6bebde7eb866c7f0e3d23e9f59396ca29f5b37f2d6aa2e35bb7f937d7ff9b015"
+      "bytes": 1608,
+      "sha256": "403f9235c8d908a09be15bbffdc9122c94608b112c38ed19d21da690526dba3d"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-glandage-les-maillefauds",
   "name": "Les Maillefauds from Glandage",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:46:32.381Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.474Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 288396,
@@ -233,7 +233,7 @@
       "label": "Les Maillefauds from Glandage safety information",
       "url": "safety.json",
       "bytes": 1550,
-      "sha256": "438d0c53092366655beac60875753a9b67b7aee9d9ae29f5629c838bb0dfcc85"
+      "sha256": "73ca03906d648e23d3757e57095c244e4988d12227e0fe2e241c20452deeb33f"
     }
   ]
 }

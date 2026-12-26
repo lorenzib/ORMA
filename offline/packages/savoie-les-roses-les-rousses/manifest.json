@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-roses-les-rousses",
   "name": "Les Rousses from Les Roses",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:00:58.319Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.299Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 341117,
@@ -233,7 +233,7 @@
       "label": "Les Rousses from Les Roses safety information",
       "url": "safety.json",
       "bytes": 1627,
-      "sha256": "b257e4a8a835c7440c0f3e47b8a834e6aa4021198d14124127e44b6ba7f108bb"
+      "sha256": "bc939f2c1ed7fc39c21d8c2ac45da808ab8039c1dbf6a9307e7fd7ccedbe1400"
     }
   ]
 }

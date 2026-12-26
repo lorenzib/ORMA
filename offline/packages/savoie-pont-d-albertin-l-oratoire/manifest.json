@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-pont-d-albertin-l-oratoire",
   "name": "L'Oratoire",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:27:15.343Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.692Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1054535,
@@ -233,7 +233,7 @@
       "label": "L'Oratoire safety information",
       "url": "safety.json",
       "bytes": 2007,
-      "sha256": "15c9e6a91a2a7a7faa55bba99f55fbb77be630ecb24e1611d28e0ded24708a81"
+      "sha256": "694123ac5fb60a5d368b8be466e658383a9023c440959f5eba04d0e0d2ec5387"
     }
   ]
 }

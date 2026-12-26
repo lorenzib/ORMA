@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-fontanettes-le-verrier",
   "name": "Le Verrier from Les Fontanettes",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:14:09.793Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 382970,
@@ -233,7 +233,7 @@
       "label": "Le Verrier from Les Fontanettes safety information",
       "url": "safety.json",
       "bytes": 1644,
-      "sha256": "24e063413ce0696d88ff9675eae1b4313b6d3a5b201459a0a5e7e3ad1b02398e"
+      "sha256": "1e8b2f8da54fc5fcfd67c1cf80f84f93660212f74d041967dcfb9c92f748199d"
     }
   ]
 }

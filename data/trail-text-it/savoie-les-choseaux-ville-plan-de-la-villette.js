@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Choseaux Ville, Valloire, where the waymarked path starts": "Les Choseaux Ville, Valloire, dove parte il sentiero segnato",
   "Route map of Plan de la Villette from Les Choseaux Ville: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Choseaux Ville al Plan de la Villette: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Choseaux Ville (Valloire), at about 1,490 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Choseaux Ville (Valloire), a circa 1.490 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Plan de la Villette. The path climbs about 190 m to Plan de la Villette, at about 1,677 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Plan de la Villette. Si sale di circa 190 m fino al Plan de la Villette, a circa 1.677 m. Torna per la stessa via.",
   "The waymarked path signs at Les Choseaux Ville; Plan de la Villette; back the same way.": "Segnavia del sentiero segnato a Les Choseaux Ville; Plan de la Villette; ritorno per la stessa via.",

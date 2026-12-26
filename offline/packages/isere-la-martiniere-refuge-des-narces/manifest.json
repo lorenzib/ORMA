@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-martiniere-refuge-des-narces",
   "name": "Refuge des Narces from La Martinière",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:19:39.310Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.028Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 300692,
@@ -233,7 +233,7 @@
       "label": "Refuge des Narces from La Martinière safety information",
       "url": "safety.json",
       "bytes": 1766,
-      "sha256": "dce666b6af666cca0616837d1dac48647080a01da1a1cf0a1a30b8a7fd712d3a"
+      "sha256": "55c4db3b85340821fa2312a1fb481dedac38b202156e27121a4414271c6251dd"
     }
   ]
 }

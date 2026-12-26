@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-gateau-tanieuvre",
   "name": "Tanieuvre from Le Gâteau",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:21:15.286Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.080Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 484866,
@@ -233,7 +233,7 @@
       "label": "Tanieuvre from Le Gâteau safety information",
       "url": "safety.json",
       "bytes": 1696,
-      "sha256": "9e5beeb6b483d67f65d2ef231b685a452ed9f7a54a1c3f5466694a46892e0ac3"
+      "sha256": "5e6dc60a24a31e0038b5d1b1278d1b4de3f95f4d9b7d4a4795712a30d873b6d1"
     }
   ]
 }
