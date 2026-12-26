@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Piazzale Leonardo da Vinci, where path 616A starts": "Piazzale Leonardo da Vinci, dove parte il sentiero 616A",
   "Route map of Piazzale Leonardo da Vinci to Podere Casaccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazzale Leonardo da Vinci a Podere Casaccia: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Piazzale Leonardo da Vinci. Path 616A starts here: follow its red and white waymarks.": "Parti da Piazzale Leonardo da Vinci. Il sentiero 616A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 616A to Podere Casaccia. Come back the same way.": "Segui i segnavia del sentiero 616A fino a Podere Casaccia. Torna per la stessa via.",
   "Path 616A waymarks from Piazzale Leonardo da Vinci; Podere Casaccia; back the same way.": "Segnavia del sentiero 616A da Piazzale Leonardo da Vinci; Podere Casaccia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

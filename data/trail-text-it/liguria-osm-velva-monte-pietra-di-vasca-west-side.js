@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Velva, where path 419 starts": "Velva, dove parte il sentiero 419",
   "A village of pale houses spread along a green slope below a dark wooded mountain": "Un paese di case chiare sparso su un pendio verde, sotto una montagna scura e boscosa",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Velva. Path 419 starts here: follow its red and white waymarks.": "Parti da Velva. Il sentiero 419 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 419 to Monte Pietra di Vasca (west side). Come back the same way.": "Segui i segnavia del sentiero 419 fino al Monte Pietra di Vasca (west side). Torna per la stessa via.",
   "Path 419 waymarks from Velva; Monte Pietra di Vasca (west side); back the same way.": "Segnavia del sentiero 419 da Velva; Monte Pietra di Vasca (west side); ritorno per la stessa via.",
-  "Velva on its wooded hillside, where the walk begins": "Velva sul suo versante boscoso, dove comincia la passeggiata",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "Velva on its wooded hillside, where the walk begins": "Velva sul suo versante boscoso, dove comincia la passeggiata"
 });

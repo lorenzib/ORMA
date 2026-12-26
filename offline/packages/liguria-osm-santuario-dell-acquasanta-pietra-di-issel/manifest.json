@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-santuario-dell-acquasanta-pietra-di-issel",
   "name": "Santuario dell’Acquasanta to Pietra di Issel",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:48:13.750Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.204Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1110865,
@@ -233,7 +233,7 @@
       "label": "Santuario dell’Acquasanta to Pietra di Issel safety information",
       "url": "safety.json",
       "bytes": 2141,
-      "sha256": "c8711cf97362f1d1d7a7400f8a720461b501315f4f9a8625cc530270b890bf4a"
+      "sha256": "e04b4bd93c0331b9be06eb94a66a31decff286a53969349ccb1af1dc021a472a"
     }
   ]
 }

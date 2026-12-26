@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-castiglione-chiavarese-santuario-di-velva",
   "name": "Castiglione Chiavarese to Santuario di Velva",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:48:13.852Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.075Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 733933,
@@ -233,7 +233,7 @@
       "label": "Castiglione Chiavarese to Santuario di Velva safety information",
       "url": "safety.json",
       "bytes": 2118,
-      "sha256": "59f39f0215b01e4c74a4b3048de79c9495f77c95ee87c385ed275aa93e869e65"
+      "sha256": "48f688c6f4d651a5f6ba33a1e32d5853739d24cd260059b93ae72802599dc06f"
     }
   ]
 }

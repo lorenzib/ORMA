@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Corniglia, where path 587 starts": "Corniglia, dove parte il sentiero 587",
   "Colourful houses on a headland above vineyard terraces and a blue sea": "Case colorate su un promontorio sopra terrazze di vigneti e un mare blu",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Corniglia. Path 587 starts here: follow its red and white waymarks.": "Parti da Corniglia. Il sentiero 587 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 587 to La Cigoletta. Come back the same way.": "Segui i segnavia del sentiero 587 fino a La Cigoletta. Torna per la stessa via.",
   "Path 587 waymarks from Corniglia; La Cigoletta; back the same way.": "Segnavia del sentiero 587 da Corniglia; La Cigoletta; ritorno per la stessa via.",
-  "Corniglia from the path above the village": "Corniglia dal sentiero sopra il paese",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "Corniglia from the path above the village": "Corniglia dal sentiero sopra il paese"
 });

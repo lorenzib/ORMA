@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Bormida, where path 456 starts": "Bormida, dove parte il sentiero 456",
   "Route map of Bormida to Madonna della Neve: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bormida alla Madonna della Neve: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Bormida. Path 456 starts here: follow its red and white waymarks.": "Parti da Bormida. Il sentiero 456 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 456 to Madonna della Neve. Come back the same way.": "Segui i segnavia del sentiero 456 fino alla Madonna della Neve. Torna per la stessa via.",
   "Path 456 waymarks from Bormida; Madonna della Neve; back the same way.": "Segnavia del sentiero 456 da Bormida; Madonna della Neve; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

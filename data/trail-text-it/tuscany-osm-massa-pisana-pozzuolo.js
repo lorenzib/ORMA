@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Massa Pisana, where path 112 starts": "Massa Pisana, dove parte il sentiero 112",
   "Route map of Massa Pisana to Meati: its line and its climb, drawn by ORMA": "Mappa del percorso Da Massa Pisana a Meati: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Massa Pisana. Path 112 starts here: follow its red and white waymarks.": "Parti da Massa Pisana. Il sentiero 112 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 112 to Meati. Come back the same way.": "Segui i segnavia del sentiero 112 fino a Meati. Torna per la stessa via.",
   "Path 112 waymarks from Massa Pisana; Meati; back the same way.": "Segnavia del sentiero 112 da Massa Pisana; Meati; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Rifugio Monte Vaccaro, where path 240B starts": "Rifugio Monte Vaccaro, dove parte il sentiero 240B",
   "A stone fountain and trough on a sunny grassy slope, with benches and bare trees behind": "Una fontana con vasca in pietra su un pendio erboso soleggiato, con panchine e alberi spogli dietro",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rifugio Monte Vaccaro. Path 240B starts here: follow its red and white waymarks.": "Parti dal Rifugio Monte Vaccaro. Il sentiero 240B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 240B to Scala della Forcella. Come back the same way.": "Segui i segnavia del sentiero 240B fino a Scala della Forcella. Torna per la stessa via.",
   "Path 240B waymarks from Rifugio Monte Vaccaro; Scala della Forcella; back the same way.": "Segnavia del sentiero 240B dal Rifugio Monte Vaccaro; Scala della Forcella; ritorno per la stessa via.",
-  "A fountain on the pastures near Rifugio Monte Vaccaro": "Una fontana sui pascoli vicino al Rifugio Monte Vaccaro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra."
+  "A fountain on the pastures near Rifugio Monte Vaccaro": "Una fontana sui pascoli vicino al Rifugio Monte Vaccaro"
 });

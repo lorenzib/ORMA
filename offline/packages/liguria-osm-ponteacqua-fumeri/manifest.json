@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ponteacqua-fumeri",
   "name": "Ponteacqua to Fumeri",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:20:02.078Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.929Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 685804,
@@ -233,7 +233,7 @@
       "label": "Ponteacqua to Fumeri safety information",
       "url": "safety.json",
       "bytes": 2020,
-      "sha256": "6cb75957ac7202e4c629de2d703837c7611f60177ff1208f212aee801748664c"
+      "sha256": "42a47d497b26bdff71a3cc0d8928089da0edc8fb73ec722381458c8b43d6f072"
     }
   ]
 }

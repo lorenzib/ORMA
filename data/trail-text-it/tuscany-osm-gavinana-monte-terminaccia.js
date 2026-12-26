@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Gavinana, where path 272 starts": "Gavinana, dove parte il sentiero 272",
   "Route map of Gavinana to Monte Terminaccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gavinana al Monte Terminaccia: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Gavinana. Path 272 starts here: follow its red and white waymarks.": "Parti da Gavinana. Il sentiero 272 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 272 to Monte Terminaccia. Come back the same way.": "Segui i segnavia del sentiero 272 fino al Monte Terminaccia. Torna per la stessa via.",
   "Path 272 waymarks from Gavinana; Monte Terminaccia; back the same way.": "Segnavia del sentiero 272 da Gavinana; Monte Terminaccia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

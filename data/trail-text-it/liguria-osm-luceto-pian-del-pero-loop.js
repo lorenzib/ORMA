@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Luceto, where the waymarked path starts": "Luceto, dove parte il sentiero segnato",
   "Route map of Pian del Pero loop from Luceto: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Pian del Pero da Luceto: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Luceto. The waymarked path starts here: follow its red and white waymarks.": "Parti da Luceto. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path round the loop and back to Luceto.": "Segui i segnavia del sentiero segnato lungo tutto l’anello fino a tornare a Luceto.",
   "The waymarked path waymarks from Luceto; back to Luceto.": "Segnavia del sentiero segnato da Luceto; ritorno a Luceto.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

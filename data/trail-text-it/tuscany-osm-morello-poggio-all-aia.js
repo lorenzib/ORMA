@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Morello, where path 610 starts": "Morello, dove parte il sentiero 610",
   "Route map of Morello to Poggio all’Aia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Morello al Poggio all’Aia: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Morello. Path 610 starts here: follow its red and white waymarks.": "Parti da Morello. Il sentiero 610 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 610 to Poggio all’Aia. Come back the same way.": "Segui i segnavia del sentiero 610 fino al Poggio all’Aia. Torna per la stessa via.",
   "Path 610 waymarks from Morello; Poggio all’Aia; back the same way.": "Segnavia del sentiero 610 da Morello; Poggio all’Aia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

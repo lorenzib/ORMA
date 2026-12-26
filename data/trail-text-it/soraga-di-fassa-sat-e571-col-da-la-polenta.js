@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Sester - Frazione di Soraga": "Il parcheggio di Sester - Frazione di Soraga",
-  "Route map of Col da la Polenta from Sester - Frazione di Soraga: its line and its climb, drawn by ORMA": "Mappa del percorso Col da la Polenta da Sester - Frazione di Soraga: il tracciato e la salita, disegnati da ORMA",
+  "A wide river between wooded banks, with a red-domed church and rock peaks behind": "Un largo fiume tra rive boscose, con una chiesa dalla cupola rossa e cime rocciose dietro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Sester - Frazione di Soraga (about 1,254 m), where SAT path 571 begins.": "Parti dal parcheggio di Sester - Frazione di Soraga (circa 1.254 m), dove inizia il sentiero SAT 571.",
   "Follow the red and white signs for SAT path 571 towards Col da la Polenta. It reaches Col da la Polenta (about 1,590 m) after 2.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 571 in direzione del Col da la Polenta. Arriva al Col da la Polenta (circa 1.590 m) dopo 2,4 km. Torna per la stessa via.",
   "SAT 571 signs from Sester - Frazione di Soraga; on to Col da la Polenta; back the same way.": "Segnavia SAT 571 da Sester - Frazione di Soraga; fino al Col da la Polenta; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Avisio with the church of Soraga behind, near the walk": "L’Avisio con la chiesa di Soraga sullo sfondo, vicino al percorso"
 });

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "San Terenzo, where the waymarked path starts": "San Terenzo, dove parte il sentiero segnato",
   "Route map of San Terenzo loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di San Terenzo: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Terenzo. The waymarked path starts here: follow its red and white waymarks.": "Parti da San Terenzo. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path round the loop and back to San Terenzo.": "Segui i segnavia del sentiero segnato lungo tutto l’anello fino a tornare a San Terenzo.",
   "The waymarked path waymarks from San Terenzo; back to San Terenzo.": "Segnavia del sentiero segnato da San Terenzo; ritorno a San Terenzo.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

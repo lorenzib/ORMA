@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "San Giusto, where path 130 starts": "San Giusto, dove parte il sentiero 130",
   "Route map of San Giusto to Spuntone di Santallago: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Giusto a Spuntone di Santallago: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Giusto. Path 130 starts here: follow its red and white waymarks.": "Parti da San Giusto. Il sentiero 130 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 130 to Spuntone di Santallago. Come back the same way.": "Segui i segnavia del sentiero 130 fino a Spuntone di Santallago. Torna per la stessa via.",
   "Path 130 waymarks from San Giusto; Spuntone di Santallago; back the same way.": "Segnavia del sentiero 130 da San Giusto; Spuntone di Santallago; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

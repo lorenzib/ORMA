@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-sorana-ponte-alla-torbola",
   "name": "Sorana to Ponte alla Torbola",
-  "version": "2026.12.20-beta.2",
-  "generatedAt": "2026-12-20T04:44:08.991Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.279Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 757708,
@@ -233,7 +233,7 @@
       "label": "Sorana to Ponte alla Torbola safety information",
       "url": "safety.json",
       "bytes": 2031,
-      "sha256": "6e785eb3c861320299139c4c36aa7f5e7ad4813878509f215a528adaf63a8fea"
+      "sha256": "d441a0865fd57716f67ed370fc80cb64e980d73ed49e5d67a1db402b57cf8265"
     }
   ]
 }

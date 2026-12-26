@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Case Monte Tavianella, where path 429 starts": "Case Monte Tavianella, dove parte il sentiero 429",
   "A calm green lake between dark conifers and leafy trees under a blue sky": "Un lago verde e calmo tra conifere scure e latifoglie sotto un cielo azzurro",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Case Monte Tavianella. Path 429 starts here: follow its red and white waymarks.": "Parti da Case Monte Tavianella. Il sentiero 429 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 429 to Quattro Strade. Come back the same way.": "Segui i segnavia del sentiero 429 fino a Quattro Strade. Torna per la stessa via.",
   "Path 429 waymarks from Case Monte Tavianella; Quattro Strade; back the same way.": "Segnavia del sentiero 429 da Case Monte Tavianella; Quattro Strade; ritorno per la stessa via.",
-  "The Lago di Tavianella among its woods, near the walk": "Il Lago di Tavianella tra i boschi, vicino al percorso",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The Lago di Tavianella among its woods, near the walk": "Il Lago di Tavianella tra i boschi, vicino al percorso"
 });

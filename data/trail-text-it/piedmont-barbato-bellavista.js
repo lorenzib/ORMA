@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 70 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 70 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Barbato, Valdilana, where waymarked path L05A starts": "Barbato, Valdilana, dove parte il sentiero L05A",
-  "Route map of Bellavista from Barbato: its line and its climb, drawn by ORMA": "Mappa del percorso Da Barbato a Bellavista: il tracciato e la salita, disegnati da ORMA",
+  "A stone bell tower above red-tiled roofs": "Un campanile in pietra sopra tetti di tegole rosse",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Barbato (Valdilana), at about 783 m; there is a car park. The red and white signs for waymarked path L05A start here.": "Parti da Barbato (Valdilana), a circa 783 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero L05A.",
   "Follow the signs for waymarked path L05A past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista. Come back the same way.": "Segui i segnavia del sentiero L05A passando per Oratorio di Santa Lucia, Piane di Barbato e Cascina Festa fino a Bellavista. Torna per la stessa via.",
   "Waymarked path L05A signs at Barbato; Oratorio di Santa Lucia; Piane di Barbato; Cascina Festa; Bellavista; back the same way.": "Segnavia del sentiero L05A a Barbato; Oratorio di Santa Lucia; Piane di Barbato; Cascina Festa; Bellavista; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bulliana and its bell tower, near the walk": "Bulliana e il suo campanile, vicino al percorso"
 });

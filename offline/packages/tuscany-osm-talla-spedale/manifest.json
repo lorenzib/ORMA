@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-talla-spedale",
   "name": "Talla to Spedale",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:46.062Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.076Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 528385,
@@ -233,7 +233,7 @@
       "label": "Talla to Spedale safety information",
       "url": "safety.json",
       "bytes": 1528,
-      "sha256": "9a687009dd0acc3864cc493aa876d4efaa34dd166fb85e1785b6c90340dd859e"
+      "sha256": "3f40c521beb8985fb8866c0698fc50fdbaf5467937dad48d127b648a80787328"
     }
   ]
 }

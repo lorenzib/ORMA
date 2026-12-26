@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Abetone, where path 501 starts": "Abetone, dove parte il sentiero 501",
   "Dark conifer woods in front of a long mountain ridge in soft evening light": "Boschi scuri di conifere davanti a una lunga cresta di montagna nella luce morbida della sera",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Abetone. Path 501 starts here: follow its red and white waymarks.": "Parti da Abetone. Il sentiero 501 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 501 to Pian della Sprella. Come back the same way.": "Segui i segnavia del sentiero 501 fino al Pian della Sprella. Torna per la stessa via.",
   "Path 501 waymarks from Abetone; Pian della Sprella; back the same way.": "Segnavia del sentiero 501 da Abetone; Pian della Sprella; ritorno per la stessa via.",
-  "The view from Abetone, near the walk": "La vista da Abetone, vicino al percorso",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The view from Abetone, near the walk": "La vista da Abetone, vicino al percorso"
 });

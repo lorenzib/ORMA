@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-virolo-chiesina-tergagliana",
   "name": "Virolo to Chiesina Tergagliana",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:48:58.339Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.831Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 239070,
+  "packageBytes": 239069,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.23106,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Virolo to Chiesina Tergagliana safety information",
       "url": "safety.json",
-      "bytes": 1589,
-      "sha256": "0669f7760e52b641b82d60804a6f27032bb49741813104bd7e689795512d247d"
+      "bytes": 1588,
+      "sha256": "daa1e8243c77a34c1141ac24cb54a60f0cb48d8ab377b69deeb9382cf32cabea"
     }
   ]
 }

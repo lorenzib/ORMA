@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-santa-margherita-ligure-pietre-strette",
   "name": "Santa Margherita Ligure to Pietre Strette",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:23.958Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.737Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1155254,
@@ -233,7 +233,7 @@
       "label": "Santa Margherita Ligure to Pietre Strette safety information",
       "url": "safety.json",
       "bytes": 1651,
-      "sha256": "be0e4742bbe129df7d4bdada5a6d7d123ab85c9123677a87a2bbfe63d243be4f"
+      "sha256": "b1e7986ca1264f5e0e98a67d39bb624694731c001f60f661b92d668b45817a0b"
     }
   ]
 }

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Trappola, where path 922 starts": "Trappola, dove parte il sentiero 922",
   "Route map of Trappola to Cima Bottigliana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Trappola alla Cima Bottigliana: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Trappola. Path 922 starts here: follow its red and white waymarks.": "Parti da Trappola. Il sentiero 922 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 922 to Cima Bottigliana. Come back the same way.": "Segui i segnavia del sentiero 922 fino alla Cima Bottigliana. Torna per la stessa via.",
   "Path 922 waymarks from Trappola; Cima Bottigliana; back the same way.": "Segnavia del sentiero 922 da Trappola; Cima Bottigliana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -5,13 +5,13 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at San Carlo di Cese: 4.6 km and about 740 m up to Monte Penello, then the same way back, about 5 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.": "Parti da San Carlo di Cese: 4,6 km e circa 740 m di salita fino al Monte Penello, poi ritorno per la stessa via, circa 5 h 20 in tutto, misurate da ORMA. Di solito percorribile anche d’inverno, salvo dopo una nevicata; d’estate parti presto.",
   "About 4.4 km of path 203 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 4,4 km del sentiero 203 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "The path crosses or briefly follows a road (about 190 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 190 m): lì tieni il cane al guinzaglio corto",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane",
   "Path": "Sentiero",
   "San Carlo di Cese, where path 203 starts": "San Carlo di Cese, dove parte il sentiero 203",
   "A path winding up a grassy rounded hilltop under a pale summer sky": "Un sentiero che sale serpeggiando su una cima tondeggiante ed erbosa sotto un cielo estivo chiaro",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Carlo di Cese. Path 203 starts here: follow its red and white waymarks.": "Parti da San Carlo di Cese. Il sentiero 203 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 203 to Monte Penello. Come back the same way.": "Segui i segnavia del sentiero 203 fino al Monte Penello. Torna per la stessa via.",
   "Path 203 waymarks from San Carlo di Cese; Monte Penello; back the same way.": "Segnavia del sentiero 203 da San Carlo di Cese; Monte Penello; ritorno per la stessa via.",
-  "The path up the grassy top of Monte Penello": "Il sentiero sulla cima erbosa del Monte Penello",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
-  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
+  "The path up the grassy top of Monte Penello": "Il sentiero sulla cima erbosa del Monte Penello"
 });

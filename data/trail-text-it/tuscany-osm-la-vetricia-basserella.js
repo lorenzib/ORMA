@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "La Vetricia, where path 520A starts": "La Vetricia, dove parte il sentiero 520A",
   "Route map of La Vetricia to Basserella: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Vetricia a Basserella: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at La Vetricia. Path 520A starts here: follow its red and white waymarks.": "Parti da La Vetricia. Il sentiero 520A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 520A to Basserella. Come back the same way.": "Segui i segnavia del sentiero 520A fino a Basserella. Torna per la stessa via.",
   "Path 520A waymarks from La Vetricia; Basserella; back the same way.": "Segnavia del sentiero 520A da La Vetricia; Basserella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

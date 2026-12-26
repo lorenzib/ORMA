@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-colonnata-carmignanello",
   "name": "Colonnata to Carmignanello",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:02.815Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.200Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 741354,
@@ -233,7 +233,7 @@
       "label": "Colonnata to Carmignanello safety information",
       "url": "safety.json",
       "bytes": 1571,
-      "sha256": "c4a81ef1d4150730c426a5d62a0976d13dbc070e8bc3dee070a2ed0ffd72ade8"
+      "sha256": "e390fdee21dd020c692736ad27e6ac414a72711d2ec99555cb0ae9f54e21ea01"
     }
   ]
 }

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Risolaia, where path 338 starts": "Risolaia, dove parte il sentiero 338",
   "Route map of Risolaia to Passo del Giogo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Risolaia al Passo del Giogo: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Risolaia. Path 338 starts here: follow its red and white waymarks.": "Parti da Risolaia. Il sentiero 338 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 338 to Passo del Giogo. Come back the same way.": "Segui i segnavia del sentiero 338 fino al Passo del Giogo. Torna per la stessa via.",
   "Path 338 waymarks from Risolaia; Passo del Giogo; back the same way.": "Segnavia del sentiero 338 da Risolaia; Passo del Giogo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

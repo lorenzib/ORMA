@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Valli, where path 118 starts": "Valli, dove parte il sentiero 118",
   "A brick and stone hermitage with a tower and cypresses among dark wooded hills": "Un eremo in mattoni e pietra con una torre e cipressi, tra colline boscose scure",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Valli. Path 118 starts here: follow its red and white waymarks.": "Parti da Valli. Il sentiero 118 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 118 to Piazza ai Lecci. Come back the same way.": "Segui i segnavia del sentiero 118 fino a Piazza ai Lecci. Torna per la stessa via.",
   "Path 118 waymarks from Valli; Piazza ai Lecci; back the same way.": "Segnavia del sentiero 118 da Valli; Piazza ai Lecci; ritorno per la stessa via.",
-  "The hermitage of Lecceto among its woods, near the walk": "L’eremo di Lecceto tra i boschi, vicino al percorso",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The hermitage of Lecceto among its woods, near the walk": "L’eremo di Lecceto tra i boschi, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-dell-incisa-monte-buio",
   "name": "Passo dell’Incisa to Monte Buio",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:13:02.961Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.363Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 463559,
@@ -233,7 +233,7 @@
       "label": "Passo dell’Incisa to Monte Buio safety information",
       "url": "safety.json",
       "bytes": 2402,
-      "sha256": "feb03559328b2fd9f138fd6b3fec4124d666ea845a1e0acecfe57149db9d5219"
+      "sha256": "f74d63011a5ce4ce7dab5e5b369537e229fc98b207cd2a68b7ae1cc8be58c7a1"
     }
   ]
 }

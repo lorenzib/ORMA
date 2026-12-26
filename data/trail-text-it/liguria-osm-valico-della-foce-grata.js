@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Valico della Foce, where path 623C starts": "Valico della Foce, dove parte il sentiero 623C",
   "Route map of Valico della Foce to Grata: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valico della Foce a Grata: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Valico della Foce. Path 623C starts here: follow its red and white waymarks.": "Parti da Valico della Foce. Il sentiero 623C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 623C to Grata. Come back the same way.": "Segui i segnavia del sentiero 623C fino a Grata. Torna per la stessa via.",
   "Path 623C waymarks from Valico della Foce; Grata; back the same way.": "Segnavia del sentiero 623C da Valico della Foce; Grata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

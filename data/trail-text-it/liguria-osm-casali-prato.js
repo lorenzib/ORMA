@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Casali, where path 407 starts": "Casali, dove parte il sentiero 407",
   "Route map of Casali to Prato: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casali al Prato: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Casali. Path 407 starts here: follow its red and white waymarks.": "Parti da Casali. Il sentiero 407 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 407 to Prato. Come back the same way.": "Segui i segnavia del sentiero 407 fino al Prato. Torna per la stessa via.",
   "Path 407 waymarks from Casali; Prato; back the same way.": "Segnavia del sentiero 407 da Casali; Prato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

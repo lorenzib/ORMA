@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Vitigliano, where path 326 starts": "Vitigliano, dove parte il sentiero 326",
   "Route map of Vitigliano to Alpe di Vitigliano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vitigliano all’Alpe di Vitigliano: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vitigliano. Path 326 starts here: follow its red and white waymarks.": "Parti da Vitigliano. Il sentiero 326 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 326 to Alpe di Vitigliano. Come back the same way.": "Segui i segnavia del sentiero 326 fino all’Alpe di Vitigliano. Torna per la stessa via.",
   "Path 326 waymarks from Vitigliano; Alpe di Vitigliano; back the same way.": "Segnavia del sentiero 326 da Vitigliano; Alpe di Vitigliano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

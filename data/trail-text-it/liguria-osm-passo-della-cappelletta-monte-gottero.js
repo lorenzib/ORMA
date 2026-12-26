@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Passo della Cappelletta, where path 116 starts": "Passo della Cappelletta, dove parte il sentiero 116",
   "Route map of Passo della Cappelletta to Monte Gottero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Passo della Cappelletta al Monte Gottero: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Passo della Cappelletta. Path 116 starts here: follow its red and white waymarks.": "Parti dal Passo della Cappelletta. Il sentiero 116 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 116 to Monte Gottero. Come back the same way.": "Segui i segnavia del sentiero 116 fino al Monte Gottero. Torna per la stessa via.",
   "Path 116 waymarks from Passo della Cappelletta; Monte Gottero; back the same way.": "Segnavia del sentiero 116 dal Passo della Cappelletta; Monte Gottero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Piazzale Leonardo da Vinci, where path 605B starts": "Piazzale Leonardo da Vinci, dove parte il sentiero 605B",
   "A stone church tower and farm buildings among olive trees below wooded hills.": "Un campanile in pietra e case coloniche tra gli ulivi, sotto colline boscose.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Piazzale Leonardo da Vinci. Path 605B starts here: follow its red and white waymarks.": "Parti da Piazzale Leonardo da Vinci. Il sentiero 605B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 605B to Malafrasca. Come back the same way.": "Segui i segnavia del sentiero 605B fino a Malafrasca. Torna per la stessa via.",
   "Path 605B waymarks from Piazzale Leonardo da Vinci; Malafrasca; back the same way.": "Segnavia del sentiero 605B da Piazzale Leonardo da Vinci; Malafrasca; ritorno per la stessa via.",
-  "The church of San Silvestro a Ruffignano among olive trees, near the walk": "La chiesa di San Silvestro a Ruffignano tra gli ulivi, vicino al percorso",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The church of San Silvestro a Ruffignano among olive trees, near the walk": "La chiesa di San Silvestro a Ruffignano tra gli ulivi, vicino al percorso"
 });

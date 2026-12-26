@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Masone, where path 218 starts": "Masone, dove parte il sentiero 218",
   "Route map of Masone to Pratorondanino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Masone a Pratorondanino: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Masone. Path 218 starts here: follow its red and white waymarks.": "Parti da Masone. Il sentiero 218 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 218 to Pratorondanino. Come back the same way.": "Segui i segnavia del sentiero 218 fino a Pratorondanino. Torna per la stessa via.",
   "Path 218 waymarks from Masone; Pratorondanino; back the same way.": "Segnavia del sentiero 218 da Masone; Pratorondanino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Case Luxiata, where path 621C starts": "Case Luxiata, dove parte il sentiero 621C",
   "Route map of Case Luxiata to Casun du Rissu: its line and its climb, drawn by ORMA": "Mappa del percorso Da Case Luxiata a Casun du Rissu: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Case Luxiata. Path 621C starts here: follow its red and white waymarks.": "Parti da Case Luxiata. Il sentiero 621C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 621C to Casun du Rissu. Come back the same way.": "Segui i segnavia del sentiero 621C fino a Casun du Rissu. Torna per la stessa via.",
   "Path 621C waymarks from Case Luxiata; Casun du Rissu; back the same way.": "Segnavia del sentiero 621C da Case Luxiata; Casun du Rissu; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

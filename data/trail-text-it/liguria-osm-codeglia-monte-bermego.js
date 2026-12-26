@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Codeglia, where path 567 starts": "Codeglia, dove parte il sentiero 567",
   "Route map of Codeglia to Monte Bermego: its line and its climb, drawn by ORMA": "Mappa del percorso Da Codeglia al Monte Bermego: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Codeglia. Path 567 starts here: follow its red and white waymarks.": "Parti da Codeglia. Il sentiero 567 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 567 to Monte Bermego. Come back the same way.": "Segui i segnavia del sentiero 567 fino al Monte Bermego. Torna per la stessa via.",
   "Path 567 waymarks from Codeglia; Monte Bermego; back the same way.": "Segnavia del sentiero 567 da Codeglia; Monte Bermego; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

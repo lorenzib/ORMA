@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Vetricia, where path 26 starts": "Vetricia, dove parte il sentiero 26",
   "A dark round lake between a green forest and a grassy clearing": "Un lago scuro e tondo tra un bosco verde e una radura erbosa",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vetricia. Path 26 starts here: follow its red and white waymarks.": "Parti da Vetricia. Il sentiero 26 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 26 to Passo dell’Altaretto. Come back the same way.": "Segui i segnavia del sentiero 26 fino al Passo dell’Altaretto. Torna per la stessa via.",
   "Path 26 waymarks from Vetricia; Passo dell’Altaretto; back the same way.": "Segnavia del sentiero 26 da Vetricia; Passo dell’Altaretto; ritorno per la stessa via.",
-  "The Lago Baccio seen from above, near the walk": "Il Lago Baccio visto dall’alto, vicino al percorso",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The Lago Baccio seen from above, near the walk": "Il Lago Baccio visto dall’alto, vicino al percorso"
 });

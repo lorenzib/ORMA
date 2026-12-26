@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Trescore Balneario, where path 610 starts": "Trescore Balneario, dove parte il sentiero 610",
   "Route map of Trescore Balneario to Pizzo Casgnola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Trescore Balneario al Pizzo Casgnola: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Trescore Balneario. Path 610 starts here: follow its red and white waymarks.": "Parti da Trescore Balneario. Il sentiero 610 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 610 to Pizzo Casgnola. Come back the same way.": "Segui i segnavia del sentiero 610 fino al Pizzo Casgnola. Torna per la stessa via.",
   "Path 610 waymarks from Trescore Balneario; Pizzo Casgnola; back the same way.": "Segnavia del sentiero 610 da Trescore Balneario; Pizzo Casgnola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

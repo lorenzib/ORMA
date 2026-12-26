@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-desiderio-loop",
   "name": "San Desiderio loop",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:51:40.053Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.291Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 720196,
@@ -233,7 +233,7 @@
       "label": "San Desiderio loop safety information",
       "url": "safety.json",
       "bytes": 2328,
-      "sha256": "ab6b9fec16d1d6a1263c405893f301790ff9b35c8efed821175d9de1ac9b955f"
+      "sha256": "7b4c2bec2c9f1145f3b77d0fb5653f0d2d0f935c957b15ec9de19eb8ed4342f0"
     }
   ]
 }

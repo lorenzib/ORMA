@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Gattaia, where path 356 starts": "Gattaia, dove parte il sentiero 356",
   "Route map of Gattaia to Giogana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gattaia a Giogana: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Gattaia. Path 356 starts here: follow its red and white waymarks.": "Parti da Gattaia. Il sentiero 356 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 356 to Giogana. Come back the same way.": "Segui i segnavia del sentiero 356 fino a Giogana. Torna per la stessa via.",
   "Path 356 waymarks from Gattaia; Giogana; back the same way.": "Segnavia del sentiero 356 da Gattaia; Giogana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

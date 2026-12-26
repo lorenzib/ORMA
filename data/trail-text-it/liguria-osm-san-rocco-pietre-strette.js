@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "San Rocco, where path 103 starts": "San Rocco, dove parte il sentiero 103",
   "A calm sea and a rocky wooded shore framed by trees in soft evening light": "Un mare calmo e una costa rocciosa boscosa incorniciati dagli alberi nella luce morbida della sera",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Rocco. Path 103 starts here: follow its red and white waymarks.": "Parti da San Rocco. Il sentiero 103 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 103 to Pietre Strette. Come back the same way.": "Segui i segnavia del sentiero 103 fino a Pietre Strette. Torna per la stessa via.",
   "Path 103 waymarks from San Rocco; Pietre Strette; back the same way.": "Segnavia del sentiero 103 da San Rocco; Pietre Strette; ritorno per la stessa via.",
-  "The sea from the path near San Rocco di Camogli": "Il mare dal sentiero vicino a San Rocco di Camogli",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The sea from the path near San Rocco di Camogli": "Il mare dal sentiero vicino a San Rocco di Camogli"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-pizzorno-piglionico",
   "name": "Pizzorno to Piglionico",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:41:15.580Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.981Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 483128,
@@ -233,7 +233,7 @@
       "label": "Pizzorno to Piglionico safety information",
       "url": "safety.json",
       "bytes": 2011,
-      "sha256": "bc322529b13fa9f46a509b2ad96217da8b924ab50635fb5280a1549f3f4f9eb2"
+      "sha256": "462dcb08880ed345d6abc196b39c22f2b25036d7923a12067d21e0a8e8f584ba"
     }
   ]
 }

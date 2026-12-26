@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Ponte della Valle, where path 549 starts": "Ponte della Valle, dove parte il sentiero 549",
   "Route map of Ponte della Valle to Monte Caibano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponte della Valle al Monte Caibano: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Ponte della Valle. Path 549 starts here: follow its red and white waymarks.": "Parti dal Ponte della Valle. Il sentiero 549 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 549 to Monte Caibano. Come back the same way.": "Segui i segnavia del sentiero 549 fino al Monte Caibano. Torna per la stessa via.",
   "Path 549 waymarks from Ponte della Valle; Monte Caibano; back the same way.": "Segnavia del sentiero 549 dal Ponte della Valle; Monte Caibano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

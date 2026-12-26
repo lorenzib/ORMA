@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Quaratica, where path 565 starts": "Quaratica, dove parte il sentiero 565",
   "Route map of Quaratica to Porcale Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quaratica a Porcale Superiore: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Quaratica. Path 565 starts here: follow its red and white waymarks.": "Parti da Quaratica. Il sentiero 565 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 565 to Porcale Superiore. Come back the same way.": "Segui i segnavia del sentiero 565 fino a Porcale Superiore. Torna per la stessa via.",
   "Path 565 waymarks from Quaratica; Porcale Superiore; back the same way.": "Segnavia del sentiero 565 da Quaratica; Porcale Superiore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

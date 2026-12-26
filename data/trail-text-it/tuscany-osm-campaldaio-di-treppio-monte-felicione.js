@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Castiglioni, where path 109 starts": "Castiglioni, dove parte il sentiero 109",
   "Route map of Castiglioni to Monte Felicione: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castiglioni al Monte Felicione: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Castiglioni. Path 109 starts here: follow its red and white waymarks.": "Parti da Castiglioni. Il sentiero 109 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 109 to Monte Felicione. Come back the same way.": "Segui i segnavia del sentiero 109 fino al Monte Felicione. Torna per la stessa via.",
   "Path 109 waymarks from Castiglioni; Monte Felicione; back the same way.": "Segnavia del sentiero 109 da Castiglioni; Monte Felicione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

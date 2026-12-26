@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Sorana, where path 254A starts": "Sorana, dove parte il sentiero 254A",
   "A village of stone houses with red roofs stands on a hillside among green woods and terraces": "Un borgo di case di pietra con tetti rossi su una collina tra boschi verdi e terrazzamenti",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Sorana. Path 254A starts here: follow its red and white waymarks.": "Parti da Sorana. Il sentiero 254A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 254A to Ponte alla Torbola. Come back the same way.": "Segui i segnavia del sentiero 254A fino al Ponte alla Torbola. Torna per la stessa via.",
   "Path 254A waymarks from Sorana; Ponte alla Torbola; back the same way.": "Segnavia del sentiero 254A da Sorana; Ponte alla Torbola; ritorno per la stessa via.",
-  "The village of Sorana, where the walk starts, seen from Vellano": "Il borgo di Sorana, dove inizia il percorso, visto da Vellano",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The village of Sorana, where the walk starts, seen from Vellano": "Il borgo di Sorana, dove inizia il percorso, visto da Vellano"
 });

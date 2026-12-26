@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-le-falle-poggio-pratone",
   "name": "Le Falle to Poggio Pratone",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:49:36.772Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.610Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1320067,
@@ -233,7 +233,7 @@
       "label": "Le Falle to Poggio Pratone safety information",
       "url": "safety.json",
       "bytes": 1564,
-      "sha256": "c4a61c0406639b323b119f0bf0c2e4d3ff93657cbe50ae7ed0149c733a6c9545"
+      "sha256": "5e9c2f4b88d9bbb18568853f7090dc05b0a79ef5a64803ea23fcc19e05ebd751"
     }
   ]
 }

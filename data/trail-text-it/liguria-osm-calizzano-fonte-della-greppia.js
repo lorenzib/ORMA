@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Calizzano, where path 359C starts": "Calizzano, dove parte il sentiero 359C",
   "A pale stone church with a porch among trees turning yellow in autumn": "Una chiesa in pietra chiara con un portico, tra alberi che ingialliscono in autunno",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Calizzano. Path 359C starts here: follow its red and white waymarks.": "Parti da Calizzano. Il sentiero 359C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 359C to Fonte della Greppia. Come back the same way.": "Segui i segnavia del sentiero 359C fino alla Fonte della Greppia. Torna per la stessa via.",
   "Path 359C waymarks from Calizzano; Fonte della Greppia; back the same way.": "Segnavia del sentiero 359C da Calizzano; Fonte della Greppia; ritorno per la stessa via.",
-  "The sanctuary of the Madonna delle Grazie at Calizzano, beside the walk": "Il santuario della Madonna delle Grazie a Calizzano, accanto alla passeggiata",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The sanctuary of the Madonna delle Grazie at Calizzano, beside the walk": "Il santuario della Madonna delle Grazie a Calizzano, accanto alla passeggiata"
 });

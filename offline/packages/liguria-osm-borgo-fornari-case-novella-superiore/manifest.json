@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-borgo-fornari-case-novella-superiore",
   "name": "Borgo Fornari to Case Novella Superiore",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:06:51.597Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.529Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 341843,
@@ -233,7 +233,7 @@
       "label": "Borgo Fornari to Case Novella Superiore safety information",
       "url": "safety.json",
       "bytes": 1635,
-      "sha256": "6de1c7ea33bf4b7a585a94ed1a517ad75a7f12cac16d61d3e80e06f2cdf28863"
+      "sha256": "1ae65b58f47aee2a810f1204320ad2cb7c634c579879f4f77eb4528becf0a509"
     }
   ]
 }

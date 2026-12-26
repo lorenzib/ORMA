@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-schia-monte-caio",
   "name": "Strada Monte Caio to Monte Caio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.813Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.990Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 283717,
@@ -233,7 +233,7 @@
       "label": "Strada Monte Caio to Monte Caio safety information",
       "url": "safety.json",
       "bytes": 1609,
-      "sha256": "37651ac702f5d86c3e3e38358e6efce409937d6333e6758b80d3d40b1f02a09e"
+      "sha256": "3acfb17e848e749d4ea64f65bbc7aa5d85adf1300be9b140cde775eea70869c2"
     }
   ]
 }

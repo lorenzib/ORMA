@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-santo-stefano-al-mare-costa-dell-omo",
   "name": "Santo Stefano al Mare to Costa dell’Omo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:16:33.457Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.829Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 996928,
+  "packageBytes": 997207,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.83537,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santo Stefano al Mare to Costa dell’Omo safety information",
       "url": "safety.json",
-      "bytes": 1952,
-      "sha256": "11e1959f6fa153f5940025e83da54900ea1e498300ba728914ff2c072b79b27d"
+      "bytes": 2231,
+      "sha256": "655a49eb5f9343c06062de6b0719e1403c79a696ec057a26b249078fc21caa9c"
     }
   ]
 }

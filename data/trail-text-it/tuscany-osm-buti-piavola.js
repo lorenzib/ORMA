@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Buti, where path 144 starts": "Buti, dove parte il sentiero 144",
   "Route map of Buti to Piavola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Buti a Piavola: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Buti. Path 144 starts here: follow its red and white waymarks.": "Parti da Buti. Il sentiero 144 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 144 to Piavola. Come back the same way.": "Segui i segnavia del sentiero 144 fino a Piavola. Torna per la stessa via.",
   "Path 144 waymarks from Buti; Piavola; back the same way.": "Segnavia del sentiero 144 da Buti; Piavola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

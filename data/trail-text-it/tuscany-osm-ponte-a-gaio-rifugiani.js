@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Ponte a Gaio, where path 015 starts": "Ponte a Gaio, dove parte il sentiero 015",
   "Route map of Ponte a Gaio to Rifugiani: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponte a Gaio a Rifugiani: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Ponte a Gaio. Path 015 starts here: follow its red and white waymarks.": "Parti dal Ponte a Gaio. Il sentiero 015 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 015 to Rifugiani. Come back the same way.": "Segui i segnavia del sentiero 015 fino a Rifugiani. Torna per la stessa via.",
   "Path 015 waymarks from Ponte a Gaio; Rifugiani; back the same way.": "Segnavia del sentiero 015 dal Ponte a Gaio; Rifugiani; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

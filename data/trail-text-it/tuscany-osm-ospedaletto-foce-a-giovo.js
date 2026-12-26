@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Ospedaletto, where path 16 starts": "Ospedaletto, dove parte il sentiero 16",
   "A tall narrow stone hut with outside steps on a green grassy slope": "Una casetta in pietra alta e stretta con una scala esterna su un pendio erboso verde",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Ospedaletto. Path 16 starts here: follow its red and white waymarks.": "Parti da Ospedaletto. Il sentiero 16 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 16 to Foce a Giovo. Come back the same way.": "Segui i segnavia del sentiero 16 fino alla Foce a Giovo. Torna per la stessa via.",
   "Path 16 waymarks from Ospedaletto; Foce a Giovo; back the same way.": "Segnavia del sentiero 16 da Ospedaletto; Foce a Giovo; ritorno per la stessa via.",
-  "The Casello del Guardafili on the path from Ospedaletto to Foce a Giovo": "Il Casello del Guardafili sul sentiero da Ospedaletto a Foce a Giovo",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The Casello del Guardafili on the path from Ospedaletto to Foce a Giovo": "Il Casello del Guardafili sul sentiero da Ospedaletto a Foce a Giovo"
 });

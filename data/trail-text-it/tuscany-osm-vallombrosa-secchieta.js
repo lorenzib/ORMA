@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Vallombrosa, where path 910 starts": "Vallombrosa, dove parte il sentiero 910",
   "Dark fir forest below green hillsides and a white building under a blue sky": "Abetina scura sotto colline verdi e un edificio bianco sotto un cielo azzurro",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vallombrosa. Path 910 starts here: follow its red and white waymarks.": "Parti da Vallombrosa. Il sentiero 910 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 910 to Bivio sentiero 912. Come back the same way.": "Segui i segnavia del sentiero 910 fino al Bivio sentiero 912. Torna per la stessa via.",
   "Path 910 waymarks from Vallombrosa; Bivio sentiero 912; back the same way.": "Segnavia del sentiero 910 da Vallombrosa; Bivio sentiero 912; ritorno per la stessa via.",
-  "The forested slopes of Vallombrosa towards the Secchieta": "I versanti boscosi di Vallombrosa verso il Secchieta",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "The forested slopes of Vallombrosa towards the Secchieta": "I versanti boscosi di Vallombrosa verso il Secchieta"
 });

@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Ponte sul Chiosina, where path 609 starts": "Ponte sul Chiosina, dove parte il sentiero 609",
   "Route map of Ponte sul Chiosina to Poggio Leccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponte sul Chiosina al Poggio Leccio: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Ponte sul Chiosina. Path 609 starts here: follow its red and white waymarks.": "Parti dal Ponte sul Chiosina. Il sentiero 609 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 609 to Poggio Leccio. Come back the same way.": "Segui i segnavia del sentiero 609 fino al Poggio Leccio. Torna per la stessa via.",
   "Path 609 waymarks from Ponte sul Chiosina; Poggio Leccio; back the same way.": "Segnavia del sentiero 609 dal Ponte sul Chiosina; Poggio Leccio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

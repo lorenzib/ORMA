@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Cognola": "Il parcheggio di Cognola",
-  "Route map of Monte Calisio from Cognola: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Calisio da Cognola: il tracciato e la salita, disegnati da ORMA",
+  "A stone-paved path beside an old wall in a bare wood": "Un sentiero lastricato accanto a un vecchio muro in un bosco spoglio",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Cognola (about 368 m), where SAT path 402 begins.": "Parti dal parcheggio di Cognola (circa 368 m), dove inizia il sentiero SAT 402.",
   "Follow the red and white signs for SAT path 402 towards Monte Calisio. On the way the path passes Pez after about 1.5 km, Carbonaia after about 3.3 km and Stoi Belvedere after about 4.0 km. It reaches Monte Calisio (about 1,062 m) after 4.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 402 in direzione del Monte Calisio. Lungo il percorso il sentiero passa per Pez dopo circa 1,5 km, per Carbonaia dopo circa 3,3 km e per Stoi Belvedere dopo circa 4,0 km. Arriva al Monte Calisio (circa 1.062 m) dopo 4,3 km. Torna per la stessa via.",
   "SAT 402 signs from Cognola; past Pez; past Carbonaia; past Stoi Belvedere; on to Monte Calisio; back the same way.": "Segnavia SAT 402 da Cognola; oltre Pez; oltre Carbonaia; oltre Stoi Belvedere; fino al Monte Calisio; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Path by the walls of Forte Casara, near the walk": "Sentiero accanto alle mura del Forte Casara, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-quercia-mencola-poggio-leccio",
   "name": "Quercia Mencola to Poggio Leccio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:42.484Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.799Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 532832,
@@ -233,7 +233,7 @@
       "label": "Quercia Mencola to Poggio Leccio safety information",
       "url": "safety.json",
       "bytes": 1783,
-      "sha256": "c3b53389647fcbf6aa798d98f791851606d807f68ae02eb4c9b09a19b751470e"
+      "sha256": "7ab851c325038fb13d2561911f735d7dc12fd5cd36b80a17c06f86ade30c6590"
     }
   ]
 }

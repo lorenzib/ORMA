@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-dossena-loop",
   "name": "Dossena loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:41:34.676Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.682Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 523172,
@@ -233,7 +233,7 @@
       "label": "Dossena loop safety information",
       "url": "safety.json",
       "bytes": 1541,
-      "sha256": "5efcc9479797133687425b682406c60a90f0c765b84792329377d4fcdcaf24b5"
+      "sha256": "c84487047881bc3f16c832bab0a40daf03debb64ee61e8c7a7105343f5ba3189"
     }
   ]
 }

@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Molinaccio, where path 713 starts": "Molinaccio, dove parte il sentiero 713",
   "Route map of Molinaccio loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Molinaccio: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Molinaccio. Path 713 starts here: follow its red and white waymarks.": "Parti da Molinaccio. Il sentiero 713 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 713 round the loop and back to Molinaccio.": "Segui i segnavia del sentiero 713 lungo tutto l’anello fino a tornare a Molinaccio.",
   "Path 713 waymarks from Molinaccio; back to Molinaccio.": "Segnavia del sentiero 713 da Molinaccio; ritorno a Molinaccio.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

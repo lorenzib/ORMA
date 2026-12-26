@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Moraduccio, where path 715 starts": "Moraduccio, dove parte il sentiero 715",
   "Route map of Moraduccio loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Moraduccio: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Moraduccio. Path 715 starts here: follow its red and white waymarks.": "Parti da Moraduccio. Il sentiero 715 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 715 round the loop and back to Moraduccio. The waymarks run on past the start: the loop ends where you began.": "Segui i segnavia del sentiero 715 lungo tutto l’anello fino a tornare a Moraduccio. I segnavia proseguono oltre la partenza: l’anello finisce dove sei partito.",
   "Path 715 waymarks from Moraduccio; back to Moraduccio.": "Segnavia del sentiero 715 da Moraduccio; ritorno a Moraduccio.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

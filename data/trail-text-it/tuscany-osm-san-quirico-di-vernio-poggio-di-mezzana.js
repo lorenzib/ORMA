@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "San Quirico di Vernio, where path 458 starts": "San Quirico di Vernio, dove parte il sentiero 458",
   "Route map of San Quirico di Vernio to Poggio di Mezzana: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Quirico di Vernio al Poggio di Mezzana: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Quirico di Vernio. Path 458 starts here: follow its red and white waymarks.": "Parti da San Quirico di Vernio. Il sentiero 458 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 458 to Poggio di Mezzana. Come back the same way.": "Segui i segnavia del sentiero 458 fino al Poggio di Mezzana. Torna per la stessa via.",
   "Path 458 waymarks from San Quirico di Vernio; Poggio di Mezzana; back the same way.": "Segnavia del sentiero 458 da San Quirico di Vernio; Poggio di Mezzana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

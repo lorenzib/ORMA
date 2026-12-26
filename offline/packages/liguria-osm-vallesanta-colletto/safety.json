@@ -10,7 +10,7 @@
     "highestPointM": 464,
     "expectedDuration": "3 h 45 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 24
   },
   "trailhead": {
     "lat": 44.172988,
@@ -19,8 +19,10 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +46,7 @@
     "Vallesanta to Colletto": "Da Vallesanta a Colletto",
     "Vallesanta, where path 671 starts": "Vallesanta, dove parte il sentiero 671",
     "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
-    "The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 120 m): lì tieni il cane al guinzaglio corto."
+    "The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 120 m): lì tieni il cane al guinzaglio corto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

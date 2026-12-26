@@ -6,13 +6,13 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.2 km of path 610 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,2 km del sentiero 610 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "The path crosses or briefly follows a road (about 90 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 90 m): lì tieni il cane al guinzaglio corto",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Colli di Valletti, where path 610 starts": "Colli di Valletti, dove parte il sentiero 610",
   "Route map of Colli di Valletti to Sella del Monte Porcile: its line and its climb, drawn by ORMA": "Mappa del percorso Da Colli di Valletti alla Sella del Monte Porcile: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Colli di Valletti. Path 610 starts here: follow its red and white waymarks.": "Parti da Colli di Valletti. Il sentiero 610 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 610 to Sella del Monte Porcile. Come back the same way.": "Segui i segnavia del sentiero 610 fino alla Sella del Monte Porcile. Torna per la stessa via.",
   "Path 610 waymarks from Colli di Valletti; Sella del Monte Porcile; back the same way.": "Segnavia del sentiero 610 da Colli di Valletti; Sella del Monte Porcile; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

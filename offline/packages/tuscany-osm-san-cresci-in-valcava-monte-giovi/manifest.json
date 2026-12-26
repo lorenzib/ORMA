@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-cresci-in-valcava-monte-giovi",
   "name": "San Cresci in Valcava to Bivio sentiero 200",
-  "version": "2026.12.25-beta.2",
-  "generatedAt": "2026-12-25T18:21:23.802Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.521Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 485597,
@@ -233,7 +233,7 @@
       "label": "San Cresci in Valcava to Bivio sentiero 200 safety information",
       "url": "safety.json",
       "bytes": 1661,
-      "sha256": "8582bf0b4a9823c87cec2c0cb9f03d46f11a6c21543d98814af74c7982487df9"
+      "sha256": "ebc835857fe43ba5b73bf567ac2dbbde5480f36c6f0e412333aa7245218010e6"
     }
   ]
 }

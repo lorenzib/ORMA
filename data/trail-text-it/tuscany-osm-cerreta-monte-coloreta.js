@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Cerreta, where path 721 starts": "Cerreta, dove parte il sentiero 721",
   "Route map of Cerreta to Monte Coloreta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cerreta al Monte Coloreta: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cerreta. Path 721 starts here: follow its red and white waymarks.": "Parti da Cerreta. Il sentiero 721 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 721 to Monte Coloreta. Come back the same way.": "Segui i segnavia del sentiero 721 fino al Monte Coloreta. Torna per la stessa via.",
   "Path 721 waymarks from Cerreta; Monte Coloreta; back the same way.": "Segnavia del sentiero 721 da Cerreta; Monte Coloreta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

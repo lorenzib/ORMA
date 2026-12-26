@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-caffarena-cappella-di-san-rocco",
   "name": "Caffarena to Cappella di San Rocco",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:15:01.436Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.472Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 391153,
@@ -233,7 +233,7 @@
       "label": "Caffarena to Cappella di San Rocco safety information",
       "url": "safety.json",
       "bytes": 2078,
-      "sha256": "0918c6d3f023e1cc32ba5fb766fd1ac522d133e9eff81305403ac02c80db661e"
+      "sha256": "55cc811f6606a36cfceab60ce71b6050b74b5e3aecf97a8d2234420365abfff0"
     }
   ]
 }

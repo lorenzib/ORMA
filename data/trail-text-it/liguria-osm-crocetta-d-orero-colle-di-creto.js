@@ -9,9 +9,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Crocetta d’Orero, where path AV26 starts": "Crocetta d’Orero, dove parte il sentiero AV26",
   "Route map of Crocetta d’Orero to Colle di Creto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crocetta d’Orero al Colle di Creto: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Crocetta d’Orero. Path AV26 starts here: follow its red and white waymarks.": "Parti dalla Crocetta d’Orero. Il sentiero AV26 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path AV26 past Passo della Crocetta di Orero to Colle di Creto. Come back the same way.": "Segui i segnavia del sentiero AV26, passando Passo della Crocetta di Orero, fino al Colle di Creto. Torna per la stessa via.",
   "Path AV26 waymarks from Crocetta d’Orero; Passo della Crocetta di Orero; Colle di Creto; back the same way.": "Segnavia del sentiero AV26 dalla Crocetta d’Orero; Passo della Crocetta di Orero; Colle di Creto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

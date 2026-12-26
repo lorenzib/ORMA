@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 90 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 90 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Roletto, where waymarked path 048 starts": "Roletto, dove parte il sentiero 048",
-  "Route map of Colle Infernetto from Roletto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roletto al Colle Infernetto: il tracciato e la salita, disegnati da ORMA",
+  "Red-roofed houses among woods and green fields, seen from above": "Case dai tetti rossi tra boschi e campi verdi, viste dall’alto",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Roletto, at about 411 m. The red and white signs for waymarked path 048 start here.": "Parti da Roletto, a circa 411 m. Qui partono i segnavia bianco-rossi del sentiero 048.",
   "Follow the signs for waymarked path 048 past Chiesa della Natività della Vergine, Vigneto, Colletta Merlù and Colle Ciardonet to Colle Infernetto. Come back the same way.": "Segui i segnavia del sentiero 048 passando per Chiesa della Natività della Vergine, Vigneto, Colletta Merlù e Colle Ciardonet fino al Colle Infernetto. Torna per la stessa via.",
   "Waymarked path 048 signs at Roletto; Chiesa della Natività della Vergine; Vigneto; Colletta Merlù; Colle Ciardonet; Colle Infernetto; back the same way.": "Segnavia del sentiero 048 a Roletto; Chiesa della Natività della Vergine; Vigneto; Colletta Merlù; Colle Ciardonet; Colle Infernetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Roletto seen from Rocca Vautero, near the walk": "Roletto visto dalla Rocca Vautero, vicino al percorso"
 });

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Caffarena, where path 601C starts": "Caffarena, dove parte il sentiero 601C",
   "Route map of Caffarena to Lago del Brugneto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caffarena al Lago del Brugneto: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Caffarena. Path 601C starts here: follow its red and white waymarks.": "Parti da Caffarena. Il sentiero 601C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 601C to Lago del Brugneto. Come back the same way.": "Segui i segnavia del sentiero 601C fino al Lago del Brugneto. Torna per la stessa via.",
   "Path 601C waymarks from Caffarena; Lago del Brugneto; back the same way.": "Segnavia del sentiero 601C da Caffarena; Lago del Brugneto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Meati, where path 106 starts": "Meati, dove parte il sentiero 106",
   "Route map of Meati to Sacrario della Romagna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Meati a Sacrario della Romagna: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Meati. Path 106 starts here: follow its red and white waymarks.": "Parti da Meati. Il sentiero 106 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 106 to Sacrario della Romagna. Come back the same way.": "Segui i segnavia del sentiero 106 fino a Sacrario della Romagna. Torna per la stessa via.",
   "Path 106 waymarks from Meati; Sacrario della Romagna; back the same way.": "Segnavia del sentiero 106 da Meati; Sacrario della Romagna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

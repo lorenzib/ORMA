@@ -6,6 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.8 km of path 307 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,8 km del sentiero 307 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "The path crosses or briefly follows a road (about 230 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 230 m): lì tieni il cane al guinzaglio corto",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Santo Stefano d’Aveto, where path 307 starts": "Santo Stefano d’Aveto, dove parte il sentiero 307",
   "A jagged reddish rock peak above green wooded slopes under a clear blue sky": "Una frastagliata cima rocciosa rossastra sopra verdi pendii boscosi sotto un cielo azzurro limpido",
@@ -13,6 +14,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Santo Stefano d’Aveto. Path 307 starts here: follow its red and white waymarks.": "Parti da Santo Stefano d’Aveto. Il sentiero 307 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 307 to Monte Roncalla. Come back the same way.": "Segui i segnavia del sentiero 307 fino al Monte Roncalla. Torna per la stessa via.",
   "Path 307 waymarks from Santo Stefano d’Aveto; Monte Roncalla; back the same way.": "Segnavia del sentiero 307 da Santo Stefano d’Aveto; Monte Roncalla; ritorno per la stessa via.",
-  "Monte Groppo Rosso, the rocky peak near the walk": "Il Monte Groppo Rosso, la cima rocciosa vicino al percorso",
-  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
+  "Monte Groppo Rosso, the rocky peak near the walk": "Il Monte Groppo Rosso, la cima rocciosa vicino al percorso"
 });

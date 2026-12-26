@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pontenano-abetina-dei-bardi",
   "name": "Pontenano to Abetina dei Bardi",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:39.758Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.999Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 385564,
@@ -233,7 +233,7 @@
       "label": "Pontenano to Abetina dei Bardi safety information",
       "url": "safety.json",
       "bytes": 1754,
-      "sha256": "bacecb7e17eef5eb2387a7c5cfe3c222b479732a451e2f1cc95eae7e0e3378d8"
+      "sha256": "b88cea555616e8966308a9271c3dfe1829f95d0a625fd1d9d37ff9867f8f5f86"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-lago-delle-lame-cascata-della-ravezza",
   "name": "Lago delle Lame to Cascata della Ravezza",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:31:14.232Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.417Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 345759,
@@ -233,7 +233,7 @@
       "label": "Lago delle Lame to Cascata della Ravezza safety information",
       "url": "safety.json",
       "bytes": 1807,
-      "sha256": "6f05dce68ec5676f389df9354c3169ad5125c5106efd153fe411672bfe337c96"
+      "sha256": "5081ad7127494cc30434055b4328d6f04ca3f8bf77183d1cee5d8f9ef2e9cba0"
     }
   ]
 }

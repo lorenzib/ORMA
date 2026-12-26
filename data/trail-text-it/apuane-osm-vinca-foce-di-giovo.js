@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Vinca, where path 175 starts": "Vinca, dove parte il sentiero 175",
   "Route map of Vinca to Foce di Giovo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vinca alla Foce di Giovo: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vinca. Path 175 starts here: follow its red and white waymarks.": "Parti da Vinca. Il sentiero 175 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 175 to Foce di Giovo. Come back the same way.": "Segui i segnavia del sentiero 175 fino alla Foce di Giovo. Torna per la stessa via.",
   "Path 175 waymarks from Vinca; Foce di Giovo; back the same way.": "Segnavia del sentiero 175 da Vinca; Foce di Giovo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

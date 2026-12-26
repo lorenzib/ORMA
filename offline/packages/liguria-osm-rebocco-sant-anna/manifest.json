@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-rebocco-sant-anna",
   "name": "Rebocco to Sant’Anna",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:29:16.396Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.664Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 732916,
@@ -233,7 +233,7 @@
       "label": "Rebocco to Sant’Anna safety information",
       "url": "safety.json",
       "bytes": 1549,
-      "sha256": "164e2cfaf48abefe65c561dea7ca3db299cc5508957aa766d4b10bbead497fe5"
+      "sha256": "6c876ed2541ebe9dbe1aee5d78c4d95886da263240a9aa3376f102e0eaf02d59"
     }
   ]
 }

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Piazzale Leonardo da Vinci, where path 600A starts": "Piazzale Leonardo da Vinci, dove parte il sentiero 600A",
   "Route map of Piazzale Leonardo da Vinci to Poggio al Giro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazzale Leonardo da Vinci al Poggio al Giro: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Piazzale Leonardo da Vinci. Path 600A starts here: follow its red and white waymarks.": "Parti da Piazzale Leonardo da Vinci. Il sentiero 600A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 600A to Poggio al Giro. Come back the same way.": "Segui i segnavia del sentiero 600A fino al Poggio al Giro. Torna per la stessa via.",
   "Path 600A waymarks from Piazzale Leonardo da Vinci; Poggio al Giro; back the same way.": "Segnavia del sentiero 600A da Piazzale Leonardo da Vinci; Poggio al Giro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-vico-scurano",
   "name": "Vico to Scurano",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:42:48.081Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.185Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 424423,
@@ -233,7 +233,7 @@
       "label": "Vico to Scurano safety information",
       "url": "safety.json",
       "bytes": 1516,
-      "sha256": "1f86b676adcb5f600d1a40991af78c618e686648ac6942bfa5c05a449be5a40b"
+      "sha256": "4ebe4b429cc4742d21fbe6e40314f6c17e297ff286ce5485d2e653f90875fe5a"
     }
   ]
 }

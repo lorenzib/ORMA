@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vallombrosa-bocca-di-lupo",
   "name": "Vallombrosa to Bocca di Lupo",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:31.841Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.891Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 234255,
+  "packageBytes": 234256,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.72366,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vallombrosa to Bocca di Lupo safety information",
       "url": "safety.json",
-      "bytes": 1591,
-      "sha256": "041b9e21b04a4391d06f24f4d33b112be60c02262152c2c8ee2a619dd70a3bec"
+      "bytes": 1592,
+      "sha256": "e26e94fe3956eb98131903d1ac2e788dc392971953dd12f30a1d05ab233e0799"
     }
   ]
 }

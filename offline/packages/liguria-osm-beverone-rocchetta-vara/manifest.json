@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-beverone-rocchetta-vara",
   "name": "Beverone to Rocchetta Vara",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:33:17.937Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.160Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 428818,
@@ -233,7 +233,7 @@
       "label": "Beverone to Rocchetta Vara safety information",
       "url": "safety.json",
       "bytes": 1577,
-      "sha256": "89e6be75c8910b542e50fdf95cfff996010dab5cc99c4a5b37570f6878587045"
+      "sha256": "3544c18c39b39e8617a3657dd9438c22ea607176332c59162822c73b9c4439cf"
     }
   ]
 }

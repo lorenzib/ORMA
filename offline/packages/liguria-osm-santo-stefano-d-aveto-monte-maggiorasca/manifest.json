@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca",
   "name": "Santo Stefano d’Aveto to Monte Maggiorasca",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T19:35:57.449Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.633Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 758145,
@@ -233,7 +233,7 @@
       "label": "Santo Stefano d’Aveto to Monte Maggiorasca safety information",
       "url": "safety.json",
       "bytes": 2434,
-      "sha256": "a891bf58fced0d1ff99801e75feffe0695669e13f8cf5a602d95fc2627f09647"
+      "sha256": "645af86b18694c77f6a95059e426102f28f6ebdb6c74f2c934301df536f11ea4"
     }
   ]
 }

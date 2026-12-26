@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Cappelletta di Pej, where path 121A starts": "Cappelletta di Pej, dove parte il sentiero 121A",
   "A ridge covered in dense green woods under a blue sky with thin white clouds": "Un crinale coperto di fitti boschi verdi sotto un cielo azzurro con sottili nuvole bianche",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Cappelletta di Pej. Path 121A starts here: follow its red and white waymarks.": "Parti dalla Cappelletta di Pej. Il sentiero 121A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 121A to Pej. Come back the same way.": "Segui i segnavia del sentiero 121A fino a Pej. Torna per la stessa via.",
   "Path 121A waymarks from Cappelletta di Pej; Pej; back the same way.": "Segnavia del sentiero 121A dalla Cappelletta di Pej; Pej; ritorno per la stessa via.",
-  "Monte Cavalmurone, near the walk": "Il Monte Cavalmurone, vicino al percorso",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
+  "Monte Cavalmurone, near the walk": "Il Monte Cavalmurone, vicino al percorso"
 });

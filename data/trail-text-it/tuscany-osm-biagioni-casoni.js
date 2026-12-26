@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Biagioni, where path 175 starts": "Biagioni, dove parte il sentiero 175",
   "Stone houses and a bell tower stacked on a wooded hillside above an old stone bridge": "Case di pietra e un campanile addossati su un versante boscoso sopra un vecchio ponte di pietra",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Biagioni. Path 175 starts here: follow its red and white waymarks.": "Parti da Biagioni. Il sentiero 175 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 175 to Il Puntone. Come back the same way.": "Segui i segnavia del sentiero 175 fino a Il Puntone. Torna per la stessa via.",
   "Path 175 waymarks from Biagioni; Il Puntone; back the same way.": "Segnavia del sentiero 175 da Biagioni; Il Puntone; ritorno per la stessa via.",
-  "Biagioni and its old bridge": "Biagioni e il suo vecchio ponte",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
+  "Biagioni and its old bridge": "Biagioni e il suo vecchio ponte"
 });
