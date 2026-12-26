@@ -98,6 +98,26 @@ steepness rules never reached signed-in or set-up dogs.
 High fitness is finite: it means at most terrain rank 2, 18 km, and 1,200 m
 ascent before life-stage, size, and health adjustments.
 
+## What live trail records feed (checked 25 Dec 2026, 4,696 walks)
+
+`normalizeTrail` turns every live record into the contract, and some rules in
+the engine have nothing to read there yet, so they never charge:
+
+- grazing livestock, wildlife, sightlines, roads and crowds: the adapter sets
+  all five to `unknown`. The recall, reactivity, prey drive, livestock, traffic
+  and crowd answers therefore do not move a live score;
+- preferred walk length: `trail.hours` is text on every record, so
+  `durationMinutes` is null;
+- stretches to avoid (`segments`) and `seasonal-restrictions` access: no record
+  has either.
+
+The season does charge: a month outside the walk's best months costs 25.
+
+`how-scoring-works.html` says what can lower a match, never the points (owner,
+25 Dec 2026), and names only rules that can charge a live walk. When one of the
+above starts to, add it in English and Italian;
+`how-scoring-works-current.test.js` fails until the page says so.
+
 ## Consumer rule
 
 Views must call `recommendTrail(trail, profileOrEffectiveLimits, conditions)`

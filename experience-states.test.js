@@ -76,8 +76,8 @@ describe('empty states and long-form navigation', () => {
     // (the full rule list), and the #steepness / #level-* links still land.
     expect(document.querySelector('.guide-page-nav[data-generated]')).toBeNull();
     for(const block of document.querySelectorAll('[data-lang-block]')){
-      expect(block.querySelectorAll('details')).toHaveLength(1);
-      expect(block.querySelector('details .sc-ledger')).not.toBeNull();
+      expect(block.querySelectorAll('details')).toHaveLength(0);
+      expect(block.querySelector('#step-3 .sc-factors, #passo-3 .sc-factors')).not.toBeNull();
     }
     expect(en.querySelector('#steepness').textContent).toContain('18%');
     expect(document.querySelector('#pendenza')).not.toBeNull();
