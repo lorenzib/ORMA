@@ -34,6 +34,8 @@ exclude:
   - backoffice-hosted-system.html
   - backoffice-hosted-dashboard.js
   - backoffice-trail-board.js
+  - backoffice-hosted-photo-requests.html
+  - backoffice-photo-requests.js
   - newsletter-desk.js
   - social-desk.js
   - trail-verify-desk.html
