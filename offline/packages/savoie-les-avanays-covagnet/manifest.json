@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-avanays-covagnet",
   "name": "Covagnet from Les Avanays",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:14:39.443Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.674Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 284128,
+  "packageBytes": 284127,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86851,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Covagnet from Les Avanays safety information",
       "url": "safety.json",
-      "bytes": 1581,
-      "sha256": "9d9c6729971bbb593c28639de372504555b60ed70eeda340a1efe259ead350f0"
+      "bytes": 1580,
+      "sha256": "0a71be0432967055dd3c376d8352382d9a8e0a19a3904a191092d049a7b142e9"
     }
   ]
 }

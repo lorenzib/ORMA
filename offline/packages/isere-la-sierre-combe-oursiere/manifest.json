@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-sierre-combe-oursiere",
   "name": "Combe Oursière from La Sierre",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:19:11.250Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.642Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 328520,
@@ -233,7 +233,7 @@
       "label": "Combe Oursière from La Sierre safety information",
       "url": "safety.json",
       "bytes": 1737,
-      "sha256": "90aa162ca73156380954a2639f733fc78c7f8a31ba55981ca24d9c82022c7233"
+      "sha256": "9b0f5ac81cb4762f3d2f1790762003b7fb822cdce420b6c425b4490c03889bf0"
     }
   ]
 }

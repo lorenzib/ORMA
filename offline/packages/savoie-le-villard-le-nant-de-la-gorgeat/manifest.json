@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-villard-le-nant-de-la-gorgeat",
   "name": "Le Nant de la Gorgeat from Le Villard",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:06.240Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.725Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 409838,
+  "packageBytes": 409765,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.50857,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Nant de la Gorgeat from Le Villard safety information",
       "url": "safety.json",
-      "bytes": 1902,
-      "sha256": "42b06f03ce4a5fdeefc3cbf9326b897de1412ebe51318d6ed5f3a387e6ae9045"
+      "bytes": 1829,
+      "sha256": "21cadeccd22ebae19f14a7926b139858ffc4b3679544e107a7a7a4f3dd84b52a"
     }
   ]
 }

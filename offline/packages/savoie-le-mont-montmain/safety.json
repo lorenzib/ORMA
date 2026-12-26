@@ -10,7 +10,7 @@
     "highestPointM": 834,
     "expectedDuration": "1 h 15 min",
     "difficulty": "Moderate",
-    "shadePercent": 0
+    "shadePercent": 90
   },
   "trailhead": {
     "lat": 45.745797,
@@ -27,7 +27,6 @@
     }
   ],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
     "Carry water even though water points are listed.",
     "Follow local signs, lead rules and temporary closures."

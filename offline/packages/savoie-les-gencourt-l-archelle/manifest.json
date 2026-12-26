@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-gencourt-l-archelle",
   "name": "L'Archelle from Les Gencourt",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:59.828Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.011Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 320621,
+  "packageBytes": 320620,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.49222,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "L'Archelle from Les Gencourt safety information",
       "url": "safety.json",
-      "bytes": 2085,
-      "sha256": "ba7e20478bd6006602793d039309efb10917c7a488589682107a85b9833064bd"
+      "bytes": 2084,
+      "sha256": "cfc30eee7142086042250ed5e1e286c7aad989a55a1fdf7b485ff5dc55490d7b"
     }
   ]
 }

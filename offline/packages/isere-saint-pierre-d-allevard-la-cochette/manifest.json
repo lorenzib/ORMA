@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-saint-pierre-d-allevard-la-cochette",
   "name": "La Cochette from Saint-Pierre-d'Allevard",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:23:06.205Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.218Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 495409,
@@ -233,7 +233,7 @@
       "label": "La Cochette from Saint-Pierre-d'Allevard safety information",
       "url": "safety.json",
       "bytes": 2080,
-      "sha256": "e54c2410d43c4e46e46bb22dbeebfb7d1e4da8edc664fdad07dc9d9aeb5c8b6a"
+      "sha256": "c95e013fb123751b8251ee75b7a6746fbdecb8aedc449c39243ddb3ddfdf885a"
     }
   ]
 }

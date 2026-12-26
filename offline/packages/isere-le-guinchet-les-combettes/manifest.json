@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-guinchet-les-combettes",
   "name": "Les Combettes from Le Guinchet",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:15:38.806Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.546Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 269765,
+  "packageBytes": 269764,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.17946,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Combettes from Le Guinchet safety information",
       "url": "safety.json",
-      "bytes": 1772,
-      "sha256": "2961814b02e5a4471e77c7209972452ad3c978f4fb7c1dde80c4b65d0cde3d65"
+      "bytes": 1771,
+      "sha256": "455b6b7a245ebf205cfe96384a5081495973f8a38bc16a4669a4a3899eaa572e"
     }
   ]
 }

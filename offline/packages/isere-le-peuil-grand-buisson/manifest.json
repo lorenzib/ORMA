@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-peuil-grand-buisson",
   "name": "Grand Buisson from Le Peuil",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:08:32.540Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.709Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 421489,
@@ -233,7 +233,7 @@
       "label": "Grand Buisson from Le Peuil safety information",
       "url": "safety.json",
       "bytes": 1737,
-      "sha256": "982c3eeada90b8587af6c29ee7e584a739450ac931c1c96d865527f5020a5ad2"
+      "sha256": "b9263a6ac236bfac7243129fa4d79ac7c991d81c7bce33a1bba3b5a231bf1bda"
     }
   ]
 }

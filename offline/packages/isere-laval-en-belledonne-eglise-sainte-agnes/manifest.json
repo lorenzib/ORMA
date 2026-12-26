@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-laval-en-belledonne-eglise-sainte-agnes",
   "name": "Église Sainte-Agnès from Laval-en-Belledonne",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:07:02.828Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.509Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317678,
@@ -233,7 +233,7 @@
       "label": "Église Sainte-Agnès from Laval-en-Belledonne safety information",
       "url": "safety.json",
       "bytes": 1635,
-      "sha256": "1b3f8b4806d1d1b847e2a3080a577f5be52ddaa96e52c2f7f8df38c35f7ed9a3"
+      "sha256": "b5719d29e51e5c6db05603a0907adddf7bcbbac51f887224981c8725f4d937a3"
     }
   ]
 }

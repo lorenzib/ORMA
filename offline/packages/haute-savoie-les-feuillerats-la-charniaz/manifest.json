@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-les-feuillerats-la-charniaz",
   "name": "La Charniaz from Les Feuillerats",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:04.622Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.955Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 344203,
@@ -233,7 +233,7 @@
       "label": "La Charniaz from Les Feuillerats safety information",
       "url": "safety.json",
       "bytes": 1614,
-      "sha256": "d59d54298ea1d337113ecd3886c295af6bcad1e77580b38080fedf7558697775"
+      "sha256": "2442e671d628d72b71fecd6a5c526338ae7c00ed6ffaa4ce3d0a4353f18050cf"
     }
   ]
 }

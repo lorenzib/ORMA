@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-bourgeat-le-naysord",
   "name": "Le Naysord from La Bourgeat",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:21:26.909Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.089Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 348758,
@@ -233,7 +233,7 @@
       "label": "Le Naysord from La Bourgeat safety information",
       "url": "safety.json",
       "bytes": 1573,
-      "sha256": "547470928e839d33532340000f09a44b95da3352ceac428721c4f99e46820942"
+      "sha256": "cb09ec7714da798ae62ce2eecc144f80c6d8e41364682b114b3c7561116edbb2"
     }
   ]
 }

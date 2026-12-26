@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-charaville-a-la-decouverte-de-mercury",
   "name": "À la découverte de Mercury",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:25:20.781Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.247Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1061316,
+  "packageBytes": 1061242,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66696,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "À la découverte de Mercury safety information",
       "url": "safety.json",
-      "bytes": 2439,
-      "sha256": "ba258561051564ce6397f2a78502a30295410f5b660ef98016810e1f49821f48"
+      "bytes": 2365,
+      "sha256": "e1c12934a5db4b2e6565679a2a2c484a00b123803a9ecc1467123f789516a301"
     }
   ]
 }

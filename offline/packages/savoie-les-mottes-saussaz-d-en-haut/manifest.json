@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-mottes-saussaz-d-en-haut",
   "name": "Saussaz d'en Haut from Les Mottes",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:52.375Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.948Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 315487,
@@ -233,7 +233,7 @@
       "label": "Saussaz d'en Haut from Les Mottes safety information",
       "url": "safety.json",
       "bytes": 2109,
-      "sha256": "095ccf28aad73d8649bede649223f6cdcc3358735a166c29bc4aea8a101a7f7d"
+      "sha256": "6b839d4547414004dfa184750cf68166e932b544233bd809e6c84ec9055a9db6"
     }
   ]
 }

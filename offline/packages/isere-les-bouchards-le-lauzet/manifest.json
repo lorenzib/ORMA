@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-bouchards-le-lauzet",
   "name": "Le Lauzet from Les Bouchards",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:11:13.272Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.789Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 217814,
@@ -233,7 +233,7 @@
       "label": "Le Lauzet from Les Bouchards safety information",
       "url": "safety.json",
       "bytes": 1697,
-      "sha256": "ff36431d25eaa51f6e4d11ac81a60623eaa24d2f584efd0f27dda48e731cbc3e"
+      "sha256": "70122284a7169f38dede89266717247aab88e4ba20e8b16a5350ba6b221a6e40"
     }
   ]
 }

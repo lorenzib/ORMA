@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-pellas-les-grands-clos",
   "name": "Les Grands Clos from Les Pellas",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:16:05.593Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.556Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 232378,
@@ -233,7 +233,7 @@
       "label": "Les Grands Clos from Les Pellas safety information",
       "url": "safety.json",
       "bytes": 1634,
-      "sha256": "e907e51e3b6ed405873eaf82bcc458eb32cb4341a0c5621f10dc3cff0b5ace2d"
+      "sha256": "a9d49a9dbb7347abc62e43805bc5e59679b5277921fbd75c1a11c6bae29996a2"
     }
   ]
 }

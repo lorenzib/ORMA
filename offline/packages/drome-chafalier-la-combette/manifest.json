@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "drome-chafalier-la-combette",
   "name": "La Combette from Chafalier",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:42:45.532Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.402Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 372562,
+  "packageBytes": 372488,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.77543,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Combette from Chafalier safety information",
       "url": "safety.json",
-      "bytes": 1727,
-      "sha256": "67f09f068db45d2ed6a939e01e00fcf2f152f0b9eeffe597edcd8cbe8e62f779"
+      "bytes": 1653,
+      "sha256": "6d7b99e775e6470f88a65058143269b1c00c0763e9b2b33a8de08dfd148b5f2b"
     }
   ]
 }

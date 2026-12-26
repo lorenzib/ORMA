@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas",
   "name": "Le Cloutas from Dessus les Bois et Belle Carre",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:46:17.074Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.465Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 240449,
@@ -233,7 +233,7 @@
       "label": "Le Cloutas from Dessus les Bois et Belle Carre safety information",
       "url": "safety.json",
       "bytes": 1701,
-      "sha256": "9fe8d3ff9546ad7c9cb99cbc194206e5bae9b0bbbe59f428486ece1e701ed5c5"
+      "sha256": "75ddcdace43908f6096f0deb28ab49670c3afeafa9dc3e1a7c3d1143f95f5caa"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-chatelet-la-fouettaz",
   "name": "La Fouettaz from Le Chatelet",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:07:23.805Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.520Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 241052,
@@ -233,7 +233,7 @@
       "label": "La Fouettaz from Le Chatelet safety information",
       "url": "safety.json",
       "bytes": 1599,
-      "sha256": "8d518dd8e5d004b64b5451cc6e6925e9847950589645d1c0add7fe15b1abb086"
+      "sha256": "5ef301d2524493285e3eac19145dcc1cc39cb8c707b5be2361d5428f4618a3a8"
     }
   ]
 }

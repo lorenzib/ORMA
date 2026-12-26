@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-chamrousse-1400-grande-aiguille",
   "name": "Grande Aiguille from Chamrousse 1400",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:17:16.126Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.681Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 269310,
@@ -233,7 +233,7 @@
       "label": "Grande Aiguille from Chamrousse 1400 safety information",
       "url": "safety.json",
       "bytes": 2093,
-      "sha256": "efc36371de151e5c3c3d73a2e34e5dc9bdd926f048937dfeef117e096e3d872c"
+      "sha256": "4723777ebd042fa33c614d9f9629fa9b347f7636e8fa245ad48c6669813ae9a3"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-abries-le-fusteit",
   "name": "Le Fusteit from Abriès",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:54.037Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.007Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 449909,
+  "packageBytes": 449910,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.77937,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Fusteit from Abriès safety information",
       "url": "safety.json",
-      "bytes": 2051,
-      "sha256": "c566d056f068fae054c048c985bdbc3a32a2e72436e4bc7e0c9a005459b16095"
+      "bytes": 2052,
+      "sha256": "9369452a6ae88aa130538f671dccda525bf0f5814ec5eb518f62469c8826da92"
     }
   ]
 }

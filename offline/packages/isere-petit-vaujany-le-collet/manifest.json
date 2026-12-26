@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-petit-vaujany-le-collet",
   "name": "Le Collet from Petit Vaujany",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:08:39.194Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.713Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 243466,
@@ -233,7 +233,7 @@
       "label": "Le Collet from Petit Vaujany safety information",
       "url": "safety.json",
       "bytes": 2025,
-      "sha256": "9af3b14e0a8f296028b0ed87fdd1da2a0748da36b35922510eb8de4703664a22"
+      "sha256": "8e7ae6a890b9fcbcbfc2bb3d17c4f052ab474bd85494392ebbe5575db8219e47"
     }
   ]
 }

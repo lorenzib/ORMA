@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-vignette-sous-mollard-gevoudaz-cret-de-la-servitude",
   "name": "Crêt de la Servitude from La Vignette sous Mollard Gevoudaz",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:07:52.688Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.535Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 269746,
+  "packageBytes": 269745,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.23334,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crêt de la Servitude from La Vignette sous Mollard Gevoudaz safety information",
       "url": "safety.json",
-      "bytes": 1960,
-      "sha256": "48f09b3cf471ee08c8019a5d2f4fd319af96a36de24e81acf16ac230943a0d11"
+      "bytes": 1959,
+      "sha256": "5002d865868788efdb93d4c4fade69a69a6da7d37c1a1699b409fa33b7fb5fe6"
     }
   ]
 }

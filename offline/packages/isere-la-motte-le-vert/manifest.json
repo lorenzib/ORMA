@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-motte-le-vert",
   "name": "Le Vert from La Motte",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:20:39.936Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.060Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 248838,
@@ -233,7 +233,7 @@
       "label": "Le Vert from La Motte safety information",
       "url": "safety.json",
       "bytes": 1543,
-      "sha256": "b1572a34188b689686e3d50d5a4978a968102f0746970fb3c8c5c961bb212482"
+      "sha256": "5b3bafcd62c8bba77cd97d5c8bc5c120c1c6c7e2c85018afcb51cf8d540e0034"
     }
   ]
 }

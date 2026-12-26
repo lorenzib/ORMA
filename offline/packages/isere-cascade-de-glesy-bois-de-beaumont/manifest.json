@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-cascade-de-glesy-bois-de-beaumont",
   "name": "Bois de Beaumont from Cascade de Glésy",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:12:32.068Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.469Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 306907,
+  "packageBytes": 306906,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.33286,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bois de Beaumont from Cascade de Glésy safety information",
       "url": "safety.json",
-      "bytes": 1734,
-      "sha256": "d2ddd05e5306d08fb1203ec950739c857bda43a6199cf7e78be27d91c55b11d4"
+      "bytes": 1733,
+      "sha256": "5c502cafced92e085b7fcac545b13c58aaa09c262ef058d95bb43991d93e3d1d"
     }
   ]
 }

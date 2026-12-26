@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-fougere-pierre-rouge",
   "name": "Pierre Rouge from La Fougère",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:09:30.682Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.563Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 341461,
@@ -233,7 +233,7 @@
       "label": "Pierre Rouge from La Fougère safety information",
       "url": "safety.json",
       "bytes": 1709,
-      "sha256": "acd34d540584ee83a99af3e9c58babbb2eb7fe723883b3a03021fe99f91b8c75"
+      "sha256": "7561330edf5112ae67341266b462a5b8d2d64637cfe3e633316ac2bb87db881e"
     }
   ]
 }

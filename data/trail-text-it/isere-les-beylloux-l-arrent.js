@@ -1,7 +1,7 @@
 // isere-les-beylloux-l-arrent in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Beylloux through the woods to L'Arrent, and back the same way": "il sentiero segnato da Les Beylloux nel bosco fino a L'Arrent, e ritorno per la stessa via",
-  "The waymarked path from Les Beylloux through the woods to L'Arrent, and back the same way: 2.4 km there and back with 94 m of climb, about 0 h 50.": "Il sentiero segnato da Les Beylloux nel bosco fino a L'Arrent, e ritorno per la stessa via: 2,4 km andata e ritorno con 94 m di dislivello, circa 0 h 50.",
+  "the waymarked path from Les Beylloux through woods and clearings to L'Arrent, and back the same way": "il sentiero segnato da Les Beylloux tra boschi e radure fino a L'Arrent, e ritorno per la stessa via",
+  "The waymarked path from Les Beylloux through woods and clearings to L'Arrent, and back the same way: 2.4 km there and back with 94 m of climb, about 0 h 50.": "Il sentiero segnato da Les Beylloux tra boschi e radure fino a L'Arrent, e ritorno per la stessa via: 2,4 km andata e ritorno con 94 m di dislivello, circa 0 h 50.",
   "Start at Les Beylloux: 1.2 km and about 94 m up to L'Arrent, then the same way back, about 0 h 50 in all, measured by ORMA. Part shaded, part open.": "Parti da Les Beylloux: 1,2 km e circa 94 m di salita fino a L'Arrent, poi ritorno per la stessa via, circa 0 h 50 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

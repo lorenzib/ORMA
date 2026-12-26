@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-lechere-pierre-brune",
   "name": "Pierre Brune from La Léchère",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:13:20.459Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.859Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 253284,
+  "packageBytes": 253283,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.18918,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pierre Brune from La Léchère safety information",
       "url": "safety.json",
-      "bytes": 1724,
-      "sha256": "9da0efe03794639c09c215dc755f45157e851018a5a50ca4e3e6eb62d9049c05"
+      "bytes": 1723,
+      "sha256": "be25e64c1ab67555c93be1a7c3b3d284f1a93bd075e1e5bc3345a513800c9852"
     }
   ]
 }

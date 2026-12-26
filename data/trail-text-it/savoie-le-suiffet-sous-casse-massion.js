@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Suiffet, Montricher-Albanne, where the waymarked path starts": "Le Suiffet, Montricher-Albanne, dove parte il sentiero segnato",
   "Route map of Sous Casse Massion from Le Suiffet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Suiffet a Sous Casse Massion: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Suiffet (Montricher-Albanne), at about 1,681 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Suiffet (Montricher-Albanne), a circa 1.681 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sous Casse Massion. The path climbs about 540 m to Sous Casse Massion, at about 2,218 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sous Casse Massion. Si sale di circa 540 m fino a Sous Casse Massion, a circa 2.218 m. Torna per la stessa via.",
   "The waymarked path signs at Le Suiffet; Sous Casse Massion; back the same way.": "Segnavia del sentiero segnato a Le Suiffet; Sous Casse Massion; ritorno per la stessa via.",

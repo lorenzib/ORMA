@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Sautaret, Voreppe, where the waymarked path starts": "Le Sautaret, Voreppe, dove parte il sentiero segnato",
   "Route map of Abbatiale Notre-Dame De Chalais from Le Sautaret: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Sautaret ad Abbatiale Notre-Dame De Chalais: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Sautaret (Voreppe), at about 249 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Sautaret (Voreppe), a circa 249 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Pré du Moulin to Abbatiale Notre-Dame De Chalais. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Pré du Moulin fino ad Abbatiale Notre-Dame De Chalais. Torna per la stessa via.",
   "The waymarked path signs at Le Sautaret; Pré du Moulin; Abbatiale Notre-Dame De Chalais; back the same way.": "Segnavia del sentiero segnato a Le Sautaret; Pré du Moulin; Abbatiale Notre-Dame De Chalais; ritorno per la stessa via.",

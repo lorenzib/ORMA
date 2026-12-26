@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-serf-l-enversin-d-oz",
   "name": "L'Enversin d'Oz from Le Serf",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:19:48.941Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.657Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 252738,
@@ -233,7 +233,7 @@
       "label": "L'Enversin d'Oz from Le Serf safety information",
       "url": "safety.json",
       "bytes": 1626,
-      "sha256": "f839195d065c5fb98c82a86a003c65b31584deae0c35d91a03c87af4513cfc2e"
+      "sha256": "d600d964e34a60621002b8aee133eef7878b990a39730ed2045881c8a447bc39"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-les-revoux-combe-guilhaume-et-parian",
   "name": "Combe Guilhaume et Parian from Les Revoux",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:44:50.444Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.441Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 206136,
@@ -233,7 +233,7 @@
       "label": "Combe Guilhaume et Parian from Les Revoux safety information",
       "url": "safety.json",
       "bytes": 1672,
-      "sha256": "1c336311eb20155a528e47786fdab2396579a87930f9900c1f9bc89def44abf4"
+      "sha256": "ba001e2104a8ecf2d75dd581f7a48db04c59fbcd9119fbc5b2581783905e2a3c"
     }
   ]
 }

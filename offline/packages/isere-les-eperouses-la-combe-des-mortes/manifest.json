@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-eperouses-la-combe-des-mortes",
   "name": "La Combe des Mortes from Les Eperouses",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:10:28.709Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.585Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 400271,
@@ -233,7 +233,7 @@
       "label": "La Combe des Mortes from Les Eperouses safety information",
       "url": "safety.json",
       "bytes": 1679,
-      "sha256": "aa4f4e9f6dc52c5c0dbf93d288ae9fad632d7e5e10d5850361679d925f0c660c"
+      "sha256": "bf44312259e907abe678b22d311bfbb5b561fb2a379a06f17aa842e412a59a95"
     }
   ]
 }

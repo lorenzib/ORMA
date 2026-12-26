@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-merciers-le-solet",
   "name": "Le Solet from Les Merciers",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:10:53.219Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.786Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 232633,
@@ -233,7 +233,7 @@
       "label": "Le Solet from Les Merciers safety information",
       "url": "safety.json",
       "bytes": 1705,
-      "sha256": "f3f2f3326f00f8a413ac5a242dfcc76c41e17de40bf1f3e6c03f3f9a0fd0ce5f"
+      "sha256": "ae4919134a2d99e3ec613171973830685fdae6dc74205f2000b8f31924610869"
     }
   ]
 }

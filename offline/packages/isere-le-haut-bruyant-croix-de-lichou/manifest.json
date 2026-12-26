@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-haut-bruyant-croix-de-lichou",
   "name": "Croix de Lichou from Le Haut Bruyant",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:27.086Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.898Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 223073,
+  "packageBytes": 223074,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14032,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Croix de Lichou from Le Haut Bruyant safety information",
       "url": "safety.json",
-      "bytes": 1731,
-      "sha256": "c35c7b1d44e8a935679d55d0095733b787f5e07c02cb684722ee48c710fcf284"
+      "bytes": 1732,
+      "sha256": "e1fcb21a86d7d4b04159c65d8b1d1a4283ff7bd8bf2c64be03777bf40c02dadb"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-hameau-du-git-les-maitres",
   "name": "Les Maitres from Hameau du Git",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:23:53.754Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.230Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 292594,
@@ -233,7 +233,7 @@
       "label": "Les Maitres from Hameau du Git safety information",
       "url": "safety.json",
       "bytes": 1654,
-      "sha256": "19b94accfa9c51ea8020c49458911eebf1be37dd4cd7eb4043458c8eaea15535"
+      "sha256": "0bf184a465ce0b9f3adf7a07d2464604fa951eafc079fe1aae7eeff9299cd6e4"
     }
   ]
 }

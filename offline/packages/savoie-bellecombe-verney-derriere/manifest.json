@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-bellecombe-verney-derriere",
   "name": "Verney Derrière from Bellecombe",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:15:29.968Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.542Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 345262,
+  "packageBytes": 345188,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76244,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Verney Derrière from Bellecombe safety information",
       "url": "safety.json",
-      "bytes": 1745,
-      "sha256": "d4af6db5810e2b71dca193dde4e4fd38d2e40d2c71b366bff75b3f40037e1c96"
+      "bytes": 1671,
+      "sha256": "4dfbd83aa93f9c0e9a19903b9481d63c761c828a4098a44a99a0a753cc2f7475"
     }
   ]
 }

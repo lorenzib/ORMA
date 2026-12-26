@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-l-epingle-roche-plate",
   "name": "Roche Plate from L'Épingle",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:14:18.828Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.511Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 252229,
@@ -233,7 +233,7 @@
       "label": "Roche Plate from L'Épingle safety information",
       "url": "safety.json",
       "bytes": 2043,
-      "sha256": "2d73ad1ec8370ae9a4460ad38e20d25cf99cd83198af7a1dfed5c02e9e95b7ca"
+      "sha256": "c38f8d33df7624c4bacb07b82044abeb2cc20ab4262e9b5e19d890a359b933fe"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-villard-champ-des-mollards",
   "name": "Champ des Mollards from Le Villard",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:16:50.299Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.575Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349845,
@@ -233,7 +233,7 @@
       "label": "Champ des Mollards from Le Villard safety information",
       "url": "safety.json",
       "bytes": 1888,
-      "sha256": "c75c828c6e078f51d527e661a3495d6ebfce3b1945d048e4af7a92be03bedf47"
+      "sha256": "dd734e97ba18c708402ed24a39f3b60ad9997dd79cf4cecb93c246f8d563d37d"
     }
   ]
 }

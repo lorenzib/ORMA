@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-refuge-des-bucherons-les-resineux",
   "name": "Les Résineux from Refuge des Bûcherons",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:20:28.120Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.052Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 266796,
+  "packageBytes": 266797,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.64161,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Résineux from Refuge des Bûcherons safety information",
       "url": "safety.json",
-      "bytes": 1661,
-      "sha256": "33073ece58733c40d54a4edc56c7970652cd34aedc2d78797fc0a04b880a6824"
+      "bytes": 1662,
+      "sha256": "ef92030fdf35cf852022e1e20f17bfa4d0b6ca76ca597fa570c8353994280139"
     }
   ]
 }

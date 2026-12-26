@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-merdaret-le-cret-du-tambour",
   "name": "Le Crêt du Tambour from Merdaret",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:15:53.540Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.880Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 270314,
+  "packageBytes": 270315,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.30511,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Crêt du Tambour from Merdaret safety information",
       "url": "safety.json",
-      "bytes": 2071,
-      "sha256": "eceb7fac543d053cfe06660ef14d42b67fc401dc7d510164a264ee9e7267f1df"
+      "bytes": 2072,
+      "sha256": "4054f5581883407b3b284961cd68c7da77ce636c0adf9dd132f1f7fff5820bbc"
     }
   ]
 }

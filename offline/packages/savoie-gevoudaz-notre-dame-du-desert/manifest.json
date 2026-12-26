@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-gevoudaz-notre-dame-du-desert",
   "name": "Notre Dame du Désert from Gevoudaz",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:15:12.522Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.533Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 236519,
+  "packageBytes": 236518,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.22186,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Notre Dame du Désert from Gevoudaz safety information",
       "url": "safety.json",
-      "bytes": 1620,
-      "sha256": "5926d852bbe2a3c0dcab68882d6226893e62bdc517b09e6ab85a9149558127f7"
+      "bytes": 1619,
+      "sha256": "642398c98b990f7d0e4177f57f25a57b960c8292cee7352d36fade3ef3d97e61"
     }
   ]
 }

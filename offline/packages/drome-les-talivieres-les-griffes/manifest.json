@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-les-talivieres-les-griffes",
   "name": "Les Griffes from Les Talivières",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:44:42.188Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.438Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 249695,
@@ -233,7 +233,7 @@
       "label": "Les Griffes from Les Talivières safety information",
       "url": "safety.json",
       "bytes": 1659,
-      "sha256": "949b0001733b61835ee37ebfa047024f84458bb71eb738f5932a187ea4512d2f"
+      "sha256": "18de718aa52a45921ca6aac3279580025363f4f56e256e474e1650db98e1e2be"
     }
   ]
 }

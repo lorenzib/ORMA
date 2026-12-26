@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-sailles-le-haut-le-levet",
   "name": "Le Levet from Sailles Le Haut",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:07:16.567Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.517Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 350451,
+  "packageBytes": 350377,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.34448,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Levet from Sailles Le Haut safety information",
       "url": "safety.json",
-      "bytes": 2031,
-      "sha256": "4e7bd336418173cc18a772ed7bd07a8b41b7a2b1ec41e223a503dd095101cc44"
+      "bytes": 1957,
+      "sha256": "07d671b04474cb34e587352ff5259d4d865f7fc1711e53651106288a07ec5ac8"
     }
   ]
 }

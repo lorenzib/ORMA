@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-merdaret-embarolin",
   "name": "Embarolin from Merdaret",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:06:58.789Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.665Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 201659,
+  "packageBytes": 201660,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.29714,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Embarolin from Merdaret safety information",
       "url": "safety.json",
-      "bytes": 1703,
-      "sha256": "d41cd955f6aca1ee9a8ed832391c20a75663b9a7f6c8d5b3d6129417ced7ff22"
+      "bytes": 1704,
+      "sha256": "3b5a74e5f794a4034e5fb790cf20c166c2febbd28afaff52070e82a6409e3c2c"
     }
   ]
 }

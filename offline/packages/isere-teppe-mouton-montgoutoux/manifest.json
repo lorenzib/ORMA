@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-teppe-mouton-montgoutoux",
   "name": "Montgoutoux from Teppe Mouton",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:08:13.731Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.543Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 356113,
@@ -233,7 +233,7 @@
       "label": "Montgoutoux from Teppe Mouton safety information",
       "url": "safety.json",
       "bytes": 1621,
-      "sha256": "0429034cff0d21e2b4b6fc074bda8223ec2562de1dd47489701d13cb718f08ed"
+      "sha256": "4cb0d8c1a4f095ccf2e5f3b5b138bd3a89faec849d144b0b6ce09f7858d4b81f"
     }
   ]
 }

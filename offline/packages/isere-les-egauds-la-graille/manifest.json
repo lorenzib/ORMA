@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-egauds-la-graille",
   "name": "La Graille from Les Égauds",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:17:58.674Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.608Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 305960,
@@ -233,7 +233,7 @@
       "label": "La Graille from Les Égauds safety information",
       "url": "safety.json",
       "bytes": 1693,
-      "sha256": "a435b23ac5d932b6bf096eaa295f4ab4d827fb65dbad06747afc075358d9a1fe"
+      "sha256": "e06bd9278424b3f605ab405f87f6c1b576a30ecd920275c8d33149895144f7e9"
     }
   ]
 }

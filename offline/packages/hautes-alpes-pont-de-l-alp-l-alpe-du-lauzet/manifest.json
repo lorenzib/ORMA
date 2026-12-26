@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pont-de-l-alp-l-alpe-du-lauzet",
   "name": "L'Alpe du Lauzet from Pont de l'Alp",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:51.248Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.452Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 302829,
+  "packageBytes": 302830,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.01435,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "L'Alpe du Lauzet from Pont de l'Alp safety information",
       "url": "safety.json",
-      "bytes": 2129,
-      "sha256": "7278a2178d7aa3de324b52146ca50bb5af9ce291479dc414f584f740ca8f5cc3"
+      "bytes": 2130,
+      "sha256": "3dcc572ad7531a2fd6bb7731390eaacde3206a57dfb1ec94279a83d4a2827862"
     }
   ]
 }

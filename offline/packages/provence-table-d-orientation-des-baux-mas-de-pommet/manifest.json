@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-table-d-orientation-des-baux-mas-de-pommet",
   "name": "Table d’orientation des Baux from Mas de Pommet",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:18:32.898Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.719Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1181904,
@@ -233,7 +233,7 @@
       "label": "Table d’orientation des Baux from Mas de Pommet safety information",
       "url": "safety.json",
       "bytes": 3090,
-      "sha256": "bff8f3bf0318f275280b9103600fbf1286ad0ad93bedfa4c2db35867e821d6fd"
+      "sha256": "4acb4d3af4c1d369502e310045182e822ab5311d2279a8b58292fc1e881a9c86"
     }
   ]
 }

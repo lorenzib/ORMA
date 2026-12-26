@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-ville-vieille-chapelle-saint-roch",
   "name": "Chapelle Saint-Roch from Ville-Vieille",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:22:41.882Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.214Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 298335,
@@ -233,7 +233,7 @@
       "label": "Chapelle Saint-Roch from Ville-Vieille safety information",
       "url": "safety.json",
       "bytes": 2140,
-      "sha256": "9c2d366bd11f916fe9daf0dc44216cb86f95e9db36371513b470da72f7460311"
+      "sha256": "7e9ccd07cd7a4cffffb4482f2bf2cfb4db5e66d6062f686f622ef496dfaa6d5a"
     }
   ]
 }

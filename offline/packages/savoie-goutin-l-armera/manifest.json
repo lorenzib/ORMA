@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-goutin-l-armera",
   "name": "L'Arméra from Goutin",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:11:53.446Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.813Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 328691,
+  "packageBytes": 328690,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.18125,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "L'Arméra from Goutin safety information",
       "url": "safety.json",
-      "bytes": 1676,
-      "sha256": "9de62ed476b2df53d5f7f18ef29946de0721101cde8cfda3483c0d30ee2898cc"
+      "bytes": 1675,
+      "sha256": "87c8ff3b359defab240c23bbbd3a74e7c10fcd2775001801f28e96315c8f6c07"
     }
   ]
 }

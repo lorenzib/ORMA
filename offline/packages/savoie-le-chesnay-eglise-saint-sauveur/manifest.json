@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-chesnay-eglise-saint-sauveur",
   "name": "Église Saint-Sauveur from Le Chesnay",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:25:28.599Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.252Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 353591,
@@ -233,7 +233,7 @@
       "label": "Église Saint-Sauveur from Le Chesnay safety information",
       "url": "safety.json",
       "bytes": 1928,
-      "sha256": "7b62908325bb2e2396c99713bf17ede3b58fb711183a4d53e0f6a335b1cb6178"
+      "sha256": "6e6881c6ddfc64e6b8b38bb0872895267a23289ad8f1905a78cc0893bcfaf3d1"
     }
   ]
 }

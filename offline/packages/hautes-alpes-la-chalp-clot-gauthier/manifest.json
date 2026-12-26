@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-chalp-clot-gauthier",
   "name": "Pont de Chanterane from Clot Gauthier",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.069Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T11:11:33.416Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 310893,
+  "packageBytes": 310894,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.71146,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pont de Chanterane from Clot Gauthier safety information",
       "url": "safety.json",
-      "bytes": 2076,
-      "sha256": "c7ba4d436ab93e6a537451f74865d9278017bd28e58dd6ad578388514f78699b"
+      "bytes": 2077,
+      "sha256": "32a4cf093b5345e9482d0a23f34b27008af4990e007921159b009dd6dddbf505"
     }
   ]
 }

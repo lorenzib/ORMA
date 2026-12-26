@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-beaune-la-mure",
   "name": "La Mure from Beaune",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:15:40.256Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.871Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 451440,
@@ -233,7 +233,7 @@
       "label": "La Mure from Beaune safety information",
       "url": "safety.json",
       "bytes": 1714,
-      "sha256": "20b3f82c92d7b3e24e580cb5cbad649e4f3244c77fef7795c819ccbfce7a8136"
+      "sha256": "40e2110e8c3459ce99e0403ec3efddc2b80edffba87c822f68a682bf73881d20"
     }
   ]
 }

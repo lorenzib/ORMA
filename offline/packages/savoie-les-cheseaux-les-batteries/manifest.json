@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-cheseaux-les-batteries",
   "name": "Les Batteries from Les Cheseaux",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:11:58.826Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.456Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 641424,
+  "packageBytes": 641350,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68937,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Batteries from Les Cheseaux safety information",
       "url": "safety.json",
-      "bytes": 1686,
-      "sha256": "f784b6c12471323ce5b0a19e43df7fa6161df94e65a896cefe038a9dea21a047"
+      "bytes": 1612,
+      "sha256": "7378958a8b6484956261ea2e7a0e6b24cbff151958c6ce0d95029743f6098c75"
     }
   ]
 }

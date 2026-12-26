@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-gorges-du-bruyant-le-haut-bruyant",
   "name": "Le Haut Bruyant from Les Gorges du Bruyant",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:11:26.581Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.795Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 303930,
+  "packageBytes": 303931,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14213,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Haut Bruyant from Les Gorges du Bruyant safety information",
       "url": "safety.json",
-      "bytes": 1742,
-      "sha256": "a22d85519fbff8bfd0d433083c81223df96eabd4351f0f3dd69899a3f4727431"
+      "bytes": 1743,
+      "sha256": "d7bd2c211b617ea26c6f17ca7c797f653166558f4b8ab6098421951713e29602"
     }
   ]
 }

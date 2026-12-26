@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-moliniere-chateau-d-ars",
   "name": "Château d'Ars from Molinière",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:28:18.286Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.259Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 264941,
+  "packageBytes": 264867,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.94969,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Château d'Ars from Molinière safety information",
       "url": "safety.json",
-      "bytes": 1723,
-      "sha256": "0f5ba6e1371400df9378c653ec2c6d3f7553e238941cb7b5800ada0076ed2bc7"
+      "bytes": 1649,
+      "sha256": "5d17641ea535feb1c67cb25b926f907582df603711fa1f1e5f8e6dfe0b37ffad"
     }
   ]
 }

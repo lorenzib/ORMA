@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-saint-hilaire-cote-longue",
   "name": "Côte Longue from Saint-Hilaire",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:23.317Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.926Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 253248,
+  "packageBytes": 253249,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.62387,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Côte Longue from Saint-Hilaire safety information",
       "url": "safety.json",
-      "bytes": 2029,
-      "sha256": "6924ec21e76a9ce1c54a261dc1af0470a99afc7d06a0c00e099f2cdf97e9d194"
+      "bytes": 2030,
+      "sha256": "66dbe63684e12d21931530c2b570939e35fc0febb4d8497bc2f2018c2178418e"
     }
   ]
 }

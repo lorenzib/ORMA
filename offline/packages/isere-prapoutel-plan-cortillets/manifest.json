@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-prapoutel-plan-cortillets",
   "name": "Plan Cortillets from Prapoutel",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:16:17.927Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.564Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 388423,
@@ -233,7 +233,7 @@
       "label": "Plan Cortillets from Prapoutel safety information",
       "url": "safety.json",
       "bytes": 2060,
-      "sha256": "c65e8860561d94a6c5dd46751b187b2ecd01ed516b18928808d9dd3932e8739d"
+      "sha256": "402fd5001ca931d2a3d7291ba152169a827cd5310a1b6c2e1645b248f154de01"
     }
   ]
 }

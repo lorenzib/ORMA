@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-pey-bousou-chenevarie",
   "name": "Chenevarie from Pey Bousou",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:06:26.799Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.494Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 269152,
+  "packageBytes": 269153,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.96193,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chenevarie from Pey Bousou safety information",
       "url": "safety.json",
-      "bytes": 1650,
-      "sha256": "a087392252e2a2116d8a974629ee1b810e21512dcea490baa7d253ed9888ce94"
+      "bytes": 1651,
+      "sha256": "138a03f4ac9063c91d103d092f0b5d9c41e3019dd9cbb5a0754e35b70df1cc45"
     }
   ]
 }

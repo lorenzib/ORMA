@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-forges-barrage-st-bruno",
   "name": "Barrage St Bruno from Les Forges",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:07:58.942Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.694Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 370267,
+  "packageBytes": 370266,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.40069,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Barrage St Bruno from Les Forges safety information",
       "url": "safety.json",
-      "bytes": 1630,
-      "sha256": "66070828256329d13841fd941c3369f85c9f18e45a597a0c7b94bf71e1201081"
+      "bytes": 1629,
+      "sha256": "a18bdc1af35cedd7279ac39f85fdf8b7f0c60ba33afbca409661a2b20e189428"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-cros-les-fraches",
   "name": "Les Frâches from Le Cros",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:14:37.171Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.522Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 292259,
@@ -233,7 +233,7 @@
       "label": "Les Frâches from Le Cros safety information",
       "url": "safety.json",
       "bytes": 1581,
-      "sha256": "e9196d2695291d623f9d97385d333e0b7ad52692974a0823988e8e1103c532ea"
+      "sha256": "a0f9de727ab72893d04ec3cdb05b019c54ac76b3f975986f86191e979dfc0c90"
     }
   ]
 }

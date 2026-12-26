@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-beylloux-l-arrent",
   "name": "L'Arrent from Les Beylloux",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:08:49.851Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.551Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 273108,
@@ -233,7 +233,7 @@
       "label": "L'Arrent from Les Beylloux safety information",
       "url": "safety.json",
       "bytes": 1626,
-      "sha256": "6e02bc6df48c406967fecbd103743210de9757845fe05e399dc61c21d03e6366"
+      "sha256": "578b21c4842a3f4b78154a2ecfef7a6a1bbda54e2b4cd04915daa488734112c6"
     }
   ]
 }

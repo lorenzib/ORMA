@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-chapelles-le-bouchet",
   "name": "Le Bouchet from Les Chapelles",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:30.559Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.404Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 533451,
+  "packageBytes": 533452,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14462,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Bouchet from Les Chapelles safety information",
       "url": "safety.json",
-      "bytes": 1968,
-      "sha256": "c471f81f7248be94850513f9ac85863a60b0b21c360dde17c1e4edd1b03abeb0"
+      "bytes": 1969,
+      "sha256": "a86a590fdcfeffb706666bc9109d41a4f655496d31d7f730de73a5f5b2baa5d1"
     }
   ]
 }

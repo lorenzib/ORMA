@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-montarmand-la-grande-teppe",
   "name": "La Grande Teppe from Montarmand",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:13:35.067Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.498Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 237909,
@@ -233,7 +233,7 @@
       "label": "La Grande Teppe from Montarmand safety information",
       "url": "safety.json",
       "bytes": 1733,
-      "sha256": "ccec9ff3d5cc15961fc871dc9fc7db9a3deab391e740ca889b9e965c1dfcc163"
+      "sha256": "2144bb1f63e1cff8fb91482d6e83cb5d4b5ee48e62d12a4a9fe3ce85c2ee2bb0"
     }
   ]
 }

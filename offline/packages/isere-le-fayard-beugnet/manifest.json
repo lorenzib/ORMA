@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-fayard-beugnet",
   "name": "Beugnet from Le Fayard",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:18:12.593Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.617Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 218626,
+  "packageBytes": 218552,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.26713,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Beugnet from Le Fayard safety information",
       "url": "safety.json",
-      "bytes": 1636,
-      "sha256": "416c175a77cfbcd6a154bdcd3bb17a521c47972dd456d3e5b6d3f941565b041e"
+      "bytes": 1562,
+      "sha256": "6c8e40e6dc1dbc874c87e81e4d18303a31befcc1c416a943c0e31b44d6bf0dfc"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pre-long-mareisson",
   "name": "Mareisson from Pré Long",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:12:59.880Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.482Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 335189,
+  "packageBytes": 335115,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.52296,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mareisson from Pré Long safety information",
       "url": "safety.json",
-      "bytes": 1640,
-      "sha256": "927083d89e9c9309e5f53f8e4b4b0a7b9f6e43a20b027795f69c99d1dd66d33b"
+      "bytes": 1566,
+      "sha256": "e3989328bf51edab95ddc9cf81ba31c57a6b27413da43b3d3c6884f62c68ce09"
     }
   ]
 }

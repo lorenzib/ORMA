@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-fracette-la-tournette",
   "name": "La Tournette from La Fracette",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:09:35.370Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.364Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359703,
+  "packageBytes": 359630,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.42359,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Tournette from La Fracette safety information",
       "url": "safety.json",
-      "bytes": 1868,
-      "sha256": "4f473760ddeae51a0e5ab9ed789df21573742983f94f90df35c08359e2b24d32"
+      "bytes": 1795,
+      "sha256": "0e3fc4a8880ec506687fdd497be9aa6db9bd4ab421389c14caebb98062268c9e"
     }
   ]
 }

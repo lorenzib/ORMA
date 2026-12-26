@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-coin-collaron",
   "name": "Collaron from Le Coin",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:21:20.991Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.085Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 267493,
@@ -233,7 +233,7 @@
       "label": "Collaron from Le Coin safety information",
       "url": "safety.json",
       "bytes": 1607,
-      "sha256": "e36875f5ec60ed58cdb339b034cb1f8ac5ec8eac9fbcfd6b5e43cfc31a4cbca6"
+      "sha256": "0ea3779a397253f2f15fc4488169e1e8f3548edfe23a19fdc08a2a789062bdc8"
     }
   ]
 }

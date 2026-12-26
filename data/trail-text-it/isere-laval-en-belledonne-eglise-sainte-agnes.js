@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Laval-en-Belledonne, where the waymarked path starts": "Laval-en-Belledonne, dove parte il sentiero segnato",
   "Route map of Église Sainte-Agnès from Laval-en-Belledonne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Laval-en-Belledonne alla Église Sainte-Agnès: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Laval-en-Belledonne, at about 658 m. The yellow waymarks for the waymarked path start here.": "Parti da Laval-en-Belledonne, a circa 658 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Église Sainte-Agnès. The path climbs about 40 m to Église Sainte-Agnès, at about 701 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Église Sainte-Agnès. Si sale di circa 40 m fino alla Église Sainte-Agnès, a circa 701 m. Torna per la stessa via.",
   "The waymarked path signs at Laval-en-Belledonne; Église Sainte-Agnès; back the same way.": "Segnavia del sentiero segnato a Laval-en-Belledonne; Église Sainte-Agnès; ritorno per la stessa via.",

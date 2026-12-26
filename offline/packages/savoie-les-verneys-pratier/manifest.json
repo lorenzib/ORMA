@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-verneys-pratier",
   "name": "Pratier from Les Verneys",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:58.765Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.424Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 345167,
+  "packageBytes": 345168,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.12865,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pratier from Les Verneys safety information",
       "url": "safety.json",
-      "bytes": 2029,
-      "sha256": "e867ced1eefbc96bcfe24d12cc8c7cece03ae1ba99032ff671747a180674649f"
+      "bytes": 2030,
+      "sha256": "8e55f33f72b3bf50a7eb5dc40f68b4565ea44199e25c2cf784aa06b0e194e7d6"
     }
   ]
 }

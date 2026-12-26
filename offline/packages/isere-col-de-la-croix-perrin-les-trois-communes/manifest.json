@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-col-de-la-croix-perrin-les-trois-communes",
   "name": "Les Trois Communes from Col de la Croix Perrin",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:12:03.729Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.608Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 541910,
+  "packageBytes": 541909,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.12687,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Trois Communes from Col de la Croix Perrin safety information",
       "url": "safety.json",
-      "bytes": 1819,
-      "sha256": "802c8e1443238b3846aa07abfb0d16df6206b51df9436f64ab495bc8b8e51a1d"
+      "bytes": 1818,
+      "sha256": "e5172f74daae1f4691b88c0477d20690b1625d20f5c8e540d1617df868f8c749"
     }
   ]
 }

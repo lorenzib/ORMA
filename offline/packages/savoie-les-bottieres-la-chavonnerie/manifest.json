@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-bottieres-la-chavonnerie",
   "name": "La Chavonnerie from Les Bottieres",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:09:26.768Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.361Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 228673,
+  "packageBytes": 228674,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2628,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Chavonnerie from Les Bottieres safety information",
       "url": "safety.json",
-      "bytes": 2059,
-      "sha256": "d19bd8f6df3e1de4916e31b1e1816f51f5d1dbbc0c7cd9de30d17e3453f621d7"
+      "bytes": 2060,
+      "sha256": "56935a971b16e2b51c01a47a8509dffe2d2dffa8df80c9df59ba22eacc2cb754"
     }
   ]
 }

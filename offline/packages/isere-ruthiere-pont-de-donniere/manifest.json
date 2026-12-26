@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-ruthiere-pont-de-donniere",
   "name": "Pont de Donnière from Ruthière",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:19:24.536Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.024Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 295238,
@@ -233,7 +233,7 @@
       "label": "Pont de Donnière from Ruthière safety information",
       "url": "safety.json",
       "bytes": 1603,
-      "sha256": "9dd79a4399396fd270b2561a8d80d3de7c490564b12e7cb6c0df7d4da4897052"
+      "sha256": "c07e1c665fc4fac6ff1464cfa22b42efcb93c9c0e115ee790e16d78822390467"
     }
   ]
 }

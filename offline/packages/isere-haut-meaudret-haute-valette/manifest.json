@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-haut-meaudret-haute-valette",
   "name": "Haute Valette from Haut Méaudret",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:13.496Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.826Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 239883,
@@ -233,7 +233,7 @@
       "label": "Haute Valette from Haut Méaudret safety information",
       "url": "safety.json",
       "bytes": 1631,
-      "sha256": "1919d3d8b26e4b5c46daeddad3c0d8d337e0ba9a27c835f8d7354b219f070906"
+      "sha256": "ed49278e0625ebe52d0c1b2df344cddd0e5fc4d9f3b01b8e3cc02e6ef34b6202"
     }
   ]
 }

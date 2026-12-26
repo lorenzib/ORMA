@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-moret-les-epallets",
   "name": "Les Épallets from Le Moret",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:18:53.463Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.127Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 311549,
@@ -233,7 +233,7 @@
       "label": "Les Épallets from Le Moret safety information",
       "url": "safety.json",
       "bytes": 1628,
-      "sha256": "a03428d4b8d77b7c85c2b3ae08c4e1af4f7fb90a4299bb73c7d92463d651b27e"
+      "sha256": "76cb6e7716de68c2836ad0527c39c84a73bee1fa0fb3bf2c91f8b15bf57db685"
     }
   ]
 }

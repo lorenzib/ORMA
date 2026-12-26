@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-blancs-les-pins",
   "name": "Les Pins from Les Blancs",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:17:12.240Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.588Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 363298,
+  "packageBytes": 363297,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.09626,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Pins from Les Blancs safety information",
       "url": "safety.json",
-      "bytes": 1717,
-      "sha256": "678d6f8213144675842186e366449ec2f105f7b7e217a0520ee29371b793986c"
+      "bytes": 1716,
+      "sha256": "44a869b4a5a3ff4997b59bfb853e8504ca96ac68a444e62053a69f83f5c6ce39"
     }
   ]
 }

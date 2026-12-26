@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-thorenas-les-vernes",
   "name": "Les vernes from Thorenas",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:19:03.581Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.638Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 287861,
+  "packageBytes": 287862,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14634,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les vernes from Thorenas safety information",
       "url": "safety.json",
-      "bytes": 1617,
-      "sha256": "a2689c145c35af6ff2e161f01f089ffa08d9cd66d8758ad9d0500018d694ce26"
+      "bytes": 1618,
+      "sha256": "e51bccb11ad3be7497f0b86f6650bb715dca11cb1c1a1b38ddc52320e50c42f9"
     }
   ]
 }

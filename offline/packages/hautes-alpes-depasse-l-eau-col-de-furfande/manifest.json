@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-depasse-l-eau-col-de-furfande",
   "name": "Col de Furfande from Depassé l'Eau",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:33.195Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.744Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 282610,
+  "packageBytes": 282611,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.73175,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de Furfande from Depassé l'Eau safety information",
       "url": "safety.json",
-      "bytes": 2081,
-      "sha256": "b4d556ee0dff03389a73c334301d9c5ce15fafed249a3fbc57bcec78a5e5fa7e"
+      "bytes": 2082,
+      "sha256": "706a7f948f14f470d76a6ba22263f4d45579159244a1ad0234addeffebdef76d"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-les-nonieres-grange-de-rachier",
   "name": "Grange de Rachier from Les Nonières",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:43:23.730Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.414Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 440216,
@@ -233,7 +233,7 @@
       "label": "Grange de Rachier from Les Nonières safety information",
       "url": "safety.json",
       "bytes": 2380,
-      "sha256": "56c6f493c8aff7c21c858b7608e1f51863743b1e98bcc3d282c2dca9b3237cfe"
+      "sha256": "f859ce7b761a42c9bec7b035511533855225bff92cd356b247b96a00ec41d150"
     }
   ]
 }

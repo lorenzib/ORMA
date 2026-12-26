@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-les-lombards-abri-de-la-pousterle",
   "name": "Abri de la Pousterle from Les Lombards",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:44:23.785Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.432Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 219255,
@@ -233,7 +233,7 @@
       "label": "Abri de la Pousterle from Les Lombards safety information",
       "url": "safety.json",
       "bytes": 1614,
-      "sha256": "bd8e767c5b2d733b98571410efc39077751fcaf3f1d2a5e7b1b0ac31684f6a55"
+      "sha256": "4d19d0949a73305421546d3ee86c69562e45b0884967af0e37451762dcca91b8"
     }
   ]
 }

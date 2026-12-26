@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-benetant-le-chatelard",
   "name": "Le Châtelard from Bénétant",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:20:52.098Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.067Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 315568,
@@ -233,7 +233,7 @@
       "label": "Le Châtelard from Bénétant safety information",
       "url": "safety.json",
       "bytes": 2192,
-      "sha256": "3d0f30017fd5ffc587aace18c89b8f1e427f5afa2ab97e4701e94532b4ecc5aa"
+      "sha256": "03a9857beceb81fd41ae6f51920acf913a181ee1b4e5991694ffc11d96a654e8"
     }
   ]
 }

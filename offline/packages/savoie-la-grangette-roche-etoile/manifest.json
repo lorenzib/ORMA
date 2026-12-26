@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-grangette-roche-etoile",
   "name": "Roche Étoile from La Grangette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:36.492Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.974Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 238791,
+  "packageBytes": 238792,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65749,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roche Étoile from La Grangette safety information",
       "url": "safety.json",
-      "bytes": 1622,
-      "sha256": "c7f8597d2f213c0c20f993417880fd154f009b19c4b60c53d99c21f3904172b6"
+      "bytes": 1623,
+      "sha256": "c93020c23338912cc318d90fe8d60cd6320a699ca38bb1991081d4509c364279"
     }
   ]
 }

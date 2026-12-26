@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-prapoutel-jasse-du-milieu",
   "name": "Jasse du Milieu from Prapoutel",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:09:16.795Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.560Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427229,
+  "packageBytes": 427230,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2475,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Jasse du Milieu from Prapoutel safety information",
       "url": "safety.json",
-      "bytes": 2026,
-      "sha256": "b1b139eb10efeaf4568356c154088769af22b33260acc83d3c56a481dbffd7ce"
+      "bytes": 2027,
+      "sha256": "04a3098597b50662b4e0bc207f330d06c5d4d1d0c72e5ce6ec6ee0fcb1b0faf0"
     }
   ]
 }

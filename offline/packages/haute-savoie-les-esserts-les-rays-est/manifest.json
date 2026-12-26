@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-les-esserts-les-rays-est",
   "name": "Les Rays-Est from Les Esserts",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:22:08.133Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.181Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 329691,
@@ -233,7 +233,7 @@
       "label": "Les Rays-Est from Les Esserts safety information",
       "url": "safety.json",
       "bytes": 1601,
-      "sha256": "fd35ea78404cbaf537880d73f1c86daf41da8672f870d561a0abad2ffca5beba"
+      "sha256": "2c1f507f4993fc9f1f3f5cb28ffe3ceaaf81488fff7278bbab2a04be8fdc3862"
     }
   ]
 }

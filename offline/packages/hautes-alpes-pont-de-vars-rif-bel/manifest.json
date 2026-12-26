@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pont-de-vars-rif-bel",
   "name": "Rif-Bel from Pont de Vars",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:21:37.100Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.171Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 423210,
@@ -233,7 +233,7 @@
       "label": "Rif-Bel from Pont de Vars safety information",
       "url": "safety.json",
       "bytes": 1700,
-      "sha256": "069a3c586a00cb54021dbdc166bb11f122ef0350bf09641bad3353d37168fd05"
+      "sha256": "1f645e35f7d1a09880f8eaeee1b778b5aa59c9a986ec56edb639a7714bf3cc1c"
     }
   ]
 }

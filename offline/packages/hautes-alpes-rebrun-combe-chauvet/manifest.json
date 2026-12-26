@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-rebrun-combe-chauvet",
   "name": "Combe Chauvet from Rebrun",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:27.533Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.400Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 252975,
+  "packageBytes": 252976,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.60359,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Combe Chauvet from Rebrun safety information",
       "url": "safety.json",
-      "bytes": 1673,
-      "sha256": "a454b0ce63bae1ceff374027aaaf18832f830ad4bdce23dc429b042bbdef921c"
+      "bytes": 1674,
+      "sha256": "4db5e84c26362940627baeac0958add7718762814c8317ca78e5e91a03ab3d9d"
     }
   ]
 }

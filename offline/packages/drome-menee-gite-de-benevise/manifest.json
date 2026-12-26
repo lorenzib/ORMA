@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-menee-gite-de-benevise",
   "name": "Gîte de Bénevise from Menée",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:45:26.307Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.449Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 318375,
@@ -233,7 +233,7 @@
       "label": "Gîte de Bénevise from Menée safety information",
       "url": "safety.json",
       "bytes": 1608,
-      "sha256": "2604fa7215fa3dc970c1cc648d3280d8c5ac7bd9decd01383221c801f15a7a14"
+      "sha256": "a6b3472efc36569c5e14f8411d19e79847c6d9e32a97b448e8865997f9f60516"
     }
   ]
 }

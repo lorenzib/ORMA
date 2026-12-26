@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-pragondran-l-allier",
   "name": "L'Allier from Pragondran",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:12:50.714Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.478Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 439701,
+  "packageBytes": 439628,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.61975,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "L'Allier from Pragondran safety information",
       "url": "safety.json",
-      "bytes": 1884,
-      "sha256": "b19c63aa88338f15e9382f5790d4e329a1c351ddcabc3fdc0c64e15aeb2fc7b2"
+      "bytes": 1811,
+      "sha256": "7ff3dfe24489654c9214ec0cb0d9e48f4c2b95133f91664667c22fdabfa20a8f"
     }
   ]
 }

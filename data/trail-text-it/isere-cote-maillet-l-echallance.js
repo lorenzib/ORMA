@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Côte Maillet, Montaud, where the waymarked path starts": "Côte Maillet, Montaud, dove parte il sentiero segnato",
   "Route map of L'Échallance from Côte Maillet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Côte Maillet a L'Échallance: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Côte Maillet (Montaud), at about 695 m. The yellow waymarks for the waymarked path start here.": "Parti da Côte Maillet (Montaud), a circa 695 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to L'Échallance. The path climbs about 220 m to L'Échallance, at about 912 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a L'Échallance. Si sale di circa 220 m fino a L'Échallance, a circa 912 m. Torna per la stessa via.",
   "The waymarked path signs at Côte Maillet; L'Échallance; back the same way.": "Segnavia del sentiero segnato a Côte Maillet; L'Échallance; ritorno per la stessa via.",

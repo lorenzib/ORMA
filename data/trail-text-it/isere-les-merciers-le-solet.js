@@ -1,7 +1,7 @@
 // isere-les-merciers-le-solet in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Merciers up through woods and clearings to Le Solet, and back the same way": "il sentiero segnato da Les Merciers tra boschi e radure fino a Le Solet, e ritorno per la stessa via",
-  "The waymarked path from Les Merciers up through woods and clearings to Le Solet, and back the same way: 2.4 km there and back with 230 m of climb, about 1 h 30.": "Il sentiero segnato da Les Merciers tra boschi e radure fino a Le Solet, e ritorno per la stessa via: 2,4 km andata e ritorno con 230 m di dislivello, circa 1 h 30.",
+  "the waymarked path from Les Merciers up through the woods to Le Solet, and back the same way": "il sentiero segnato da Les Merciers nel bosco fino a Le Solet, e ritorno per la stessa via",
+  "The waymarked path from Les Merciers up through the woods to Le Solet, and back the same way: 2.4 km there and back with 230 m of climb, about 1 h 30.": "Il sentiero segnato da Les Merciers nel bosco fino a Le Solet, e ritorno per la stessa via: 2,4 km andata e ritorno con 230 m di dislivello, circa 1 h 30.",
   "Start at Les Merciers: 1.2 km and about 230 m up to Le Solet, then the same way back, about 1 h 30 in all, measured by ORMA. Part shaded, part open.": "Parti da Les Merciers: 1,2 km e circa 230 m di salita fino a Le Solet, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

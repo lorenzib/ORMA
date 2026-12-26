@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-roux-la-gasque",
   "name": "La Gasque from Le Roux",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:16:37.403Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.572Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 231298,
@@ -233,7 +233,7 @@
       "label": "La Gasque from Le Roux safety information",
       "url": "safety.json",
       "bytes": 1706,
-      "sha256": "4b4c58b8cc6a99dfb1c3557911959063711a66ebe0a381109abe3bbd1c496c55"
+      "sha256": "c28d51fb00a7b7376f44aefd6bdb77ab40bd370965299355bdaf9ff86f1dc3c1"
     }
   ]
 }

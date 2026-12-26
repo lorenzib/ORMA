@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-aires-serre-la-gerle",
   "name": "Serre la Gerle from Les Aires",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:05:41.700Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.342Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 326285,
@@ -233,7 +233,7 @@
       "label": "Serre la Gerle from Les Aires safety information",
       "url": "safety.json",
       "bytes": 1620,
-      "sha256": "8861dab45dccf76fc567451cd5038d8c17b8e10cc9bf7d4386a812be85544c3f"
+      "sha256": "d2183ebe020774705f558c24ed5b2b8202cd653fbab42a8745ceae2cec6a644a"
     }
   ]
 }

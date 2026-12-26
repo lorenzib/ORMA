@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-chatelard-champ-des-narces",
   "name": "Champ des Narces from Le Châtelard",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:15:46.922Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.875Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 402540,
@@ -233,7 +233,7 @@
       "label": "Champ des Narces from Le Châtelard safety information",
       "url": "safety.json",
       "bytes": 2132,
-      "sha256": "6bf852fda4f8961cf555b0486dbb57e1438f750f94b03e5111f8670c4b6ddc13"
+      "sha256": "0043a574b59762f5cfdd5cdd0fe38fab4f32a91787372283a6f5468a329ecc3f"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-cote-maillet-l-echallance",
   "name": "L'Échallance from Côte Maillet",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:07:45.452Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.690Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 260192,
@@ -233,7 +233,7 @@
       "label": "L'Échallance from Côte Maillet safety information",
       "url": "safety.json",
       "bytes": 1951,
-      "sha256": "9d0ebd15c57e9ca35b76e1bd65b5bb35f6ea1433dbd31665d74be00638ffab5d"
+      "sha256": "89ce1ed0e0712b9e3a95d4daa17796ba946f4b5e45ed9c4452d88bd50abd67d0"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-lignieres-morat",
   "name": "Morat from Lignières",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:11:01.127Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.396Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 506044,
+  "packageBytes": 506045,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99454,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Morat from Lignières safety information",
       "url": "safety.json",
-      "bytes": 1738,
-      "sha256": "9574920b0aebbf7a1f1ce1972598465ab102c129aef8c984a965ca69b7c1e383"
+      "bytes": 1739,
+      "sha256": "de08dad353991e398b5924698e90a2dcce8fb33f7ea5f3a39d59e63857ee6974"
     }
   ]
 }

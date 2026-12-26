@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-mont-sec-pleney",
   "name": "Pléney from Mont Sec",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:02:54.203Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.318Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 265261,
@@ -233,7 +233,7 @@
       "label": "Pléney from Mont Sec safety information",
       "url": "safety.json",
       "bytes": 1561,
-      "sha256": "d08a5f5a117f228d283f7f73591b8b722753eb63366fce51377f76fbe873a8ed"
+      "sha256": "f3ac062db5b5b58c87fe6c98ed2e36681b36d9f873b6737a8a73156c584eaf40"
     }
   ]
 }

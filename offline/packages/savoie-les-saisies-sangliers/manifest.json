@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-saisies-sangliers",
   "name": "Sangliers from Les Saisies",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:42.425Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.980Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 437762,
+  "packageBytes": 437763,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75633,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sangliers from Les Saisies safety information",
       "url": "safety.json",
-      "bytes": 2167,
-      "sha256": "973a1ad281fce3f53515ba576e5056c975b836da2dd21c7fe9db358b1684b73b"
+      "bytes": 2168,
+      "sha256": "9261bc744e24d1ab7cfc0833cf8f874bf97c503e7f3d177dd615e4cbfd202913"
     }
   ]
 }

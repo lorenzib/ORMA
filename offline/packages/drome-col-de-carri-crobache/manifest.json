@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-col-de-carri-crobache",
   "name": "Crobache from Col de Carri",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:43:09.330Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.409Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 252191,
@@ -233,7 +233,7 @@
       "label": "Crobache from Col de Carri safety information",
       "url": "safety.json",
       "bytes": 1750,
-      "sha256": "9a1c3b852a1ad41ac051e162409ee7cb52bf59e1a2f89db03acf171d47d45968"
+      "sha256": "b5e9dcb49968ad821ac2f76d8138aa81829d5b43597b4391fb6c5f08a2761615"
     }
   ]
 }

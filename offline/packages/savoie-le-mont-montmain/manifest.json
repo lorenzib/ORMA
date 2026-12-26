@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-mont-montmain",
   "name": "Montmain from Le Mont",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:11:19.891Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.792Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 219589,
+  "packageBytes": 219516,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73782,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Montmain from Le Mont safety information",
       "url": "safety.json",
-      "bytes": 1834,
-      "sha256": "0d48273158345eb7df66563c7414d9c036700fcc0545382951b27115e7f44a62"
+      "bytes": 1761,
+      "sha256": "ef1c240aaf054b9d4c0b56d0ec16d53c22039cda0fa8c673daef2508924fecfa"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-aux-bessards-baraque-forestiere-du-veymont",
   "name": "Baraque forestière du Veymont from Aux Bessards",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:43.524Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.442Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 325083,
@@ -233,7 +233,7 @@
       "label": "Baraque forestière du Veymont from Aux Bessards safety information",
       "url": "safety.json",
       "bytes": 2135,
-      "sha256": "55ea97a884b2304227c5b243f433168695390f38b6ca97bd120776261ecf42c3"
+      "sha256": "700a9f457efdb818ebf93d77ceda7f8ac47b135e8e06fccc7910d5e86d390f3e"
     }
   ]
 }

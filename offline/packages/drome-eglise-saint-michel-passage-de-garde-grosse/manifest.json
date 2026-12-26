@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-eglise-saint-michel-passage-de-garde-grosse",
   "name": "Passage de Garde Grosse from Église Saint-Michel",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:45:54.934Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.455Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 275487,
@@ -233,7 +233,7 @@
       "label": "Passage de Garde Grosse from Église Saint-Michel safety information",
       "url": "safety.json",
       "bytes": 1730,
-      "sha256": "329d0daa11a9804d9c039b831a5cdc1960363c93149d5f053af9c3a38737ea8f"
+      "sha256": "ff85aa0067e9567d64195e366db97bc276fd9d3d2e754b9ac3bde61778287cf7"
     }
   ]
 }

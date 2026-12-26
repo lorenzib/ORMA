@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-reservoir-des-manes-plateau-de-bayard",
   "name": "Plateau de Bayard",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:26:59.519Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.685Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 376270,
@@ -233,7 +233,7 @@
       "label": "Plateau de Bayard safety information",
       "url": "safety.json",
       "bytes": 1679,
-      "sha256": "1ec4fad4ed4818cd17a1f5e0ce945bea6cbe89e9273477d0ed7233213e9b661a"
+      "sha256": "6b2cc7d0881e8e07fa91d6e2aea9e5ab652ac5dadbcf08693868acc85c656161"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-cotel-les-chaberts",
   "name": "Les Chaberts from Le Cotel",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:53.254Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.756Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 338700,
+  "packageBytes": 338701,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.12938,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Chaberts from Le Cotel safety information",
       "url": "safety.json",
-      "bytes": 1677,
-      "sha256": "91ef4d0aa76db161be6893eabfc67935450fb6811bd1b479d44deabca144d231"
+      "bytes": 1678,
+      "sha256": "df2c5b678fd8366f6e3903aed3938e46afeae76315f999ad96042f8635d2ec32"
     }
   ]
 }

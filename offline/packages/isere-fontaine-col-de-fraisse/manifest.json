@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-fontaine-col-de-fraisse",
   "name": "Col de Fraisse from Fontaine",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:22:25.415Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.210Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 375318,
@@ -233,7 +233,7 @@
       "label": "Col de Fraisse from Fontaine safety information",
       "url": "safety.json",
       "bytes": 1905,
-      "sha256": "8e03a08be76bcbd595c4351c48bc3239ee8936030419b6a66b1af9280181e4b9"
+      "sha256": "41eddfd6c1aa9988785f503fb897942d156e8d78efe01fe862cf63bed7b20c57"
     }
   ]
 }

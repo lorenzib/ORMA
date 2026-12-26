@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-sautaret-abbatiale-notre-dame-de-chalais",
   "name": "Abbatiale Notre-Dame De Chalais from Le Sautaret",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:03:10.284Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.323Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 614295,
@@ -233,7 +233,7 @@
       "label": "Abbatiale Notre-Dame De Chalais from Le Sautaret safety information",
       "url": "safety.json",
       "bytes": 1637,
-      "sha256": "ac64bdf3d15cfc0cb8541a436b84b6a8a9a77759fc8b18956adb115f978a4346"
+      "sha256": "e710c7914d03be5f6fc39186c959cc7afd9cea19e0e55ddf38473bf98d77eee1"
     }
   ]
 }

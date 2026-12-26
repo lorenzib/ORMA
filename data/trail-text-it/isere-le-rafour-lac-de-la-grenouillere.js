@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Le Rafour, Saint-Martin-d'Uriage, where the waymarked path starts": "Le Rafour, Saint-Martin-d'Uriage, dove parte il sentiero segnato",
   "Route map of Lac de la Grenouillère from Le Rafour: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Rafour al Lac de la Grenouillère: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Rafour (Saint-Martin-d'Uriage), at about 1,365 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Rafour (Saint-Martin-d'Uriage), a circa 1.365 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Lac de la Grenouillère. The path climbs about 260 m to Lac de la Grenouillère, at about 1,627 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Lac de la Grenouillère. Si sale di circa 260 m fino al Lac de la Grenouillère, a circa 1.627 m. Torna per la stessa via.",
   "The waymarked path signs at Le Rafour; Lac de la Grenouillère; back the same way.": "Segnavia del sentiero segnato a Le Rafour; Lac de la Grenouillère; ritorno per la stessa via.",

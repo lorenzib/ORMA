@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-grand-village-arechettaz",
   "name": "Arechettaz from Le Grand Village",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:07:09.779Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.513Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 382498,
@@ -233,7 +233,7 @@
       "label": "Arechettaz from Le Grand Village safety information",
       "url": "safety.json",
       "bytes": 2014,
-      "sha256": "3cdb30d5fe7d1f148bc80719a11603dbbdbcc07185d33380da6ee16e499fc794"
+      "sha256": "4cbd68d8e0011ee9e2ddc99cb36e12ba866a10b7911d419766e8cb6e84f56089"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-durette-les-obereaux",
   "name": "Les Obereaux from Durette",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:21:29.866Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.199Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286477,
+  "packageBytes": 286476,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.16867,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Obereaux from Durette safety information",
       "url": "safety.json",
-      "bytes": 2086,
-      "sha256": "d2d1e8428813825282b77803003ef5dc32679f510fb457a525b92ba14119b777"
+      "bytes": 2085,
+      "sha256": "e15ad8f4a26b8120a662ea87319c2a1bf8abd5d8546615c4cc526db00acee2f8"
     }
   ]
 }

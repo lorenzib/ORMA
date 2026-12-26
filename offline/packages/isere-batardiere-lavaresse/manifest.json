@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-batardiere-lavaresse",
   "name": "Lavaresse from Batardière",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:11:56.961Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.603Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 407573,
@@ -233,7 +233,7 @@
       "label": "Lavaresse from Batardière safety information",
       "url": "safety.json",
       "bytes": 1616,
-      "sha256": "f511e9e53f2dadee524470a1c35c7be7fa4de992453497b253fa9b06b3ef254e"
+      "sha256": "ce0366d493281a093fea8e2d09cf205ca2ffa2f5e9aaf8749106bd42a400efc9"
     }
   ]
 }

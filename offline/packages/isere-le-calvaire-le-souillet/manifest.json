@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-calvaire-le-souillet",
   "name": "Le Souillet from Le Calvaire",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:18:28.241Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.624Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 298449,
@@ -233,7 +233,7 @@
       "label": "Le Souillet from Le Calvaire safety information",
       "url": "safety.json",
       "bytes": 1702,
-      "sha256": "216a0a5c5851e34fc8e2865b7d40cca6aa3d6ef5cf02907088161773a5c301ed"
+      "sha256": "2663a53ff45081e72b9ce6c51dac3a75fe5e56a6223a10fc472dacbe8b0308dd"
     }
   ]
 }

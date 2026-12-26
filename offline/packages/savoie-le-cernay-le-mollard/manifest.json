@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-cernay-le-mollard",
   "name": "Le Mollard from Le Cernay",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:08:06.608Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.540Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 448146,
@@ -233,7 +233,7 @@
       "label": "Le Mollard from Le Cernay safety information",
       "url": "safety.json",
       "bytes": 1788,
-      "sha256": "b8777e4f77c23a1d239d180975de55491076bdc004fb12de65fe81502a7060fc"
+      "sha256": "47200a72ca0f40f6b35496ac478521420144d658fb84f96d51e6903dd8e7b453"
     }
   ]
 }

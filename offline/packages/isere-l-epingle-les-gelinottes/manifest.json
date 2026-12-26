@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-l-epingle-les-gelinottes",
   "name": "Les Gelinottes from L'Épingle",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:39.921Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.748Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 249565,
+  "packageBytes": 249564,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.09957,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Gelinottes from L'Épingle safety information",
       "url": "safety.json",
-      "bytes": 1711,
-      "sha256": "9b8bb146bba9f413a343378f3490ce6ba0d19cc57cc9ed8521d6845747ab82db"
+      "bytes": 1710,
+      "sha256": "b595aea38c9122817515d79242404b6666064b9fac9c95b900954ba83373a897"
     }
   ]
 }

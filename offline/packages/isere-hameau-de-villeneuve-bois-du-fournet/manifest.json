@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-hameau-de-villeneuve-bois-du-fournet",
   "name": "Bois du Fournet from Hameau de Villeneuve",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:13:18.906Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.655Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 355045,
@@ -233,7 +233,7 @@
       "label": "Bois du Fournet from Hameau de Villeneuve safety information",
       "url": "safety.json",
       "bytes": 1691,
-      "sha256": "b9dc6c3416ff860ebfa8bf4767d10b56bb1195552751a1767b895605364365cc"
+      "sha256": "873fedca183bdf6c7494935830c20bfa62dc087a2194b1b4c591a750d957647b"
     }
   ]
 }

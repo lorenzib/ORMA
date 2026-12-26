@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-fuillet-plaine-de-lans",
   "name": "Plaine de Lans from Fuillet",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:13:10.719Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.651Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 440248,
@@ -233,7 +233,7 @@
       "label": "Plaine de Lans from Fuillet safety information",
       "url": "safety.json",
       "bytes": 1717,
-      "sha256": "a96ef0fee1f4f26bc284efa7985b8c5757ae024cdafba12ee89cf91e48792bc9"
+      "sha256": "8d810c3cfd5e6e2249674b16db2bcfe95df47254adeead72afb251a6b8316cf0"
     }
   ]
 }

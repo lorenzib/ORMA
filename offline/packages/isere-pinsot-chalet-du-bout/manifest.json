@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-pinsot-chalet-du-bout",
   "name": "Chalet du Bout from Pinsot",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:07:38.690Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.528Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 376863,
@@ -233,7 +233,7 @@
       "label": "Chalet du Bout from Pinsot safety information",
       "url": "safety.json",
       "bytes": 1708,
-      "sha256": "9d68540ae5badf899866103b4ed85769abd65803fd0a84efa36008b52c4ce36f"
+      "sha256": "a6d8ddb14f95f5a511143765db7c7ee1442d9003d55fd772a3eca2dd630c4660"
     }
   ]
 }
