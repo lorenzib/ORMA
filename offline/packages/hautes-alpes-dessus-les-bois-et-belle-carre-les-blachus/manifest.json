@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus",
   "name": "Les Blachus from Dessus les Bois et Belle Carre",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:43:41.741Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.418Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 264040,
@@ -233,7 +233,7 @@
       "label": "Les Blachus from Dessus les Bois et Belle Carre safety information",
       "url": "safety.json",
       "bytes": 1713,
-      "sha256": "2211a59a0fce830a77c569d07778860e6ec807f3ed9b143c0b64fcf4d1e32bc7"
+      "sha256": "fb105bb36172b55b49a3b189633547612a66d2dce544533e0d21d40dee11e326"
     }
   ]
 }

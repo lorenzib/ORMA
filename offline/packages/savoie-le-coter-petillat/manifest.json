@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-coter-petillat",
   "name": "Pétillat from Le Coter",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:09:46.014Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.567Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 242170,
+  "packageBytes": 242169,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.52261,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pétillat from Le Coter safety information",
       "url": "safety.json",
-      "bytes": 1689,
-      "sha256": "ecdf9f31ab09e066dc5483959305a309622ca8e2f11bcec95b5831d87b370a80"
+      "bytes": 1688,
+      "sha256": "73fc9b0e1a7fa1dde65a3140f36f40f236592ccb3a765d3c77d510c8a6da5e32"
     }
   ]
 }

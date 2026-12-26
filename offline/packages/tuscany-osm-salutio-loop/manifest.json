@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-salutio-loop",
   "name": "Salutio to Poggio Civitella",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:31:06.395Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.094Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 616029,
@@ -233,7 +233,7 @@
       "label": "Salutio to Poggio Civitella safety information",
       "url": "safety.json",
       "bytes": 1550,
-      "sha256": "ec9f1386f51b7caf2b145437bdeea6f2243ff4d8c2aa14c723f564074779fb0c"
+      "sha256": "32b9e01c18e5824961768762db5317f739e67fb6189385b0fd487e1e572acac3"
     }
   ]
 }

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Gragnola, where the waymarked path starts": "Gragnola, dove parte il sentiero segnato",
   "Route map of Gragnola to Equi Terme: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gragnola a Equi Terme: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Gragnola. The waymarked path starts here: follow its red and white waymarks.": "Parti da Gragnola. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path to Equi Terme. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Equi Terme. Torna per la stessa via.",
   "The waymarked path waymarks from Gragnola; Equi Terme; back the same way.": "Segnavia del sentiero segnato da Gragnola; Equi Terme; ritorno per la stessa via.",

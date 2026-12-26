@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-cote-chosson-la-rave",
   "name": "La Rave from Côte Chosson",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:22:43.308Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.194Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 420550,
@@ -233,7 +233,7 @@
       "label": "La Rave from Côte Chosson safety information",
       "url": "safety.json",
       "bytes": 1656,
-      "sha256": "7a0aee8685181e0d30f57b78bb48a78deea485ef624463df3e9d33ce5b899647"
+      "sha256": "4b639c7be638fe34c08c50a6d1bd9fdb97c2447e23ea236c6f1d9351f75b5090"
     }
   ]
 }

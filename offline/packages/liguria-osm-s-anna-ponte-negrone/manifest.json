@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-s-anna-ponte-negrone",
   "name": "S. Anna to Ponte Negrone",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:36:45.948Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.121Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 829779,
@@ -233,7 +233,7 @@
       "label": "S. Anna to Ponte Negrone safety information",
       "url": "safety.json",
       "bytes": 2329,
-      "sha256": "b744c8a5efbc841c23e947e5c618944f78b840367bb243e4a596f85a0a94f474"
+      "sha256": "2f6aed4e367a112d3db9d9c543d8b86509b64292beafe2eb5031cc7659e6107e"
     }
   ]
 }

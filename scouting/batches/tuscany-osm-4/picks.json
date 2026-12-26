@@ -31,7 +31,7 @@
     "Via della Foce"
    ]
   },
-  "shade": 50,
+  "shade": 57,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -52,7 +52,8 @@
   "parkNames": [],
   "pageName": "156: Palazzo del Pero – Sentiero 50 località Crocina",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-rigutino-monte-lignano",
@@ -83,7 +84,7 @@
    "track": 2666,
    "lane": 745
   },
-  "shade": 50,
+  "shade": 38,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -104,7 +105,8 @@
   "parkNames": [],
   "pageName": "145: Rigutino – Monte Lignano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-toppole-anghiari",
@@ -143,7 +145,7 @@
     "SP47"
    ]
   },
-  "shade": 50,
+  "shade": 29,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -165,7 +167,8 @@
   "pageName": "106: Toppole – Anghiari",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "itName": "Da Toppole al Casello di San Lorenzo"
+  "itName": "Da Toppole al Casello di San Lorenzo",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-quarantola-monte-castellaccio",
@@ -196,7 +199,7 @@
    "unpaved": 386,
    "lane": 92
   },
-  "shade": 50,
+  "shade": 19,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -217,7 +220,8 @@
   "parkNames": [],
   "pageName": "131A: Sentiero 131 loc Quarantola – Sentiero 102 Monte Castellaccio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pomaio-alpe-di-poti",
@@ -254,7 +258,7 @@
    "track": 1463,
    "unpaved": 186
   },
-  "shade": 50,
+  "shade": 29,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -275,7 +279,8 @@
   "parkNames": [],
   "pageName": "133: Sentiero 131 in Loc Pomaio – Sentiero 50 presso Poti",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-germagnano-loop",
@@ -309,7 +314,7 @@
   "ground": {
    "path": 3002
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -330,7 +335,8 @@
   "pageName": "806B: Germagnano – La Spinella",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "germagnano-to-la-spinella"
+  "slug": "germagnano-to-la-spinella",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-tifi-croce-coperta",
@@ -361,7 +367,7 @@
    "path": 1482,
    "lane": 314
   },
-  "shade": 50,
+  "shade": 52,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -382,6 +388,7 @@
   "parkNames": [],
   "pageName": "088: Tifi – Sentiero 78 presso Croce Coperta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

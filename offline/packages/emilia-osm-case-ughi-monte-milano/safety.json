@@ -10,7 +10,7 @@
     "highestPointM": 694,
     "expectedDuration": "1 h 55 min",
     "difficulty": "Moderate",
-    "shadePercent": 29
+    "shadePercent": 42
   },
   "trailhead": {
     "lat": 44.632302,
@@ -19,8 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
-    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -43,6 +42,6 @@
   "textIt": {
     "Case Ughi to Monte Milano": "Da Case Ughi al Monte Milano",
     "Case Ughi, where path VLA starts": "Case Ughi, dove parte il sentiero VLA",
-    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }

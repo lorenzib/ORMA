@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-gabelle-teyssonieres",
   "name": "Teyssonières from Gabelle",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:05:58.001Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.483Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 388098,
+  "packageBytes": 388024,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.81047,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Teyssonières from Gabelle safety information",
       "url": "safety.json",
-      "bytes": 1633,
-      "sha256": "d8ad100129ef25d561af9f6df763650fbbb955f3f917fef323d917f7463431e6"
+      "bytes": 1559,
+      "sha256": "4089dabccaccbe39446c329ebd17a828f6ec513ac9e58a380f985c0cbbfa6ea9"
     }
   ]
 }

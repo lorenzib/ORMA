@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 23% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Arâches-la-Frasse, where the waymarked path starts": "Arâches-la-Frasse, dove parte il sentiero segnato",
-  "Route map of Boucle des Alpages: its line and its climb, drawn by ORMA": "Mappa del percorso Boucle des Alpages: il tracciato e la salita, disegnati da ORMA",
+  "Stony track through a bright green wood": "Strada sterrata sassosa in un bosco verde luminoso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Arâches-la-Frasse, at about 959 m. The yellow waymarks for the waymarked path start here.": "Parti da Arâches-la-Frasse, a circa 959 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through woods and clearings, past Église Saint-Michel, and round back to Arâches-la-Frasse.": "Segui i segnavia del sentiero segnato tra boschi e radure, passando per Église Saint-Michel, e torna ad Arâches-la-Frasse.",
   "The waymarked path signs at Arâches-la-Frasse; Église Saint-Michel; back to Arâches-la-Frasse.": "Segnavia del sentiero segnato ad Arâches-la-Frasse; Église Saint-Michel; ritorno ad Arâches-la-Frasse.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Woodland at Arâches-la-Frasse, near the walk": "Bosco ad Arâches-la-Frasse, vicino al percorso"
 });

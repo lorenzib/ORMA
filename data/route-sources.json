@@ -40298,6 +40298,646 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
     },
+    "savoie-la-pissoire-les-rousses": {
+      "url": "https://www.openstreetmap.org/relation/14510860",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Pissoire – Les Rousses",
+      "quote": "OpenStreetMap hiking route 14510860 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-riperts-au-fontaniou": {
+      "url": "https://www.openstreetmap.org/relation/17503936",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Riperts – Au Fontaniou",
+      "quote": "OpenStreetMap hiking route 17503936 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-3-fontaines-les-quatres-pierres": {
+      "url": "https://www.openstreetmap.org/relation/17464952",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les 3 Fontaines – Les Quatres Pierres",
+      "quote": "OpenStreetMap hiking route 17464952 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-monts-le-cuchet": {
+      "url": "https://www.openstreetmap.org/relation/17456065",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Monts – Le Cuchet",
+      "quote": "OpenStreetMap hiking route 17456065 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-chapelles-les-batteries": {
+      "url": "https://www.openstreetmap.org/relation/13831526",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Chapelles – Les Batteries",
+      "quote": "OpenStreetMap hiking route 13831526 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-chargeoir-les-gelinottes": {
+      "url": "https://www.openstreetmap.org/relation/17468121",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Chargeoir – Les Gelinottes",
+      "quote": "OpenStreetMap hiking route 17468121 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-trou-du-veau-pas-de-la-chevre": {
+      "url": "https://www.openstreetmap.org/relation/17464293",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Trou du Veau – Pas de la Chèvre",
+      "quote": "OpenStreetMap hiking route 17464293 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-la-bonnetiere-collaron": {
+      "url": "https://www.openstreetmap.org/relation/17459083",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Bonnetière – Collaron",
+      "quote": "OpenStreetMap hiking route 17459083 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-cochette-le-villard-sambuis": {
+      "url": "https://www.openstreetmap.org/relation/13611018",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Cochette – Le Villard Sambuis",
+      "quote": "OpenStreetMap hiking route 13611018 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-celliers-dessus-sous-les-charmettes": {
+      "url": "https://www.openstreetmap.org/relation/14981403",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Celliers Dessus – Sous les Charmettes",
+      "quote": "OpenStreetMap hiking route 14981403 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-calypso-la-conduite-forcee": {
+      "url": "https://www.openstreetmap.org/relation/12153052",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Calypso – La Conduite Forcée",
+      "quote": "OpenStreetMap hiking route 12153052 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "brannenburg-path-7-kirchbach": {
+      "url": "https://www.openstreetmap.org/relation/1107368",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sankt Margarethen – Kirchbach",
+      "quote": "Gemeinde Brannenburg · Weg 7 · - Brannenburg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "fischbachau-path-665-breitenstein": {
+      "url": "https://www.openstreetmap.org/relation/1258402",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Birkenstein – Breitenstein",
+      "quote": "Gemeinde Fischbachau · Weg 665 · - Fischbachau",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "samerberg-path-216d-hochries": {
+      "url": "https://www.openstreetmap.org/relation/1622494",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Spatenau – Hochries",
+      "quote": "DAV Sektion Rosenheim · Weg 216d · - Hochries",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+      "url": "https://www.openstreetmap.org/relation/19779438",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hirschbach",
+      "quote": "Gemeinde Bad Hindelang · Weg Georg´s Geowelt Forscherpfad · Georg’s Geowelt Forscherpfad",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-61-seeklause": {
+      "url": "https://www.openstreetmap.org/relation/2415491",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wimbachbrücke – Seeklause",
+      "quote": "Nationalpark Berchtesgaden · Weg 61 · (Schattseitweg)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "obermaiselstein-path-pwb-beslerrunde": {
+      "url": "https://www.openstreetmap.org/relation/3240522",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Abzweig Wannenkopfhütte",
+      "quote": "Gemeinde Obermaiselstein · Weg PWB · Beslerrunde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "bayrischzell-path-660c-bergcafe-siglhof": {
+      "url": "https://www.openstreetmap.org/relation/3405700",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Osterhofen – Bergcafé Siglhof",
+      "quote": "Gemeinde Bayrischzell · Weg 660c · - Osterhofen - Hochkreuth",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-63-halsalm": {
+      "url": "https://www.openstreetmap.org/relation/3920549",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gasthof Auzinger",
+      "quote": "Nationalpark Berchtesgaden;Gemeinde Ramsau · Weg 63 · Halsalm",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+      "url": "https://www.openstreetmap.org/relation/3971454",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wimbachbrücke – Toter Mann",
+      "quote": "Gemeinde Ramsau · Weg 67 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+      "url": "https://www.openstreetmap.org/relation/4649404",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hintersee",
+      "quote": "Gemeinde Ramsau · Weg 62 · Prinzregent-Luitpold-Weg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+      "url": "https://www.openstreetmap.org/relation/4652016",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Taubensee",
+      "quote": "Gemeinde Ramsau · Weg 73 · Pfaffenthal",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "gmund-path-683-neureuth": {
+      "url": "https://www.openstreetmap.org/relation/6250459",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oberbuchberg – Neureuth",
+      "quote": "Gemeinde Gmund · Weg 683 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "oberaudorf-path-5c-wildbarren": {
+      "url": "https://www.openstreetmap.org/relation/915349",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bichlersee – Wildbarren",
+      "quote": "Gemeinde Oberaudorf · Weg 5c · - Oberaudorf",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ruhpolding-path-33-kaitlalm": {
+      "url": "https://www.openstreetmap.org/relation/9514718",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Laubau – Kaitlalm",
+      "quote": "Gemeinde Ruhpolding · Weg 33 · (Laubau - Kaitlalm)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "swiss-turtmanntal-gruben-holustei-loop": {
+      "url": "https://www.openstreetmap.org/relation/13237405",
+      "publisher": "Wanderland Schweiz, as mapped on OpenStreetMap",
+      "name": "Turtmanntaler Aussichtsweg",
+      "quote": "OpenStreetMap hiking route 13237405 · name Turtmanntaler Aussichtsweg · ref 185 · from Gruben/Meiden · to Gruben/Meiden · operator Wanderland Schweiz · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-giw-gibidum-lake-loop": {
+      "url": "https://www.openstreetmap.org/relation/14589546",
+      "publisher": "Heidadorf Vispaterminen, as mapped on OpenStreetMap",
+      "name": "Panoramaweg Gebidem",
+      "quote": "OpenStreetMap hiking route 14589546 · name Panoramaweg Gebidem · from Giw Seilbahn · operator Heidadorf Vispaterminen · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-ardeve-from-grugnay": {
+      "url": "https://www.openstreetmap.org/relation/15446866",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Mayens de l'Ardève - L'Ardève",
+      "quote": "OpenStreetMap hiking route 15446866 · name Mayens de l'Ardève - L'Ardève · from Mayens de l'Ardève · to Ardève · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-champex-ladray-champex-den-bas": {
+      "url": "https://www.openstreetmap.org/relation/19564400",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Champex d'en Bas > L'Adray",
+      "quote": "OpenStreetMap hiking route 19564400 · name Champex d'en Bas > L'Adray · from Champex d'en Bas · to L'Adray · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-champex-le-signal-from-chez-les-reuses": {
+      "url": "https://www.openstreetmap.org/relation/13932347",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Chez les Reuses > Le Signal",
+      "quote": "OpenStreetMap hiking route 13932347 · name Chez les Reuses > Le Signal · from Chez les Reuses · to Le Signal · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-sarine-chateau-doex-gerignoz": {
+      "url": "https://www.openstreetmap.org/relation/13350455",
+      "publisher": "Suisse Mobile, as mapped on OpenStreetMap",
+      "name": "Chemin de la Sarine au Pays-d'Enhaut",
+      "quote": "OpenStreetMap hiking route 13350455 · name Chemin de la Sarine au Pays-d'Enhaut · ref 131 · from Rougemont · to Rossinière · operator Suisse Mobile · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-salvan-from-vernayaz": {
+      "url": "https://www.openstreetmap.org/relation/14328159",
+      "publisher": "ValRando, as mapped on OpenStreetMap",
+      "name": "Vernayaz -> Salvan, gare",
+      "quote": "OpenStreetMap hiking route 14328159 · name Vernayaz -> Salvan, gare · from Vernayaz · to Salvan, gare · operator ValRando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-coude-du-rhone-from-dorenaz": {
+      "url": "https://www.openstreetmap.org/relation/17292039",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Coude du Rhône - Dorénaz",
+      "quote": "OpenStreetMap hiking route 17292039 · name Coude du Rhône - Dorénaz · from Coude du Rhône · to Dorénaz · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-passerelle-a-farinet-from-saillon": {
+      "url": "https://www.openstreetmap.org/relation/15428080",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Saillon - Passerelle à Farinet",
+      "quote": "OpenStreetMap hiking route 15428080 · name Saillon - Passerelle à Farinet · from Saillon · to Passerelle à Farinet · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-saillon-from-la-cleusette": {
+      "url": "https://www.openstreetmap.org/relation/15453126",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "La Cleusette - Saillon",
+      "quote": "OpenStreetMap hiking route 15453126 · name La Cleusette - Saillon · from La Cleusette · to Saillon · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-durnand-bemont-from-le-borgeaud": {
+      "url": "https://www.openstreetmap.org/relation/13918493",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Le Borgeaud > Bémont",
+      "quote": "OpenStreetMap hiking route 13918493 · name Le Borgeaud > Bémont · from Le Borgeaud · to Bémont · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-bemont-from-bovernier": {
+      "url": "https://www.openstreetmap.org/relation/13938703",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Bovernier - Village > Bémont",
+      "quote": "OpenStreetMap hiking route 13938703 · name Bovernier - Village > Bémont · from Bovernier - Village · to Bémont · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-les-moulins-from-etiez": {
+      "url": "https://www.openstreetmap.org/relation/13747425",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Etiez > Les Moulins",
+      "quote": "OpenStreetMap hiking route 13747425 · name Etiez > Les Moulins · from Etiez · to Les Moulins · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-bovine-from-plan-de-lau": {
+      "url": "https://www.openstreetmap.org/relation/19539374",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Plan de l'Au > Bovine",
+      "quote": "OpenStreetMap hiking route 19539374 · name Plan de l'Au > Bovine · from Plan de l'Au · to Bovine · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-les-shlerondes-from-sarreyer": {
+      "url": "https://www.openstreetmap.org/relation/20971662",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Sarreyer – Les Shlérondes",
+      "quote": "OpenStreetMap hiking route 20971662 · from Sarreyer p1238 · to Les Shlerondes p1962 · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-planajeur-from-les-granges": {
+      "url": "https://www.openstreetmap.org/relation/21736567",
+      "publisher": "ValRando, as mapped on OpenStreetMap",
+      "name": "Les Granges -> Planajeur",
+      "quote": "OpenStreetMap hiking route 21736567 · name Les Granges -> Planajeur · from Les Granges · to Planajeur · operator ValRando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-sommet-des-vignes-from-la-batiaz": {
+      "url": "https://www.openstreetmap.org/relation/13453116",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "La Bâtiaz – Sommet des Vignes",
+      "quote": "OpenStreetMap hiking route 13453116 · from La Bâtiaz · to Sommet des Vignes · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-chemin-dessous-from-martigny": {
+      "url": "https://www.openstreetmap.org/relation/13902909",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Chemin-Dessous > Amphithéâtre",
+      "quote": "OpenStreetMap hiking route 13902909 · name Chemin-Dessous > Amphithéâtre · from Chemin-Dessous · to Amphithéâtre · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-wysswasser-path-from-fiesch": {
+      "url": "https://www.openstreetmap.org/relation/19729973",
+      "publisher": "Wanderland Schweiz, as mapped on OpenStreetMap",
+      "name": "Wysswasser Weg",
+      "quote": "OpenStreetMap hiking route 19729973 · name Wysswasser Weg · ref 257 · from Fiesch Bahnhof · to Fieschertal (Dorfplatz Bushaltestelle) · operator Wanderland Schweiz · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-la-garde-from-la-douay": {
+      "url": "https://www.openstreetmap.org/relation/13907273",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "La Garde > La Douay",
+      "quote": "OpenStreetMap hiking route 13907273 · name La Garde > La Douay · from La Garde · to La Douay · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-les-avants-narcissus-path": {
+      "url": "https://www.openstreetmap.org/relation/1179776",
+      "publisher": "Narcisses Riviera, as mapped on OpenStreetMap",
+      "name": "Chemin des Narcisses",
+      "quote": "OpenStreetMap hiking route 1179776 · name Chemin des Narcisses · ref 133 · from Les Avants · to Les Avants · operator Narcisses Riviera · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "swiss-la-crevasse-from-col-des-planches": {
+      "url": "https://www.openstreetmap.org/relation/14000020",
+      "publisher": "Valrando, as mapped on OpenStreetMap",
+      "name": "Col des Planches > La Crevasse",
+      "quote": "OpenStreetMap hiking route 14000020 · name Col des Planches > La Crevasse · from Col des Planches · to La Crevasses · operator Valrando · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T12:00:00.000Z"
+    },
+    "fresach-path-1781-palnock": {
+      "url": "https://www.openstreetmap.org/relation/11960977",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Amberg – Palnock",
+      "quote": "ÖAV Villach · Weg 178-1 · -1 Amberg - Palnock",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "reichenau-path-seebachrunde-seebachrunde": {
+      "url": "https://www.openstreetmap.org/relation/13278858",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Waidach",
+      "quote": "Gemeinde Ebene Reichenau · Weg Seebachrunde · Seebachrunde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "lesachtal-path-441-kreuthner-hutte": {
+      "url": "https://www.openstreetmap.org/relation/15488725",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Niedergail – Kreuthner Hütte",
+      "quote": "ÖAV Austria · Weg 441 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "fresach-path-189-gingerhutte": {
+      "url": "https://www.openstreetmap.org/relation/15509292",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mooswald – Gingerhütte",
+      "quote": "ÖAV Villach · Weg 189 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "ferndorf-path-1901-neugartenhutte": {
+      "url": "https://www.openstreetmap.org/relation/15509328",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gschriet – Neugartenhütte",
+      "quote": "ÖAV Villach · Weg 190-1 · -1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "bad-bleiberg-path-288a-schwandnock": {
+      "url": "https://www.openstreetmap.org/relation/15509474",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Kadutschen – Schwandnock",
+      "quote": "ÖAV Villach · Weg 288A ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "weissensee-path-28-naggler-alm": {
+      "url": "https://www.openstreetmap.org/relation/15532556",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Naggl – Naggler Alm",
+      "quote": "ÖAV · Weg 28 · Naggl – Naggler Alm",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "sankt-paul-im-lavanttal-path-336-sternitzkreuz": {
+      "url": "https://www.openstreetmap.org/relation/15590624",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "St. Paul im Lavanttal – Sternitzkreuz",
+      "quote": "Alpenverein Wolfsberg · Weg 336 · Sternitzkreuz – St. Paul im Lavanttal Stift",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "sankt-paul-im-lavanttal-path-336a-unterhaus": {
+      "url": "https://www.openstreetmap.org/relation/15590626",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "St. Paul im Lavanttal – Unterhaus",
+      "quote": "Alpenverein Wolfsberg · Weg 336A ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "wolfsberg-path-334-wolfsberger-hutte": {
+      "url": "https://www.openstreetmap.org/relation/15686432",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gießlhütte – Wolfsberger Hütte",
+      "quote": "ÖAV Wolfsberg · Weg 334 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eberstein-path-342-wolfsberger-hutte": {
+      "url": "https://www.openstreetmap.org/relation/15686494",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Druckerhütte – Wolfsberger Hütte",
+      "quote": "ÖAV Wolfsberg · Weg 342 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "mortschach-path-152-glocknerblick": {
+      "url": "https://www.openstreetmap.org/relation/16086721",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sadnighaus – Glocknerblick",
+      "quote": "ÖAV Grosskirchheim · Weg 152 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eberstein-path-5d-speikkogel": {
+      "url": "https://www.openstreetmap.org/relation/16546387",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pöllinger Hütte – Speikkogel",
+      "quote": "ÖAV Wolfsberg · Weg 5d ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eisenkappel-vellach-path-627-zingerc": {
+      "url": "https://www.openstreetmap.org/relation/16758303",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Trögern – Žingerc",
+      "quote": "ÖTK Sektion Südkärnten · Weg 627 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eberstein-path-339-felsenkreuz": {
+      "url": "https://www.openstreetmap.org/relation/16804941",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gasthaus Jauntalblick – Felsenkreuz",
+      "quote": "ÖAV Wolfsberg · Weg 339 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "feistritz-im-rosental-path-660-oreinzasattel": {
+      "url": "https://www.openstreetmap.org/relation/16833914",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sinacher Straße, Feistritz im Rosental – Oreinzasattel",
+      "quote": "ÖAV Klagenfurt · Weg 660 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
+      "url": "https://www.openstreetmap.org/relation/1721130",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tröpolach – Kirche St. Leonhard",
+      "quote": "TIB Stadtgemeinde Hermagor - Pressegger See · Weg 27 · Tröpolach - Kirche St. Leonhard",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
+      "url": "https://www.openstreetmap.org/relation/1951075",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bricciusweg – Kachlmoor",
+      "quote": "Nationalpark Hohe Tauern · Weg Naturlehrweg Gößnitzfall - Kachlmoor · Naturlehrweg Gößnitzfall - Kachlmoor",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "bad-kleinkirchheim-path-1591-falkertscharte": {
+      "url": "https://www.openstreetmap.org/relation/19381340",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Falkertsee – Falkertscharte",
+      "quote": "Österreichischer Alpenverein Sektion Feldkirchen · Weg 1591 · Falkertsee – Falkertscharte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "huttenberg-path-g-geierkogel": {
+      "url": "https://www.openstreetmap.org/relation/179843",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Klippitztörl – Geierkogel",
+      "quote": "Wolfsberg · Weg G · Geierkogelrunde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "sankt-paul-im-lavanttal-path-335-eis": {
+      "url": "https://www.openstreetmap.org/relation/282406",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "St. Martin – Eis",
+      "quote": "Alpenverein Wolfsberg · Weg 335 · St. Martin – ehemaliger Bhf. Eis/Ruden",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "mortschach-path-151-schobertorl": {
+      "url": "https://www.openstreetmap.org/relation/3787162",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sadnighaus – Schobertörl",
+      "quote": "ÖAV Grosskirchheim · Weg 151 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "malta-path-557-stubeck": {
+      "url": "https://www.openstreetmap.org/relation/3984590",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Maltaberg – Stubeck",
+      "quote": "ÖAV Gmünd · Weg 557 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "malta-path-555-frido-kordon-hutte": {
+      "url": "https://www.openstreetmap.org/relation/4017522",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Maltaberg – Frido-Kordon-Hütte",
+      "quote": "ÖAV · Weg 555 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "klagenfurt-am-worthersee-path-44-predigtstuhl": {
+      "url": "https://www.openstreetmap.org/relation/4834647",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Klagenfurt-St. Ruprecht – Predigtstuhl",
+      "quote": "Stadtgarten Klagenfurt · Weg 44 · Zwanzigerberg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "mallnitz-path-521-auernigbodenhutte": {
+      "url": "https://www.openstreetmap.org/relation/5171950",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mallnitz-Seebachtal – Auernigbodenhütte",
+      "quote": "ÖAV Mallnitz · Weg 521 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eisenkappel-vellach-path-645-preverniksattel": {
+      "url": "https://www.openstreetmap.org/relation/5575465",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Rechberg – Preverniksattel",
+      "quote": "ÖTK · Weg 645 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "albeck-path-14-schloss-albeck-gurk": {
+      "url": "https://www.openstreetmap.org/relation/6190635",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sirnitz – Gurk",
+      "quote": "Gemeinde Sirnitz · Weg 14 · Kneippweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-18-brusn-brunnl": {
+      "url": "https://www.openstreetmap.org/relation/8335381",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pressegger See – Brusn-Brünnl",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 18 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-12-pressegger-see": {
+      "url": "https://www.openstreetmap.org/relation/8336481",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hermagor – Pressegger See",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 12 · Hermagor - Khünburg - Pressegger See",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-72-micheldorf": {
+      "url": "https://www.openstreetmap.org/relation/8337595",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Obervellach – Micheldorf",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 72 · Waldweg Egg - Obervellach",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-10-radnig": {
+      "url": "https://www.openstreetmap.org/relation/8343374",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hermagor – Radnig",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 10 · Hermagor - Radnig",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "keutschach-am-see-path-w17-pyramidenkogel": {
+      "url": "https://www.openstreetmap.org/relation/10955042",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Reifnitz – Pyramidenkogel",
+      "quote": "Wörthersee Tourismus · Weg W17 · Pyramidenkogelweg Reifnitz",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
     "soelden-path-brunnenbergalm": {
       "url": "https://www.openstreetmap.org/relation/12095728",
       "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of the Tyrol, waymarked path network, as mapped in OpenStreetMap",

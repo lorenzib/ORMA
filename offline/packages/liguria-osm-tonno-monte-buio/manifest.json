@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-tonno-monte-buio",
   "name": "Tonno to Monte Buio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:34:34.730Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.744Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 292927,
+  "packageBytes": 293234,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.5687,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tonno to Monte Buio safety information",
       "url": "safety.json",
-      "bytes": 1533,
-      "sha256": "3cd0909782b0c3d7277a7e1efa5c31951fa89c279073097b02749d70ab46b82b"
+      "bytes": 1840,
+      "sha256": "a176ddde142c6ceb8a4d85a6804d3b3085143011b7943325fb4b90dc779fad9e"
     }
   ]
 }

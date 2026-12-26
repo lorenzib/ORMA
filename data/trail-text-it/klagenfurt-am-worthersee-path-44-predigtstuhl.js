@@ -1,0 +1,16 @@
+// klagenfurt-am-worthersee-path-44-predigtstuhl in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 44 from Klagenfurt-St. Ruprecht on the edge of Klagenfurt, up through woods and clearings, past Hirschensprung, to Predigtstuhl, and back the same way": "il sentiero 44 da Klagenfurt-St. Ruprecht ai margini di Klagenfurt, su tra boschi e radure, oltre Hirschensprung, fino a Predigtstuhl, e ritorno per la stessa via",
+  "Path 44 from Klagenfurt-St. Ruprecht through woods and clearings, past Hirschensprung, to Predigtstuhl at about 661 m: 12.5 km there and back with 334 m of climb, about 4 h.": "Il sentiero 44 da Klagenfurt-St. Ruprecht tra boschi e radure, oltre Hirschensprung, fino a Predigtstuhl a circa 661 m: 12,5 km andata e ritorno con 334 m di dislivello, circa 4 h.",
+  "Start at Klagenfurt-St. Ruprecht: 6.3 km and about 280 m of climbing to Predigtstuhl, then the same way back, about 4 h in all, measured by ORMA.": "Parti da Klagenfurt-St. Ruprecht: 6,3 km e circa 280 m di salita fino a Predigtstuhl, poi ritorno per la stessa via, circa 4 h in tutto, misurate da ORMA.",
+  "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
+  "About 1.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "The car park at Klagenfurt-St. Ruprecht": "Il parcheggio di Klagenfurt-St. Ruprecht",
+  "A wide plain with fields, ponds and town buildings stretches to blue hills, seen from a wooded edge": "Un'ampia pianura con campi, laghetti ed edifici fino a colline azzurre, vista dal margine di un bosco",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at the car park at Klagenfurt-St. Ruprecht (about 439 m), where path 44 begins.": "Parti dal parcheggio di Klagenfurt-St. Ruprecht (circa 439 m), dove inizia il sentiero 44.",
+  "Follow the waymark signs for path 44 towards Predigtstuhl. On the way the path passes Hirschensprung after about 2.7 km. It reaches Predigtstuhl (about 661 m) after 6.3 km. Come back the same way.": "Segui i segnavia del sentiero 44 in direzione Predigtstuhl. Lungo il percorso il sentiero passa per Hirschensprung dopo circa 2,7 km. Arriva a Predigtstuhl (circa 661 m) dopo 6,3 km. Torna per la stessa via.",
+  "44 signs from Klagenfurt-St. Ruprecht; past Hirschensprung; on to Predigtstuhl; back the same way.": "Segnavia 44 da Klagenfurt-St. Ruprecht; oltre Hirschensprung; fino a Predigtstuhl; ritorno per la stessa via.",
+  "The view over Klagenfurt from the Predigtstuhl, in May": "La vista su Klagenfurt dal Predigtstuhl, a maggio"
+});

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Ricou, Monestier-de-Clermont, where the waymarked path starts": "Le Ricou, Monestier-de-Clermont, dove parte il sentiero segnato",
-  "Route map of Les Châtaigniers from Le Ricou: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Ricou a Les Châtaigniers: il tracciato e la salita, disegnati da ORMA",
+  "A leaf-covered woodland track among tall beeches with fresh green leaves": "Un sentiero coperto di foglie tra alti faggi con foglie verdi appena spuntate",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Ricou (Monestier-de-Clermont), at about 881 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Ricou (Monestier-de-Clermont), a circa 881 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Châtaigniers. The path climbs about 100 m to Les Châtaigniers, at about 977 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Châtaigniers. Si sale di circa 100 m fino a Les Châtaigniers, a circa 977 m. Torna per la stessa via.",
   "The waymarked path signs at Le Ricou; Les Châtaigniers; back the same way.": "Segnavia del sentiero segnato a Le Ricou; Les Châtaigniers; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Beech wood below the Col de Fraisse, near the walk": "Faggeta sotto il Col de Fraisse, vicino al percorso"
 });

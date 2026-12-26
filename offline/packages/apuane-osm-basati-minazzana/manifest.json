@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-basati-minazzana",
   "name": "Basati to Minazzana",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:50:12.313Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.233Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 299613,
@@ -233,7 +233,7 @@
       "label": "Basati to Minazzana safety information",
       "url": "safety.json",
       "bytes": 1549,
-      "sha256": "2c7c0a5d7a49029c84f6ddcf3d5217f1d686f32af0f91a745006e69dd101b9c3"
+      "sha256": "d7e88259c5d634b27dd2a09bdcccd7e83ff6be77f254d65f40b191b35b0b7c57"
     }
   ]
 }

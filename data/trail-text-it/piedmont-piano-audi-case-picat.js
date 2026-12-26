@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 23% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Piano Audi, Corio, where CAI path 411B starts": "Piano Audi, Corio, dove parte il sentiero CAI 411B",
-  "A waterfall tumbling over rocks through bright green woods": "Una cascata che scende tra le rocce in un bosco verde",
+  "Route map of Case Picat from Piano Audi: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Piano Audi alle Case Picat: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Piano Audi (Corio), at about 870 m. The red and white signs for CAI path 411B start here.": "Parti dal Piano Audi (Corio), a circa 870 m. Qui partono i segnavia bianco-rossi del sentiero CAI 411B.",
   "Follow the signs for CAI path 411B past Cappella della Consolata and Case Borello to Case Picat. Come back the same way.": "Segui i segnavia del sentiero CAI 411B passando per Cappella della Consolata e Case Borello fino alle Case Picat. Torna per la stessa via.",
   "CAI path 411B signs at Piano Audi; Cappella della Consolata; Case Borello; Case Picat; back the same way.": "Segnavia del sentiero CAI 411B al Piano Audi; Cappella della Consolata; Case Borello; Case Picat; ritorno per la stessa via.",
-  "The Pian Audi waterfall, near the walk": "La cascata di Pian Audi, vicino al percorso"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

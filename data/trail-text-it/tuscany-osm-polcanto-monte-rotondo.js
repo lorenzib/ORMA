@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Polcanto, where path 303 starts": "Polcanto, dove parte il sentiero 303",
   "Route map of Polcanto to Monte Rotondo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Polcanto al Monte Rotondo: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Polcanto. Path 303 starts here: follow its red and white waymarks.": "Parti da Polcanto. Il sentiero 303 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 303 to Monte Rotondo. Come back the same way.": "Segui i segnavia del sentiero 303 fino al Monte Rotondo. Torna per la stessa via.",
   "Path 303 waymarks from Polcanto; Monte Rotondo; back the same way.": "Segnavia del sentiero 303 da Polcanto; Monte Rotondo; ritorno per la stessa via.",

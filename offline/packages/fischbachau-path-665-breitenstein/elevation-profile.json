@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fischbachau-path-665-breitenstein",
+  "distanceKm": 8.9,
+  "ascentM": 717,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 864
+    },
+    {
+      "km": 0.7,
+      "elev": 967
+    },
+    {
+      "km": 1.4,
+      "elev": 1036
+    },
+    {
+      "km": 2,
+      "elev": 1160
+    },
+    {
+      "km": 2.7,
+      "elev": 1263
+    },
+    {
+      "km": 3.4,
+      "elev": 1361
+    },
+    {
+      "km": 4.1,
+      "elev": 1521
+    },
+    {
+      "km": 4.5,
+      "elev": 1582
+    },
+    {
+      "km": 4.6,
+      "elev": 1556
+    },
+    {
+      "km": 5.3,
+      "elev": 1413
+    },
+    {
+      "km": 6,
+      "elev": 1286
+    },
+    {
+      "km": 6.7,
+      "elev": 1192
+    },
+    {
+      "km": 7.3,
+      "elev": 1077
+    },
+    {
+      "km": 8,
+      "elev": 996
+    },
+    {
+      "km": 8.7,
+      "elev": 899
+    },
+    {
+      "km": 8.9,
+      "elev": 864
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-vergemoli-le-rocchette-loop",
   "name": "Vergemoli to Le Rocchette",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:59:31.913Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:10.696Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 360786,
@@ -233,7 +233,7 @@
       "label": "Vergemoli to Le Rocchette safety information",
       "url": "safety.json",
       "bytes": 1580,
-      "sha256": "fe9b01f227909393f2eb4fd0cb815ddaa0eba646489e1b41c236c9bab0372ed1"
+      "sha256": "e4625dd995d21baaaf688d96b006c84bbbf2d9791f8db133c83c0c86308602b6"
     }
   ]
 }

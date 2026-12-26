@@ -41,11 +41,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "achenkirch-path-oberau-kaserstattalm": {
-      "hours": 1.3,
-      "noSunShare": 0.2,
-      "points": 20
-    },
     "acquafondata-osmcai-140-monte-monna-acquafondata": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -2570,16 +2565,6 @@
       "hours": 6.7,
       "noSunShare": 0,
       "points": 20
-    },
-    "assling-path-15-kontriner-kaser": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "assling-path-21-assling": {
-      "hours": 1.5,
-      "noSunShare": 0.21,
-      "points": 19
     },
     "attimis-path-a11-sentiero-dei-folletti": {
       "hours": 7.6,
@@ -5106,11 +5091,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
-      "hours": 4.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "fvg-anello-casera-vas-monte-buoi": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -5424,16 +5404,6 @@
     "geotrek-937542": {
       "hours": 1.7,
       "noSunShare": 0.3,
-      "points": 20
-    },
-    "gerlos-path-4-seestuberl": {
-      "hours": 2.3,
-      "noSunShare": 0.2,
-      "points": 20
-    },
-    "gerlos-path-6-grundhaus": {
-      "hours": 1.9,
-      "noSunShare": 0,
       "points": 20
     },
     "gioia-dei-marsi-osmcai-481-fonte-di-vico": {
@@ -7689,16 +7659,6 @@
     "itri-osmcai-949-santuario-madonna-della-civita": {
       "hours": 6.5,
       "noSunShare": 0,
-      "points": 20
-    },
-    "kartitsch-path-463-oberer-stuckensee": {
-      "hours": 2.1,
-      "noSunShare": 0.2,
-      "points": 20
-    },
-    "kartitsch-path-465-tscharre": {
-      "hours": 0.8,
-      "noSunShare": 0.5,
       "points": 20
     },
     "katschberg-herzerlweg": {
@@ -12851,11 +12811,6 @@
       "noSunShare": 0.2,
       "points": 20
     },
-    "matrei-in-osttirol-path-512-grunsee": {
-      "hours": 4.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "mavignola-valchestria": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -13095,11 +13050,6 @@
       "hours": 7.2,
       "noSunShare": 0,
       "points": 19
-    },
-    "nussdorf-debant-path-lienzer-hutte": {
-      "hours": 4.6,
-      "noSunShare": 0,
-      "points": 20
     },
     "nuvolau": {
       "hours": 6.6,
@@ -22531,21 +22481,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "schmirn-path-64-schmirner-berg": {
-      "hours": 5.1,
-      "noSunShare": 0,
-      "points": 17
-    },
-    "schonberg-im-stubaital-path-stollensteig-kirchbrucke": {
-      "hours": 4.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "schwendau-path-2c-gasthaus-zimmereben": {
-      "hours": 2.9,
-      "noSunShare": 0,
-      "points": 8
-    },
     "seceda": {
       "hours": 7,
       "noSunShare": 0,
@@ -22786,11 +22721,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "soelden-path-brunnenbergalm": {
-      "hours": 4,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "sonnino-osmcai-502-fontana-la-savia": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -22989,11 +22919,6 @@
     "tegernsee-riederstein": {
       "hours": 4.8,
       "noSunShare": 0.15,
-      "points": 20
-    },
-    "telfes-im-stubai-path-leithensteig-gallhof": {
-      "hours": 5.7,
-      "noSunShare": 0,
       "points": 20
     },
     "telve-sat-e310a-malga-cadinello-alta": {
@@ -24241,11 +24166,6 @@
       "noSunShare": 0.3,
       "points": 20
     },
-    "untertilliach-path-457-mitterkar-biwak": {
-      "hours": 0.9,
-      "noSunShare": 0.6,
-      "points": 20
-    },
     "val-borbera-monte-giarolo": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -25146,11 +25066,6 @@
       "noSunShare": 0.4,
       "points": 20
     },
-    "volders-path-largoz": {
-      "hours": 4.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "voltago-agordino-cai-bl772-malga-luna": {
       "hours": 2.3,
       "noSunShare": 0.2,
@@ -25299,11 +25214,6 @@
     "wildschoenau-niederau-foisching": {
       "hours": 4.6,
       "noSunShare": 0,
-      "points": 20
-    },
-    "wildschonau-path-19-rosskopfhutte": {
-      "hours": 2.7,
-      "noSunShare": 0.2,
       "points": 20
     },
     "winter-carezza-baita-haeusler-sam": {

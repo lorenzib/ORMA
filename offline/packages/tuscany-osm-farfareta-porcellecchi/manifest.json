@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-farfareta-porcellecchi",
   "name": "Farfareta to Porcellecchi",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:35:53.257Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.665Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 618647,
@@ -233,7 +233,7 @@
       "label": "Farfareta to Porcellecchi safety information",
       "url": "safety.json",
       "bytes": 1736,
-      "sha256": "b0b8b7464aced2d8c475adecc9656636ddd30775a7517c52f28e65ee85af5f10"
+      "sha256": "e9079bbaf76cb741b4ae06cc17072350b6a15809581690175ee719023324bfbb"
     }
   ]
 }

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Santa Maria, Fobello, where waymarked path 517 starts": "Santa Maria, Fobello, dove parte il sentiero 517",
-  "Route map of Colle di Baranca from Santa Maria: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santa Maria al Colle di Baranca: il tracciato e la salita, disegnati da ORMA",
+  "The roofless stone ruin of a large house on a green meadow, with cloudy rocky mountains behind": "Il rudere in pietra senza tetto di una grande casa su un prato verde, con montagne rocciose tra le nuvole",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Santa Maria (Fobello), at about 1,118 m. The red and white signs for waymarked path 517 start here.": "Parti da Santa Maria (Fobello), a circa 1.118 m. Qui partono i segnavia bianco-rossi del sentiero 517.",
   "Follow the signs for waymarked path 517 past Madonna, Alpe Catolino, Cascata dei Pissoni and Lago Baranca to Colle di Baranca. Come back the same way.": "Segui i segnavia del sentiero 517 passando per Madonna, Alpe Catolino, Cascata dei Pissoni e Lago Baranca fino al Colle di Baranca. Torna per la stessa via.",
   "Waymarked path 517 signs at Santa Maria; Madonna; Alpe Catolino; Cascata dei Pissoni; Lago Baranca; Colle di Baranca; back the same way.": "Segnavia del sentiero 517 a Santa Maria; Madonna; Alpe Catolino; Cascata dei Pissoni; Lago Baranca; Colle di Baranca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruins of Villa Aprilia, near the walk": "I ruderi di Villa Aprilia, vicino al percorso"
 });

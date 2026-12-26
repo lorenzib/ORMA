@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Acquabianca, where path 605C starts": "Acquabianca, dove parte il sentiero 605C",
   "Route map of Acquabianca to Ca’ Batin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Acquabianca a Ca’ Batin: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Acquabianca. Path 605C starts here: follow its red and white waymarks.": "Parti da Acquabianca. Il sentiero 605C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 605C to Ca’ Batin. Come back the same way.": "Segui i segnavia del sentiero 605C fino a Ca’ Batin. Torna per la stessa via.",
   "Path 605C waymarks from Acquabianca; Ca’ Batin; back the same way.": "Segnavia del sentiero 605C da Acquabianca; Ca’ Batin; ritorno per la stessa via.",

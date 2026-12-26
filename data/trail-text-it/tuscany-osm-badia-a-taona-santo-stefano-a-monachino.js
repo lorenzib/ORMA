@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Badia a Taona, where path 117 starts": "Badia a Taona, dove parte il sentiero 117",
   "Rounded green hills rise behind a grassy path, ferns and trees under a blue sky.": "Colline verdi e arrotondate dietro un sentiero erboso, felci e alberi sotto un cielo azzurro.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Badia a Taona. Path 117 starts here: follow its red and white waymarks.": "Parti dalla Badia a Taona. Il sentiero 117 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 117 to Santo Stefano a Monachino. Come back the same way.": "Segui i segnavia del sentiero 117 fino a Santo Stefano a Monachino. Torna per la stessa via.",
   "Path 117 waymarks from Badia a Taona; Santo Stefano a Monachino; back the same way.": "Segnavia del sentiero 117 dalla Badia a Taona; Santo Stefano a Monachino; ritorno per la stessa via.",

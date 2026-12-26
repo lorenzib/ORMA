@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-monte-farno-tribulina-di-guazza",
   "name": "Monte Farno to Tribulina di Guazza",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:09:18.377Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.039Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 388642,
@@ -233,7 +233,7 @@
       "label": "Monte Farno to Tribulina di Guazza safety information",
       "url": "safety.json",
       "bytes": 1598,
-      "sha256": "f2181baec8ae7a40515b68dd017d72a6e1e429cb8d9d8635550fc1e7cce0e801"
+      "sha256": "f7e3417b8e6cc52a67d61eb436288b616598fcbe28e2175a7011cc69c1988d27"
     }
   ]
 }

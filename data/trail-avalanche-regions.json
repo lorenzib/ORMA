@@ -18,13 +18,6 @@
     "CH"
   ],
   "trails": {
-    "achenkirch-path-oberau-kaserstattalm": {
-      "regions": [
-        "AT-07-04",
-        "AT-07-04-02"
-      ],
-      "highPoint": 1437
-    },
     "agordo-cai-bl553-case-campon": {
       "regions": [
         "IT-34-BL-01"
@@ -1652,18 +1645,6 @@
         "IT-34-VI-01"
       ],
       "highPoint": 2060
-    },
-    "assling-path-15-kontriner-kaser": {
-      "regions": [
-        "AT-07-27"
-      ],
-      "highPoint": 1937
-    },
-    "assling-path-21-assling": {
-      "regions": [
-        "AT-07-27"
-      ],
-      "highPoint": 1098
     },
     "attimis-path-a11-sentiero-dei-folletti": {
       "regions": [
@@ -3771,13 +3752,6 @@
       ],
       "highPoint": 1131
     },
-    "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
-      "regions": [
-        "AT-07-14",
-        "AT-07-14-04"
-      ],
-      "highPoint": 1374
-    },
     "fvg-anello-casera-vas-monte-buoi": {
       "regions": [
         "IT-36-UD-02"
@@ -3964,22 +3938,6 @@
         "IT-32-TN-03"
       ],
       "highPoint": 1571
-    },
-    "gerlos-path-4-seestuberl": {
-      "regions": [
-        "AT-07-17",
-        "AT-07-17-01",
-        "AT-07-23",
-        "AT-07-23-01"
-      ],
-      "highPoint": 1423
-    },
-    "gerlos-path-6-grundhaus": {
-      "regions": [
-        "AT-07-23",
-        "AT-07-23-01"
-      ],
-      "highPoint": 1686
     },
     "gionghi-baita-belem-belvedere": {
       "regions": [
@@ -4321,20 +4279,6 @@
         "IT-32-TN-03"
       ],
       "highPoint": 1372
-    },
-    "kartitsch-path-463-oberer-stuckensee": {
-      "regions": [
-        "AT-07-29",
-        "AT-07-29-01"
-      ],
-      "highPoint": 2039
-    },
-    "kartitsch-path-465-tscharre": {
-      "regions": [
-        "AT-07-29",
-        "AT-07-29-01"
-      ],
-      "highPoint": 1928
     },
     "katschberg-herzerlweg": {
       "regions": [
@@ -9112,12 +9056,6 @@
       ],
       "highPoint": 1568
     },
-    "matrei-in-osttirol-path-512-grunsee": {
-      "regions": [
-        "AT-07-24"
-      ],
-      "highPoint": 2244
-    },
     "mavignola-valchestria": {
       "regions": [
         "IT-32-TN-01",
@@ -9310,12 +9248,6 @@
         "IT-32-TN-06"
       ],
       "highPoint": 1166
-    },
-    "nussdorf-debant-path-lienzer-hutte": {
-      "regions": [
-        "AT-07-28"
-      ],
-      "highPoint": 1971
     },
     "nuvolau": {
       "regions": [
@@ -17041,26 +16973,6 @@
       ],
       "highPoint": 1586
     },
-    "schmirn-path-64-schmirner-berg": {
-      "regions": [
-        "AT-07-15"
-      ],
-      "highPoint": 1672
-    },
-    "schonberg-im-stubaital-path-stollensteig-kirchbrucke": {
-      "regions": [
-        "AT-07-14",
-        "AT-07-14-04",
-        "AT-07-14-05"
-      ],
-      "highPoint": 909
-    },
-    "schwendau-path-2c-gasthaus-zimmereben": {
-      "regions": [
-        "AT-07-16"
-      ],
-      "highPoint": 816
-    },
     "seceda": {
       "regions": [
         "IT-32-BZ-18",
@@ -17295,12 +17207,6 @@
       ],
       "highPoint": 1111
     },
-    "soelden-path-brunnenbergalm": {
-      "regions": [
-        "AT-07-22"
-      ],
-      "highPoint": 1956
-    },
     "soraga-di-fassa-sat-e571-col-da-la-polenta": {
       "regions": [
         "IT-32-TN-09",
@@ -17483,13 +17389,6 @@
         "DE-BY-42"
       ],
       "highPoint": 1197
-    },
-    "telfes-im-stubai-path-leithensteig-gallhof": {
-      "regions": [
-        "AT-07-14",
-        "AT-07-14-04"
-      ],
-      "highPoint": 983
     },
     "telve-sat-e310a-malga-cadinello-alta": {
       "regions": [
@@ -17938,13 +17837,6 @@
         "DE-BY-20"
       ],
       "highPoint": 1573
-    },
-    "untertilliach-path-457-mitterkar-biwak": {
-      "regions": [
-        "AT-07-29",
-        "AT-07-29-01"
-      ],
-      "highPoint": 1943
     },
     "val-campelle-rifugio-caldenave": {
       "regions": [
@@ -18966,12 +18858,6 @@
       ],
       "highPoint": 2159
     },
-    "volders-path-largoz": {
-      "regions": [
-        "AT-07-15"
-      ],
-      "highPoint": 2178
-    },
     "voltago-agordino-cai-bl772-malga-luna": {
       "regions": [
         "IT-34-BL-01"
@@ -19181,13 +19067,6 @@
         "AT-07-17-01"
       ],
       "highPoint": 1068
-    },
-    "wildschonau-path-19-rosskopfhutte": {
-      "regions": [
-        "AT-07-17",
-        "AT-07-17-01"
-      ],
-      "highPoint": 1478
     },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [

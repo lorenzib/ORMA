@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-baux-le-peyssier",
   "name": "Serre la Gerle from Le Peyssier",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.081Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T11:11:33.371Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 257793,
+  "packageBytes": 257794,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.56851,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Serre la Gerle from Le Peyssier safety information",
       "url": "safety.json",
-      "bytes": 1631,
-      "sha256": "fec203c8bf5fea2a0688abec01cc9823207975e6a5a5b3091a27ec9c378e70e4"
+      "bytes": 1632,
+      "sha256": "edddf60cdf3d8fbbe077049b9e74a6294a0e7abcabe1c0d9d833fa4850c450a4"
     }
   ]
 }

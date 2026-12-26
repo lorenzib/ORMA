@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-batie-le-roc-du-petit-essart",
   "name": "Le Roc du Petit Essart from La Bâtie",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:08:12.422Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.702Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 433039,
+  "packageBytes": 433040,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.56689,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Roc du Petit Essart from La Bâtie safety information",
       "url": "safety.json",
-      "bytes": 1610,
-      "sha256": "8c414babd70c7f487ccfe33ff385666d6d30a6ad5a37b4a9b3c35a168ccfe134"
+      "bytes": 1611,
+      "sha256": "3dfd6ad6aa392c8174303461980f1a094d441660ad9bc882185021147f7b175b"
     }
   ]
 }

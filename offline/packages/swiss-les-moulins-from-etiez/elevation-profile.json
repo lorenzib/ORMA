@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-les-moulins-from-etiez",
+  "distanceKm": 2.6,
+  "ascentM": 59,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 764
+    },
+    {
+      "km": 0.2,
+      "elev": 748
+    },
+    {
+      "km": 0.4,
+      "elev": 738
+    },
+    {
+      "km": 0.6,
+      "elev": 734
+    },
+    {
+      "km": 0.8,
+      "elev": 724
+    },
+    {
+      "km": 1,
+      "elev": 722
+    },
+    {
+      "km": 1.2,
+      "elev": 727
+    },
+    {
+      "km": 1.4,
+      "elev": 725
+    },
+    {
+      "km": 1.6,
+      "elev": 722
+    },
+    {
+      "km": 1.8,
+      "elev": 726
+    },
+    {
+      "km": 2,
+      "elev": 733
+    },
+    {
+      "km": 2.2,
+      "elev": 738
+    },
+    {
+      "km": 2.4,
+      "elev": 748
+    },
+    {
+      "km": 2.6,
+      "elev": 763
+    }
+  ]
+}

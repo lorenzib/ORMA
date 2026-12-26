@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-chandelieres-la-starfu",
   "name": "La Starfu from Les Chandelières",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:11:40.108Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.804Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 307762,
+  "packageBytes": 307763,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76079,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Starfu from Les Chandelières safety information",
       "url": "safety.json",
-      "bytes": 1737,
-      "sha256": "d11f8fdb134ebc2961cd532bb2276d6ea219f2ea31764af0be9173d6d69b247b"
+      "bytes": 1738,
+      "sha256": "892e246f4fcce61db1bab16c6ff5dfb890389750a3e06e98ac3e30c9e8731002"
     }
   ]
 }

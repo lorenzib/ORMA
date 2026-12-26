@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-coing-col-de-montaud",
   "name": "Col de Montaud from Le Coing",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:01:14.835Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.307Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 227368,
+  "packageBytes": 227367,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.23528,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de Montaud from Le Coing safety information",
       "url": "safety.json",
-      "bytes": 1581,
-      "sha256": "471647177dde23f19fe219812008e08e029fce22f42f107886dc83e7f4920900"
+      "bytes": 1580,
+      "sha256": "c191064965fd495a0be6f53db1192c791d74ed44c3716d71593fb3369be30282"
     }
   ]
 }

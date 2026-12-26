@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-lauzet-naillaud",
   "name": "Naillaud from Le Lauzet",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:34.873Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.934Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 364582,
@@ -233,7 +233,7 @@
       "label": "Naillaud from Le Lauzet safety information",
       "url": "safety.json",
       "bytes": 2073,
-      "sha256": "a46ce4d8eabfe7821fb79c3ffcd20e9f279f4769202b2c7bb689012903fbf90d"
+      "sha256": "36c5de3858e45a4bc2aaad86807c73cf4906387361e60f80b9c1f247347e29fc"
     }
   ]
 }

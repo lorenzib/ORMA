@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-le-mulina-sella-degli-scollini",
   "name": "Le Mulina to Sella degli Scollini",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:36.269Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.158Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 882139,
@@ -233,7 +233,7 @@
       "label": "Le Mulina to Sella degli Scollini safety information",
       "url": "safety.json",
       "bytes": 2051,
-      "sha256": "e1e741e0968833ca83626678e871ca5a0797cb2fd424f438301c4a817fe882f6"
+      "sha256": "6e15656ff41acff9d6480c1aaaab24c866b59df2f6a18b4b13e106f7160f0e90"
     }
   ]
 }

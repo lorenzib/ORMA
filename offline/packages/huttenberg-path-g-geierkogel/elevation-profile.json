@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "huttenberg-path-g-geierkogel",
+  "distanceKm": 9,
+  "ascentM": 287,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1640
+    },
+    {
+      "km": 0.7,
+      "elev": 1695
+    },
+    {
+      "km": 1.4,
+      "elev": 1740
+    },
+    {
+      "km": 2.1,
+      "elev": 1773
+    },
+    {
+      "km": 2.8,
+      "elev": 1810
+    },
+    {
+      "km": 3.4,
+      "elev": 1820
+    },
+    {
+      "km": 4,
+      "elev": 1872
+    },
+    {
+      "km": 4.4,
+      "elev": 1905
+    },
+    {
+      "km": 4.6,
+      "elev": 1893
+    },
+    {
+      "km": 5.3,
+      "elev": 1818
+    },
+    {
+      "km": 6,
+      "elev": 1815
+    },
+    {
+      "km": 6.7,
+      "elev": 1788
+    },
+    {
+      "km": 7.4,
+      "elev": 1766
+    },
+    {
+      "km": 8.1,
+      "elev": 1702
+    },
+    {
+      "km": 8.7,
+      "elev": 1660
+    },
+    {
+      "km": 9,
+      "elev": 1640
+    }
+  ]
+}

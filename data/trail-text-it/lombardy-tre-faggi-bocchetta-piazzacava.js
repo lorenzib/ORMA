@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Mulini, Val Brembilla, where waymarked path 592D starts": "Mulini, Val Brembilla, dove parte il sentiero 592D",
-  "Route map of Bocchetta Piazzacava from Mulini: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mulini alla Bocchetta Piazzacava: il tracciato e la salita, disegnati da ORMA",
+  "A large tree with spreading branches in a bright green wood": "Un grande albero dai rami larghi in un bosco verde e luminoso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mulini (Val Brembilla), at about 817 m. The red and white signs for waymarked path 592D start here.": "Parti da Mulini (Val Brembilla), a circa 817 m. Qui partono i segnavia bianco-rossi del sentiero 592D.",
   "Follow the signs for waymarked path 592D to Bocchetta Piazzacava. Come back the same way.": "Segui i segnavia del sentiero 592D fino alla Bocchetta Piazzacava. Torna per la stessa via.",
   "Waymarked path 592D signs at Mulini; Bocchetta Piazzacava; back the same way.": "Segnavia del sentiero 592D a Mulini; Bocchetta Piazzacava; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Large old beech tree in green woods, near the walk": "Grande faggio secolare nel bosco verde, vicino al percorso"
 });

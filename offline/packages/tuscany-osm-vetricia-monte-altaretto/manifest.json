@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vetricia-monte-altaretto",
   "name": "Vetricia to Passo dell’Altaretto",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:35:52.869Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.553Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 415246,
@@ -233,7 +233,7 @@
       "label": "Vetricia to Passo dell’Altaretto safety information",
       "url": "safety.json",
       "bytes": 1751,
-      "sha256": "29c3a57242b6cc9a52305bc37082a8b1318257b1d0a7f9211df6e16978819de5"
+      "sha256": "a02c458db56dc9cdec7319ac7445c7be723ba867dd439676badcccfb9183f245"
     }
   ]
 }

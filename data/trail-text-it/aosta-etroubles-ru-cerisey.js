@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Étroubles, where waymarked path 6C starts": "Étroubles, dove parte il sentiero 6C",
-  "Route map of Ru Cerisey from Étroubles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Étroubles al Ru Cerisey: il tracciato e la salita, disegnati da ORMA",
+  "Stone-roofed houses and a church tower below a wooded slope": "Case con tetti in pietra e un campanile sotto un versante boscoso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Étroubles, at about 1,273 m; there is a car park. The red and white signs for waymarked path 6C start here.": "Parti da Étroubles, a circa 1.273 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 6C.",
   "Follow the signs for waymarked path 6C to Ru Cerisey. Come back the same way.": "Segui i segnavia del sentiero 6C fino al Ru Cerisey. Torna per la stessa via.",
   "Waymarked path 6C signs at Étroubles; Ru Cerisey; back the same way.": "Segnavia del sentiero 6C a Étroubles; Ru Cerisey; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Étroubles below its green slope, near the walk": "Étroubles sotto il suo versante verde, vicino al percorso"
 });

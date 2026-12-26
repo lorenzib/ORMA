@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-carpaneto-la-cala",
   "name": "Carpaneto to La Calà",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:35:16.017Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.030Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 545692,
@@ -233,7 +233,7 @@
       "label": "Carpaneto to La Calà safety information",
       "url": "safety.json",
       "bytes": 1565,
-      "sha256": "bcd454e0f61a06027d5c7ec8717d3c9ffc262bd69155602dd2f6f7a9a72639ab"
+      "sha256": "df4daab5be14001aadf64d6e80b9bfeeeb2921aacba6593ac6ed41d4b3d931c9"
     }
   ]
 }

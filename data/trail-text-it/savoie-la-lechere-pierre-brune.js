@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Léchère, Valmeinier, where the waymarked path starts": "La Léchère, Valmeinier, dove parte il sentiero segnato",
-  "Route map of Pierre Brune from La Léchère: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Léchère a Pierre Brune: il tracciato e la salita, disegnati da ORMA",
+  "Green trees and bushes in front of a deep valley and high mountains": "Alberi e cespugli verdi davanti a una valle profonda e ad alte montagne",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Léchère (Valmeinier), at about 1,426 m. The yellow waymarks for the waymarked path start here.": "Parti da La Léchère (Valmeinier), a circa 1.426 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pierre Brune. The path climbs about 90 m to Pierre Brune, at about 1,517 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Pierre Brune. Si sale di circa 90 m fino a Pierre Brune, a circa 1.517 m. Torna per la stessa via.",
   "The waymarked path signs at La Léchère; Pierre Brune; back the same way.": "Segnavia del sentiero segnato a La Léchère; Pierre Brune; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Valley view near the Col du Télégraphe, near the walk": "Vista sulla valle nei pressi del Col du Télégraphe, vicino al percorso"
 });

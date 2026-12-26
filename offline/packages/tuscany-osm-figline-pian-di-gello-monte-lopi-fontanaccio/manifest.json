@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-figline-pian-di-gello-monte-lopi-fontanaccio",
   "name": "Figline (Pian di Gello) to Monte Lopi Fontanaccio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:30.723Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.707Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 443182,
@@ -233,7 +233,7 @@
       "label": "Figline (Pian di Gello) to Monte Lopi Fontanaccio safety information",
       "url": "safety.json",
       "bytes": 1682,
-      "sha256": "8468e31ee6a1a730ef9a7ad001e3e0797bacec4833417fb1b753bcbb6130147d"
+      "sha256": "78e6cb6af07aaa65cf47b2191661db2d2c164d8d654f3a94147f69be6f8e7c45"
     }
   ]
 }

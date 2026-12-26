@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-poscante-canto-alto",
   "name": "Poscante to Canto Alto",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:33:06.359Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.343Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 679930,
@@ -233,7 +233,7 @@
       "label": "Poscante to Canto Alto safety information",
       "url": "safety.json",
       "bytes": 2011,
-      "sha256": "707a3e72c666398f9222793e709c231312db45604d013be7be62773ed6ea45f0"
+      "sha256": "4024f9b354a725d041e1e87d0b6d872ff984779f25e11e7466718260fa5059c5"
     }
   ]
 }

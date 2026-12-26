@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-selvola-rocchetta-di-selvola",
   "name": "Selvola to Rocchetta di Selvola",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:46:53.968Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.450Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 322715,
@@ -233,7 +233,7 @@
       "label": "Selvola to Rocchetta di Selvola safety information",
       "url": "safety.json",
       "bytes": 1577,
-      "sha256": "f8ce14404cc461bb84e965e6eaa77092b853fffb9b32624aa139ac14c6dd455c"
+      "sha256": "48df87ff565d40ebc83aacdbef19f876eeb9f5213268b879881ab1ee76e7a9b6"
     }
   ]
 }

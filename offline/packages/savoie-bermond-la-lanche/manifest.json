@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-bermond-la-lanche",
   "name": "La Lanche from Bermond",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:20:33.978Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.056Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 341089,
@@ -233,7 +233,7 @@
       "label": "La Lanche from Bermond safety information",
       "url": "safety.json",
       "bytes": 1604,
-      "sha256": "a568cda4d8e337b0e3a917802b52f376c3587c44d124ea2622dba3652172c7df"
+      "sha256": "cfab734991816a5129e969dccff7b68e83da1d84443fcb0cffabab221a58e96c"
     }
   ]
 }

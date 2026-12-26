@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-meati-sacrario-della-romagna",
   "name": "Meati to Sacrario della Romagna",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:36:54.892Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.022Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 528949,
@@ -233,7 +233,7 @@
       "label": "Meati to Sacrario della Romagna safety information",
       "url": "safety.json",
       "bytes": 1571,
-      "sha256": "5c3ad5ea390373b55eba22c8033662db888c1628d6234e2fd3c53182db631336"
+      "sha256": "f5056fcd7964c3b27356d4f8200002febb50961a5f49e04b1b577d5e5342230e"
     }
   ]
 }

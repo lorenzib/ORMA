@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Sant'Antonino di Susa, where waymarked path 505 starts": "Sant'Antonino di Susa, dove parte il sentiero 505",
-  "Route map of Cima di Presa Vecchia from Sant'Antonino di Susa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sant'Antonino di Susa alla Cima di Presa Vecchia: il tracciato e la salita, disegnati da ORMA",
+  "A village on a green valley floor below wooded mountains": "Un paese in un fondovalle verde sotto montagne boscose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Sant'Antonino di Susa, at about 384 m. The red and white signs for waymarked path 505 start here.": "Parti da Sant'Antonino di Susa, a circa 384 m. Qui partono i segnavia bianco-rossi del sentiero 505.",
   "Follow the signs for waymarked path 505 past Chiesa di Sant'Antonino Martire, Santa Maria delle Grazie and Pian del Rocco to Cima di Presa Vecchia. Come back the same way.": "Segui i segnavia del sentiero 505 passando per Chiesa di Sant'Antonino Martire, Santa Maria delle Grazie e Pian del Rocco fino alla Cima di Presa Vecchia. Torna per la stessa via.",
   "Waymarked path 505 signs at Sant'Antonino di Susa; Chiesa di Sant'Antonino Martire; Santa Maria delle Grazie; Pian del Rocco; Cima di Presa Vecchia; back the same way.": "Segnavia del sentiero 505 a Sant'Antonino di Susa; Chiesa di Sant'Antonino Martire; Santa Maria delle Grazie; Pian del Rocco; Cima di Presa Vecchia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sant’Antonino di Susa on the valley floor, near the walk": "Sant’Antonino di Susa nel fondovalle, vicino al percorso"
 });

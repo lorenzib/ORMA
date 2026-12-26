@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 150 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cuggine, Baceno, where waymarked path H00A starts": "Cuggine, Baceno, dove parte il sentiero H00A",
-  "Route map of Cappella della Posa from Cuggine: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cuggine alla Cappella della Posa: il tracciato e la salita, disegnati da ORMA",
+  "A rocky pyramid-shaped peak with a few patches of snow above forested slopes under a blue sky": "Una cima rocciosa a forma di piramide con qualche chiazza di neve sopra pendii boscosi, sotto un cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cuggine (Baceno), at about 750 m. The red and white signs for waymarked path H00A start here.": "Parti da Cuggine (Baceno), a circa 750 m. Qui partono i segnavia bianco-rossi del sentiero H00A.",
   "Follow the signs for waymarked path H00A past Cappella grande (Stazione XIV ), Oratorio di Sant'Antonio di Padova, Oratorio della Beata Vergine Addolorata and Baceno to Cappella della Posa. Come back the same way.": "Segui i segnavia del sentiero H00A passando per Cappella grande (Stazione XIV ), Oratorio di Sant'Antonio di Padova, Oratorio della Beata Vergine Addolorata e Baceno fino alla Cappella della Posa. Torna per la stessa via.",
   "Waymarked path H00A signs at Cuggine; Cappella grande (Stazione XIV ); Oratorio di Sant'Antonio di Padova; Oratorio della Beata Vergine Addolorata; Baceno; Cappella della Posa; back the same way.": "Segnavia del sentiero H00A a Cuggine; Cappella grande (Stazione XIV ); Oratorio di Sant'Antonio di Padova; Oratorio della Beata Vergine Addolorata; Baceno; Cappella della Posa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Cervandone above wooded slopes, seen from near the walk": "Il Monte Cervandone sopra pendii boscosi, visto da vicino al percorso"
 });

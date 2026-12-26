@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-orserets-bois-des-saisies",
   "name": "Bois des Saisies from Les Orserets",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:20.216Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.829Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 234691,
+  "packageBytes": 234692,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73088,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bois des Saisies from Les Orserets safety information",
       "url": "safety.json",
-      "bytes": 1887,
-      "sha256": "f0637e96de3e104c741e2c85f811fdbcbb5ddb1d272ff1e5858b293d64b13799"
+      "bytes": 1888,
+      "sha256": "ba6eeae3101bf2944e85243e22cd51cc05c0ed024058420121ed5624ff46f77c"
     }
   ]
 }

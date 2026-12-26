@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Serina, where waymarked path H02 starts": "Serina, dove parte il sentiero H02",
-  "Route map of Cornalba from Serina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Serina a Cornalba: il tracciato e la salita, disegnati da ORMA",
+  "Mountain with wooded slopes under a cloudy sky": "Montagna con versanti boscosi sotto un cielo nuvoloso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Serina, at about 829 m. The red and white signs for waymarked path H02 start here.": "Parti da Serina, a circa 829 m. Qui partono i segnavia bianco-rossi del sentiero H02.",
   "Follow the signs for waymarked path H02 to Cornalba. Come back the same way.": "Segui i segnavia del sentiero H02 fino a Cornalba. Torna per la stessa via.",
   "Waymarked path H02 signs at Serina; Cornalba; back the same way.": "Segnavia del sentiero H02 a Serina; Cornalba; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Gioco seen from Cornalba, near the walk": "Il Monte Gioco visto da Cornalba, vicino al percorso"
 });

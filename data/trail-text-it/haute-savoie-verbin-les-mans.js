@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Verbin, Dingy-Saint-Clair, where the waymarked path starts": "Verbin, Dingy-Saint-Clair, dove parte il sentiero segnato",
-  "Route map of Les Mans from Verbin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Verbin a Les Mans: il tracciato e la salita, disegnati da ORMA",
+  "A rocky cliff rises behind green woods, with blue mountains in the distance": "Una parete rocciosa si alza dietro boschi verdi, con montagne azzurre in lontananza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Verbin (Dingy-Saint-Clair), at about 731 m. The yellow waymarks for the waymarked path start here.": "Parti da Verbin (Dingy-Saint-Clair), a circa 731 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Mans. The path climbs about 250 m to Les Mans, at about 976 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Mans. Si sale di circa 250 m fino a Les Mans, a circa 976 m. Torna per la stessa via.",
   "The waymarked path signs at Verbin; Les Mans; back the same way.": "Segnavia del sentiero segnato a Verbin; Les Mans; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cliffs and woods at the Montagne de Lachat, near the walk": "Rocce e boschi alla Montagne de Lachat, vicino al percorso"
 });

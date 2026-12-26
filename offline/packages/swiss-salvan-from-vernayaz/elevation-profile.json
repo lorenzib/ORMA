@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-salvan-from-vernayaz",
+  "distanceKm": 9.2,
+  "ascentM": 488,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 454
+    },
+    {
+      "km": 0.6,
+      "elev": 452
+    },
+    {
+      "km": 0.7,
+      "elev": 458
+    },
+    {
+      "km": 1.4,
+      "elev": 539
+    },
+    {
+      "km": 2.1,
+      "elev": 656
+    },
+    {
+      "km": 2.8,
+      "elev": 755
+    },
+    {
+      "km": 3.5,
+      "elev": 845
+    },
+    {
+      "km": 4.2,
+      "elev": 939
+    },
+    {
+      "km": 4.5,
+      "elev": 966
+    },
+    {
+      "km": 4.8,
+      "elev": 953
+    },
+    {
+      "km": 5.5,
+      "elev": 886
+    },
+    {
+      "km": 6.2,
+      "elev": 785
+    },
+    {
+      "km": 6.9,
+      "elev": 685
+    },
+    {
+      "km": 7.6,
+      "elev": 575
+    },
+    {
+      "km": 8.3,
+      "elev": 495
+    },
+    {
+      "km": 9,
+      "elev": 459
+    },
+    {
+      "km": 9.2,
+      "elev": 454
+    }
+  ]
+}

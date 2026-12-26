@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-ribes-refuge-de-la-cime-du-melezet",
   "name": "Refuge de la Cime du Melezet from Les Ribes",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:59:14.834Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.277Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 272836,
@@ -233,7 +233,7 @@
       "label": "Refuge de la Cime du Melezet from Les Ribes safety information",
       "url": "safety.json",
       "bytes": 1747,
-      "sha256": "c63fb64cfc905f97f5ee012ca4470b52632bc1d841cea2e8233d663f1a810cbe"
+      "sha256": "fafe0256c62f66db7c97d1df9574b8becd60fb885e90c0122d8574e6c8cfbdbe"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-azzano-cava-delle-cervaiole",
   "name": "Azzano to Foce del Giardino",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:47:49.387Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.720Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 367108,
@@ -233,7 +233,7 @@
       "label": "Azzano to Foce del Giardino safety information",
       "url": "safety.json",
       "bytes": 1740,
-      "sha256": "06f915a69d7c9b6cb97fba40721f96e56600f7f8da33501561b85e033e780c80"
+      "sha256": "26ca5540c4f45e1bcb964ca9009715a3df8e6efa0b96e8d2b4b83fe46dcda854"
     }
   ]
 }

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 240 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 240 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Cireggio, Omegna, where waymarked path T20 starts": "Cireggio, Omegna, dove parte il sentiero T20",
-  "Route map of Chiesa di Santo Stefano from Cireggio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cireggio alla Chiesa di Santo Stefano: il tracciato e la salita, disegnati da ORMA",
+  "A long blue lake between wooded hills": "Un lungo lago blu tra colline boscose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cireggio (Omegna), at about 370 m; there is a car park. The red and white signs for waymarked path T20 start here.": "Parti da Cireggio (Omegna), a circa 370 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero T20.",
   "Follow the signs for waymarked path T20 past Oratorio Madonna del Fontegno to Chiesa di Santo Stefano. Come back the same way.": "Segui i segnavia del sentiero T20 passando per Oratorio Madonna del Fontegno fino alla Chiesa di Santo Stefano. Torna per la stessa via.",
   "Waymarked path T20 signs at Cireggio; Oratorio Madonna del Fontegno; Chiesa di Santo Stefano; back the same way.": "Segnavia del sentiero T20 a Cireggio; Oratorio Madonna del Fontegno; Chiesa di Santo Stefano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago d’Orta seen from the Quarna Sopra viewpoint, near the walk": "Il Lago d’Orta visto dal belvedere di Quarna Sopra, vicino al percorso"
 });

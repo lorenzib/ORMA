@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-gramolazzo-poggio-baldozzana",
   "name": "Gramolazzo to Poggio Baldozzana",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:38:22.348Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.620Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 382670,
@@ -233,7 +233,7 @@
       "label": "Gramolazzo to Poggio Baldozzana safety information",
       "url": "safety.json",
       "bytes": 1598,
-      "sha256": "b2c0bd12bd2b67509971ba0515e41a312f95caec219c055b5531c0c9f72f6678"
+      "sha256": "9fdf97f4febfb9f35252ffc62de75cc6af89537d9bbcecb3b9c83636d3da2306"
     }
   ]
 }

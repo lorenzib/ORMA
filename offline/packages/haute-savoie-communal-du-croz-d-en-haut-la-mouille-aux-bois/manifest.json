@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-communal-du-croz-d-en-haut-la-mouille-aux-bois",
   "name": "La Mouille aux Bois from Communal du Croz d'En-Haut",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:06:55.937Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 382078,
+  "packageBytes": 382079,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12287,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Mouille aux Bois from Communal du Croz d'En-Haut safety information",
       "url": "safety.json",
-      "bytes": 1822,
-      "sha256": "d17893e5cd3b2957f7546d77b3c3b83daaa082806a54e9fbb8f1c51ece1c0ec8"
+      "bytes": 1823,
+      "sha256": "184f823582a1f74854588e7e6619d14c10afefc9c9c84116f008124682864f3e"
     }
   ]
 }

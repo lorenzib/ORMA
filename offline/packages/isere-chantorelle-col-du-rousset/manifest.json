@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-chantorelle-col-du-rousset",
   "name": "Col du Rousset from Chantorelle",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:02:30.192Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.315Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 434624,
@@ -233,7 +233,7 @@
       "label": "Col du Rousset from Chantorelle safety information",
       "url": "safety.json",
       "bytes": 1624,
-      "sha256": "eba4a4146a5a7aa82f8526d1aa434000bd9530ced93b0fbb37cdd412eed244a2"
+      "sha256": "ee0f5c82b5d1897a9f24eeaac8bbd4bb9d2abb3293c948da3b65c6cc0a620001"
     }
   ]
 }

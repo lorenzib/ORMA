@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Torretta, Condove, where waymarked path 569 starts": "Torretta, Condove, dove parte il sentiero 569",
-  "Route map of Cappella Maria Immacolata from Torretta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Torretta alla Cappella Maria Immacolata: il tracciato e la salita, disegnati da ORMA",
+  "A large village between fields and a wooded mountain, seen from above": "Un grosso paese tra i campi e una montagna boscosa, visto dall’alto",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Torretta (Condove), at about 410 m; there is a car park. The red and white signs for waymarked path 569 start here.": "Parti da Torretta (Condove), a circa 410 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 569.",
   "Follow the signs for waymarked path 569 past Casa Budrola, Cappella di Breri, Case Breri and Chiesa di San Vito to Cappella Maria Immacolata. Come back the same way.": "Segui i segnavia del sentiero 569 passando per Casa Budrola, Cappella di Breri, Case Breri e Chiesa di San Vito fino alla Cappella Maria Immacolata. Torna per la stessa via.",
   "Waymarked path 569 signs at Torretta; Casa Budrola; Cappella di Breri; Case Breri; Chiesa di San Vito; Cappella Maria Immacolata; back the same way.": "Segnavia del sentiero 569 a Torretta; Casa Budrola; Cappella di Breri; Case Breri; Chiesa di San Vito; Cappella Maria Immacolata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Condove seen from the Sacra di San Michele, near the walk": "Condove vista dalla Sacra di San Michele, vicino al percorso"
 });
