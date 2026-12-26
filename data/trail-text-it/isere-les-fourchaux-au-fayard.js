@@ -1,7 +1,7 @@
 // isere-les-fourchaux-au-fayard in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Fourchaux along through woods and clearings to Au Fayard, and back the same way": "il sentiero segnato da Les Fourchaux tra boschi e radure fino ad Au Fayard, e ritorno per la stessa via",
-  "The waymarked path from Les Fourchaux along through woods and clearings to Au Fayard, and back the same way: 2.9 km there and back with 101 m of climb, about 1 h.": "Il sentiero segnato da Les Fourchaux tra boschi e radure fino ad Au Fayard, e ritorno per la stessa via: 2,9 km andata e ritorno con 101 m di dislivello, circa 1 h.",
+  "the waymarked path from Les Fourchaux through woods and clearings to Au Fayard, and back the same way": "il sentiero segnato da Les Fourchaux tra boschi e radure fino ad Au Fayard, e ritorno per la stessa via",
+  "The waymarked path from Les Fourchaux through woods and clearings to Au Fayard, and back the same way: 2.9 km there and back with 101 m of climb, about 1 h.": "Il sentiero segnato da Les Fourchaux tra boschi e radure fino ad Au Fayard, e ritorno per la stessa via: 2,9 km andata e ritorno con 101 m di dislivello, circa 1 h.",
   "Start at Les Fourchaux: 1.4 km and about 0 m up to Au Fayard, then the same way back, about 1 h in all, measured by ORMA. Part shaded, part open.": "Parti da Les Fourchaux: 1,4 km e circa 0 m di salita fino ad Au Fayard, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

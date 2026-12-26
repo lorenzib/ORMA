@@ -1,7 +1,7 @@
 // savoie-le-mont-montmain in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Mont along across open slopes and pastures to Montmain, and back the same way": "il sentiero segnato da Le Mont su pendii aperti e pascoli fino a Montmain, e ritorno per la stessa via",
-  "The waymarked path from Le Mont along across open slopes and pastures to Montmain, and back the same way: 3.6 km there and back with 133 m of climb, about 1 h 15.": "Il sentiero segnato da Le Mont su pendii aperti e pascoli fino a Montmain, e ritorno per la stessa via: 3,6 km andata e ritorno con 133 m di dislivello, circa 1 h 15.",
+  "the waymarked path from Le Mont across open slopes and pastures to Montmain, and back the same way": "il sentiero segnato da Le Mont su pendii aperti e pascoli fino a Montmain, e ritorno per la stessa via",
+  "The waymarked path from Le Mont across open slopes and pastures to Montmain, and back the same way: 3.6 km there and back with 133 m of climb, about 1 h 15.": "Il sentiero segnato da Le Mont su pendii aperti e pascoli fino a Montmain, e ritorno per la stessa via: 3,6 km andata e ritorno con 133 m di dislivello, circa 1 h 15.",
   "Start at Le Mont: 1.8 km and about 106 m up to Montmain, then the same way back, about 1 h 15 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Le Mont: 1,8 km e circa 106 m di salita fino a Montmain, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

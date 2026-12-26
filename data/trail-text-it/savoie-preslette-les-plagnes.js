@@ -1,7 +1,7 @@
 // savoie-preslette-les-plagnes in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Preslette along through woods and clearings to Les Plagnes, and back the same way": "il sentiero segnato da Preslette tra boschi e radure fino a Les Plagnes, e ritorno per la stessa via",
-  "The waymarked path from Preslette along through woods and clearings to Les Plagnes, and back the same way: 4.0 km there and back with 105 m of climb, about 1 h 15.": "Il sentiero segnato da Preslette tra boschi e radure fino a Les Plagnes, e ritorno per la stessa via: 4,0 km andata e ritorno con 105 m di dislivello, circa 1 h 15.",
+  "the waymarked path from Preslette through woods and clearings to Les Plagnes, and back the same way": "il sentiero segnato da Preslette tra boschi e radure fino a Les Plagnes, e ritorno per la stessa via",
+  "The waymarked path from Preslette through woods and clearings to Les Plagnes, and back the same way: 4.0 km there and back with 105 m of climb, about 1 h 15.": "Il sentiero segnato da Preslette tra boschi e radure fino a Les Plagnes, e ritorno per la stessa via: 4,0 km andata e ritorno con 105 m di dislivello, circa 1 h 15.",
   "Start at Preslette: 2.0 km and about 105 m up to Les Plagnes, then the same way back, about 1 h 15 in all, measured by ORMA. Part shaded, part open.": "Parti da Preslette: 2,0 km e circa 105 m di salita fino a Les Plagnes, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "About 48% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 48% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

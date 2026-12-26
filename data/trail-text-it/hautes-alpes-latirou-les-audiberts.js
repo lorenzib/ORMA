@@ -1,7 +1,7 @@
 // hautes-alpes-latirou-les-audiberts in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Latirou along through the woods to Les Audiberts, and back the same way": "il sentiero segnato da Latirou nel bosco fino a Les Audiberts, e ritorno per la stessa via",
-  "The waymarked path from Latirou along through the woods to Les Audiberts, and back the same way: 3.1 km there and back with 66 m of climb, about 0 h 55.": "Il sentiero segnato da Latirou nel bosco fino a Les Audiberts, e ritorno per la stessa via: 3,1 km andata e ritorno con 66 m di dislivello, circa 0 h 55.",
+  "the waymarked path from Latirou through the woods to Les Audiberts, and back the same way": "il sentiero segnato da Latirou nel bosco fino a Les Audiberts, e ritorno per la stessa via",
+  "The waymarked path from Latirou through the woods to Les Audiberts, and back the same way: 3.1 km there and back with 66 m of climb, about 0 h 55.": "Il sentiero segnato da Latirou nel bosco fino a Les Audiberts, e ritorno per la stessa via: 3,1 km andata e ritorno con 66 m di dislivello, circa 0 h 55.",
   "Start at Latirou: 1.6 km and about 43 m up to Les Audiberts, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Latirou: 1,6 km e circa 43 m di salita fino a Les Audiberts, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

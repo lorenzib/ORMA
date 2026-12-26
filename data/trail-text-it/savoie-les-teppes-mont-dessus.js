@@ -1,7 +1,7 @@
 // savoie-les-teppes-mont-dessus in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Teppes along through the woods to Mont-Dessus, and back the same way": "il sentiero segnato da Les Teppes nel bosco fino al Mont-Dessus, e ritorno per la stessa via",
-  "The waymarked path from Les Teppes along through the woods to Mont-Dessus, and back the same way: 2.8 km there and back with 254 m of climb, about 1 h 40.": "Il sentiero segnato da Les Teppes nel bosco fino al Mont-Dessus, e ritorno per la stessa via: 2,8 km andata e ritorno con 254 m di dislivello, circa 1 h 40.",
+  "the waymarked path from Les Teppes through the woods to Mont-Dessus, and back the same way": "il sentiero segnato da Les Teppes nel bosco fino al Mont-Dessus, e ritorno per la stessa via",
+  "The waymarked path from Les Teppes through the woods to Mont-Dessus, and back the same way: 2.8 km there and back with 254 m of climb, about 1 h 40.": "Il sentiero segnato da Les Teppes nel bosco fino al Mont-Dessus, e ritorno per la stessa via: 2,8 km andata e ritorno con 254 m di dislivello, circa 1 h 40.",
   "Start at Les Teppes: 1.4 km and about 163 m up to Mont-Dessus, then the same way back, about 1 h 40 in all, measured by ORMA. Part shaded, part open.": "Parti da Les Teppes: 1,4 km e circa 163 m di salita fino al Mont-Dessus, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

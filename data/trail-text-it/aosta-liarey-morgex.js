@@ -1,7 +1,7 @@
 // aosta-liarey-morgex in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 8 from Liarey along through the woods to Pré-Saint-Didier, and back the same way": "il sentiero 8 da Liarey nel bosco fino a Pré-Saint-Didier, e ritorno per la stessa via",
-  "Waymarked path 8 from Liarey along through the woods to Pré-Saint-Didier, and back the same way: 8.6 km there and back with 303 m of climb, about 2 h 55.": "Il sentiero 8 da Liarey nel bosco fino a Pré-Saint-Didier, e ritorno per la stessa via: 8,6 km andata e ritorno con 303 m di dislivello, circa 2 h 55.",
+  "waymarked path 8 from Liarey through the woods to Pré-Saint-Didier, and back the same way": "il sentiero 8 da Liarey nel bosco fino a Pré-Saint-Didier, e ritorno per la stessa via",
+  "Waymarked path 8 from Liarey through the woods to Pré-Saint-Didier, and back the same way: 8.6 km there and back with 303 m of climb, about 2 h 55.": "Il sentiero 8 da Liarey nel bosco fino a Pré-Saint-Didier, e ritorno per la stessa via: 8,6 km andata e ritorno con 303 m di dislivello, circa 2 h 55.",
   "Start at Liarey: 4.3 km and about 203 m up to Pré-Saint-Didier, then the same way back, about 2 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Liarey: 4,3 km e circa 203 m di salita fino a Pré-Saint-Didier, poi ritorno per la stessa via, circa 2 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

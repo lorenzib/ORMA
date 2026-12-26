@@ -1,7 +1,7 @@
 // isere-uclaire-pas-du-bru in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Uclaire along across open slopes and pastures to Pas du Bru, and back the same way": "il sentiero segnato da Uclaire su pendii aperti e pascoli fino al Pas du Bru, e ritorno per la stessa via",
-  "The waymarked path from Uclaire along across open slopes and pastures to Pas du Bru, and back the same way: 2.8 km there and back with 57 m of climb, about 0 h 50.": "Il sentiero segnato da Uclaire su pendii aperti e pascoli fino al Pas du Bru, e ritorno per la stessa via: 2,8 km andata e ritorno con 57 m di dislivello, circa 0 h 50.",
+  "the waymarked path from Uclaire across open slopes and pastures to Pas du Bru, and back the same way": "il sentiero segnato da Uclaire su pendii aperti e pascoli fino al Pas du Bru, e ritorno per la stessa via",
+  "The waymarked path from Uclaire across open slopes and pastures to Pas du Bru, and back the same way: 2.8 km there and back with 57 m of climb, about 0 h 50.": "Il sentiero segnato da Uclaire su pendii aperti e pascoli fino al Pas du Bru, e ritorno per la stessa via: 2,8 km andata e ritorno con 57 m di dislivello, circa 0 h 50.",
   "Start at Uclaire: 1.4 km and about 30 m up to Pas du Bru, then the same way back, about 0 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Uclaire: 1,4 km e circa 30 m di salita fino al Pas du Bru, poi ritorno per la stessa via, circa 0 h 50 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",

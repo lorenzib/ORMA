@@ -1,7 +1,7 @@
 // isere-batardiere-lavaresse in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Batardière along through the woods to Lavaresse, and back the same way": "il sentiero segnato da Batardière nel bosco fino a Lavaresse, e ritorno per la stessa via",
-  "The waymarked path from Batardière along through the woods to Lavaresse, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h.": "Il sentiero segnato da Batardière nel bosco fino a Lavaresse, e ritorno per la stessa via: 3,0 km andata e ritorno con 96 m di dislivello, circa 1 h.",
+  "the waymarked path from Batardière through the woods to Lavaresse, and back the same way": "il sentiero segnato da Batardière nel bosco fino a Lavaresse, e ritorno per la stessa via",
+  "The waymarked path from Batardière through the woods to Lavaresse, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h.": "Il sentiero segnato da Batardière nel bosco fino a Lavaresse, e ritorno per la stessa via: 3,0 km andata e ritorno con 96 m di dislivello, circa 1 h.",
   "Start at Batardière: 1.5 km and about 83 m up to Lavaresse, then the same way back, about 1 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Batardière: 1,5 km e circa 83 m di salita fino a Lavaresse, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

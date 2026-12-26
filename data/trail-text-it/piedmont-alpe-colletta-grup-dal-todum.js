@@ -1,7 +1,7 @@
 // piedmont-alpe-colletta-grup-dal-todum in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path P02C from Alpe Colletta along through the woods to Grup dal Todum, and back the same way": "il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via",
-  "Waymarked path P02C from Alpe Colletta along through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35.": "Il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via: 6,8 km andata e ritorno con 322 m di dislivello, circa 2 h 35.",
+  "waymarked path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way": "il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via",
+  "Waymarked path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35.": "Il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via: 6,8 km andata e ritorno con 322 m di dislivello, circa 2 h 35.",
   "Start at Alpe Colletta: 3.4 km and about 197 m up to Grup dal Todum, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dall’Alpe Colletta: 3,4 km e circa 197 m di salita fino a Grup dal Todum, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

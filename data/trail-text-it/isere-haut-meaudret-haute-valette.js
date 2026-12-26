@@ -1,7 +1,7 @@
 // isere-haut-meaudret-haute-valette in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Haut Méaudret along through the woods to Haute Valette, and back the same way": "il sentiero segnato da Haut Méaudret nel bosco fino a Haute Valette, e ritorno per la stessa via",
-  "The waymarked path from Haut Méaudret along through the woods to Haute Valette, and back the same way: 2.5 km there and back with 113 m of climb, about 0 h 55.": "Il sentiero segnato da Haut Méaudret nel bosco fino a Haute Valette, e ritorno per la stessa via: 2,5 km andata e ritorno con 113 m di dislivello, circa 0 h 55.",
+  "the waymarked path from Haut Méaudret through the woods to Haute Valette, and back the same way": "il sentiero segnato da Haut Méaudret nel bosco fino a Haute Valette, e ritorno per la stessa via",
+  "The waymarked path from Haut Méaudret through the woods to Haute Valette, and back the same way: 2.5 km there and back with 113 m of climb, about 0 h 55.": "Il sentiero segnato da Haut Méaudret nel bosco fino a Haute Valette, e ritorno per la stessa via: 2,5 km andata e ritorno con 113 m di dislivello, circa 0 h 55.",
   "Start at Haut Méaudret: 1.3 km and about 10 m up to Haute Valette, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Haut Méaudret: 1,3 km e circa 10 m di salita fino a Haute Valette, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

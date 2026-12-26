@@ -1,7 +1,7 @@
 // isere-chantorelle-col-du-rousset in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Chantorelle along through the woods to Col du Rousset, and back the same way": "il sentiero segnato da Chantorelle nel bosco fino al Col du Rousset, e ritorno per la stessa via",
-  "The waymarked path from Chantorelle along through the woods to Col du Rousset, and back the same way: 3.3 km there and back with 82 m of climb, about 1 h 05.": "Il sentiero segnato da Chantorelle nel bosco fino al Col du Rousset, e ritorno per la stessa via: 3,3 km andata e ritorno con 82 m di dislivello, circa 1 h 05.",
+  "the waymarked path from Chantorelle through the woods to Col du Rousset, and back the same way": "il sentiero segnato da Chantorelle nel bosco fino al Col du Rousset, e ritorno per la stessa via",
+  "The waymarked path from Chantorelle through the woods to Col du Rousset, and back the same way: 3.3 km there and back with 82 m of climb, about 1 h 05.": "Il sentiero segnato da Chantorelle nel bosco fino al Col du Rousset, e ritorno per la stessa via: 3,3 km andata e ritorno con 82 m di dislivello, circa 1 h 05.",
   "Start at Chantorelle: 1.7 km and about 56 m up to Col du Rousset, then the same way back, about 1 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Chantorelle: 1,7 km e circa 56 m di salita fino al Col du Rousset, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

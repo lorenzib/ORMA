@@ -1,7 +1,7 @@
 // piedmont-pirone-aisone in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path P64B from Pirone along through the woods to Aisone, and back the same way": "il sentiero P64B da Pirone nel bosco fino ad Aisone, e ritorno per la stessa via",
-  "Waymarked path P64B from Pirone along through the woods to Aisone, and back the same way: 3.0 km there and back with 254 m of climb, about 1 h 45.": "Il sentiero P64B da Pirone nel bosco fino ad Aisone, e ritorno per la stessa via: 3,0 km andata e ritorno con 254 m di dislivello, circa 1 h 45.",
+  "waymarked path P64B from Pirone through the woods to Aisone, and back the same way": "il sentiero P64B da Pirone nel bosco fino ad Aisone, e ritorno per la stessa via",
+  "Waymarked path P64B from Pirone through the woods to Aisone, and back the same way: 3.0 km there and back with 254 m of climb, about 1 h 45.": "Il sentiero P64B da Pirone nel bosco fino ad Aisone, e ritorno per la stessa via: 3,0 km andata e ritorno con 254 m di dislivello, circa 1 h 45.",
   "Start at Pirone: 1.5 km and about 163 m up to Aisone, then the same way back, about 1 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Pirone: 1,5 km e circa 163 m di salita fino ad Aisone, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

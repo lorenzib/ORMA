@@ -101652,7 +101652,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.803523, lng: 7.56881, label: "Mongnod, Torgnon, where waymarked path 13 starts" },
-      desc: "Waymarked path 13 from Mongnod along through woods and clearings past Fontin and Cappella di Saint-Pantaléon to Col de Saint-Pantaléon, and back the same way: 5.3 km there and back with 156 m of climb, about 1 h 45."
+      desc: "Waymarked path 13 from Mongnod through woods and clearings past Fontin and Cappella di Saint-Pantaléon to Col de Saint-Pantaléon, and back the same way: 5.3 km there and back with 156 m of climb, about 1 h 45."
     },
     'aosta-montroz-colonna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 1).
@@ -102648,7 +102648,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.618468, lng: 7.357065, label: "Gimillan, Cogne, where waymarked path 3A starts" },
-      desc: "Waymarked path 3A from Gimillan along through the woods to Tsavanis, and back the same way: 6.3 km there and back with 250 m of climb, about 2 h 15."
+      desc: "Waymarked path 3A from Gimillan through the woods to Tsavanis, and back the same way: 6.3 km there and back with 250 m of climb, about 2 h 15."
     },
     'piedmont-thures-cima-del-bosco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 1).
@@ -103285,7 +103285,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.81909, lng: 7.228761, label: "Étroubles, where waymarked path 6C starts" },
-      desc: "Waymarked path 6C from Étroubles along through woods and clearings to Ru Cerisey, and back the same way: 4.3 km there and back with 69 m of climb, about 1 h 15."
+      desc: "Waymarked path 6C from Étroubles through woods and clearings to Ru Cerisey, and back the same way: 4.3 km there and back with 69 m of climb, about 1 h 15."
     },
     'aosta-ayez-genevrey': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 1).
@@ -103498,7 +103498,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.127132, lng: 6.805407, label: "Piano dei Morti, Bardonecchia, where waymarked path 727A starts" },
-      desc: "Waymarked path 727A from Piano dei Morti along across open slopes and pastures to Grangia d'Etiache, and back the same way: 5.3 km there and back with 321 m of climb, about 2 h 25."
+      desc: "Waymarked path 727A from Piano dei Morti across open slopes and pastures to Grangia d'Etiache, and back the same way: 5.3 km there and back with 321 m of climb, about 2 h 25."
     },
     'aosta-buillet-colle-della-croce': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 1).
@@ -104349,7 +104349,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.868139, lng: 7.623239, label: "La Servaz, Valtournenche, where waymarked path 33 starts" },
-      desc: "Waymarked path 33 from La Servaz along across open slopes and pastures past Fontaney, Le Crou-Dessus, La Murenche and Champcartanaz to Valtournenche, and back the same way: 6.0 km there and back with 481 m of climb, about 3 h 20."
+      desc: "Waymarked path 33 from La Servaz across open slopes and pastures past Fontaney, Le Crou-Dessus, La Murenche and Champcartanaz to Valtournenche, and back the same way: 6.0 km there and back with 481 m of climb, about 3 h 20."
     },
     'piedmont-borgata-superiore-grance-chiot': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 1).
@@ -105135,7 +105135,7 @@
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 1).
       // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Moulin – Granges”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
-      // Communes: La Thuile (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route 1 (relation 12861397, source Regione Autonoma Valle d'Aosta;survey:CAI, cai_scale E), 2.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,529–1,697 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 56% on OSM woods.
+      // Communes: La Thuile (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route 1 (relation 12861397, source Regione Autonoma Valle d'Aosta;survey:CAI, cai_scale E), 2.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,529–1,697 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 41% judged on official aerial photos (26 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Moulin – Granges (La Thuile)",
       distance: 5.1,
@@ -105181,13 +105181,13 @@
         ],
         date: '2026-12-10'
       },
-      shadeCoverage: 56,
+      shadeCoverage: 41,
       heatRisk: 'moderate',
       exposure: false,
       surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Woodland and meadow path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Courmayeur – Mont Blanc): from Moulin (about 1,529 m) waymarked path 1 runs through the woods to Granges (about 1,623 m).",
+      terrainDescription: "A waymarked path (Courmayeur – Mont Blanc): from Moulin (about 1,529 m) waymarked path 1 runs through woods and clearings to Granges (about 1,623 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "La Thuile publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried; the Valle d’Aosta regional law 37/2010 also asks for a lead in places open to the public.",
       tips: "Start at Moulin: 2.6 km and about 205 m up to Granges, then the same way back, about 2 h 15 in all, measured by ORMA. The top is at about 1,697 m, where snow lies late: a walk for summer and early autumn.",
@@ -105200,7 +105200,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.717657, lng: 6.955607, label: "Moulin, La Thuile, where waymarked path 1 starts" },
-      desc: "Waymarked path 1 from Moulin along through the woods to Granges, and back the same way: 5.1 km there and back with 308 m of climb, about 2 h 15."
+      desc: "Waymarked path 1 from Moulin through woods and clearings to Granges, and back the same way: 5.1 km there and back with 308 m of climb, about 2 h 15."
     },
     'piedmont-soucheres-basses-faussimagna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 1).
@@ -106839,7 +106839,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.43945, lng: 7.269732, label: "Casal, Pradleves, where waymarked path R33 starts" },
-      desc: "Waymarked path R33 from Casal along through the woods past Colle del Gerbido, Colletto Piossasco and Colle Ollasca to Colletto la Peira, and back the same way: 12.3 km there and back with 748 m of climb, about 5 h 30."
+      desc: "Waymarked path R33 from Casal through the woods past Colle del Gerbido, Colletto Piossasco and Colle Ollasca to Colletto la Peira, and back the same way: 12.3 km there and back with 748 m of climb, about 5 h 30."
     },
     'piedmont-garessio-2000-gias-del-roccassone': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -107759,7 +107759,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.544077, lng: 7.396704, label: "Collino, Venasca, where waymarked path U89B starts" },
-      desc: "Waymarked path U89B from Collino along through the woods to Madonna di Peralba, and back the same way: 3.1 km there and back with 153 m of climb, about 1 h 10."
+      desc: "Waymarked path U89B from Collino through the woods to Madonna di Peralba, and back the same way: 3.1 km there and back with 153 m of climb, about 1 h 10."
     },
     'piedmont-pessinea-tornetti': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -107830,7 +107830,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.229775, lng: 7.328456, label: "Pessinea, Viù, where CAI path 131C starts" },
-      desc: "CAI path 131C from Pessinea along through woods and clearings past Sant'Antonio, Balma and Madonna della Neve to Tornetti, and back the same way: 10.3 km there and back with 601 m of climb, about 4 h 30."
+      desc: "CAI path 131C from Pessinea through woods and clearings past Sant'Antonio, Balma and Madonna della Neve to Tornetti, and back the same way: 10.3 km there and back with 601 m of climb, about 4 h 30."
     },
     'piedmont-ruspesso-monte-faie': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -108042,7 +108042,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.310867, lng: 7.307003, label: "La Fabbrica, Ala di Stura, where CAI path 209A starts" },
-      desc: "CAI path 209A from La Fabbrica along through the woods to Alpe Praias, and back the same way: 3.6 km there and back with 193 m of climb, about 1 h 30."
+      desc: "CAI path 209A from La Fabbrica through the woods to Alpe Praias, and back the same way: 3.6 km there and back with 193 m of climb, about 1 h 30."
     },
     'piedmont-tetto-rivoira-tetto-fustin': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -108254,7 +108254,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.113953, lng: 6.750647, label: "Rochemolles, Bardonecchia, where waymarked path 751 starts" },
-      desc: "Waymarked path 751 from Rochemolles along through the woods to Grange Garnier, and back the same way: 10.6 km there and back with 302 m of climb, about 3 h 25."
+      desc: "Waymarked path 751 from Rochemolles through the woods to Grange Garnier, and back the same way: 10.6 km there and back with 302 m of climb, about 3 h 25."
     },
     'piedmont-robilante-cappella-madonna-delle-piagge': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -108536,7 +108536,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.170309, lng: 7.360968, label: "Carello, Rubiana, where CAI path 580 starts" },
-      desc: "CAI path 580 from Carello along through the woods past Goglio, Costa d'la Soma and Mulà d'la Soma to Santuario della Madonna della Bassa, and back the same way: 14.4 km there and back with 792 m of climb, about 6 h."
+      desc: "CAI path 580 from Carello through the woods past Goglio, Costa d'la Soma and Mulà d'la Soma to Santuario della Madonna della Bassa, and back the same way: 14.4 km there and back with 792 m of climb, about 6 h."
     },
     'piedmont-cascina-machetto-cascina-marletto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -108747,7 +108747,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.30166, lng: 7.223567, label: "Villaggio Albaron, Balme, where CAI path 214C starts" },
-      desc: "CAI path 214C from Villaggio Albaron along across open slopes and pastures to Chios, and back the same way: 2.7 km there and back with 83 m of climb, about 0 h 55."
+      desc: "CAI path 214C from Villaggio Albaron across open slopes and pastures to Chios, and back the same way: 2.7 km there and back with 83 m of climb, about 0 h 55."
     },
     'piedmont-bodreri-giusiani': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -108888,7 +108888,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.344204, lng: 7.395883, label: "Vrù, Cantoira, where CAI path 330A starts" },
-      desc: "CAI path 330A from Vrù along through woods and clearings past Petè, Seitiva, Col d'la Seitiva and Madonna del Crest to San Grato, and back the same way: 4.6 km there and back with 200 m of climb, about 1 h 40."
+      desc: "CAI path 330A from Vrù through woods and clearings past Petè, Seitiva, Col d'la Seitiva and Madonna del Crest to San Grato, and back the same way: 4.6 km there and back with 200 m of climb, about 1 h 40."
     },
     'piedmont-la-gravella-case-beal': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -109030,7 +109030,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.614707, lng: 7.049704, label: "Castello di Pontechianale, Pontechianale, where waymarked path U54A starts" },
-      desc: "Waymarked path U54A from Castello di Pontechianale along through the woods past Cappella dell'Assunta to Pontechianale, and back the same way: 4.7 km there and back with 189 m of climb, about 1 h 40."
+      desc: "Waymarked path U54A from Castello di Pontechianale through the woods past Cappella dell'Assunta to Pontechianale, and back the same way: 4.7 km there and back with 189 m of climb, about 1 h 40."
     },
     'piedmont-curdumpero-colle-san-giacomo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -109242,7 +109242,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.29221, lng: 7.360491, label: "Borgata Baut, Demonte, where waymarked path P52A starts" },
-      desc: "Waymarked path P52A from Borgata Baut along through the woods past Chiabot Risso to Ciarussa, and back the same way: 4.4 km there and back with 156 m of climb, about 1 h 30."
+      desc: "Waymarked path P52A from Borgata Baut through the woods past Chiabot Risso to Ciarussa, and back the same way: 4.4 km there and back with 156 m of climb, about 1 h 30."
     },
     'piedmont-besse-barma-d-aut': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -109882,7 +109882,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.272347, lng: 7.369395, label: "Riundet, Mezzenile, where waymarked path 204A starts" },
-      desc: "Waymarked path 204A from Riundet along through the woods to Colle Cialmetta, and back the same way: 5.2 km there and back with 158 m of climb, about 1 h 45."
+      desc: "Waymarked path 204A from Riundet through the woods to Colle Cialmetta, and back the same way: 5.2 km there and back with 158 m of climb, about 1 h 45."
     },
     'piedmont-usseglio-cava-di-lose': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -110445,7 +110445,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.692093, lng: 7.191425, label: "Sant'Antonio, Ostana, where waymarked path V42 starts" },
-      desc: "Waymarked path V42 from Sant'Antonio along through woods and clearings past Chiesa di San Claudio, Chiesa di San Antonio and Martino to Raso, and back the same way: 7.5 km there and back with 397 m of climb, about 3 h 05."
+      desc: "Waymarked path V42 from Sant'Antonio through woods and clearings past Chiesa di San Claudio, Chiesa di San Antonio and Martino to Raso, and back the same way: 7.5 km there and back with 397 m of climb, about 3 h 05."
     },
     'piedmont-baita-airetta-sart': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -110516,7 +110516,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.30457, lng: 7.381337, label: "Baita Airetta, Mezzenile, where CAI path 207 starts" },
-      desc: "CAI path 207 from Baita Airetta along through the woods past Cappella della Consolata, Suolo, Ciapì and Tuie to Sart, and back the same way: 5.5 km there and back with 216 m of climb, about 2 h."
+      desc: "CAI path 207 from Baita Airetta through the woods past Cappella della Consolata, Suolo, Ciapì and Tuie to Sart, and back the same way: 5.5 km there and back with 216 m of climb, about 2 h."
     },
     'piedmont-patqueso-la-cima': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley and Piedmont, waymarked OSM routes batch 2).
@@ -124260,7 +124260,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.579607, lng: 7.28565, label: "Meira Cru, Frassino, where waymarked path U77 starts" },
-      desc: "Waymarked path U77 from Meira Cru along through the woods to San Bernardo delle Sottole, and back the same way: 3.0 km there and back with 97 m of climb, about 1 h."
+      desc: "Waymarked path U77 from Meira Cru through the woods to San Bernardo delle Sottole, and back the same way: 3.0 km there and back with 97 m of climb, about 1 h."
     },
     'aosta-saint-oyen-chiesa-di-san-leonardo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -124401,7 +124401,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.596183, lng: 7.202597, label: "Ruà, Sampeyre, where waymarked path U43 starts" },
-      desc: "Waymarked path U43 from Ruà along through the woods past Meira Bilione, Borgata Serre superiore and Meira la Porta to Meire del Pian, and back the same way: 7.3 km there and back with 260 m of climb, about 2 h 30."
+      desc: "Waymarked path U43 from Ruà through the woods past Meira Bilione, Borgata Serre superiore and Meira la Porta to Meire del Pian, and back the same way: 7.3 km there and back with 260 m of climb, about 2 h 30."
     },
     'piedmont-piancone-alpe-boscosa': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -124687,7 +124687,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.07457, lng: 6.720029, label: "Millaures, Bardonecchia, where waymarked path 754 starts" },
-      desc: "Waymarked path 754 from Millaures along through the woods to San Luigi, and back the same way: 5.5 km there and back with 97 m of climb, about 1 h 35."
+      desc: "Waymarked path 754 from Millaures through the woods to San Luigi, and back the same way: 5.5 km there and back with 97 m of climb, about 1 h 35."
     },
     'lombardy-bondo-petello-cantul': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -124973,7 +124973,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.299067, lng: 7.798156, label: "Frabosa Sottana, where waymarked path F13A starts" },
-      desc: "Waymarked path F13A from Frabosa Sottana along through the woods to Biglietteria delle grotte del Caudano, and back the same way: 3.4 km there and back with 118 m of climb, about 1 h 10."
+      desc: "Waymarked path F13A from Frabosa Sottana through the woods to Biglietteria delle grotte del Caudano, and back the same way: 3.4 km there and back with 118 m of climb, about 1 h 10."
     },
     'aosta-la-ville-dortoir-alpe-baravex': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -125117,7 +125117,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.857153, lng: 8.520248, label: "Nocco, Gignese, where waymarked path VL7A starts" },
-      desc: "Waymarked path VL7A from Nocco along through the woods past Alpe Quarnela to Alpe Martin, and back the same way: 4.7 km there and back with 213 m of climb, about 1 h 45."
+      desc: "Waymarked path VL7A from Nocco through the woods past Alpe Quarnela to Alpe Martin, and back the same way: 4.7 km there and back with 213 m of climb, about 1 h 45."
     },
     'piedmont-vocogno-cappella-della-piana': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -125258,7 +125258,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.335496, lng: 7.453779, label: "Tetto Frere, Roccasparvera, where waymarked path P01E starts" },
-      desc: "Waymarked path P01E from Tetto Frere along through woods and clearings to Parrocchiale Sant'Antonio Abate, and back the same way: 3.2 km there and back with 74 m of climb, about 1 h."
+      desc: "Waymarked path P01E from Tetto Frere through woods and clearings to Parrocchiale Sant'Antonio Abate, and back the same way: 3.2 km there and back with 74 m of climb, about 1 h."
     },
     'aosta-brusson-fontaines-de-goillaz': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -125614,7 +125614,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.966468, lng: 6.797515, label: "Mollieres, Cesana Torinese, where waymarked path 603C starts" },
-      desc: "Waymarked path 603C from Mollieres along through woods and clearings to Solomiac, and back the same way: 5.5 km there and back with 189 m of climb, about 1 h 50."
+      desc: "Waymarked path 603C from Mollieres through woods and clearings to Solomiac, and back the same way: 5.5 km there and back with 189 m of climb, about 1 h 50."
     },
     'piedmont-stramba-trabbia': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -125686,7 +125686,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.624905, lng: 8.062169, label: "Stramba, Tavigliano, where waymarked path E02 starts" },
-      desc: "Waymarked path E02 from Stramba along across open slopes and pastures past Socco and Lucca to Trabbia, and back the same way: 5.2 km there and back with 248 m of climb, about 2 h."
+      desc: "Waymarked path E02 from Stramba across open slopes and pastures past Socco and Lucca to Trabbia, and back the same way: 5.2 km there and back with 248 m of climb, about 2 h."
     },
     'aosta-liarey-morgex': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -125758,7 +125758,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.755988, lng: 7.034899, label: "Liarey, Morgex, where waymarked path 8 starts" },
-      desc: "Waymarked path 8 from Liarey along through the woods to Pré-Saint-Didier, and back the same way: 8.6 km there and back with 303 m of climb, about 2 h 55."
+      desc: "Waymarked path 8 from Liarey through the woods to Pré-Saint-Didier, and back the same way: 8.6 km there and back with 303 m of climb, about 2 h 55."
     },
     'aosta-verrogne-vetan-dessous': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -125829,7 +125829,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.735203, lng: 7.20876, label: "Verrogne, Saint-Pierre, where waymarked path 12D starts" },
-      desc: "Waymarked path 12D from Verrogne along across open slopes and pastures past Chiesetta di Verrogne to Vetan Dessous, and back the same way: 4.7 km there and back with 141 m of climb, about 1 h 35."
+      desc: "Waymarked path 12D from Verrogne across open slopes and pastures past Chiesetta di Verrogne to Vetan Dessous, and back the same way: 4.7 km there and back with 141 m of climb, about 1 h 35."
     },
     'lombardy-erbanno-prat-de-sura': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -126466,7 +126466,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.036969, lng: 7.738984, label: "Eremo, Pecetto Torinese, where waymarked path GTC starts" },
-      desc: "Waymarked path GTC from Eremo along through the woods to Colle della Maddalena, and back the same way: 6.6 km there and back with 193 m of climb, about 2 h 10."
+      desc: "Waymarked path GTC from Eremo through the woods to Colle della Maddalena, and back the same way: 6.6 km there and back with 193 m of climb, about 2 h 10."
     },
     'piedmont-albertazzi-alpe-fontane': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -126607,7 +126607,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.093369, lng: 8.477921, label: "Fondo li Gabbi, Malesco, where waymarked path M14A starts" },
-      desc: "Waymarked path M14A from Fondo li Gabbi along across open slopes and pastures to Le Fornaci, and back the same way: 3.6 km there and back with 65 m of climb, about 1 h 05."
+      desc: "Waymarked path M14A from Fondo li Gabbi across open slopes and pastures to Le Fornaci, and back the same way: 3.6 km there and back with 65 m of climb, about 1 h 05."
     },
     'piedmont-tetti-spa-col-del-bal': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -126964,7 +126964,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.726239, lng: 8.371463, label: "Cà Giordano, Valduggia, where waymarked path 798 starts" },
-      desc: "Waymarked path 798 from Cà Giordano along through the woods past Cà Versaiga, Bagiarelle and Molino Ciotino to Gesù Misericordioso, and back the same way: 14.6 km there and back with 615 m of climb, about 5 h 15."
+      desc: "Waymarked path 798 from Cà Giordano through the woods past Cà Versaiga, Bagiarelle and Molino Ciotino to Gesù Misericordioso, and back the same way: 14.6 km there and back with 615 m of climb, about 5 h 15."
     },
     'aosta-fontarin-anticima-del-monte-meabe': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -127889,7 +127889,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.326039, lng: 7.548053, label: "Calma, Corio, where waymarked path 417A starts" },
-      desc: "Waymarked path 417A from Calma along through the woods to Casa Alpina Sergio Pagliero, and back the same way: 6.4 km there and back with 273 m of climb, about 2 h 20."
+      desc: "Waymarked path 417A from Calma through the woods to Casa Alpina Sergio Pagliero, and back the same way: 6.4 km there and back with 273 m of climb, about 2 h 20."
     },
     'lombardy-mornico-alpe-set': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -128709,7 +128709,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.832383, lng: 10.042204, label: "Pila, Bossico, where waymarked path Q05 starts" },
-      desc: "Waymarked path Q05 from Pila along through the woods to Sette Colli, and back the same way: 2.6 km there and back with 88 m of climb, about 0 h 55."
+      desc: "Waymarked path Q05 from Pila through the woods to Sette Colli, and back the same way: 2.6 km there and back with 88 m of climb, about 0 h 55."
     },
     'piedmont-lanciano-tre-fontane': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -128780,7 +128780,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.784842, lng: 8.458896, label: "Lanciano, Ameno, where waymarked path VE7 starts" },
-      desc: "Waymarked path VE7 from Lanciano along through the woods to Tre Fontane, and back the same way: 3.6 km there and back with 111 m of climb, about 1 h 10."
+      desc: "Waymarked path VE7 from Lanciano through the woods to Tre Fontane, and back the same way: 3.6 km there and back with 111 m of climb, about 1 h 10."
     },
     'piedmont-albera-ligure-costa-vendersi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -129276,7 +129276,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.703024, lng: 9.177535, label: "Stalle di Salogni, Fabbrica Curone, where waymarked path 113 starts" },
-      desc: "Waymarked path 113 from Stalle di Salogni along across open slopes and pastures to Rifugio Ezio Orsi, and back the same way: 3.1 km there and back with 127 m of climb, about 1 h 05."
+      desc: "Waymarked path 113 from Stalle di Salogni across open slopes and pastures to Rifugio Ezio Orsi, and back the same way: 3.1 km there and back with 127 m of climb, about 1 h 05."
     },
     'aosta-praz-col-fenetre': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -129630,7 +129630,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.294348, lng: 7.548492, label: "Tetti Pra del Soglio, Robilante, where waymarked path L33B starts" },
-      desc: "Waymarked path L33B from Tetti Pra del Soglio along through the woods to Tetto Luchinet, and back the same way: 2.4 km there and back with 86 m of climb, about 0 h 50."
+      desc: "Waymarked path L33B from Tetti Pra del Soglio through the woods to Tetto Luchinet, and back the same way: 2.4 km there and back with 86 m of climb, about 0 h 50."
     },
     'lombardy-rucca-cornella': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -130061,7 +130061,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.849743, lng: 7.1913, label: "Fau, Angrogna, where waymarked path 140A starts" },
-      desc: "Waymarked path 140A from Fau along through woods and clearings to Sea di Torre, and back the same way: 3.1 km there and back with 137 m of climb, about 1 h 10."
+      desc: "Waymarked path 140A from Fau through woods and clearings to Sea di Torre, and back the same way: 3.1 km there and back with 137 m of climb, about 1 h 10."
     },
     'piedmont-alpetto-alpe-di-garda': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -130557,7 +130557,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.375739, lng: 7.279437, label: "Airetta, Groscavallo, where CAI path 322B starts" },
-      desc: "CAI path 322B from Airetta along through the woods past Ghielmi to Alboni, and back the same way: 3.4 km there and back with 234 m of climb, about 1 h 40."
+      desc: "CAI path 322B from Airetta through the woods past Ghielmi to Alboni, and back the same way: 3.4 km there and back with 234 m of climb, about 1 h 40."
     },
     'piedmont-favella-colle-arponetto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -130912,7 +130912,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.00704, lng: 6.921821, label: "Allevè, Pragelato, where waymarked path 325A starts" },
-      desc: "Waymarked path 325A from Allevè along through woods and clearings past Notre Dame des Neiges to Rif, and back the same way: 3.2 km there and back with 145 m of climb, about 1 h 10."
+      desc: "Waymarked path 325A from Allevè through woods and clearings past Notre Dame des Neiges to Rif, and back the same way: 3.2 km there and back with 145 m of climb, about 1 h 10."
     },
     'lombardy-cavallaro-piazz': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -131123,7 +131123,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.444115, lng: 10.214496, label: "Baite Paluetta, Valdidentro, where waymarked path 293 starts" },
-      desc: "Waymarked path 293 from Baite Paluetta along through woods and clearings to Baita Caricc, and back the same way: 6.0 km there and back with 141 m of climb, about 1 h 50."
+      desc: "Waymarked path 293 from Baite Paluetta through woods and clearings to Baita Caricc, and back the same way: 6.0 km there and back with 141 m of climb, about 1 h 50."
     },
     'piedmont-borgata-ruata-rifugio-mario-bergeretti': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -133393,7 +133393,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.747372, lng: 8.090376, label: "Montagna di Mera, Scopello, where waymarked path 235A starts" },
-      desc: "Waymarked path 235A from Montagna di Mera along through the woods to Bocchetta della Boscarola, and back the same way: 2.5 km there and back with 181 m of climb, about 1 h 15."
+      desc: "Waymarked path 235A from Montagna di Mera through the woods to Bocchetta della Boscarola, and back the same way: 2.5 km there and back with 181 m of climb, about 1 h 15."
     },
     'piedmont-filatoio-di-caraglio-pilon-dei-berge': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -133464,7 +133464,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.425765, lng: 7.42737, label: "Filatoio di Caraglio, Caraglio, where waymarked path R45A starts" },
-      desc: "Waymarked path R45A from Filatoio di Caraglio along through the woods to Pilon dei bërgé, and back the same way: 2.7 km there and back with 96 m of climb, about 0 h 55."
+      desc: "Waymarked path R45A from Filatoio di Caraglio through the woods to Pilon dei bërgé, and back the same way: 2.7 km there and back with 96 m of climb, about 0 h 55."
     },
     'piedmont-tsan-routso-pian-suffi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -133536,7 +133536,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.150068, lng: 6.985572, label: "Tsan Routso’, Giaglione, where waymarked path 820A starts" },
-      desc: "Waymarked path 820A from Tsan Routso’ along through the woods past Sépita to Pian Suffi, and back the same way: 4.9 km there and back with 271 m of climb, about 2 h 05."
+      desc: "Waymarked path 820A from Tsan Routso’ through the woods past Sépita to Pian Suffi, and back the same way: 4.9 km there and back with 271 m of climb, about 2 h 05."
     },
     'piedmont-case-meccio-grange-foieri': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -134251,7 +134251,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.528382, lng: 7.339011, label: "Madonna degli Arvatti, Busca, where waymarked path U85A starts" },
-      desc: "Waymarked path U85A from Madonna degli Arvatti along through the woods to the path U84 junction near Meira Re, and back the same way: 3.8 km there and back with 132 m of climb, about 1 h 20."
+      desc: "Waymarked path U85A from Madonna degli Arvatti through the woods to the path U84 junction near Meira Re, and back the same way: 3.8 km there and back with 132 m of climb, about 1 h 20."
     },
     'piedmont-molino-monte-di-santa-cristina': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -134961,7 +134961,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.844061, lng: 8.298603, label: "Camasco, Varallo, where waymarked path 628 starts" },
-      desc: "Waymarked path 628 from Camasco along through the woods to Alpe Taponi, and back the same way: 7.2 km there and back with 629 m of climb, about 4 h 15."
+      desc: "Waymarked path 628 from Camasco through the woods to Alpe Taponi, and back the same way: 7.2 km there and back with 629 m of climb, about 4 h 15."
     },
     'piedmont-argentera-gias-delle-lose': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -136164,7 +136164,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.608777, lng: 8.059057, label: "Andorno Micca, where waymarked path E09A starts" },
-      desc: "Waymarked path E09A from Andorno Micca along across open slopes and pastures to Molinetto, and back the same way: 2.6 km there and back with 35 m of climb, about 0 h 45."
+      desc: "Waymarked path E09A from Andorno Micca across open slopes and pastures to Molinetto, and back the same way: 2.6 km there and back with 35 m of climb, about 0 h 45."
     },
     'piedmont-sagliano-micca-oratorio-di-sant-andrea': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -136519,7 +136519,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.837646, lng: 8.274129, label: "Pozzallo, Varallo, where waymarked path 617 starts" },
-      desc: "Waymarked path 617 from Pozzallo along through the woods past Verzimo, Madonna, Oratorio di San Rocco and Cappella \"Dal Bun Port\" to Case Sparse sopra il Sacro Monte, and back the same way: 6.7 km there and back with 334 m of climb, about 2 h 35."
+      desc: "Waymarked path 617 from Pozzallo through the woods past Verzimo, Madonna, Oratorio di San Rocco and Cappella \"Dal Bun Port\" to Case Sparse sopra il Sacro Monte, and back the same way: 6.7 km there and back with 334 m of climb, about 2 h 35."
     },
     'aosta-vetan-dessous-loe': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -136944,7 +136944,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.774902, lng: 9.548161, label: "Baita Curtafe, Roncola, where the waymarked path starts" },
-      desc: "The waymarked path from Baita Curtafe along across open slopes and pastures past Curtafè and Ruch to Roncola Alta, and back the same way: 5.2 km there and back with 272 m of climb, about 2 h 05."
+      desc: "The waymarked path from Baita Curtafe across open slopes and pastures past Curtafè and Ruch to Roncola Alta, and back the same way: 5.2 km there and back with 272 m of climb, about 2 h 05."
     },
     'lombardy-san-gregorio-case-del-monte': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -139440,7 +139440,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.764893, lng: 8.230086, label: "Alpe Pra Pian, Quarona, where waymarked path 711 starts" },
-      desc: "Waymarked path 711 from Alpe Pra Pian along through the woods to Alpe Soliva Inferiore, and back the same way: 3.7 km there and back with 236 m of climb, about 1 h 45."
+      desc: "Waymarked path 711 from Alpe Pra Pian through the woods to Alpe Soliva Inferiore, and back the same way: 3.7 km there and back with 236 m of climb, about 1 h 45."
     },
     'piedmont-rore-lo-collet': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -139581,7 +139581,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.829915, lng: 7.308906, label: "Châtellair, Doues, where waymarked path 1 starts" },
-      desc: "Waymarked path 1 from Châtellair along through the woods to Cappella di Santa Margherita, and back the same way: 9.6 km there and back with 599 m of climb, about 4 h 25."
+      desc: "Waymarked path 1 from Châtellair through the woods to Cappella di Santa Margherita, and back the same way: 9.6 km there and back with 599 m of climb, about 4 h 25."
     },
     'piedmont-pagliaro-inferiore-selletta-monte-cravasana': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -139722,7 +139722,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.742934, lng: 6.989371, label: "Buillet, Morgex, where waymarked path 15A starts" },
-      desc: "Waymarked path 15A from Buillet along through the woods past Belvedere to Testa d'Arpy, and back the same way: 2.5 km there and back with 49 m of climb, about 0 h 45."
+      desc: "Waymarked path 15A from Buillet through the woods past Belvedere to Testa d'Arpy, and back the same way: 2.5 km there and back with 49 m of climb, about 0 h 45."
     },
     'piedmont-rivo-bivacco-cascinetta': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -140078,7 +140078,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.594335, lng: 8.06196, label: "Vaglio, Biella, where waymarked path E96A starts" },
-      desc: "Waymarked path E96A from Vaglio along across open slopes and pastures past Colma di Andorno to Chiesa parrocchiale di San Defendente, and back the same way: 2.5 km there and back with 107 m of climb, about 0 h 55."
+      desc: "Waymarked path E96A from Vaglio across open slopes and pastures past Colma di Andorno to Chiesa parrocchiale di San Defendente, and back the same way: 2.5 km there and back with 107 m of climb, about 0 h 55."
     },
     'lombardy-val-palot-croce-marino': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -140291,7 +140291,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.068228, lng: 6.733776, label: "Gleise, Bardonecchia, where waymarked path 730C starts" },
-      desc: "Waymarked path 730C from Gleise along through the woods past Sant'Eldrado to Grange Garnier, and back the same way: 2.8 km there and back with 95 m of climb, about 0 h 55."
+      desc: "Waymarked path 730C from Gleise through the woods past Sant'Eldrado to Grange Garnier, and back the same way: 2.8 km there and back with 95 m of climb, about 0 h 55."
     },
     'lombardy-mulino-baitel-del-lozz': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -140501,7 +140501,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.484167, lng: 7.152072, label: "Cucchietto, Macra, where waymarked path S26A starts" },
-      desc: "Waymarked path S26A from Cucchietto along through the woods past Palent to Locanda Palent, and back the same way: 4.5 km there and back with 181 m of climb, about 1 h 35."
+      desc: "Waymarked path S26A from Cucchietto through the woods past Palent to Locanda Palent, and back the same way: 4.5 km there and back with 181 m of climb, about 1 h 35."
     },
     'piedmont-san-damiano-macra-san-mauro': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -140715,7 +140715,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.323323, lng: 7.355596, label: "Bracchiello, Ceres, where CAI path 261 starts" },
-      desc: "CAI path 261 from Bracchiello along through the woods past Eiretta to Monti di Voragno, and back the same way: 2.9 km there and back with 141 m of climb, about 1 h 05."
+      desc: "CAI path 261 from Bracchiello through the woods past Eiretta to Monti di Voragno, and back the same way: 2.9 km there and back with 141 m of climb, about 1 h 05."
     },
     'piedmont-ronchi-alpe-lince': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -140786,7 +140786,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.834365, lng: 8.292652, label: "Ronchi, Varallo, where waymarked path 632 starts" },
-      desc: "Waymarked path 632 from Ronchi along through the woods past Oratorio della Madonna delle pecore, Colma Ballano and Piana di Morondo to Alpe Lincé, and back the same way: 5.0 km there and back with 378 m of climb, about 2 h 40."
+      desc: "Waymarked path 632 from Ronchi through the woods past Oratorio della Madonna delle pecore, Colma Ballano and Piana di Morondo to Alpe Lincé, and back the same way: 5.0 km there and back with 378 m of climb, about 2 h 40."
     },
     'piedmont-borgata-chiabrandi-bellino': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -142272,7 +142272,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.323323, lng: 7.355596, label: "Bracchiello, Ceres, where CAI path 243 starts" },
-      desc: "CAI path 243 from Bracchiello along through the woods past Malpasset to Chiampernotto, and back the same way: 2.4 km there and back with 114 m of climb, about 0 h 55."
+      desc: "CAI path 243 from Bracchiello through the woods past Malpasset to Chiampernotto, and back the same way: 2.4 km there and back with 114 m of climb, about 0 h 55."
     },
     'piedmont-massino-visconti-alpe-cana': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -142486,7 +142486,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.280846, lng: 7.445934, label: "La Volta, Pessinetto, where waymarked path 352B starts" },
-      desc: "Waymarked path 352B from La Volta along through the woods to Prevet, and back the same way: 2.4 km there and back with 133 m of climb, about 1 h."
+      desc: "Waymarked path 352B from La Volta through the woods to Prevet, and back the same way: 2.4 km there and back with 133 m of climb, about 1 h."
     },
     'piedmont-rusa-madonna-assunta': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -142558,7 +142558,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.81054, lng: 8.031042, label: "Rusa, Campertogno, where waymarked path 282 starts" },
-      desc: "Waymarked path 282 from Rusa along through woods and clearings past Cappella di San Defendente, Madonna di Oropa, Pianaccia and Oratorio della Madonna della Neve to Madonna Assunta, and back the same way: 7.6 km there and back with 408 m of climb, about 3 h 05."
+      desc: "Waymarked path 282 from Rusa through woods and clearings past Cappella di San Defendente, Madonna di Oropa, Pianaccia and Oratorio della Madonna della Neve to Madonna Assunta, and back the same way: 7.6 km there and back with 408 m of climb, about 3 h 05."
     },
     'piedmont-cascina-lunga-capanna-volpi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -142628,7 +142628,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.649355, lng: 8.043714, label: "Cascina Lunga, Sagliano Micca, where waymarked path E97 starts" },
-      desc: "Waymarked path E97 from Cascina Lunga along across open slopes and pastures past Cappella Caduti Alpini to Capanna Volpi, and back the same way: 3.8 km there and back with 240 m of climb, about 1 h 45."
+      desc: "Waymarked path E97 from Cascina Lunga across open slopes and pastures past Cappella Caduti Alpini to Capanna Volpi, and back the same way: 3.8 km there and back with 240 m of climb, about 1 h 45."
     },
     'aosta-peraferta-les-fleurs-dessus': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -143052,7 +143052,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.453004, lng: 7.701943, label: "Palasot, Castelnuovo Nigra, where CAI path 919 starts" },
-      desc: "CAI path 919 from Palasot along through woods and clearings past Vernetti to Madena, and back the same way: 6.2 km there and back with 142 m of climb, about 1 h 55."
+      desc: "CAI path 919 from Palasot through woods and clearings past Vernetti to Madena, and back the same way: 6.2 km there and back with 142 m of climb, about 1 h 55."
     },
     'piedmont-gleise-grange-horres': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -143195,7 +143195,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.983408, lng: 8.528168, label: "Alpe Colletta, Miazzina, where waymarked path P02C starts" },
-      desc: "Waymarked path P02C from Alpe Colletta along through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35."
+      desc: "Waymarked path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35."
     },
     'piedmont-bouil-damian': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -143266,7 +143266,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.390022, lng: 7.291884, label: "Bouil, Monterosso Grana, where waymarked path R23 starts" },
-      desc: "Waymarked path R23 from Bouil along through the woods past Rirola and Martini to Ruhà, and back the same way: 8.1 km there and back with 496 m of climb, about 3 h 40."
+      desc: "Waymarked path R23 from Bouil through the woods past Rirola and Martini to Ruhà, and back the same way: 8.1 km there and back with 496 m of climb, about 3 h 40."
     },
     'piedmont-porte-di-viu-madona-di-praculot': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -143338,7 +143338,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.236697, lng: 7.394502, label: "Porte di Viù, Viù, where CAI path 136 starts" },
-      desc: "CAI path 136 from Porte di Viù along through woods and clearings past Chiesa di San Giovanni Battista, Fontanelle, Cappella della Conversione di San Paolo and Oldri to Viù, and back the same way: 4.7 km there and back with 192 m of climb, about 1 h 40."
+      desc: "CAI path 136 from Porte di Viù through woods and clearings past Chiesa di San Giovanni Battista, Fontanelle, Cappella della Conversione di San Paolo and Oldri to Viù, and back the same way: 4.7 km there and back with 192 m of climb, about 1 h 40."
     },
     'piedmont-funtano-panfilo-case-comba': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -145739,7 +145739,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.321768, lng: 7.437563, label: "Tetto Pilone, Borgo San Dalmazzo, where waymarked path P71A starts" },
-      desc: "Waymarked path P71A from Tetto Pilone along through the woods past Piazzetta Orologi Solari to Ciabot Padela, and back the same way: 4.2 km there and back with 172 m of climb, about 1 h 30."
+      desc: "Waymarked path P71A from Tetto Pilone through the woods past Piazzetta Orologi Solari to Ciabot Padela, and back the same way: 4.2 km there and back with 172 m of climb, about 1 h 30."
     },
     'piedmont-vaie-mura': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -146023,7 +146023,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.255783, lng: 8.334361, label: "Marmitte dei Giganti, Premia, where waymarked path G36 starts" },
-      desc: "Waymarked path G36 from Marmitte dei Giganti along through the woods past Pianca, Quarensc and Cruppo to Oratorio Sant'Antonio Abate, and back the same way: 6.2 km there and back with 230 m of climb, about 2 h 10."
+      desc: "Waymarked path G36 from Marmitte dei Giganti through the woods past Pianca, Quarensc and Cruppo to Oratorio Sant'Antonio Abate, and back the same way: 6.2 km there and back with 230 m of climb, about 2 h 10."
     },
     'lombardy-albino-rifugio-santa-maria-di-misma': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -147015,7 +147015,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.884696, lng: 9.26527, label: "Lasnigo, where waymarked path 370V starts" },
-      desc: "Waymarked path 370V from Lasnigo along through woods and clearings past Oratorio dell'Addolorata, Chiesa dei Morti di Valmorana and Alpe di Megna to Chiesa di Sant'Antonio Abate, and back the same way: 4.1 km there and back with 128 m of climb, about 1 h 20."
+      desc: "Waymarked path 370V from Lasnigo through woods and clearings past Oratorio dell'Addolorata, Chiesa dei Morti di Valmorana and Alpe di Megna to Chiesa di Sant'Antonio Abate, and back the same way: 4.1 km there and back with 128 m of climb, about 1 h 20."
     },
     'lombardy-col-croce-chiesa-di-sant-antonio-abate': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -147085,7 +147085,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.70717, lng: 9.929576, label: "Col Croce, Grone, where CAI path 619 starts" },
-      desc: "CAI path 619 from Col Croce along through woods and clearings to Chiesa di Sant'Antonio Abate, and back the same way: 8.1 km there and back with 390 m of climb, about 3 h 05."
+      desc: "CAI path 619 from Col Croce through woods and clearings to Chiesa di Sant'Antonio Abate, and back the same way: 8.1 km there and back with 390 m of climb, about 3 h 05."
     },
     'lombardy-lorentino-passo-della-pertulena': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -147725,7 +147725,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.970707, lng: 8.145587, label: "Sciancin, Bannio Anzino, where waymarked path B11A starts" },
-      desc: "Waymarked path B11A from Sciancin along through the woods to Cascine Baolina, and back the same way: 2.6 km there and back with 144 m of climb, about 1 h 05."
+      desc: "Waymarked path B11A from Sciancin through the woods to Cascine Baolina, and back the same way: 2.6 km there and back with 144 m of climb, about 1 h 05."
     },
     'piedmont-barro-pregliasca': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -147796,7 +147796,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.1272, lng: 8.253384, label: "Barro, Domodossola, where the waymarked path starts" },
-      desc: "The waymarked path from Barro along through the woods to Pregliasca, and back the same way: 3.7 km there and back with 352 m of climb, about 2 h 20."
+      desc: "The waymarked path from Barro through the woods to Pregliasca, and back the same way: 3.7 km there and back with 352 m of climb, about 2 h 20."
     },
     'piedmont-sassello-sella-vaneccio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -148225,7 +148225,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.295738, lng: 7.395219, label: "Mezzenile, where waymarked path 230 starts" },
-      desc: "Waymarked path 230 from Mezzenile along through the woods to Vana, and back the same way: 3.7 km there and back with 40 m of climb, about 1 h."
+      desc: "Waymarked path 230 from Mezzenile through the woods to Vana, and back the same way: 3.7 km there and back with 40 m of climb, about 1 h."
     },
     'lombardy-borno-sentiero-delle-palete': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -149147,7 +149147,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.794088, lng: 7.689956, label: "Pracharbon, Ayas, where waymarked path 1A starts" },
-      desc: "Waymarked path 1A from Pracharbon along through the woods to Lignod, and back the same way: 6.6 km there and back with 198 m of climb, about 2 h 10."
+      desc: "Waymarked path 1A from Pracharbon through the woods to Lignod, and back the same way: 6.6 km there and back with 198 m of climb, about 2 h 10."
     },
     'emilia-907-pelizzone-monte-lama': {
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Ceno, Arda and Taro valleys batch 1).
@@ -150403,7 +150403,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.978309, lng: 9.136266, label: "Alpe di Colonno, Colonno, where the waymarked path starts" },
-      desc: "The waymarked path from Alpe di Colonno along through the woods to Alpe di Sala, and back the same way: 2.5 km there and back with 118 m of climb, about 0 h 55."
+      desc: "The waymarked path from Alpe di Colonno through the woods to Alpe di Sala, and back the same way: 2.5 km there and back with 118 m of climb, about 0 h 55."
     },
     'aosta-velenzana-superiore-confine-comunale-quart': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -150474,7 +150474,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.757257, lng: 7.372523, label: "Velenzana Superiore, Saint-Christophe, where waymarked path 8 starts" },
-      desc: "Waymarked path 8 from Velenzana Superiore along through the woods to Confine comunale Quart, and back the same way: 9.3 km there and back with 167 m of climb, about 2 h 45."
+      desc: "Waymarked path 8 from Velenzana Superiore through the woods to Confine comunale Quart, and back the same way: 9.3 km there and back with 167 m of climb, about 2 h 45."
     },
     'lombardy-la-ronca-oga': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -150828,7 +150828,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.597703, lng: 7.24091, label: "Bergia, Sampeyre, where waymarked path U01A starts" },
-      desc: "Waymarked path U01A from Bergia along through the woods past Borgata Sabbione, RIfugio Meira Paula and Meira Paola to Meira Cucet, and back the same way: 5.1 km there and back with 109 m of climb, about 1 h 35."
+      desc: "Waymarked path U01A from Bergia through the woods past Borgata Sabbione, RIfugio Meira Paula and Meira Paola to Meira Cucet, and back the same way: 5.1 km there and back with 109 m of climb, about 1 h 35."
     },
     'aosta-plan-de-la-glaea-glacier': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -151745,7 +151745,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.615216, lng: 8.138531, label: "Machetto, Bioglio, where waymarked path P31 starts" },
-      desc: "Waymarked path P31 from Machetto along across open slopes and pastures to Banchette, and back the same way: 5.9 km there and back with 418 m of climb, about 3 h."
+      desc: "Waymarked path P31 from Machetto across open slopes and pastures to Banchette, and back the same way: 5.9 km there and back with 418 m of climb, about 3 h."
     },
     'piedmont-bale-di-sopra-monte-briasco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -152386,7 +152386,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.741919, lng: 8.360963, label: "Galleria, Valduggia, where waymarked path 765 starts" },
-      desc: "Waymarked path 765 from Galleria along through the woods past Strona, Bertagnina, Chiesa di San Lorenzo and Oratorio della Natività della Madonna to Oratorio di San Michele, and back the same way: 13.3 km there and back with 530 m of climb, about 4 h 45."
+      desc: "Waymarked path 765 from Galleria through the woods past Strona, Bertagnina, Chiesa di San Lorenzo and Oratorio della Natività della Madonna to Oratorio di San Michele, and back the same way: 13.3 km there and back with 530 m of climb, about 4 h 45."
     },
     'piedmont-barchi-garei-torre-dei-saraceni': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -152598,7 +152598,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.157922, lng: 7.167844, label: "Case Comba, Chianocco, where waymarked path 541A starts" },
-      desc: "Waymarked path 541A from Case Comba along through the woods to Madonna dei Campi, and back the same way: 2.6 km there and back with 145 m of climb, about 1 h 05."
+      desc: "Waymarked path 541A from Case Comba through the woods to Madonna dei Campi, and back the same way: 2.6 km there and back with 145 m of climb, about 1 h 05."
     },
     'aosta-surrier-rifugio-mario-bezzi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -153448,7 +153448,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.618535, lng: 8.071999, label: "Cerruti, Andorno Micca, where waymarked path E09 starts" },
-      desc: "Waymarked path E09 from Cerruti along across open slopes and pastures to Porchera, and back the same way: 3.4 km there and back with 177 m of climb, about 1 h 20."
+      desc: "Waymarked path E09 from Cerruti across open slopes and pastures to Porchera, and back the same way: 3.4 km there and back with 177 m of climb, about 1 h 20."
     },
     'lombardy-tabbiadello-montalto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -153518,7 +153518,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.174855, lng: 9.334952, label: "Tabbiadello, Vercana, where the waymarked path starts" },
-      desc: "The waymarked path from Tabbiadello along through woods and clearings past Roncai and Incisa to Montalto, and back the same way: 10.6 km there and back with 330 m of climb, about 3 h 30."
+      desc: "The waymarked path from Tabbiadello through woods and clearings past Roncai and Incisa to Montalto, and back the same way: 10.6 km there and back with 330 m of climb, about 3 h 30."
     },
     'piedmont-gabbio-ponte-sul-sesia-resiga': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -153588,7 +153588,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.835556, lng: 7.955881, label: "Gabbio, Alagna Valsesia, where waymarked path 212B starts" },
-      desc: "Waymarked path 212B from Gabbio along across open slopes and pastures past Oratorio di San Pietro, Balma / Balm and Ilma der g'haissung to Ponte sul Sesia Resiga, and back the same way: 4.0 km there and back with 60 m of climb, about 1 h 10."
+      desc: "Waymarked path 212B from Gabbio across open slopes and pastures past Oratorio di San Pietro, Balma / Balm and Ilma der g'haissung to Ponte sul Sesia Resiga, and back the same way: 4.0 km there and back with 60 m of climb, about 1 h 10."
     },
     'piedmont-casal-colle-della-margherita': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 13).
@@ -162022,7 +162022,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.447562, lng: 10.38787, label: "Baita Remondaccia, Valdisotto, where waymarked path 521A starts" },
-      desc: "Waymarked path 521A from Baita Remondaccia along through the woods past Cagnola and Lecina to Campecc, and back the same way: 4.2 km there and back with 253 m of climb, about 1 h 50."
+      desc: "Waymarked path 521A from Baita Remondaccia through the woods past Cagnola and Lecina to Campecc, and back the same way: 4.2 km there and back with 253 m of climb, about 1 h 50."
     },
     'lombardy-fraine-chiesa-di-san-michele': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -162093,7 +162093,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.817558, lng: 10.15142, label: "Fraine, Pisogne, where waymarked path 204 starts" },
-      desc: "Waymarked path 204 from Fraine along through the woods past Campedel to Chiesa di San Michele, and back the same way: 7.2 km there and back with 437 m of climb, about 3 h 15."
+      desc: "Waymarked path 204 from Fraine through the woods past Campedel to Chiesa di San Michele, and back the same way: 7.2 km there and back with 437 m of climb, about 3 h 15."
     },
     'piedmont-san-damiano-macra-molineri-di-pagliero': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -162519,7 +162519,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.340955, lng: 7.524028, label: "Piano Audi, Corio, where CAI path 411B starts" },
-      desc: "CAI path 411B from Piano Audi along through the woods past Cappella della Consolata and Case Borello to Case Picat, and back the same way: 4.7 km there and back with 201 m of climb, about 1 h 45."
+      desc: "CAI path 411B from Piano Audi through the woods past Cappella della Consolata and Case Borello to Case Picat, and back the same way: 4.7 km there and back with 201 m of climb, about 1 h 45."
     },
     'lombardy-carenno-pertus': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -163086,7 +163086,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.658209, lng: 8.145302, label: "Borgata Brughiera, Valdilana, where waymarked path L01 starts" },
-      desc: "Waymarked path L01 from Borgata Brughiera along through woods and clearings past Chiesa antica, Oratorio di San Rocco, Ferchiani and Boschi to Zerbola, and back the same way: 11.0 km there and back with 399 m of climb, about 3 h 50."
+      desc: "Waymarked path L01 from Borgata Brughiera through woods and clearings past Chiesa antica, Oratorio di San Rocco, Ferchiani and Boschi to Zerbola, and back the same way: 11.0 km there and back with 399 m of climb, about 3 h 50."
     },
     'lombardy-monno-sambucc': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -163300,7 +163300,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.626672, lng: 8.057096, label: "Stramba, Tavigliano, where waymarked path E93 starts" },
-      desc: "Waymarked path E93 from Stramba along across open slopes and pastures to Cascina Casto, and back the same way: 5.6 km there and back with 170 m of climb, about 1 h 50."
+      desc: "Waymarked path E93 from Stramba across open slopes and pastures to Cascina Casto, and back the same way: 5.6 km there and back with 170 m of climb, about 1 h 50."
     },
     'piedmont-mazza-ferro-alpe-bondale': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -163372,7 +163372,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.769078, lng: 8.301581, label: "Mazza Ferro, Cellio con Breia, where waymarked path 739 starts" },
-      desc: "Waymarked path 739 from Mazza Ferro along through the woods past Regione Vercellino to Alpe Bondale, and back the same way: 5.9 km there and back with 245 m of climb, about 2 h 10."
+      desc: "Waymarked path 739 from Mazza Ferro through the woods past Regione Vercellino to Alpe Bondale, and back the same way: 5.9 km there and back with 245 m of climb, about 2 h 10."
     },
     'lombardy-pigra-alpe-di-colonno': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -163657,7 +163657,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.309722, lng: 7.386822, label: "Vana, Ceres, where waymarked path 208A starts" },
-      desc: "Waymarked path 208A from Vana along through the woods past Almesio to Sant'Anna, and back the same way: 2.6 km there and back with 112 m of climb, about 0 h 55."
+      desc: "Waymarked path 208A from Vana through the woods past Almesio to Sant'Anna, and back the same way: 2.6 km there and back with 112 m of climb, about 0 h 55."
     },
     'lombardy-fraciscio-marcadello': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -163799,7 +163799,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.018027, lng: 7.33219, label: "Case Gentina, Giaveno, where waymarked path 452A starts" },
-      desc: "Waymarked path 452A from Case Gentina along through the woods past Case Cordria, Franza, San Michele Arcangelo di Provonda and Provonda to Case Galletto, and back the same way: 10.2 km there and back with 497 m of climb, about 3 h 55."
+      desc: "Waymarked path 452A from Case Gentina through the woods past Case Cordria, Franza, San Michele Arcangelo di Provonda and Provonda to Case Galletto, and back the same way: 10.2 km there and back with 497 m of climb, about 3 h 55."
     },
     'lombardy-nespello-rifugio-g-a-m-al-monte-suchello': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -164010,7 +164010,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.873982, lng: 9.681151, label: "Casette, Dossena, where waymarked path 599D starts" },
-      desc: "Waymarked path 599D from Casette along across open slopes and pastures past Chiesa della SS. Trinità to Dossena, and back the same way: 3.2 km there and back with 79 m of climb, about 1 h."
+      desc: "Waymarked path 599D from Casette across open slopes and pastures past Chiesa della SS. Trinità to Dossena, and back the same way: 3.2 km there and back with 79 m of climb, about 1 h."
     },
     'lombardy-crocetta-percorso-dell-acqua': {
       // Hand audit: 24 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3, loop drawn closed 24 Dec 2026).
@@ -164292,7 +164292,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.297545, lng: 10.5063, label: "Sant'Apollonia, Ponte di Legno, where CAI path 161 starts" },
-      desc: "CAI path 161 from Sant'Apollonia along across open slopes and pastures to Chiesa di Santa Lucia, and back the same way: 3.7 km there and back with 127 m of climb, about 1 h 15."
+      desc: "CAI path 161 from Sant'Apollonia across open slopes and pastures to Chiesa di Santa Lucia, and back the same way: 3.7 km there and back with 127 m of climb, about 1 h 15."
     },
     'piedmont-calco-superiore-colle-dell-arbolone': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -164719,7 +164719,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.079184, lng: 9.193008, label: "Alpe Erba, Grandola ed Uniti, where waymarked path 27 starts" },
-      desc: "Waymarked path 27 from Alpe Erba along through the woods past Alpe Logone - Alpe Erba to Alpe Logone, and back the same way: 4.9 km there and back with 181 m of climb, about 1 h 45."
+      desc: "Waymarked path 27 from Alpe Erba through the woods past Alpe Logone - Alpe Erba to Alpe Logone, and back the same way: 4.9 km there and back with 181 m of climb, about 1 h 45."
     },
     'lombardy-federia-chiesa-dell-addolorata-in-val-federia': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -164790,7 +164790,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.553165, lng: 10.121353, label: "Federia, Livigno, where waymarked path 166 starts" },
-      desc: "Waymarked path 166 from Federia along through the woods to Chiesa dell'Addolorata in Val Federia, and back the same way: 6.4 km there and back with 140 m of climb, about 2 h."
+      desc: "Waymarked path 166 from Federia through the woods to Chiesa dell'Addolorata in Val Federia, and back the same way: 6.4 km there and back with 140 m of climb, about 2 h."
     },
     'lombardy-passabocche-monte-agolo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -164862,7 +164862,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.78451, lng: 10.162853, label: "Passabocche, Pisogne, where CAI path 208 starts" },
-      desc: "CAI path 208 from Passabocche along through the woods past Passo di Passabocche, Casarole and Pozzette Agolo to Monte Agolo, and back the same way: 8.4 km there and back with 273 m of climb, about 2 h 50."
+      desc: "CAI path 208 from Passabocche through the woods past Passo di Passabocche, Casarole and Pozzette Agolo to Monte Agolo, and back the same way: 8.4 km there and back with 273 m of climb, about 2 h 50."
     },
     'lombardy-alpe-giumello-alpe-ortighera-san-ulderico': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -165143,7 +165143,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.067306, lng: 8.22241, label: "Progno, Montescheno, where waymarked path C10A starts" },
-      desc: "Waymarked path C10A from Progno along through the woods past Barboniga, Oratorio della Madonna del Rosario, Oratorio Madonna di Re and Valleggia to Oratorio Sante Lucia e Apollonia, and back the same way: 3.9 km there and back with 263 m of climb, about 1 h 55."
+      desc: "Waymarked path C10A from Progno through the woods past Barboniga, Oratorio della Madonna del Rosario, Oratorio Madonna di Re and Valleggia to Oratorio Sante Lucia e Apollonia, and back the same way: 3.9 km there and back with 263 m of climb, about 1 h 55."
     },
     'piedmont-san-bernardo-alpe-del-frate': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -165213,7 +165213,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.766286, lng: 8.298975, label: "San Bernardo, Cellio con Breia, where waymarked path 746C starts" },
-      desc: "Waymarked path 746C from San Bernardo along through the woods past Chiesa di San Bernardo and Alpe Nicola to Alpe del Frate, and back the same way: 3.9 km there and back with 119 m of climb, about 1 h 15."
+      desc: "Waymarked path 746C from San Bernardo through the woods past Chiesa di San Bernardo and Alpe Nicola to Alpe del Frate, and back the same way: 3.9 km there and back with 119 m of climb, about 1 h 15."
     },
     'piedmont-soi-di-dentro-alpe-ielbi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -165426,7 +165426,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.881592, lng: 8.158787, label: "Cadvilli, Cervatto, where waymarked path 505 starts" },
-      desc: "Waymarked path 505 from Cadvilli along through the woods past San Pantaleone, Torno, Oratorio della Madonna della Neve and Riva to Boco Superiore, and back the same way: 8.4 km there and back with 559 m of climb, about 4 h."
+      desc: "Waymarked path 505 from Cadvilli through the woods past San Pantaleone, Torno, Oratorio della Madonna della Neve and Riva to Boco Superiore, and back the same way: 8.4 km there and back with 559 m of climb, about 4 h."
     },
     'piedmont-moiola-ciabot-garitto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -165640,7 +165640,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.890326, lng: 9.107787, label: "Alpe di Crinco, Carate Urio, where waymarked path 939 starts" },
-      desc: "Waymarked path 939 from Alpe di Crinco along through woods and clearings past Rifugio Murelli, Sella del Mortirolo, Colma di Binate and caserma militare del 15/18 to Rifugio Prabello, and back the same way: 10.1 km there and back with 530 m of climb, about 4 h 05."
+      desc: "Waymarked path 939 from Alpe di Crinco through woods and clearings past Rifugio Murelli, Sella del Mortirolo, Colma di Binate and caserma militare del 15/18 to Rifugio Prabello, and back the same way: 10.1 km there and back with 530 m of climb, about 4 h 05."
     },
     'piedmont-michiardi-monte-di-santa-cristina': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -165782,7 +165782,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.55119, lng: 7.94329, label: "Bagni, Netro, where waymarked path B15 starts" },
-      desc: "Waymarked path B15 from Bagni along across open slopes and pastures past Casale Campiglie to Santuario di Graglia, and back the same way: 4.0 km there and back with 122 m of climb, about 1 h 20."
+      desc: "Waymarked path B15 from Bagni across open slopes and pastures past Casale Campiglie to Santuario di Graglia, and back the same way: 4.0 km there and back with 122 m of climb, about 1 h 20."
     },
     'piedmont-mars-pla-d-mez': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -165924,7 +165924,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.622937, lng: 8.102388, label: "Pianezze, Pettinengo, where waymarked path P11 starts" },
-      desc: "Waymarked path P11 from Pianezze along through woods and clearings to Oratorio di San Rocco in Luvera, and back the same way: 2.6 km there and back with 107 m of climb, about 0 h 55."
+      desc: "Waymarked path P11 from Pianezze through woods and clearings to Oratorio di San Rocco in Luvera, and back the same way: 2.6 km there and back with 107 m of climb, about 0 h 55."
     },
     'piedmont-mollar-dei-franchi-case-galletto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -165995,7 +165995,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.024684, lng: 7.337086, label: "Mollar dei Franchi, Giaveno, where waymarked path 452 starts" },
-      desc: "Waymarked path 452 from Mollar dei Franchi along through the woods to Case Galletto, and back the same way: 6.5 km there and back with 110 m of climb, about 1 h 55."
+      desc: "Waymarked path 452 from Mollar dei Franchi through the woods to Case Galletto, and back the same way: 6.5 km there and back with 110 m of climb, about 1 h 55."
     },
     'lombardy-cailina-cascina-quarone-di-sopra': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -166139,7 +166139,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.644726, lng: 8.062457, label: "Selle di Pratetto, Tavigliano, where waymarked path L64 starts" },
-      desc: "Waymarked path L64 from Selle di Pratetto along through the woods to the path L71 junction near Cascina Monduro, and back the same way: 3.9 km there and back with 158 m of climb, about 1 h 25."
+      desc: "Waymarked path L64 from Selle di Pratetto through the woods to the path L71 junction near Cascina Monduro, and back the same way: 3.9 km there and back with 158 m of climb, about 1 h 25."
     },
     'lombardy-tiberio-sambusita-alta': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -166991,7 +166991,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.050681, lng: 9.398989, label: "Alpe Premur, Casargo, where waymarked path 649A starts" },
-      desc: "Waymarked path 649A from Alpe Premur along through woods and clearings past Piazzo, Rónk-La Fòpe, Casnèe and Roncàal to Cappella di San Rocco, and back the same way: 7.9 km there and back with 412 m of climb, about 3 h 10."
+      desc: "Waymarked path 649A from Alpe Premur through woods and clearings past Piazzo, Rónk-La Fòpe, Casnèe and Roncàal to Cappella di San Rocco, and back the same way: 7.9 km there and back with 412 m of climb, about 3 h 10."
     },
     'lombardy-torno-montepiatto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -167204,7 +167204,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.736256, lng: 8.284907, label: "Ponte Trebbia, Borgosesia, where waymarked path 741 starts" },
-      desc: "Waymarked path 741 from Ponte Trebbia along through the woods past Oratorio della Madonna di Caravaggio, Trebbia, Cappella dei Caduti Partigiani and Chiesa Parrocchiale di San Bartolomeo to Albergate, and back the same way: 5.1 km there and back with 286 m of climb, about 2 h 10."
+      desc: "Waymarked path 741 from Ponte Trebbia through the woods past Oratorio della Madonna di Caravaggio, Trebbia, Cappella dei Caduti Partigiani and Chiesa Parrocchiale di San Bartolomeo to Albergate, and back the same way: 5.1 km there and back with 286 m of climb, about 2 h 10."
     },
     'piedmont-grange-del-pis-colle-della-gianna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -167566,7 +167566,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.817096, lng: 8.259412, label: "Varalletto Castellaccio, Varallo, where waymarked path 618 starts" },
-      desc: "Waymarked path 618 from Varalletto Castellaccio along through the woods past Chiesa di Santa Barbara to Vallaccia, and back the same way: 4.8 km there and back with 317 m of climb, about 2 h 15."
+      desc: "Waymarked path 618 from Varalletto Castellaccio through the woods past Chiesa di Santa Barbara to Vallaccia, and back the same way: 4.8 km there and back with 317 m of climb, about 2 h 15."
     },
     'lombardy-cimaschi-quarone-di-sopra': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -167783,7 +167783,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.47227, lng: 7.421582, label: "Monastero, Dronero, where waymarked path S01E starts" },
-      desc: "Waymarked path S01E from Monastero along across open slopes and pastures to Santa Brigida, and back the same way: 9.9 km there and back with 46 m of climb, about 2 h 35."
+      desc: "Waymarked path S01E from Monastero across open slopes and pastures to Santa Brigida, and back the same way: 9.9 km there and back with 46 m of climb, about 2 h 35."
     },
     'lombardy-fugazzi-canto-basso': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -167856,7 +167856,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.768116, lng: 9.702107, label: "Fugazzi, Alzano Lombardo, where waymarked path 533B starts" },
-      desc: "Waymarked path 533B from Fugazzi along through the woods past Forcella Monte di Nese and Chiesa della Forcella to Canto Basso, and back the same way: 2.8 km there and back with 182 m of climb, about 1 h 20."
+      desc: "Waymarked path 533B from Fugazzi through the woods past Forcella Monte di Nese and Chiesa della Forcella to Canto Basso, and back the same way: 2.8 km there and back with 182 m of climb, about 1 h 20."
     },
     'lombardy-portec-forcella-di-bura': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -168285,7 +168285,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.535768, lng: 7.393927, label: "Borgata Isaia, Venasca, where waymarked path U90A starts" },
-      desc: "Waymarked path U90A from Borgata Isaia along through the woods past Goria to Meira Pilone, and back the same way: 4.0 km there and back with 56 m of climb, about 1 h 10."
+      desc: "Waymarked path U90A from Borgata Isaia through the woods past Goria to Meira Pilone, and back the same way: 4.0 km there and back with 56 m of climb, about 1 h 10."
     },
     'lombardy-posallo-monte-bedolesso': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -168428,7 +168428,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.039171, lng: 9.386453, label: "Casargo, where waymarked path 672A starts" },
-      desc: "Waymarked path 672A from Casargo along through the woods to Cascata di Pomaleccio, and back the same way: 2.5 km there and back with 130 m of climb, about 1 h."
+      desc: "Waymarked path 672A from Casargo through the woods to Cascata di Pomaleccio, and back the same way: 2.5 km there and back with 130 m of climb, about 1 h."
     },
     'piedmont-ponte-di-barmafredda-bagnau': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -168852,7 +168852,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.196325, lng: 7.474381, label: "Moncolombone, Varisella, where CAI path 045 starts" },
-      desc: "CAI path 045 from Moncolombone along through woods and clearings past Ramai to Cappella di San Rocco, and back the same way: 9.9 km there and back with 445 m of climb, about 3 h 40."
+      desc: "CAI path 045 from Moncolombone through woods and clearings past Ramai to Cappella di San Rocco, and back the same way: 9.9 km there and back with 445 m of climb, about 3 h 40."
     },
     'lombardy-cepp-ross-tamon': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -169136,7 +169136,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.975691, lng: 8.111697, label: "Cangelit, Vanzone con San Carlo, where waymarked path B21A starts" },
-      desc: "Waymarked path B21A from Cangelit along through the woods to Croppo, and back the same way: 4.8 km there and back with 91 m of climb, about 1 h 25."
+      desc: "Waymarked path B21A from Cangelit through the woods to Croppo, and back the same way: 4.8 km there and back with 91 m of climb, about 1 h 25."
     },
     'piedmont-lanzo-torinese-colle-momello': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -169279,7 +169279,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.637907, lng: 8.077734, label: "Virla, Callabiana, where waymarked path E92 starts" },
-      desc: "Waymarked path E92 from Virla along through the woods to Selle di Pratetto, and back the same way: 3.4 km there and back with 101 m of climb, about 1 h 10."
+      desc: "Waymarked path E92 from Virla through the woods to Selle di Pratetto, and back the same way: 3.4 km there and back with 101 m of climb, about 1 h 10."
     },
     'piedmont-pra-claud-colletto-grigio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -169349,7 +169349,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.986704, lng: 6.783071, label: "Pra Claud, Cesana Torinese, where waymarked path 602B starts" },
-      desc: "Waymarked path 602B from Pra Claud along across open slopes and pastures past Colletto Rosso to Colletto Grigio, and back the same way: 2.4 km there and back with 81 m of climb, about 0 h 50."
+      desc: "Waymarked path 602B from Pra Claud across open slopes and pastures past Colletto Rosso to Colletto Grigio, and back the same way: 2.4 km there and back with 81 m of climb, about 0 h 50."
     },
     'lombardy-gre-san-rocco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -169634,7 +169634,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.120363, lng: 7.178253, label: "Martinetti, San Giorio di Susa, where waymarked path 512B starts" },
-      desc: "Waymarked path 512B from Martinetti along through the woods to Certosa di Banda, and back the same way: 7.6 km there and back with 200 m of climb, about 2 h 25."
+      desc: "Waymarked path 512B from Martinetti through the woods to Certosa di Banda, and back the same way: 7.6 km there and back with 200 m of climb, about 2 h 25."
     },
     'piedmont-masseranga-santuario-della-novareia': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -169775,7 +169775,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.703589, lng: 10.034862, label: "Monte Pingiolo, Tavernola Bergamasca, where waymarked path 731B starts" },
-      desc: "Waymarked path 731B from Monte Pingiolo along through the woods to Valle delle Pertiche, and back the same way: 2.7 km there and back with 134 m of climb, about 1 h 05."
+      desc: "Waymarked path 731B from Monte Pingiolo through the woods to Valle delle Pertiche, and back the same way: 2.7 km there and back with 134 m of climb, about 1 h 05."
     },
     'piedmont-pratolungo-forest-balota': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -170059,7 +170059,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.029264, lng: 7.280198, label: "Prese Gorgiassi, Giaveno, where waymarked path 413 starts" },
-      desc: "Waymarked path 413 from Prese Gorgiassi along through the woods past Presa Barone, Colletto and Colletto del Forno to Rio Comba Secca, and back the same way: 10.8 km there and back with 386 m of climb, about 3 h 45."
+      desc: "Waymarked path 413 from Prese Gorgiassi through the woods past Presa Barone, Colletto and Colletto del Forno to Rio Comba Secca, and back the same way: 10.8 km there and back with 386 m of climb, about 3 h 45."
     },
     'piedmont-meire-di-fiour-meira-grangia-garnieri': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -170130,7 +170130,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.557395, lng: 7.1555, label: "Rifugio Meira Garneri, Sampeyre, where waymarked path U42A starts" },
-      desc: "Waymarked path U42A from Rifugio Meira Garneri along through the woods to the path U42 junction, and back the same way: 3.5 km there and back with 172 m of climb, about 1 h 20."
+      desc: "Waymarked path U42A from Rifugio Meira Garneri through the woods to the path U42 junction, and back the same way: 3.5 km there and back with 172 m of climb, about 1 h 20."
     },
     'piedmont-millaures-villards': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -170203,7 +170203,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.074306, lng: 6.717067, label: "Millaures, Bardonecchia, where waymarked path 760 starts" },
-      desc: "Waymarked path 760 from Millaures along across open slopes and pastures past San Giuseppe and Mej to Villards, and back the same way: 6.1 km there and back with 180 m of climb, about 2 h."
+      desc: "Waymarked path 760 from Millaures across open slopes and pastures past San Giuseppe and Mej to Villards, and back the same way: 6.1 km there and back with 180 m of climb, about 2 h."
     },
     'piedmont-santa-maria-respauro': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -170273,7 +170273,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.643912, lng: 8.236857, label: "Santa Maria, Curino, where waymarked path M51 starts" },
-      desc: "Waymarked path M51 from Santa Maria along through woods and clearings past Ortovivaro to Respauro, and back the same way: 4.3 km there and back with 152 m of climb, about 1 h 30."
+      desc: "Waymarked path M51 from Santa Maria through woods and clearings past Ortovivaro to Respauro, and back the same way: 4.3 km there and back with 152 m of climb, about 1 h 30."
     },
     'piedmont-pietraporzio-borgata-pontebernardo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -170343,7 +170343,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.343906, lng: 7.03065, label: "Pietraporzio, where waymarked path P66A starts" },
-      desc: "Waymarked path P66A from Pietraporzio along through the woods to Borgata Pontebernardo, and back the same way: 2.8 km there and back with 214 m of climb, about 1 h 30."
+      desc: "Waymarked path P66A from Pietraporzio through the woods to Borgata Pontebernardo, and back the same way: 2.8 km there and back with 214 m of climb, about 1 h 30."
     },
     'piedmont-campra-oratorio-san-rocco-e-dell-immacolata': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -170413,7 +170413,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.564081, lng: 7.976077, label: "Campra, Muzzano, where waymarked path C22 starts" },
-      desc: "Waymarked path C22 from Campra along through woods and clearings to Oratorio San Rocco e dell'Immacolata, and back the same way: 2.8 km there and back with 132 m of climb, about 1 h 05."
+      desc: "Waymarked path C22 from Campra through woods and clearings to Oratorio San Rocco e dell'Immacolata, and back the same way: 2.8 km there and back with 132 m of climb, about 1 h 05."
     },
     'lombardy-alpetto-caval-di-barni': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -170770,7 +170770,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.482355, lng: 7.15538, label: "Serremorello, Macra, where waymarked path S33A starts" },
-      desc: "Waymarked path S33A from Serremorello along through woods and clearings past Albaretto di Macra, Garini, Cucchietto and Colletto to Sant'Anna, and back the same way: 3.0 km there and back with 131 m of climb, about 1 h 05."
+      desc: "Waymarked path S33A from Serremorello through woods and clearings past Albaretto di Macra, Garini, Cucchietto and Colletto to Sant'Anna, and back the same way: 3.0 km there and back with 131 m of climb, about 1 h 05."
     },
     'piedmont-genzana-grange-del-rio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -171054,7 +171054,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.978982, lng: 8.46458, label: "Ruspesso, San Bernardino Verbano, where CAI path A52B starts" },
-      desc: "CAI path A52B from Ruspesso along through the woods past Corte Cerea to Eremo di Vercio, and back the same way: 4.0 km there and back with 288 m of climb, about 2 h."
+      desc: "CAI path A52B from Ruspesso through the woods past Corte Cerea to Eremo di Vercio, and back the same way: 4.0 km there and back with 288 m of climb, about 2 h."
     },
     'piedmont-alpe-piana-lago-di-antrona': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -171127,7 +171127,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.051312, lng: 8.089527, label: "Alpe Piana, Antrona Schieranco, where waymarked path C00G starts" },
-      desc: "Waymarked path C00G from Alpe Piana along across open slopes and pastures past Cascata del Sajont and Cascata Sajont to Alpe Ronco, and back the same way: 2.8 km there and back with 188 m of climb, about 1 h 20."
+      desc: "Waymarked path C00G from Alpe Piana across open slopes and pastures past Cascata del Sajont and Cascata Sajont to Alpe Ronco, and back the same way: 2.8 km there and back with 188 m of climb, about 1 h 20."
     },
     'piedmont-montebuglio-chiesa-della-madonna-del-cardello': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -172189,7 +172189,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.141245, lng: 7.035163, label: "Fountanetò, Giaglione, where waymarked path 823A starts" },
-      desc: "Waymarked path 823A from Fountanetò along through woods and clearings past Colli and Lavorio to Brèida, and back the same way: 3.9 km there and back with 116 m of climb, about 1 h 20."
+      desc: "Waymarked path 823A from Fountanetò through woods and clearings past Colli and Lavorio to Brèida, and back the same way: 3.9 km there and back with 116 m of climb, about 1 h 20."
     },
     'lombardy-olgiate-molgora-crosaccia': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -172757,7 +172757,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.716308, lng: 8.35559, label: "Castagnola, Valduggia, where waymarked path 795 starts" },
-      desc: "Waymarked path 795 from Castagnola along through the woods past Oratorio di San Grato, Soliva, Oratorio di San Giuseppe and Campiano to Cappella del Crocefisso, and back the same way: 7.8 km there and back with 453 m of climb, about 3 h 25."
+      desc: "Waymarked path 795 from Castagnola through the woods past Oratorio di San Grato, Soliva, Oratorio di San Giuseppe and Campiano to Cappella del Crocefisso, and back the same way: 7.8 km there and back with 453 m of climb, about 3 h 25."
     },
     'lombardy-rasega-percorso-dei-frutti-di-bosco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -173179,7 +173179,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.895661, lng: 9.538018, label: "Vedeseta, where waymarked path 151A starts" },
-      desc: "Waymarked path 151A from Vedeseta along through the woods to Madonna della neve, and back the same way: 4.5 km there and back with 173 m of climb, about 1 h 35."
+      desc: "Waymarked path 151A from Vedeseta through the woods to Madonna della neve, and back the same way: 4.5 km there and back with 173 m of climb, about 1 h 35."
     },
     'lombardy-santa-margherita-alpe-paglio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -176020,7 +176020,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.818661, lng: 8.136846, label: "Balmuccia, where waymarked path 229 starts" },
-      desc: "Waymarked path 229 from Balmuccia along through the woods past Scandulé, Santa Lucia, Geset and Piane d'Ambrogio to Madonna Addolorata, and back the same way: 5.3 km there and back with 101 m of climb, about 1 h 35."
+      desc: "Waymarked path 229 from Balmuccia through the woods past Scandulé, Santa Lucia, Geset and Piane d'Ambrogio to Madonna Addolorata, and back the same way: 5.3 km there and back with 101 m of climb, about 1 h 35."
     },
     'lombardy-borno-sentiero-degli-abeti-rossi': {
       // Hand audit: 24 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6, loop drawn closed 24 Dec 2026).
@@ -176160,7 +176160,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.140468, lng: 6.999348, label: "Ariundel, Giaglione, where waymarked path 820B starts" },
-      desc: "Waymarked path 820B from Ariundel along through the woods past Pian delle Rovine, Barieřeus, Lou Tsafo’ and Case Bocedrino to Buttigliera, and back the same way: 6.7 km there and back with 118 m of climb, about 2 h."
+      desc: "Waymarked path 820B from Ariundel through the woods past Pian delle Rovine, Barieřeus, Lou Tsafo’ and Case Bocedrino to Buttigliera, and back the same way: 6.7 km there and back with 118 m of climb, about 2 h."
     },
     'lombardy-bolla-bocchetta-d-orimento': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -176654,7 +176654,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.890232, lng: 9.107365, label: "Alpe di Crinco, Carate Urio, where the waymarked path starts" },
-      desc: "The waymarked path from Alpe di Crinco along through the woods past Colma Murelli, Rifugio Murelli, Phende Ling and Colma del Bugone to Rifugio Bugone, and back the same way: 5.6 km there and back with 141 m of climb, about 1 h 45."
+      desc: "The waymarked path from Alpe di Crinco through the woods past Colma Murelli, Rifugio Murelli, Phende Ling and Colma del Bugone to Rifugio Bugone, and back the same way: 5.6 km there and back with 141 m of climb, about 1 h 45."
     },
     'lombardy-piazzolo-dalco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -176794,7 +176794,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.133772, lng: 8.194331, label: "La Gomba, Bognanco, where waymarked path D08A starts" },
-      desc: "Waymarked path D08A from La Gomba along through the woods to Vercengio, and back the same way: 4.7 km there and back with 208 m of climb, about 1 h 45."
+      desc: "Waymarked path D08A from La Gomba through the woods to Vercengio, and back the same way: 4.7 km there and back with 208 m of climb, about 1 h 45."
     },
     'piedmont-miazzina-runchio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -176866,7 +176866,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.975205, lng: 8.523304, label: "Miazzina, where waymarked path P02B starts" },
-      desc: "Waymarked path P02B from Miazzina along through woods and clearings past Chiesa parrocchiale di Santa Lucia to Runchio, and back the same way: 3.2 km there and back with 31 m of climb, about 0 h 50."
+      desc: "Waymarked path P02B from Miazzina through woods and clearings past Chiesa parrocchiale di Santa Lucia to Runchio, and back the same way: 3.2 km there and back with 31 m of climb, about 0 h 50."
     },
     'piedmont-combe-fontana-barale': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -177220,7 +177220,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.806463, lng: 9.492855, label: "Laghetto, Costa Valle Imagna, where the waymarked path starts" },
-      desc: "The waymarked path from Laghetto along across open slopes and pastures past Passo di Forcella Alta, Forcella Alta, Rasmi and Pertusino to Passo del Pertüs, and back the same way: 7.0 km there and back with 173 m of climb, about 2 h 10."
+      desc: "The waymarked path from Laghetto across open slopes and pastures past Passo di Forcella Alta, Forcella Alta, Rasmi and Pertusino to Passo del Pertüs, and back the same way: 7.0 km there and back with 173 m of climb, about 2 h 10."
     },
     'lombardy-ceppo-rosso-alpe-di-carella': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -177715,7 +177715,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.89863, lng: 8.150242, label: "Roy, Fobello, where waymarked path 505A starts" },
-      desc: "Waymarked path 505A from Roy along through the woods to San Rocco, and back the same way: 2.6 km there and back with 154 m of climb, about 1 h 10."
+      desc: "Waymarked path 505A from Roy through the woods to San Rocco, and back the same way: 2.6 km there and back with 154 m of climb, about 1 h 10."
     },
     'lombardy-artesso-monte-legnoncino': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -177858,7 +177858,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.725236, lng: 7.351883, label: "Chenaux, Pollein, where waymarked path 6 starts" },
-      desc: "Waymarked path 6 from Chenaux along through woods and clearings to Moulin, and back the same way: 3.1 km there and back with 201 m of climb, about 1 h 25."
+      desc: "Waymarked path 6 from Chenaux through woods and clearings to Moulin, and back the same way: 3.1 km there and back with 201 m of climb, about 1 h 25."
     },
     'piedmont-alpe-baitone-cappella-alberina': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -177929,7 +177929,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.045709, lng: 8.178027, label: "Alpe Baitone, Borgomezzavalle, where waymarked path C09A starts" },
-      desc: "Waymarked path C09A from Alpe Baitone along through woods and clearings past Alpe Alberina to Cappella Alberina, and back the same way: 3.2 km there and back with 135 m of climb, about 1 h 10."
+      desc: "Waymarked path C09A from Alpe Baitone through woods and clearings past Alpe Alberina to Cappella Alberina, and back the same way: 3.2 km there and back with 135 m of climb, about 1 h 10."
     },
     'lombardy-pra-cigolosa-alpe-calchera': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -177999,7 +177999,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.192795, lng: 9.78362, label: "Pra Cigolosa, Postalesio, where waymarked path 416B starts" },
-      desc: "Waymarked path 416B from Pra Cigolosa along through the woods to Alpe Calchèra, and back the same way: 5.2 km there and back with 210 m of climb, about 1 h 50."
+      desc: "Waymarked path 416B from Pra Cigolosa through the woods to Alpe Calchèra, and back the same way: 5.2 km there and back with 210 m of climb, about 1 h 50."
     },
     'lombardy-mondaro-roccolo-di-san-zeno': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -178424,7 +178424,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.73684, lng: 8.359677, label: "Bertagnina, Valduggia, where waymarked path 796 starts" },
-      desc: "Waymarked path 796 from Bertagnina along through the woods past Madonna, Oratorio di San Carlo and Sorzano to Sorzano, and back the same way: 3.6 km there and back with 205 m of climb, about 1 h 30."
+      desc: "Waymarked path 796 from Bertagnina through the woods past Madonna, Oratorio di San Carlo and Sorzano to Sorzano, and back the same way: 3.6 km there and back with 205 m of climb, about 1 h 30."
     },
     'piedmont-poggio-dei-tigli-alpe-del-bosco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -178989,7 +178989,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.862637, lng: 9.428078, label: "Deviscio, Lecco, where waymarked path 902 starts" },
-      desc: "Waymarked path 902 from Deviscio along through the woods past Campo de Boi to Chiesa di San Giovanni Battista, and back the same way: 5.5 km there and back with 168 m of climb, about 1 h 50."
+      desc: "Waymarked path 902 from Deviscio through the woods past Campo de Boi to Chiesa di San Giovanni Battista, and back the same way: 5.5 km there and back with 168 m of climb, about 1 h 50."
     },
     'lombardy-comenduno-ganda': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -179344,7 +179344,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.771584, lng: 7.197487, label: "Peyret, Rorà, where waymarked path 162 starts" },
-      desc: "Waymarked path 162 from Peyret along through the woods past Ciapel to Ciò della Vaccia, and back the same way: 7.2 km there and back with 314 m of climb, about 2 h 40."
+      desc: "Waymarked path 162 from Peyret through the woods past Ciapel to Ciò della Vaccia, and back the same way: 7.2 km there and back with 314 m of climb, about 2 h 40."
     },
     'lombardy-adrara-san-martino-valico-di-san-fermo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -179485,7 +179485,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.824678, lng: 9.185963, label: "Alpe del Vicerè, Albavilla, where waymarked path 20 starts" },
-      desc: "Waymarked path 20 from Alpe del Vicerè along through the woods past Cà Bianca to Pian della Rovere, and back the same way: 4.8 km there and back with 194 m of climb, about 1 h 45."
+      desc: "Waymarked path 20 from Alpe del Vicerè through the woods past Cà Bianca to Pian della Rovere, and back the same way: 4.8 km there and back with 194 m of climb, about 1 h 45."
     },
     'piedmont-sotto-frua-alpe-freghera-di-sopra': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -179699,7 +179699,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.754869, lng: 9.403254, label: "Campsirago, Colle Brianza, where waymarked path 203 starts" },
-      desc: "Waymarked path 203 from Campsirago along through the woods to Crosaccia, and back the same way: 2.9 km there and back with 111 m of climb, about 1 h."
+      desc: "Waymarked path 203 from Campsirago through the woods to Crosaccia, and back the same way: 2.9 km there and back with 111 m of climb, about 1 h."
     },
     'piedmont-ciampanesio-madonna-della-neve': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -180194,7 +180194,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.872973, lng: 9.073777, label: "Alpe Piella, Cernobbio, where waymarked path VML1 starts" },
-      desc: "Waymarked path VML1 from Alpe Piella along through the woods past Rifugio Capanna Falco to Ca' Bossi, and back the same way: 4.5 km there and back with 351 m of climb, about 2 h 25."
+      desc: "Waymarked path VML1 from Alpe Piella through the woods past Rifugio Capanna Falco to Ca' Bossi, and back the same way: 4.5 km there and back with 351 m of climb, about 2 h 25."
     },
     'lombardy-vallascia-prato-degli-uccelli': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -180763,7 +180763,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.471401, lng: 7.694131, label: "Pian delle Nere, Castelnuovo Nigra, where CAI path 912B starts" },
-      desc: "CAI path 912B from Pian delle Nere along across open slopes and pastures past Pian del Gui and Santa Maria Maddalena di Quinzono to Loetto, and back the same way: 8.6 km there and back with 734 m of climb, about 5 h."
+      desc: "CAI path 912B from Pian delle Nere across open slopes and pastures past Pian del Gui and Santa Maria Maddalena di Quinzono to Loetto, and back the same way: 8.6 km there and back with 734 m of climb, about 5 h."
     },
     'piedmont-chiappi-passo-viridio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -181189,7 +181189,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.141947, lng: 10.018342, label: "Ferrari, Castello dell'Acqua, where waymarked path 373A starts" },
-      desc: "Waymarked path 373A from Ferrari along through the woods to Carro, and back the same way: 3.4 km there and back with 149 m of climb, about 1 h 15."
+      desc: "Waymarked path 373A from Ferrari through the woods to Carro, and back the same way: 3.4 km there and back with 149 m of climb, about 1 h 15."
     },
     'piedmont-pecciola-oratorio-della-visitazione': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -181542,7 +181542,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.864678, lng: 7.398316, label: "Lexert, Bionaz, where waymarked path 16 starts" },
-      desc: "Waymarked path 16 from Lexert along through the woods past Lago Di Lexert and La Besazze to Les Moulins, and back the same way: 5.1 km there and back with 227 m of climb, about 1 h 55."
+      desc: "Waymarked path 16 from Lexert through the woods past Lago Di Lexert and La Besazze to Les Moulins, and back the same way: 5.1 km there and back with 227 m of climb, about 1 h 55."
     },
     'piedmont-prazzo-san-michele': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -181685,7 +181685,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.687735, lng: 7.310891, label: "Pila, Gressan, where waymarked path 14I starts" },
-      desc: "Waymarked path 14I from Pila along through the woods to Ermitage de Saint-Grat, and back the same way: 3.2 km there and back with 47 m of climb, about 0 h 55."
+      desc: "Waymarked path 14I from Pila through the woods to Ermitage de Saint-Grat, and back the same way: 3.2 km there and back with 47 m of climb, about 0 h 55."
     },
     'lombardy-frerola-pizzo-rabbioso': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -181968,7 +181968,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.338505, lng: 7.382541, label: "Inversa, Cantoira, where CAI path 301A starts" },
-      desc: "CAI path 301A from Inversa along across open slopes and pastures past Le Grange and Case Chios to Molino, and back the same way: 5.9 km there and back with 62 m of climb, about 1 h 40."
+      desc: "CAI path 301A from Inversa across open slopes and pastures past Le Grange and Case Chios to Molino, and back the same way: 5.9 km there and back with 62 m of climb, about 1 h 40."
     },
     'piedmont-funtano-panfilo-case-seleine': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -182180,7 +182180,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.598858, lng: 7.408591, label: "Goilles Dessus, Cogne, where waymarked path 7 starts" },
-      desc: "Waymarked path 7 from Goilles Dessus along across open slopes and pastures past Chaleret to Facette, and back the same way: 5.0 km there and back with 258 m of climb, about 2 h."
+      desc: "Waymarked path 7 from Goilles Dessus across open slopes and pastures past Chaleret to Facette, and back the same way: 5.0 km there and back with 258 m of climb, about 2 h."
     },
     'lombardy-san-grato-chiesa-di-san-bernardo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -182251,7 +182251,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.041746, lng: 9.325432, label: "San Grato, Bellano, where waymarked path 679A starts" },
-      desc: "Waymarked path 679A from San Grato along through the woods past Oratorio di San Grato, San Giacomo, Quaia and Costa to Chiesa di San Bernardo, and back the same way: 3.7 km there and back with 89 m of climb, about 1 h 10."
+      desc: "Waymarked path 679A from San Grato through the woods past Oratorio di San Grato, San Giacomo, Quaia and Costa to Chiesa di San Bernardo, and back the same way: 3.7 km there and back with 89 m of climb, about 1 h 10."
     },
     'piedmont-la-cascina-crotte': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -182464,7 +182464,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.486536, lng: 7.134515, label: "Palent, Stroppo, where waymarked path S26B starts" },
-      desc: "Waymarked path S26B from Palent along through the woods past Grange Curbia to Grange Curbia, and back the same way: 7.1 km there and back with 280 m of climb, about 2 h 30."
+      desc: "Waymarked path S26B from Palent through the woods past Grange Curbia to Grange Curbia, and back the same way: 7.1 km there and back with 280 m of climb, about 2 h 30."
     },
     'piedmont-vaud-miniere-di-lavanchetto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -182748,7 +182748,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.367482, lng: 7.447633, label: "Aranzone, Cervasca, where waymarked path R56 starts" },
-      desc: "Waymarked path R56 from Aranzone along through the woods to Prato di Francia, and back the same way: 4.8 km there and back with 183 m of climb, about 1 h 40."
+      desc: "Waymarked path R56 from Aranzone through the woods to Prato di Francia, and back the same way: 4.8 km there and back with 183 m of climb, about 1 h 40."
     },
     'piedmont-lunassi-colle-della-seppa': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -183101,7 +183101,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.093378, lng: 7.339067, label: "Croce Rossa, Valgioie, where waymarked path 561 starts" },
-      desc: "Waymarked path 561 from Croce Rossa along through the woods past Colle della Croce Nera, Basinatto, Cappella della Madonna della Neve and Borgata Pian Pomè to Cappella della Madonna degli Angeli, and back the same way: 6.2 km there and back with 274 m of climb, about 2 h 15."
+      desc: "Waymarked path 561 from Croce Rossa through the woods past Colle della Croce Nera, Basinatto, Cappella della Madonna della Neve and Borgata Pian Pomè to Cappella della Madonna degli Angeli, and back the same way: 6.2 km there and back with 274 m of climb, about 2 h 15."
     },
     'piedmont-granges-col-bourget': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -183383,7 +183383,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.303424, lng: 9.917302, label: "Foppa, Lanzada, where waymarked path 343A starts" },
-      desc: "Waymarked path 343A from Foppa along through the woods past Alpe Musella and Rifugio Alpe Musella to Rifugio Cesare Mitta, and back the same way: 4.3 km there and back with 171 m of climb, about 1 h 30."
+      desc: "Waymarked path 343A from Foppa through the woods past Alpe Musella and Rifugio Alpe Musella to Rifugio Cesare Mitta, and back the same way: 4.3 km there and back with 171 m of climb, about 1 h 30."
     },
     'piedmont-iselle-chiesa-della-beata-vergine-annunciata': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 7).
@@ -189384,7 +189384,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.271694, lng: 8.349895, label: "Cagiogno, Premia, where waymarked path G32 starts" },
-      desc: "Waymarked path G32 from Cagiogno along through the woods past Cascata Rio Alba and Oratorio Beata Vergine Immacolata to Rifugio Monte Zeus, and back the same way: 5.0 km there and back with 195 m of climb, about 1 h 45."
+      desc: "Waymarked path G32 from Cagiogno through the woods past Cascata Rio Alba and Oratorio Beata Vergine Immacolata to Rifugio Monte Zeus, and back the same way: 5.0 km there and back with 195 m of climb, about 1 h 45."
     },
     'lombardy-ranzanico-chiesa-di-san-rocco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 14).
@@ -189457,7 +189457,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.785992, lng: 9.930834, label: "Ranzanico, where CAI path 603 starts" },
-      desc: "CAI path 603 from Ranzanico along through the woods to Chiesa di San Rocco, and back the same way: 4.5 km there and back with 327 m of climb, about 2 h 20."
+      desc: "CAI path 603 from Ranzanico through the woods to Chiesa di San Rocco, and back the same way: 4.5 km there and back with 327 m of climb, about 2 h 20."
     },
     'piedmont-tetto-alfonso-marquet-tetto-gianot': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 14).
@@ -189527,7 +189527,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.322425, lng: 7.550242, label: "Tetto Alfonso Marquet, Boves, where waymarked path L41A starts" },
-      desc: "Waymarked path L41A from Tetto Alfonso Marquet along through the woods to Tetto Gianot, and back the same way: 4.2 km there and back with 144 m of climb, about 1 h 25."
+      desc: "Waymarked path L41A from Tetto Alfonso Marquet through the woods to Tetto Gianot, and back the same way: 4.2 km there and back with 144 m of climb, about 1 h 25."
     },
     'piedmont-soucheres-hautes-colle-costapiana': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 14).
@@ -189668,7 +189668,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.671927, lng: 8.155122, label: "Villaggio Residenziale, Valdilana, where waymarked path L13 starts" },
-      desc: "Waymarked path L13 from Villaggio Residenziale along through the woods past Cascina Scaldo, Piana del Monte and Cascina Bulliana to Cascina del Campanile, and back the same way: 5.0 km there and back with 180 m of climb, about 1 h 45."
+      desc: "Waymarked path L13 from Villaggio Residenziale through the woods past Cascina Scaldo, Piana del Monte and Cascina Bulliana to Cascina del Campanile, and back the same way: 5.0 km there and back with 180 m of climb, about 1 h 45."
     },
     'piedmont-pianezze-molino-azario': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 14).
@@ -189739,7 +189739,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.623388, lng: 8.103126, label: "Pianezze, Pettinengo, where waymarked path P10A starts" },
-      desc: "Waymarked path P10A from Pianezze along across open slopes and pastures to Molino Azario, and back the same way: 2.4 km there and back with 46 m of climb, about 0 h 45."
+      desc: "Waymarked path P10A from Pianezze across open slopes and pastures to Molino Azario, and back the same way: 2.4 km there and back with 46 m of climb, about 0 h 45."
     },
     'lombardy-eira-monte-della-neve': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 14).
@@ -190728,7 +190728,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.927691, lng: 9.070936, label: "Ermogna, Centro Valle Intelvi, where waymarked path 942 starts" },
-      desc: "Waymarked path 942 from Ermogna along through the woods past Chiesa di San Zeno to Monte San Zeno, and back the same way: 4.3 km there and back with 147 m of climb, about 1 h 30."
+      desc: "Waymarked path 942 from Ermogna through the woods past Chiesa di San Zeno to Monte San Zeno, and back the same way: 4.3 km there and back with 147 m of climb, about 1 h 30."
     },
     'piedmont-bogna-riabella': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 14).
@@ -192790,7 +192790,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.867368, lng: 9.267594, label: "Pagnano, Asso, where waymarked path 343 starts" },
-      desc: "Waymarked path 343 from Pagnano along through woods and clearings past Cà Nova, Rezzago and Santa Maria Nascente to Chiesetta della Buona Morte, and back the same way: 6.0 km there and back with 249 m of climb, about 2 h 10."
+      desc: "Waymarked path 343 from Pagnano through woods and clearings past Cà Nova, Rezzago and Santa Maria Nascente to Chiesetta della Buona Morte, and back the same way: 6.0 km there and back with 249 m of climb, about 2 h 10."
     },
     'piedmont-sovazza-alp-di-bosciul': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -193005,7 +193005,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.827033, lng: 9.975226, label: "Monte di Sovere, Gandino, where waymarked path 545A starts" },
-      desc: "Waymarked path 545A from Monte di Sovere along through the woods past Baita Monte Alto to Laghetto Crus, and back the same way: 3.0 km there and back with 216 m of climb, about 1 h 30."
+      desc: "Waymarked path 545A from Monte di Sovere through the woods past Baita Monte Alto to Laghetto Crus, and back the same way: 3.0 km there and back with 216 m of climb, about 1 h 30."
     },
     'lombardy-veleso-cresta-nw-m-colmenacco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -193148,7 +193148,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.894675, lng: 9.771549, label: "Oltre il Colle, where waymarked path H28 starts" },
-      desc: "Waymarked path H28 from Oltre il Colle along across open slopes and pastures to Zambla Bassa, and back the same way: 3.4 km there and back with 138 m of climb, about 1 h 10."
+      desc: "Waymarked path H28 from Oltre il Colle across open slopes and pastures to Zambla Bassa, and back the same way: 3.4 km there and back with 138 m of climb, about 1 h 10."
     },
     'lombardy-disdiroli-tre-faggi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -193507,7 +193507,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.598101, lng: 8.004051, label: "Favaro, Biella, where waymarked path C26 starts" },
-      desc: "Waymarked path C26 from Favaro along across open slopes and pastures to Chiavolino, and back the same way: 3.0 km there and back with 75 m of climb, about 0 h 55."
+      desc: "Waymarked path C26 from Favaro across open slopes and pastures to Chiavolino, and back the same way: 3.0 km there and back with 75 m of climb, about 0 h 55."
     },
     'piedmont-siliodo-superiore-alpe-salto-del-bue': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -193793,7 +193793,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.461491, lng: 10.412759, label: "San Nicolò, Valfurva, where waymarked path 553 starts" },
-      desc: "Waymarked path 553 from San Nicolò along through the woods past Piazzo and Sant'Antonio to Chiesa di Sant'Antonio, and back the same way: 3.9 km there and back with 385 m of climb, about 2 h 30."
+      desc: "Waymarked path 553 from San Nicolò through the woods past Piazzo and Sant'Antonio to Chiesa di Sant'Antonio, and back the same way: 3.9 km there and back with 385 m of climb, about 2 h 30."
     },
     'piedmont-alpe-noveis-cappella-di-san-martino': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -194152,7 +194152,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.895519, lng: 9.785502, label: "Zambla Bassa, Oltre il Colle, where waymarked path H29 starts" },
-      desc: "Waymarked path H29 from Zambla Bassa along through woods and clearings past Chiesa di Santa Lucia to Cappella Forcella, and back the same way: 3.8 km there and back with 184 m of climb, about 1 h 25."
+      desc: "Waymarked path H29 from Zambla Bassa through woods and clearings past Chiesa di Santa Lucia to Cappella Forcella, and back the same way: 3.8 km there and back with 184 m of climb, about 1 h 25."
     },
     'piedmont-alpe-seccio-alpe-varmaa': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -194224,7 +194224,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.857437, lng: 8.105421, label: "Alpe Seccio, Boccioleto, where waymarked path 390 starts" },
-      desc: "Waymarked path 390 from Alpe Seccio along through the woods past Alpe Scarpia and Alpe Ruspol to Alpe Varmàa, and back the same way: 3.4 km there and back with 118 m of climb, about 1 h 10."
+      desc: "Waymarked path 390 from Alpe Seccio through the woods past Alpe Scarpia and Alpe Ruspol to Alpe Varmàa, and back the same way: 3.4 km there and back with 118 m of climb, about 1 h 10."
     },
     'piedmont-vadi-pian-del-barmo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -194587,7 +194587,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.79551, lng: 8.495968, label: "La Rana, Colazza, where waymarked path VF1 starts" },
-      desc: "Waymarked path VF1 from La Rana along through the woods to Madonna del Rosario, and back the same way: 3.9 km there and back with 59 m of climb, about 1 h 10."
+      desc: "Waymarked path VF1 from La Rana through the woods to Madonna del Rosario, and back the same way: 3.9 km there and back with 59 m of climb, about 1 h 10."
     },
     'lombardy-ca-di-zocc-pian-della-mussa': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -194801,7 +194801,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.243157, lng: 10.175975, label: "Pra Campo, Tirano, where waymarked path 204 starts" },
-      desc: "Waymarked path 204 from Pra Campo along through woods and clearings to Le Zocche, and back the same way: 3.0 km there and back with 128 m of climb, about 1 h 05."
+      desc: "Waymarked path 204 from Pra Campo through woods and clearings to Le Zocche, and back the same way: 3.0 km there and back with 128 m of climb, about 1 h 05."
     },
     'piedmont-san-lorenzo-pra-la-varda': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -195375,7 +195375,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.881528, lng: 9.263073, label: "Lasnigo, where waymarked path 341 starts" },
-      desc: "Waymarked path 341 from Lasnigo along through the woods past Gallegno and Chiesa del Santo Crocifisso del Lavello to Chiesa dei Santi Cosma e Damiano, and back the same way: 6.9 km there and back with 392 m of climb, about 2 h 55."
+      desc: "Waymarked path 341 from Lasnigo through the woods past Gallegno and Chiesa del Santo Crocifisso del Lavello to Chiesa dei Santi Cosma e Damiano, and back the same way: 6.9 km there and back with 392 m of climb, about 2 h 55."
     },
     'piedmont-montesinaro-teggie-viasco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -195661,7 +195661,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.870732, lng: 9.732548, label: "Serina, where waymarked path H02 starts" },
-      desc: "Waymarked path H02 from Serina along through the woods to Cornalba, and back the same way: 5.8 km there and back with 167 m of climb, about 1 h 55."
+      desc: "Waymarked path H02 from Serina through the woods to Cornalba, and back the same way: 5.8 km there and back with 167 m of climb, about 1 h 55."
     },
     'lombardy-casere-di-maggio-la-foppa': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -195874,7 +195874,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.808464, lng: 8.511035, label: "Fosseno, Nebbiuno, where waymarked path VF6 starts" },
-      desc: "Waymarked path VF6 from Fosseno along through the woods to Lavarina, and back the same way: 2.5 km there and back with 127 m of climb, about 1 h."
+      desc: "Waymarked path VF6 from Fosseno through the woods to Lavarina, and back the same way: 2.5 km there and back with 127 m of climb, about 1 h."
     },
     'lombardy-scengher-bocchetta-di-spessola': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -204650,7 +204650,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.890806, lng: 9.539929, label: "Vedeseta, where waymarked path 156A starts" },
-      desc: "Waymarked path 156A from Vedeseta along through the woods past Chiesa di Sant'Antonio Abate to the path 156 junction near Avolasio, and back the same way: 3.1 km there and back with 129 m of climb, about 1 h 05."
+      desc: "Waymarked path 156A from Vedeseta through the woods past Chiesa di Sant'Antonio Abate to the path 156 junction near Avolasio, and back the same way: 3.1 km there and back with 129 m of climb, about 1 h 05."
     },
     'piedmont-lunassi-chiesa-di-san-secondo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -205006,7 +205006,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.887097, lng: 9.797743, label: "Colle di Zambla, Oltre il Colle, where waymarked path H22 starts" },
-      desc: "Waymarked path H22 from Colle di Zambla along through the woods past Passo della Crocetta and Calchera to Pian della Palla, and back the same way: 5.7 km there and back with 114 m of climb, about 1 h 45."
+      desc: "Waymarked path H22 from Colle di Zambla through the woods past Passo della Crocetta and Calchera to Pian della Palla, and back the same way: 5.7 km there and back with 114 m of climb, about 1 h 45."
     },
     'piedmont-borgo-di-valcasotto-cappella-di-san-rocco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -205582,7 +205582,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.98501, lng: 8.524482, label: "Alpe Colletta, Miazzina, where waymarked path P02D starts" },
-      desc: "Waymarked path P02D from Alpe Colletta along through the woods past Cappella Fina to the path P02 junction below Monte Todum, and back the same way: 5.9 km there and back with 310 m of climb, about 2 h 25."
+      desc: "Waymarked path P02D from Alpe Colletta through the woods past Cappella Fina to the path P02 junction below Monte Todum, and back the same way: 5.9 km there and back with 310 m of climb, about 2 h 25."
     },
     'piedmont-pratobotrile-cappella-maria-immacolata': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -205654,7 +205654,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.147151, lng: 7.316218, label: "Pratobotrile, Condove, where CAI path 552A starts" },
-      desc: "CAI path 552A from Pratobotrile along through the woods past Cappella Maria Immacolata, Case Breri Inferiori and Le Muande to the path 569 junction near Le Muande, and back the same way: 4.1 km there and back with 164 m of climb, about 1 h 30."
+      desc: "CAI path 552A from Pratobotrile through the woods past Cappella Maria Immacolata, Case Breri Inferiori and Le Muande to the path 569 junction near Le Muande, and back the same way: 4.1 km there and back with 164 m of climb, about 1 h 30."
     },
     'piedmont-sant-antonio-immacolata-concezione-di-maria': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -205943,7 +205943,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.465335, lng: 10.381092, label: "Piazza del Santuario, Bormio, where waymarked path 540B starts" },
-      desc: "Waymarked path 540B from Piazza del Santuario along across open slopes and pastures past Chiesa del Sassello to Uzza, and back the same way: 3.3 km there and back with 98 m of climb, about 1 h 05."
+      desc: "Waymarked path 540B from Piazza del Santuario across open slopes and pastures past Chiesa del Sassello to Uzza, and back the same way: 3.3 km there and back with 98 m of climb, about 1 h 05."
     },
     'lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206085,7 +206085,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.263259, lng: 7.442987, label: "Cappella San Giovanni, Germagnano, where CAI path 101B starts" },
-      desc: "CAI path 101B from Cappella San Giovanni along across open slopes and pastures past Cappella San Giovanni and Pian della Coupa to Cà d'Sout, and back the same way: 5.2 km there and back with 369 m of climb, about 2 h 35."
+      desc: "CAI path 101B from Cappella San Giovanni across open slopes and pastures past Cappella San Giovanni and Pian della Coupa to Cà d'Sout, and back the same way: 5.2 km there and back with 369 m of climb, about 2 h 35."
     },
     'piedmont-serre-elva': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206298,7 +206298,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.823391, lng: 8.531445, label: "Monte, Massino Visconti, where waymarked path VH6 starts" },
-      desc: "Waymarked path VH6 from Monte along through the woods past Prà Simon to the path VH2 junction, and back the same way: 6.5 km there and back with 101 m of climb, about 1 h 55."
+      desc: "Waymarked path VH6 from Monte through the woods past Prà Simon to the path VH2 junction, and back the same way: 6.5 km there and back with 101 m of climb, about 1 h 55."
     },
     'lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206370,7 +206370,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.172202, lng: 10.066942, label: "Teglio, where waymarked path 392A starts" },
-      desc: "Waymarked path 392A from Teglio along across open slopes and pastures past San Pietro, Palama, Ravarola and Masoni to the path 388 junction above San Pietro, and back the same way: 6.9 km there and back with 201 m of climb, about 2 h 15."
+      desc: "Waymarked path 392A from Teglio across open slopes and pastures past San Pietro, Palama, Ravarola and Masoni to the path 388 junction above San Pietro, and back the same way: 6.9 km there and back with 201 m of climb, about 2 h 15."
     },
     'lombardy-miragolo-san-marco-chiesa-di-san-marco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206443,7 +206443,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.800287, lng: 9.716057, label: "Miragolo San Marco, Zogno, where waymarked path H50 starts" },
-      desc: "Waymarked path H50 from Miragolo San Marco along through the woods past Chiesa di San Marco to the path H53 junction near Villaggio La Baita, and back the same way: 5.0 km there and back with 134 m of climb, about 1 h 35."
+      desc: "Waymarked path H50 from Miragolo San Marco through the woods past Chiesa di San Marco to the path H53 junction near Villaggio La Baita, and back the same way: 5.0 km there and back with 134 m of climb, about 1 h 35."
     },
     'piedmont-crivella-cappella-di-santa-caterina': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206729,7 +206729,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.648502, lng: 8.123822, label: "Boschi, Valdilana, where waymarked path L01B starts" },
-      desc: "Waymarked path L01B from Boschi along through the woods past Oratorio di San Bernardo and Cascina Aunei to the path L01 junction near Capomosso, and back the same way: 3.8 km there and back with 101 m of climb, about 1 h 15."
+      desc: "Waymarked path L01B from Boschi through the woods past Oratorio di San Bernardo and Cascina Aunei to the path L01 junction near Capomosso, and back the same way: 3.8 km there and back with 101 m of climb, about 1 h 15."
     },
     'piedmont-celle-rifugio-rocca-sella': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206803,7 +206803,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.131753, lng: 7.344774, label: "Celle, Caprie, where CAI path 553 starts" },
-      desc: "CAI path 553 from Celle along through the woods past Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo and Muande Saletta to the path 571 junction near Le Muande, and back the same way: 11.7 km there and back with 545 m of climb, about 4 h 20."
+      desc: "CAI path 553 from Celle through the woods past Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo and Muande Saletta to the path 571 junction near Le Muande, and back the same way: 11.7 km there and back with 545 m of climb, about 4 h 20."
     },
     'piedmont-la-gomba-immacolata-concezione': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206946,7 +206946,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.122744, lng: 7.040538, label: "Arnodera, Gravere, where waymarked path 831B starts" },
-      desc: "Waymarked path 831B from Arnodera along through the woods past San Sebastiano to Baciasse, and back the same way: 3.7 km there and back with 193 m of climb, about 1 h 30."
+      desc: "Waymarked path 831B from Arnodera through the woods past San Sebastiano to Baciasse, and back the same way: 3.7 km there and back with 193 m of climb, about 1 h 30."
     },
     'piedmont-pizzanco-madonna-del-sangue-di-re': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -207089,7 +207089,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.30322, lng: 7.505113, label: "Case Forcola, Corio, where waymarked path 414 starts" },
-      desc: "Waymarked path 414 from Case Forcola along through woods and clearings past Case Bertino, Case Coletto, San Giovanni and Case Bell to Ritornato, and back the same way: 14.1 km there and back with 542 m of climb, about 5 h."
+      desc: "Waymarked path 414 from Case Forcola through woods and clearings past Case Bertino, Case Coletto, San Giovanni and Case Bell to Ritornato, and back the same way: 14.1 km there and back with 542 m of climb, about 5 h."
     },
     'piedmont-pian-della-valle-madonna-degli-alpini': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -207162,7 +207162,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.8061, lng: 8.287256, label: "Pian della Valle, Civiasco, where waymarked path 636B starts" },
-      desc: "Waymarked path 636B from Pian della Valle along through the woods past Madonna degli Alpini to the path 636 junction near Alpe Falconera, and back the same way: 2.4 km there and back with 152 m of climb, about 1 h 05."
+      desc: "Waymarked path 636B from Pian della Valle through the woods past Madonna degli Alpini to the path 636 junction near Alpe Falconera, and back the same way: 2.4 km there and back with 152 m of climb, about 1 h 05."
     },
     'piedmont-pioi-oratorio-di-san-rocco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -207233,7 +207233,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.115226, lng: 8.218129, label: "Pioi, Bognanco, where waymarked path D07 starts" },
-      desc: "Waymarked path D07 from Pioi along through the woods past Oratorio di San Rocco, Crestapiana and Pontasca to Alpe Baulina, and back the same way: 5.3 km there and back with 313 m of climb, about 2 h 20."
+      desc: "Waymarked path D07 from Pioi through the woods past Oratorio di San Rocco, Crestapiana and Pontasca to Alpe Baulina, and back the same way: 5.3 km there and back with 313 m of climb, about 2 h 20."
     },
     'piedmont-nova-cappella-san-bernardo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -207447,7 +207447,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.643058, lng: 8.088584, label: "Falletti, Camandona, where waymarked path L63 starts" },
-      desc: "Waymarked path L63 from Falletti along through woods and clearings past Oratorio dei Santi Pietro e Paolo to the path L71 junction near Alpe Carcheggio, and back the same way: 3.0 km there and back with 62 m of climb, about 0 h 55."
+      desc: "Waymarked path L63 from Falletti through woods and clearings past Oratorio dei Santi Pietro e Paolo to the path L71 junction near Alpe Carcheggio, and back the same way: 3.0 km there and back with 62 m of climb, about 0 h 55."
     },
     'piedmont-tetto-vierm-cappella-sant-anna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -207944,7 +207944,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.393655, lng: 7.125982, label: "Font Niera, Castelmagno, where waymarked path R55A starts" },
-      desc: "Waymarked path R55A from Font Niera along across open slopes and pastures past Bivacco Fauniera to Colle dal Nais, and back the same way: 2.7 km there and back with 47 m of climb, about 0 h 50."
+      desc: "Waymarked path R55A from Font Niera across open slopes and pastures past Bivacco Fauniera to Colle dal Nais, and back the same way: 2.7 km there and back with 47 m of climb, about 0 h 50."
     },
     'trieste-cai-18-valico-di-monte-spaccato': {
       // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
@@ -210143,7 +210143,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.949209, lng: 9.668756, label: "Piazza Brembana, where waymarked path 127A starts" },
-      desc: "Waymarked path 127A from Piazza Brembana along through the woods to Olmo al Brembo, and back the same way: 6.0 km there and back with 279 m of climb, about 2 h 15."
+      desc: "Waymarked path 127A from Piazza Brembana through the woods to Olmo al Brembo, and back the same way: 6.0 km there and back with 279 m of climb, about 2 h 15."
     },
     'lombardy-piazzatorre-torcola-vaga': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 17).
@@ -211014,7 +211014,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.891573, lng: 9.767101, label: "Oltre il Colle, where waymarked path H27 starts" },
-      desc: "Waymarked path H27 from Oltre il Colle along across open slopes and pastures to Chiesa di Santa Maria Nascente, and back the same way: 4.0 km there and back with 221 m of climb, about 1 h 40."
+      desc: "Waymarked path H27 from Oltre il Colle across open slopes and pastures to Chiesa di Santa Maria Nascente, and back the same way: 4.0 km there and back with 221 m of climb, about 1 h 40."
     },
     'lombardy-piazza-brembana-chiesa-di-san-rocco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 17).
@@ -211085,7 +211085,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.949531, lng: 9.672845, label: "Piazza Brembana, where CAI path 129A starts" },
-      desc: "CAI path 129A from Piazza Brembana along through the woods past Chiesa di San Bernardo to Chiesa di San Rocco, and back the same way: 9.2 km there and back with 744 m of climb, about 5 h 05."
+      desc: "CAI path 129A from Piazza Brembana through the woods past Chiesa di San Bernardo to Chiesa di San Rocco, and back the same way: 9.2 km there and back with 744 m of climb, about 5 h 05."
     },
     'lombardy-piazza-brembana-roccolo-di-calche': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 17).
@@ -212539,7 +212539,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.932878, lng: 9.533327, label: "Piani di Artavaggio, Moggio, where waymarked path 150A starts" },
-      desc: "Waymarked path 150A from Piani di Artavaggio along across open slopes and pastures to Rifugio Gherardi, and back the same way: 8.8 km there and back with 420 m of climb, about 3 h 20."
+      desc: "Waymarked path 150A from Piani di Artavaggio across open slopes and pastures to Rifugio Gherardi, and back the same way: 8.8 km there and back with 420 m of climb, about 3 h 20."
     },
     'aosta-vedun-court-de-bard': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -212751,7 +212751,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.290528, lng: 7.77593, label: "Miroglio, Frabosa Sottana, where waymarked path F12 starts" },
-      desc: "Waymarked path F12 from Miroglio along through woods and clearings past Borgata Crevirola and Case Spa to Oratorio Santi Pietro e Paolo, and back the same way: 6.4 km there and back with 274 m of climb, about 2 h 20."
+      desc: "Waymarked path F12 from Miroglio through woods and clearings past Borgata Crevirola and Case Spa to Oratorio Santi Pietro e Paolo, and back the same way: 6.4 km there and back with 274 m of climb, about 2 h 20."
     },
     'lombardy-portec-zucco-di-pralongone': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -213326,7 +213326,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.846972, lng: 10.070832, label: "I Ciar, Costa Volpino, where waymarked path Q04 starts" },
-      desc: "Waymarked path Q04 from I Ciar along through woods and clearings past Stramazzano to Pila, and back the same way: 7.9 km there and back with 364 m of climb, about 2 h 55."
+      desc: "Waymarked path Q04 from I Ciar through woods and clearings past Stramazzano to Pila, and back the same way: 7.9 km there and back with 364 m of climb, about 2 h 55."
     },
     'lombardy-i-ciar-rifugio-magnolini': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -213468,7 +213468,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.682165, lng: 7.103223, label: "Baulin, Avise, where waymarked path 20A starts" },
-      desc: "Waymarked path 20A from Baulin along across open slopes and pastures past Milliéry to Mont-Colombo, and back the same way: 3.8 km there and back with 293 m of climb, about 2 h 05."
+      desc: "Waymarked path 20A from Baulin across open slopes and pastures past Milliéry to Mont-Colombo, and back the same way: 3.8 km there and back with 293 m of climb, about 2 h 05."
     },
     'lombardy-tavernole-sul-mella-monte-pergua': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -213752,7 +213752,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.780386, lng: 10.186822, label: "Roccolo di San Zeno, Pisogne, where CAI path 327 starts" },
-      desc: "CAI path 327 from Roccolo di San Zeno along through woods and clearings past Roccolo dell'Istituto, Vivazzo, Mattone and Faggio della Gogna di Bovidori to Rifugio Enzo Aldo in Pontogna, and back the same way: 9.0 km there and back with 352 m of climb, about 3 h 10."
+      desc: "CAI path 327 from Roccolo di San Zeno through woods and clearings past Roccolo dell'Istituto, Vivazzo, Mattone and Faggio della Gogna di Bovidori to Rifugio Enzo Aldo in Pontogna, and back the same way: 9.0 km there and back with 352 m of climb, about 3 h 10."
     },
     'lombardy-olda-chiesa-di-san-giacomo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -213823,7 +213823,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.887049, lng: 9.559699, label: "Olda, Taleggio, where waymarked path 570B starts" },
-      desc: "Waymarked path 570B from Olda along through the woods past Olda Centro and Chiesa dei Santi Pietro e Paolo to Chiesa di San Giacomo, and back the same way: 5.0 km there and back with 369 m of climb, about 2 h 35."
+      desc: "Waymarked path 570B from Olda through the woods past Olda Centro and Chiesa dei Santi Pietro e Paolo to Chiesa di San Giacomo, and back the same way: 5.0 km there and back with 369 m of climb, about 2 h 35."
     },
     'lombardy-piani-di-caregno-dos-de-macc': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -213964,7 +213964,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.901064, lng: 9.562052, label: "Caraver, Taleggio, where waymarked path 155B starts" },
-      desc: "Waymarked path 155B from Caraver along through the woods to San Bartolomeo, and back the same way: 2.8 km there and back with 119 m of climb, about 1 h."
+      desc: "Waymarked path 155B from Caraver through the woods to San Bartolomeo, and back the same way: 2.8 km there and back with 119 m of climb, about 1 h."
     },
     'lombardy-stallino-vestone-di-lodrino': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -214608,7 +214608,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.886822, lng: 9.559733, label: "Olda, Taleggio, where waymarked path 570C starts" },
-      desc: "Waymarked path 570C from Olda along through the woods past Chiesa dei Santi Pietro e Paolo, Olda Centro and La Costa to Costa di Peghera, and back the same way: 9.1 km there and back with 570 m of climb, about 4 h 10."
+      desc: "Waymarked path 570C from Olda through the woods past Chiesa dei Santi Pietro e Paolo, Olda Centro and La Costa to Costa di Peghera, and back the same way: 9.1 km there and back with 570 m of climb, about 4 h 10."
     },
     'piedmont-san-bernardo-colle-di-gilba': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -215993,7 +215993,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.491254, lng: 10.223863, label: "Tresenda, Valdidentro, where waymarked path 196A starts" },
-      desc: "Waymarked path 196A from Tresenda along through woods and clearings to Pian Vezzola, and back the same way: 6.9 km there and back with 187 m of climb, about 2 h 15."
+      desc: "Waymarked path 196A from Tresenda through woods and clearings to Pian Vezzola, and back the same way: 6.9 km there and back with 187 m of climb, about 2 h 15."
     },
     'lombardy-baite-dei-forni-rifugio-pizzini-frattola': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 19).
@@ -216356,7 +216356,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.878618, lng: 10.145566, label: "Anfurro, Angolo Terme, where waymarked path 139A starts" },
-      desc: "Waymarked path 139A from Anfurro along through the woods past Crapa to Ortighera, and back the same way: 9.9 km there and back with 721 m of climb, about 5 h 05."
+      desc: "Waymarked path 139A from Anfurro through the woods past Crapa to Ortighera, and back the same way: 9.9 km there and back with 721 m of climb, about 5 h 05."
     },
     'lombardy-cadalbert-la-pecianeccia': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 19).
@@ -216428,7 +216428,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.466758, lng: 10.422503, label: "Cadalbert, Valfurva, where waymarked path 547 starts" },
-      desc: "Waymarked path 547 from Cadalbert along across open slopes and pastures past Fantelle to La Pecianeccia, and back the same way: 3.5 km there and back with 137 m of climb, about 1 h 15."
+      desc: "Waymarked path 547 from Cadalbert across open slopes and pastures past Fantelle to La Pecianeccia, and back the same way: 3.5 km there and back with 137 m of climb, about 1 h 15."
     },
     'lombardy-casermetta-di-orimento-monte-generoso': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 19).
@@ -216645,7 +216645,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.415566, lng: 10.524493, label: "Miravalle, Valfurva, where waymarked path 578 starts" },
-      desc: "Waymarked path 578 from Miravalle along across open slopes and pastures past Taulanof, Picenel and Ceisa to Ceisa di Sopra, and back the same way: 3.8 km there and back with 236 m of climb, about 1 h 45."
+      desc: "Waymarked path 578 from Miravalle across open slopes and pastures past Taulanof, Picenel and Ceisa to Ceisa di Sopra, and back the same way: 3.8 km there and back with 236 m of climb, about 1 h 45."
     },
     'lombardy-i-sel-i-marz': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 19).
@@ -226555,7 +226555,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.838, lng: 11.978566, label: "Castello di Larciano, Bagno di Romagna, where CAI path 167B starts" },
-      desc: "CAI path 167B from Castello di Larciano along through the woods to Bagno di Romagna, and back the same way: 6.5 km there and back with 388 m of climb, about 2 h 55."
+      desc: "CAI path 167B from Castello di Larciano through the woods to Bagno di Romagna, and back the same way: 6.5 km there and back with 388 m of climb, about 2 h 55."
     },
     'apennines-rifugio-prato-bovi-casa-valdanda-433': {
       // Hand audit: 14 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 1).
@@ -226900,7 +226900,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.946537, lng: 11.907639, label: "Santa Sofia, where waymarked path 208 starts" },
-      desc: "Waymarked path 208 from Santa Sofia along across open slopes and pastures to Settegalli, and back the same way: 5.3 km there and back with 56 m of climb, about 1 h 30."
+      desc: "Waymarked path 208 from Santa Sofia across open slopes and pastures to Settegalli, and back the same way: 5.3 km there and back with 56 m of climb, about 1 h 30."
     },
     'apennines-tugo-monte-valoria-733': {
       // Hand audit: 14 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 1).
@@ -227384,7 +227384,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.75571, lng: 9.893232, label: "Besozzola Chiesa, Pellegrino Parmense, where CAI path 822 starts" },
-      desc: "CAI path 822 from Besozzola Chiesa along through the woods to La Pasqualina, and back the same way: 8.3 km there and back with 162 m of climb, about 2 h 30."
+      desc: "CAI path 822 from Besozzola Chiesa through the woods to La Pasqualina, and back the same way: 8.3 km there and back with 162 m of climb, about 2 h 30."
     },
     'apennines-maesta-di-varone-ca-pittori-822a': {
       // Hand audit: 24 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 1, end corrected 24 Dec 2026).
@@ -227453,7 +227453,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.744326, lng: 9.919396, label: "Maestà di Varone, Pellegrino Parmense, where CAI path 822A starts" },
-      desc: "CAI path 822A from Maestà di Varone along through the woods to Villa Boschini, and back the same way: 5.5 km there and back with 119 m of climb, about 1 h 40."
+      desc: "CAI path 822A from Maestà di Varone through the woods to Villa Boschini, and back the same way: 5.5 km there and back with 119 m of climb, about 1 h 40."
     },
     'apennines-besozzola-chiesa-valico-di-sant-antonio-806': {
       // Hand audit: 14 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 1).
@@ -237387,7 +237387,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.578741, lng: 5.977783, label: "Le Peyssier, La Roche-des-Arnauds, where the waymarked path starts" },
-      desc: "The waymarked path from Le Peyssier along across open slopes and pastures to Serre la Gerle, and back the same way: 2.6 km there and back with 66 m of climb, about 0 h 50."
+      desc: "The waymarked path from Le Peyssier across open slopes and pastures to Serre la Gerle, and back the same way: 2.6 km there and back with 66 m of climb, about 0 h 50."
     },
     'hautes-alpes-le-serre-des-chabrands-dessus-ville-vieille': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -237456,7 +237456,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.739872, lng: 6.829517, label: "Le Serre des Chabrands, Château-Ville-Vieille, where the waymarked path starts" },
-      desc: "The waymarked path from Le Serre des Chabrands along through the woods to Dessus Ville-Vieille, and back the same way: 5.1 km there and back with 283 m of climb, about 2 h 10."
+      desc: "The waymarked path from Le Serre des Chabrands through the woods to Dessus Ville-Vieille, and back the same way: 5.1 km there and back with 283 m of climb, about 2 h 10."
     },
     'hautes-alpes-les-gerards-torrent-des-eyssirolles': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -237802,7 +237802,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.891754, lng: 5.562249, label: "Combe Rouge, Gresse-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Combe Rouge along through the woods to Col de l'Allimas, and back the same way: 2.4 km there and back with 90 m of climb, about 0 h 50."
+      desc: "The waymarked path from Combe Rouge through the woods to Col de l'Allimas, and back the same way: 2.4 km there and back with 90 m of climb, about 0 h 50."
     },
     'hautes-alpes-le-villard-prevaliere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -237870,7 +237870,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.528098, lng: 6.289191, label: "Le Villard, Chorges, where the waymarked path starts" },
-      desc: "The waymarked path from Le Villard along across open slopes and pastures to Prévaliere, and back the same way: 3.7 km there and back with 40 m of climb, about 1 h."
+      desc: "The waymarked path from Le Villard across open slopes and pastures to Prévaliere, and back the same way: 3.7 km there and back with 40 m of climb, about 1 h."
     },
     'hautes-alpes-chiquette-passerelle-de-l-ecuelle': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -237939,7 +237939,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.539561, lng: 6.701979, label: "Chiquette, Vars, where the waymarked path starts" },
-      desc: "The waymarked path from Chiquette along across open slopes and pastures to Passerelle de l'Écuelle, and back the same way: 2.7 km there and back with 116 m of climb, about 1 h."
+      desc: "The waymarked path from Chiquette across open slopes and pastures to Passerelle de l'Écuelle, and back the same way: 2.7 km there and back with 116 m of climb, about 1 h."
     },
     'savoie-les-pointieres-les-cruets': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -238008,7 +238008,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.695519, lng: 6.43576, label: "Les Pointières, Queige, where the waymarked path starts" },
-      desc: "The waymarked path from Les Pointières along through the woods to Les Cruets, and back the same way: 2.4 km there and back with 151 m of climb, about 1 h 05."
+      desc: "The waymarked path from Les Pointières through the woods to Les Cruets, and back the same way: 2.4 km there and back with 151 m of climb, about 1 h 05."
     },
     'hautes-alpes-le-chargeoir-pres-girardenc': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -238284,7 +238284,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.620641, lng: 6.721986, label: "Haute Rua ruines, Vars, where the waymarked path starts" },
-      desc: "The waymarked path from Haute Rua ruines along through the woods to Cabane des Chalances, and back the same way: 3.4 km there and back with 97 m of climb, about 1 h 05."
+      desc: "The waymarked path from Haute Rua ruines through the woods to Cabane des Chalances, and back the same way: 3.4 km there and back with 97 m of climb, about 1 h 05."
     },
     'hautes-alpes-bois-du-planet-col-du-cros': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -238421,7 +238421,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.844576, lng: 5.619905, label: "Saint-Martin-de-Clelles, where the waymarked path starts" },
-      desc: "The waymarked path from Saint-Martin-de-Clelles along across open slopes and pastures to Les Beylloux, and back the same way: 2.6 km there and back with 78 m of climb, about 0 h 50."
+      desc: "The waymarked path from Saint-Martin-de-Clelles across open slopes and pastures to Les Beylloux, and back the same way: 2.6 km there and back with 78 m of climb, about 0 h 50."
     },
     'savoie-le-plan-dessert-lac-du-gui': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -238559,7 +238559,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.607209, lng: 6.673305, label: "Rebrun, Vars, where the waymarked path starts" },
-      desc: "The waymarked path from Rebrun along across open slopes and pastures to Combe Chauvet, and back the same way: 3.0 km there and back with 88 m of climb, about 1 h."
+      desc: "The waymarked path from Rebrun across open slopes and pastures to Combe Chauvet, and back the same way: 3.0 km there and back with 88 m of climb, about 1 h."
     },
     'isere-les-chapelles-le-bouchet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -238628,7 +238628,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.148212, lng: 5.549102, label: "Les Chapelles, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Chapelles along across open slopes and pastures to Le Bouchet, and back the same way: 5.7 km there and back with 95 m of climb, about 1 h 40."
+      desc: "The waymarked path from Les Chapelles across open slopes and pastures to Le Bouchet, and back the same way: 5.7 km there and back with 95 m of climb, about 1 h 40."
     },
     'hautes-alpes-moulin-de-galvan-l-ubac-des-reynauds': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -238697,7 +238697,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.664378, lng: 6.775266, label: "Moulin de Galvan, Ceillac, where the waymarked path starts" },
-      desc: "The waymarked path from Moulin de Galvan along through woods and clearings to L'Ubac des Reynauds, and back the same way: 2.7 km there and back with 22 m of climb, about 0 h 45."
+      desc: "The waymarked path from Moulin de Galvan through woods and clearings to L'Ubac des Reynauds, and back the same way: 2.7 km there and back with 22 m of climb, about 0 h 45."
     },
     'isere-gresse-en-vercors-pas-du-serpaton': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -238836,7 +238836,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.096316, lng: 5.558976, label: "Pré des Fauges, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Pré des Fauges along across open slopes and pastures to Les Bonnets, and back the same way: 2.8 km there and back with 41 m of climb, about 0 h 50."
+      desc: "The waymarked path from Pré des Fauges across open slopes and pastures to Les Bonnets, and back the same way: 2.8 km there and back with 41 m of climb, about 0 h 50."
     },
     'hautes-alpes-baillenq-torrent-du-sapet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -239046,7 +239046,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.76637, lng: 6.804115, label: "Les Meyries, Château-Ville-Vieille, where the waymarked path starts" },
-      desc: "The waymarked path from Les Meyries along across open slopes and pastures to Rouet, and back the same way: 2.4 km there and back with 92 m of climb, about 0 h 50."
+      desc: "The waymarked path from Les Meyries across open slopes and pastures to Rouet, and back the same way: 2.4 km there and back with 92 m of climb, about 0 h 50."
     },
     'hautes-alpes-la-chalp-clot-gauthier': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -239116,7 +239116,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.715058, lng: 6.851998, label: "Clot Gauthier, Molines-en-Queyras, where the waymarked path starts" },
-      desc: "The waymarked path from Clot Gauthier along across open slopes and pastures to Pont de Chanterane, and back the same way: 3.7 km there and back with 97 m of climb, about 1 h 10."
+      desc: "The waymarked path from Clot Gauthier across open slopes and pastures to Pont de Chanterane, and back the same way: 3.7 km there and back with 97 m of climb, about 1 h 10."
     },
     'savoie-les-barnes-sur-pont-de-la-balme': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -239325,7 +239325,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.147804, lng: 6.420744, label: "Les Verneys, Valloire, where the waymarked path starts" },
-      desc: "The waymarked path from Les Verneys along across open slopes and pastures past Chapelle Saint-Claude and La Rivine to Pratier, and back the same way: 3.8 km there and back with 28 m of climb, about 1 h."
+      desc: "The waymarked path from Les Verneys across open slopes and pastures past Chapelle Saint-Claude and La Rivine to Pratier, and back the same way: 3.8 km there and back with 28 m of climb, about 1 h."
     },
     'savoie-le-cudray-monslacon': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -239531,7 +239531,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.197838, lng: 6.323032, label: "Les Rieux, Albiez-Montrond, where the waymarked path starts" },
-      desc: "The waymarked path from Les Rieux along through the woods to Église Saint-Nicolas, and back the same way: 3.1 km there and back with 142 m of climb, about 1 h 10."
+      desc: "The waymarked path from Les Rieux through the woods to Église Saint-Nicolas, and back the same way: 3.1 km there and back with 142 m of climb, about 1 h 10."
     },
     'savoie-plagne-1800-plagne-bellecote': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -239600,7 +239600,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.514265, lng: 6.676648, label: "Plagne 1800, La Plagne-Tarentaise, where the waymarked path starts" },
-      desc: "The waymarked path from Plagne 1800 along through the woods to Plagne Bellecôte, and back the same way: 6.1 km there and back with 293 m of climb, about 2 h 20."
+      desc: "The waymarked path from Plagne 1800 through the woods to Plagne Bellecôte, and back the same way: 6.1 km there and back with 293 m of climb, about 2 h 20."
     },
     'isere-les-jaillets-col-du-rousset': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -239946,7 +239946,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.615824, lng: 6.170472, label: "Chaume Froide, Ancelle, where the waymarked path starts" },
-      desc: "The waymarked path from Chaume Froide along across open slopes and pastures to Le Collet d'Ancelle, and back the same way: 2.9 km there and back with 64 m of climb, about 0 h 55."
+      desc: "The waymarked path from Chaume Froide across open slopes and pastures to Le Collet d'Ancelle, and back the same way: 2.9 km there and back with 64 m of climb, about 0 h 55."
     },
     'savoie-les-3-maisons-mont-melon': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -240084,7 +240084,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.693307, lng: 6.370072, label: "Prapic, Orcières, where the waymarked path starts" },
-      desc: "The waymarked path from Prapic along across open slopes and pastures to Tombeau du Poète, and back the same way: 2.5 km there and back with 55 m of climb, about 0 h 45."
+      desc: "The waymarked path from Prapic across open slopes and pastures to Tombeau du Poète, and back the same way: 2.5 km there and back with 55 m of climb, about 0 h 45."
     },
     'savoie-le-crozat-le-biollay': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -240221,7 +240221,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.216959, lng: 6.522093, label: "Orellette-Dessus, Orelle, where the waymarked path starts" },
-      desc: "The waymarked path from Orellette-Dessus along through woods and clearings past Chapelle de l'Annonciation and Grand-Combet to Le Bannier, and back the same way: 2.5 km there and back with 50 m of climb, about 0 h 45."
+      desc: "The waymarked path from Orellette-Dessus through woods and clearings past Chapelle de l'Annonciation and Grand-Combet to Le Bannier, and back the same way: 2.5 km there and back with 50 m of climb, about 0 h 45."
     },
     'hautes-alpes-molines-en-queyras-bois-de-l-eyssard': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -240359,7 +240359,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.638158, lng: 6.810201, label: "Pres Ronds, Ceillac, where the waymarked path starts" },
-      desc: "The waymarked path from Pres Ronds along through the woods to Fond de Chaurionde, and back the same way: 2.9 km there and back with 85 m of climb, about 0 h 55."
+      desc: "The waymarked path from Pres Ronds through the woods to Fond de Chaurionde, and back the same way: 2.9 km there and back with 85 m of climb, about 0 h 55."
     },
     'haute-savoie-le-hameau-de-flaine-tour-de-l-arbaron': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -240836,7 +240836,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.546183, lng: 5.849958, label: "Le Lard, Vimines, where the waymarked path starts" },
-      desc: "The waymarked path from Le Lard along through woods and clearings to La Fougère, and back the same way: 4.2 km there and back with 203 m of climb, about 1 h 35."
+      desc: "The waymarked path from Le Lard through woods and clearings to La Fougère, and back the same way: 4.2 km there and back with 203 m of climb, about 1 h 35."
     },
     'hautes-alpes-valpreveyre-malaure': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -240974,7 +240974,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.771643, lng: 6.399035, label: "Les Teppes, Ugine, where the waymarked path starts" },
-      desc: "The waymarked path from Les Teppes along through the woods to Mont-Dessus, and back the same way: 2.8 km there and back with 254 m of climb, about 1 h 40."
+      desc: "The waymarked path from Les Teppes through the woods to Mont-Dessus, and back the same way: 2.8 km there and back with 254 m of climb, about 1 h 40."
     },
     'hautes-alpes-folletiere-col-de-gleize': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -241044,7 +241044,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.622694, lng: 6.04773, label: "Col de Gleize, Gap, where the waymarked path starts" },
-      desc: "The waymarked path from Col de Gleize along through woods and clearings to Folletière, and back the same way: 2.8 km there and back with 55 m of climb, about 0 h 50."
+      desc: "The waymarked path from Col de Gleize through woods and clearings to Folletière, and back the same way: 2.8 km there and back with 55 m of climb, about 0 h 50."
     },
     'isere-les-ailes-le-four': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -241114,7 +241114,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.093472, lng: 5.45119, label: "Les Ailes, Rencurel, where the waymarked path starts" },
-      desc: "The waymarked path from Les Ailes along through the woods past Les Rieux to Le four, and back the same way: 3.8 km there and back with 116 m of climb, about 1 h 15."
+      desc: "The waymarked path from Les Ailes through the woods past Les Rieux to Le four, and back the same way: 3.8 km there and back with 116 m of climb, about 1 h 15."
     },
     'hautes-alpes-clot-la-chalpe-chapelle-sainte-agathe': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 1).
@@ -241185,7 +241185,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.721704, lng: 6.84597, label: "Clôt la Chalpe, Molines-en-Queyras, where the waymarked path starts" },
-      desc: "The waymarked path from Clôt la Chalpe along across open slopes and pastures to Chapelle Sainte-Agathe, and back the same way: 2.5 km there and back with 26 m of climb, about 0 h 40."
+      desc: "The waymarked path from Clôt la Chalpe across open slopes and pastures to Chapelle Sainte-Agathe, and back the same way: 2.5 km there and back with 26 m of climb, about 0 h 40."
     },
     'liguria-osm-creppo-antichi-ponti-loop': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
@@ -242545,7 +242545,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.403711, lng: 6.073659, label: "La Tour du Treuil, Allevard, where the waymarked path starts" },
-      desc: "The waymarked path from La Tour du Treuil along across open slopes and pastures past Le Bessard and Freydon to Les Masures, and back the same way: 4.7 km there and back with 120 m of climb, about 1 h 30."
+      desc: "The waymarked path from La Tour du Treuil across open slopes and pastures past Le Bessard and Freydon to Les Masures, and back the same way: 4.7 km there and back with 120 m of climb, about 1 h 30."
     },
     'isere-le-pra-eglise-saint-jean-baptiste': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -242614,7 +242614,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.12612, lng: 5.804175, label: "Le Pra, Vaulnaveys-le-Haut, where the waymarked path starts" },
-      desc: "The waymarked path from Le Pra along across open slopes and pastures past Villeneuve d'Uriage to Église Saint-Jean-Baptiste, and back the same way: 6.1 km there and back with 142 m of climb, about 1 h 55."
+      desc: "The waymarked path from Le Pra across open slopes and pastures past Villeneuve d'Uriage to Église Saint-Jean-Baptiste, and back the same way: 6.1 km there and back with 142 m of climb, about 1 h 55."
     },
     'savoie-les-rouelles-col-de-basmont': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -242889,7 +242889,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.211945, lng: 6.271049, label: "Le Collet, Saint-Jean-d'Arves, where the waymarked path starts" },
-      desc: "The waymarked path from Le Collet along across open slopes and pastures past Sur le Collet, Le Mollard, Devant la Combe and Sur le Coin de la Chapelle to Sur les Brouves, and back the same way: 2.9 km there and back with 74 m of climb, about 0 h 55."
+      desc: "The waymarked path from Le Collet across open slopes and pastures past Sur le Collet, Le Mollard, Devant la Combe and Sur le Coin de la Chapelle to Sur les Brouves, and back the same way: 2.9 km there and back with 74 m of climb, about 0 h 55."
     },
     'isere-cresencoche-malanchereis': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -242959,7 +242959,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.250427, lng: 5.800724, label: "Les Guichards, Biviers, where the waymarked path starts" },
-      desc: "The waymarked path from Les Guichards along through the woods to Malanchereis, and back the same way: 3.6 km there and back with 312 m of climb, about 2 h 05."
+      desc: "The waymarked path from Les Guichards through the woods to Malanchereis, and back the same way: 3.6 km there and back with 312 m of climb, about 2 h 05."
     },
     'alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles': {
       // Hand audit: 24 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2, shape corrected to there and back 24 Dec 2026).
@@ -243303,7 +243303,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.314659, lng: 5.790054, label: "Le Moret, Saint-Pierre-de-Chartreuse, where the waymarked path starts" },
-      desc: "The waymarked path from Le Moret along through the woods to Les Épallets, and back the same way: 3.9 km there and back with 261 m of climb, about 1 h 55."
+      desc: "The waymarked path from Le Moret through the woods to Les Épallets, and back the same way: 3.9 km there and back with 261 m of climb, about 1 h 55."
     },
     'hautes-alpes-brunissard-belvedere-du-coin': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243372,7 +243372,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.789952, lng: 6.73248, label: "Brunissard, Arvieux, where the waymarked path starts" },
-      desc: "The waymarked path from Brunissard along through woods and clearings to Belvédère du coin, and back the same way: 4.0 km there and back with 127 m of climb, about 1 h 20."
+      desc: "The waymarked path from Brunissard through woods and clearings to Belvédère du coin, and back the same way: 4.0 km there and back with 127 m of climb, about 1 h 20."
     },
     'hautes-alpes-peyre-haute-lauzet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243442,7 +243442,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.653904, lng: 6.649569, label: "Lauzet, Guillestre, where the waymarked path starts" },
-      desc: "The waymarked path from Lauzet along through the woods to Peyre Haute, and back the same way: 3.5 km there and back with 185 m of climb, about 1 h 25."
+      desc: "The waymarked path from Lauzet through the woods to Peyre Haute, and back the same way: 3.5 km there and back with 185 m of climb, about 1 h 25."
     },
     'savoie-le-grand-villard-eglise-saint-antoine': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243510,7 +243510,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.717938, lng: 5.84822, label: "Le Grand Villard, La Chapelle-du-Mont-du-Chat, where the waymarked path starts" },
-      desc: "The waymarked path from Le Grand Villard along across open slopes and pastures to Église Saint-Antoine, and back the same way: 2.9 km there and back with 171 m of climb, about 1 h 15."
+      desc: "The waymarked path from Le Grand Villard across open slopes and pastures to Église Saint-Antoine, and back the same way: 2.9 km there and back with 171 m of climb, about 1 h 15."
     },
     'hautes-alpes-la-blacasse-le-pain-de-sucre': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243579,7 +243579,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.668384, lng: 6.644862, label: "La Blacasse, Guillestre, where the waymarked path starts" },
-      desc: "The waymarked path from La Blacasse along through woods and clearings past Gorges du Guil to Le Pain de Sucre, and back the same way: 2.8 km there and back with 133 m of climb, about 1 h 05."
+      desc: "The waymarked path from La Blacasse through woods and clearings past Gorges du Guil to Le Pain de Sucre, and back the same way: 2.8 km there and back with 133 m of climb, about 1 h 05."
     },
     'savoie-les-chamocieres-eglise-saint-pierre-de-cohennoz': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243719,7 +243719,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.086625, lng: 5.521553, label: "Bas Méaudret, Villard-de-Lans, where the waymarked path starts" },
-      desc: "The waymarked path from Bas Méaudret along through woods and clearings past La Gorge to La Ville, and back the same way: 7.5 km there and back with 152 m of climb, about 2 h 15."
+      desc: "The waymarked path from Bas Méaudret through woods and clearings past La Gorge to La Ville, and back the same way: 7.5 km there and back with 152 m of climb, about 2 h 15."
     },
     'savoie-molliessoulaz-marolland': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243788,7 +243788,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.713167, lng: 6.46687, label: "Molliessoulaz, Queige, where the waymarked path starts" },
-      desc: "The waymarked path from Molliessoulaz along through the woods to Marolland, and back the same way: 2.7 km there and back with 85 m of climb, about 0 h 55."
+      desc: "The waymarked path from Molliessoulaz through the woods to Marolland, and back the same way: 2.7 km there and back with 85 m of climb, about 0 h 55."
     },
     'hautes-alpes-chanteloube-devandines': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243856,7 +243856,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.515754, lng: 6.30598, label: "Chanteloube, Chorges, where the waymarked path starts" },
-      desc: "The waymarked path from Chanteloube along across open slopes and pastures to Devandines, and back the same way: 2.5 km there and back with 125 m of climb, about 1 h."
+      desc: "The waymarked path from Chanteloube across open slopes and pastures to Devandines, and back the same way: 2.5 km there and back with 125 m of climb, about 1 h."
     },
     'isere-le-repos-bajin': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -243993,7 +243993,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.90552, lng: 5.626137, label: "Vanaire, Roissard, where the waymarked path starts" },
-      desc: "The waymarked path from Vanaire along through woods and clearings past Col du Fau, Ferrier and Col de Ferrier to La Croix de Fraisse, and back the same way: 2.8 km there and back with 42 m of climb, about 0 h 50."
+      desc: "The waymarked path from Vanaire through woods and clearings past Col du Fau, Ferrier and Col de Ferrier to La Croix de Fraisse, and back the same way: 2.8 km there and back with 42 m of climb, about 0 h 50."
     },
     'savoie-claret-tourmentier': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -244339,7 +244339,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.599588, lng: 6.219367, label: "Arto, Ancelle, where the waymarked path starts" },
-      desc: "The waymarked path from Arto along across open slopes and pastures to Clot Loubine, and back the same way: 3.9 km there and back with 50 m of climb, about 1 h 05."
+      desc: "The waymarked path from Arto across open slopes and pastures to Clot Loubine, and back the same way: 3.9 km there and back with 50 m of climb, about 1 h 05."
     },
     'savoie-les-grangettes-le-charbet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -244408,7 +244408,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.766933, lng: 6.612584, label: "Les Grangettes, Hauteluce, where the waymarked path starts" },
-      desc: "The waymarked path from Les Grangettes along across open slopes and pastures past Le Saugeais to Le Charbet, and back the same way: 2.7 km there and back with 99 m of climb, about 0 h 55."
+      desc: "The waymarked path from Les Grangettes across open slopes and pastures past Le Saugeais to Le Charbet, and back the same way: 2.7 km there and back with 99 m of climb, about 0 h 55."
     },
     'hautes-alpes-riou-des-rousses-notre-dame-du-berceau': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -244478,7 +244478,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.708717, lng: 6.928609, label: "Notre Dame du Berceau, Molines-en-Queyras, where the waymarked path starts" },
-      desc: "The waymarked path from Notre Dame du Berceau along across open slopes and pastures to Riou des Rousses, and back the same way: 6.1 km there and back with 157 m of climb, about 1 h 55."
+      desc: "The waymarked path from Notre Dame du Berceau across open slopes and pastures to Riou des Rousses, and back the same way: 6.1 km there and back with 157 m of climb, about 1 h 55."
     },
     'hautes-alpes-les-escoyeres-les-chabrieres': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -244547,7 +244547,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.718643, lng: 6.743487, label: "Les Escoyeres, Arvieux, where the waymarked path starts" },
-      desc: "The waymarked path from Les Escoyeres along through the woods past Chapelle Saint-Roch to Les Chabrières, and back the same way: 6.1 km there and back with 383 m of climb, about 2 h 50."
+      desc: "The waymarked path from Les Escoyeres through the woods past Chapelle Saint-Roch to Les Chabrières, and back the same way: 6.1 km there and back with 383 m of climb, about 2 h 50."
     },
     'hautes-alpes-la-casse-pied-la-casse': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -244688,7 +244688,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.256695, lng: 5.928502, label: "Laval-en-Belledonne, Froges, where the waymarked path starts" },
-      desc: "The waymarked path from Laval-en-Belledonne along through the woods past Les Alpets to Le Ruisseau, and back the same way: 8.1 km there and back with 206 m of climb, about 2 h 35."
+      desc: "The waymarked path from Laval-en-Belledonne through the woods past Les Alpets to Le Ruisseau, and back the same way: 8.1 km there and back with 206 m of climb, about 2 h 35."
     },
     'hautes-alpes-gap-la-colline-de-saint-mens': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -245448,7 +245448,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.625462, lng: 6.208539, label: "Ancelle, where the waymarked path starts" },
-      desc: "The waymarked path from Ancelle along across open slopes and pastures to Chabottes, and back the same way: 2.5 km there and back with 84 m of climb, about 0 h 50."
+      desc: "The waymarked path from Ancelle across open slopes and pastures to Chabottes, and back the same way: 2.5 km there and back with 84 m of climb, about 0 h 50."
     },
     'isere-saint-michel-l-alpette': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -245654,7 +245654,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.851865, lng: 5.622474, label: "Les Traverses, Saint-Martin-de-Clelles, where the waymarked path starts" },
-      desc: "The waymarked path from Les Traverses along through the woods to Chapelle Saint-Michel, and back the same way: 5.2 km there and back with 151 m of climb, about 1 h 40."
+      desc: "The waymarked path from Les Traverses through the woods to Chapelle Saint-Michel, and back the same way: 5.2 km there and back with 151 m of climb, about 1 h 40."
     },
     'isere-le-mollard-rochetiere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -245723,7 +245723,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.189909, lng: 5.639729, label: "Le Mollard, Saint-Nizier-du-Moucherotte, where the waymarked path starts" },
-      desc: "The waymarked path from Le Mollard along through woods and clearings to Rochetière, and back the same way: 2.4 km there and back with 29 m of climb, about 0 h 40."
+      desc: "The waymarked path from Le Mollard through woods and clearings to Rochetière, and back the same way: 2.4 km there and back with 29 m of climb, about 0 h 40."
     },
     'haute-savoie-les-esserts-les-rays-est': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -246136,7 +246136,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.327929, lng: 6.285019, label: "Champ Fleury, Sainte-Marie-de-Cuines, where the waymarked path starts" },
-      desc: "The waymarked path from Champ Fleury along through the woods to Le Mont, and back the same way: 2.4 km there and back with 112 m of climb, about 0 h 55."
+      desc: "The waymarked path from Champ Fleury through the woods to Le Mont, and back the same way: 2.4 km there and back with 112 m of climb, about 0 h 55."
     },
     'hautes-alpes-ristolas-ristolas-les-ayres': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -246206,7 +246206,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.772987, lng: 6.958832, label: "Ristolas, Abriès-Ristolas, where the waymarked path starts" },
-      desc: "The waymarked path from Ristolas along across open slopes and pastures to Les Plates, and back the same way: 4.1 km there and back with 52 m of climb, about 1 h 10."
+      desc: "The waymarked path from Ristolas across open slopes and pastures to Les Plates, and back the same way: 4.1 km there and back with 52 m of climb, about 1 h 10."
     },
     'savoie-cote-chosson-la-rave': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère, Hautes-Alpes and Alpes-de-Haute-Provence), waymarked OSM routes batch 2).
@@ -250901,7 +250901,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.100694, lng: 5.825409, label: "Montchaffrey, Vaulnaveys-le-Bas, where the waymarked path starts" },
-      desc: "The waymarked path from Montchaffrey along through the woods to Chenevier, and back the same way: 2.8 km there and back with 82 m of climb, about 0 h 55."
+      desc: "The waymarked path from Montchaffrey through the woods to Chenevier, and back the same way: 2.8 km there and back with 82 m of climb, about 0 h 55."
     },
     'hautes-alpes-le-moulin-chateau-queyras': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -251109,7 +251109,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.213847, lng: 6.248276, label: "Bois Vernay, Saint-Sorlin-d'Arves, where the waymarked path starts" },
-      desc: "The waymarked path from Bois Vernay along through woods and clearings past Trecollet to Plan Gapard, and back the same way: 2.7 km there and back with 102 m of climb, about 0 h 55."
+      desc: "The waymarked path from Bois Vernay through woods and clearings past Trecollet to Plan Gapard, and back the same way: 2.7 km there and back with 102 m of climb, about 0 h 55."
     },
     'savoie-le-mollard-le-raclet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -251316,7 +251316,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.736064, lng: 6.997053, label: "La Roche Écroulée, Abriès-Ristolas, where the waymarked path starts" },
-      desc: "The waymarked path from La Roche Écroulée along across open slopes and pastures to Ravin Souches du Colombier, and back the same way: 4.3 km there and back with 66 m of climb, about 1 h 15."
+      desc: "The waymarked path from La Roche Écroulée across open slopes and pastures to Ravin Souches du Colombier, and back the same way: 4.3 km there and back with 66 m of climb, about 1 h 15."
     },
     'hautes-alpes-palier-serre-vial': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -251732,7 +251732,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.184628, lng: 5.615633, label: "Galizère, Engins, where the waymarked path starts" },
-      desc: "The waymarked path from Galizère along through the woods to La Grande Combe, and back the same way: 2.5 km there and back with 214 m of climb, about 1 h 25."
+      desc: "The waymarked path from Galizère through the woods to La Grande Combe, and back the same way: 2.5 km there and back with 214 m of climb, about 1 h 25."
     },
     'savoie-la-genevriaz-le-mans': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -251872,7 +251872,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.079199, lng: 6.422404, label: "Les Granges du Galibier, Valloire, where the waymarked path starts" },
-      desc: "The waymarked path from Les Granges du Galibier along across open slopes and pastures to Colomban Noir, and back the same way: 2.5 km there and back with 106 m of climb, about 0 h 55."
+      desc: "The waymarked path from Les Granges du Galibier across open slopes and pastures to Colomban Noir, and back the same way: 2.5 km there and back with 106 m of climb, about 0 h 55."
     },
     'hautes-alpes-saint-veran-draye-de-ville': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -251942,7 +251942,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.700327, lng: 6.87311, label: "Saint-Véran, where the waymarked path starts" },
-      desc: "The waymarked path from Saint-Véran along across open slopes and pastures to Sagnières, and back the same way: 2.9 km there and back with 34 m of climb, about 0 h 50."
+      desc: "The waymarked path from Saint-Véran across open slopes and pastures to Sagnières, and back the same way: 2.9 km there and back with 34 m of climb, about 0 h 50."
     },
     'hautes-alpes-la-chalp-chapelle-saint-simon': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -252357,7 +252357,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.426754, lng: 5.824117, label: "Les Roses, Corbel, where the waymarked path starts" },
-      desc: "The waymarked path from Les Roses along through the woods to Les Rousses, and back the same way: 3.3 km there and back with 128 m of climb, about 1 h 10."
+      desc: "The waymarked path from Les Roses through the woods to Les Rousses, and back the same way: 3.3 km there and back with 128 m of climb, about 1 h 10."
     },
     'isere-les-adrets-le-lanat-villard-chateau': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -252975,7 +252975,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.20955, lng: 5.877628, label: "Le Couvat, Saint-Jean-le-Vieux, where the waymarked path starts" },
-      desc: "The waymarked path from Le Couvat along through the woods past La Carrellière to Mas Vannier, and back the same way: 7.9 km there and back with 355 m of climb, about 2 h 55."
+      desc: "The waymarked path from Le Couvat through the woods past La Carrellière to Mas Vannier, and back the same way: 7.9 km there and back with 355 m of climb, about 2 h 55."
     },
     'hautes-alpes-ristolas-etang-du-moussou': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -253114,7 +253114,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.210903, lng: 5.888976, label: "Chantorelle, La Combe-de-Lancey, where the waymarked path starts" },
-      desc: "The waymarked path from Chantorelle along through the woods to Col du Rousset, and back the same way: 3.3 km there and back with 82 m of climb, about 1 h 05."
+      desc: "The waymarked path from Chantorelle through the woods to Col du Rousset, and back the same way: 3.3 km there and back with 82 m of climb, about 1 h 05."
     },
     'savoie-les-teppes-boucle-de-la-maison-blanche': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -253320,7 +253320,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.071, lng: 5.808434, label: "Mont Sec, Séchilienne, where the waymarked path starts" },
-      desc: "The waymarked path from Mont Sec along through the woods to Pléney, and back the same way: 2.9 km there and back with 39 m of climb, about 0 h 50."
+      desc: "The waymarked path from Mont Sec through the woods to Pléney, and back the same way: 2.9 km there and back with 39 m of climb, about 0 h 50."
     },
     'hautes-alpes-le-coin-pont-de-peyra-bartino': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -253389,7 +253389,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.722501, lng: 6.871399, label: "Le Coin, Molines-en-Queyras, where the waymarked path starts" },
-      desc: "The waymarked path from Le Coin along through the woods to Pont de Peyra-Bartino, and back the same way: 2.8 km there and back with 58 m of climb, about 0 h 50."
+      desc: "The waymarked path from Le Coin through the woods to Pont de Peyra-Bartino, and back the same way: 2.8 km there and back with 58 m of climb, about 0 h 50."
     },
     'isere-le-sautaret-abbatiale-notre-dame-de-chalais': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -253527,7 +253527,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.100801, lng: 5.463821, label: "Les Glénats, Rencurel, where the waymarked path starts" },
-      desc: "The waymarked path from Les Glénats along through the woods to Les Ailes, and back the same way: 2.7 km there and back with 135 m of climb, about 1 h 05."
+      desc: "The waymarked path from Les Glénats through the woods to Les Ailes, and back the same way: 2.7 km there and back with 135 m of climb, about 1 h 05."
     },
     'savoie-le-villard-chapelle-saint-sebastien': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -253596,7 +253596,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.207447, lng: 6.563784, label: "Le Villard, Orelle, where the waymarked path starts" },
-      desc: "The waymarked path from Le Villard along through the woods past L'Arc and Retenue de Bissortette to Chapelle Saint-Sébastien, and back the same way: 2.6 km there and back with 132 m of climb, about 1 h."
+      desc: "The waymarked path from Le Villard through the woods past L'Arc and Retenue de Bissortette to Chapelle Saint-Sébastien, and back the same way: 2.6 km there and back with 132 m of climb, about 1 h."
     },
     'savoie-corbel-les-bozons': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -253664,7 +253664,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.429118, lng: 5.8245, label: "Corbel, where the waymarked path starts" },
-      desc: "The waymarked path from Corbel along through the woods past Église Saint-Jean-Baptiste and Les Guillermin to Les Bozons, and back the same way: 4.6 km there and back with 225 m of climb, about 1 h 45."
+      desc: "The waymarked path from Corbel through the woods past Église Saint-Jean-Baptiste and Les Guillermin to Les Bozons, and back the same way: 4.6 km there and back with 225 m of climb, about 1 h 45."
     },
     'savoie-chanaz-col-de-la-coche': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -253939,7 +253939,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.854867, lng: 6.799696, label: "Combal Vallier, Cervières, where the waymarked path starts" },
-      desc: "The waymarked path from Combal Vallier along through woods and clearings past La Sagne, Refuge des Fonts de Cervières and Les Fonts to Cucha, and back the same way: 4.1 km there and back with 81 m of climb, about 1 h 15."
+      desc: "The waymarked path from Combal Vallier through woods and clearings past La Sagne, Refuge des Fonts de Cervières and Les Fonts to Cucha, and back the same way: 4.1 km there and back with 81 m of climb, about 1 h 15."
     },
     'savoie-la-penne-baru': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -254352,7 +254352,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.701282, lng: 5.841195, label: "Les Grangeons, Saint-Jean-de-Chevelu, where the waymarked path starts" },
-      desc: "The waymarked path from Les Grangeons along across open slopes and pastures to Le Chapieu, and back the same way: 4.9 km there and back with 149 m of climb, about 1 h 35."
+      desc: "The waymarked path from Les Grangeons across open slopes and pastures to Le Chapieu, and back the same way: 4.9 km there and back with 149 m of climb, about 1 h 35."
     },
     'hautes-alpes-theus-demoiselles-coiffees-de-vallauria': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -254487,7 +254487,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.42939, lng: 6.108369, label: "Montgaren, La Chapelle-du-Bard, where the waymarked path starts" },
-      desc: "The waymarked path from Montgaren along through the woods past Au Bard-Ouest and Les Combes to Plan Baron, and back the same way: 3.8 km there and back with 101 m of climb, about 1 h 15."
+      desc: "The waymarked path from Montgaren through the woods past Au Bard-Ouest and Les Combes to Plan Baron, and back the same way: 3.8 km there and back with 101 m of climb, about 1 h 15."
     },
     'hautes-alpes-canal-chenevrier-cabane-du-berger': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -254555,7 +254555,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.539302, lng: 6.639391, label: "Canal Chenevrier, Crévoux, where the waymarked path starts" },
-      desc: "The waymarked path from Canal Chenevrier along through the woods to Cabane du Berger, and back the same way: 3.3 km there and back with 112 m of climb, about 1 h 05."
+      desc: "The waymarked path from Canal Chenevrier through the woods to Cabane du Berger, and back the same way: 3.3 km there and back with 112 m of climb, about 1 h 05."
     },
     'isere-chalais-cabane-de-la-roize': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 4).
@@ -254831,7 +254831,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.50603, lng: 6.707934, label: "Belle Plagne, La Plagne-Tarentaise, where the waymarked path starts" },
-      desc: "The waymarked path from Belle Plagne along across open slopes and pastures past Réservoir d'altitude Plagne Centre to Aime 2000, and back the same way: 14.7 km there and back with 289 m of climb, about 4 h 25."
+      desc: "The waymarked path from Belle Plagne across open slopes and pastures past Réservoir d'altitude Plagne Centre to Aime 2000, and back the same way: 14.7 km there and back with 289 m of climb, about 4 h 25."
     },
     'geotrek-62226': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail photo-held walks, French Alps batch 2 (holds-french-alps-2); route-map picture, owner 10 December).
@@ -256578,7 +256578,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.658595, lng: 6.191288, label: "Chabottonnes, Saint-Jean-Saint-Nicolas, where the waymarked path starts" },
-      desc: "The waymarked path from Chabottonnes along through the woods to Chapelle du Moulin, and back the same way: 7.6 km there and back with 43 m of climb, about 2 h."
+      desc: "The waymarked path from Chabottonnes through the woods to Chapelle du Moulin, and back the same way: 7.6 km there and back with 43 m of climb, about 2 h."
     },
     'hautes-alpes-la-martre-les-chalmettes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -256647,7 +256647,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.675779, lng: 6.80434, label: "La Martre, Ceillac, where the waymarked path starts" },
-      desc: "The waymarked path from La Martre along across open slopes and pastures past Clot la Gene, Plan de Rabinoux, Lozeron and Colombet to Les Chalmettes, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h."
+      desc: "The waymarked path from La Martre across open slopes and pastures past Clot la Gene, Plan de Rabinoux, Lozeron and Colombet to Les Chalmettes, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h."
     },
     'hautes-alpes-combe-lagier-chapelle-saint-pierre-et-saint-paul': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -256716,7 +256716,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.666235, lng: 6.824425, label: "Combe-Lagier, Ceillac, where the waymarked path starts" },
-      desc: "The waymarked path from Combe-Lagier along across open slopes and pastures past Le Serre, Valentin, La Baraque and Le Passor to Chapelle Saint-Pierre et Saint-Paul, and back the same way: 2.9 km there and back with 56 m of climb, about 0 h 50."
+      desc: "The waymarked path from Combe-Lagier across open slopes and pastures past Le Serre, Valentin, La Baraque and Le Passor to Chapelle Saint-Pierre et Saint-Paul, and back the same way: 2.9 km there and back with 56 m of climb, about 0 h 50."
     },
     'hautes-alpes-moissiere-la-pinouse': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -256854,7 +256854,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.580894, lng: 6.360871, label: "Pra Prunier, Réallon, where the waymarked path starts" },
-      desc: "The waymarked path from Pra Prunier along across open slopes and pastures to La Posette, and back the same way: 3.5 km there and back with 64 m of climb, about 1 h."
+      desc: "The waymarked path from Pra Prunier across open slopes and pastures to La Posette, and back the same way: 3.5 km there and back with 64 m of climb, about 1 h."
     },
     'isere-fontaine-col-de-fraisse': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -257127,7 +257127,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.509099, lng: 6.312928, label: "Aire du Grand Pré, Chorges, where the waymarked path starts" },
-      desc: "The waymarked path from Aire du Grand Pré along through the woods to Pra de l'Ase, and back the same way: 2.7 km there and back with 105 m of climb, about 0 h 55."
+      desc: "The waymarked path from Aire du Grand Pré through the woods to Pra de l'Ase, and back the same way: 2.7 km there and back with 105 m of climb, about 0 h 55."
     },
     'hautes-alpes-canal-de-pierre-dimanche-gaudissard-la-route': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -257196,7 +257196,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.726227, lng: 6.852775, label: "Canal de Pierre Dimanche, Molines-en-Queyras, where the waymarked path starts" },
-      desc: "The waymarked path from Canal de Pierre Dimanche along across open slopes and pastures to Gaudissard La Route, and back the same way: 3.9 km there and back with 27 m of climb, about 1 h 05."
+      desc: "The waymarked path from Canal de Pierre Dimanche across open slopes and pastures to Gaudissard La Route, and back the same way: 3.9 km there and back with 27 m of climb, about 1 h 05."
     },
     'isere-saint-pierre-d-allevard-la-cochette': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -257814,7 +257814,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.136032, lng: 5.598492, label: "Chenevarie, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Chenevarie along across open slopes and pastures to Croix de Lichou, and back the same way: 2.9 km there and back with 127 m of climb, about 1 h 05."
+      desc: "The waymarked path from Chenevarie across open slopes and pastures to Croix de Lichou, and back the same way: 2.9 km there and back with 127 m of climb, about 1 h 05."
     },
     'hautes-alpes-col-de-barteaux-col-de-granon': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -257883,7 +257883,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.962286, lng: 6.610429, label: "Col de Granon, Saint-Chaffrey, where the waymarked path starts" },
-      desc: "The waymarked path from Col de Granon along across open slopes and pastures to Col de Barteaux, and back the same way: 3.0 km there and back with 76 m of climb, about 1 h."
+      desc: "The waymarked path from Col de Granon across open slopes and pastures to Col de Barteaux, and back the same way: 3.0 km there and back with 76 m of climb, about 1 h."
     },
     'isere-thoranne-les-granges-col-de-papavet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -258156,7 +258156,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.67128, lng: 6.417149, label: "Le Châtelard, Albertville, where the waymarked path starts" },
-      desc: "The waymarked path from Le Châtelard along through woods and clearings past Les Garzons, La Combaz and Bettecu to Le Palatieux, and back the same way: 3.9 km there and back with 236 m of climb, about 1 h 45."
+      desc: "The waymarked path from Le Châtelard through woods and clearings past Les Garzons, La Combaz and Bettecu to Le Palatieux, and back the same way: 3.9 km there and back with 236 m of climb, about 1 h 45."
     },
     'hautes-alpes-nevache-pont-du-rately': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -258569,7 +258569,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.694109, lng: 6.16484, label: "Le Clos Chenu, Saint-Michel-de-Chaillol, where the waymarked path starts" },
-      desc: "The waymarked path from Le Clos Chenu along through the woods to La Montagne, and back the same way: 4.4 km there and back with 148 m of climb, about 1 h 30."
+      desc: "The waymarked path from Le Clos Chenu through the woods to La Montagne, and back the same way: 4.4 km there and back with 148 m of climb, about 1 h 30."
     },
     'isere-le-col-de-l-arzelier-la-soldanelle': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -258776,7 +258776,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.708717, lng: 6.928609, label: "Notre Dame du Berceau, Molines-en-Queyras, where the waymarked path starts" },
-      desc: "The waymarked path from Notre Dame du Berceau along across open slopes and pastures to Canal de Rouchas Frach, and back the same way: 3.3 km there and back with 66 m of climb, about 1 h."
+      desc: "The waymarked path from Notre Dame du Berceau across open slopes and pastures to Canal de Rouchas Frach, and back the same way: 3.3 km there and back with 66 m of climb, about 1 h."
     },
     'hautes-alpes-valpreveyre-les-traverses': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -258845,7 +258845,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.812048, lng: 6.96718, label: "Valpréveyre, Abriès-Ristolas, where the waymarked path starts" },
-      desc: "The waymarked path from Valpréveyre along through the woods past Valpreveyre to Les Traverses, and back the same way: 3.0 km there and back with 35 m of climb, about 0 h 50."
+      desc: "The waymarked path from Valpréveyre through the woods past Valpreveyre to Les Traverses, and back the same way: 3.0 km there and back with 35 m of climb, about 0 h 50."
     },
     'hautes-alpes-col-de-l-izoard-clot-la-cime': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -259190,7 +259190,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.78637, lng: 6.931787, label: "Pont de Rubrent, Abriès-Ristolas, where the waymarked path starts" },
-      desc: "The waymarked path from Pont de Rubrent along through the woods to Les Maisons Neuves, and back the same way: 4.9 km there and back with 93 m of climb, about 1 h 30."
+      desc: "The waymarked path from Pont de Rubrent through the woods to Les Maisons Neuves, and back the same way: 4.9 km there and back with 93 m of climb, about 1 h 30."
     },
     'isere-grange-neuve-le-cret-brule': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -259397,7 +259397,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.766898, lng: 6.808753, label: "Les Meyries, Château-Ville-Vieille, where the waymarked path starts" },
-      desc: "The waymarked path from Les Meyries along across open slopes and pastures to Les Bachasses, and back the same way: 5.0 km there and back with 122 m of climb, about 1 h 35."
+      desc: "The waymarked path from Les Meyries across open slopes and pastures to Les Bachasses, and back the same way: 5.0 km there and back with 122 m of climb, about 1 h 35."
     },
     'savoie-prasier-combazerou': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 3b).
@@ -268450,7 +268450,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.776061, lng: 6.767772, label: "Souliers, Château-Ville-Vieille, where the waymarked path starts" },
-      desc: "The waymarked path from Souliers along across open slopes and pastures past Chapelle Saint-Pierre to Lac de Roue, and back the same way: 4.9 km there and back with 160 m of climb, about 1 h 40."
+      desc: "The waymarked path from Souliers across open slopes and pastures past Chapelle Saint-Pierre to Lac de Roue, and back the same way: 4.9 km there and back with 160 m of climb, about 1 h 40."
     },
     'hautes-alpes-prats-hauts-prats-hauts-jourdanne': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -268522,7 +268522,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.752862, lng: 6.840744, label: "Prats Hauts, Château-Ville-Vieille, where the waymarked path starts" },
-      desc: "The waymarked path from Prats Hauts along through the woods past Chapelle de Pénitents to Bois Foran, and back the same way: 5.7 km there and back with 168 m of climb, about 1 h 50."
+      desc: "The waymarked path from Prats Hauts through the woods past Chapelle de Pénitents to Bois Foran, and back the same way: 5.7 km there and back with 168 m of climb, about 1 h 50."
     },
     'hautes-alpes-gouas-le-ponteil': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -268866,7 +268866,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.673771, lng: 6.326046, label: "Le Cartherin, Mercury, where the waymarked path starts" },
-      desc: "The waymarked path from Le Cartherin along across open slopes and pastures to Les Piffets, and back the same way: 3.3 km there and back with 70 m of climb, about 1 h."
+      desc: "The waymarked path from Le Cartherin across open slopes and pastures to Les Piffets, and back the same way: 3.3 km there and back with 70 m of climb, about 1 h."
     },
     'hautes-alpes-clot-napoleon-et-clot-meleze-abri-de-l-ours': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -269072,7 +269072,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.80383, lng: 6.552361, label: "Au Teu, Notre-Dame-de-Bellecombe, where the waymarked path starts" },
-      desc: "The waymarked path from Au Teu along across open slopes and pastures past Les Ébranchets and La Thuile to A la Bale, and back the same way: 3.2 km there and back with 106 m of climb, about 1 h 05."
+      desc: "The waymarked path from Au Teu across open slopes and pastures past Les Ébranchets and La Thuile to A la Bale, and back the same way: 3.2 km there and back with 106 m of climb, about 1 h 05."
     },
     'hautes-alpes-la-chalp-pont-du-moulin': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -269141,7 +269141,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.711182, lng: 6.84814, label: "La Chalp, Saint-Véran, where the waymarked path starts" },
-      desc: "The waymarked path from La Chalp along across open slopes and pastures to Pont du Moulin, and back the same way: 3.7 km there and back with 99 m of climb, about 1 h 10."
+      desc: "The waymarked path from La Chalp across open slopes and pastures to Pont du Moulin, and back the same way: 3.7 km there and back with 99 m of climb, about 1 h 10."
     },
     'hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -269210,7 +269210,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.027175, lng: 6.656829, label: "Bois de Saint-Hippolyte, Névache, where the waymarked path starts" },
-      desc: "The waymarked path from Bois de Saint-Hippolyte along across open slopes and pastures to Le Mauvais Pas, and back the same way: 4.2 km there and back with 67 m of climb, about 1 h 15."
+      desc: "The waymarked path from Bois de Saint-Hippolyte across open slopes and pastures to Le Mauvais Pas, and back the same way: 4.2 km there and back with 67 m of climb, about 1 h 15."
     },
     'savoie-le-villaron-le-loup-dessous': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -269347,7 +269347,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.397538, lng: 5.943738, label: "La Chapelle, Sainte-Marie-du-Mont, where the waymarked path starts" },
-      desc: "The waymarked path from La Chapelle along through woods and clearings past Sainte-Marie-du-Mont - La Chapelle to Les Près-Mairie, and back the same way: 2.5 km there and back with 51 m of climb, about 0 h 45."
+      desc: "The waymarked path from La Chapelle through woods and clearings past Sainte-Marie-du-Mont - La Chapelle to Les Près-Mairie, and back the same way: 2.5 km there and back with 51 m of climb, about 0 h 45."
     },
     'savoie-fontcouverte-la-toussuire-champlong': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -269415,7 +269415,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.24488, lng: 6.300975, label: "Fontcouverte-la-Toussuire, where the waymarked path starts" },
-      desc: "The waymarked path from Fontcouverte-la-Toussuire along through woods and clearings to Champlong, and back the same way: 2.5 km there and back with 69 m of climb, about 0 h 50."
+      desc: "The waymarked path from Fontcouverte-la-Toussuire through woods and clearings to Champlong, and back the same way: 2.5 km there and back with 69 m of climb, about 0 h 50."
     },
     'hautes-alpes-jigoure-les-faysses': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -269624,7 +269624,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.621749, lng: 6.212124, label: "Ancelle, where the waymarked path starts" },
-      desc: "The waymarked path from Ancelle along through the woods to Le Gourgeon, and back the same way: 3.7 km there and back with 83 m of climb, about 1 h 10."
+      desc: "The waymarked path from Ancelle through the woods to Le Gourgeon, and back the same way: 3.7 km there and back with 83 m of climb, about 1 h 10."
     },
     'hautes-alpes-les-chaumasses-serre-gontier': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 5).
@@ -270791,7 +270791,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.111137, lng: 6.735336, label: "Le Creux du Verney, Samoëns, where the waymarked path starts" },
-      desc: "The waymarked path from Le Creux du Verney along through the woods past La Ravine to La Suandaz, and back the same way: 2.9 km there and back with 59 m of climb, about 0 h 50."
+      desc: "The waymarked path from Le Creux du Verney through the woods past La Ravine to La Suandaz, and back the same way: 2.9 km there and back with 59 m of climb, about 0 h 50."
     },
     'hautes-alpes-pied-de-chanchore-boucle-de-plat-aiguille': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -271136,7 +271136,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.059262, lng: 6.745842, label: "Le Perret, Sixt-Fer-à-Cheval, where the waymarked path starts" },
-      desc: "The waymarked path from Le Perret along through the woods past Les Faix to Balme Dessous, and back the same way: 2.7 km there and back with 73 m of climb, about 0 h 50."
+      desc: "The waymarked path from Le Perret through the woods past Les Faix to Balme Dessous, and back the same way: 2.7 km there and back with 73 m of climb, about 0 h 50."
     },
     'savoie-la-fracette-la-tournette': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -271274,7 +271274,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.383174, lng: 5.614066, label: "Le Paris, Saint-Étienne-de-Crossey, where the waymarked path starts" },
-      desc: "The waymarked path from Le Paris along through the woods to Chapelle Saint-Michel, and back the same way: 3.3 km there and back with 233 m of climb, about 1 h 40."
+      desc: "The waymarked path from Le Paris through the woods to Chapelle Saint-Michel, and back the same way: 3.3 km there and back with 233 m of climb, about 1 h 40."
     },
     'hautes-alpes-folampelle-boucle-de-la-cabane-de-l-aiguille': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -271413,7 +271413,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.818636, lng: 6.440004, label: "Les Grandes Mortines, Ugine, where the waymarked path starts" },
-      desc: "The waymarked path from Les Grandes Mortines along across open slopes and pastures to Les Stallets, and back the same way: 4.0 km there and back with 146 m of climb, about 1 h 25."
+      desc: "The waymarked path from Les Grandes Mortines across open slopes and pastures to Les Stallets, and back the same way: 4.0 km there and back with 146 m of climb, about 1 h 25."
     },
     'haute-savoie-le-mont-les-achenives': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -271827,7 +271827,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.259715, lng: 6.287608, label: "La Rochette, Fontcouverte-la-Toussuire, where the waymarked path starts" },
-      desc: "The waymarked path from La Rochette along across open slopes and pastures to La Chavonnerie, and back the same way: 2.9 km there and back with 94 m of climb, about 1 h."
+      desc: "The waymarked path from La Rochette across open slopes and pastures to La Chavonnerie, and back the same way: 2.9 km there and back with 94 m of climb, about 1 h."
     },
     'savoie-l-avalanche-les-bandets': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -271896,7 +271896,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.40808, lng: 5.878913, label: "L'Avalanche, Saint-Pierre-d'Entremont, where the waymarked path starts" },
-      desc: "The waymarked path from L'Avalanche along through the woods to Les Bandets, and back the same way: 2.6 km there and back with 104 m of climb, about 0 h 55."
+      desc: "The waymarked path from L'Avalanche through the woods to Les Bandets, and back the same way: 2.6 km there and back with 104 m of climb, about 0 h 55."
     },
     'savoie-le-passieu-les-sierres': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -272034,7 +272034,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.112258, lng: 5.879072, label: "Roche Béranger, Chamrousse, where the waymarked path starts" },
-      desc: "The waymarked path from Roche Béranger along across open slopes and pastures past Lac des Vallons to Col de la Balme, and back the same way: 4.4 km there and back with 100 m of climb, about 1 h 20."
+      desc: "The waymarked path from Roche Béranger across open slopes and pastures past Lac des Vallons to Col de la Balme, and back the same way: 4.4 km there and back with 100 m of climb, about 1 h 20."
     },
     'savoie-nanchard-les-glieres': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -272104,7 +272104,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.842958, lng: 6.504306, label: "Nanchard, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
-      desc: "The waymarked path from Nanchard along through woods and clearings past Sous les Frasses to Les Glières, and back the same way: 3.0 km there and back with 50 m of climb, about 0 h 55."
+      desc: "The waymarked path from Nanchard through woods and clearings past Sous les Frasses to Les Glières, and back the same way: 3.0 km there and back with 50 m of climb, about 0 h 55."
     },
     'haute-savoie-communal-du-col-chalets-de-mapellet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -272175,7 +272175,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.129615, lng: 6.714139, label: "Communal du Col, Verchaix, where the waymarked path starts" },
-      desc: "The waymarked path from Communal du Col along across open slopes and pastures to Chalets de Mapellet, and back the same way: 3.1 km there and back with 60 m of climb, about 0 h 55."
+      desc: "The waymarked path from Communal du Col across open slopes and pastures to Chalets de Mapellet, and back the same way: 3.1 km there and back with 60 m of climb, about 0 h 55."
     },
     'savoie-les-avenieres-les-sierres': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
@@ -272591,7 +272591,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
-      desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
+      desc: "The waymarked path from Lignières across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
     },
     'provence-plateau-des-courens-beaumes': {
       // Shade 21% (was 0%), judged by eye on aerial photos, 24 points along the line.
@@ -275266,7 +275266,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.607324, lng: 9.62522, label: "Panigaro, Bardi, where waymarked path 801C starts" },
-      desc: "Waymarked path 801C from Panigaro along through the woods to Lago di Faggio, and back the same way: 6.6 km there and back with 388 m of climb, about 2 h 55."
+      desc: "Waymarked path 801C from Panigaro through the woods to Lago di Faggio, and back the same way: 6.6 km there and back with 388 m of climb, about 2 h 55."
     },
     'apennines-caberra-round-807': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -275748,7 +275748,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.730276, lng: 9.504172, label: "Verano, Farini, where waymarked path 155 starts" },
-      desc: "Waymarked path 155 from Verano along across open slopes and pastures to San Lorenzo, and back the same way: 6.2 km there and back with 276 m of climb, about 2 h 15."
+      desc: "Waymarked path 155 from Verano across open slopes and pastures to San Lorenzo, and back the same way: 6.2 km there and back with 276 m of climb, about 2 h 15."
     },
     'apennines-vezzolacca-chiesa-di-san-lorenzo-martire-923': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -275886,7 +275886,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.74244, lng: 9.783603, label: "Mutti, Vernasca, where CAI path 921 starts" },
-      desc: "CAI path 921 from Mutti along through the woods to Dadomo, and back the same way: 7.1 km there and back with 261 m of climb, about 2 h 30."
+      desc: "CAI path 921 from Mutti through the woods to Dadomo, and back the same way: 7.1 km there and back with 261 m of climb, about 2 h 30."
     },
     'apennines-ca-il-groppo-caselle-945': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -276575,7 +276575,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.496451, lng: 9.644434, label: "Moiazze, Bedonia, where waymarked path 825C starts" },
-      desc: "Waymarked path 825C from Moiazze along through woods and clearings past Monumento Alpini to Chiesa Arcipretale di Sant'Antonio Martire, and back the same way: 4.9 km there and back with 90 m of climb, about 1 h 30."
+      desc: "Waymarked path 825C from Moiazze through woods and clearings past Monumento Alpini to Chiesa Arcipretale di Sant'Antonio Martire, and back the same way: 4.9 km there and back with 90 m of climb, about 1 h 30."
     },
     'apennines-mazzi-beo-del-morgallo-865d': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -276644,7 +276644,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.454336, lng: 9.486202, label: "Mazzi, Tornolo, where waymarked path 865D starts" },
-      desc: "Waymarked path 865D from Mazzi along through the woods to Beo del Morgallo, and back the same way: 4.0 km there and back with 232 m of climb, about 1 h 45."
+      desc: "Waymarked path 865D from Mazzi through the woods to Beo del Morgallo, and back the same way: 4.0 km there and back with 232 m of climb, about 1 h 45."
     },
     'apennines-casone-vaserdi-albareto-846': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -276988,7 +276988,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.592079, lng: 9.604345, label: "Fontana di Roncole, Bardi, where waymarked path 841B starts" },
-      desc: "Waymarked path 841B from Fontana di Roncole along through the woods to Frassineto, and back the same way: 5.6 km there and back with 153 m of climb, about 1 h 50."
+      desc: "Waymarked path 841B from Fontana di Roncole through the woods to Frassineto, and back the same way: 5.6 km there and back with 153 m of climb, about 1 h 50."
     },
     'apennines-casa-zucchelli-bergotto-708a': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -277057,7 +277057,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.509074, lng: 9.950069, label: "Casa Zucchelli, Berceto, where waymarked path 708A starts" },
-      desc: "Waymarked path 708A from Casa Zucchelli along through the woods to Bergotto, and back the same way: 4.4 km there and back with 156 m of climb, about 1 h 30."
+      desc: "Waymarked path 708A from Casa Zucchelli through the woods to Bergotto, and back the same way: 4.4 km there and back with 156 m of climb, about 1 h 30."
     },
     'apennines-noveglia-bergazzi-817': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -277195,7 +277195,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.547435, lng: 9.595571, label: "Fontanachiosa, Bedonia, where waymarked path 825F starts" },
-      desc: "Waymarked path 825F from Fontanachiosa along through the woods to Casaleto, and back the same way: 6.2 km there and back with 360 m of climb, about 2 h 40."
+      desc: "Waymarked path 825F from Fontanachiosa through the woods to Casaleto, and back the same way: 6.2 km there and back with 360 m of climb, about 2 h 40."
     },
     'apennines-piastra-di-varsi-round-813': {
       // Hand audit: 24 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2, shape corrected to there and back 24 Dec 2026).
@@ -277402,7 +277402,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.328415, lng: 11.030256, label: "Dragodena, Zocca, where waymarked path 422C starts" },
-      desc: "Waymarked path 422C from Dragodena along through woods and clearings to Vedettola, and back the same way: 4.6 km there and back with 203 m of climb, about 1 h 40."
+      desc: "Waymarked path 422C from Dragodena through woods and clearings to Vedettola, and back the same way: 4.6 km there and back with 203 m of climb, about 1 h 40."
     },
     'apennines-isola-lago-di-ponte-563': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -277956,7 +277956,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.844033, lng: 12.004468, label: "Lago Pontini, Bagno di Romagna, where CAI path 169 starts" },
-      desc: "CAI path 169 from Lago Pontini along through the woods to Verghereto, and back the same way: 15.3 km there and back with 718 m of climb, about 5 h 45."
+      desc: "CAI path 169 from Lago Pontini through the woods to Verghereto, and back the same way: 15.3 km there and back with 718 m of climb, about 5 h 45."
     },
     'apennines-rigoso-rifugio-albergo-prato-spilla-703': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -278374,7 +278374,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.389105, lng: 10.098708, label: "Valditacca, Monchio delle Corti, where waymarked path PFV starts" },
-      desc: "Waymarked path PFV from Valditacca along through woods and clearings past Lorenzo Leni and Chiesa di San Lorenzo to Torrente Cedra di Trefiumi, and back the same way: 8.1 km there and back with 112 m of climb, about 2 h 20."
+      desc: "Waymarked path PFV from Valditacca through woods and clearings past Lorenzo Leni and Chiesa di San Lorenzo to Torrente Cedra di Trefiumi, and back the same way: 8.1 km there and back with 112 m of climb, about 2 h 20."
     },
     'apennines-mulino-della-piagna-pineto-670a': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -278512,7 +278512,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.481529, lng: 10.521656, label: "Croce di Petrella, Carpineti, where CAI path 624A starts" },
-      desc: "CAI path 624A from Croce di Petrella along across open slopes and pastures past Chiesa Parr. di San Martino Vescovo in Pantano and Oratorio di Monteferrara to Poncema, and back the same way: 8.4 km there and back with 234 m of climb, about 2 h 45."
+      desc: "CAI path 624A from Croce di Petrella across open slopes and pastures past Chiesa Parr. di San Martino Vescovo in Pantano and Oratorio di Monteferrara to Poncema, and back the same way: 8.4 km there and back with 234 m of climb, about 2 h 45."
     },
     'apennines-chiesa-parr-s-pietro-in-valestra-passo-della-regina-618a': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -278581,7 +278581,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.45626, lng: 10.58529, label: "Valestra, Carpineti, where CAI path 618A starts" },
-      desc: "CAI path 618A from Valestra along through the woods to Passo della Regina, and back the same way: 4.3 km there and back with 122 m of climb, about 1 h 25."
+      desc: "CAI path 618A from Valestra through the woods to Passo della Regina, and back the same way: 4.3 km there and back with 122 m of climb, about 1 h 25."
     },
     'apennines-ca-de-bocchi-torrente-dragone-586': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 2).
@@ -285295,7 +285295,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.539845, lng: 12.501339, label: "Serravalle di Carda, Apecchio, where CAI path 225 starts" },
-      desc: "CAI path 225 from Serravalle di Carda along through the woods past Cascata della Cornacchia to Chiesa di San Luca, and back the same way: 8.6 km there and back with 335 m of climb, about 3 h 05."
+      desc: "CAI path 225 from Serravalle di Carda through the woods past Cascata della Cornacchia to Chiesa di San Luca, and back the same way: 8.6 km there and back with 335 m of climb, about 3 h 05."
     },
     'apennines-col-lungo-prato-del-conte-228': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
@@ -285364,7 +285364,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.556788, lng: 12.497021, label: "Col Lungo, Apecchio, where CAI path 228 starts" },
-      desc: "CAI path 228 from Col Lungo along through the woods to Prato del Conte, and back the same way: 4.5 km there and back with 330 m of climb, about 2 h 20."
+      desc: "CAI path 228 from Col Lungo through the woods to Prato del Conte, and back the same way: 4.5 km there and back with 330 m of climb, about 2 h 20."
     },
     'apennines-rio-vitoschio-colluccio-230': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
@@ -286061,7 +286061,7 @@
       // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Monte Ingino”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
-      // Communes: Gubbio (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route 257 (relation 7428738, operator Club Alpino Italiano, cai_scale E), 3.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 639–870 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // Communes: Gubbio (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route 257 (relation 7428738, operator Club Alpino Italiano, cai_scale E), 3.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 639–870 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 31% judged on official aerial photos (26 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Prima Cappelluccia – path 251 junction on Monte Ingino (Gubbio)",
       distance: 6,
@@ -286106,16 +286106,16 @@
         ],
         date: '2026-12-16'
       },
-      shadeCoverage: 100,
-      heatRisk: 'low',
+      shadeCoverage: 31,
+      heatRisk: 'high',
       exposure: false,
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Woodland and meadow path",
-      shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path: from Prima Cappelluccia (about 639 m) CAI path 257 runs through the woods past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to the path 251 junction on Monte Ingino (about 755 m).",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from Prima Cappelluccia (about 639 m) CAI path 257 runs through woods and clearings past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to the path 251 junction on Monte Ingino (about 755 m).",
       waterDescription: "OSM maps 5 fountains or springs on the way (Fonte di Sant'Ubaldo); check they are running. Bring a bowl for your dog.",
       dogNotes: "In Gubbio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Prima Cappelluccia: 3.0 km and about 233 m up to the path 251 junction on Monte Ingino, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      tips: "Start at Prima Cappelluccia: 3.0 km and about 233 m up to the path 251 junction on Monte Ingino, then the same way back, about 2 h 35 in all, measured by ORMA. The slopes are open: start early on hot days.",
       sourceLinks: [
         { label: "Waymarked path 257: Monte Ingino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7428738" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -286124,7 +286124,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.352853, lng: 12.584496, label: "Prima Cappelluccia, Gubbio, where CAI path 257 starts" },
-      desc: "CAI path 257 from Prima Cappelluccia along through the woods past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to the path 251 junction on Monte Ingino, and back the same way: 6.0 km there and back with 350 m of climb, about 2 h 35."
+      desc: "CAI path 257 from Prima Cappelluccia through woods and clearings past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to the path 251 junction on Monte Ingino, and back the same way: 6.0 km there and back with 350 m of climb, about 2 h 35."
     },
     'apennines-pianello-chiesa-di-san-luca-si': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
@@ -286400,7 +286400,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.421306, lng: 12.383253, label: "Col Celone, Pietralunga, where waymarked path 113 starts" },
-      desc: "Waymarked path 113 from Col Celone along through the woods to Candeleto, and back the same way: 11.5 km there and back with 535 m of climb, about 4 h 15."
+      desc: "Waymarked path 113 from Col Celone through the woods to Candeleto, and back the same way: 11.5 km there and back with 535 m of climb, about 4 h 15."
     },
     'tuscany-osm-abbadia-a-isola-il-mandorlo': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Montagnola Senese, waymarked paths (OSM) batch 1).
@@ -288019,7 +288019,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.790588, lng: 7.594715, label: "Liès, Antey-Saint-André, where waymarked path 9 starts" },
-      desc: "Waymarked path 9 from Liès along through the woods to Crousse, and back the same way: 2.5 km there and back with 270 m of climb, about 1 h 45."
+      desc: "Waymarked path 9 from Liès through the woods to Crousse, and back the same way: 2.5 km there and back with 270 m of climb, about 1 h 45."
     },
     'lombardy-vestone-monte-colmo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -288162,7 +288162,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.935637, lng: 9.269729, label: "Civenna, Bellagio, where waymarked path 416 starts" },
-      desc: "Waymarked path 416 from Civenna along across open slopes and pastures past Güss to Villa Mora, and back the same way: 4.0 km there and back with 231 m of climb, about 1 h 45."
+      desc: "Waymarked path 416 from Civenna across open slopes and pastures past Güss to Villa Mora, and back the same way: 4.0 km there and back with 231 m of climb, about 1 h 45."
     },
     'lombardy-piazzaga-case-delle-perle': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -288235,7 +288235,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.851012, lng: 9.133346, label: "Piazzaga, Torno, where waymarked path 364 starts" },
-      desc: "Waymarked path 364 from Piazzaga along through the woods to Case delle Perle, and back the same way: 5.4 km there and back with 229 m of climb, about 2 h."
+      desc: "Waymarked path 364 from Piazzaga through the woods to Case delle Perle, and back the same way: 5.4 km there and back with 229 m of climb, about 2 h."
     },
     'lombardy-visino-sorgente': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -288663,7 +288663,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.709207, lng: 10.019448, label: "Pressana, Vigolo, where CAI path 755 starts" },
-      desc: "CAI path 755 from Pressana along across open slopes and pastures to Vigolo, and back the same way: 2.7 km there and back with 117 m of climb, about 1 h."
+      desc: "CAI path 755 from Pressana across open slopes and pastures to Vigolo, and back the same way: 2.7 km there and back with 117 m of climb, about 1 h."
     },
     'piedmont-varchignoli-oratorio-della-madonna-delle-grazie': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -289733,7 +289733,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.939318, lng: 9.273082, label: "Civenna, Bellagio, where waymarked path 411 starts" },
-      desc: "Waymarked path 411 from Civenna along across open slopes and pastures to Regina Pacis, and back the same way: 7.5 km there and back with 177 m of climb, about 2 h 20."
+      desc: "Waymarked path 411 from Civenna across open slopes and pastures to Regina Pacis, and back the same way: 7.5 km there and back with 177 m of climb, about 2 h 20."
     },
     'lombardy-rifugio-rosa-di-baremone-passo-spina': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -289804,7 +289804,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.792817, lng: 10.438139, label: "Passo della Spina, Anfo, where CAI path 427 VAR starts" },
-      desc: "CAI path 427 VAR from Passo della Spina along through woods and clearings to Casinello di Baremone, and back the same way: 3.6 km there and back with 155 m of climb, about 1 h 20."
+      desc: "CAI path 427 VAR from Passo della Spina through woods and clearings to Casinello di Baremone, and back the same way: 3.6 km there and back with 155 m of climb, about 1 h 20."
     },
     'piedmont-spoccia-tre-confini': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -290658,7 +290658,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.805212, lng: 7.587688, label: "Grand Moulin, Antey-Saint-André, where waymarked path 7 starts" },
-      desc: "Waymarked path 7 from Grand Moulin along through the woods to Poutaz, and back the same way: 3.9 km there and back with 226 m of climb, about 1 h 40."
+      desc: "Waymarked path 7 from Grand Moulin through the woods to Poutaz, and back the same way: 3.9 km there and back with 226 m of climb, about 1 h 40."
     },
     'lombardy-peracque-villanuova-sul-clisi-peracque-madonna-della-neve-sel': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -293715,7 +293715,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.109211, lng: 7.114619, label: "La Pioru, Mattie, where waymarked path 527 starts" },
-      desc: "Waymarked path 527 from La Pioru along through the woods past Menolzio and Cianonia (Canonica) to Piccolo Mombello, and back the same way: 11.8 km there and back with 446 m of climb, about 4 h 10."
+      desc: "Waymarked path 527 from La Pioru through the woods past Menolzio and Cianonia (Canonica) to Piccolo Mombello, and back the same way: 11.8 km there and back with 446 m of climb, about 4 h 10."
     },
     'piedmont-luzzogno-alpe-tranio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 21).
@@ -301211,7 +301211,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.705319, lng: 7.125432, label: "Runaz, Avise, where waymarked path 20 starts" },
-      desc: "Waymarked path 20 from Runaz along through the woods to Rochefort, and back the same way: 4.6 km there and back with 280 m of climb, about 2 h 05."
+      desc: "Waymarked path 20 from Runaz through the woods to Rochefort, and back the same way: 4.6 km there and back with 280 m of climb, about 2 h 05."
     },
     'aosta-chamin-boregne': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 22).
@@ -302065,7 +302065,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.930958, lng: 9.260118, label: "Montegrande, Bellagio, where waymarked path 413V starts" },
-      desc: "Waymarked path 413V from Montegrande along through the woods to Stalle di Villa Mora, and back the same way: 4.0 km there and back with 139 m of climb, about 1 h 25."
+      desc: "Waymarked path 413V from Montegrande through the woods to Stalle di Villa Mora, and back the same way: 4.0 km there and back with 139 m of climb, about 1 h 25."
     },
     'lombardy-bolladore-sommalogna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 22).
@@ -302135,7 +302135,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.325237, lng: 10.325182, label: "Bolladore, Sondalo, where waymarked path 275 starts" },
-      desc: "Waymarked path 275 from Bolladore along across open slopes and pastures to Sommalogna, and back the same way: 4.1 km there and back with 98 m of climb, about 1 h 20."
+      desc: "Waymarked path 275 from Bolladore across open slopes and pastures to Sommalogna, and back the same way: 4.1 km there and back with 98 m of climb, about 1 h 20."
     },
     'lombardy-boazzo-piani-d-erna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 22).
@@ -303275,7 +303275,7 @@
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
       // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Costa dei Quarti”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
-      // Communes: Gualdo Tadino (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route 207 (relation 7396986, operator Club Alpino Italiano, cai_scale E), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,013–1,418 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 60% on OSM woods.
+      // Communes: Gualdo Tadino (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route 207 (relation 7396986, operator Club Alpino Italiano, cai_scale E), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,013–1,418 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 29% judged on official aerial photos (26 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Rifugio Chiesetta – Eremo di Serrasanta (Gualdo Tadino)",
       distance: 6.8,
@@ -303320,16 +303320,16 @@
         ],
         date: '2026-12-19'
       },
-      shadeCoverage: 60,
+      shadeCoverage: 29,
       heatRisk: 'moderate',
       exposure: false,
       surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Forest track and path",
-      shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path: from Rifugio Chiesetta (about 1,013 m) CAI path 207 climbs through the woods past Madonnina, Monte Serra Santa - Cima Nord and Monte Serra Santa to Eremo di Serrasanta (about 1,362 m).",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from Rifugio Chiesetta (about 1,013 m) CAI path 207 climbs across open slopes and pastures past Madonnina, Monte Serra Santa - Cima Nord and Monte Serra Santa to Eremo di Serrasanta (about 1,362 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "In Gualdo Tadino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Rifugio Chiesetta: 3.4 km and about 401 m up to Eremo di Serrasanta, then the same way back, about 3 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      tips: "Start at Rifugio Chiesetta: 3.4 km and about 401 m up to Eremo di Serrasanta, then the same way back, about 3 h 15 in all, measured by ORMA. The slopes are open: start early on hot days.",
       sourceLinks: [
         { label: "Waymarked path 207: Costa dei Quarti (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7396986" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -303338,7 +303338,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.256494, lng: 12.815209, label: "Rifugio Chiesetta, Gualdo Tadino, where CAI path 207 starts" },
-      desc: "CAI path 207 from Rifugio Chiesetta up through the woods past Madonnina, Monte Serra Santa - Cima Nord and Monte Serra Santa to Eremo di Serrasanta, and back the same way: 6.8 km there and back with 453 m of climb, about 3 h 15."
+      desc: "CAI path 207 from Rifugio Chiesetta up across open slopes and pastures past Madonnina, Monte Serra Santa - Cima Nord and Monte Serra Santa to Eremo di Serrasanta, and back the same way: 6.8 km there and back with 453 m of climb, about 3 h 15."
     },
     'apennines-monumento-ai-caduti-monte-maggio-124': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
@@ -303413,7 +303413,7 @@
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
       // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Cacciano – Monte Maggio”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
-      // Communes: Fabriano (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 3%; 2.7 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 125 (relation 7397063, operator Club Alpino Italiano, cai_scale E), 4.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 535–1,331 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (1% shared cells; ends checked against every catalogue walk). Shade 81% on OSM woods.
+      // Communes: Fabriano (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 3%; 2.7 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 125 (relation 7397063, operator Club Alpino Italiano, cai_scale E), 4.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 535–1,331 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (1% shared cells; ends checked against every catalogue walk). Shade 40% judged on official aerial photos (26 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Cacciano – Monte Maggio (Fabriano)",
       distance: 8.2,
@@ -303458,16 +303458,16 @@
         ],
         date: '2026-12-19'
       },
-      shadeCoverage: 81,
-      heatRisk: 'low',
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
       exposure: false,
       surfaceHazards: ["About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Mountain path",
-      shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path: from Cacciano (about 535 m) CAI path 125 climbs through the woods past Sforcatura di Cacciano to Monte Maggio (about 1,331 m).",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path: from Cacciano (about 535 m) CAI path 125 climbs through woods and clearings past Sforcatura di Cacciano to Monte Maggio (about 1,331 m).",
       waterDescription: "OSM maps a fountain or spring on the way (Fonte Vecchia); check they are running. Bring a bowl for your dog.",
       dogNotes: "In Fabriano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Cacciano: 4.1 km and about 796 m up to Monte Maggio, then the same way back, about 5 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      tips: "Start at Cacciano: 4.1 km and about 796 m up to Monte Maggio, then the same way back, about 5 h 15 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
         { label: "Waymarked path 125: Cacciano – Monte Maggio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7397063" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -303476,7 +303476,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.27776, lng: 12.842198, label: "Cacciano, Fabriano, where CAI path 125 starts" },
-      desc: "CAI path 125 from Cacciano up through the woods past Sforcatura di Cacciano to Monte Maggio, and back the same way: 8.2 km there and back with 796 m of climb, about 5 h 15."
+      desc: "CAI path 125 from Cacciano up through woods and clearings past Sforcatura di Cacciano to Monte Maggio, and back the same way: 8.2 km there and back with 796 m of climb, about 5 h 15."
     },
     'apennines-pian-delle-vescole-campodonico-135': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
@@ -303890,7 +303890,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.195387, lng: 12.915297, label: "Castagna, Fiuminata, where CAI path 273A starts" },
-      desc: "CAI path 273A from Castagna along through the woods to Chiesa di Santa Maria Assunta, and back the same way: 4.2 km there and back with 158 m of climb, about 1 h 30."
+      desc: "CAI path 273A from Castagna through the woods to Chiesa di Santa Maria Assunta, and back the same way: 4.2 km there and back with 158 m of climb, about 1 h 30."
     },
     'apennines-la-morca-prato-pero-274b': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
@@ -304028,7 +304028,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.189053, lng: 12.911488, label: "Eremo della Madonna di Valcora, Fiuminata, where CAI path 272 starts" },
-      desc: "CAI path 272 from Eremo della Madonna di Valcora along through the woods to Spindoli, and back the same way: 5.2 km there and back with 381 m of climb, about 2 h 40."
+      desc: "CAI path 272 from Eremo della Madonna di Valcora through the woods to Spindoli, and back the same way: 5.2 km there and back with 381 m of climb, about 2 h 40."
     },
     'apennines-localita-bussi-grotta-dei-fucili-269': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
@@ -304801,7 +304801,7 @@
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
       // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Pian dell'Elmo – Frattucce”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
-      // Communes: Apiro and Poggio San Vicino (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 1%; no T2. The line is OSM hiking route 177 (relation 7427013, operator Club Alpino Italiano, cai_scale E), 4.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 730–1,005 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 70% on OSM woods.
+      // Communes: Apiro and Poggio San Vicino (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 1%; no T2. The line is OSM hiking route 177 (relation 7427013, operator Club Alpino Italiano, cai_scale E), 4.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 730–1,005 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 46% judged on official aerial photos (26 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Pian dell'Elmo – Frattucce (Apiro)",
       distance: 8.4,
@@ -304846,16 +304846,16 @@
         ],
         date: '2026-12-19'
       },
-      shadeCoverage: 70,
-      heatRisk: 'low',
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
       exposure: false,
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Forest track and path",
-      shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path: from Pian dell'Elmo (about 934 m) CAI path 177 drops through the woods to Frattucce (about 730 m).",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path: from Pian dell'Elmo (about 934 m) CAI path 177 drops through woods and clearings to Frattucce (about 730 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "In Apiro and Poggio San Vicino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Pian dell'Elmo: 4.2 km and about 72 m up to Frattucce, then the same way back, about 3 h in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      tips: "Start at Pian dell'Elmo: 4.2 km and about 72 m up to Frattucce, then the same way back, about 3 h in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
         { label: "Waymarked path 177: Pian dell'Elmo – Frattucce (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7427013" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -304864,7 +304864,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.343753, lng: 13.060682, label: "Pian dell'Elmo, Apiro, where CAI path 177 starts" },
-      desc: "CAI path 177 from Pian dell'Elmo down through the woods to Frattucce, and back the same way: 8.4 km there and back with 346 m of climb, about 3 h."
+      desc: "CAI path 177 from Pian dell'Elmo down through woods and clearings to Frattucce, and back the same way: 8.4 km there and back with 346 m of climb, about 3 h."
     },
     'apennines-poggio-san-vicino-vigne-178b': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
@@ -305002,7 +305002,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.322984, lng: 12.852683, label: "Varano, Fabriano, where waymarked path SVC starts" },
-      desc: "Waymarked path SVC from Varano along through woods and clearings past Cimetta to Campodiegoli, and back the same way: 11.0 km there and back with 571 m of climb, about 4 h 25."
+      desc: "Waymarked path SVC from Varano through woods and clearings past Cimetta to Campodiegoli, and back the same way: 11.0 km there and back with 571 m of climb, about 4 h 25."
     },
     'apennines-chiesa-madonna-del-monte-madonna-della-neve-206a': {
       // Hand audit: 24 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4, end corrected 24 Dec 2026).
@@ -310997,7 +310997,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.152006, lng: 8.19504, label: "San Bernardo, Bognanco, where waymarked path SI starts" },
-      desc: "Waymarked path SI from San Bernardo along through the woods past Oratorio di San Bernardo to Oriaccia, and back the same way: 9.5 km there and back with 490 m of climb, about 3 h 50."
+      desc: "Waymarked path SI from San Bernardo through the woods past Oratorio di San Bernardo to Oriaccia, and back the same way: 9.5 km there and back with 490 m of climb, about 3 h 50."
     },
     'piedmont-varzo-alpe-nava': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 24).
@@ -315895,7 +315895,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.553745, lng: 10.146808, label: "Taulanof, Livigno, where waymarked path 100 starts" },
-      desc: "Waymarked path 100 from Taulanof along through woods and clearings to Bar Planel, and back the same way: 4.4 km there and back with 153 m of climb, about 1 h 30."
+      desc: "Waymarked path 100 from Taulanof through woods and clearings to Bar Planel, and back the same way: 4.4 km there and back with 153 m of climb, about 1 h 30."
     },
     'aosta-morge-ors-desot': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 25).
@@ -323575,7 +323575,7 @@
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 26).
       // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Les Îles – Marchaussy”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
-      // Communes: Pollein (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route 1 (relation 14626424, source Regione Autonoma Valle d'Aosta;survey:CAI, cai_scale E), 7.0 km one way in all; ORMA uses its first 4.0 km, to Marchaussy (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 557–1,365 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (3% shared cells; ends checked against every catalogue walk). Shade 94% on OSM woods.
+      // Communes: Pollein (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route 1 (relation 14626424, source Regione Autonoma Valle d'Aosta;survey:CAI, cai_scale E), 7.0 km one way in all; ORMA uses its first 4.0 km, to Marchaussy (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 557–1,365 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (3% shared cells; ends checked against every catalogue walk). Shade 62% judged on official aerial photos (26 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Les Îles – Marchaussy (Pollein)",
       distance: 8,
@@ -323621,12 +323621,12 @@
         ],
         date: '2026-12-10'
       },
-      shadeCoverage: 94,
-      heatRisk: 'low',
+      shadeCoverage: 62,
+      heatRisk: 'moderate',
       exposure: false,
       surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Woodland and meadow path",
-      shadeDescription: "Mostly shaded in the woods.",
+      shadeDescription: "Woods and open stretches in about equal measure.",
       terrainDescription: "A waymarked path (Aosta – Plaine): from Les Îles (about 557 m) waymarked path 1 climbs through the woods past Chiesa di San Giorgio, Les Crêtes, Gorrettaz and La Barmaz to Marchaussy (about 1,365 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "Pollein publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried; the Valle d’Aosta regional law 37/2010 also asks for a lead in places open to the public.",
@@ -324216,7 +324216,7 @@
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 26).
       // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Staffal – Salza Inferiore”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
-      // Communes: Gressoney-La-Trinité (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 0%; 5.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 7C (relation 1759045, source Regione Autonoma Valle d'Aosta;survey:CAI, cai_scale E), 6.5 km one way in all; ORMA uses its first 2.8 km, to Salza Inferiore (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,827–2,310 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 35% on OSM woods.
+      // Communes: Gressoney-La-Trinité (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 0%; 5.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 7C (relation 1759045, source Regione Autonoma Valle d'Aosta;survey:CAI, cai_scale E), 6.5 km one way in all; ORMA uses its first 2.8 km, to Salza Inferiore (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,827–2,310 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 21% judged on official aerial photos (26 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Staffal – Salza Inferiore (Gressoney-La-Trinité)",
       distance: 5.6,
@@ -324262,13 +324262,13 @@
         ],
         date: '2026-12-10'
       },
-      shadeCoverage: 35,
+      shadeCoverage: 21,
       heatRisk: 'low',
       exposure: false,
       surfaceHazards: ["About 5.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Mountain path",
-      shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Ayas – Gressoney): from Staffal (about 1,827 m) waymarked path 7C climbs through woods and clearings past Grenne to Salza Inferiore (about 2,310 m).",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Ayas – Gressoney): from Staffal (about 1,827 m) waymarked path 7C climbs across open slopes and pastures past Grenne to Salza Inferiore (about 2,310 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Gressoney-La-Trinité publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried; the Valle d’Aosta regional law 37/2010 also asks for a lead in places open to the public.",
       tips: "Start at Staffal: 2.8 km and about 482 m up to Salza Inferiore, then the same way back, about 3 h 15 in all, measured by ORMA. The top is at about 2,310 m, where snow lies late: a walk for summer and early autumn.",
@@ -324281,7 +324281,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.859817, lng: 7.812514, label: "Staffal, Gressoney-La-Trinité, where waymarked path 7C starts" },
-      desc: "Waymarked path 7C from Staffal up through woods and clearings past Grenne to Salza Inferiore, and back the same way: 5.6 km there and back with 482 m of climb, about 3 h 15."
+      desc: "Waymarked path 7C from Staffal up across open slopes and pastures past Grenne to Salza Inferiore, and back the same way: 5.6 km there and back with 482 m of climb, about 3 h 15."
     },
     'piedmont-rondo-alpe-terragnolo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 26).
@@ -326412,7 +326412,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.482349, lng: 7.172897, label: "Borgata Mattalia, Celle di Macra, where waymarked path S21 starts" },
-      desc: "Waymarked path S21 from Borgata Mattalia along through the woods past Rio to Combe, and back the same way: 5.8 km there and back with 289 m of climb, about 2 h 15."
+      desc: "Waymarked path S21 from Borgata Mattalia through the woods past Rio to Combe, and back the same way: 5.8 km there and back with 289 m of climb, about 2 h 15."
     },
     'piedmont-villanova-cappella-della-sacra-sindone': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 26).
@@ -327683,7 +327683,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.458789, lng: 7.349785, label: "Archero, Dronero, where waymarked path S58 starts" },
-      desc: "Waymarked path S58 from Archero along through the woods to Luciano, and back the same way: 5.7 km there and back with 379 m of climb, about 2 h 45."
+      desc: "Waymarked path S58 from Archero through the woods to Luciano, and back the same way: 5.7 km there and back with 379 m of climb, about 2 h 45."
     },
     'lombardy-grosotto-prada-di-fuori': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 27).
@@ -328603,7 +328603,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.319252, lng: 7.71241, label: "Schiavaria, Roccaforte Mondovì, where waymarked path G23 starts" },
-      desc: "Waymarked path G23 from Schiavaria along through the woods past Casali Morà to Case Pinciara, and back the same way: 10.6 km there and back with 457 m of climb, about 3 h 50."
+      desc: "Waymarked path G23 from Schiavaria through the woods past Casali Morà to Case Pinciara, and back the same way: 10.6 km there and back with 457 m of climb, about 3 h 50."
     },
     'lombardy-arsenale-pozza-di-paer': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 27).
@@ -330248,7 +330248,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.855021, lng: 7.386834, label: "Le Closé, Oyace, where waymarked path 5 starts" },
-      desc: "Waymarked path 5 from Le Closé along through the woods past Primaz to La Cliou, and back the same way: 3.2 km there and back with 321 m of climb, about 2 h 05."
+      desc: "Waymarked path 5 from Le Closé through the woods past Primaz to La Cliou, and back the same way: 3.2 km there and back with 321 m of climb, about 2 h 05."
     },
     'piedmont-muande-soffietti-punta-costafiorita': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 27).
@@ -330958,7 +330958,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.253617, lng: 8.324657, label: "Balmalcore, Baceno, where waymarked path G002 starts" },
-      desc: "Waymarked path G002 from Balmalcore along across open slopes and pastures past Pioda, Oratorio di San Rocco, Piazza and Cagiogno to Piedilago, and back the same way: 9.1 km there and back with 271 m of climb, about 3 h."
+      desc: "Waymarked path G002 from Balmalcore across open slopes and pastures past Pioda, Oratorio di San Rocco, Piazza and Cagiogno to Piedilago, and back the same way: 9.1 km there and back with 271 m of climb, about 3 h."
     },
     'lombardy-margno-alpe-ortighera': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 27).
@@ -334626,7 +334626,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.164697, lng: 7.061842, label: "Trucco, Mompantero, where waymarked path 587 starts" },
-      desc: "Waymarked path 587 from Trucco along through the woods to Bivacco Fratelli Chiaberto, and back the same way: 12.0 km there and back with 492 m of climb, about 4 h 20."
+      desc: "Waymarked path 587 from Trucco through the woods to Bivacco Fratelli Chiaberto, and back the same way: 12.0 km there and back with 492 m of climb, about 4 h 20."
     },
     'lombardy-lische-rifugio-valtellina': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 28).
@@ -336615,7 +336615,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.765179, lng: 7.288676, label: "Rebianche, Aosta / Aoste, where waymarked path 1 starts" },
-      desc: "Waymarked path 1 from Rebianche along through the woods past Roisod, Arbaleyaz and Grotta \"Je te salue\" to Pre de Bois Desot, and back the same way: 12.7 km there and back with 317 m of climb, about 4 h."
+      desc: "Waymarked path 1 from Rebianche through the woods past Roisod, Arbaleyaz and Grotta \"Je te salue\" to Pre de Bois Desot, and back the same way: 12.7 km there and back with 317 m of climb, about 4 h."
     },
     'lombardy-fucine-plagne-della-valle': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 30).
@@ -338706,7 +338706,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.836175, lng: 10.23863, label: "Plan di Montecampione, Artogne, where CAI path 710 starts" },
-      desc: "CAI path 710 from Plan di Montecampione along across open slopes and pastures past Malga Bassinale, Malga Cimosco and Malga La Paglia to Rifugio Elena Tironi, and back the same way: 12.3 km there and back with 385 m of climb, about 4 h 05."
+      desc: "CAI path 710 from Plan di Montecampione across open slopes and pastures past Malga Bassinale, Malga Cimosco and Malga La Paglia to Rifugio Elena Tironi, and back the same way: 12.3 km there and back with 385 m of climb, about 4 h 05."
     },
     'piedmont-sant-antonio-vasigone': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 30).
@@ -341008,7 +341008,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.582897, lng: 7.093163, label: "Caldane, Casteldelfino, where waymarked path U07A starts" },
-      desc: "Waymarked path U07A from Caldane along through the woods to the path U07 junction near Sant'Eusebio, and back the same way: 4.2 km there and back with 86 m of climb, about 1 h 15."
+      desc: "Waymarked path U07A from Caldane through the woods to the path U07 junction near Sant'Eusebio, and back the same way: 4.2 km there and back with 86 m of climb, about 1 h 15."
     },
     'piedmont-bagnasco-pianchiosso': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -341078,7 +341078,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.296749, lng: 8.041935, label: "Bagnasco, where waymarked path A39 starts" },
-      desc: "Waymarked path A39 from Bagnasco along through the woods to Pianchiosso, and back the same way: 14.0 km there and back with 657 m of climb, about 5 h 15."
+      desc: "Waymarked path A39 from Bagnasco through the woods to Pianchiosso, and back the same way: 14.0 km there and back with 657 m of climb, about 5 h 15."
     },
     'lombardy-ciar-alpe-giumello': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -341293,7 +341293,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.339129, lng: 7.718527, label: "La Sulia, Villanova Mondovì, where waymarked path H23 starts" },
-      desc: "Waymarked path H23 from La Sulia along through the woods past Località Schiavaria to Colle del Mortè, and back the same way: 9.2 km there and back with 219 m of climb, about 2 h 55."
+      desc: "Waymarked path H23 from La Sulia through the woods past Località Schiavaria to Colle del Mortè, and back the same way: 9.2 km there and back with 219 m of climb, about 2 h 55."
     },
     'piedmont-coggiola-chiesa-parrocchiale-madonna-della-neve': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -341797,7 +341797,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.987788, lng: 9.059528, label: "Ramponio, Alta Valle Intelvi, where waymarked path 847 starts" },
-      desc: "Waymarked path 847 from Ramponio along through woods and clearings to Chiesa di San Michele, and back the same way: 3.0 km there and back with 64 m of climb, about 0 h 55."
+      desc: "Waymarked path 847 from Ramponio through woods and clearings to Chiesa di San Michele, and back the same way: 3.0 km there and back with 64 m of climb, about 0 h 55."
     },
     'piedmont-resacco-rifugio-alpe-cavanna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -342010,7 +342010,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.777339, lng: 7.29607, label: "Gignod, where waymarked path 2C starts" },
-      desc: "Waymarked path 2C from Gignod along through woods and clearings to Les Maisonnettes, and back the same way: 4.6 km there and back with 205 m of climb, about 1 h 40."
+      desc: "Waymarked path 2C from Gignod through woods and clearings to Les Maisonnettes, and back the same way: 4.6 km there and back with 205 m of climb, about 1 h 40."
     },
     'piedmont-caldane-serre-di-bertines': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -342223,7 +342223,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.207821, lng: 7.150691, label: "Castelletto, Usseglio, where CAI path 111B starts" },
-      desc: "CAI path 111B from Castelletto along across open slopes and pastures to the path 118 junction, and back the same way: 9.8 km there and back with 390 m of climb, about 3 h 30."
+      desc: "CAI path 111B from Castelletto across open slopes and pastures to the path 118 junction, and back the same way: 9.8 km there and back with 390 m of climb, about 3 h 30."
     },
     'piedmont-verampio-sasso-di-premia': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -342506,7 +342506,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.329077, lng: 7.264865, label: "Fedio Massolo, Demonte, where waymarked path P03 starts" },
-      desc: "Waymarked path P03 from Fedio Massolo along through the woods to Borgata Pons, and back the same way: 4.5 km there and back with 167 m of climb, about 1 h 35."
+      desc: "Waymarked path P03 from Fedio Massolo through the woods to Borgata Pons, and back the same way: 4.5 km there and back with 167 m of climb, about 1 h 35."
     },
     'piedmont-canza-chiesa-di-sant-anna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -343217,7 +343217,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.167085, lng: 7.965309, label: "Sorba, Ormea, where waymarked path A34F starts" },
-      desc: "Waymarked path A34F from Sorba along through woods and clearings to Pian Bernardo, and back the same way: 5.0 km there and back with 513 m of climb, about 3 h 20."
+      desc: "Waymarked path A34F from Sorba through woods and clearings to Pian Bernardo, and back the same way: 5.0 km there and back with 513 m of climb, about 3 h 20."
     },
     'piedmont-cavaglia-sterna-monte-carrue': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -343431,7 +343431,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.285394, lng: 7.516955, label: "Mulino Barale, Robilante, where waymarked path L34 starts" },
-      desc: "Waymarked path L34 from Mulino Barale along across open slopes and pastures past Tetto Iot and Cappella di San Macario to Parrocchiale di San Nicolao, and back the same way: 11.2 km there and back with 160 m of climb, about 3 h 15."
+      desc: "Waymarked path L34 from Mulino Barale across open slopes and pastures past Tetto Iot and Cappella di San Macario to Parrocchiale di San Nicolao, and back the same way: 11.2 km there and back with 160 m of climb, about 3 h 15."
     },
     'piedmont-canae-colle-san-bartolomeo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -343716,7 +343716,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.492608, lng: 7.323713, label: "Borgata Saretto, Roccabruna, where waymarked path T39 starts" },
-      desc: "Waymarked path T39 from Borgata Saretto along through the woods past Borgata Isaia, Borgata Centro, Borgata Bernard and Borgata Toschia to Borgata Orcino, and back the same way: 8.4 km there and back with 333 m of climb, about 3 h."
+      desc: "Waymarked path T39 from Borgata Saretto through the woods past Borgata Isaia, Borgata Centro, Borgata Bernard and Borgata Toschia to Borgata Orcino, and back the same way: 8.4 km there and back with 333 m of climb, about 3 h."
     },
     'piedmont-chionea-chiesa-san-giovanni-battista': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -344214,7 +344214,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.094597, lng: 8.566752, label: "Ponte Teia, Valle Cannobina, where waymarked path S00E starts" },
-      desc: "Waymarked path S00E from Ponte Teia along through the woods past Gurro to Casa San Carlo, and back the same way: 3.5 km there and back with 218 m of climb, about 1 h 35."
+      desc: "Waymarked path S00E from Ponte Teia through the woods past Gurro to Casa San Carlo, and back the same way: 3.5 km there and back with 218 m of climb, about 1 h 35."
     },
     'lombardy-tresenda-vespi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -344426,7 +344426,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.452706, lng: 7.076243, label: "Garzino superiore, Canosio, where waymarked path S41 starts" },
-      desc: "Waymarked path S41 from Garzino superiore along through the woods to Torello, and back the same way: 6.3 km there and back with 368 m of climb, about 2 h 45."
+      desc: "Waymarked path S41 from Garzino superiore through the woods to Torello, and back the same way: 6.3 km there and back with 368 m of climb, about 2 h 45."
     },
     'lombardy-cavagnano-bocchetta-dei-frati': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 31).
@@ -345418,7 +345418,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.697726, lng: 8.211308, label: "Pioglio, Caprile, where waymarked path G15A starts" },
-      desc: "Waymarked path G15A from Pioglio along across open slopes and pastures past Chiesa di Sant'Antonio and Rifugio Moglietti to Goghero, and back the same way: 6.9 km there and back with 305 m of climb, about 2 h 30."
+      desc: "Waymarked path G15A from Pioglio across open slopes and pastures past Chiesa di Sant'Antonio and Rifugio Moglietti to Goghero, and back the same way: 6.9 km there and back with 305 m of climb, about 2 h 30."
     },
     'piedmont-olagniers-ponte-maira': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -345489,7 +345489,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.475922, lng: 6.954208, label: "Olagniers, Acceglio, where waymarked path S44 starts" },
-      desc: "Waymarked path S44 from Olagniers along through the woods past San Pietro e Paolo to the path S16 junction near Saretto, and back the same way: 5.3 km there and back with 153 m of climb, about 1 h 45."
+      desc: "Waymarked path S44 from Olagniers through the woods past San Pietro e Paolo to the path S16 junction near Saretto, and back the same way: 5.3 km there and back with 153 m of climb, about 1 h 45."
     },
     'piedmont-stabioli-chiesa-della-beata-vergine-della-neve': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -345915,7 +345915,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.801978, lng: 7.492854, label: "L'Arset Damon, Nus, where waymarked path 14 starts" },
-      desc: "Waymarked path 14 from L'Arset Damon along across open slopes and pastures past Porliod, L'Arset Desot, Alpe La Nouva and Champ Combre to Cappella Champlaisant, and back the same way: 10.5 km there and back with 293 m of climb, about 3 h 25."
+      desc: "Waymarked path 14 from L'Arset Damon across open slopes and pastures past Porliod, L'Arset Desot, Alpe La Nouva and Champ Combre to Cappella Champlaisant, and back the same way: 10.5 km there and back with 293 m of climb, about 3 h 25."
     },
     'aosta-chanavey-rhemes-notre-dame': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -345986,7 +345986,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.577342, lng: 7.121288, label: "Chanavey, Rhêmes-Notre-Dame, where waymarked path 15A starts" },
-      desc: "Waymarked path 15A from Chanavey along across open slopes and pastures to Rhêmes-Notre-Dame, and back the same way: 3.0 km there and back with 68 m of climb, about 0 h 55."
+      desc: "Waymarked path 15A from Chanavey across open slopes and pastures to Rhêmes-Notre-Dame, and back the same way: 3.0 km there and back with 68 m of climb, about 0 h 55."
     },
     'piedmont-prazzo-inferiore-san-michele': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -346269,7 +346269,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.129643, lng: 7.027197, label: "Morelli, Gravere, where waymarked path 831A starts" },
-      desc: "Waymarked path 831A from Morelli along through the woods to Piana delle Balme, and back the same way: 3.8 km there and back with 61 m of climb, about 1 h 05."
+      desc: "Waymarked path 831A from Morelli through the woods to Piana delle Balme, and back the same way: 3.8 km there and back with 61 m of climb, about 1 h 05."
     },
     'aosta-moron-terme-di-saint-vincent': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -346483,7 +346483,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.698303, lng: 7.162704, label: "Crissolo, where waymarked path V41A starts" },
-      desc: "Waymarked path V41A from Crissolo along through woods and clearings past Santuario di San Chiaffredo to Frazione Borgo, and back the same way: 3.8 km there and back with 152 m of climb, about 1 h 20."
+      desc: "Waymarked path V41A from Crissolo through woods and clearings past Santuario di San Chiaffredo to Frazione Borgo, and back the same way: 3.8 km there and back with 152 m of climb, about 1 h 20."
     },
     'lombardy-suretta-passo-di-emet': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -346694,7 +346694,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.268243, lng: 8.311166, label: "Cuggine, Baceno, where waymarked path H00A starts" },
-      desc: "Waymarked path H00A from Cuggine along across open slopes and pastures past Cappella grande (Stazione XIV ), Oratorio di Sant'Antonio di Padova, Oratorio della Beata Vergine Addolorata and Baceno to Cappella della Posa, and back the same way: 3.9 km there and back with 198 m of climb, about 1 h 35."
+      desc: "Waymarked path H00A from Cuggine across open slopes and pastures past Cappella grande (Stazione XIV ), Oratorio di Sant'Antonio di Padova, Oratorio della Beata Vergine Addolorata and Baceno to Cappella della Posa, and back the same way: 3.9 km there and back with 198 m of climb, about 1 h 35."
     },
     'lombardy-oneta-passo-della-pertulena': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -346906,7 +346906,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.799056, lng: 8.362995, label: "Artò, Madonna del Sasso, where waymarked path T36 starts" },
-      desc: "Waymarked path T36 from Artò along through the woods past Oratorio di San Giuseppe, Passo di Cambocciolo, Cappella del Turlo and Chiesa di Santa Maria Assunta to Cappella ossario, and back the same way: 11.4 km there and back with 506 m of climb, about 4 h 10."
+      desc: "Waymarked path T36 from Artò through the woods past Oratorio di San Giuseppe, Passo di Cambocciolo, Cappella del Turlo and Chiesa di Santa Maria Assunta to Cappella ossario, and back the same way: 11.4 km there and back with 506 m of climb, about 4 h 10."
     },
     'aosta-signayes-le-ru-chiesa-di-san-nicola': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 32).
@@ -351576,7 +351576,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.833107, lng: 7.187487, label: "Saint-Rhémy, Saint-Rhémy-en-Bosses, where waymarked path SI starts" },
-      desc: "Waymarked path SI from Saint-Rhémy along through the woods past Localité Monson and Plantaluc to Éternod-Dessus, and back the same way: 9.2 km there and back with 420 m of climb, about 3 h 25."
+      desc: "Waymarked path SI from Saint-Rhémy through the woods past Localité Monson and Plantaluc to Éternod-Dessus, and back the same way: 9.2 km there and back with 420 m of climb, about 3 h 25."
     },
     'aosta-lin-noir-laghi-del-vernet': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 33).
@@ -354889,7 +354889,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.524126, lng: 10.138879, label: "Gerus, Livigno, where waymarked path 123 starts" },
-      desc: "Waymarked path 123 from Gerus along through the woods to Tea, and back the same way: 4.0 km there and back with 163 m of climb, about 1 h 25."
+      desc: "Waymarked path 123 from Gerus through the woods to Tea, and back the same way: 4.0 km there and back with 163 m of climb, about 1 h 25."
     },
     'piedmont-alpe-pratetto-canisei': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -354959,7 +354959,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.648326, lng: 8.056604, label: "Alpe Pratetto, Tavigliano, where waymarked path E90 starts" },
-      desc: "Waymarked path E90 from Alpe Pratetto along through the woods to Canisei, and back the same way: 5.3 km there and back with 93 m of climb, about 1 h 35."
+      desc: "Waymarked path E90 from Alpe Pratetto through the woods to Canisei, and back the same way: 5.3 km there and back with 93 m of climb, about 1 h 35."
     },
     'piedmont-shate-dou-magou-eclause': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -355383,7 +355383,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.320515, lng: 7.545709, label: "Case Moretto, Corio, where CAI path 418A starts" },
-      desc: "CAI path 418A from Case Moretto along through the woods to Case Coup, and back the same way: 2.5 km there and back with 98 m of climb, about 0 h 55."
+      desc: "CAI path 418A from Case Moretto through the woods to Case Coup, and back the same way: 2.5 km there and back with 98 m of climb, about 0 h 55."
     },
     'lombardy-dos-de-buru-pincugolo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -355453,7 +355453,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.765163, lng: 10.110161, label: "Dos de Burù, Zone, where waymarked path 233A starts" },
-      desc: "Waymarked path 233A from Dos de Burù along through the woods past Pianù to Pincugolo, and back the same way: 2.9 km there and back with 85 m of climb, about 0 h 55."
+      desc: "Waymarked path 233A from Dos de Burù through the woods past Pianù to Pincugolo, and back the same way: 2.9 km there and back with 85 m of climb, about 0 h 55."
     },
     'lombardy-castello-dell-acqua-piazzola': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -355594,7 +355594,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.546086, lng: 7.068855, label: "Chiosso Inferiore, Elva, where waymarked path T41A starts" },
-      desc: "Waymarked path T41A from Chiosso Inferiore along through the woods past Allioni to Brione, and back the same way: 4.8 km there and back with 276 m of climb, about 2 h 05."
+      desc: "Waymarked path T41A from Chiosso Inferiore through the woods past Allioni to Brione, and back the same way: 4.8 km there and back with 276 m of climb, about 2 h 05."
     },
     'piedmont-mas-del-bernard-colletto-della-battagliola': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -356161,7 +356161,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.889331, lng: 7.047766, label: "Prali, where waymarked path 224 starts" },
-      desc: "Waymarked path 224 from Prali along through the woods past San Giovanni Battista, Prali Villa / la Vielo and Fontane to Fontane, and back the same way: 14.7 km there and back with 496 m of climb, about 5 h."
+      desc: "Waymarked path 224 from Prali through the woods past San Giovanni Battista, Prali Villa / la Vielo and Fontane to Fontane, and back the same way: 14.7 km there and back with 496 m of climb, about 5 h."
     },
     'piedmont-alle-piode-costa': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -356231,7 +356231,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.292156, lng: 8.278663, label: "Alle Piode, Premia, where waymarked path H08A starts" },
-      desc: "Waymarked path H08A from Alle Piode along through the woods past Agarina and Costa to Costa, and back the same way: 4.1 km there and back with 262 m of climb, about 1 h 55."
+      desc: "Waymarked path H08A from Alle Piode through the woods past Agarina and Costa to Costa, and back the same way: 4.1 km there and back with 262 m of climb, about 1 h 55."
     },
     'lombardy-baitin-del-mago-zapponi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -356659,7 +356659,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.469652, lng: 10.409983, label: "Giardin, Valfurva, where waymarked path 546A starts" },
-      desc: "Waymarked path 546A from Giardin along through the woods to Plazola, and back the same way: 2.4 km there and back with 28 m of climb, about 0 h 40."
+      desc: "Waymarked path 546A from Giardin through the woods to Plazola, and back the same way: 2.4 km there and back with 28 m of climb, about 0 h 40."
     },
     'lombardy-galera-roccia-delle-corna': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -356943,7 +356943,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.569993, lng: 7.280216, label: "Frassino, where waymarked path U76 starts" },
-      desc: "Waymarked path U76 from Frassino along through the woods past Borgata Grande and Maira Pertus to Serre Superiore, and back the same way: 13.0 km there and back with 716 m of climb, about 5 h 25."
+      desc: "Waymarked path U76 from Frassino through the woods past Borgata Grande and Maira Pertus to Serre Superiore, and back the same way: 13.0 km there and back with 716 m of climb, about 5 h 25."
     },
     'lombardy-alpe-la-costa-valene': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -357301,7 +357301,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.311981, lng: 7.203772, label: "Pirone, Vinadio, where waymarked path P64B starts" },
-      desc: "Waymarked path P64B from Pirone along through the woods to Aisone, and back the same way: 3.0 km there and back with 254 m of climb, about 1 h 45."
+      desc: "Waymarked path P64B from Pirone through the woods to Aisone, and back the same way: 3.0 km there and back with 254 m of climb, about 1 h 45."
     },
     'lombardy-ronco-sella-dell-oca': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -358080,7 +358080,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.324608, lng: 7.361763, label: "Tetto Masué, Moiola, where waymarked path P75A starts" },
-      desc: "Waymarked path P75A from Tetto Masué along through woods and clearings past Tetto Tederei and Ciabot Garitto to Case Ule, and back the same way: 3.4 km there and back with 105 m of climb, about 1 h 05."
+      desc: "Waymarked path P75A from Tetto Masué through woods and clearings past Tetto Tederei and Ciabot Garitto to Case Ule, and back the same way: 3.4 km there and back with 105 m of climb, about 1 h 05."
     },
     'piedmont-mondrone-alpe-praias': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -358150,7 +358150,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.309841, lng: 7.25527, label: "Mondrone, Ala di Stura, where CAI path 209B starts" },
-      desc: "CAI path 209B from Mondrone along through woods and clearings past Gorgia di Mondrone to Alpe Praias, and back the same way: 6.3 km there and back with 138 m of climb, about 1 h 55."
+      desc: "CAI path 209B from Mondrone through woods and clearings past Gorgia di Mondrone to Alpe Praias, and back the same way: 6.3 km there and back with 138 m of climb, about 1 h 55."
     },
     'piedmont-rochas-grange-mouchecuite': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -358221,7 +358221,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.07239, lng: 6.736594, label: "Rochas, Bardonecchia, where waymarked path 752 starts" },
-      desc: "Waymarked path 752 from Rochas along through the woods past Broue to Grange Mouchecuite, and back the same way: 11.6 km there and back with 207 m of climb, about 3 h 30."
+      desc: "Waymarked path 752 from Rochas through the woods past Broue to Grange Mouchecuite, and back the same way: 11.6 km there and back with 207 m of climb, about 3 h 30."
     },
     'piedmont-casa-malpensata-viganate': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -358435,7 +358435,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.860424, lng: 9.721729, label: "Lepreno, Serina, where CAI path 593A starts" },
-      desc: "CAI path 593A from Lepreno along through woods and clearings to Pradai, and back the same way: 3.8 km there and back with 99 m of climb, about 1 h 15."
+      desc: "CAI path 593A from Lepreno through woods and clearings to Pradai, and back the same way: 3.8 km there and back with 99 m of climb, about 1 h 15."
     },
     'piedmont-girodera-presa-piancera': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -358506,7 +358506,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.072397, lng: 7.258855, label: "Girodera, Coazze, where waymarked path 425B starts" },
-      desc: "Waymarked path 425B from Girodera along through the woods past Mura to Presa Piancera, and back the same way: 3.8 km there and back with 141 m of climb, about 1 h 20."
+      desc: "Waymarked path 425B from Girodera through the woods past Mura to Presa Piancera, and back the same way: 3.8 km there and back with 141 m of climb, about 1 h 20."
     },
     'piedmont-san-pietro-bompa': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 34).
@@ -359921,7 +359921,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.180465, lng: 7.523158, label: "La Cassa, where CAI path 008 starts" },
-      desc: "CAI path 008 from La Cassa along through the woods past Chiesa di San Lorenzo Martire and Costa Bella to Truc di Miola, and back the same way: 10.4 km there and back with 611 m of climb, about 4 h 35."
+      desc: "CAI path 008 from La Cassa through the woods past Chiesa di San Lorenzo Martire and Costa Bella to Truc di Miola, and back the same way: 10.4 km there and back with 611 m of climb, about 4 h 35."
     },
     'aosta-arbaz-cogne': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 36).
@@ -359992,7 +359992,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.72344, lng: 7.725898, label: "Arbaz, Challand-Saint-Anselme, where waymarked path 33 starts" },
-      desc: "Waymarked path 33 from Arbaz along through the woods to Cogne, and back the same way: 3.4 km there and back with 120 m of climb, about 1 h 10."
+      desc: "Waymarked path 33 from Arbaz through the woods to Cogne, and back the same way: 3.4 km there and back with 120 m of climb, about 1 h 10."
     },
     'lombardy-viggiu-monte-pravello': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 36).
@@ -360489,7 +360489,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.654085, lng: 10.140155, label: "San Giovanni, Polaveno, where waymarked path 308 starts" },
-      desc: "Waymarked path 308 from San Giovanni along across open slopes and pastures past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna, and back the same way: 3.0 km there and back with 102 m of climb, about 1 h."
+      desc: "Waymarked path 308 from San Giovanni across open slopes and pastures past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna, and back the same way: 3.0 km there and back with 102 m of climb, about 1 h."
     },
     'lombardy-san-martino-serravalle-rocca-di-serravalle': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 29).
@@ -361622,7 +361622,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.806222, lng: 10.407158, label: "Malga Dosso Alto, Bagolino, where waymarked path 443 starts" },
-      desc: "Waymarked path 443 from Malga Dosso Alto along across open slopes and pastures past Passo Dosso Alto, Passo delle Portole, Chiesetta Alpina di Cima Caldoline and Capanna Tita Secchi to Passo di Paio, and back the same way: 4.6 km there and back with 271 m of climb, about 2 h."
+      desc: "Waymarked path 443 from Malga Dosso Alto across open slopes and pastures past Passo Dosso Alto, Passo delle Portole, Chiesetta Alpina di Cima Caldoline and Capanna Tita Secchi to Passo di Paio, and back the same way: 4.6 km there and back with 271 m of climb, about 2 h."
     },
     'aosta-chamein-les-crottes': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 29).
@@ -361978,7 +361978,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.787614, lng: 8.252339, label: "Dramo, Varallo, where waymarked path 729 starts" },
-      desc: "Waymarked path 729 from Dramo along through the woods past Madonna del Rosario, Prà di Sotto, Prà Zanoli and Personale to La Rola, and back the same way: 2.9 km there and back with 79 m of climb, about 0 h 55."
+      desc: "Waymarked path 729 from Dramo through the woods past Madonna del Rosario, Prà di Sotto, Prà Zanoli and Personale to La Rola, and back the same way: 2.9 km there and back with 79 m of climb, about 0 h 55."
     },
     'lombardy-erve-pian-munik': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 29).
@@ -364905,7 +364905,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.779938, lng: 5.188999, label: "Chafalier, Eygluy-Escoulin, where the waymarked path starts" },
-      desc: "The waymarked path from Chafalier along across open slopes and pastures past Le Naille and Chaffois to La Combette, and back the same way: 4.1 km there and back with 205 m of climb, about 1 h 35."
+      desc: "The waymarked path from Chafalier across open slopes and pastures past Le Naille and Chaffois to La Combette, and back the same way: 4.1 km there and back with 205 m of climb, about 1 h 35."
     },
     'drome-les-mitallons-source-de-l-adouin': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -364974,7 +364974,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.009661, lng: 5.45198, label: "Les Mitallons, Saint-Martin-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Mitallons along across open slopes and pastures past Les Jaunes to Source de l'Adouin, and back the same way: 2.6 km there and back with 51 m of climb, about 0 h 45."
+      desc: "The waymarked path from Les Mitallons across open slopes and pastures past Les Jaunes to Source de l'Adouin, and back the same way: 2.6 km there and back with 51 m of climb, about 0 h 45."
     },
     'drome-col-de-carri-crobache': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -365319,7 +365319,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.752912, lng: 6.017632, label: "Dessus les Bois et Belle Carre, Aubessagne, where the waymarked path starts" },
-      desc: "The waymarked path from Dessus les Bois et Belle Carre along through the woods past Le Lauzon to Les Blachus, and back the same way: 3.2 km there and back with 111 m of climb, about 1 h 05."
+      desc: "The waymarked path from Dessus les Bois et Belle Carre through the woods past Le Lauzon to Les Blachus, and back the same way: 3.2 km there and back with 111 m of climb, about 1 h 05."
     },
     'drome-eygluy-escoulin-col-de-fonteuse': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -365456,7 +365456,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.961266, lng: 5.406083, label: "Les Cottes, La Chapelle-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Cottes along across open slopes and pastures to Champ Romey, and back the same way: 2.6 km there and back with 23 m of climb, about 0 h 45."
+      desc: "The waymarked path from Les Cottes across open slopes and pastures to Champ Romey, and back the same way: 2.6 km there and back with 23 m of climb, about 0 h 45."
     },
     'drome-la-rollandiere-col-de-vassieux': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -365664,7 +365664,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.557284, lng: 5.123643, label: "La Motte et Clos Rabier, Comps, where the waymarked path starts" },
-      desc: "The waymarked path from La Motte et Clos Rabier along through woods and clearings past La Motte to Les Tolliers, and back the same way: 3.4 km there and back with 63 m of climb, about 1 h."
+      desc: "The waymarked path from La Motte et Clos Rabier through woods and clearings past La Motte to Les Tolliers, and back the same way: 3.4 km there and back with 63 m of climb, about 1 h."
     },
     'drome-les-lombards-abri-de-la-pousterle': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -365802,7 +365802,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.981266, lng: 5.386755, label: "Les Patins, La Chapelle-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Patins along through woods and clearings to Hameau de Revoulat, and back the same way: 3.9 km there and back with 86 m of climb, about 1 h 10."
+      desc: "The waymarked path from Les Patins through woods and clearings to Hameau de Revoulat, and back the same way: 3.9 km there and back with 86 m of climb, about 1 h 10."
     },
     'drome-le-serre-les-mondains': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -365941,7 +365941,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.957159, lng: 5.399624, label: "Les Talivières, La Chapelle-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Talivières along through the woods to Les Griffes, and back the same way: 2.5 km there and back with 43 m of climb, about 0 h 45."
+      desc: "The waymarked path from Les Talivières through the woods to Les Griffes, and back the same way: 2.5 km there and back with 43 m of climb, about 0 h 45."
     },
     'drome-les-revoux-combe-guilhaume-et-parian': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -366425,7 +366425,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.000816, lng: 5.435688, label: "Marne et Roche, Saint-Martin-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Marne et Roche along through the woods to Blache, and back the same way: 2.4 km there and back with 30 m of climb, about 0 h 40."
+      desc: "The waymarked path from Marne et Roche through the woods to Blache, and back the same way: 2.4 km there and back with 30 m of climb, about 0 h 40."
     },
     'drome-eglise-saint-michel-passage-de-garde-grosse': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -366701,7 +366701,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.752912, lng: 6.017632, label: "Dessus les Bois et Belle Carre, Aubessagne, where the waymarked path starts" },
-      desc: "The waymarked path from Dessus les Bois et Belle Carre along across open slopes and pastures to Le Cloutas, and back the same way: 3.0 km there and back with 87 m of climb, about 1 h."
+      desc: "The waymarked path from Dessus les Bois et Belle Carre across open slopes and pastures to Le Cloutas, and back the same way: 3.0 km there and back with 87 m of climb, about 1 h."
     },
     'drome-les-martins-col-de-marignac': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -366770,7 +366770,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.803835, lng: 5.322254, label: "Les Martins, Marignac-en-Diois, where the waymarked path starts" },
-      desc: "The waymarked path from Les Martins along across open slopes and pastures past Floquin to Col de Marignac, and back the same way: 5.3 km there and back with 141 m of climb, about 1 h 40."
+      desc: "The waymarked path from Les Martins across open slopes and pastures past Floquin to Col de Marignac, and back the same way: 5.3 km there and back with 141 m of climb, about 1 h 40."
     },
     'drome-glandage-les-maillefauds': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Drôme and Hautes-Alpes), waymarked OSM routes batch 7).
@@ -366976,7 +366976,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.814061, lng: 5.632878, label: "Gabelle, Clelles, where the waymarked path starts" },
-      desc: "The waymarked path from Gabelle along across open slopes and pastures to Teyssonières, and back the same way: 2.7 km there and back with 38 m of climb, about 0 h 45."
+      desc: "The waymarked path from Gabelle across open slopes and pastures to Teyssonières, and back the same way: 2.7 km there and back with 38 m of climb, about 0 h 45."
     },
     'isere-bourg-menu-serre-de-la-terre': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -367112,7 +367112,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.8737, lng: 5.626333, label: "Côtes de Gerboux, Saint-Michel-les-Portes, where the waymarked path starts" },
-      desc: "The waymarked path from Côtes de Gerboux along across open slopes and pastures past Savouraire to Saint-Michel-les-Portes, and back the same way: 5.9 km there and back with 163 m of climb, about 1 h 55."
+      desc: "The waymarked path from Côtes de Gerboux across open slopes and pastures past Savouraire to Saint-Michel-les-Portes, and back the same way: 5.9 km there and back with 163 m of climb, about 1 h 55."
     },
     'savoie-les-cruz-col-de-la-cluse': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -367248,7 +367248,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.965522, lng: 5.554856, label: "Pey Bousou, Château-Bernard, where the waymarked path starts" },
-      desc: "The waymarked path from Pey Bousou along across open slopes and pastures to Chenevarie, and back the same way: 2.7 km there and back with 24 m of climb, about 0 h 45."
+      desc: "The waymarked path from Pey Bousou across open slopes and pastures to Chenevarie, and back the same way: 2.7 km there and back with 24 m of climb, about 0 h 45."
     },
     'savoie-chevronnet-champlong': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -367453,7 +367453,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.369696, lng: 6.098436, label: "Chinfert, Le Haut-Bréda, where the waymarked path starts" },
-      desc: "The waymarked path from Chinfert along through the woods to Pinsot, and back the same way: 2.5 km there and back with 72 m of climb, about 0 h 50."
+      desc: "The waymarked path from Chinfert through the woods to Pinsot, and back the same way: 2.5 km there and back with 72 m of climb, about 0 h 50."
     },
     'haute-savoie-communal-du-croz-d-en-haut-la-mouille-aux-bois': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -367522,7 +367522,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.132945, lng: 6.69581, label: "Communal du Croz d'En-Haut, Verchaix, where the waymarked path starts" },
-      desc: "The waymarked path from Communal du Croz d'En-Haut along across open slopes and pastures to La Mouille aux Bois, and back the same way: 3.1 km there and back with 102 m of climb, about 1 h."
+      desc: "The waymarked path from Communal du Croz d'En-Haut across open slopes and pastures to La Mouille aux Bois, and back the same way: 3.1 km there and back with 102 m of climb, about 1 h."
     },
     'isere-laval-en-belledonne-eglise-sainte-agnes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -367592,7 +367592,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.247729, lng: 5.930904, label: "Laval-en-Belledonne, where the waymarked path starts" },
-      desc: "The waymarked path from Laval-en-Belledonne along through the woods to Église Sainte-Agnès, and back the same way: 4.4 km there and back with 258 m of climb, about 1 h 55."
+      desc: "The waymarked path from Laval-en-Belledonne through the woods to Église Sainte-Agnès, and back the same way: 4.4 km there and back with 258 m of climb, about 1 h 55."
     },
     'savoie-le-grand-village-arechettaz': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -367868,7 +367868,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.11786, lng: 5.585407, label: "Le Peuil, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Le Peuil along across open slopes and pastures past Les Cléments to Les Blancs, and back the same way: 4.3 km there and back with 102 m of climb, about 1 h 20."
+      desc: "The waymarked path from Le Peuil across open slopes and pastures past Les Cléments to Les Blancs, and back the same way: 4.3 km there and back with 102 m of climb, about 1 h 20."
     },
     'isere-pinsot-chalet-du-bout': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -368213,7 +368213,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.522557, lng: 6.333239, label: "Le Cernay, Montsapey, where the waymarked path starts" },
-      desc: "The waymarked path from Le Cernay along through the woods to Le Mollard, and back the same way: 7.6 km there and back with 495 m of climb, about 3 h 35."
+      desc: "The waymarked path from Le Cernay through the woods to Le Mollard, and back the same way: 7.6 km there and back with 495 m of climb, about 3 h 35."
     },
     'isere-teppe-mouton-montgoutoux': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie and Isère), waymarked OSM routes batch 8).
@@ -368890,7 +368890,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.840818, lng: 5.60679, label: "Les Beylloux, Saint-Martin-de-Clelles, where the waymarked path starts" },
-      desc: "The waymarked path from Les Beylloux along through the woods to L'Arrent, and back the same way: 2.4 km there and back with 94 m of climb, about 0 h 50."
+      desc: "The waymarked path from Les Beylloux through the woods to L'Arrent, and back the same way: 2.4 km there and back with 94 m of climb, about 0 h 50."
     },
     'savoie-la-grande-montagne-sous-le-bec-du-corbeau': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -368959,7 +368959,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.519813, lng: 5.933182, label: "La Grande Montagne, Saint-Baldoph, where the waymarked path starts" },
-      desc: "The waymarked path from La Grande Montagne along through the woods to Sous le Bec du Corbeau, and back the same way: 3.2 km there and back with 151 m of climb, about 1 h 10."
+      desc: "The waymarked path from La Grande Montagne through the woods to Sous le Bec du Corbeau, and back the same way: 3.2 km there and back with 151 m of climb, about 1 h 10."
     },
     'savoie-les-stapsets-chalet-du-cure': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -369027,7 +369027,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.847552, lng: 6.463169, label: "Les Stapsets, La Giettaz, where the waymarked path starts" },
-      desc: "The waymarked path from Les Stapsets along across open slopes and pastures to Chalet du Curé, and back the same way: 2.9 km there and back with 57 m of climb, about 0 h 55."
+      desc: "The waymarked path from Les Stapsets across open slopes and pastures to Chalet du Curé, and back the same way: 2.9 km there and back with 57 m of climb, about 0 h 55."
     },
     'savoie-morensto-brichou': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -369303,7 +369303,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.539308, lng: 5.844962, label: "La Fougère, Vimines, where the waymarked path starts" },
-      desc: "The waymarked path from La Fougère along across open slopes and pastures past Pierre Rouge to Pierre Rouge, and back the same way: 2.9 km there and back with 31 m of climb, about 0 h 50."
+      desc: "The waymarked path from La Fougère across open slopes and pastures past Pierre Rouge to Pierre Rouge, and back the same way: 2.9 km there and back with 31 m of climb, about 0 h 50."
     },
     'savoie-balavarde-les-balmettes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -369509,7 +369509,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.12293, lng: 5.465022, label: "Les Fromages, Rencurel, where the waymarked path starts" },
-      desc: "The waymarked path from Les Fromages along through the woods to Émile Locatelli, and back the same way: 3.7 km there and back with 92 m of climb, about 1 h 10."
+      desc: "The waymarked path from Les Fromages through the woods to Émile Locatelli, and back the same way: 3.7 km there and back with 92 m of climb, about 1 h 10."
     },
     'savoie-la-cochette-la-grande-foret': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -369646,7 +369646,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.58896, lng: 6.364489, label: "Chalet de la Tuile, Sainte-Hélène-sur-Isère, where the waymarked path starts" },
-      desc: "The waymarked path from Chalet de la Tuile along through the woods past Bergerie de La Thuile, Chalet-Refuge de la Thuile and Les Michellettes to Sur les Teppes, and back the same way: 5.6 km there and back with 265 m of climb, about 2 h 05."
+      desc: "The waymarked path from Chalet de la Tuile through the woods past Bergerie de La Thuile, Chalet-Refuge de la Thuile and Les Michellettes to Sur les Teppes, and back the same way: 5.6 km there and back with 265 m of climb, about 2 h 05."
     },
     'savoie-bonvillard-les-aiguilles-d-en-bas': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -369853,7 +369853,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.184591, lng: 5.548525, label: "Les Eperouses, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Eperouses along through the woods to La Combe des Mortes, and back the same way: 3.1 km there and back with 113 m of climb, about 1 h 05."
+      desc: "The waymarked path from Les Eperouses through the woods to La Combe des Mortes, and back the same way: 3.1 km there and back with 113 m of climb, about 1 h 05."
     },
     'savoie-les-maisons-peylin-les-sollieres': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -369922,7 +369922,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.473152, lng: 5.770907, label: "Les Maisons Peylin, La Bauche, where the waymarked path starts" },
-      desc: "The waymarked path from Les Maisons Peylin along through the woods to Les Sollières, and back the same way: 2.9 km there and back with 136 m of climb, about 1 h 05."
+      desc: "The waymarked path from Les Maisons Peylin through the woods to Les Sollières, and back the same way: 2.9 km there and back with 136 m of climb, about 1 h 05."
     },
     'isere-saint-michel-les-portes-ruisseau-de-chauplane': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -370061,7 +370061,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.592182, lng: 5.98658, label: "Chaffardon, Saint-Jean-d'Arvey, where the waymarked path starts" },
-      desc: "The waymarked path from Chaffardon along through the woods to Sur Montagny, and back the same way: 3.1 km there and back with 132 m of climb, about 1 h 10."
+      desc: "The waymarked path from Chaffardon through the woods to Sur Montagny, and back the same way: 3.1 km there and back with 132 m of climb, about 1 h 10."
     },
     'savoie-la-croisee-col-de-charvan': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -370270,7 +370270,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.232103, lng: 6.35072, label: "Bonvillard, Albiez-le-Jeune, where the waymarked path starts" },
-      desc: "The waymarked path from Bonvillard along through woods and clearings to Le Grand Frêne, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h."
+      desc: "The waymarked path from Bonvillard through woods and clearings to Le Grand Frêne, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h."
     },
     'savoie-montagny-le-lichat': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -370408,7 +370408,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.097025, lng: 6.724646, label: "Chantemerle, Samoëns, where the waymarked path starts" },
-      desc: "The waymarked path from Chantemerle along through the woods past Les Chosalets to Les Chosalets, and back the same way: 4.1 km there and back with 219 m of climb, about 1 h 40."
+      desc: "The waymarked path from Chantemerle through the woods past Les Chosalets to Les Chosalets, and back the same way: 4.1 km there and back with 219 m of climb, about 1 h 40."
     },
     'isere-le-hangar-ravat': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -370546,7 +370546,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.776394, lng: 6.592887, label: "Combe de Douce, Hauteluce, where the waymarked path starts" },
-      desc: "The waymarked path from Combe de Douce along across open slopes and pastures to Refuge Alpage de Bellastat, and back the same way: 3.2 km there and back with 33 m of climb, about 0 h 55."
+      desc: "The waymarked path from Combe de Douce across open slopes and pastures to Refuge Alpage de Bellastat, and back the same way: 3.2 km there and back with 33 m of climb, about 0 h 55."
     },
     'isere-le-rafour-lac-de-la-grenouillere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -370686,7 +370686,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.18192, lng: 5.622801, label: "Batardière, Engins, where the waymarked path starts" },
-      desc: "The waymarked path from Batardière along through the woods to Lavaresse, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h."
+      desc: "The waymarked path from Batardière through the woods to Lavaresse, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h."
     },
     'isere-col-de-la-croix-perrin-les-trois-communes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371169,7 +371169,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.760628, lng: 6.552544, label: "Col de la Lézette, Hauteluce, where the waymarked path starts" },
-      desc: "The waymarked path from Col de la Lézette along across open slopes and pastures past Col de la Lézette and Plan d'eau de la Lézette to Plan Chardon, and back the same way: 3.3 km there and back with 77 m of climb, about 1 h."
+      desc: "The waymarked path from Col de la Lézette across open slopes and pastures past Col de la Lézette and Plan d'eau de la Lézette to Plan Chardon, and back the same way: 3.3 km there and back with 77 m of climb, about 1 h."
     },
     'savoie-la-perrerette-la-lechere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371376,7 +371376,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.100968, lng: 5.563096, label: "Fuillet, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Fuillet along across open slopes and pastures to Plaine de Lans, and back the same way: 5.1 km there and back with 0 m of climb, about 1 h 15."
+      desc: "The waymarked path from Fuillet across open slopes and pastures to Plaine de Lans, and back the same way: 5.1 km there and back with 0 m of climb, about 1 h 15."
     },
     'isere-hameau-de-villeneuve-bois-du-fournet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371445,7 +371445,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.15022, lng: 5.816834, label: "Hameau de Villeneuve, Saint-Martin-d'Uriage, where the waymarked path starts" },
-      desc: "The waymarked path from Hameau de Villeneuve along through the woods past Villeneuve d'Uriage to Bois du Fournet, and back the same way: 3.4 km there and back with 121 m of climb, about 1 h 10."
+      desc: "The waymarked path from Hameau de Villeneuve through the woods past Villeneuve d'Uriage to Bois du Fournet, and back the same way: 3.4 km there and back with 121 m of climb, about 1 h 10."
     },
     'isere-les-bruyeres-arboretum': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371515,7 +371515,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.100236, lng: 5.57373, label: "Les Bruyères, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Bruyères along across open slopes and pastures to Arboretum, and back the same way: 2.4 km there and back with 28 m of climb, about 0 h 40."
+      desc: "The waymarked path from Les Bruyères across open slopes and pastures to Arboretum, and back the same way: 2.4 km there and back with 28 m of climb, about 0 h 40."
     },
     'hautes-alpes-les-espeyrias-prats-hauts-chouliers': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371586,7 +371586,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.737774, lng: 6.83339, label: "Les Espeyrias, Molines-en-Queyras, where the waymarked path starts" },
-      desc: "The waymarked path from Les Espeyrias along through woods and clearings past Le Serre des Chabrands to Prats Hauts Chouliers, and back the same way: 3.8 km there and back with 131 m of climb, about 1 h 15."
+      desc: "The waymarked path from Les Espeyrias through woods and clearings past Le Serre des Chabrands to Prats Hauts Chouliers, and back the same way: 3.8 km there and back with 131 m of climb, about 1 h 15."
     },
     'savoie-les-pieux-les-praz': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371655,7 +371655,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.793836, lng: 6.498307, label: "Les Pieux, Crest-Voland, where the waymarked path starts" },
-      desc: "The waymarked path from Les Pieux along through the woods to Les Praz, and back the same way: 3.0 km there and back with 136 m of climb, about 1 h 05."
+      desc: "The waymarked path from Les Pieux through the woods to Les Praz, and back the same way: 3.0 km there and back with 136 m of climb, about 1 h 05."
     },
     'isere-croix-servagnet-clairiere-des-aigalets': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371724,7 +371724,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.124874, lng: 5.551736, label: "Croix Servagnet, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Croix Servagnet along through the woods to Clairière des Aigalets, and back the same way: 4.5 km there and back with 193 m of climb, about 1 h 40."
+      desc: "The waymarked path from Croix Servagnet through the woods to Clairière des Aigalets, and back the same way: 4.5 km there and back with 193 m of climb, about 1 h 40."
     },
     'savoie-combelouviere-la-grande-foret': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371861,7 +371861,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.816235, lng: 5.522906, label: "Les Fourchaux, Chichilianne, where the waymarked path starts" },
-      desc: "The waymarked path from Les Fourchaux along through woods and clearings to Au Fayard, and back the same way: 2.9 km there and back with 101 m of climb, about 1 h."
+      desc: "The waymarked path from Les Fourchaux through woods and clearings to Au Fayard, and back the same way: 2.9 km there and back with 101 m of climb, about 1 h."
     },
     'isere-les-michallets-la-sagnie': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -371999,7 +371999,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.113129, lng: 5.459438, label: "Les Rimets, Rencurel, where the waymarked path starts" },
-      desc: "The waymarked path from Les Rimets along through woods and clearings to Les Fromages, and back the same way: 3.0 km there and back with 117 m of climb, about 1 h 05."
+      desc: "The waymarked path from Les Rimets through woods and clearings to Les Fromages, and back the same way: 3.0 km there and back with 117 m of climb, about 1 h 05."
     },
     'isere-montouvrard-ecurie-a-mules': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -372070,7 +372070,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.379132, lng: 6.075122, label: "Montouvrard, Allevard, where the waymarked path starts" },
-      desc: "The waymarked path from Montouvrard along through the woods to Écurie à Mules, and back the same way: 2.6 km there and back with 111 m of climb, about 0 h 55."
+      desc: "The waymarked path from Montouvrard through the woods to Écurie à Mules, and back the same way: 2.6 km there and back with 111 m of climb, about 0 h 55."
     },
     'savoie-les-avanays-covagnet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -372138,7 +372138,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.872098, lng: 6.516502, label: "Les Avanays, La Giettaz, where the waymarked path starts" },
-      desc: "The waymarked path from Les Avanays along through the woods to Covagnet, and back the same way: 2.5 km there and back with 26 m of climb, about 0 h 40."
+      desc: "The waymarked path from Les Avanays through the woods to Covagnet, and back the same way: 2.5 km there and back with 26 m of climb, about 0 h 40."
     },
     'savoie-notre-dame-des-millieres-les-cotes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -372207,7 +372207,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.624235, lng: 6.342294, label: "Notre-Dame-des-Millières, where the waymarked path starts" },
-      desc: "The waymarked path from Notre-Dame-des-Millières along through woods and clearings past Chapelle de la Sainte-Famille and Le Crêt to Les Côtes, and back the same way: 8.5 km there and back with 627 m of climb, about 4 h 25."
+      desc: "The waymarked path from Notre-Dame-des-Millières through woods and clearings past Chapelle de la Sainte-Famille and Le Crêt to Les Côtes, and back the same way: 8.5 km there and back with 627 m of climb, about 4 h 25."
     },
     'savoie-les-jorets-la-ravire': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -372276,7 +372276,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.757977, lng: 6.563713, label: "Les Jorets, Hauteluce, where the waymarked path starts" },
-      desc: "The waymarked path from Les Jorets along across open slopes and pastures to La Ravire, and back the same way: 2.7 km there and back with 62 m of climb, about 0 h 50."
+      desc: "The waymarked path from Les Jorets across open slopes and pastures to La Ravire, and back the same way: 2.7 km there and back with 62 m of climb, about 0 h 50."
     },
     'savoie-le-corbey-sur-le-manchu': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -372482,7 +372482,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.248869, lng: 6.255538, label: "Comborsiere, Fontcouverte-la-Toussuire, where the waymarked path starts" },
-      desc: "The waymarked path from Comborsiere along across open slopes and pastures to Fond de Comborsière, and back the same way: 2.6 km there and back with 85 m of climb, about 0 h 55."
+      desc: "The waymarked path from Comborsiere across open slopes and pastures to Fond de Comborsière, and back the same way: 2.6 km there and back with 85 m of climb, about 0 h 55."
     },
     'hautes-alpes-reservoir-des-manes-plateau-de-bayard': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 9).
@@ -377616,7 +377616,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.713446, lng: 6.391452, label: "Les Cheseaux, Thénésol, where the waymarked path starts" },
-      desc: "The waymarked path from Les Cheseaux along through woods and clearings to Les Batteries, and back the same way: 5.9 km there and back with 205 m of climb, about 2 h."
+      desc: "The waymarked path from Les Cheseaux through woods and clearings to Les Batteries, and back the same way: 5.9 km there and back with 205 m of climb, about 2 h."
     },
     'savoie-preslette-les-plagnes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -377685,7 +377685,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.45442, lng: 6.145779, label: "Preslette, Presle, where the waymarked path starts" },
-      desc: "The waymarked path from Preslette along through woods and clearings to Les Plagnes, and back the same way: 4.0 km there and back with 105 m of climb, about 1 h 15."
+      desc: "The waymarked path from Preslette through woods and clearings to Les Plagnes, and back the same way: 4.0 km there and back with 105 m of climb, about 1 h 15."
     },
     'savoie-la-boisserette-rocher-rousset': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -377825,7 +377825,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.33654, lng: 5.913987, label: "Cascade de Glésy, La Terrasse, where the waymarked path starts" },
-      desc: "The waymarked path from Cascade de Glésy along through the woods past Cascade inférieure de Glésy to Bois de Beaumont, and back the same way: 3.4 km there and back with 281 m of climb, about 1 h 55."
+      desc: "The waymarked path from Cascade de Glésy through the woods past Cascade inférieure de Glésy to Bois de Beaumont, and back the same way: 3.4 km there and back with 281 m of climb, about 1 h 55."
     },
     'savoie-montgelas-bois-de-la-megne': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -377894,7 +377894,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.546455, lng: 6.02176, label: "Montgelas, Curienne, where the waymarked path starts" },
-      desc: "The waymarked path from Montgelas along across open slopes and pastures to Bois de la Mègne, and back the same way: 4.6 km there and back with 297 m of climb, about 2 h 10."
+      desc: "The waymarked path from Montgelas across open slopes and pastures to Bois de la Mègne, and back the same way: 4.6 km there and back with 297 m of climb, about 2 h 10."
     },
     'savoie-pragondran-l-allier': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378031,7 +378031,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.526635, lng: 6.299934, label: "Pré Long, Chorges, where the waymarked path starts" },
-      desc: "The waymarked path from Pré Long along across open slopes and pastures to Mareisson, and back the same way: 2.9 km there and back with 49 m of climb, about 0 h 50."
+      desc: "The waymarked path from Pré Long across open slopes and pastures to Mareisson, and back the same way: 2.9 km there and back with 49 m of climb, about 0 h 50."
     },
     'savoie-le-villaret-lachat': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378099,7 +378099,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.486838, lng: 6.448093, label: "Le Villaret, La Léchère, where the waymarked path starts" },
-      desc: "The waymarked path from Le Villaret along through woods and clearings to Lachat, and back the same way: 2.4 km there and back with 92 m of climb, about 0 h 50."
+      desc: "The waymarked path from Le Villaret through woods and clearings to Lachat, and back the same way: 2.4 km there and back with 92 m of climb, about 0 h 50."
     },
     'savoie-col-du-telegraphe-chapelle-notre-dame-de-la-vie': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378168,7 +378168,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.202494, lng: 6.444387, label: "Col du Télégraphe, Valloire, where the waymarked path starts" },
-      desc: "The waymarked path from Col du Télégraphe along through the woods past Col du Télégraphe to Chapelle Notre Dame de la Vie, and back the same way: 2.6 km there and back with 77 m of climb, about 0 h 50."
+      desc: "The waymarked path from Col du Télégraphe through the woods past Col du Télégraphe to Chapelle Notre Dame de la Vie, and back the same way: 2.6 km there and back with 77 m of climb, about 0 h 50."
     },
     'isere-la-sierre-les-virets': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378237,7 +378237,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.116153, lng: 5.608576, label: "La Sierre, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from La Sierre along through the woods to Les Virets, and back the same way: 2.9 km there and back with 134 m of climb, about 1 h 05."
+      desc: "The waymarked path from La Sierre through the woods to Les Virets, and back the same way: 2.9 km there and back with 134 m of climb, about 1 h 05."
     },
     'isere-montarmand-la-grande-teppe': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378651,7 +378651,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.116631, lng: 5.444058, label: "L'Épingle, Rencurel, where the waymarked path starts" },
-      desc: "The waymarked path from L'Épingle along through the woods to Roche Plate, and back the same way: 3.6 km there and back with 80 m of climb, about 1 h 05."
+      desc: "The waymarked path from L'Épingle through the woods to Roche Plate, and back the same way: 3.6 km there and back with 80 m of climb, about 1 h 05."
     },
     'isere-les-volants-la-tour': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378720,7 +378720,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.1563, lng: 5.619159, label: "Les Volants, Saint-Nizier-du-Moucherotte, where the waymarked path starts" },
-      desc: "The waymarked path from Les Volants along across open slopes and pastures to La Tour, and back the same way: 2.9 km there and back with 17 m of climb, about 0 h 45."
+      desc: "The waymarked path from Les Volants across open slopes and pastures to La Tour, and back the same way: 2.9 km there and back with 17 m of climb, about 0 h 45."
     },
     'isere-le-cros-les-fraches': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378789,7 +378789,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.817962, lng: 5.562731, label: "Le Cros, Chichilianne, where the waymarked path starts" },
-      desc: "The waymarked path from Le Cros along through the woods to Les Frâches, and back the same way: 4.5 km there and back with 180 m of climb, about 1 h 35."
+      desc: "The waymarked path from Le Cros through the woods to Les Frâches, and back the same way: 4.5 km there and back with 180 m of climb, about 1 h 35."
     },
     'isere-saint-andeol-ruisseau-rafin': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -378857,7 +378857,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.961658, lng: 5.552292, label: "Saint-Andéol, where the waymarked path starts" },
-      desc: "The waymarked path from Saint-Andéol along through woods and clearings past Pré Clos to Ruisseau Rafin, and back the same way: 2.7 km there and back with 88 m of climb, about 0 h 55."
+      desc: "The waymarked path from Saint-Andéol through woods and clearings past Pré Clos to Ruisseau Rafin, and back the same way: 2.7 km there and back with 88 m of climb, about 0 h 55."
     },
     'savoie-teppes-rouges-le-fay': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -379133,7 +379133,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.0852, lng: 5.554841, label: "Les Geymonds, Villard-de-Lans, where the waymarked path starts" },
-      desc: "The waymarked path from Les Geymonds along across open slopes and pastures past Point de vue Cornafion to Val Molière, and back the same way: 2.9 km there and back with 71 m of climb, about 0 h 55."
+      desc: "The waymarked path from Les Geymonds across open slopes and pastures past Point de vue Cornafion to Val Molière, and back the same way: 2.9 km there and back with 71 m of climb, about 0 h 55."
     },
     'savoie-bellecombe-verney-derriere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -379478,7 +379478,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.796881, lng: 6.433616, label: "Col de L'Arpettaz, Ugine, where the waymarked path starts" },
-      desc: "The waymarked path from Col de L'Arpettaz along across open slopes and pastures past Col de L'Arpettaz and Refuge du Col de L'Arpettaz to Les Merdassiers du Milieu, and back the same way: 6.4 km there and back with 216 m of climb, about 2 h 10."
+      desc: "The waymarked path from Col de L'Arpettaz across open slopes and pastures past Col de L'Arpettaz and Refuge du Col de L'Arpettaz to Les Merdassiers du Milieu, and back the same way: 6.4 km there and back with 216 m of climb, about 2 h 10."
     },
     'isere-les-pellas-les-grands-clos': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -379546,7 +379546,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.861081, lng: 5.561531, label: "Les Pellas, Saint-Michel-les-Portes, where the waymarked path starts" },
-      desc: "The waymarked path from Les Pellas along through the woods to Les Grands Clos, and back the same way: 2.5 km there and back with 107 m of climb, about 0 h 55."
+      desc: "The waymarked path from Les Pellas through the woods to Les Grands Clos, and back the same way: 2.5 km there and back with 107 m of climb, about 0 h 55."
     },
     'isere-les-ayettes-laval-chateau': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -379755,7 +379755,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.198503, lng: 6.0374, label: "Le Rivier d'Allemond, Allemond, where the waymarked path starts" },
-      desc: "The waymarked path from Le Rivier d'Allemond along through the woods to Ruisseau du Frénet, and back the same way: 3.2 km there and back with 97 m of climb, about 1 h 05."
+      desc: "The waymarked path from Le Rivier d'Allemond through the woods to Ruisseau du Frénet, and back the same way: 3.2 km there and back with 97 m of climb, about 1 h 05."
     },
     'savoie-chaucisse-nanchard': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -379824,7 +379824,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.827374, lng: 6.487661, label: "Chaucisse, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
-      desc: "The waymarked path from Chaucisse along through the woods to Nanchard, and back the same way: 5.2 km there and back with 243 m of climb, about 1 h 55."
+      desc: "The waymarked path from Chaucisse through the woods to Nanchard, and back the same way: 5.2 km there and back with 243 m of climb, about 1 h 55."
     },
     'hautes-alpes-le-roux-la-gasque': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -379893,7 +379893,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.814708, lng: 6.943825, label: "Le Roux, Abriès-Ristolas, where the waymarked path starts" },
-      desc: "The waymarked path from Le Roux along through the woods to La Gasque, and back the same way: 2.4 km there and back with 46 m of climb, about 0 h 45."
+      desc: "The waymarked path from Le Roux through the woods to La Gasque, and back the same way: 2.4 km there and back with 46 m of climb, about 0 h 45."
     },
     'isere-les-thiebauds-la-madeleine': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -380031,7 +380031,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.181252, lng: 6.427654, label: "Le Villard, Valloire, where the waymarked path starts" },
-      desc: "The waymarked path from Le Villard along through the woods to Champ des Mollards, and back the same way: 3.5 km there and back with 203 m of climb, about 1 h 30."
+      desc: "The waymarked path from Le Villard through the woods to Champ des Mollards, and back the same way: 3.5 km there and back with 203 m of climb, about 1 h 30."
     },
     'isere-le-petit-thiervoz-communal-des-violettes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -380169,7 +380169,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.910014, lng: 5.551989, label: "Les Petits Deux, Gresse-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Petits Deux along through the woods past Col des Deux to Le Playnet, and back the same way: 2.8 km there and back with 113 m of climb, about 1 h."
+      desc: "The waymarked path from Les Petits Deux through the woods past Col des Deux to Le Playnet, and back the same way: 2.8 km there and back with 113 m of climb, about 1 h."
     },
     'isere-les-blancs-les-pins': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -380861,7 +380861,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.848364, lng: 6.492129, label: "Plan Dernier, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
-      desc: "The waymarked path from Plan Dernier along through the woods to Le Grand Sesteneret, and back the same way: 4.0 km there and back with 133 m of climb, about 1 h 20."
+      desc: "The waymarked path from Plan Dernier through the woods to Le Grand Sesteneret, and back the same way: 4.0 km there and back with 133 m of climb, about 1 h 20."
     },
     'isere-le-calvaire-le-souillet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -381137,7 +381137,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.227134, lng: 5.580412, label: "La Sure, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from La Sure along through the woods to Les Fées, and back the same way: 4.1 km there and back with 121 m of climb, about 1 h 20."
+      desc: "The waymarked path from La Sure through the woods to Les Fées, and back the same way: 4.1 km there and back with 121 m of climb, about 1 h 20."
     },
     'savoie-la-ruelle-colombe': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -381275,7 +381275,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.149927, lng: 5.526238, label: "Thorenas, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Thorenas along across open slopes and pastures to Les vernes, and back the same way: 2.4 km there and back with 24 m of climb, about 0 h 40."
+      desc: "The waymarked path from Thorenas across open slopes and pastures to Les vernes, and back the same way: 2.4 km there and back with 24 m of climb, about 0 h 40."
     },
     'isere-la-sierre-combe-oursiere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -381413,7 +381413,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.800112, lng: 6.514066, label: "Nannette, Crest-Voland, where the waymarked path starts" },
-      desc: "The waymarked path from Nannette along through the woods to Sur le Nant Rouge, and back the same way: 2.7 km there and back with 48 m of climb, about 0 h 50."
+      desc: "The waymarked path from Nannette through the woods to Sur le Nant Rouge, and back the same way: 2.7 km there and back with 48 m of climb, about 0 h 50."
     },
     'isere-le-rivier-d-allemond-la-berche': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 10).
@@ -381690,7 +381690,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.150007, lng: 6.060719, label: "Le Serf, Vaujany, where the waymarked path starts" },
-      desc: "The waymarked path from Le Serf along through the woods past Chapelle Sainte Claude to L'Enversin d'Oz, and back the same way: 2.6 km there and back with 111 m of climb, about 0 h 55."
+      desc: "The waymarked path from Le Serf through the woods past Chapelle Sainte Claude to L'Enversin d'Oz, and back the same way: 2.6 km there and back with 111 m of climb, about 0 h 55."
     },
     'savoie-lachat-sous-le-suit': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -381897,7 +381897,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.895254, lng: 5.576691, label: "Uclaire, Gresse-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Uclaire along across open slopes and pastures to Pas du Bru, and back the same way: 2.8 km there and back with 57 m of climb, about 0 h 50."
+      desc: "The waymarked path from Uclaire across open slopes and pastures to Pas du Bru, and back the same way: 2.8 km there and back with 57 m of climb, about 0 h 50."
     },
     'savoie-le-mont-plan-de-lay': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -382034,7 +382034,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.062334, lng: 5.554323, label: "Tintaine, Villard-de-Lans, where the waymarked path starts" },
-      desc: "The waymarked path from Tintaine along across open slopes and pastures to Le Rojasset, and back the same way: 3.1 km there and back with 94 m of climb, about 1 h."
+      desc: "The waymarked path from Tintaine across open slopes and pastures to Le Rojasset, and back the same way: 3.1 km there and back with 94 m of climb, about 1 h."
     },
     'isere-basse-valette-belvedere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -382171,7 +382171,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.912488, lng: 5.636482, label: "Le Ricou, Monestier-de-Clermont, where the waymarked path starts" },
-      desc: "The waymarked path from Le Ricou along through the woods to Les Châtaigniers, and back the same way: 2.6 km there and back with 92 m of climb, about 0 h 55."
+      desc: "The waymarked path from Le Ricou through the woods to Les Châtaigniers, and back the same way: 2.6 km there and back with 92 m of climb, about 0 h 55."
     },
     'savoie-saint-martin-de-la-porte-au-ruisseau-sec': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -382240,7 +382240,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.242224, lng: 6.442256, label: "Saint-Martin-de-la-Porte, where the waymarked path starts" },
-      desc: "The waymarked path from Saint-Martin-de-la-Porte along through the woods to Au Ruisseau Sec, and back the same way: 2.5 km there and back with 57 m of climb, about 0 h 45."
+      desc: "The waymarked path from Saint-Martin-de-la-Porte through the woods to Au Ruisseau Sec, and back the same way: 2.5 km there and back with 57 m of climb, about 0 h 45."
     },
     'isere-cote-maillet-l-echallance': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -382652,7 +382652,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.315243, lng: 6.084577, label: "Le Gibergy, Le Haut-Bréda, where the waymarked path starts" },
-      desc: "The waymarked path from Le Gibergy along across open slopes and pastures to Crêt de la Mousse, and back the same way: 2.5 km there and back with 128 m of climb, about 1 h."
+      desc: "The waymarked path from Le Gibergy across open slopes and pastures to Crêt de la Mousse, and back the same way: 2.5 km there and back with 128 m of climb, about 1 h."
     },
     'isere-mas-roux-font-du-mas': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -382926,7 +382926,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.835361, lng: 6.527645, label: "Les Combes, Flumet, where the waymarked path starts" },
-      desc: "The waymarked path from Les Combes along through the woods to Le Signal du Sac, and back the same way: 2.5 km there and back with 56 m of climb, about 0 h 45."
+      desc: "The waymarked path from Les Combes through the woods to Le Signal du Sac, and back the same way: 2.5 km there and back with 56 m of climb, about 0 h 45."
     },
     'haute-savoie-verbin-les-mans': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -383063,7 +383063,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.591268, lng: 6.330112, label: "La Léchère, Bonvillard, where the waymarked path starts" },
-      desc: "The waymarked path from La Léchère along through the woods to Plan Violet, and back the same way: 3.6 km there and back with 22 m of climb, about 0 h 55."
+      desc: "The waymarked path from La Léchère through the woods to Plan Violet, and back the same way: 3.6 km there and back with 22 m of climb, about 0 h 55."
     },
     'savoie-le-villard-le-nant-de-la-gorgeat': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -383478,7 +383478,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.116631, lng: 5.444058, label: "L'Épingle, Rencurel, where the waymarked path starts" },
-      desc: "The waymarked path from L'Épingle along through the woods to Les Gelinottes, and back the same way: 3.8 km there and back with 56 m of climb, about 1 h 05."
+      desc: "The waymarked path from L'Épingle through the woods to Les Gelinottes, and back the same way: 3.8 km there and back with 56 m of climb, about 1 h 05."
     },
     'isere-beauregard-les-grands-bois': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -383547,7 +383547,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.197882, lng: 5.850739, label: "Beauregard, Revel, where the waymarked path starts" },
-      desc: "The waymarked path from Beauregard along through woods and clearings past La Tour to Les Grands Bois, and back the same way: 3.8 km there and back with 116 m of climb, about 1 h 15."
+      desc: "The waymarked path from Beauregard through woods and clearings past La Tour to Les Grands Bois, and back the same way: 3.8 km there and back with 116 m of climb, about 1 h 15."
     },
     'isere-le-cotel-les-chaberts': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -383616,7 +383616,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.132972, lng: 5.530236, label: "Le Cotel, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Le Cotel along across open slopes and pastures past Hameau des Chaberts to Les Chaberts, and back the same way: 2.6 km there and back with 86 m of climb, about 0 h 50."
+      desc: "The waymarked path from Le Cotel across open slopes and pastures past Hameau des Chaberts to Les Chaberts, and back the same way: 2.6 km there and back with 86 m of climb, about 0 h 50."
     },
     'isere-le-recoin-la-grotte': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -383687,7 +383687,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.12787, lng: 5.874534, label: "Le Recoin, Chamrousse, where the waymarked path starts" },
-      desc: "The waymarked path from Le Recoin along through the woods to La Grotte, and back the same way: 3.7 km there and back with 120 m of climb, about 1 h 15."
+      desc: "The waymarked path from Le Recoin through the woods to La Grotte, and back the same way: 3.7 km there and back with 120 m of climb, about 1 h 15."
     },
     'isere-aux-fraisses-le-playnet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -383893,7 +383893,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.459337, lng: 6.227755, label: "Teppe Verte, Saint-Alban-d'Hurtières, where the waymarked path starts" },
-      desc: "The waymarked path from Teppe Verte along through the woods to Dessus le Col du Coin, and back the same way: 3.1 km there and back with 117 m of climb, about 1 h 05."
+      desc: "The waymarked path from Teppe Verte through the woods to Dessus le Col du Coin, and back the same way: 3.1 km there and back with 117 m of climb, about 1 h 05."
     },
     'savoie-les-rosets-sous-le-treu': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -384376,7 +384376,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.102735, lng: 6.660855, label: "Plaigne d'Etry, Taninges, where the waymarked path starts" },
-      desc: "The waymarked path from Plaigne d'Etry along through the woods to Les Chats, and back the same way: 5.8 km there and back with 361 m of climb, about 2 h 40."
+      desc: "The waymarked path from Plaigne d'Etry through the woods to Les Chats, and back the same way: 5.8 km there and back with 361 m of climb, about 2 h 40."
     },
     'isere-les-bouchards-le-lauzet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -384445,7 +384445,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.042554, lng: 5.548842, label: "Les Bouchards, Villard-de-Lans, where the waymarked path starts" },
-      desc: "The waymarked path from Les Bouchards along through the woods to Le Lauzet, and back the same way: 2.9 km there and back with 112 m of climb, about 1 h."
+      desc: "The waymarked path from Les Bouchards through the woods to Le Lauzet, and back the same way: 2.9 km there and back with 112 m of climb, about 1 h."
     },
     'savoie-le-mont-montmain': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -384514,7 +384514,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.745797, lng: 5.827894, label: "Le Mont, Ontex, where the waymarked path starts" },
-      desc: "The waymarked path from Le Mont along across open slopes and pastures to Montmain, and back the same way: 3.6 km there and back with 133 m of climb, about 1 h 15."
+      desc: "The waymarked path from Le Mont across open slopes and pastures to Montmain, and back the same way: 3.6 km there and back with 133 m of climb, about 1 h 15."
     },
     'isere-les-gorges-du-bruyant-le-haut-bruyant': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -384790,7 +384790,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.477714, lng: 6.408383, label: "Pont Botto, La Léchère, where the waymarked path starts" },
-      desc: "The waymarked path from Pont Botto along across open slopes and pastures to Plan du Bas, and back the same way: 4.3 km there and back with 125 m of climb, about 1 h 25."
+      desc: "The waymarked path from Pont Botto across open slopes and pastures to Plan du Bas, and back the same way: 4.3 km there and back with 125 m of climb, about 1 h 25."
     },
     'savoie-goutin-l-armera': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -384859,7 +384859,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.195313, lng: 6.460449, label: "Goutin, Valmeinier, where the waymarked path starts" },
-      desc: "The waymarked path from Goutin along through the woods past Prenon and Les Peupliers to L'Arméra, and back the same way: 3.2 km there and back with 56 m of climb, about 0 h 55."
+      desc: "The waymarked path from Goutin through the woods past Prenon and Les Peupliers to L'Arméra, and back the same way: 3.2 km there and back with 56 m of climb, about 0 h 55."
     },
     'savoie-l-archaz-plan-de-la-villette': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -384997,7 +384997,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.600191, lng: 6.18025, label: "Le Collet d'Ancelle, Ancelle, where the waymarked path starts" },
-      desc: "The waymarked path from Le Collet d'Ancelle along through woods and clearings to Clot Loubine, and back the same way: 8.5 km there and back with 188 m of climb, about 2 h 35."
+      desc: "The waymarked path from Le Collet d'Ancelle through woods and clearings to Clot Loubine, and back the same way: 8.5 km there and back with 188 m of climb, about 2 h 35."
     },
     'isere-haut-meaudret-haute-valette': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -385068,7 +385068,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.074536, lng: 5.507631, label: "Haut Méaudret, Villard-de-Lans, where the waymarked path starts" },
-      desc: "The waymarked path from Haut Méaudret along through the woods to Haute Valette, and back the same way: 2.5 km there and back with 113 m of climb, about 0 h 55."
+      desc: "The waymarked path from Haut Méaudret through the woods to Haute Valette, and back the same way: 2.5 km there and back with 113 m of climb, about 0 h 55."
     },
     'savoie-les-orserets-bois-des-saisies': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -385412,7 +385412,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.142492, lng: 5.542871, label: "Les Arnauds, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Arnauds along through the woods to Les Grangeons, and back the same way: 2.9 km there and back with 164 m of climb, about 1 h 15."
+      desc: "The waymarked path from Les Arnauds through the woods to Les Grangeons, and back the same way: 2.9 km there and back with 164 m of climb, about 1 h 15."
     },
     'hautes-alpes-latirou-les-audiberts': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -385481,7 +385481,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.675273, lng: 6.307451, label: "Latirou, Orcières, where the waymarked path starts" },
-      desc: "The waymarked path from Latirou along through the woods to Les Audiberts, and back the same way: 3.1 km there and back with 66 m of climb, about 0 h 55."
+      desc: "The waymarked path from Latirou through the woods to Les Audiberts, and back the same way: 3.1 km there and back with 66 m of climb, about 0 h 55."
     },
     'savoie-les-marmotieres-la-barriere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -385549,7 +385549,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.203931, lng: 6.699842, label: "Les Marmotières, Villarodin-Bourget, where the waymarked path starts" },
-      desc: "The waymarked path from Les Marmotières along across open slopes and pastures to La Barrière, and back the same way: 3.0 km there and back with 169 m of climb, about 1 h 15."
+      desc: "The waymarked path from Les Marmotières across open slopes and pastures to La Barrière, and back the same way: 3.0 km there and back with 169 m of climb, about 1 h 15."
     },
     'savoie-les-fontaines-sous-les-combes': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -385756,7 +385756,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.192766, lng: 6.46576, label: "La Léchère, Valmeinier, where the waymarked path starts" },
-      desc: "The waymarked path from La Léchère along through the woods to Pierre Brune, and back the same way: 2.4 km there and back with 109 m of climb, about 0 h 55."
+      desc: "The waymarked path from La Léchère through the woods to Pierre Brune, and back the same way: 2.4 km there and back with 109 m of climb, about 0 h 55."
     },
     'savoie-le-grebau-foret-du-haut-du-pre': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 11).
@@ -385963,7 +385963,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.24884, lng: 6.472572, label: "Beaune, Saint-Michel-de-Maurienne, where the waymarked path starts" },
-      desc: "The waymarked path from Beaune along across open slopes and pastures to La Mure, and back the same way: 2.7 km there and back with 14 m of climb, about 0 h 40."
+      desc: "The waymarked path from Beaune across open slopes and pastures to La Mure, and back the same way: 2.7 km there and back with 14 m of climb, about 0 h 40."
     },
     'isere-le-chatelard-champ-des-narces': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -386240,7 +386240,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.153852, lng: 5.605657, label: "Les Gorges du Bruyant, Engins, where the waymarked path starts" },
-      desc: "The waymarked path from Les Gorges du Bruyant along through woods and clearings past Les Gorges du Furon to La Combe, and back the same way: 4.0 km there and back with 130 m of climb, about 1 h 20."
+      desc: "The waymarked path from Les Gorges du Bruyant through woods and clearings past Les Gorges du Furon to La Combe, and back the same way: 4.0 km there and back with 130 m of climb, about 1 h 20."
     },
     'isere-col-de-l-allimas-serre-girardet': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -386309,7 +386309,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.881956, lng: 5.566869, label: "Col de l'Allimas, Gresse-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Col de l'Allimas along through the woods past Col de l'Allimas to Serre Girardet, and back the same way: 3.0 km there and back with 239 m of climb, about 1 h 40."
+      desc: "The waymarked path from Col de l'Allimas through the woods past Col de l'Allimas to Serre Girardet, and back the same way: 3.0 km there and back with 239 m of climb, about 1 h 40."
     },
     'isere-les-clements-bois-sigu': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -386378,7 +386378,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.116692, lng: 5.590807, label: "Les Cléments, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Les Cléments along through woods and clearings to Bois Sigü, and back the same way: 2.7 km there and back with 113 m of climb, about 1 h."
+      desc: "The waymarked path from Les Cléments through woods and clearings to Bois Sigü, and back the same way: 2.7 km there and back with 113 m of climb, about 1 h."
     },
     'isere-le-haut-bruyant-croix-de-lichou': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -386448,7 +386448,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.14553, lng: 5.619078, label: "Le Haut Bruyant, Saint-Nizier-du-Moucherotte, where the waymarked path starts" },
-      desc: "The waymarked path from Le Haut Bruyant along across open slopes and pastures to Croix de Lichou, and back the same way: 2.5 km there and back with 104 m of climb, about 0 h 55."
+      desc: "The waymarked path from Le Haut Bruyant across open slopes and pastures to Croix de Lichou, and back the same way: 2.5 km there and back with 104 m of climb, about 0 h 55."
     },
     'savoie-bon-revet-les-pres-du-ban': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -386654,7 +386654,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.42684, lng: 6.133095, label: "La Correrie, La Chapelle-du-Bard, where the waymarked path starts" },
-      desc: "The waymarked path from La Correrie along through the woods to Pont Sarret, and back the same way: 2.9 km there and back with 98 m of climb, about 1 h."
+      desc: "The waymarked path from La Correrie through the woods to Pont Sarret, and back the same way: 2.9 km there and back with 98 m of climb, about 1 h."
     },
     'savoie-soney-mont-dessous': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -386862,7 +386862,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.062994, lng: 6.656778, label: "Les Rays-Est, Morillon, where the waymarked path starts" },
-      desc: "The waymarked path from Les Rays-Est along through the woods to Mottal, and back the same way: 2.4 km there and back with 121 m of climb, about 0 h 55."
+      desc: "The waymarked path from Les Rays-Est through the woods to Mottal, and back the same way: 2.4 km there and back with 121 m of climb, about 0 h 55."
     },
     'savoie-la-combe-le-souailey': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -386999,7 +386999,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.199205, lng: 5.557088, label: "Jean Babois, Autrans-Méaudre en Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Jean Babois along through the woods to La Cerisière, and back the same way: 4.8 km there and back with 110 m of climb, about 1 h 30."
+      desc: "The waymarked path from Jean Babois through the woods to La Cerisière, and back the same way: 4.8 km there and back with 110 m of climb, about 1 h 30."
     },
     'hautes-alpes-saint-hilaire-cote-longue': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -387068,7 +387068,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.627468, lng: 6.177076, label: "Saint-Hilaire, Ancelle, where the waymarked path starts" },
-      desc: "The waymarked path from Saint-Hilaire along across open slopes and pastures past Chapelle Saint-Hilaire to Côte Longue, and back the same way: 2.5 km there and back with 25 m of climb, about 0 h 40."
+      desc: "The waymarked path from Saint-Hilaire across open slopes and pastures past Chapelle Saint-Hilaire to Côte Longue, and back the same way: 2.5 km there and back with 25 m of climb, about 0 h 40."
     },
     'savoie-celliers-dessus-le-petit-mucillon': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -387342,7 +387342,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.139922, lng: 5.595531, label: "Lolette, Lans-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Lolette along through the woods to Bec de l'Aigle, and back the same way: 3.4 km there and back with 91 m of climb, about 1 h 05."
+      desc: "The waymarked path from Lolette through the woods to Bec de l'Aigle, and back the same way: 3.4 km there and back with 91 m of climb, about 1 h 05."
     },
     'savoie-les-mottes-saussaz-d-en-haut': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -387548,7 +387548,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.0757, lng: 6.656065, label: "Les Feuillerats, Morillon, where the waymarked path starts" },
-      desc: "The waymarked path from Les Feuillerats along through the woods to La Charniaz, and back the same way: 3.4 km there and back with 77 m of climb, about 1 h 05."
+      desc: "The waymarked path from Les Feuillerats through the woods to La Charniaz, and back the same way: 3.4 km there and back with 77 m of climb, about 1 h 05."
     },
     'isere-la-perriere-la-fontaine-eynard': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -387687,7 +387687,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.043769, lng: 5.548173, label: "Les Bouchards, Villard-de-Lans, where the waymarked path starts" },
-      desc: "The waymarked path from Les Bouchards along across open slopes and pastures past Les Guillets to Le Rojasset, and back the same way: 2.7 km there and back with 109 m of climb, about 1 h."
+      desc: "The waymarked path from Les Bouchards across open slopes and pastures past Les Guillets to Le Rojasset, and back the same way: 2.7 km there and back with 109 m of climb, about 1 h."
     },
     'savoie-le-col-bois-du-plan-sud': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -387963,7 +387963,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.759922, lng: 6.534769, label: "Les Saisies, Hauteluce, where the waymarked path starts" },
-      desc: "The waymarked path from Les Saisies along across open slopes and pastures to Sangliers, and back the same way: 2.5 km there and back with 96 m of climb, about 0 h 50."
+      desc: "The waymarked path from Les Saisies across open slopes and pastures to Sangliers, and back the same way: 2.5 km there and back with 96 m of climb, about 0 h 50."
     },
     'savoie-plan-pitton-le-villaret': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -388310,7 +388310,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.15324, lng: 5.773291, label: "Romage, Poisat, where the waymarked path starts" },
-      desc: "The waymarked path from Romage along through the woods to Bois du Fournet, and back the same way: 6.5 km there and back with 289 m of climb, about 2 h 25."
+      desc: "The waymarked path from Romage through the woods to Bois du Fournet, and back the same way: 6.5 km there and back with 289 m of climb, about 2 h 25."
     },
     'isere-les-ruines-du-clos-du-merle-la-carriere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -388379,7 +388379,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.11795, lng: 5.843635, label: "Les ruines du Clos du Merle, Vaulnaveys-le-Haut, where the waymarked path starts" },
-      desc: "The waymarked path from Les ruines du Clos du Merle along through the woods to La Carrière, and back the same way: 6.0 km there and back with 224 m of climb, about 2 h 05."
+      desc: "The waymarked path from Les ruines du Clos du Merle through the woods to La Carrière, and back the same way: 6.0 km there and back with 224 m of climb, about 2 h 05."
     },
     'isere-ruthiere-pont-de-donniere': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -388448,7 +388448,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.82799, lng: 5.573743, label: "Ruthière, Chichilianne, where the waymarked path starts" },
-      desc: "The waymarked path from Ruthière along through the woods to Pont de Donnière, and back the same way: 4.1 km there and back with 144 m of climb, about 1 h 25."
+      desc: "The waymarked path from Ruthière through the woods to Pont de Donnière, and back the same way: 4.1 km there and back with 144 m of climb, about 1 h 25."
     },
     'savoie-longchamp-sous-rimollard': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -388517,7 +388517,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.418079, lng: 6.364793, label: "Longchamp, Saint-François-Longchamp, where the waymarked path starts" },
-      desc: "The waymarked path from Longchamp along across open slopes and pastures to Sous Rimollard, and back the same way: 3.3 km there and back with 79 m of climb, about 1 h."
+      desc: "The waymarked path from Longchamp across open slopes and pastures to Sous Rimollard, and back the same way: 3.3 km there and back with 79 m of climb, about 1 h."
     },
     'isere-la-martiniere-refuge-des-narces': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -388933,7 +388933,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.011673, lng: 6.438255, label: "Alpage de Cenise, Glières-Val-de-Borne, where the waymarked path starts" },
-      desc: "The waymarked path from Alpage de Cenise along across open slopes and pastures past Alpage de Cenise to Col de Cenise, and back the same way: 2.4 km there and back with 86 m of climb, about 0 h 50."
+      desc: "The waymarked path from Alpage de Cenise across open slopes and pastures past Alpage de Cenise to Col de Cenise, and back the same way: 2.4 km there and back with 86 m of climb, about 0 h 50."
     },
     'haute-savoie-les-feuillerats-chasselaz-d-en-haut': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389071,7 +389071,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.039559, lng: 5.521915, label: "Combe Verte, Corrençon-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from Combe Verte along through the woods to Charbonnières, and back the same way: 2.8 km there and back with 122 m of climb, about 1 h."
+      desc: "The waymarked path from Combe Verte through the woods to Charbonnières, and back the same way: 2.8 km there and back with 122 m of climb, about 1 h."
     },
     'savoie-refuge-des-bucherons-les-resineux': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389211,7 +389211,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.696075, lng: 6.380125, label: "Bermond, Pallud, where the waymarked path starts" },
-      desc: "The waymarked path from Bermond along through woods and clearings to La Lanche, and back the same way: 3.8 km there and back with 99 m of climb, about 1 h 10."
+      desc: "The waymarked path from Bermond through woods and clearings to La Lanche, and back the same way: 3.8 km there and back with 99 m of climb, about 1 h 10."
     },
     'isere-la-motte-le-vert': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389280,7 +389280,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.954204, lng: 5.639076, label: "La Motte, Sinard, where the waymarked path starts" },
-      desc: "The waymarked path from La Motte along through woods and clearings to Le Vert, and back the same way: 3.0 km there and back with 48 m of climb, about 0 h 55."
+      desc: "The waymarked path from La Motte through woods and clearings to Le Vert, and back the same way: 3.0 km there and back with 48 m of climb, about 0 h 55."
     },
     'isere-la-batie-ruisseau-de-chauplane': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389349,7 +389349,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.868531, lng: 5.557976, label: "La Bâtie, Gresse-en-Vercors, where the waymarked path starts" },
-      desc: "The waymarked path from La Bâtie along through the woods to Ruisseau de Chauplane, and back the same way: 2.8 km there and back with 94 m of climb, about 0 h 55."
+      desc: "The waymarked path from La Bâtie through the woods to Ruisseau de Chauplane, and back the same way: 2.8 km there and back with 94 m of climb, about 0 h 55."
     },
     'savoie-benetant-le-chatelard': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389486,7 +389486,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.774649, lng: 6.671521, label: "Les Coudrets, Hauteluce, where the waymarked path starts" },
-      desc: "The waymarked path from Les Coudrets along across open slopes and pastures to Cabane du Bolchu, and back the same way: 2.9 km there and back with 109 m of climb, about 1 h."
+      desc: "The waymarked path from Les Coudrets across open slopes and pastures to Cabane du Bolchu, and back the same way: 2.9 km there and back with 109 m of climb, about 1 h."
     },
     'savoie-les-choseaux-ville-plan-de-la-villette': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389694,7 +389694,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.833826, lng: 6.525323, label: "Le Gâteau, Flumet, where the waymarked path starts" },
-      desc: "The waymarked path from Le Gâteau along through the woods to Tanieuvre, and back the same way: 5.3 km there and back with 193 m of climb, about 1 h 50."
+      desc: "The waymarked path from Le Gâteau through the woods to Tanieuvre, and back the same way: 5.3 km there and back with 193 m of climb, about 1 h 50."
     },
     'isere-le-coin-collaron': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389832,7 +389832,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 45.189629, lng: 5.86506, label: "La Bourgeat, Revel, where the waymarked path starts" },
-      desc: "The waymarked path from La Bourgeat along through woods and clearings past L'Envers to Le Naysord, and back the same way: 3.7 km there and back with 150 m of climb, about 1 h 20."
+      desc: "The waymarked path from La Bourgeat through woods and clearings past L'Envers to Le Naysord, and back the same way: 3.7 km there and back with 150 m of climb, about 1 h 20."
     },
     'isere-les-marceaux-le-vivier': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).
@@ -389901,7 +389901,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.966873, lng: 5.645321, label: "Les Marceaux, Avignonet, where the waymarked path starts" },
-      desc: "The waymarked path from Les Marceaux along through the woods to Le Vivier, and back the same way: 4.2 km there and back with 131 m of climb, about 1 h 25."
+      desc: "The waymarked path from Les Marceaux through the woods to Le Vivier, and back the same way: 4.2 km there and back with 131 m of climb, about 1 h 25."
     },
     'savoie-la-rochette-sous-le-monthyon': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 12).

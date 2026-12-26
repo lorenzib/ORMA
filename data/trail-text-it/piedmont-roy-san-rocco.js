@@ -1,7 +1,7 @@
 // piedmont-roy-san-rocco in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 505A from Roy along through the woods to San Rocco, and back the same way": "il sentiero 505A da Roy nel bosco fino a San Rocco, e ritorno per la stessa via",
-  "Waymarked path 505A from Roy along through the woods to San Rocco, and back the same way: 2.6 km there and back with 154 m of climb, about 1 h 10.": "Il sentiero 505A da Roy nel bosco fino a San Rocco, e ritorno per la stessa via: 2,6 km andata e ritorno con 154 m di dislivello, circa 1 h 10.",
+  "waymarked path 505A from Roy through the woods to San Rocco, and back the same way": "il sentiero 505A da Roy nel bosco fino a San Rocco, e ritorno per la stessa via",
+  "Waymarked path 505A from Roy through the woods to San Rocco, and back the same way: 2.6 km there and back with 154 m of climb, about 1 h 10.": "Il sentiero 505A da Roy nel bosco fino a San Rocco, e ritorno per la stessa via: 2,6 km andata e ritorno con 154 m di dislivello, circa 1 h 10.",
   "Start at Roy: 1.3 km and about 94 m up to San Rocco, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Roy: 1,3 km e circa 94 m di salita fino a San Rocco, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

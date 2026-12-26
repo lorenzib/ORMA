@@ -1,7 +1,7 @@
 // isere-galizere-la-grande-combe in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Galizère along through the woods to La Grande Combe, and back the same way": "il sentiero segnato da Galizère nel bosco fino a La Grande Combe, e ritorno per la stessa via",
-  "The waymarked path from Galizère along through the woods to La Grande Combe, and back the same way: 2.5 km there and back with 214 m of climb, about 1 h 25.": "Il sentiero segnato da Galizère nel bosco fino a La Grande Combe, e ritorno per la stessa via: 2,5 km andata e ritorno con 214 m di dislivello, circa 1 h 25.",
+  "the waymarked path from Galizère through the woods to La Grande Combe, and back the same way": "il sentiero segnato da Galizère nel bosco fino a La Grande Combe, e ritorno per la stessa via",
+  "The waymarked path from Galizère through the woods to La Grande Combe, and back the same way: 2.5 km there and back with 214 m of climb, about 1 h 25.": "Il sentiero segnato da Galizère nel bosco fino a La Grande Combe, e ritorno per la stessa via: 2,5 km andata e ritorno con 214 m di dislivello, circa 1 h 25.",
   "Start at Galizère: 1.3 km and about 129 m up to La Grande Combe, then the same way back, about 1 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Galizère: 1,3 km e circa 129 m di salita fino a La Grande Combe, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",

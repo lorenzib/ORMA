@@ -1,7 +1,7 @@
 // savoie-le-cernay-le-mollard in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Cernay along through the woods to Le Mollard, and back the same way": "il sentiero segnato da Le Cernay nel bosco fino a Le Mollard, e ritorno per la stessa via",
-  "The waymarked path from Le Cernay along through the woods to Le Mollard, and back the same way: 7.6 km there and back with 495 m of climb, about 3 h 35.": "Il sentiero segnato da Le Cernay nel bosco fino a Le Mollard, e ritorno per la stessa via: 7,6 km andata e ritorno con 495 m di dislivello, circa 3 h 35.",
+  "the waymarked path from Le Cernay through the woods to Le Mollard, and back the same way": "il sentiero segnato da Le Cernay nel bosco fino a Le Mollard, e ritorno per la stessa via",
+  "The waymarked path from Le Cernay through the woods to Le Mollard, and back the same way: 7.6 km there and back with 495 m of climb, about 3 h 35.": "Il sentiero segnato da Le Cernay nel bosco fino a Le Mollard, e ritorno per la stessa via: 7,6 km andata e ritorno con 495 m di dislivello, circa 3 h 35.",
   "Start at Le Cernay: 3.8 km and about 284 m up to Le Mollard, then the same way back, about 3 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Le Cernay: 3,8 km e circa 284 m di salita fino a Le Mollard, poi ritorno per la stessa via, circa 3 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 46% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 46% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

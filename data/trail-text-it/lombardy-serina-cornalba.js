@@ -1,7 +1,7 @@
 // lombardy-serina-cornalba in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path H02 from Serina along through the woods to Cornalba, and back the same way": "il sentiero H02 da Serina nel bosco fino a Cornalba, e ritorno per la stessa via",
-  "Waymarked path H02 from Serina along through the woods to Cornalba, and back the same way: 5.8 km there and back with 167 m of climb, about 1 h 55.": "Il sentiero H02 da Serina nel bosco fino a Cornalba, e ritorno per la stessa via: 5,8 km andata e ritorno con 167 m di dislivello, circa 1 h 55.",
+  "waymarked path H02 from Serina through the woods to Cornalba, and back the same way": "il sentiero H02 da Serina nel bosco fino a Cornalba, e ritorno per la stessa via",
+  "Waymarked path H02 from Serina through the woods to Cornalba, and back the same way: 5.8 km there and back with 167 m of climb, about 1 h 55.": "Il sentiero H02 da Serina nel bosco fino a Cornalba, e ritorno per la stessa via: 5,8 km andata e ritorno con 167 m di dislivello, circa 1 h 55.",
   "Start at Serina: 2.9 km and about 138 m up to Cornalba, then the same way back, about 1 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Serina: 2,9 km e circa 138 m di salita fino a Cornalba, poi ritorno per la stessa via, circa 1 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

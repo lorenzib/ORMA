@@ -1,7 +1,7 @@
 // isere-la-sure-les-fees in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from La Sure along through the woods to Les Fées, and back the same way": "il sentiero segnato da La Sure nel bosco fino a Les Fées, e ritorno per la stessa via",
-  "The waymarked path from La Sure along through the woods to Les Fées, and back the same way: 4.1 km there and back with 121 m of climb, about 1 h 20.": "Il sentiero segnato da La Sure nel bosco fino a Les Fées, e ritorno per la stessa via: 4,1 km andata e ritorno con 121 m di dislivello, circa 1 h 20.",
+  "the waymarked path from La Sure through the woods to Les Fées, and back the same way": "il sentiero segnato da La Sure nel bosco fino a Les Fées, e ritorno per la stessa via",
+  "The waymarked path from La Sure through the woods to Les Fées, and back the same way: 4.1 km there and back with 121 m of climb, about 1 h 20.": "Il sentiero segnato da La Sure nel bosco fino a Les Fées, e ritorno per la stessa via: 4,1 km andata e ritorno con 121 m di dislivello, circa 1 h 20.",
   "Start at La Sure: 2.1 km and about 58 m up to Les Fées, then the same way back, about 1 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da La Sure: 2,1 km e circa 58 m di salita fino a Les Fées, poi ritorno per la stessa via, circa 1 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

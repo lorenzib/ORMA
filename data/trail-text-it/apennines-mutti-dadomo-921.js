@@ -1,7 +1,7 @@
 // apennines-mutti-dadomo-921 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 921 from Mutti along through the woods to Dadomo, and back the same way": "il sentiero CAI 921 da Mutti nel bosco fino a Dadomo, e ritorno per la stessa via",
-  "CAI path 921 from Mutti along through the woods to Dadomo, and back the same way: 7.1 km there and back with 261 m of climb, about 2 h 30.": "Il sentiero CAI 921 da Mutti nel bosco fino a Dadomo, e ritorno per la stessa via: 7,1 km andata e ritorno con 261 m di dislivello, circa 2 h 30.",
+  "CAI path 921 from Mutti through the woods to Dadomo, and back the same way": "il sentiero CAI 921 da Mutti nel bosco fino a Dadomo, e ritorno per la stessa via",
+  "CAI path 921 from Mutti through the woods to Dadomo, and back the same way: 7.1 km there and back with 261 m of climb, about 2 h 30.": "Il sentiero CAI 921 da Mutti nel bosco fino a Dadomo, e ritorno per la stessa via: 7,1 km andata e ritorno con 261 m di dislivello, circa 2 h 30.",
   "Start at Mutti: 3.6 km and about 137 m up to Dadomo, then the same way back, about 2 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Mutti: 3,6 km e circa 137 m di salita fino a Dadomo, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

@@ -1,7 +1,7 @@
 // aosta-gignod-les-maisonnettes in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 2C from Gignod along through woods and clearings to Les Maisonnettes, and back the same way": "il sentiero 2C da Gignod tra boschi e radure fino a Les Maisonnettes, e ritorno per la stessa via",
-  "Waymarked path 2C from Gignod along through woods and clearings to Les Maisonnettes, and back the same way: 4.6 km there and back with 205 m of climb, about 1 h 40.": "Il sentiero 2C da Gignod tra boschi e radure fino a Les Maisonnettes, e ritorno per la stessa via: 4,6 km andata e ritorno con 205 m di dislivello, circa 1 h 40.",
+  "waymarked path 2C from Gignod through woods and clearings to Les Maisonnettes, and back the same way": "il sentiero 2C da Gignod tra boschi e radure fino a Les Maisonnettes, e ritorno per la stessa via",
+  "Waymarked path 2C from Gignod through woods and clearings to Les Maisonnettes, and back the same way: 4.6 km there and back with 205 m of climb, about 1 h 40.": "Il sentiero 2C da Gignod tra boschi e radure fino a Les Maisonnettes, e ritorno per la stessa via: 4,6 km andata e ritorno con 205 m di dislivello, circa 1 h 40.",
   "Start at Gignod: 2.3 km and about 117 m up to Les Maisonnettes, then the same way back, about 1 h 40 in all, measured by ORMA. Part shaded, part open.": "Parti da Gignod: 2,3 km e circa 117 m di salita fino a Les Maisonnettes, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

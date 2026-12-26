@@ -1,7 +1,7 @@
 // isere-pey-bousou-chenevarie in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Pey Bousou along across open slopes and pastures to Chenevarie, and back the same way": "il sentiero segnato da Pey Bousou su pendii aperti e pascoli fino a Chenevarie, e ritorno per la stessa via",
-  "The waymarked path from Pey Bousou along across open slopes and pastures to Chenevarie, and back the same way: 2.7 km there and back with 24 m of climb, about 0 h 45.": "Il sentiero segnato da Pey Bousou su pendii aperti e pascoli fino a Chenevarie, e ritorno per la stessa via: 2,7 km andata e ritorno con 24 m di dislivello, circa 0 h 45.",
+  "the waymarked path from Pey Bousou across open slopes and pastures to Chenevarie, and back the same way": "il sentiero segnato da Pey Bousou su pendii aperti e pascoli fino a Chenevarie, e ritorno per la stessa via",
+  "The waymarked path from Pey Bousou across open slopes and pastures to Chenevarie, and back the same way: 2.7 km there and back with 24 m of climb, about 0 h 45.": "Il sentiero segnato da Pey Bousou su pendii aperti e pascoli fino a Chenevarie, e ritorno per la stessa via: 2,7 km andata e ritorno con 24 m di dislivello, circa 0 h 45.",
   "Start at Pey Bousou: 1.4 km and about 24 m up to Chenevarie, then the same way back, about 0 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Pey Bousou: 1,4 km e circa 24 m di salita fino a Chenevarie, poi ritorno per la stessa via, circa 0 h 45 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

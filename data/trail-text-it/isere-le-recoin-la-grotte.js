@@ -1,7 +1,7 @@
 // isere-le-recoin-la-grotte in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Recoin along through the woods to La Grotte, and back the same way": "il sentiero segnato da Le Recoin nel bosco fino a La Grotte, e ritorno per la stessa via",
-  "The waymarked path from Le Recoin along through the woods to La Grotte, and back the same way: 3.7 km there and back with 120 m of climb, about 1 h 15.": "Il sentiero segnato da Le Recoin nel bosco fino a La Grotte, e ritorno per la stessa via: 3,7 km andata e ritorno con 120 m di dislivello, circa 1 h 15.",
+  "the waymarked path from Le Recoin through the woods to La Grotte, and back the same way": "il sentiero segnato da Le Recoin nel bosco fino a La Grotte, e ritorno per la stessa via",
+  "The waymarked path from Le Recoin through the woods to La Grotte, and back the same way: 3.7 km there and back with 120 m of climb, about 1 h 15.": "Il sentiero segnato da Le Recoin nel bosco fino a La Grotte, e ritorno per la stessa via: 3,7 km andata e ritorno con 120 m di dislivello, circa 1 h 15.",
   "Start at Le Recoin: 1.9 km and about 99 m up to La Grotte, then the same way back, about 1 h 15 in all, measured by ORMA. The top is at about 1,768 m, where snow lies late: a walk for summer and early autumn.": "Parti da Le Recoin: 1,9 km e circa 99 m di salita fino a La Grotte, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 1.768 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

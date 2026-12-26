@@ -1,7 +1,7 @@
 // lombardy-pra-cigolosa-alpe-calchera in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 416B from Pra Cigolosa along through the woods to Alpe Calchèra, and back the same way": "il sentiero 416B dal Pra Cigolosa nel bosco fino all’Alpe Calchèra, e ritorno per la stessa via",
-  "Waymarked path 416B from Pra Cigolosa along through the woods to Alpe Calchèra, and back the same way: 5.2 km there and back with 210 m of climb, about 1 h 50.": "Il sentiero 416B dal Pra Cigolosa nel bosco fino all’Alpe Calchèra, e ritorno per la stessa via: 5,2 km andata e ritorno con 210 m di dislivello, circa 1 h 50.",
+  "waymarked path 416B from Pra Cigolosa through the woods to Alpe Calchèra, and back the same way": "il sentiero 416B dal Pra Cigolosa nel bosco fino all’Alpe Calchèra, e ritorno per la stessa via",
+  "Waymarked path 416B from Pra Cigolosa through the woods to Alpe Calchèra, and back the same way: 5.2 km there and back with 210 m of climb, about 1 h 50.": "Il sentiero 416B dal Pra Cigolosa nel bosco fino all’Alpe Calchèra, e ritorno per la stessa via: 5,2 km andata e ritorno con 210 m di dislivello, circa 1 h 50.",
   "Start at Pra Cigolosa: 2.6 km and about 124 m up to Alpe Calchèra, then the same way back, about 1 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Pra Cigolosa: 2,6 km e circa 124 m di salita fino all’Alpe Calchèra, poi ritorno per la stessa via, circa 1 h 50 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

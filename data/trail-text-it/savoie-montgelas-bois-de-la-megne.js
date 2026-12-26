@@ -1,7 +1,7 @@
 // savoie-montgelas-bois-de-la-megne in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Montgelas along across open slopes and pastures to Bois de la Mègne, and back the same way": "il sentiero segnato da Montgelas su pendii aperti e pascoli fino a Bois de la Mègne, e ritorno per la stessa via",
-  "The waymarked path from Montgelas along across open slopes and pastures to Bois de la Mègne, and back the same way: 4.6 km there and back with 297 m of climb, about 2 h 10.": "Il sentiero segnato da Montgelas su pendii aperti e pascoli fino a Bois de la Mègne, e ritorno per la stessa via: 4,6 km andata e ritorno con 297 m di dislivello, circa 2 h 10.",
+  "the waymarked path from Montgelas across open slopes and pastures to Bois de la Mègne, and back the same way": "il sentiero segnato da Montgelas su pendii aperti e pascoli fino a Bois de la Mègne, e ritorno per la stessa via",
+  "The waymarked path from Montgelas across open slopes and pastures to Bois de la Mègne, and back the same way: 4.6 km there and back with 297 m of climb, about 2 h 10.": "Il sentiero segnato da Montgelas su pendii aperti e pascoli fino a Bois de la Mègne, e ritorno per la stessa via: 4,6 km andata e ritorno con 297 m di dislivello, circa 2 h 10.",
   "Start at Montgelas: 2.3 km and about 204 m up to Bois de la Mègne, then the same way back, about 2 h 10 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Montgelas: 2,3 km e circa 204 m di salita fino a Bois de la Mègne, poi ritorno per la stessa via, circa 2 h 10 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

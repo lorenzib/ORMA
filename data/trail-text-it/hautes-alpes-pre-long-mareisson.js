@@ -1,7 +1,7 @@
 // hautes-alpes-pre-long-mareisson in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Pré Long along across open slopes and pastures to Mareisson, and back the same way": "il sentiero segnato da Pré Long su pendii aperti e pascoli fino a Mareisson, e ritorno per la stessa via",
-  "The waymarked path from Pré Long along across open slopes and pastures to Mareisson, and back the same way: 2.9 km there and back with 49 m of climb, about 0 h 50.": "Il sentiero segnato da Pré Long su pendii aperti e pascoli fino a Mareisson, e ritorno per la stessa via: 2,9 km andata e ritorno con 49 m di dislivello, circa 0 h 50.",
+  "the waymarked path from Pré Long across open slopes and pastures to Mareisson, and back the same way": "il sentiero segnato da Pré Long su pendii aperti e pascoli fino a Mareisson, e ritorno per la stessa via",
+  "The waymarked path from Pré Long across open slopes and pastures to Mareisson, and back the same way: 2.9 km there and back with 49 m of climb, about 0 h 50.": "Il sentiero segnato da Pré Long su pendii aperti e pascoli fino a Mareisson, e ritorno per la stessa via: 2,9 km andata e ritorno con 49 m di dislivello, circa 0 h 50.",
   "Start at Pré Long: 1.5 km and about 39 m up to Mareisson, then the same way back, about 0 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Pré Long: 1,5 km e circa 39 m di salita fino a Mareisson, poi ritorno per la stessa via, circa 0 h 50 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

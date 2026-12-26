@@ -1,7 +1,7 @@
 // hautes-alpes-le-roux-la-gasque in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Roux along through the woods to La Gasque, and back the same way": "il sentiero segnato da Le Roux nel bosco fino a La Gasque, e ritorno per la stessa via",
-  "The waymarked path from Le Roux along through the woods to La Gasque, and back the same way: 2.4 km there and back with 46 m of climb, about 0 h 45.": "Il sentiero segnato da Le Roux nel bosco fino a La Gasque, e ritorno per la stessa via: 2,4 km andata e ritorno con 46 m di dislivello, circa 0 h 45.",
+  "the waymarked path from Le Roux through the woods to La Gasque, and back the same way": "il sentiero segnato da Le Roux nel bosco fino a La Gasque, e ritorno per la stessa via",
+  "The waymarked path from Le Roux through the woods to La Gasque, and back the same way: 2.4 km there and back with 46 m of climb, about 0 h 45.": "Il sentiero segnato da Le Roux nel bosco fino a La Gasque, e ritorno per la stessa via: 2,4 km andata e ritorno con 46 m di dislivello, circa 0 h 45.",
   "Start at Le Roux: 1.2 km and about 25 m up to La Gasque, then the same way back, about 0 h 45 in all, measured by ORMA. The top is at about 1,787 m, where snow lies late: a walk for summer and early autumn.": "Parti da Le Roux: 1,2 km e circa 25 m di salita fino a La Gasque, poi ritorno per la stessa via, circa 0 h 45 in tutto, misurati da ORMA. Il punto più alto è a circa 1.787 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

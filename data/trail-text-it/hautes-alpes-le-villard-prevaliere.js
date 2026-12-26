@@ -1,7 +1,7 @@
 // hautes-alpes-le-villard-prevaliere in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Villard along across open slopes and pastures to Prévaliere, and back the same way": "il sentiero segnato da Le Villard su pendii aperti e pascoli fino a Prévaliere, e ritorno per la stessa via",
-  "The waymarked path from Le Villard along across open slopes and pastures to Prévaliere, and back the same way: 3.7 km there and back with 40 m of climb, about 1 h.": "Il sentiero segnato da Le Villard su pendii aperti e pascoli fino a Prévaliere, e ritorno per la stessa via: 3,7 km andata e ritorno con 40 m di dislivello, circa 1 h.",
+  "the waymarked path from Le Villard across open slopes and pastures to Prévaliere, and back the same way": "il sentiero segnato da Le Villard su pendii aperti e pascoli fino a Prévaliere, e ritorno per la stessa via",
+  "The waymarked path from Le Villard across open slopes and pastures to Prévaliere, and back the same way: 3.7 km there and back with 40 m of climb, about 1 h.": "Il sentiero segnato da Le Villard su pendii aperti e pascoli fino a Prévaliere, e ritorno per la stessa via: 3,7 km andata e ritorno con 40 m di dislivello, circa 1 h.",
   "Start at Le Villard: 1.9 km and about 26 m up to Prévaliere, then the same way back, about 1 h in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Le Villard: 1,9 km e circa 26 m di salita fino a Prévaliere, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

@@ -1,7 +1,7 @@
 // hautes-alpes-peyre-haute-lauzet in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Lauzet along through the woods to Peyre Haute, and back the same way": "il sentiero segnato da Lauzet nel bosco fino a Peyre Haute, e ritorno per la stessa via",
-  "The waymarked path from Lauzet along through the woods to Peyre Haute, and back the same way: 3.5 km there and back with 185 m of climb, about 1 h 25.": "Il sentiero segnato da Lauzet nel bosco fino a Peyre Haute, e ritorno per la stessa via: 3,5 km andata e ritorno con 185 m di dislivello, circa 1 h 25.",
+  "the waymarked path from Lauzet through the woods to Peyre Haute, and back the same way": "il sentiero segnato da Lauzet nel bosco fino a Peyre Haute, e ritorno per la stessa via",
+  "The waymarked path from Lauzet through the woods to Peyre Haute, and back the same way: 3.5 km there and back with 185 m of climb, about 1 h 25.": "Il sentiero segnato da Lauzet nel bosco fino a Peyre Haute, e ritorno per la stessa via: 3,5 km andata e ritorno con 185 m di dislivello, circa 1 h 25.",
   "Start at Lauzet: 1.8 km and about 149 m up to Peyre Haute, then the same way back, about 1 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Lauzet: 1,8 km e circa 149 m di salita fino a Peyre Haute, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

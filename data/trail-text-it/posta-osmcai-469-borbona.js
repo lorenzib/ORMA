@@ -1,6 +1,6 @@
 // posta-osmcai-469-borbona in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 469 from Posta in the Monti Reatini, along through woods and open meadows, past la Croce, to Borbona, and back the same way": "il sentiero CAI 469 da Posta sui Monti Reatini, tra boschi e prati aperti, oltre la Croce, fino a Borbona, e ritorno per la stessa via",
+  "CAI path 469 from Posta in the Monti Reatini, through woods and open meadows, past la Croce, to Borbona, and back the same way": "il sentiero CAI 469 da Posta sui Monti Reatini, tra boschi e prati aperti, oltre la Croce, fino a Borbona, e ritorno per la stessa via",
   "CAI path 469 from Posta through woods and open meadows, past la Croce, to Borbona at about 748 m: 9.5 km there and back with 319 m of climb, about 3 h 15.": "Il sentiero CAI 469 da Posta tra boschi e prati aperti, oltre la Croce, fino a Borbona a circa 748 m: 9,5 km andata e ritorno con 319 m di dislivello, circa 3 h 15.",
   "Start at Posta: 4.7 km and about 178 m of climbing to Borbona, then the same way back, about 3 h 15 in all, measured by ORMA.": "Parti da Posta: 4,7 km e circa 178 m di salita fino a Borbona, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurate da ORMA.",
   "Borbona asks for every dog to be on a lead and muzzled in places open to the public": "Borbona chiede che ogni cane sia al guinzaglio e con la museruola nei luoghi aperti al pubblico",

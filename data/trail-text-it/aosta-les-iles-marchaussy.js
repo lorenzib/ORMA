@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Îles, Pollein, where waymarked path 1 starts": "Les Îles, Pollein, dove parte il sentiero 1",
   "Route map of Marchaussy from Les Îles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Îles a Marchaussy: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Les Îles (Pollein), at about 557 m. The red and white signs for waymarked path 1 start here.": "Parti da Les Îles (Pollein), a circa 557 m. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Chiesa di San Giorgio, Les Crêtes, Gorrettaz and La Barmaz to Marchaussy. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Chiesa di San Giorgio, Les Crêtes, Gorrettaz e La Barmaz fino a Marchaussy. Torna per la stessa via.",
   "Waymarked path 1 signs at Les Îles; Chiesa di San Giorgio; Les Crêtes; Gorrettaz; La Barmaz; Marchaussy; back the same way.": "Segnavia del sentiero 1 a Les Îles; Chiesa di San Giorgio; Les Crêtes; Gorrettaz; La Barmaz; Marchaussy; ritorno per la stessa via.",

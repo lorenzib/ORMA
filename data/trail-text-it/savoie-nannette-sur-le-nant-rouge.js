@@ -1,7 +1,7 @@
 // savoie-nannette-sur-le-nant-rouge in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Nannette along through the woods to Sur le Nant Rouge, and back the same way": "il sentiero segnato da Nannette nel bosco fino a Sur le Nant Rouge, e ritorno per la stessa via",
-  "The waymarked path from Nannette along through the woods to Sur le Nant Rouge, and back the same way: 2.7 km there and back with 48 m of climb, about 0 h 50.": "Il sentiero segnato da Nannette nel bosco fino a Sur le Nant Rouge, e ritorno per la stessa via: 2,7 km andata e ritorno con 48 m di dislivello, circa 0 h 50.",
+  "the waymarked path from Nannette through the woods to Sur le Nant Rouge, and back the same way": "il sentiero segnato da Nannette nel bosco fino a Sur le Nant Rouge, e ritorno per la stessa via",
+  "The waymarked path from Nannette through the woods to Sur le Nant Rouge, and back the same way: 2.7 km there and back with 48 m of climb, about 0 h 50.": "Il sentiero segnato da Nannette nel bosco fino a Sur le Nant Rouge, e ritorno per la stessa via: 2,7 km andata e ritorno con 48 m di dislivello, circa 0 h 50.",
   "Start at Nannette: 1.3 km and about 0 m up to Sur le Nant Rouge, then the same way back, about 0 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Nannette: 1,3 km e circa 0 m di salita fino a Sur le Nant Rouge, poi ritorno per la stessa via, circa 0 h 50 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
