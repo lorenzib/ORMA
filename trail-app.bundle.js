@@ -10450,7 +10450,7 @@ function breedInsights(name){
     return vars ? String(text).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m)) : text;
   }
 
-  const VERSION = '1.10.0';
+  const VERSION = '1.11.0';
   const FITNESS = {
     low: { terrain: 0, distanceKm: 5, ascentM: 250 },
     moderate: { terrain: 1, distanceKm: 10, ascentM: 600 },
@@ -10550,11 +10550,94 @@ function breedInsights(name){
   // heat and shade cost nothing. With no forecast, or one without a day
   // maximum, nothing is assumed and the route keeps its summer reading.
   const COOL_DAY_MAX_C = 22;
-  // Cold is a note, never a cost: ORMA knows the temperature and the dog's
+  // Above freezing, cold is a note, not a cost: ORMA knows the temperature and the dog's
   // weight, but not its coat or whether the day is wet, so it can say what to
   // carry and cannot size a risk.
   const COLD_DAY_MAX_C = 5;
   const SMALL_DOG_KG = 5;
+
+  // The mountain (v1.11.0, owner 25 Dec 2026: "that must have a weight").
+  // The trail level, Easy / Moderate / Demanding, is what the ground asks of
+  // any dog: drops, a very steep stretch, rough ground on a steep route. It
+  // used to be shown beside the score and never read by it, so half of the
+  // demanding walks came out as a strong option for an ordinary dog. A very fit
+  // dog with nothing against it loses less.
+  const VERY_STEEP_PERCENT = 25;
+  const MOUNTAIN_COST = Object.freeze({ fit:[0, 3, 10], other:[0, 6, 16] });
+  // Caution notes are free text. A note that says there is none ("no steps
+  // or scree") or names a lift ("cable car") is not rough ground.
+  const NOT_A_HAZARD = /\bno (steps|scree|rock)|cable[- ]car/i;
+  const DROPS = /drop|exposed|ledge|cliff|precip|unprotected|vertig|steep (side|slope|bank|edge)s?\b(?! path)/i;
+  const ROUGH = /scree|rock(y)? step|rocky|loose (rock|gravel|stone|scree)|boulder|scrambl|chains?\b|fixed cable|ladder|\bT2\b|need a hand/i;
+
+  function noteText(note){
+    if(typeof note === 'string') return note;
+    if(note && typeof note === 'object') return String(note.text || note.label || note.note || '');
+    return '';
+  }
+
+  // The one place the level is worked out; trail-level.js shows it. `drops`
+  // and `rough` are the note that set them ('' when the exposure flag did).
+  function groundOf(suitability){
+    const s = suitability || {};
+    const steepRank = [0, 1, 2].includes(s.terrainRank) ? s.terrainRank : 1;
+    const steepestPercent = Number.isFinite(s.steepestPercent) ? s.steepestPercent : null;
+    let drops = s.exposure === true ? '' : null;
+    let rough = null;
+    (Array.isArray(s.surfaceHazards) ? s.surfaceHazards : []).forEach(note => {
+      const text = noteText(note).trim();
+      if(!text || NOT_A_HAZARD.test(text)) return;
+      if(DROPS.test(text)){ if(!drops) drops = text; }
+      else if(ROUGH.test(text) && rough === null) rough = text;
+    });
+    const verySteep = steepRank >= 2 && steepestPercent !== null && steepestPercent >= VERY_STEEP_PERCENT;
+    const rank = drops !== null || verySteep || (rough !== null && steepRank >= 1) ? 2
+      : steepRank === 0 && rough === null ? 0 : 1;
+    return { rank, steepRank, steepestPercent, verySteep, drops, rough };
+  }
+
+  // The day (v1.11.0). Rain, storms, snow, ice, wind and cold cost more on
+  // harder ground: [easy, moderate, demanding]. They come from the forecast for
+  // the walking hours; with none, nothing is assumed.
+  const WEATHER_COST = Object.freeze({
+    storm:[20, 25, 30],
+    ice:[16, 22, 30],
+    rainHeavy:[6, 12, 18],
+    rain:[2, 4, 8],
+    snowDeep:[16, 25, 35],
+    snow:[8, 16, 25],
+    snowThin:[3, 6, 12],
+    windStrong:[12, 18, 25],
+    wind:[4, 8, 12],
+  });
+  const WEATHER_LIMITS = Object.freeze({
+    rainMm:3, rainHeavyMm:10, snowThinCm:1, snowCm:5, snowDeepCm:30, gustKmh:50, gustStrongKmh:70,
+    // Above this height over the forecast point, its snow says nothing.
+    snowReachM:300,
+  });
+  const WEATHER_CAP = 45;
+  const SEASON_COST = 25;
+
+  // The snow a forecast gives for this walk, in cm: what lies, or what falls.
+  // Null when it says nothing, or the walk climbs well above the point it is for.
+  function forecastSnowCm(conditions, season){
+    if(!conditions || conditions.status !== 'known' || !Number.isFinite(conditions.snowDepthCm)) return null;
+    const top = season && Number.isFinite(season.highPoint) ? season.highPoint
+      : season && season.snow && Number.isFinite(season.snow.highPoint) ? season.snow.highPoint : null;
+    if(top !== null && !(Number.isFinite(conditions.elevationM)
+      && top - conditions.elevationM <= WEATHER_LIMITS.snowReachM)) return null;
+    return Math.max(conditions.snowDepthCm, Number(conditions.snowfallCm) || 0);
+  }
+
+  // The season's 25 points stand in for snow nobody has looked at. On a walk
+  // below 1,600 m whose only season is "snow possible", a forecast that has
+  // looked replaces them. A board's own months, a high walk where snow is
+  // likely, a ski run and a winter walk keep them: each says more than snow.
+  function seasonIsOnlySnow(season){
+    return !!(season && season.snow && season.snow.likelihood === 'possible'
+      && !season.recommended && !season.winterWalk
+      && !(Array.isArray(season.winterUse) && season.winterUse.length));
+  }
 
   function dayMaxOf(conditions){
     return conditions && conditions.status === 'known' && typeof conditions.dayMaxC === 'number'
@@ -10760,6 +10843,8 @@ function breedInsights(name){
       giant,
       chairliftDeclared,
       chairliftSafe,
+      mountainFit: base === FITNESS.high && !limits && !(traits.shortLegged === true) && !giant && !toy,
+      coldSensitive: toy || traits.thinCoat === true || puppy || senior,
       impairedVision: conditions.has('vision'),
       small: toy,
       thinCoat: traits.thinCoat === true,
@@ -10928,6 +11013,21 @@ function breedInsights(name){
     // and a route's heat risk is largely its want of shade. Charging both took
     // up to 22 points for that one fact, more than a route an hour too long.
     // Both are still said; only the larger is charged (v1.8.0).
+    // The mountain itself. Steepness beyond this dog and exposure already charge
+    // the same ground, so only what the level adds on top of them counts.
+    const ground = groundOf(suitability);
+    const groundKnown = terrain !== null || ground.drops !== null;
+    if(groundKnown && ground.rank > 0){
+      const charged = cautions.filter(entry => entry.code === 'trail.terrain.above-tolerance'
+        || entry.code === 'trail.exposure.present').reduce((sum, entry) => sum - entry.impact, 0);
+      const due = MOUNTAIN_COST[dog.mountainFit ? 'fit' : 'other'][ground.rank] - charged;
+      if(due > 0){
+        penalise(due, ground.rank === 2
+          ? item('trail.mountain.demanding', 'The ground is demanding: drops, very steep stretches or rough steep paths.')
+          : item('trail.mountain.moderate', 'The ground is moderate: steeper stretches or some rough ground.'));
+      }
+    }
+
     const coolDay = isCoolDay(conditions);
     const heatCharges = [];
     if(coolDay){
@@ -11042,8 +11142,13 @@ function breedInsights(name){
     const season = suitability.season;
     const month = Number.isInteger(input.month) && input.month >= 1 && input.month <= 12 ? input.month : null;
     const best = season && month ? seasonBestMonths(season) : null;
-    if(best && !best.includes(month)){
-      penalise(25, item('trail.season.outside', 'This walk is out of season this month.', { month }));
+    const snowCm = forecastSnowCm(conditions, season);
+    let seasonCharge = 0;
+    if(best && !best.includes(month) && snowCm !== null && seasonIsOnlySnow(season)){
+      // The forecast has looked: its snow is charged with the weather below.
+    }else if(best && !best.includes(month)){
+      seasonCharge = SEASON_COST;
+      penalise(SEASON_COST, item('trail.season.outside', 'This walk is out of season this month.', { month }));
     }else if(best && best.length < 12){
       positives.push(item('trail.season.inside', 'This walk is in season this month.', { month }));
     }
@@ -11323,12 +11428,51 @@ function breedInsights(name){
       }
       // A note, never a penalty: a coat solves it. Small dogs by weight,
       // thin-coated ones (sighthounds, hairless breeds) by breed.
+
+      // One wet danger (storm, ice or rain, the worst of them), one of snow, one
+      // of wind and one of cold, together never more than WEATHER_CAP.
+      let weatherLeft = WEATHER_CAP;
+      const level = groundKnown ? ground.rank : 1;
+      const chargeWeather = (cost, entry) => {
+        const due = Math.min(weatherLeft, cost);
+        weatherLeft -= due;
+        penalise(due, entry);
+      };
+      const rainMm = Number(conditions.rainMm) || 0;
+      if(conditions.storm === true){
+        chargeWeather(WEATHER_COST.storm[level], item('conditions.storm', 'Thunderstorms are forecast.'));
+      }else if(conditions.freezingRain === true){
+        chargeWeather(WEATHER_COST.ice[level], item('conditions.ice', 'Freezing rain is forecast, so the path may be icy.'));
+      }else if(rainMm >= WEATHER_LIMITS.rainHeavyMm){
+        chargeWeather(WEATHER_COST.rainHeavy[level], item('conditions.rain.heavy', 'Heavy rain is forecast.', { mm:Math.round(rainMm) }));
+      }else if(rainMm >= WEATHER_LIMITS.rainMm){
+        chargeWeather(WEATHER_COST.rain[level], item('conditions.rain', 'Rain is forecast.', { mm:Math.round(rainMm) }));
+      }
+      if(snowCm !== null && snowCm >= WEATHER_LIMITS.snowThinCm){
+        const cost = WEATHER_COST[snowCm >= WEATHER_LIMITS.snowDeepCm ? 'snowDeep'
+          : snowCm >= WEATHER_LIMITS.snowCm ? 'snow' : 'snowThin'][level] - seasonCharge;
+        if(cost > 0) chargeWeather(cost, item('conditions.snow',
+          'The forecast shows snow on or near this path.', { cm:Math.round(snowCm) }));
+      }
+      const gust = Number(conditions.gustKmh) || 0;
+      if(gust >= WEATHER_LIMITS.gustKmh){
+        chargeWeather(WEATHER_COST[gust >= WEATHER_LIMITS.gustStrongKmh ? 'windStrong' : 'wind'][level],
+          item('conditions.wind', 'Strong wind is forecast.', { kmh:Math.round(gust) }));
+      }
+      const coldMax = dayMaxOf(conditions);
+      const coldCost = coldMax === null || coldMax > 0 ? 0
+        : coldMax <= -5 ? (dog.coldSensitive ? 10 : 5) : dog.coldSensitive ? 6 : 0;
+      if(coldCost && !dog.thinCoat && !dog.small){
+        chargeWeather(coldCost, item('conditions.cold.freezing',
+          `It stays below freezing all day (up to ${coldMax} °C).`, { max:coldMax }));
+      }
+      const coldNote = entry => coldCost ? chargeWeather(coldCost, entry) : cautions.push(entry);
       if(isColdDay(conditions) && dog.thinCoat){
-        cautions.push(item('conditions.cold.thin-coat',
+        coldNote(item('conditions.cold.thin-coat',
           `The forecast stays cold (up to ${conditions.dayMaxC} °C). A thin-coated dog chills fast at rests, so bring a coat.`,
           { max:conditions.dayMaxC }));
       }else if(isColdDay(conditions) && dog.small){
-        cautions.push(item('conditions.cold.small',
+        coldNote(item('conditions.cold.small',
           `The forecast stays cold (up to ${conditions.dayMaxC} °C). A small dog chills fast at rests, so bring a coat.`,
           { max:conditions.dayMaxC }));
       }
@@ -11445,6 +11589,14 @@ function breedInsights(name){
     COOL_DAY_MAX_C,
     SPRING_HEAT_FROM_C,
     COLD_DAY_MAX_C,
+    MOUNTAIN_COST,
+    WEATHER_COST,
+    WEATHER_LIMITS,
+    WEATHER_CAP,
+    SEASON_COST,
+    VERY_STEEP_PERCENT,
+    groundOf,
+    forecastSnowCm,
     isCoolDay,
     heatWasAQuestion,
     isColdDay,
@@ -11859,7 +12011,7 @@ function breedInsights(name){
   'use strict';
 
   // The trail level: what the ground itself asks of a dog, the same for every
-  // dog. It is the "Trail rating · the mountain" half of How scoring works:
+  // dog. It is the "Trail level" of How scoring works, and the score reads it:
   // terrain, exposure, hazards. Distance and climb are left out on purpose:
   // they depend on the dog, and the match score already weighs them against
   // each dog's profile. Roads, cattle, crowds and bikes are left out too: they
@@ -11874,21 +12026,14 @@ function breedInsights(name){
   //
   // Owner-approved 2 Dec 2026 on the 659 live walks: 102 Easy, 334 Moderate,
   // 223 Demanding.
-  const VERY_STEEP_PERCENT = 25;
   const LEVELS = ['easy', 'moderate', 'demanding'];
   const LABELS = { easy: 'Easy', moderate: 'Moderate', demanding: 'Demanding' };
 
-  // Caution notes are free text. A note that says there is none ("no steps
-  // or scree") or names a lift ("cable car") is not rough ground.
-  const NOT_A_HAZARD = /\bno (steps|scree|rock)|cable[- ]car/i;
-  const DROPS = /drop|exposed|ledge|cliff|precip|unprotected|vertig|steep (side|slope|bank|edge)s?\b(?! path)/i;
-  const ROUGH = /scree|rock(y)? step|rocky|loose (rock|gravel|stone|scree)|boulder|scrambl|chains?\b|fixed cable|ladder|\bT2\b|need a hand/i;
-
-  function noteText(note){
-    if(typeof note === 'string') return note;
-    if(note && typeof note === 'object') return String(note.text || note.label || note.note || '');
-    return '';
-  }
+  // The rule itself lives in the scoring engine, which charges for the level
+  // (v1.11.0), so the word on the page and the cost in the score cannot differ.
+  const engine = () => (typeof require === 'function' && typeof module === 'object' && module.exports
+    ? require('./scoring/recommendation-v1.js') : null)
+    || (root && root.DoloPawsRecommendationV1);
 
   function suitabilityOf(trail){
     const adapters = root && root.DoloPawsRecommendationAdaptersV1;
@@ -11911,24 +12056,9 @@ function breedInsights(name){
   function assess(trail){
     if(!trail || typeof trail !== 'object') return null;
     if(cache && cache.has(trail)) return cache.get(trail);
-    const s = suitabilityOf(trail);
     // An unmeasured walk with no stored rank reads as moderately steep, as the
     // cards always have: neither promised gentle nor called steep.
-    const steepRank = [0, 1, 2].includes(s.terrainRank) ? s.terrainRank : 1;
-    const percent = Number.isFinite(s.steepestPercent) ? s.steepestPercent : null;
-    let drops = s.exposure === true ? '' : null;
-    let rough = null;
-    (Array.isArray(s.surfaceHazards) ? s.surfaceHazards : []).forEach(note => {
-      const text = noteText(note).trim();
-      if(!text || NOT_A_HAZARD.test(text)) return;
-      if(DROPS.test(text)){ if(!drops) drops = text; }
-      else if(ROUGH.test(text) && rough === null) rough = text;
-    });
-    const verySteep = steepRank >= 2 && percent !== null && percent >= VERY_STEEP_PERCENT;
-    let rank;
-    if(drops !== null || verySteep || (rough !== null && steepRank >= 1)) rank = 2;
-    else if(steepRank === 0 && rough === null) rank = 0;
-    else rank = 1;
+    const { rank, steepRank, steepestPercent:percent, verySteep, drops, rough } = engine().groundOf(suitabilityOf(trail));
     const result = Object.freeze({
       level: LEVELS[rank],
       rank,
@@ -11948,7 +12078,7 @@ function breedInsights(name){
     return result ? result.rank : null;
   }
 
-  return Object.freeze({ VERY_STEEP_PERCENT, LEVELS, LABELS, assess, rankOf });
+  return Object.freeze({ get VERY_STEEP_PERCENT(){ return engine().VERY_STEEP_PERCENT; }, LEVELS, LABELS, assess, rankOf });
 });
 ;
 
@@ -20200,6 +20330,48 @@ function initDetailPois(map, trail){
     return Math.round(max);
   }
 
+  const DAY_START_MINUTE=8*60;
+  const DAY_END_MINUTE=19*60;
+  const THUNDER_CODES=[95,96,99];
+  const FREEZING_CODES=[56,57,66,67];
+
+  // Rain, snow, storms and wind over the hours people walk (08:00 to 19:00),
+  // from now on when the day has started. Only what the forecast carries is
+  // returned: an absent field stays absent, and the engine assumes nothing.
+  function dayWeather(input){
+    const hourly=input&&input.hourly;
+    const times=hourly&&Array.isArray(hourly.time)?hourly.time:[];
+    const today=dayKey(input&&input.currentTime);
+    const nowMinute=minuteOfDay(input&&input.currentTime);
+    if(!today||nowMinute===null||!times.length)return {};
+    const left=times.map((time,index)=>({index,day:dayKey(time),minute:minuteOfDay(time)}))
+      .filter(hour=>hour.day===today&&hour.minute!==null&&hour.minute+60>nowMinute);
+    const walking=left.filter(hour=>hour.minute>=DAY_START_MINUTE&&hour.minute<DAY_END_MINUTE);
+    const hours=walking.length?walking:left;
+    const read=key=>Array.isArray(hourly[key])&&hourly[key].length===times.length
+      ?hours.map(hour=>hourly[key][hour.index]).filter(value=>value!==null&&Number.isFinite(Number(value))).map(Number):[];
+    const sum=values=>Math.round(values.reduce((total,value)=>total+value,0)*10)/10;
+    const out={};
+    const codes=read('weather_code');
+    if(codes.length){
+      out.storm=codes.some(code=>THUNDER_CODES.includes(code));
+      out.freezingRain=codes.some(code=>FREEZING_CODES.includes(code));
+    }
+    const rain=read('precipitation');
+    const fresh=read('snowfall');
+    // Precipitation counts melted snow too. Open-Meteo: 7 cm of snowfall is
+    // 10 mm of water, so what is left is the rain.
+    if(rain.length)out.rainMm=Math.max(0,Math.round((sum(rain)-sum(fresh)/0.7)*10)/10);
+    if(fresh.length)out.snowfallCm=sum(fresh);
+    const depth=read('snow_depth');
+    if(depth.length&&input.snowIsLocal!==false)out.snowDepthCm=Math.round(Math.max(...depth)*1000)/10;
+    const gusts=read('wind_gusts_10m');
+    if(gusts.length)out.gustKmh=Math.round(Math.max(...gusts));
+    const elevation=input.elevationM;
+    if(elevation!==null&&elevation!==undefined&&Number.isFinite(Number(elevation)))out.elevationM=Number(elevation);
+    return out;
+  }
+
   // Today's heat, in the vocabulary the recommendation engine reads.
   function currentConditions(input){
     const temp=Number(input&&input.temperatureC);
@@ -20218,6 +20390,7 @@ function initDetailPois(map, trail){
       // Only present when the forecast actually crosses the threshold later
       // today. Absent means the engine says nothing about an hour.
       hotFromLabel:onset&&heatRisk!=='high'?onset.label:null,
+      ...dayWeather(input),
       // SCORE-01 requires a conditions snapshot to carry its observation time
       // and to stop being described as live once stale. Stamping it here means
       // a caller cannot forget it; isFresh() below is the shared expiry rule.
@@ -20244,7 +20417,7 @@ function initDetailPois(map, trail){
     return isFresh(conditions,now)?conditions:{status:'not-provided'};
   }
 
-  return {DAYLIGHT_BUFFER_MINUTES,PLANNING_BUFFER_MINUTES,PREFERRED_START_MINUTES,WARM_C,HOT_C,CONDITIONS_MAX_AGE_MS,minuteOfDay,formatTime,dayLabel,parseDurationHours,recommendation,markup,heatOnset,currentConditions,isFresh,scoringConditions};
+  return {dayWeather,DAYLIGHT_BUFFER_MINUTES,PLANNING_BUFFER_MINUTES,PREFERRED_START_MINUTES,WARM_C,HOT_C,CONDITIONS_MAX_AGE_MS,minuteOfDay,formatTime,dayLabel,parseDurationHours,recommendation,markup,heatOnset,currentConditions,isFresh,scoringConditions};
 });
 ;
 
@@ -27869,7 +28042,7 @@ if(document.querySelector('.td2')){
       : hi <= 0 ? { t: 'Cold', label: tx('Cold'), bg: '#F5E4C6', fg: '#8A5A16' }
       : { t: 'Good', label: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
 
-    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m&forecast_days=6&timezone=auto`)
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m,weather_code,precipitation,snowfall,snow_depth,wind_gusts_10m&forecast_days=6&timezone=auto`)
       .then(r => r.json())
       .then(d => {
         if (!d || !d.daily) {
@@ -27940,11 +28113,15 @@ if(document.querySelector('.td2')){
               temperatureC:reference.temp,
               hourlyTimes:plannedHours.map(point => point.time),
               hourlyTemps:plannedHours.map(point => point.temp),
+              hourly:d.hourly,
+              elevationM:d.elevation,
             } : {
               currentTime:d.current.time,
               temperatureC:d.current.temperature_2m,
               hourlyTimes:d.hourly && d.hourly.time,
               hourlyTemps:d.hourly && d.hourly.temperature_2m,
+              hourly:d.hourly,
+              elevationM:d.elevation,
             });
             window.DoloPawsCurrentConditions = conditions;
             // Say which trail this forecast was fetched for, so nothing hands
@@ -28567,6 +28744,15 @@ if(document.querySelector('.td2')){
     'trail.shade.low': () => tx('There isn’t much shade.'),
     'trail.water.none-reviewed': () => tx('We know of no water on the way. Bring all {name} needs.'),
     'trail.season.outside': () => tx('It’s not the season for this walk.'),
+    'trail.mountain.demanding': () => tx('The ground is demanding: drops, very steep stretches or rough steep paths.'),
+    'trail.mountain.moderate': () => tx('The ground is moderate: steeper stretches or some rough ground.'),
+    'conditions.storm': () => tx('Thunderstorms are forecast. Choose another day.'),
+    'conditions.ice': () => tx('Freezing rain is forecast, so the path may be icy.'),
+    'conditions.rain.heavy': () => tx('Heavy rain is forecast, about {mm} mm.'),
+    'conditions.rain': () => tx('Rain is forecast, about {mm} mm.'),
+    'conditions.snow': () => tx('The forecast shows about {cm} cm of snow in this area. Check the path before you go.'),
+    'conditions.wind': () => tx('Strong wind is forecast, with gusts up to {kmh} km/h.'),
+    'conditions.cold.freezing': () => tx('It stays below freezing all day (up to {max} °C).'),
     'evidence.critical.capped': () => tx('We haven’t checked this trail’s safety details yet.'),
     'trail.dog-access.unknown': () => tx('We haven’t found this area’s dog rules yet. Ask the local tourist office before you go.'),
     'trail.terrain.unknown': () => tx('We don’t know how steep the path is.'),
@@ -28665,6 +28851,7 @@ if(document.querySelector('.td2')){
     ['trail.ascent.', () => tx('Climb')],
     ['trail.descent.', () => tx('Way down')],
     ['trail.terrain.', () => tx('Steepness')],
+    ['trail.mountain.', () => tx('Trail level')],
     ['trail.exposure.', () => tx('Drops')],
     // Not "Underfoot" or "Ground": the factor counts every recorded caution
     // on the walk (an icy lane, a road stretch, a pond to keep off), 4 points

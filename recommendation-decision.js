@@ -155,6 +155,15 @@
     'trail.shade.low': () => tx('There isn’t much shade.'),
     'trail.water.none-reviewed': () => tx('We know of no water on the way. Bring all {name} needs.'),
     'trail.season.outside': () => tx('It’s not the season for this walk.'),
+    'trail.mountain.demanding': () => tx('The ground is demanding: drops, very steep stretches or rough steep paths.'),
+    'trail.mountain.moderate': () => tx('The ground is moderate: steeper stretches or some rough ground.'),
+    'conditions.storm': () => tx('Thunderstorms are forecast. Choose another day.'),
+    'conditions.ice': () => tx('Freezing rain is forecast, so the path may be icy.'),
+    'conditions.rain.heavy': () => tx('Heavy rain is forecast, about {mm} mm.'),
+    'conditions.rain': () => tx('Rain is forecast, about {mm} mm.'),
+    'conditions.snow': () => tx('The forecast shows about {cm} cm of snow in this area. Check the path before you go.'),
+    'conditions.wind': () => tx('Strong wind is forecast, with gusts up to {kmh} km/h.'),
+    'conditions.cold.freezing': () => tx('It stays below freezing all day (up to {max} °C).'),
     'evidence.critical.capped': () => tx('We haven’t checked this trail’s safety details yet.'),
     'trail.dog-access.unknown': () => tx('We haven’t found this area’s dog rules yet. Ask the local tourist office before you go.'),
     'trail.terrain.unknown': () => tx('We don’t know how steep the path is.'),
@@ -253,6 +262,7 @@
     ['trail.ascent.', () => tx('Climb')],
     ['trail.descent.', () => tx('Way down')],
     ['trail.terrain.', () => tx('Steepness')],
+    ['trail.mountain.', () => tx('Trail level')],
     ['trail.exposure.', () => tx('Drops')],
     // Not "Underfoot" or "Ground": the factor counts every recorded caution
     // on the walk (an icy lane, a road stretch, a pond to keep off), 4 points

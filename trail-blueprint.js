@@ -1262,7 +1262,7 @@
       : hi <= 0 ? { t: 'Cold', label: tx('Cold'), bg: '#F5E4C6', fg: '#8A5A16' }
       : { t: 'Good', label: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
 
-    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m&forecast_days=6&timezone=auto`)
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m,weather_code,precipitation,snowfall,snow_depth,wind_gusts_10m&forecast_days=6&timezone=auto`)
       .then(r => r.json())
       .then(d => {
         if (!d || !d.daily) {
@@ -1333,11 +1333,15 @@
               temperatureC:reference.temp,
               hourlyTimes:plannedHours.map(point => point.time),
               hourlyTemps:plannedHours.map(point => point.temp),
+              hourly:d.hourly,
+              elevationM:d.elevation,
             } : {
               currentTime:d.current.time,
               temperatureC:d.current.temperature_2m,
               hourlyTimes:d.hourly && d.hourly.time,
               hourlyTemps:d.hourly && d.hourly.temperature_2m,
+              hourly:d.hourly,
+              elevationM:d.elevation,
             });
             window.DoloPawsCurrentConditions = conditions;
             // Say which trail this forecast was fetched for, so nothing hands

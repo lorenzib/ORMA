@@ -1860,6 +1860,15 @@
     'recommendation.reason.conditions.heat.moderate': 'It is warm today; take extra water.',
     'recommendation.reason.conditions.heat.low': 'Today’s temperatures are comfortable.',
     'recommendation.reason.conditions.heat.unknown': 'Current heat conditions are unavailable.',
+    'recommendation.reason.trail.mountain.demanding': 'The ground is demanding: drops, very steep stretches or rough steep paths.',
+    'recommendation.reason.trail.mountain.moderate': 'The ground is moderate: steeper stretches or some rough ground.',
+    'recommendation.reason.conditions.storm': 'Thunderstorms are forecast. Choose another day.',
+    'recommendation.reason.conditions.ice': 'Freezing rain is forecast, so the path may be icy.',
+    'recommendation.reason.conditions.rain.heavy': 'Heavy rain is forecast, about {mm} mm.',
+    'recommendation.reason.conditions.rain': 'Rain is forecast, about {mm} mm.',
+    'recommendation.reason.conditions.snow': 'The forecast shows about {cm} cm of snow in this area. Check the path before you go.',
+    'recommendation.reason.conditions.wind': 'Strong wind is forecast, with gusts up to {kmh} km/h.',
+    'recommendation.reason.conditions.cold.freezing': 'It stays below freezing all day (up to {max} °C).',
     'recommendation.reason.conditions.cold.small': 'It stays cold (up to {max} °C). A small dog chills fast at rests, so bring a coat for {name}.',
     'recommendation.reason.conditions.cold.thin-coat': 'It stays cold (up to {max} °C). A thin coat loses heat fast at rests, so bring a coat for {name}.',
     'recommendation.reason.conditions.not-included': 'Today’s weather is not in this score yet.',
@@ -1996,7 +2005,7 @@
     'page.contact.fasterThanEmail': 'Faster than email',
     'page.contact.reportingConditionsOnASpecific': 'Reporting conditions on a specific trail? Open the trail and use <strong>“Report a hazard”</strong>. We check it first; once approved, other hikers see it on the trail, with your dog\'s name as the byline. Reviews and photos have their own report control, and that queue gets checked before the inbox.',
     'page.howScoringWorks.howOurScoringWorks': 'How ORMA assesses a trail',
-    'page.howScoringWorks.aClearRatingForEvery': 'We look at the mountain first, then at your dog, then explain the match.',
+    'page.howScoringWorks.aClearRatingForEvery': 'We look at the mountain, your dog and the day, then explain the match.',
     'page.index.ormaDogTrailsTerrainGuide': 'ORMA: Your Dog\'s Next Trail',
     'page.index.site': 'Site',
     'page.index.whatsNew': 'Notifications',
@@ -4201,6 +4210,15 @@
     'recommendation.reason.conditions.heat.moderate': 'Oggi fa caldo: porta acqua in più.',
     'recommendation.reason.conditions.heat.low': 'Le temperature di oggi sono piacevoli.',
     'recommendation.reason.conditions.heat.unknown': 'Le condizioni attuali di caldo non sono disponibili.',
+    'recommendation.reason.trail.mountain.demanding': 'Il terreno è impegnativo: salti, tratti molto ripidi o fondo difficile in pendenza.',
+    'recommendation.reason.trail.mountain.moderate': 'Il terreno è moderato: tratti più ripidi o un po’ di fondo difficile.',
+    'recommendation.reason.conditions.storm': 'Sono previsti temporali. Scegli un altro giorno.',
+    'recommendation.reason.conditions.ice': 'È prevista pioggia gelata: il sentiero può essere ghiacciato.',
+    'recommendation.reason.conditions.rain.heavy': 'È prevista pioggia forte, circa {mm} mm.',
+    'recommendation.reason.conditions.rain': 'È prevista pioggia, circa {mm} mm.',
+    'recommendation.reason.conditions.snow': 'Le previsioni indicano circa {cm} cm di neve in zona. Informati sul sentiero prima di partire.',
+    'recommendation.reason.conditions.wind': 'È previsto vento forte, con raffiche fino a {kmh} km/h.',
+    'recommendation.reason.conditions.cold.freezing': 'Resta sotto zero tutto il giorno (massimo {max} °C).',
     'recommendation.reason.conditions.cold.small': 'Resta freddo (massimo {max} °C). Un cane piccolo si raffredda in fretta durante le soste: porta un cappottino per {name}.',
     'recommendation.reason.conditions.cold.thin-coat': 'Resta freddo (massimo {max} °C). Con il pelo sottile si raffredda in fretta durante le soste: porta un cappottino per {name}.',
     'recommendation.reason.conditions.not-included': 'Il meteo di oggi non è ancora incluso nel punteggio.',
@@ -4337,7 +4355,7 @@
     'page.contact.fasterThanEmail': 'Più veloce dell’email',
     'page.contact.reportingConditionsOnASpecific': 'Vuoi segnalare le condizioni di un sentiero? Apri il sentiero e usa <strong>«Segnala un pericolo»</strong>. La controlliamo prima; una volta approvata, gli altri escursionisti la vedono sul sentiero, firmata con il nome del tuo cane. Recensioni e foto hanno un proprio pulsante di segnalazione, e quella coda viene controllata prima della casella email.',
     'page.howScoringWorks.howOurScoringWorks': 'Come ORMA valuta un sentiero',
-    'page.howScoringWorks.aClearRatingForEvery': 'Prima guardiamo la montagna, poi il tuo cane, poi spieghiamo la compatibilità.',
+    'page.howScoringWorks.aClearRatingForEvery': 'Guardiamo la montagna, il tuo cane e la giornata, poi spieghiamo la compatibilità.',
     'page.index.ormaDogTrailsTerrainGuide': 'ORMA: Sentieri a misura di cane',
     'page.index.site': 'Sito',
     'page.index.whatsNew': 'Notifiche',
@@ -4737,7 +4755,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261217-2"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261226-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 
