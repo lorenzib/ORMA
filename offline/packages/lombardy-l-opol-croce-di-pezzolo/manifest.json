@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-l-opol-croce-di-pezzolo",
   "name": "Croce di Pezzolo from L'Opol",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:20:25.341Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.648Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 581937,
+  "packageBytes": 581938,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69784,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Croce di Pezzolo from L'Opol safety information",
       "url": "safety.json",
-      "bytes": 1581,
-      "sha256": "2ce7e15e74f99fb9a967d8b8913695d55f84b9e2945b5bf1461a39408f8be0c8"
+      "bytes": 1582,
+      "sha256": "011dee63db9957d99879655d31c57f952d600e2981421f9d341e7d3a6f049835"
     }
   ]
 }

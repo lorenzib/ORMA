@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-ocres-des-blaces",
   "name": "Ochre hills loop from Les Blaces",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:38:57.882Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.583Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 602007,
@@ -233,7 +233,7 @@
       "label": "Ochre hills loop from Les Blaces safety information",
       "url": "safety.json",
       "bytes": 3553,
-      "sha256": "e8dcd62fb84602f5a583c7288bc10e3657444368f6de7cb71aaf04b461f0ad79"
+      "sha256": "fd8bc15ed6417979f803a30e6d88b02e9363a3739fbd2f700b50aa8f39d10616"
     }
   ]
 }

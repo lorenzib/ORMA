@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-ugine-la-combaz",
   "name": "La Combaz from Ugine",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:08:20.156Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.896Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 507429,
+  "packageBytes": 507355,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73326,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Combaz from Ugine safety information",
       "url": "safety.json",
-      "bytes": 2093,
-      "sha256": "26c0235c4fce13cfae13c412eaad8a155de335c05d01495ab0282dceddef71d8"
+      "bytes": 2019,
+      "sha256": "a80e2af0b09b27d76f9d9dabc6deb24d33cedeb578654d3b9b40a4dadc4eeb11"
     }
   ]
 }

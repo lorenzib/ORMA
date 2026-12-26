@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-predore-pozza-del-colle-d-oregia",
   "name": "Pozza del Colle d'Oregia from Predore",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:32.079Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.493Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 690819,
+  "packageBytes": 690746,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6799,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pozza del Colle d'Oregia from Predore safety information",
       "url": "safety.json",
-      "bytes": 1693,
-      "sha256": "689061c6c3962450499cba19732b70fda5e5ad2cb3808b9d6480ab54bf9ae0f8"
+      "bytes": 1620,
+      "sha256": "bd7577369a21e19604a19561b79e1ec4a1cc904eb20483852540cd0822d013c1"
     }
   ]
 }

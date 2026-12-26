@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "esperia-osmcai-966a-esperia",
   "name": "Monte d'Oro from Esperia",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.601Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.904Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 255782,
+  "packageBytes": 255413,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.38337,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte d'Oro from Esperia safety information",
       "url": "safety.json",
-      "bytes": 2053,
-      "sha256": "507bb775646afeafe92c7d07892432f0d5d52b3f75474850126938ceac6747e6"
+      "bytes": 1684,
+      "sha256": "e88b77a24ec61d6e0f6d876b50cc75a3a7b053c987ad9eab55976ca984b69b0b"
     }
   ]
 }

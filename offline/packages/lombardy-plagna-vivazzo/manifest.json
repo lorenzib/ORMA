@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-plagna-vivazzo",
   "name": "Vivazzo from Plagna",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:52.878Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.686Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 692592,
+  "packageBytes": 692593,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76048,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vivazzo from Plagna safety information",
       "url": "safety.json",
-      "bytes": 1627,
-      "sha256": "9eaea4c6151137c920de6819671cd1b7d1b5f22a15b87471c008986a37a207c5"
+      "bytes": 1628,
+      "sha256": "17c20061de76921b6bbc1fce09cb7957729cf4c881a76614caa3d4a21e201291"
     }
   ]
 }

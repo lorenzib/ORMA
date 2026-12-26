@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tiberio-sambusita-alta",
   "name": "Sambusita alta from Tiberio",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:26.605Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.187Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 715387,
+  "packageBytes": 715314,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8042,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sambusita alta from Tiberio safety information",
       "url": "safety.json",
-      "bytes": 2048,
-      "sha256": "88bcab7e0c3dc84f6adfe6d0364a3aadd9d78e6a3b12b25eca74ae5cb065bdd0"
+      "bytes": 1975,
+      "sha256": "c76fa9a79910fb6bb6fbe12e37d7df3db526437f52b93e7282a6d54ca5f95fdc"
     }
   ]
 }

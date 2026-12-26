@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-lamettes-la-grande-montagne",
   "name": "La Grande Montagne from Les Lamettes",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:27:22.846Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.937Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 388762,
+  "packageBytes": 388689,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.51641,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Grande Montagne from Les Lamettes safety information",
       "url": "safety.json",
-      "bytes": 2022,
-      "sha256": "04652677e1273fa32d8134b296f92b1de7fea9488b065c91952492fdd94a70d3"
+      "bytes": 1949,
+      "sha256": "dae61b9780a9fc8d170ef928220108620fb122db6446c1d1e2103c143a5c23bc"
     }
   ]
 }

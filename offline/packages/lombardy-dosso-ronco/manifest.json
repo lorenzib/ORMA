@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-dosso-ronco",
   "name": "Ronco from Dosso",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:22.956Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.189Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 356257,
+  "packageBytes": 356184,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19419,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ronco from Dosso safety information",
       "url": "safety.json",
-      "bytes": 1600,
-      "sha256": "9ddefd1c8b9ce7f1835af0c7491b113a041c8d91ec9edcf2b1137752b1f73a83"
+      "bytes": 1527,
+      "sha256": "ea1ad1a758f856cc1fccb463ab60b16ba73f0fe02a80640cd7a12a9265cdeee6"
     }
   ]
 }

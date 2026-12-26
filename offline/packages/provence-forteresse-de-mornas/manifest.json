@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-forteresse-de-mornas",
   "name": "Mornas fortress loop from Mornas",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:03:45.592Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.921Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 449055,
+  "packageBytes": 449056,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.19625,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mornas fortress loop from Mornas safety information",
       "url": "safety.json",
-      "bytes": 2573,
-      "sha256": "cb7db3bcb6c579149363a2404e77d666a4c7a73289d2afe624606cbe4da188c3"
+      "bytes": 2574,
+      "sha256": "be1172f87fb9ed1eaf904d4d991c140cbdb4ee34c0afda00ffa9c97cc4ebdd9d"
     }
   ]
 }

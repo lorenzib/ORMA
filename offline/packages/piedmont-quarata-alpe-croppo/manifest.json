@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-quarata-alpe-croppo",
   "name": "Alpe Croppo from Quarata",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:43:58.168Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.721Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 337378,
+  "packageBytes": 337305,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.07696,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Croppo from Quarata safety information",
       "url": "safety.json",
-      "bytes": 1724,
-      "sha256": "35550bdceb5981949be502db10da943326cd7aa07a7c1bf3afd1c7e10cb64247"
+      "bytes": 1651,
+      "sha256": "412cf32f66ff952dc809ae56c36d024b504e22b140960ca4d78068c99f7bb1fc"
     }
   ]
 }

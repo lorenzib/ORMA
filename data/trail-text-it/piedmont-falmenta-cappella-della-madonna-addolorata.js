@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Falmenta, Valle Cannobina, where waymarked path SI starts": "Falmenta, Valle Cannobina, dove parte il sentiero SI",
-  "Route map of Cappella della Madonna Addolorata from Falmenta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Falmenta alla Cappella della Madonna Addolorata: il tracciato e la salita, disegnati da ORMA",
+  "A village below a pointed mountain covered in orange autumn woods": "Un paese ai piedi di una montagna appuntita coperta di boschi arancioni",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Falmenta (Valle Cannobina), at about 684 m; there is a car park. The red and white signs for waymarked path SI start here.": "Parti da Falmenta (Valle Cannobina), a circa 684 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Ex Asilo, Vista su Crealla, Cappella del Santo Crocifisso and Alpe Piazza to Cappella della Madonna Addolorata. Come back the same way.": "Segui i segnavia del sentiero SI passando per Ex Asilo, Vista su Crealla, Cappella del Santo Crocifisso e Alpe Piazza fino alla Cappella della Madonna Addolorata. Torna per la stessa via.",
   "Waymarked path SI signs at Falmenta; Ex Asilo; Vista su Crealla; Cappella del Santo Crocifisso; Alpe Piazza; Cappella della Madonna Addolorata; back the same way.": "Segnavia del sentiero SI a Falmenta; Ex Asilo; Vista su Crealla; Cappella del Santo Crocifisso; Alpe Piazza; Cappella della Madonna Addolorata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Falmenta under its autumn-coloured mountain, seen from Crealla, near the walk": "Falmenta sotto la sua montagna dai colori autunnali, vista da Crealla, vicino al percorso"
 });

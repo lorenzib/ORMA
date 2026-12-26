@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fraccia-bivacco-zamboni",
   "name": "Bivacco Zamboni from Fraccia",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:34.571Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.288Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 486993,
+  "packageBytes": 486994,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04118,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bivacco Zamboni from Fraccia safety information",
       "url": "safety.json",
-      "bytes": 2033,
-      "sha256": "308d9a7808c6728368b322552e72342eb5f290b34fe4dbbebdb86e79f41b194e"
+      "bytes": 2034,
+      "sha256": "686d5102928a180ddcb1e6c631718a1b64724266a4178b060daea2124cd7e64e"
     }
   ]
 }

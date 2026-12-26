@@ -273,7 +273,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 31,
+  "shade": 79,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 1,
@@ -322,7 +322,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (25 December 2026)"
  },
  {
   "rel": 17449869,
@@ -436,7 +437,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 54,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 67,
@@ -485,7 +486,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line (25 December 2026)"
  },
  {
   "rel": 23093589,
@@ -739,7 +741,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 61,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 28,
@@ -788,7 +790,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line (25 December 2026)"
  },
  {
   "rel": 23093858,
@@ -1054,7 +1057,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 33,
   "lanePct": 8,
   "mainm": 0,
   "trackPct": 75,
@@ -1103,7 +1106,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line (25 December 2026)"
  },
  {
   "rel": 17444230,
@@ -1443,7 +1447,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 2,
+  "shade": 71,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -1492,7 +1496,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (25 December 2026)"
  },
  {
   "rel": 17654190,

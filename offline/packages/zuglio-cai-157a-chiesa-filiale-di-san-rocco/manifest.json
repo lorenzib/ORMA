@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "zuglio-cai-157a-chiesa-filiale-di-san-rocco",
   "name": "Chiesa filiale di San Rocco from San Pietro in Carnia",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:58:29.347Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.632Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 257622,
@@ -233,7 +233,7 @@
       "label": "Chiesa filiale di San Rocco from San Pietro in Carnia safety information",
       "url": "safety.json",
       "bytes": 1749,
-      "sha256": "353510ce0bb780d8eb808ca2bb9cc1b49dab07b0777bc713d934696f24c918a9"
+      "sha256": "a7adbd0aeebb53b3aa35536ca77241c90cd1c6fb57e97b61c7400f1499d9edd7"
     }
   ]
 }

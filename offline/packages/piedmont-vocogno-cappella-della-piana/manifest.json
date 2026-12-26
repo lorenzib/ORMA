@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-vocogno-cappella-della-piana",
   "name": "Cappella della Piana from Vocogno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:37.519Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.643Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 829764,
+  "packageBytes": 829765,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13812,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella della Piana from Vocogno safety information",
       "url": "safety.json",
-      "bytes": 1716,
-      "sha256": "87c3c191d178112859badccb917b5ce92848a299dbea27bb89929b576e16d09d"
+      "bytes": 1717,
+      "sha256": "b5236c74f64b02ab19df7a42d8684aefdd105cb25512f87f3f3b10d4bdbd0582"
     }
   ]
 }

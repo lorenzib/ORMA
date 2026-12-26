@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-les-colles-entrecasteaux",
   "name": "Les Colles loop from Entrecasteaux",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:05:34.806Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.362Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 379783,
+  "packageBytes": 379784,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.51124,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Colles loop from Entrecasteaux safety information",
       "url": "safety.json",
-      "bytes": 3026,
-      "sha256": "6eae4a34606679c030e59c9eecb71691910b9d7995bdae516c07556ca4e73718"
+      "bytes": 3027,
+      "sha256": "d6d216beffed2f72817aab2d4cbf6c0ca301180205bcf4761a01f570268ab975"
     }
   ]
 }

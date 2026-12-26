@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "fiamignano-osmcai-491-c-le-pacilli",
   "name": "Colle Pacilli from Settefonti",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:33:15.220Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.479Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 705663,
@@ -233,7 +233,7 @@
       "label": "Colle Pacilli from Settefonti safety information",
       "url": "safety.json",
       "bytes": 1508,
-      "sha256": "0756d764bf4ebde2a7a02f51a10dca86b7ae560826f4b2f8a3ad623866765cfd"
+      "sha256": "b354eb63a2b4529a5cd5f12dc0d3aaa39e8e3cdcdb8f0ae734ed6f592adea6af"
     }
   ]
 }

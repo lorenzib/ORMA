@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-caldane-borgata-torrette",
   "name": "Caldane to the path U07 junction near Sant'Eusebio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.919Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.862Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 493680,
@@ -233,7 +233,7 @@
       "label": "Caldane to the path U07 junction near Sant'Eusebio safety information",
       "url": "safety.json",
       "bytes": 1642,
-      "sha256": "73401acd1d3d050b7bca1e4e664eb67f8197eb5f43e02601289feff729b34154"
+      "sha256": "c84f2c5393725c26fa6f3210f2311ee4582bbdefcb191276f356f5bfdb37e729"
     }
   ]
 }

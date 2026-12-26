@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-casetta-san-benedetto-in-alpe-417",
   "name": "Pian delle Tavole from Casetta",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:16:59.718Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:48.967Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 414762,
@@ -233,7 +233,7 @@
       "label": "Pian delle Tavole from Casetta safety information",
       "url": "safety.json",
       "bytes": 1722,
-      "sha256": "874cfdb2ae4562f446fd5489dfa14447440489961b061e860d4c74b28ba55d97"
+      "sha256": "3ab463f46047de6dfff5574acd9f9187e65b49255e3c58265b78daa34f334e6e"
     }
   ]
 }

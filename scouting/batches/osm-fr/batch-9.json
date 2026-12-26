@@ -23,7 +23,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 72,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -79,7 +79,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 60 points along the line (25 December 2026)"
  },
  {
   "rel": 17440366,
@@ -255,7 +256,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 54,
+  "shade": 98,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -304,7 +305,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (25 December 2026)"
  },
  {
   "rel": 17388388,
@@ -549,7 +551,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 41,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -598,7 +600,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14749449,
@@ -1490,7 +1493,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 94,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 53,
@@ -1539,7 +1542,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (25 December 2026)"
  },
  {
   "rel": 13945176,
@@ -1798,7 +1802,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 24,
+  "shade": 85,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 14,
@@ -1847,7 +1851,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 17406176,
@@ -2642,7 +2647,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 98,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -2691,7 +2696,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (25 December 2026)"
  },
  {
   "rel": 15006744,
@@ -3291,7 +3297,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 69,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 58,
@@ -3338,7 +3344,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12430208,
@@ -3737,7 +3744,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 46,
+  "shade": 63,
   "lanePct": 38,
   "mainm": 0,
   "trackPct": 35,
@@ -3791,7 +3798,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 17403986,
@@ -3903,7 +3911,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 24,
+  "shade": 52,
   "lanePct": 27,
   "mainm": 0,
   "trackPct": 3,
@@ -3950,7 +3958,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 17203071,
@@ -4358,7 +4367,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 45,
+  "shade": 85,
   "lanePct": 1,
   "mainm": 0,
   "trackPct": 0,
@@ -4405,7 +4414,8 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 19457248,
@@ -4448,8 +4458,8 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 8.0,
-  "km1": 8.0,
+  "km": 8,
+  "km1": 8,
   "up": 312,
   "up1": 312,
   "timeMin": 170,
@@ -4516,7 +4526,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 71,
   "lanePct": 25,
   "mainm": 135,
   "trackPct": 4,
@@ -4565,6 +4575,7 @@
   "ens": [],
   "ensNames": [],
   "photo": null,
-  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)"
+  "photoWanted": "no openly licensed photo checked for this walk yet (22 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos at 24 points along the line (25 December 2026)"
  }
 ]

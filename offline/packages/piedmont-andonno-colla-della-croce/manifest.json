@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-andonno-colla-della-croce",
   "name": "Colla della Croce from Andonno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:18:52.158Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.996Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 373722,
@@ -233,7 +233,7 @@
       "label": "Colla della Croce from Andonno safety information",
       "url": "safety.json",
       "bytes": 1584,
-      "sha256": "34addaf2b6afe4e50a85f9427406aff758c280bb09f0c5e60e53effc9c303524"
+      "sha256": "8d71a0aa290ba134c55000f7835134e161ce1857e6dd6d55e35f9898b5eb57fb"
     }
   ]
 }

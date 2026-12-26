@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-pian-dei-sali-alpe-laurenzo",
   "name": "Alpe Laurenzo from Pian dei Sali",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:42:20.708Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.879Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 190697,
+  "packageBytes": 190698,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10727,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Laurenzo from Pian dei Sali safety information",
       "url": "safety.json",
-      "bytes": 1615,
-      "sha256": "9cd45ec1a4cfadb324683c15c03a83b5c946e18d89cfbc794e81607e6e6329b5"
+      "bytes": 1616,
+      "sha256": "f5d2c5d4f95d914fc764243b3cd6236dbf2bd96fb94f6ca8cc214aacdef408f2"
     }
   ]
 }

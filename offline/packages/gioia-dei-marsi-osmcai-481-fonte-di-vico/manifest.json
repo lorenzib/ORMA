@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "gioia-dei-marsi-osmcai-481-fonte-di-vico",
   "name": "Fonte di Vico from Casali d'Aschi",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:47:42.742Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.970Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 301716,
+  "packageBytes": 301347,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.95933,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fonte di Vico from Casali d'Aschi safety information",
       "url": "safety.json",
-      "bytes": 2307,
-      "sha256": "d06dd95a02974906d9e11d337f506652a86fa6c3d32bb8f951f5f5908a6c749a"
+      "bytes": 1938,
+      "sha256": "a636a87c599d210ea924500f6d70e6661ad89636be2ee87b371628d91c3fbe5e"
     }
   ]
 }

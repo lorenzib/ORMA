@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-san-damiano-macra-san-mauro",
   "name": "San Mauro from San Damiano Macra",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:35:04.169Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.727Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 364979,
+  "packageBytes": 364906,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.4852,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Mauro from San Damiano Macra safety information",
       "url": "safety.json",
-      "bytes": 1719,
-      "sha256": "499091ebb54ab4e34517b8873c3c2ac5fc87986a4e5b8a925b232342e9f2fc62"
+      "bytes": 1646,
+      "sha256": "8ca2f613a05221be09a851896361ccbb946d89f778e739d0ebcc206d9ebf0fd3"
     }
   ]
 }

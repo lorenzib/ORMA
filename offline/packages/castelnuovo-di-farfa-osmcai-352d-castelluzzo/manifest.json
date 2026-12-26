@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "castelnuovo-di-farfa-osmcai-352d-castelluzzo",
   "name": "Castelluzzo from Piscine di Farfa",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T19:06:02.976Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.052Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 210851,
+  "packageBytes": 210482,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.22347,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Castelluzzo from Piscine di Farfa safety information",
       "url": "safety.json",
-      "bytes": 1697,
-      "sha256": "f22e516a7407eb95e7ad67e66d1b5260c65c70ef4f38e210a88ab0a8b17ee877"
+      "bytes": 1328,
+      "sha256": "3482140bb62b5e7cfa8936d01bb75b4c69f4745669c8221cd44a62d08b4485fd"
     }
   ]
 }

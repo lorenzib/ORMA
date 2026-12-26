@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mondaro-roccolo-di-san-zeno",
   "name": "Roccolo di San Zeno from Mondaro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:26.392Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.483Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 787962,
+  "packageBytes": 787963,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77025,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccolo di San Zeno from Mondaro safety information",
       "url": "safety.json",
-      "bytes": 2015,
-      "sha256": "9ef463aa0c27259a5ac151e43f790995fca588a9f418eb7a408a377d1cc2eb29"
+      "bytes": 2016,
+      "sha256": "3c04a700c2884d2cc710c0e54b347524df380700d17bcd959f5c39bc0e876a48"
     }
   ]
 }

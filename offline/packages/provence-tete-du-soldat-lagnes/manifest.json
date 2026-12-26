@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tete-du-soldat-lagnes",
   "name": "Tête du Soldat and Mur de la Peste loop from Lagnes",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:06:40.894Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.111Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 873364,
+  "packageBytes": 873365,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.88268,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tête du Soldat and Mur de la Peste loop from Lagnes safety information",
       "url": "safety.json",
-      "bytes": 2885,
-      "sha256": "db70e6708f406b25fd336e58626d0e7bedaf2cac1a1481ff5835dddf3e837fdb"
+      "bytes": 2886,
+      "sha256": "2eb686bb5c06fc0373471bb6b0670535dc32f2fd3eb81ed8f15375b8762d8ce4"
     }
   ]
 }

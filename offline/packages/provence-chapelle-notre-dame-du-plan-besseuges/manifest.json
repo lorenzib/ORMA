@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-notre-dame-du-plan-besseuges",
   "name": "Chapelle Notre-Dame-du-Plan from the Hameau de Besseuges",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:20:20.443Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.575Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 371361,
@@ -233,7 +233,7 @@
       "label": "Chapelle Notre-Dame-du-Plan from the Hameau de Besseuges safety information",
       "url": "safety.json",
       "bytes": 2685,
-      "sha256": "75fa313af8ea0cb766a42b79f1cc04d291c7a9958d9fec20077b980d4a1fb971"
+      "sha256": "a85a1d4e255cf59ac5d246994f9e2d72fdddfa33f1194fbc73280ea29d4778f1"
     }
   ]
 }

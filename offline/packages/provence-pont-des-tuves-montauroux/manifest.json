@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-pont-des-tuves-montauroux",
   "name": "Pont des Tuves loop from the Montauroux stadium",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:38:39.855Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.153Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408972,
+  "packageBytes": 408973,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.62289,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pont des Tuves loop from the Montauroux stadium safety information",
       "url": "safety.json",
-      "bytes": 2971,
-      "sha256": "bc99a8c0a042c960a7cb3668195ce297259a26506056a08cf6a1f07022b79e86"
+      "bytes": 2972,
+      "sha256": "31df6dc333efde444e287117f19ac26a0e340c88d71664a4efaa03b4ddf4452e"
     }
   ]
 }

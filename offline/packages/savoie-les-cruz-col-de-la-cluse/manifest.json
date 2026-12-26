@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-cruz-col-de-la-cluse",
   "name": "Col de la Cluse from Les Cruz",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:06:19.491Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.888Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 306949,
+  "packageBytes": 306950,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.44261,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de la Cluse from Les Cruz safety information",
       "url": "safety.json",
-      "bytes": 1576,
-      "sha256": "b0236c1eb0483cc0920e0ea6322bb47b2449ac4c50ed845e5056d41bd4147ff8"
+      "bytes": 1577,
+      "sha256": "cbbce3c87385c40b8813dfcc89168c7d2cd87acc0df6f2b3e0f6273514b0303c"
     }
   ]
 }

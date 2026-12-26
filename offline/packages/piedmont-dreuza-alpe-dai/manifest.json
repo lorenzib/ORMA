@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-dreuza-alpe-dai",
   "name": "Alpe Dai from Dreuza",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:23:52.235Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.702Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 396570,
+  "packageBytes": 396571,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19502,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Dai from Dreuza safety information",
       "url": "safety.json",
-      "bytes": 1545,
-      "sha256": "a6af82fddbc230b6ff31b0a26dfa29b3dbf6923e0a2c44c18807c451e3e41dfa"
+      "bytes": 1546,
+      "sha256": "4be96604528f60771dec76224829a0099a63a71d3b0f11283c3c1d7063b3c2fd"
     }
   ]
 }

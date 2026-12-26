@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-grand-tour-de-lours-saint-raphael",
   "name": "Pic de l’Ours and Dent de l’Ours loop from Le Trayas",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T22:11:32.757Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.255Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 454580,
+  "packageBytes": 454581,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.46644,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pic de l’Ours and Dent de l’Ours loop from Le Trayas safety information",
       "url": "safety.json",
-      "bytes": 3194,
-      "sha256": "07848b464cd614b14f5b1cd20da77ca7d64f3dc7e3893e7cc62b7f372604984e"
+      "bytes": 3195,
+      "sha256": "ca408cfc6040d2c7cb6ca4395a85a3d9f69f604badf0710443f172a01ab9ff9a"
     }
   ]
 }

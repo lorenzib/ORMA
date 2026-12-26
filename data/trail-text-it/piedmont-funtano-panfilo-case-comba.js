@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Funtano Panfìlo, Chiomonte, where waymarked path 817B starts": "Funtano Panfìlo, Chiomonte, dove parte il sentiero 817B",
-  "Route map of Case Comba from Funtano Panfìlo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Funtano Panfìlo alle Case Comba: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow edged with conifers below snowy mountains": "Un prato verde bordato di conifere sotto montagne innevate",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Funtano Panfìlo (Chiomonte), at about 843 m. The red and white signs for waymarked path 817B start here.": "Parti da Funtano Panfìlo (Chiomonte), a circa 843 m. Qui partono i segnavia bianco-rossi del sentiero 817B.",
   "Follow the signs for waymarked path 817B past Case Vie Fourche and Clot Archer to Case Comba. Come back the same way.": "Segui i segnavia del sentiero 817B passando per Case Vie Fourche e Clot Archer fino alle Case Comba. Torna per la stessa via.",
   "Waymarked path 817B signs at Funtano Panfìlo; Case Vie Fourche; Clot Archer; Case Comba; back the same way.": "Segnavia del sentiero 817B a Funtano Panfìlo; Case Vie Fourche; Clot Archer; Case Comba; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows at Case S. Peire above Chiomonte, near the walk": "I prati delle Case S. Peire a Chiomonte, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-viera-superiore-chiesa-di-san-giovanni",
   "name": "Bocchetta di Noveis from Viera Superiore",
-  "version": "2026.12.25-beta.2",
-  "generatedAt": "2026-12-25T18:21:23.768Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.876Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 419420,
@@ -233,7 +233,7 @@
       "label": "Bocchetta di Noveis from Viera Superiore safety information",
       "url": "safety.json",
       "bytes": 1650,
-      "sha256": "9e0062f60034cb41e51b6e6ad2146002f59d78761cd1b0ba94248bc87c23b39e"
+      "sha256": "8d0dafe924cedc1ace111b6ac53d9e58fd7cee333b0f135a7e3da61a07a2eaef"
     }
   ]
 }

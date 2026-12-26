@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "norma-osmcai-704-sella-dell-ardigheta",
   "name": "Sella dell'Ardigheta from Ospedaletto",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:10:34.424Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.240Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 352386,
@@ -233,7 +233,7 @@
       "label": "Sella dell'Ardigheta from Ospedaletto safety information",
       "url": "safety.json",
       "bytes": 2233,
-      "sha256": "9d32d5ab95d2a3c1c5e8f21ada81ed81716c854cd6dcf0c0eb7107e0a86115e3"
+      "sha256": "8e1053e32b41ffe4be0e3dffff710f1b1b7258a7e1da5c34e41b8379f9040d1b"
     }
   ]
 }

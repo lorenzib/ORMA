@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-saint-etienne-maison-du-fondeur",
   "name": "Chapelle Saint-Étienne de Gréolières from the Maison du Fondeur",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:34:16.677Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.250Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 618879,
+  "packageBytes": 618880,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.79521,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chapelle Saint-Étienne de Gréolières from the Maison du Fondeur safety information",
       "url": "safety.json",
-      "bytes": 2706,
-      "sha256": "2df8539b2c2b223c0d8b44e320a898451fd2060bd92d4fe923e07b6c9b5dd6ba"
+      "bytes": 2707,
+      "sha256": "e295d0159f1ac982f0cee8db07752260ea77a1fe6008f553c6d12e0d1ea373dd"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-plassacu-le-roche-loop",
   "name": "Le Roche from Plassacù",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:04:45.470Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.971Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 451180,
+  "packageBytes": 451181,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.24148,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Roche from Plassacù safety information",
       "url": "safety.json",
-      "bytes": 1704,
-      "sha256": "66f1e7e9feb8198cf96ef966bddae179a707f50fbdd01b32014fc55df717c23d"
+      "bytes": 1705,
+      "sha256": "c986b6d97095db6037ebc9e0d0c4ab658f2e0d979155a0cae16690f21b0ca9c0"
     }
   ]
 }

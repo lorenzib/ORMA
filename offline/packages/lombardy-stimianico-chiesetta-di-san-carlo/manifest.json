@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-stimianico-chiesetta-di-san-carlo",
   "name": "Chiesetta di San Carlo from Stimianico",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:41:46.254Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.147Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1080276,
+  "packageBytes": 1080277,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83958,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesetta di San Carlo from Stimianico safety information",
       "url": "safety.json",
-      "bytes": 1666,
-      "sha256": "edf83b26e067e4a8a73d8208c4c21cd52dc288c8012d80fab5d05fe3f46695a2"
+      "bytes": 1667,
+      "sha256": "241bd3a14d43779a5c2a1c8c0fe06c5a8a018f2cca808e318ac0b6bab828d9cc"
     }
   ]
 }

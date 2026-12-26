@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-col-croce-chiesa-di-sant-antonio-abate",
   "name": "Chiesa di Sant'Antonio Abate from Col Croce",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:05:33.510Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.831Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 502496,
+  "packageBytes": 502423,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70358,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Antonio Abate from Col Croce safety information",
       "url": "safety.json",
-      "bytes": 1682,
-      "sha256": "c78c203f87bb00b08350b46d1f494337d6df446f741b37ea10cd34b2e40d1934"
+      "bytes": 1609,
+      "sha256": "ae55f3825218c7cbaa887e5dc32677241dc388f666be5770ba4bbccb53a5821d"
     }
   ]
 }

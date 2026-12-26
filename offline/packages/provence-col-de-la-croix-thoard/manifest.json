@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-la-croix-thoard",
   "name": "Col de la Croix from Thoard",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:57:08.813Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.952Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 351898,
@@ -233,7 +233,7 @@
       "label": "Col de la Croix from Thoard safety information",
       "url": "safety.json",
       "bytes": 2345,
-      "sha256": "a87a671e5131c37a1e96c5eb69a05bef1bb5bbb1430227ca8dcabc69cfec90f7"
+      "sha256": "d80a8ccf1cb8965378c4f231035809b12ba1691030165b118851b5a759a3b80d"
     }
   ]
 }

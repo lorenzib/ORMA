@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-masun-dosso-della-foppa",
   "name": "Dosso della Foppa from Masùn",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:46:45.867Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.804Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 399992,
+  "packageBytes": 399993,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18529,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dosso della Foppa from Masùn safety information",
       "url": "safety.json",
-      "bytes": 2075,
-      "sha256": "2d9b55cf043f272f79ed9a209fd5438d4f39d1343bca766bd72e499818b76037"
+      "bytes": 2076,
+      "sha256": "18e170ef0b6133a239f1256a4f2471f1d33c5956ecaaff5375171f9e05b20647"
     }
   ]
 }

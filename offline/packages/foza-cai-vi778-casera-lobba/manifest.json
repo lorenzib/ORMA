@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "foza-cai-vi778-casera-lobba",
   "name": "Casera Lobba from Lebo di Valstagna",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:14:46.754Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.799Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 465958,
@@ -233,7 +233,7 @@
       "label": "Casera Lobba from Lebo di Valstagna safety information",
       "url": "safety.json",
       "bytes": 1793,
-      "sha256": "e336e1b596fade1f704e6499faeb7eeadc196cee007a2fa029db5b20633840b9"
+      "sha256": "5775f17f164140cda97e039ee852a2b0e12b14816738f29a13c8e84df039481a"
     }
   ]
 }

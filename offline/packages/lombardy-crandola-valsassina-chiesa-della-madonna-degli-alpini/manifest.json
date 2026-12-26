@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-crandola-valsassina-chiesa-della-madonna-degli-alpini",
   "name": "Chiesa della Madonna degli Alpini from Crandola Valsassina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:40.639Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.730Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 611244,
+  "packageBytes": 611245,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01552,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa della Madonna degli Alpini from Crandola Valsassina safety information",
       "url": "safety.json",
-      "bytes": 2134,
-      "sha256": "46d4a414cb2c0ed5daffb6ce740faa794e485bba814999f3de3930cb159ee51f"
+      "bytes": 2135,
+      "sha256": "6b101782ca81534d6c0a0eba1a2dc5263e89835a2802555fe6be37d5182ac83f"
     }
   ]
 }

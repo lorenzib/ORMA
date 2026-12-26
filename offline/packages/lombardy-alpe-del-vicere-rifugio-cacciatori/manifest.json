@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-del-vicere-rifugio-cacciatori",
   "name": "Praa Sciresöö from Alpe del Vicerè",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.413Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.668Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 299099,
+  "packageBytes": 299026,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81821,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Praa Sciresöö from Alpe del Vicerè safety information",
       "url": "safety.json",
-      "bytes": 1780,
-      "sha256": "e97a5526a5a09388514bff7194930bd933630cd8b8da8e79b6f8880b43482781"
+      "bytes": 1707,
+      "sha256": "e32a10a3e1ea7538caca20438ef6307b2bd09cdbcce62dc3c18ac2749a7f321e"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-gregorio-punta-alta",
   "name": "Punta Alta from San Gregorio",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:43:27.673Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.933Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 464942,
+  "packageBytes": 464869,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68076,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Punta Alta from San Gregorio safety information",
       "url": "safety.json",
-      "bytes": 2047,
-      "sha256": "3f90d671972cd5b4fb9fbda149fc7a2a8934e25019f5b5d81f9d7f3cac2f5ba9"
+      "bytes": 1974,
+      "sha256": "84f0abad07c962f9593226e85b22d7ec277f03d996d3d876592412f1b62e8638"
     }
   ]
 }

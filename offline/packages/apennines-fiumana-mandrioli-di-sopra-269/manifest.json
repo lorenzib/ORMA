@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-fiumana-mandrioli-di-sopra-269",
   "name": "Mandrioli di Sopra from Fiumana",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:03:21.811Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.008Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 670081,
+  "packageBytes": 670082,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.90992,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mandrioli di Sopra from Fiumana safety information",
       "url": "safety.json",
-      "bytes": 1939,
-      "sha256": "7a367c11051e03ad9cba585e1a67d37b4b7e7d51ef6812621e1f6264cf4f759a"
+      "bytes": 1940,
+      "sha256": "9b965fc273e9bd947af7729fe075a0fca5d0cd753e06f6af4f8bf2fc9e459c06"
     }
   ]
 }

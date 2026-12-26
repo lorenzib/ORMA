@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piani-d-erna-palazzetto",
   "name": "Palazzetto from Piani d'Erna",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:46.198Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.647Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 384594,
+  "packageBytes": 384595,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85452,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Palazzetto from Piani d'Erna safety information",
       "url": "safety.json",
-      "bytes": 2042,
-      "sha256": "210c1c85cf0d8f32916f29d6148fb29fba87660c268dc6406b7fca5d1e3f874c"
+      "bytes": 2043,
+      "sha256": "a0b65295918cb740900020ff9ad77678999975a31295c0662e3091bb41978608"
     }
   ]
 }

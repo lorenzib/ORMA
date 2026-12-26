@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-saint-jean-villars",
   "name": "Chapelle Saint-Jean loop from Villars-sur-Var",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:36:59.226Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.845Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 397329,
@@ -233,7 +233,7 @@
       "label": "Chapelle Saint-Jean loop from Villars-sur-Var safety information",
       "url": "safety.json",
       "bytes": 3112,
-      "sha256": "aa0e9dfe06145047d3c2e929c2fa45733cb8f93a6c74ee68698b9f9888b843a8"
+      "sha256": "d01a8d9c698e29725b149d6a44c26bc4f99b2fa7f0d795a4dd19ea9ae2ad5b52"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-le-prese-alpe-cup",
   "name": "Alpe Cup from Le Prese",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:28:20.961Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.427Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 279120,
+  "packageBytes": 279121,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26578,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Cup from Le Prese safety information",
       "url": "safety.json",
-      "bytes": 2021,
-      "sha256": "268c6e8f15a20c6533e7a09d7f76828cee3c56350da04f885d8aab7724045c25"
+      "bytes": 2022,
+      "sha256": "7049e5a62a634cc00b611d3b941dc1edc4e870c3b4aa32f430bf508ee124d04d"
     }
   ]
 }

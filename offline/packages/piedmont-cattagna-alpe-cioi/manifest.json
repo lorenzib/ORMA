@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-cattagna-alpe-cioi",
   "name": "Alpe Ciöi from Cattagna",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:51:27.404Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.289Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 327955,
+  "packageBytes": 327956,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19319,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Ciöi from Cattagna safety information",
       "url": "safety.json",
-      "bytes": 1557,
-      "sha256": "881f8d687d5f029de620bccb4be4fa26c5f3beef66cae08d6acdc5c05e59132e"
+      "bytes": 1558,
+      "sha256": "12bc8944d7de888ca69292d80b6556954c574e179d60117ad72d449940f394db"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-la-rouerie-l-escale",
   "name": "La Rouerie loop from L’Escale",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:14:20.073Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.419Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 832077,
@@ -233,7 +233,7 @@
       "label": "La Rouerie loop from L’Escale safety information",
       "url": "safety.json",
       "bytes": 2223,
-      "sha256": "62545a4c402c7397dd3cb63777644271e77e45fb317a0bee06e8597d5beed7bb"
+      "sha256": "f1b9acbe7880206cab07bf7385af41c7326ed9cab6aec03fa4c8adee321c7300"
     }
   ]
 }

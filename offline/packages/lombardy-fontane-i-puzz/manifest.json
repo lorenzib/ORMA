@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fontane-i-puzz",
   "name": "I Püzz from Fontàne",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:23:55.072Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.708Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 822249,
@@ -233,7 +233,7 @@
       "label": "I Püzz from Fontàne safety information",
       "url": "safety.json",
       "bytes": 2322,
-      "sha256": "726c9e0c29126800926d5bcab3dff2d2840da773595c3472348b52c27fdf2908"
+      "sha256": "ee6a77d71e6f27bac269dfe1f7a820d2dee295ada2a2c39825258b655f35470c"
     }
   ]
 }

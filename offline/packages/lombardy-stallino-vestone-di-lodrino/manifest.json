@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-stallino-vestone-di-lodrino",
   "name": "Vestone di Lodrino from Stallino",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:25.757Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.481Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 519282,
+  "packageBytes": 519209,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72728,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vestone di Lodrino from Stallino safety information",
       "url": "safety.json",
-      "bytes": 1698,
-      "sha256": "457f2a4ca37e581efcdb319de4c35822e688efd297c158cc95fe9b1eae4d5371"
+      "bytes": 1625,
+      "sha256": "c6862a6d9e8386dc8e4b52efc47af6570ba491f5614ecb21da946f125c4a5e2c"
     }
   ]
 }

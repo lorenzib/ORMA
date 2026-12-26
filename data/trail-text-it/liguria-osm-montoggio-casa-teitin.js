@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.1 km of path QZ4 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 3,1 km del sentiero QZ4 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Montoggio, where path QZ4 starts": "Montoggio, dove parte il sentiero QZ4",
-  "Route map of Montoggio to Casa Teitin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montoggio alla Casa Teitin: il tracciato e la salita, disegnati da ORMA",
+  "A village in a valley between dark wooded hills under a cloudy sky": "Un paese in una valle tra colline boscose sotto un cielo nuvoloso",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Montoggio. Path QZ4 starts here: follow its red and white waymarks.": "Parti da Montoggio. Il sentiero QZ4 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path QZ4 to Casa Teitin. Come back the same way.": "Segui i segnavia del sentiero QZ4 fino alla Casa Teitin. Torna per la stessa via.",
   "Path QZ4 waymarks from Montoggio; Casa Teitin; back the same way.": "Segnavia del sentiero QZ4 da Montoggio; Casa Teitin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montoggio and the wooded hills around it, near the walk": "Montoggio e le colline boscose intorno, vicino al percorso"
 });

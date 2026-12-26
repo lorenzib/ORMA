@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pagnano-chiesetta-della-buona-morte",
   "name": "Chiesetta della Buona Morte from Pagnano",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:06.339Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.097Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 777412,
+  "packageBytes": 777413,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85984,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesetta della Buona Morte from Pagnano safety information",
       "url": "safety.json",
-      "bytes": 1995,
-      "sha256": "01f0aead6c8b44c96aa9b50f4092248565b8e39312d7c6baedc761cadd6bdfa3"
+      "bytes": 1996,
+      "sha256": "183f85fa0cd608a514c7e5d02018ab3637eb680b534181bc66fdc70a7bb71fa9"
     }
   ]
 }

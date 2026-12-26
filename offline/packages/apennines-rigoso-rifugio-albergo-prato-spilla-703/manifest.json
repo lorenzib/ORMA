@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-rigoso-rifugio-albergo-prato-spilla-703",
   "name": "Rifugio Albergo Prato Spilla from Rigoso",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:38:08.033Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.151Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 512814,
@@ -233,7 +233,7 @@
       "label": "Rifugio Albergo Prato Spilla from Rigoso safety information",
       "url": "safety.json",
       "bytes": 2102,
-      "sha256": "115ca35684c61af7b2d3741cac1019fbeddc65fecd5fd3b133d4cab85f2e8277"
+      "sha256": "fbc80c5cf1a51f08dd8eeb87527b1d0a16aabc60c2d1b3a025effc9bd28aba74"
     }
   ]
 }

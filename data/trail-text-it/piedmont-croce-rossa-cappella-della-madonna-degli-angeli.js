@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 34% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Croce Rossa, Valgioie, where waymarked path 561 starts": "Croce Rossa, Valgioie, dove parte il sentiero 561",
-  "Route map of Cappella della Madonna degli Angeli from Croce Rossa: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Croce Rossa alla Cappella della Madonna degli Angeli: il tracciato e la salita, disegnati da ORMA",
+  "An abbey on a wooded summit above a wide valley with mountains at dusk": "Un’abbazia su una cima boscosa sopra un’ampia valle con le montagne al tramonto",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Croce Rossa (Valgioie), at about 859 m. The red and white signs for waymarked path 561 start here.": "Parti dalla Croce Rossa (Valgioie), a circa 859 m. Qui partono i segnavia bianco-rossi del sentiero 561.",
   "Follow the signs for waymarked path 561 past Colle della Croce Nera, Basinatto, Cappella della Madonna della Neve and Borgata Pian Pomè to Cappella della Madonna degli Angeli. Come back the same way.": "Segui i segnavia del sentiero 561 passando per Colle della Croce Nera, Basinatto, Cappella della Madonna della Neve e Borgata Pian Pomè fino alla Cappella della Madonna degli Angeli. Torna per la stessa via.",
   "Waymarked path 561 signs at Croce Rossa; Colle della Croce Nera; Basinatto; Cappella della Madonna della Neve; Borgata Pian Pomè; Cappella della Madonna degli Angeli; back the same way.": "Segnavia del sentiero 561 alla Croce Rossa; Colle della Croce Nera; Basinatto; Cappella della Madonna della Neve; Borgata Pian Pomè; Cappella della Madonna degli Angeli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Sacra di San Michele on its summit, seen from the air, near the walk": "La Sacra di San Michele sulla sua cima, vista dall’alto, vicino al percorso"
 });

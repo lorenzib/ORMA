@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-croce-monti-nava",
   "name": "Monti Nava from Croce",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:15.535Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.315Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1756379,
+  "packageBytes": 1756306,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99859,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monti Nava from Croce safety information",
       "url": "safety.json",
-      "bytes": 2018,
-      "sha256": "5019c0a4c0cd08c1579c6069c60e9206deb8675c44f0f054695be3be47c9cab3"
+      "bytes": 1945,
+      "sha256": "895e9d209d1b70ebcb1fe3537ac9f305dae63c96362571833bd968483e95b6e1"
     }
   ]
 }

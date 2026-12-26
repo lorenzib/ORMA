@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Caldane, Casteldelfino, where waymarked path U07A starts": "Caldane, Casteldelfino, dove parte il sentiero U07A",
   "Route map of Caldane to the path U07 junction near Sant'Eusebio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caldane al bivio col sentiero U07 presso Sant'Eusebio: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Caldane (Casteldelfino), at about 1,184 m. The red and white signs for waymarked path U07A start here.": "Parti da Caldane (Casteldelfino), a circa 1.184 m. Qui partono i segnavia bianco-rossi del sentiero U07A.",
   "Follow the signs for waymarked path U07A to the path U07 junction near Sant'Eusebio. Come back the same way.": "Segui i segnavia del sentiero U07A fino al bivio col sentiero U07 presso Sant'Eusebio. Torna per la stessa via.",
   "Waymarked path U07A signs at Caldane; the path U07 junction near Sant'Eusebio; back the same way.": "Segnavia del sentiero U07A a Caldane; bivio col sentiero U07 presso Sant'Eusebio; ritorno per la stessa via.",

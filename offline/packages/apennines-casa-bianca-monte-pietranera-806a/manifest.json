@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-casa-bianca-monte-pietranera-806a",
   "name": "Monte Pietranera from Casa Bianca",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:04:19.525Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.118Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 420707,
@@ -233,7 +233,7 @@
       "label": "Monte Pietranera from Casa Bianca safety information",
       "url": "safety.json",
       "bytes": 1638,
-      "sha256": "17d5c2f82b9c84cfb29e92a1cfb9340b142027b33fc09f1a96e0a6876c9bad5a"
+      "sha256": "e01a9f42f9ce2f30748e39d6d0a071f5c18344eec210308e51017ddc01aed556"
     }
   ]
 }

@@ -2,9 +2,11 @@
 // sentence itself (DoloPawsI18n.phrase). Loaded by i18n.js for Italian readers only.
 // A sentence missing here shows in English. scripts/check-i18n-phrases.js lists them.
 window.ORMA_PHRASES_IT = {
+  "Cars need a ticket to drive up to Lago di Giacopiane: visitors buy a day ticket online (Geoticket) or at the Borzonasca town offices, €5 in 2026. The road is closed to visitors during red weather, snow or wind alerts.": "Per salire in auto al Lago di Giacopiane serve un ticket: i visitatori acquistano il giornaliero online (Geoticket) o negli uffici del Comune di Borzonasca, 5 € nel 2026. L’accesso è vietato durante le allerte rosse per maltempo, neve o vento.",
   "Don’t count on water along the way. Carry enough for the whole walk.": "Non contare sull’acqua lungo il percorso. Portane abbastanza per tutta la passeggiata.",
   "A water point is on the map, but it may be dry. Carry enough for the whole walk.": "Sulla mappa c’è un punto acqua, ma potrebbe essere asciutto. Portane abbastanza per tutta la passeggiata.",
   "From the start it’s about {distance} on foot and {climb} m up to the walk. This is not included in the walk’s figures.": "Dalla partenza al percorso sono circa {distance} a piedi e {climb} m di salita. Non sono inclusi nei dati del percorso.",
+  "In {month} cars need a ticket to drive up to Lago di Giacopiane.": "In {month} per salire in auto al Lago di Giacopiane serve un ticket.",
   "No water on the map. Carry enough for the whole walk.": "Nessun punto acqua sulla mappa. Portane abbastanza per tutta la passeggiata.",
   "No water on the way. Carry about 0.5 l per 10 kg of dog on a warm day.": "Niente acqua lungo il percorso. Porta circa 0,5 l ogni 10 kg di cane nelle giornate calde.",
   "Up to {temp} °C today. Keep rests short, dry your dog off, and bring a coat for a small or short-haired dog.": "Oggi fino a {temp} °C. Fai soste brevi, asciuga il cane e porta un cappottino se è piccolo o a pelo corto.",

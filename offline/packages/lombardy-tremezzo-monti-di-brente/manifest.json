@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tremezzo-monti-di-brente",
   "name": "Monti di Brente from Tremezzo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:05:40.773Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.845Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1774345,
+  "packageBytes": 1774272,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97806,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monti di Brente from Tremezzo safety information",
       "url": "safety.json",
-      "bytes": 1737,
-      "sha256": "b9259721a2a32d9727a91ee8cc260e59aae89e6bf29fd31e86e3f2a28ae7770f"
+      "bytes": 1664,
+      "sha256": "d2ac80d27b8d4dcf13029809f135ffe4a895f138670f09242166aefa09d6afca"
     }
   ]
 }

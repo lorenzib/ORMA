@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-pieux-les-praz",
   "name": "Les Praz from Les Pieux",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:13:42.411Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.922Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 416370,
+  "packageBytes": 416371,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79025,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Praz from Les Pieux safety information",
       "url": "safety.json",
-      "bytes": 1575,
-      "sha256": "6201fb77bff74ec96248d72551393c37ab4a048c399bb7c6ca05cc32a9bf7e2b"
+      "bytes": 1576,
+      "sha256": "a994c641a219b4d289828dace290f3dcc64be37e57d6ff08967317c857d256bf"
     }
   ]
 }

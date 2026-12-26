@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-michele-sopracornola",
   "name": "Sopracornola from San Michele",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:06:11.589Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.701Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 838932,
+  "packageBytes": 838859,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77166,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sopracornola from San Michele safety information",
       "url": "safety.json",
-      "bytes": 1677,
-      "sha256": "714497111c8cba96c6faaa8fcf7b6f431d855c1b2c371e450821cc3317f51ccc"
+      "bytes": 1604,
+      "sha256": "f851c2990bb89b8a7a9e9e6e2b2aabb9f2bbf89b9775bd6de1af97eca1165245"
     }
   ]
 }

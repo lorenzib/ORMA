@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "acciano-osmcai-22-chiesa-di-sant-erasmo",
   "name": "Chiesa di Sant'Erasmo from Succiano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:24:02.536Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.494Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 397593,
+  "packageBytes": 397432,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.1988,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Erasmo from Succiano safety information",
       "url": "safety.json",
-      "bytes": 2417,
-      "sha256": "101afbbb395b9ed563b3d4aee62c165907c9ea872b4604a8908ec524f71adc97"
+      "bytes": 2256,
+      "sha256": "36cf881b0892953a7600b9ff72715a8079ea264b20a93ab1fd4143ddfb9957d8"
     }
   ]
 }

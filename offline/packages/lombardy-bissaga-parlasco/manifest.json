@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bissaga-parlasco",
   "name": "Parlasco from Bissaga",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:34:51.478Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.129Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 363654,
+  "packageBytes": 363581,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01503,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Parlasco from Bissaga safety information",
       "url": "safety.json",
-      "bytes": 1675,
-      "sha256": "4c077029b5aa2342fc5be2776591902efb34ae14fd0fe9d0bb908054f093870e"
+      "bytes": 1602,
+      "sha256": "51f9c7adc2e96a13a805bf040c0485b64ad2f23c4a259835a5c6a34e64c8e572"
     }
   ]
 }

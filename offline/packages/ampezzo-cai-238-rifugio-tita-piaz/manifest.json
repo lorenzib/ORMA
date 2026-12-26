@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "ampezzo-cai-238-rifugio-tita-piaz",
   "name": "Sentiero degli Alpini loop from Rifugio Tita Piaz",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:46:54.180Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.597Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 506564,
@@ -233,7 +233,7 @@
       "label": "Sentiero degli Alpini loop from Rifugio Tita Piaz safety information",
       "url": "safety.json",
       "bytes": 2555,
-      "sha256": "14db88d78ffc77dbe6482157f08a57fedbdd6dcaba9cd838153ecc48851ef5c3"
+      "sha256": "ea31c60a8c461cb805133910cc2de74a801ec11532d4197442fea03b5b640b95"
     }
   ]
 }

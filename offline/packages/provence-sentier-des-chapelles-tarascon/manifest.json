@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-des-chapelles-tarascon",
   "name": "Sentier des chapelles loop from the Planet car park",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:40.033Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.198Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 636368,
@@ -233,7 +233,7 @@
       "label": "Sentier des chapelles loop from the Planet car park safety information",
       "url": "safety.json",
       "bytes": 3087,
-      "sha256": "320522013c0ac0bd83e5a7e6f3bcf7cb1346db92f3ff6f0a2fc7cfd0e470580e"
+      "sha256": "b8efa09c89002304815f4e1e21be3e0cac003381de5d30de23d3006b6b9771f3"
     }
   ]
 }

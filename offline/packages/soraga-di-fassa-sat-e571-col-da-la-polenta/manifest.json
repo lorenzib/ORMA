@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "soraga-di-fassa-sat-e571-col-da-la-polenta",
   "name": "Col da la Polenta from Sester - Frazione di Soraga",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:25:54.359Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.769Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 476591,
@@ -233,7 +233,7 @@
       "label": "Col da la Polenta from Sester - Frazione di Soraga safety information",
       "url": "safety.json",
       "bytes": 2668,
-      "sha256": "f97445b569c4a1e19b0464814503447f14d98d5a488f8ee2e7c2fa6deefeddf6"
+      "sha256": "cdea8d53aae8bfcd7a0350ce18a947a3a49bfd01bae691a73bfde4912e4051e5"
     }
   ]
 }

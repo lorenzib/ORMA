@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Anzino, Bannio Anzino, where waymarked path B11 starts": "Anzino, Bannio Anzino, dove parte il sentiero B11",
-  "Route map of Alpe Cresta di Mezzo from Anzino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Anzino all’Alpe Cresta di Mezzo: il tracciato e la salita, disegnati da ORMA",
+  "A small open wash house with a stone roof in a sunny woodland clearing": "Un piccolo lavatoio aperto con tetto in pietra in una radura soleggiata",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Anzino (Bannio Anzino), at about 687 m; there is a car park. The red and white signs for waymarked path B11 start here.": "Parti da Anzino (Bannio Anzino), a circa 687 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B11.",
   "Follow the signs for waymarked path B11 past Cappella della Resurrezione, Croso, Alpe Brigit and Alpe Rondirenco to Alpe Cresta di Mezzo. Come back the same way.": "Segui i segnavia del sentiero B11 passando per Cappella della Resurrezione, Croso, Alpe Brigit e Alpe Rondirenco fino all’Alpe Cresta di Mezzo. Torna per la stessa via.",
   "Waymarked path B11 signs at Anzino; Cappella della Resurrezione; Croso; Alpe Brigit; Alpe Rondirenco; Alpe Cresta di Mezzo; back the same way.": "Segnavia del sentiero B11 ad Anzino; Cappella della Resurrezione; Croso; Alpe Brigit; Alpe Rondirenco; Alpe Cresta di Mezzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An old stone wash house in the woods at Anzino, near the walk": "Un vecchio lavatoio in pietra nel bosco ad Anzino, vicino al percorso"
 });

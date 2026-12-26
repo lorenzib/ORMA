@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tournairet-granges-de-la-brasque",
   "name": "Tournairet loop from the Granges de la Brasque",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:06.988Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.339Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 320193,
@@ -233,7 +233,7 @@
       "label": "Tournairet loop from the Granges de la Brasque safety information",
       "url": "safety.json",
       "bytes": 3119,
-      "sha256": "98eabf6c17b6f20eb8a905a1b5b55f745e5ea4083b58438067b692ccb86586c4"
+      "sha256": "661e66583a2b11196566a0b8e119c01e864e5fa84f33619efb763348e72f0243"
     }
   ]
 }

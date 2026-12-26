@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Oratorio di Santa Agata, Campertogno, where waymarked path 287 starts": "Oratorio di Santa Agata, Campertogno, dove parte il sentiero 287",
-  "Route map of Alpe Ambrogione from Oratorio di Santa Agata: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Oratorio di Santa Agata all’Alpe Ambrogione: il tracciato e la salita, disegnati da ORMA",
+  "A small church on a rocky outcrop surrounded by dense woods": "Una piccola chiesa su uno sperone di roccia circondata dal bosco",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Oratorio di Santa Agata (Campertogno), at about 817 m; there is a car park. The red and white signs for waymarked path 287 start here.": "Parti dall’Oratorio di Santa Agata (Campertogno), a circa 817 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 287.",
   "Follow the signs for waymarked path 287 past Oratorio di Santa Agata, Cappella di Santa Marta, Cascinaccia and Alpe Selva to Alpe Ambrogione. Come back the same way.": "Segui i segnavia del sentiero 287 passando per Oratorio di Santa Agata, Cappella di Santa Marta, Cascinaccia e Alpe Selva fino all’Alpe Ambrogione. Torna per la stessa via.",
   "Waymarked path 287 signs at Oratorio di Santa Agata; Oratorio di Santa Agata; Cappella di Santa Marta; Cascinaccia; Alpe Selva; Alpe Ambrogione; back the same way.": "Segnavia del sentiero 287 all’Oratorio di Santa Agata; Oratorio di Santa Agata; Cappella di Santa Marta; Cascinaccia; Alpe Selva; Alpe Ambrogione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of the Madonna degli Angeli above Campertogno, near the walk": "La chiesa della Madonna degli Angeli a Campertogno, vicino al percorso"
 });

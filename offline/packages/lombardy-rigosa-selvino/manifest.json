@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rigosa-selvino",
   "name": "Selvino from Rigosa",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:47.014Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.293Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 534763,
+  "packageBytes": 534690,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78177,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Selvino from Rigosa safety information",
       "url": "safety.json",
-      "bytes": 1703,
-      "sha256": "d180200a0e5bbc7b7734d1f1920da63c2a58a8139f2e2e61a37c613763e6c7cb"
+      "bytes": 1630,
+      "sha256": "22cc4af4d54406d37ac5b01e7484e3dcc5250dcaaaa9677a11b630f34d2a1dfc"
     }
   ]
 }

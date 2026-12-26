@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ponte-maira-colle-ciarbonet",
   "name": "Colle Ciarbonet from Ponte Maira",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:51:39.407Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.297Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 403367,
+  "packageBytes": 403368,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.44887,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle Ciarbonet from Ponte Maira safety information",
       "url": "safety.json",
-      "bytes": 1720,
-      "sha256": "3b7430782abf206e9fd75e76caa87e26be1c7cda3813781a7997256dda1c0808"
+      "bytes": 1721,
+      "sha256": "e540119e00feef42552a041f0dad54267b7968cdbd105e40e8797dd5754d4bb1"
     }
   ]
 }

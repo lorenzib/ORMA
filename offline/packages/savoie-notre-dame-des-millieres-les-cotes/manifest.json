@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-notre-dame-des-millieres-les-cotes",
   "name": "Les Côtes from Notre-Dame-des-Millières",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:14:47.247Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.930Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 559572,
+  "packageBytes": 559498,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.60716,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Côtes from Notre-Dame-des-Millières safety information",
       "url": "safety.json",
-      "bytes": 1764,
-      "sha256": "30a436410bd638d7bb4fabb3bdf1409509aa3014a2398ab66b8f5a0be9314eba"
+      "bytes": 1690,
+      "sha256": "190946ef789aa3b0756dc6f59122ecc1312ef1a494104a630e79bc1fdcae880e"
     }
   ]
 }

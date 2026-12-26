@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tre-faggi-bocchetta-piazzacava",
   "name": "Bocchetta Piazzacava from Mulini",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.835Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.839Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 551378,
+  "packageBytes": 551379,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84463,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta Piazzacava from Mulini safety information",
       "url": "safety.json",
-      "bytes": 1692,
-      "sha256": "73a58ea4d163c86055c6b9de8c915a9f1674929e355cbf6c8c325f8d73e81199"
+      "bytes": 1693,
+      "sha256": "5509f8ab6542c38920339ca3f72ec357f93429e24a3e0783b6ca580443f30fc9"
     }
   ]
 }

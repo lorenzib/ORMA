@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-balzette-bivacco-ragu-249",
   "name": "Bivacco Ragu' from Balzette",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T15:08:04.278Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.976Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 673385,
+  "packageBytes": 673311,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.86702,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bivacco Ragu' from Balzette safety information",
       "url": "safety.json",
-      "bytes": 1741,
-      "sha256": "d5bd524fd8a12741bed8aa11305edfc19885db813056e2d1cf1421067944c793"
+      "bytes": 1667,
+      "sha256": "bb5607a0d94c76d2f5fb28da5849532a50d74e19ce083b6403a4f15cabb181b5"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-barzio-piazza-alta",
   "name": "Piazza Alta from Barzio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:37:28.757Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.502Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 640731,
+  "packageBytes": 640732,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.93805,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piazza Alta from Barzio safety information",
       "url": "safety.json",
-      "bytes": 1600,
-      "sha256": "29068de12208e887c214a8c045e32feea4073f16ab845159fde3481dffd1d9c5"
+      "bytes": 1601,
+      "sha256": "c03472941c13b12ff6597b9c30ecac883caf2178505d0321b91ad1bfb07d2313"
     }
   ]
 }
