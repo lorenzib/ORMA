@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-du-pre-de-thorame-ondres",
+  "distanceKm": 9.8,
+  "ascentM": 567,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1328
+    },
+    {
+      "km": 0.8,
+      "elev": 1295
+    },
+    {
+      "km": 1.5,
+      "elev": 1320
+    },
+    {
+      "km": 2.3,
+      "elev": 1325
+    },
+    {
+      "km": 3,
+      "elev": 1446
+    },
+    {
+      "km": 3.8,
+      "elev": 1623
+    },
+    {
+      "km": 4.5,
+      "elev": 1760
+    },
+    {
+      "km": 4.9,
+      "elev": 1782
+    },
+    {
+      "km": 5.1,
+      "elev": 1772
+    },
+    {
+      "km": 6,
+      "elev": 1631
+    },
+    {
+      "km": 6.6,
+      "elev": 1489
+    },
+    {
+      "km": 7.3,
+      "elev": 1336
+    },
+    {
+      "km": 8.1,
+      "elev": 1320
+    },
+    {
+      "km": 8.8,
+      "elev": 1325
+    },
+    {
+      "km": 9.6,
+      "elev": 1315
+    },
+    {
+      "km": 9.8,
+      "elev": 1328
+    }
+  ]
+}

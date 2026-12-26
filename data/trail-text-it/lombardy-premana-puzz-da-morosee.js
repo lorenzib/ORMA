@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Premana, where waymarked path 633 starts": "Premana, dove parte il sentiero 633",
-  "Route map of Püzz da Morosèe from Premana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Premana a Püzz da Morosèe: il tracciato e la salita, disegnati da ORMA",
+  "A distant village below steep wooded mountains under a blue sky": "Un paese in lontananza sotto ripidi monti boscosi e cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Premana, at about 1,016 m. The red and white signs for waymarked path 633 start here.": "Parti da Premana, a circa 1.016 m. Qui partono i segnavia bianco-rossi del sentiero 633.",
   "Follow the signs for waymarked path 633 past Chiesa di Sant’Antonio Abate, Cappella della Creghencìghe, Pezzapràa and Alpe Premaniga to Püzz da Morosèe. Come back the same way.": "Segui i segnavia del sentiero 633 passando per Chiesa di Sant’Antonio Abate, Cappella della Creghencìghe, Pezzapràa e Alpe Premaniga fino a Püzz da Morosèe. Torna per la stessa via.",
   "Waymarked path 633 signs at Premana; Chiesa di Sant’Antonio Abate; Cappella della Creghencìghe; Pezzapràa; Alpe Premaniga; Püzz da Morosèe; back the same way.": "Segnavia del sentiero 633 a Premana; Chiesa di Sant’Antonio Abate; Cappella della Creghencìghe; Pezzapràa; Alpe Premaniga; Püzz da Morosèe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Premana on its mountainside, near the walk": "Premana sul fianco della montagna, vicino al percorso"
 });

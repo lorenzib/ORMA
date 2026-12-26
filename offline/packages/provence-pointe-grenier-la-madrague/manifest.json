@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-pointe-grenier-la-madrague",
   "name": "Pointe Grenier from La Madrague",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:19.799Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.755Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 381215,
+  "packageBytes": 381137,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.15696,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pointe Grenier from La Madrague safety information",
       "url": "safety.json",
-      "bytes": 2771,
-      "sha256": "0d069cc456a114049eab71a8e0ea8213328f3b2bcc558f0a8c301115a040fa63"
+      "bytes": 2693,
+      "sha256": "4693a52771233c84876bd501a18e2634aacff67afb36ee06049785bb6ed1a65e"
     }
   ]
 }

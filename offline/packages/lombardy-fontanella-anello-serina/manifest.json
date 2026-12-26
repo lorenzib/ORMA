@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fontanella-anello-serina",
   "name": "Anello Serina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:52:37.865Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.050Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 654419,
+  "packageBytes": 654346,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87046,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Anello Serina safety information",
       "url": "safety.json",
-      "bytes": 1938,
-      "sha256": "f0656ad53d72b9a23e10d9131d5721c0c3057c08a71aae5d8faebcebbcb9acbc"
+      "bytes": 1865,
+      "sha256": "819a7d18f31b3c73ce2ba3ce68c83ff3990b1d3969b5469279dc764be3cb9834"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gronfaleggio-col-pedrino",
   "name": "Col Pedrino from Gronfaleggio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:46.895Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.144Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 814186,
@@ -233,7 +233,7 @@
       "label": "Col Pedrino from Gronfaleggio safety information",
       "url": "safety.json",
       "bytes": 1982,
-      "sha256": "b180f69aff3978b3049b6ab205bd14567081e1c71fe81937dabd18f1f7ee1f7f"
+      "sha256": "f072977b2448eb3a3708e1921d719f7c534339aa8d6a6f6936d50d02ac917117"
     }
   ]
 }

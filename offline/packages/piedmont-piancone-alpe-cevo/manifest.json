@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-piancone-alpe-cevo",
   "name": "Alpe Cevo from Piancone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:53.256Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.459Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 265341,
+  "packageBytes": 265268,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69735,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Cevo from Piancone safety information",
       "url": "safety.json",
-      "bytes": 1714,
-      "sha256": "4ba256774297657cd995527ddba60629eb880681cadc057a6bcd8ef30d13e331"
+      "bytes": 1641,
+      "sha256": "4e140cecf9872ab0a03009ced239a12ef6a27ffe714f3349e0dd959d2acc0ab0"
     }
   ]
 }

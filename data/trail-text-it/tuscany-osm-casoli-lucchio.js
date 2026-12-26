@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.9 km of path 386 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 3,9 km del sentiero 386 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Casoli, where path 386 starts": "Casoli, dove parte il sentiero 386",
-  "Route map of Casoli to Lucchio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casoli a Lucchio: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses on a steep wooded hillside with a rugged rocky mountain behind": "Case in pietra su un ripido pendio boscoso, con un’aspra montagna rocciosa dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Casoli. Path 386 starts here: follow its red and white waymarks.": "Parti da Casoli. Il sentiero 386 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 386 to Lucchio. Come back the same way.": "Segui i segnavia del sentiero 386 fino a Lucchio. Torna per la stessa via.",
   "Path 386 waymarks from Casoli; Lucchio; back the same way.": "Segnavia del sentiero 386 da Casoli; Lucchio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Lucchio below its ruined fortress, near the walk": "Il paese di Lucchio sotto la rocca in rovina, vicino al percorso"
 });

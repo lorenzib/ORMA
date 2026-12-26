@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazzatorre-torcola-vaga",
   "name": "Torcola Vaga from Piazzo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.850Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.277Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 396267,
+  "packageBytes": 396268,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98522,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Torcola Vaga from Piazzo safety information",
       "url": "safety.json",
-      "bytes": 2026,
-      "sha256": "3fd1643502ab67de0118e6dacefbb2658595d480f95f01ec542f0ae790d13d54"
+      "bytes": 2027,
+      "sha256": "771650f812c548201120c87498f6293602c6bec94c6b3793870fa92c4bff9319"
     }
   ]
 }

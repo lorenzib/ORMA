@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-colletta-grup-dal-todum",
   "name": "Grup dal Todum from Alpe Colletta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:36:38.084Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.773Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 399849,
+  "packageBytes": 399850,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97864,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Grup dal Todum from Alpe Colletta safety information",
       "url": "safety.json",
-      "bytes": 1703,
-      "sha256": "7bf2298279ef4185affe42d130526aec6b09d49b3e151db87c4a6016299034df"
+      "bytes": 1704,
+      "sha256": "b6628c45eccaa75ce2e1e61b8dbec2cd36940e4670fea69bd0423c574c9a54b3"
     }
   ]
 }

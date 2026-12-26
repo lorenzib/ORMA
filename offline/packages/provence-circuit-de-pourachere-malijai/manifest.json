@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-de-pourachere-malijai",
   "name": "Pourachère ridge from Malijai",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:59.062Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.518Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 802916,
@@ -233,7 +233,7 @@
       "label": "Pourachère ridge from Malijai safety information",
       "url": "safety.json",
       "bytes": 2728,
-      "sha256": "c40d7ae166232398df7d324ac59ee2ca5c8ebb260aee800ffa84a70cbb872278"
+      "sha256": "b9c94b7a11588e2fc30bd5c44217a5b16725caf064c149776f2241dbdb33d2c8"
     }
   ]
 }

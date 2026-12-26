@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-aurel-terre-de-lavande",
   "name": "Lavender country loop from Aurel",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:15:21.650Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.799Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 756585,
@@ -233,7 +233,7 @@
       "label": "Lavender country loop from Aurel safety information",
       "url": "safety.json",
       "bytes": 3076,
-      "sha256": "beb619245f18a9f764f568181a5a9cc9f3e87771740c953edb958b53070036ac"
+      "sha256": "711b7ea1a3eb18406bfeadbf90cb711270283c2b95e6327f645c970e7df7ba39"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-sommet-du-corbeau-la-tuiliere",
   "name": "Sommet du Corbeau from La Tuilière",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:58:02.576Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.571Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 330879,
@@ -233,7 +233,7 @@
       "label": "Sommet du Corbeau from La Tuilière safety information",
       "url": "safety.json",
       "bytes": 2486,
-      "sha256": "33cc5da5b0529c2dc95f46a32870d742e14916d876c8128f5c4dc440b73cf18e"
+      "sha256": "bd4724b7e19ff1d09a66778d591d3efc6ddac52214250ffa55c7a14e035a1caa"
     }
   ]
 }

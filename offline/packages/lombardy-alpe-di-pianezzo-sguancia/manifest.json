@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-di-pianezzo-sguancia",
   "name": "Sguancia from Alpe di Pianezzo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:49:36.114Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.017Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 371450,
+  "packageBytes": 371451,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85299,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sguancia from Alpe di Pianezzo safety information",
       "url": "safety.json",
-      "bytes": 1696,
-      "sha256": "3155078a1e014d1701d0ee630547e6303b4174b683319bc81ce8cec3b29d7d8a"
+      "bytes": 1697,
+      "sha256": "b82612c46aceed21ce0455bedc4cdf43ec36a868be100b55d8ff5c2faf2ed1d6"
     }
   ]
 }

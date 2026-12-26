@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-morensto-brichou",
+  "distanceKm": 3.7,
+  "ascentM": 391,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1416
+    },
+    {
+      "km": 0.3,
+      "elev": 1474
+    },
+    {
+      "km": 0.6,
+      "elev": 1575
+    },
+    {
+      "km": 0.9,
+      "elev": 1644
+    },
+    {
+      "km": 1.1,
+      "elev": 1716
+    },
+    {
+      "km": 1.4,
+      "elev": 1776
+    },
+    {
+      "km": 1.7,
+      "elev": 1789
+    },
+    {
+      "km": 1.8,
+      "elev": 1808
+    },
+    {
+      "km": 2,
+      "elev": 1794
+    },
+    {
+      "km": 2.2,
+      "elev": 1783
+    },
+    {
+      "km": 2.5,
+      "elev": 1733
+    },
+    {
+      "km": 2.8,
+      "elev": 1656
+    },
+    {
+      "km": 3.1,
+      "elev": 1594
+    },
+    {
+      "km": 3.4,
+      "elev": 1517
+    },
+    {
+      "km": 3.6,
+      "elev": 1426
+    },
+    {
+      "km": 3.7,
+      "elev": 1416
+    }
+  ]
+}

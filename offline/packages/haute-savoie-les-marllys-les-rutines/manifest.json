@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-les-marllys-les-rutines",
   "name": "Les Rutines from Les Marllys",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:48.413Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.866Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408207,
+  "packageBytes": 408208,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.09762,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Rutines from Les Marllys safety information",
       "url": "safety.json",
-      "bytes": 1720,
-      "sha256": "a32c0125103b329f97913358c3c818e15128b9375107c736926bee22b9b37686"
+      "bytes": 1721,
+      "sha256": "2bcfc73e857e4be9c7984a3e0ff09512e7307bf27b25cc65e24226bccf39f835"
     }
   ]
 }

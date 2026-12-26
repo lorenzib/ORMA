@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-combe-grasse-chalet-du-bout",
   "name": "Chalet du Bout from Combe Grasse",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:18.404Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.782Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 229835,
+  "packageBytes": 229836,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.32744,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chalet du Bout from Combe Grasse safety information",
       "url": "safety.json",
-      "bytes": 2078,
-      "sha256": "f93d1a5b6d9d49f8820af495ef8d5e5ae6778a51665a2279393f92f9846b9730"
+      "bytes": 2079,
+      "sha256": "c720d098642b4e23f571875f2f64a99452ea9b466a36ad2d9f9b5659616872cf"
     }
   ]
 }

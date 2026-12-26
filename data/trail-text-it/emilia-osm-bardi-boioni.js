@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Bardi, where path 803H starts": "Bardi, dove parte il sentiero 803H",
-  "Route map of Bardi to Boioni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bardi a Boioni: il tracciato e la salita, disegnati da ORMA",
+  "A castle on a rocky crag above stone houses and green trees.": "Un castello su uno sperone roccioso sopra case in pietra e alberi verdi.",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Bardi. Path 803H starts here: follow its red and white waymarks.": "Parti da Bardi. Il sentiero 803H parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 803H to Boioni. Come back the same way.": "Segui i segnavia del sentiero 803H fino a Boioni. Torna per la stessa via.",
   "Path 803H waymarks from Bardi; Boioni; back the same way.": "Segnavia del sentiero 803H da Bardi; Boioni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bardi castle above the village, near the walk": "Il castello di Bardi sopra il paese, vicino al percorso"
 });

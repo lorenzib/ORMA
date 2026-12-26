@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-santa-perpetua-ramaione",
   "name": "Ramaione from Santa Perpetua",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:47:53.463Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.988Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 488470,
+  "packageBytes": 488471,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21396,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ramaione from Santa Perpetua safety information",
       "url": "safety.json",
-      "bytes": 1672,
-      "sha256": "350bacbd57f4f3256fd0b4fd60f9b599ab38e3d18404fa7a7c0870a1fdffec22"
+      "bytes": 1673,
+      "sha256": "102ad28c7c5cac4ed7388cd648e9f1f1e645fe4e20b85a47074c1960d1effe94"
     }
   ]
 }

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Quarto del Barone, where CAI path N1 begins": "Quarto del Barone, dove inizia il sentiero CAI N1",
-  "Route map of Pietransieri from Quarto del Barone: its line and its climb, drawn by ORMA": "Mappa del percorso Pietransieri da Quarto del Barone: il tracciato e la salita, disegnati da ORMA",
+  "A wide green meadow with hay bales below bare mountains.": "Un ampio prato verde con balle di fieno sotto montagne brulle.",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Quarto del Barone (about 1,264 m), where CAI path N1 begins by the road; park with care where parking is allowed.": "Parti da Quarto del Barone (circa 1.264 m), dove il sentiero CAI N1 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path N1 towards Pietransieri. On the way the path passes Rifugio Posta Grossa after about 4.2 km. It reaches Pietransieri (about 1,378 m) after 6.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI N1 in direzione Pietransieri. Lungo il percorso il sentiero passa per il Rifugio Posta Grossa dopo circa 4,2 km. Arriva a Pietransieri (circa 1.378 m) dopo 6,4 km. Torna per la stessa via.",
   "CAI N1 signs from Quarto del Barone; past Rifugio Posta Grossa; on to Pietransieri; back the same way.": "Segnavia CAI N1 da Quarto del Barone; oltre il Rifugio Posta Grossa; fino a Pietransieri; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Piana delle Cinque Miglia plateau, near the walk": "La Piana delle Cinque Miglia, vicino al percorso"
 });

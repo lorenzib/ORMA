@@ -10,7 +10,7 @@
     "highestPointM": 2233,
     "expectedDuration": "2 h",
     "difficulty": "Hard",
-    "shadePercent": 31
+    "shadePercent": 20
   },
   "trailhead": {
     "lat": 46.446934,
@@ -27,6 +27,8 @@
     }
   ],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "From late autumn to spring the path can hold snow and ice.",
     "Carry water even though water points are listed.",
     "Follow local signs, lead rules and temporary closures."
@@ -50,6 +52,7 @@
   "textIt": {
     "Rifugio Paul Preuss from Gardecia": "Rifugio Paul Preuss da Gardecia",
     "The car park at Gardecia": "Il parcheggio di Gardecia",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }
 }

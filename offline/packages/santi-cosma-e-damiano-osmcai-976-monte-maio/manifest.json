@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "santi-cosma-e-damiano-osmcai-976-monte-maio",
   "name": "Monte Maio from Località Ventosa",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:15:26.141Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.405Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 398895,
+  "packageBytes": 398525,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.30305,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Maio from Località Ventosa safety information",
       "url": "safety.json",
-      "bytes": 2118,
-      "sha256": "07a86866e9ebc634ed2806472828d4496a9856f07ad918593a7c53ddd5587717"
+      "bytes": 1748,
+      "sha256": "79758c92e25ba76e9d2839d7d8352a81d1d88790e9fdd51d452ed78d3b00d5e4"
     }
   ]
 }

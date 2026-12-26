@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-serina-cornalba",
   "name": "Cornalba from Serina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:37.530Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.205Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 828918,
+  "packageBytes": 828845,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84974,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cornalba from Serina safety information",
       "url": "safety.json",
-      "bytes": 1679,
-      "sha256": "6cfd840395880014ad451efb2cee75cfa80555f21065759539996f78061dec2f"
+      "bytes": 1606,
+      "sha256": "e1bb131fccedfa452143cf75617df133ad304c7fd09e7f959bdcf8699854f335"
     }
   ]
 }

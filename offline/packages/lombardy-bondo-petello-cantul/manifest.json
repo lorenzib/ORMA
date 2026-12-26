@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bondo-petello-cantul",
   "name": "Cantul from Bondo Petello",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:23.891Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.638Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1096314,
+  "packageBytes": 1096315,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76482,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cantul from Bondo Petello safety information",
       "url": "safety.json",
-      "bytes": 1622,
-      "sha256": "2cdb532432dc0bac0949258cf572af54572417d4e2115b9ec377f8d7aa6f4e87"
+      "bytes": 1623,
+      "sha256": "ef33f58eaa0b7fae7ac1bd003f19f0749d9b6dddad0718da6190b15d6d18e236"
     }
   ]
 }

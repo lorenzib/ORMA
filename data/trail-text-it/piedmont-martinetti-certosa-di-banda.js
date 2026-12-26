@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Martinetti, San Giorio di Susa, where waymarked path 512B starts": "Martinetti, San Giorio di Susa, dove parte il sentiero 512B",
-  "Route map of Certosa di Banda from Martinetti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Martinetti a Certosa di Banda: il tracciato e la salita, disegnati da ORMA",
+  "Castle ruins on a rocky hill with mountains behind": "I ruderi di un castello su un colle roccioso con le montagne alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Martinetti (San Giorio di Susa), at about 566 m. The red and white signs for waymarked path 512B start here.": "Parti da Martinetti (San Giorio di Susa), a circa 566 m. Qui partono i segnavia bianco-rossi del sentiero 512B.",
   "Follow the signs for waymarked path 512B to Certosa di Banda. Come back the same way.": "Segui i segnavia del sentiero 512B fino a Certosa di Banda. Torna per la stessa via.",
   "Waymarked path 512B signs at Martinetti; Certosa di Banda; back the same way.": "Segnavia del sentiero 512B a Martinetti; Certosa di Banda; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The castle of San Giorio di Susa on its hill, near the walk": "Il castello di San Giorio di Susa sul suo colle, vicino al percorso"
 });

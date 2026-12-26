@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Muande Soffietti, Rubiana, where CAI path 577 starts": "Muande Soffietti, Rubiana, dove parte il sentiero CAI 577",
-  "Route map of Punta Costafiorita from Muande Soffietti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Muande Soffietti alla Punta Costafiorita: il tracciato e la salita, disegnati da ORMA",
+  "A rounded wooded mountain above bushes and trees, with higher peaks behind.": "Una montagna boscosa e arrotondata sopra cespugli e alberi, con cime più alte sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Muande Soffietti (Rubiana), at about 1,212 m; there is a car park. The red and white signs for CAI path 577 start here.": "Parti da Muande Soffietti (Rubiana), a circa 1.212 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 577.",
   "Follow the signs for CAI path 577 past Muande Praiasso, Rocca Tunino, Colle la Bassa and Alpe di Frassa to Punta Costafiorita. Come back the same way.": "Segui i segnavia del sentiero CAI 577 passando per Muande Praiasso, Rocca Tunino, Colle la Bassa e Alpe di Frassa fino alla Punta Costafiorita. Torna per la stessa via.",
   "CAI path 577 signs at Muande Soffietti; Muande Praiasso; Rocca Tunino; Colle la Bassa; Alpe di Frassa; Punta Costafiorita; back the same way.": "Segnavia del sentiero CAI 577 a Muande Soffietti; Muande Praiasso; Rocca Tunino; Colle la Bassa; Alpe di Frassa; Punta Costafiorita; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Sapei seen from the Roccasella ridge, near the walk": "Il Monte Sapei visto dalla cresta della Roccasella, vicino al percorso"
 });

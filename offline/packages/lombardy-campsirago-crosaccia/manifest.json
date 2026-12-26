@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-campsirago-crosaccia",
   "name": "Crosaccia from Campsirago",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:11:33.774Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.528Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 428022,
+  "packageBytes": 427949,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74357,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crosaccia from Campsirago safety information",
       "url": "safety.json",
-      "bytes": 1658,
-      "sha256": "456237e053fa686307cf299e403423df5bbf8f512cd9033efc13029a227dc047"
+      "bytes": 1585,
+      "sha256": "057b3a3db57d3b1a90c22d66c9b91b371056b6695d598124a26f60aaaf7b2467"
     }
   ]
 }

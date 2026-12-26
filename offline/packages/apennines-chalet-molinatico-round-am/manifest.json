@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-chalet-molinatico-round-am",
   "name": "Chalet Molinatico round",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:05:48.337Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.121Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 280851,
@@ -233,7 +233,7 @@
       "label": "Chalet Molinatico round safety information",
       "url": "safety.json",
       "bytes": 2080,
-      "sha256": "7b11b25d77d94982305eac7dc4e64104bf0ab919d24c75bb64bc660583c8a438"
+      "sha256": "ddafc71597949a5fb67ffbad70df9a3a1424db59aa9be6f05d31c14f97056d9e"
     }
   ]
 }

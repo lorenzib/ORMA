@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-liano-parrochiale-san-pietro",
   "name": "Le Guine from Liano",
-  "version": "2026.12.25-beta.2",
-  "generatedAt": "2026-12-25T18:21:23.756Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.939Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 727827,
+  "packageBytes": 727754,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.61778,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Guine from Liano safety information",
       "url": "safety.json",
-      "bytes": 1688,
-      "sha256": "153759fb03c1cbb2c9f6d4f10477d249386549a930fc1c6f99ac7cb86c68e679"
+      "bytes": 1615,
+      "sha256": "47fb57585aaf22da06ee58525eb7fd41c80f3993cd13a94f3eddbbc216e1afed"
     }
   ]
 }

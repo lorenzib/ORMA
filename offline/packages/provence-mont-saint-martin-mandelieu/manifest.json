@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-saint-martin-mandelieu",
   "name": "Mont Saint-Martin loop from the Chemin de Maure Vieil",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:34.775Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.206Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 517222,
@@ -233,7 +233,7 @@
       "label": "Mont Saint-Martin loop from the Chemin de Maure Vieil safety information",
       "url": "safety.json",
       "bytes": 3256,
-      "sha256": "2b174fa81061084aba3210b97cbf261512696cfd3ebc44220b5c3463899706fe"
+      "sha256": "53e6217abf257d445a4ff6a90a62a5e40f03ef1429c04060bc513136c1689b16"
     }
   ]
 }

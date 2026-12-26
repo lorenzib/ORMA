@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce",
   "name": "Grotta di Coisce from Medeazza / Medjevas",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:25:26.058Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.548Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 414729,
@@ -233,7 +233,7 @@
       "label": "Grotta di Coisce from Medeazza / Medjevas safety information",
       "url": "safety.json",
       "bytes": 1323,
-      "sha256": "e4e3eeb20cf7d77db9ad159a96f53353539d8f9fa67f302cdb03fe285ba6df83"
+      "sha256": "21074c8ef82e78f799059cf18556eb66d606b20b9146755a51465f2513cc92cf"
     }
   ]
 }

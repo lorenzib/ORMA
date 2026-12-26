@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piani-d-erna-rifugio-luigi-azzoni",
   "name": "Rifugio Luigi Azzoni from Piani d'Erna",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:54.282Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.402Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 758658,
+  "packageBytes": 758659,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85425,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Luigi Azzoni from Piani d'Erna safety information",
       "url": "safety.json",
-      "bytes": 2071,
-      "sha256": "10046dcadabf3fe96aa10db58e07bb0fb95bc2321a951cd14eba4b538a47fbca"
+      "bytes": 2072,
+      "sha256": "50e8308609e9aa17733e2b00f90a84acf82ffcd4d2d9c192d34c5a1087d1aa86"
     }
   ]
 }

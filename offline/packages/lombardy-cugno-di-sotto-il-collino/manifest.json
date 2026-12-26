@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cugno-di-sotto-il-collino",
   "name": "Il Collino from Cugno di Sotto",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:41:18.108Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.981Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 398575,
+  "packageBytes": 398576,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94679,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Il Collino from Cugno di Sotto safety information",
       "url": "safety.json",
-      "bytes": 1702,
-      "sha256": "c5648cd44d1cf04aa65ae9544e4b8826f7d6060aefaa5513546f819c9001d3be"
+      "bytes": 1703,
+      "sha256": "2456440160b4209b04e53220e5a9cce63edc65543ee47d4db7aee19750cba5f2"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-quatre-freres-le-beausset",
   "name": "Vallon de l’Oure loop from the Maison de la nature des Quatre Frères",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:38:50.722Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:51.349Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 285252,
+  "packageBytes": 285175,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.22745,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vallon de l’Oure loop from the Maison de la nature des Quatre Frères safety information",
       "url": "safety.json",
-      "bytes": 2787,
-      "sha256": "e87e1c52889714ba5538a8b1af0829092cc6a226d3d6bf9b34769b33e8884c45"
+      "bytes": 2710,
+      "sha256": "c69e72f5d351b74a7789165af63abd410c67789bb4f4c4b23a4d68c7accca812"
     }
   ]
 }

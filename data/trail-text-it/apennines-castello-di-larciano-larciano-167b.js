@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Castello di Larciano, Bagno di Romagna, where CAI path 167B starts": "Castello di Larciano, Bagno di Romagna, dove parte il sentiero CAI 167B",
-  "Route map of Bagno di Romagna from Castello di Larciano: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Castello di Larciano a Bagno di Romagna: il tracciato e la salita, disegnati da ORMA",
+  "A small town deep in a valley surrounded by forested hills": "Un piccolo paese in fondo a una valle circondata da colline coperte di boschi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Castello di Larciano (Bagno di Romagna), at about 537 m. The red and white signs for CAI path 167B start here.": "Parti dal Castello di Larciano (Bagno di Romagna), a circa 537 m. Qui partono i segnavia bianco-rossi del sentiero CAI 167B.",
   "Follow the signs for CAI path 167B to Bagno di Romagna. Come back the same way.": "Segui i segnavia del sentiero CAI 167B fino a Bagno di Romagna. Torna per la stessa via.",
   "CAI path 167B signs at Castello di Larciano; Bagno di Romagna; back the same way.": "Segnavia del sentiero CAI 167B al Castello di Larciano; Bagno di Romagna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bagno di Romagna in its wooded valley seen from the Castello di Corzano, near the walk": "Bagno di Romagna nella sua valle boscosa vista dal Castello di Corzano, vicino al percorso"
 });

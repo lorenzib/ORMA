@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bagnella-san-pantaleone",
   "name": "San Pantaleone from Bagnella",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:11.154Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.101Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 589455,
+  "packageBytes": 589382,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84553,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Pantaleone from Bagnella safety information",
       "url": "safety.json",
-      "bytes": 1701,
-      "sha256": "b9000b3f3a0d511971729aee81f8a3b1365c2bc75c3dca1b2838cd39ef1011ea"
+      "bytes": 1628,
+      "sha256": "72a4eb4c5163fb83ae79e390bd6cf649f18f2c3aae6e83fe005780047e7ac786"
     }
   ]
 }

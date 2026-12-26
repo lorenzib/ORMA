@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-caramantran-digne-les-bains",
   "name": "Caramantran and Oreilles d’Âne paths loop from Digne-les-Bains",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:31:50.486Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.302Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 693202,
@@ -233,7 +233,7 @@
       "label": "Caramantran and Oreilles d’Âne paths loop from Digne-les-Bains safety information",
       "url": "safety.json",
       "bytes": 2546,
-      "sha256": "60d4054c0dcf2d183e43950ce2fa684b9c0a1eb7a0d0a34350fcbae7575d405f"
+      "sha256": "c09d011915691398fa34f0151fe3d723918c06d2503e1e0de464a6e1cad54d65"
     }
   ]
 }

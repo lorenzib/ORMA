@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "comelico-superiore-cai-bl155-passo-monte-croce-comelico",
   "name": "Passo Monte Croce Comelico from Rifugio Lunelli A Selvapiana",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:04:15.124Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.853Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 325100,
@@ -233,7 +233,7 @@
       "label": "Passo Monte Croce Comelico from Rifugio Lunelli A Selvapiana safety information",
       "url": "safety.json",
       "bytes": 2921,
-      "sha256": "685a022c21ea335ce53bde7ef75a423398ee2d2bc4bd6c4b6e6a613ff3e1d7b5"
+      "sha256": "460c169fa0c12cddb9b6a2095ff59fb73951825329f4cdfae17bacd2511b698d"
     }
   ]
 }

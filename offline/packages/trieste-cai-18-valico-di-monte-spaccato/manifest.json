@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "trieste-cai-18-valico-di-monte-spaccato",
   "name": "Sella di Banne from Valico di Monte Spaccato",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.380Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.543Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1599092,
@@ -233,7 +233,7 @@
       "label": "Sella di Banne from Valico di Monte Spaccato safety information",
       "url": "safety.json",
       "bytes": 1548,
-      "sha256": "770833a59c2306de004f562312d5b95044434d54cde43f449f5c55da304f3587"
+      "sha256": "df6ebd912cefea345d6a0acd2c62ca95b79f6ec81673c1ed9986194e4c022e35"
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-talivieres-les-griffes",
+  "distanceKm": 2.5,
+  "ascentM": 43,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 884
+    },
+    {
+      "km": 0.2,
+      "elev": 882
+    },
+    {
+      "km": 0.4,
+      "elev": 898
+    },
+    {
+      "km": 0.6,
+      "elev": 900
+    },
+    {
+      "km": 0.8,
+      "elev": 929
+    },
+    {
+      "km": 1,
+      "elev": 924
+    },
+    {
+      "km": 1.2,
+      "elev": 929
+    },
+    {
+      "km": 1.4,
+      "elev": 929
+    },
+    {
+      "km": 1.5,
+      "elev": 925
+    },
+    {
+      "km": 1.7,
+      "elev": 928
+    },
+    {
+      "km": 1.9,
+      "elev": 900
+    },
+    {
+      "km": 2.1,
+      "elev": 898
+    },
+    {
+      "km": 2.3,
+      "elev": 887
+    },
+    {
+      "km": 2.5,
+      "elev": 888
+    }
+  ]
+}

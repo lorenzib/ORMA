@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-grand-village-arechettaz",
+  "distanceKm": 4.5,
+  "ascentM": 140,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 478
+    },
+    {
+      "km": 0.4,
+      "elev": 472
+    },
+    {
+      "km": 0.7,
+      "elev": 508
+    },
+    {
+      "km": 1,
+      "elev": 521
+    },
+    {
+      "km": 1.4,
+      "elev": 552
+    },
+    {
+      "km": 1.7,
+      "elev": 543
+    },
+    {
+      "km": 2.1,
+      "elev": 590
+    },
+    {
+      "km": 2.2,
+      "elev": 599
+    },
+    {
+      "km": 2.4,
+      "elev": 590
+    },
+    {
+      "km": 2.7,
+      "elev": 545
+    },
+    {
+      "km": 3.1,
+      "elev": 544
+    },
+    {
+      "km": 3.4,
+      "elev": 537
+    },
+    {
+      "km": 3.8,
+      "elev": 505
+    },
+    {
+      "km": 4,
+      "elev": 472
+    },
+    {
+      "km": 4.1,
+      "elev": 472
+    },
+    {
+      "km": 4.4,
+      "elev": 478
+    },
+    {
+      "km": 4.5,
+      "elev": 478
+    }
+  ]
+}

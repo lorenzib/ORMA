@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-castel-merlino-prati-alti",
   "name": "Prati Alti from Castel Merlino",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:44:15.860Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.044Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 468744,
+  "packageBytes": 468670,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71229,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prati Alti from Castel Merlino safety information",
       "url": "safety.json",
-      "bytes": 1679,
-      "sha256": "93ebab85ba8628148d5a28b3ce2dbe481f4f49b7b988d121d0b5abc68a843a39"
+      "bytes": 1605,
+      "sha256": "fa4783b61485721b3b597f5f95c0fe1578c057c9764873de3c348e1447c89a49"
     }
   ]
 }

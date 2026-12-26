@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baresi-passo-del-vendulo",
   "name": "Passo del Vendulo from Baresi",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:36:28.866Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.592Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 481389,
+  "packageBytes": 481390,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94985,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Vendulo from Baresi safety information",
       "url": "safety.json",
-      "bytes": 1656,
-      "sha256": "cabbb05d0cfbf9c036c0fbded7d5215f97638e3f580fdde14cb948a760062f04"
+      "bytes": 1657,
+      "sha256": "9a402f7ef294a3309c89766883e19699a8bb41d290657c6390765a16e60c00fe"
     }
   ]
 }

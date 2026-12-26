@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-gros-roquebrune-cap-martin",
   "name": "Mont Gros from Roquebrune-Cap-Martin",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:04:12.667Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.942Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 474518,
+  "packageBytes": 474519,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.75863,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont Gros from Roquebrune-Cap-Martin safety information",
       "url": "safety.json",
-      "bytes": 2629,
-      "sha256": "31a0a2b49f58ec4c4830987ad9ba08bc8ea1143bf52657588607f71e23ea86d7"
+      "bytes": 2630,
+      "sha256": "2537574890f222add4ae5486466327bcc0bab49ab87b8888d44cd97465c09ad5"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-sancto-lucio-de-coumboscuro-colle-dell-ortiga",
   "name": "Colle dell'Ortiga from Sancto Lucio de Coumboscuro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:30.363Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.442Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 405404,
+  "packageBytes": 405405,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.35286,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle dell'Ortiga from Sancto Lucio de Coumboscuro safety information",
       "url": "safety.json",
-      "bytes": 1840,
-      "sha256": "dc6a617da033c31f12236d342546e425c4b0a6f235c80adcdd790ee5c2b52218"
+      "bytes": 1841,
+      "sha256": "56d7f2a218bf94f04aeea67df3beb5dd65c6c46bb01ba28599a383637fa6b5cd"
     }
   ]
 }

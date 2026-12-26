@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pescasseroli-osmcai-d4-valle-mancina",
   "name": "Valle Mancina from Via Fonte Fracassi",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.791Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.936Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 479307,
@@ -233,7 +233,7 @@
       "label": "Valle Mancina from Via Fonte Fracassi safety information",
       "url": "safety.json",
       "bytes": 2463,
-      "sha256": "2c06670dbfe6ea2a78fddb08f2903dbc172fd7bda3b55eba921eb2cde5fc536c"
+      "sha256": "5a087ee063312d5d2adb1a91f4f1f941dfe1e9910a494d647fc281d96f537b36"
     }
   ]
 }

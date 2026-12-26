@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cappadocia-osmcai-512-valico-la-serra",
   "name": "Le Fossette from Valico la Serra",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T21:33:32.629Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.436Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 555903,
@@ -233,7 +233,7 @@
       "label": "Le Fossette from Valico la Serra safety information",
       "url": "safety.json",
       "bytes": 1864,
-      "sha256": "07be6eb90f4de2640fa481d2bf03bb000b40af5c37bb8993b6437f48ad6838e6"
+      "sha256": "96f4abc85fcbb33efc16cf5021b3e241eb64d22a8ce6aa355b1ed62cd9414acc"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-de-praconteau-peyruis",
   "name": "Tour de Praconteau loop from Peyruis",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:03:17.107Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 726386,
@@ -233,7 +233,7 @@
       "label": "Tour de Praconteau loop from Peyruis safety information",
       "url": "safety.json",
       "bytes": 2570,
-      "sha256": "cb27130af79b1053065eda2189fc91c0058de48a72cc86c1369521d5afcc26b2"
+      "sha256": "6691132b971c796945f7c05cb1f428202919dfb185d5ec67a58eb4c62b07098c"
     }
   ]
 }

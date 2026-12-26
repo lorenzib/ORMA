@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Piazza del Santuario, Bormio, where waymarked path 540B starts": "Piazza del Santuario, Bormio, dove parte il sentiero 540B",
-  "Route map of Uzza from Piazza del Santuario: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazza del Santuario a Uzza: il tracciato e la salita, disegnati da ORMA",
+  "A pale rocky range above forest and meadows under a blue sky": "Una catena di roccia chiara sopra boschi e prati sotto il cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piazza del Santuario (Bormio), at about 1,221 m. The red and white signs for waymarked path 540B start here.": "Parti da Piazza del Santuario (Bormio), a circa 1.221 m. Qui partono i segnavia bianco-rossi del sentiero 540B.",
   "Follow the signs for waymarked path 540B past Chiesa del Sassello to Uzza. Come back the same way.": "Segui i segnavia del sentiero 540B passando per Chiesa del Sassello fino a Uzza. Torna per la stessa via.",
   "Waymarked path 540B signs at Piazza del Santuario; Chiesa del Sassello; Uzza; back the same way.": "Segnavia del sentiero 540B a Piazza del Santuario; Chiesa del Sassello; Uzza; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountains above Bormio seen from near Villa Feleit, near the walk": "Le montagne sopra Bormio viste da Villa Feleit, vicino al percorso"
 });

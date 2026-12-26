@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-ferme-de-lausemolan-monieux",
   "name": "Ferme de Lausemolan loop from the Ferme Saint-Hubert",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:36.685Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.293Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 243322,
@@ -233,7 +233,7 @@
       "label": "Ferme de Lausemolan loop from the Ferme Saint-Hubert safety information",
       "url": "safety.json",
       "bytes": 3039,
-      "sha256": "36107ede445675e7b9fac7aa7a48af03fdc09fe4b650d027a4f7598897b367d3"
+      "sha256": "79a501fb1e1953360fd5018802453d85c34e9ac8823d83008453bfe8606139dc"
     }
   ]
 }

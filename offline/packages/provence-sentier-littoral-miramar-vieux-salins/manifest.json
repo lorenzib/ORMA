@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-littoral-miramar-vieux-salins",
   "name": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:29:52.844Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.044Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 542726,
+  "packageBytes": 542752,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.10405,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures safety information",
       "url": "safety.json",
-      "bytes": 3222,
-      "sha256": "2be2bdd3b50b602389b502e3257e317e0e22934b6272a0db74991b2d90f2b901"
+      "bytes": 3248,
+      "sha256": "75402277fb505d69f122eaa18be3011bc28d488841bc5aa07b048d24674197f3"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-pointe-siricocca-sainte-agnes",
   "name": "Pointe Siricocca loop from Sainte-Agnès",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:03:03.778Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.157Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 463757,
+  "packageBytes": 463756,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.79877,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pointe Siricocca loop from Sainte-Agnès safety information",
       "url": "safety.json",
-      "bytes": 2679,
-      "sha256": "db3e510ccc742beba324f06c59e8f1d1cb5fbc23cf5e773d02041d61061e000c"
+      "bytes": 2678,
+      "sha256": "73910f9759c198cd159b0fbd4120fa3f011979c0f7668e9da6367e710b3d858e"
     }
   ]
 }

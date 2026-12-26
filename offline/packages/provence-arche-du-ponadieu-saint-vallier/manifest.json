@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-arche-du-ponadieu-saint-vallier",
   "name": "Arche naturelle de Ponadieu loop from the Chemin de la Siagne",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:29.686Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.312Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 274113,
@@ -233,7 +233,7 @@
       "label": "Arche naturelle de Ponadieu loop from the Chemin de la Siagne safety information",
       "url": "safety.json",
       "bytes": 3173,
-      "sha256": "8d16c602d83e934ef05325f18c2d1bc4bb8c7182e3978975bc1fe7aefde62441"
+      "sha256": "fbcdc8ad8aa6cec5545c0174a181f2b451de5b74e8b9d2667479dadeb081e8dd"
     }
   ]
 }

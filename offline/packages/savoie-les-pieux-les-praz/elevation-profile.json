@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-pieux-les-praz",
+  "distanceKm": 3,
+  "ascentM": 136,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1131
+    },
+    {
+      "km": 0.3,
+      "elev": 1109
+    },
+    {
+      "km": 0.5,
+      "elev": 1099
+    },
+    {
+      "km": 0.6,
+      "elev": 1067
+    },
+    {
+      "km": 0.7,
+      "elev": 1072
+    },
+    {
+      "km": 0.9,
+      "elev": 1100
+    },
+    {
+      "km": 1.2,
+      "elev": 1119
+    },
+    {
+      "km": 1.4,
+      "elev": 1139
+    },
+    {
+      "km": 1.5,
+      "elev": 1152
+    },
+    {
+      "km": 1.6,
+      "elev": 1140
+    },
+    {
+      "km": 1.9,
+      "elev": 1119
+    },
+    {
+      "km": 2.1,
+      "elev": 1099
+    },
+    {
+      "km": 2.3,
+      "elev": 1072
+    },
+    {
+      "km": 2.6,
+      "elev": 1099
+    },
+    {
+      "km": 2.8,
+      "elev": 1109
+    },
+    {
+      "km": 3,
+      "elev": 1129
+    }
+  ]
+}

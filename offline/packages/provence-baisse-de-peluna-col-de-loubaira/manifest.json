@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-baisse-de-peluna-col-de-loubaira",
   "name": "Baisse de Peluna from the Col de Loubaïra",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:36:51.074Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.353Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 499728,
@@ -233,7 +233,7 @@
       "label": "Baisse de Peluna from the Col de Loubaïra safety information",
       "url": "safety.json",
       "bytes": 2716,
-      "sha256": "af52a86219f8c2614eb3ed944ff72233842d7aa3c786cd53ede6076dc426d0d2"
+      "sha256": "7aab495bdcf021ef309771ec96dc717e88d0236036ad4aa147f66b250a6a15ed"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ronchetto-domobianca",
   "name": "Domobianca from Ronchetto",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T15:13:20.752Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.962Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 640153,
+  "packageBytes": 640154,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.09944,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Domobianca from Ronchetto safety information",
       "url": "safety.json",
-      "bytes": 1585,
-      "sha256": "a0336f609b23fe5188cd6576610e0ea70521eac154581843ac4846cc3486195d"
+      "bytes": 1586,
+      "sha256": "07c40357e717d3c752621998dead04525d830978a763f55cc1393b740e75a6fd"
     }
   ]
 }

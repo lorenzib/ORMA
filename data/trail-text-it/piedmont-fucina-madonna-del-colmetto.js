@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Fucina, Ronco Canavese, where waymarked path 633 starts": "Fucina, Ronco Canavese, dove parte il sentiero 633",
-  "Route map of Madonna del Colmetto from Fucina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fucina alla Madonna del Colmetto: il tracciato e la salita, disegnati da ORMA",
+  "A mountain torrent pouring between smooth boulders into a pool.": "Un torrente di montagna che scorre tra massi levigati in una pozza.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fucina (Ronco Canavese), at about 930 m. The red and white signs for waymarked path 633 start here.": "Parti da Fucina (Ronco Canavese), a circa 930 m. Qui partono i segnavia bianco-rossi del sentiero 633.",
   "Follow the signs for waymarked path 633 to Madonna del Colmetto. Come back the same way.": "Segui i segnavia del sentiero 633 fino alla Madonna del Colmetto. Torna per la stessa via.",
   "Waymarked path 633 signs at Fucina; Madonna del Colmetto; back the same way.": "Segnavia del sentiero 633 a Fucina; Madonna del Colmetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A rock pool carved by the Soana torrent, near the walk": "Una marmitta dei giganti scavata dal torrente Soana, vicino al percorso"
 });

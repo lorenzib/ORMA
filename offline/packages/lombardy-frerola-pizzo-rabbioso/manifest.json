@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-frerola-pizzo-rabbioso",
   "name": "Pizzo Rabbioso from Frerola",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:13:02.189Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.578Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 672857,
+  "packageBytes": 672858,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83593,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pizzo Rabbioso from Frerola safety information",
       "url": "safety.json",
-      "bytes": 1640,
-      "sha256": "836b0f2420538f9e7f5ed6b1773b22bd24e61190bff2ab32b0ea4ce88d9717e4"
+      "bytes": 1641,
+      "sha256": "e8654c8958e920e3bfb3f2650f5da0058cb206464590d0bac1da958644a2edd8"
     }
   ]
 }

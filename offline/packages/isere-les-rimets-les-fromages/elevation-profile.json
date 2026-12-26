@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-rimets-les-fromages",
+  "distanceKm": 3,
+  "ascentM": 117,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1089
+    },
+    {
+      "km": 0.3,
+      "elev": 1132
+    },
+    {
+      "km": 0.5,
+      "elev": 1150
+    },
+    {
+      "km": 0.7,
+      "elev": 1161
+    },
+    {
+      "km": 0.8,
+      "elev": 1171
+    },
+    {
+      "km": 0.9,
+      "elev": 1159
+    },
+    {
+      "km": 1.1,
+      "elev": 1130
+    },
+    {
+      "km": 1.4,
+      "elev": 1128
+    },
+    {
+      "km": 1.6,
+      "elev": 1128
+    },
+    {
+      "km": 1.8,
+      "elev": 1130
+    },
+    {
+      "km": 2,
+      "elev": 1154
+    },
+    {
+      "km": 2.3,
+      "elev": 1161
+    },
+    {
+      "km": 2.5,
+      "elev": 1147
+    },
+    {
+      "km": 2.8,
+      "elev": 1099
+    },
+    {
+      "km": 2.9,
+      "elev": 1087
+    },
+    {
+      "km": 3,
+      "elev": 1089
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "gagliano-aterno-osmcai-18c-madonna-del-carmine",
   "name": "Capo la Piaia from Madonna del Carmine",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.887Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:50.018Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 445321,
@@ -233,7 +233,7 @@
       "label": "Capo la Piaia from Madonna del Carmine safety information",
       "url": "safety.json",
       "bytes": 1900,
-      "sha256": "92ce27b282346104d10ba6262330fddcbda57bf8f2018fb82839f202be316af3"
+      "sha256": "ce66888417b7959da7705312a9a49d4cc7f0e6d34131e0b4bf9d9272fc9e960e"
     }
   ]
 }

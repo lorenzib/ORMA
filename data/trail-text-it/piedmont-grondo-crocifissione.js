@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Grondo, Rimella, where waymarked path 536 starts": "Grondo, Rimella, dove parte il sentiero 536",
-  "Route map of Crocifissione from Grondo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Grondo a Crocifissione: il tracciato e la salita, disegnati da ORMA",
+  "A hillside village above green woods, with mountains behind and white clouds.": "Un paese su un versante sopra boschi verdi, con montagne sullo sfondo e nuvole bianche.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Grondo (Rimella), at about 980 m. The red and white signs for waymarked path 536 start here.": "Parti da Grondo (Rimella), a circa 980 m. Qui partono i segnavia bianco-rossi del sentiero 536.",
   "Follow the signs for waymarked path 536 to Crocifissione. Come back the same way.": "Segui i segnavia del sentiero 536 fino a Crocifissione. Torna per la stessa via.",
   "Waymarked path 536 signs at Grondo; Crocifissione; back the same way.": "Segnavia del sentiero 536 a Grondo; Crocifissione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Villa Inferiore in Rimella, near the walk": "Villa Inferiore a Rimella, vicino al percorso"
 });

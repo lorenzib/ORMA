@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gre-san-rocco",
   "name": "San Rocco from Gré",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:43.919Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.284Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 348590,
+  "packageBytes": 348517,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78812,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Rocco from Gré safety information",
       "url": "safety.json",
-      "bytes": 1623,
-      "sha256": "b8de37dc57c083eb8f83d3e6bdaef3ca629c4429f9194ce0b6904260daa3625a"
+      "bytes": 1550,
+      "sha256": "e9c7e13af92341e7e2a2a0f1f88914ae23e34f853799cc41e3e7748c2b2564d8"
     }
   ]
 }

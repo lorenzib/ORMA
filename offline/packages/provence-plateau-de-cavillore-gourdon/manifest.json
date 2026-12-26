@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-plateau-de-cavillore-gourdon",
   "name": "Plateau de Cavillore loop from Gourdon",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T19:48:51.605Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.095Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 316164,
+  "packageBytes": 316165,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.7181,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Plateau de Cavillore loop from Gourdon safety information",
       "url": "safety.json",
-      "bytes": 2891,
-      "sha256": "481f7bd212997a3fbd1f85ea77f043e8ee898805ee0abf9208611435f7bde619"
+      "bytes": 2892,
+      "sha256": "f3c25bc9aa56db679f953d67ae01b4e775999cb60fe8e36e4b1c9077bbecc188"
     }
   ]
 }
