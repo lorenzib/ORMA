@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Prapoutel, Les Adrets, where the waymarked path starts": "Prapoutel, Les Adrets, dove parte il sentiero segnato",
-  "Route map of Plan Cortillets from Prapoutel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prapoutel al Plan Cortillets: il tracciato e la salita, disegnati da ORMA",
+  "A wooded hill with meadows, with low cloud and a long mountain wall behind": "Una collina boscosa con prati, nuvole basse e una lunga parete montuosa sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prapoutel (Les Adrets), at about 1,365 m. The yellow waymarks for the waymarked path start here.": "Parti da Prapoutel (Les Adrets), a circa 1.365 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Plan Cortillets. The path climbs about 200 m to Plan Cortillets, at about 1,566 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Plan Cortillets. Si sale di circa 200 m fino al Plan Cortillets, a circa 1.566 m. Torna per la stessa via.",
   "The waymarked path signs at Prapoutel; Plan Cortillets; back the same way.": "Segnavia del sentiero segnato a Prapoutel; Plan Cortillets; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Chartreuse mountains from Les Adrets, near the walk": "Il massiccio della Chartreuse da Les Adrets, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Aires, La Roche-des-Arnauds, where the waymarked path starts": "Les Aires, La Roche-des-Arnauds, dove parte il sentiero segnato",
-  "Route map of Serre la Gerle from Les Aires: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Aires a Serre la Gerle: il tracciato e la salita, disegnati da ORMA",
+  "Shallow stream over pale stones between green trees": "Torrente poco profondo tra sassi chiari e alberi verdi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Les Aires (La Roche-des-Arnauds), at about 959 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Les Aires (La Roche-des-Arnauds), a circa 959 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Serre la Gerle. The path climbs about 130 m to Serre la Gerle, at about 1,089 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Serre la Gerle. Si sale di circa 130 m fino a Serre la Gerle, a circa 1.089 m. Torna per la stessa via.",
   "The waymarked path signs at Les Aires; Serre la Gerle; back the same way.": "Segnavia del sentiero segnato a Les Aires; Serre la Gerle; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Petit Buëch at La Roche-des-Arnauds, near the walk": "Il Petit Buëch a La Roche-des-Arnauds, vicino al percorso"
 });

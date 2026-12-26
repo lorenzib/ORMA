@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Cà di Paullo, Pavullo nel Frignano, where CAI path 526 starts": "Cà di Paullo, Pavullo nel Frignano, dove parte il sentiero CAI 526",
-  "Route map of Cà di Paullo round: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Cà di Paullo: il tracciato e la salita, disegnati da ORMA",
+  "A stone castle on a wooded hill above a bare field": "Un castello in pietra su un colle boscoso sopra un campo arato",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cà di Paullo (Pavullo nel Frignano), at about 694 m. The red and white signs for CAI path 526 start here.": "Parti da Cà di Paullo (Pavullo nel Frignano), a circa 694 m. Qui partono i segnavia bianco-rossi del sentiero CAI 526.",
   "Follow the signs for CAI path 526 through the woods, past Monte della Croce, and round back to Cà di Paullo.": "Segui i segnavia del sentiero CAI 526 nel bosco, passando per Monte della Croce, e torna a Cà di Paullo.",
   "CAI path 526 signs at Cà di Paullo; Monte della Croce; back to Cà di Paullo.": "Segnavia del sentiero CAI 526 a Cà di Paullo; Monte della Croce; ritorno a Cà di Paullo.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montecuccolo castle on its wooded hill, near the walk": "Il castello di Montecuccolo sul suo colle boscoso, vicino al percorso"
 });

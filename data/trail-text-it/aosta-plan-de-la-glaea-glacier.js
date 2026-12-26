@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Plan de la Glaea, Valtournenche, where waymarked path 3 starts": "Plan de la Glaea, Valtournenche, dove parte il sentiero 3",
-  "Route map of Glacier from Plan de la Glaea: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Plan de la Glaea a Glacier: il tracciato e la salita, disegnati da ORMA",
+  "A small white shrine and golden larches on dry grass, with dark mountains behind": "Una piccola edicola bianca e larici dorati sull’erba secca, con montagne scure alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan de la Glaea (Valtournenche), at about 1,568 m; there is a car park. The red and white signs for waymarked path 3 start here.": "Parti dal Plan de la Glaea (Valtournenche), a circa 1.568 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 3.",
   "Follow the signs for waymarked path 3 past Le Loz, Lago di Loz, Illiaz and Plan Bois Superiore to Glacier. Come back the same way.": "Segui i segnavia del sentiero 3 passando per Le Loz, Lago di Loz, Illiaz e Plan Bois Superiore fino a Glacier. Torna per la stessa via.",
   "Waymarked path 3 signs at Plan de la Glaea; Le Loz; Lago di Loz; Illiaz; Plan Bois Superiore; Glacier; back the same way.": "Segnavia del sentiero 3 al Plan de la Glaea; Le Loz; Lago di Loz; Illiaz; Plan Bois Superiore; Glacier; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wayside shrine at the Raccard pasture, Valtournenche, near the walk": "Un’edicola votiva all’alpeggio Raccard, Valtournenche, vicino al percorso"
 });

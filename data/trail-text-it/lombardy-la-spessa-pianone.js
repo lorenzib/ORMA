@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "La Spessa, Clusone, where CAI path 508 starts": "La Spessa, Clusone, dove parte il sentiero CAI 508",
-  "Route map of Pianone from La Spessa: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Spessa a Pianone: il tracciato e la salita, disegnati da ORMA",
+  "A small white church with a stone bell tower on a grassy slope, surrounded by fir trees": "Una piccola chiesa bianca con campanile in pietra su un pendio erboso, circondata da abeti",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Spessa (Clusone), at about 600 m. The red and white signs for CAI path 508 start here.": "Parti da La Spessa (Clusone), a circa 600 m. Qui partono i segnavia bianco-rossi del sentiero CAI 508.",
   "Follow the signs for CAI path 508 past Roccolo Zuccone, San Lucio and Chiesetta di San Lucio to Pianone. Come back the same way.": "Segui i segnavia del sentiero CAI 508 passando per Roccolo Zuccone, San Lucio e Chiesetta di San Lucio fino a Pianone. Torna per la stessa via.",
   "CAI path 508 signs at La Spessa; Roccolo Zuccone; San Lucio; Chiesetta di San Lucio; Pianone; back the same way.": "Segnavia del sentiero CAI 508 a La Spessa; Roccolo Zuccone; San Lucio; Chiesetta di San Lucio; Pianone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Lucio among fir trees, Clusone, near the walk": "La chiesa di San Lucio tra gli abeti, Clusone, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Bouchards, Villard-de-Lans, where the waymarked path starts": "Les Bouchards, Villard-de-Lans, dove parte il sentiero segnato",
-  "Route map of Le Rojasset from Les Bouchards: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Bouchards a Le Rojasset: il tracciato e la salita, disegnati da ORMA",
+  "Green meadows, woods and a small hamlet, with a rocky mountain range behind": "Prati verdi, boschi e un piccolo borgo, con una catena montuosa rocciosa sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Bouchards (Villard-de-Lans), at about 1,107 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Bouchards (Villard-de-Lans), a circa 1.107 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Guillets to Le Rojasset. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Guillets fino a Le Rojasset. Torna per la stessa via.",
   "The waymarked path signs at Les Bouchards; Les Guillets; Le Rojasset; back the same way.": "Segnavia del sentiero segnato a Les Bouchards; Les Guillets; Le Rojasset; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Quatre Montagnes area of the Vercors, near the walk": "La zona delle Quatre Montagnes nel Vercors, vicino al percorso"
 });

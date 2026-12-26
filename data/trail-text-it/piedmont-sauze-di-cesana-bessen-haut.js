@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 80 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Sauze di Cesana, where waymarked path 612A starts": "Sauze di Cesana, dove parte il sentiero 612A",
-  "Route map of Bessén Haut from Sauze di Cesana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sauze di Cesana a Bessén Haut: il tracciato e la salita, disegnati da ORMA",
+  "A stone church on a grassy autumn hillside with mountains behind": "Una chiesa in pietra su un versante erboso in autunno, con montagne sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sauze di Cesana, at about 1,550 m. The red and white signs for waymarked path 612A start here.": "Parti da Sauze di Cesana, a circa 1.550 m. Qui partono i segnavia bianco-rossi del sentiero 612A.",
   "Follow the signs for waymarked path 612A past Cappella di San Giacomo to Bessén Haut. Come back the same way.": "Segui i segnavia del sentiero 612A passando per Cappella di San Giacomo fino a Bessén Haut. Torna per la stessa via.",
   "Waymarked path 612A signs at Sauze di Cesana; Cappella di San Giacomo; Bessén Haut; back the same way.": "Segnavia del sentiero 612A a Sauze di Cesana; Cappella di San Giacomo; Bessén Haut; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Restituto at Sauze di Cesana, near the walk": "La chiesa di San Restituto a Sauze di Cesana, vicino al percorso"
 });

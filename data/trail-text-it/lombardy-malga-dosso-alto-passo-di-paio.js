@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Malga Dosso Alto, Bagolino, where waymarked path 443 starts": "Malga Dosso Alto, Bagolino, dove parte il sentiero 443",
-  "Route map of Passo di Paio from Malga Dosso Alto: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Malga Dosso Alto al Passo di Paio: il tracciato e la salita, disegnati da ORMA",
+  "Dark rocky mountain beyond a grassy ridge with scattered conifers": "Montagna rocciosa e scura oltre un crinale erboso con conifere sparse",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Malga Dosso Alto (Bagolino), at about 1,733 m. The red and white signs for waymarked path 443 start here.": "Parti dalla Malga Dosso Alto (Bagolino), a circa 1.733 m. Qui partono i segnavia bianco-rossi del sentiero 443.",
   "Follow the signs for waymarked path 443 past Passo Dosso Alto, Passo delle Portole, Chiesetta Alpina di Cima Caldoline and Capanna Tita Secchi to Passo di Paio. Come back the same way.": "Segui i segnavia del sentiero 443 passando per Passo Dosso Alto, Passo delle Portole, Chiesetta Alpina di Cima Caldoline e Capanna Tita Secchi fino al Passo di Paio. Torna per la stessa via.",
   "Waymarked path 443 signs at Malga Dosso Alto; Passo Dosso Alto; Passo delle Portole; Chiesetta Alpina di Cima Caldoline; Capanna Tita Secchi; Passo di Paio; back the same way.": "Segnavia del sentiero 443 alla Malga Dosso Alto; Passo Dosso Alto; Passo delle Portole; Chiesetta Alpina di Cima Caldoline; Capanna Tita Secchi; Passo di Paio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "South side of Corna Blacca, seen from near the walk": "Versante sud della Corna Blacca, visto da vicino al percorso"
 });

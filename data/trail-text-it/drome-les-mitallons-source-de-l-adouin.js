@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Mitallons, Saint-Martin-en-Vercors, where the waymarked path starts": "Les Mitallons, Saint-Martin-en-Vercors, dove parte il sentiero segnato",
-  "Route map of Source de l'Adouin from Les Mitallons: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Mitallons alla Source de l'Adouin: il tracciato e la salita, disegnati da ORMA",
+  "Bright green meadows and farmhouses below wooded hills and low clouds": "Prati verde vivo e case rurali sotto colline boscose e nuvole basse",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Mitallons (Saint-Martin-en-Vercors), at about 766 m. The yellow and green waymarks for the waymarked path start here.": "Parti da Les Mitallons (Saint-Martin-en-Vercors), a circa 766 m. Qui partono i segnavia giallo-verdi del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Jaunes to Source de l'Adouin. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Jaunes fino alla Source de l'Adouin. Torna per la stessa via.",
   "The waymarked path signs at Les Mitallons; Les Jaunes; Source de l'Adouin; back the same way.": "Segnavia del sentiero segnato a Les Mitallons; Les Jaunes; Source de l'Adouin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows by Saint-Martin-en-Vercors, near the walk": "Prati presso Saint-Martin-en-Vercors, vicino al percorso"
 });

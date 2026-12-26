@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 140 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 140 m): lì tieni il cane al guinzaglio corto",
   "Path and forest track": "Sentiero e strada forestale",
   "Colle Scravaion, where path AV12 starts": "Colle Scravaion, dove parte il sentiero AV12",
-  "Route map of Colle Scravaion to Giogo di Toirano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Colle Scravaion al Giogo di Toirano: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and a rocky ridge under a clear blue sky": "Colline boscose e una cresta rocciosa sotto un cielo azzurro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Colle Scravaion. Path AV12 starts here: follow its red and white waymarks.": "Parti dal Colle Scravaion. Il sentiero AV12 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path AV12 to Giogo di Toirano. Come back the same way.": "Segui i segnavia del sentiero AV12 fino al Giogo di Toirano. Torna per la stessa via.",
   "Path AV12 waymarks from Colle Scravaion; Giogo di Toirano; back the same way.": "Segnavia del sentiero AV12 dal Colle Scravaion; Giogo di Toirano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rocky ridge above Colle Scravaion, near the walk": "Cresta rocciosa sopra il Colle Scravaion, vicino al percorso"
 });

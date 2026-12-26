@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forestry work may close the forest road for a time: follow the signs": "I lavori forestali possono chiudere per un periodo la strada forestale: segui i cartelli",
   "Forest roads and quiet lanes": "Strade forestali e stradine tranquille",
   "The Absam sports ground, at the foot of the Halltal": "Il campo sportivo di Absam, ai piedi dell’Halltal",
-  "Route map of The Runstboden round above the Halltal from Absam: its line and its climb, drawn by ORMA": "Mappa del percorso Il giro del Runstboden sopra l’Halltal da Absam: il tracciato e la salita, disegnati da ORMA",
+  "A low white hut with a wide wooden roof at the edge of a green wood": "Una bassa capanna bianca con un ampio tetto in legno, ai margini di un bosco verde",
   "Mostly shaded: the forest road climbs through the woods.": "Per lo più all’ombra: la strada forestale sale nel bosco.",
   "Start at the car park by the Absam sports ground; buses stop at “Absam Eichat Bettelwurfsiedlung”, about 5 minutes on foot.": "Parti dal parcheggio presso il campo sportivo di Absam; gli autobus fermano a “Absam Eichat Bettelwurfsiedlung”, a circa 5 minuti a piedi.",
   "Climb on the forest road west above the Halltal to the Runstboden, where a bench waits at the highest point. From there the path goes north down into the Halltal. Walk back beside the Halltal road to the sports ground.": "Sali sulla strada forestale a ovest sopra l’Halltal fino al Runstboden, dove nel punto più alto c’è una panchina. Da lì il sentiero scende verso nord nell’Halltal. Torna accanto alla strada dell’Halltal fino al campo sportivo.",
   "Forest road up to the Runstboden; down north into the Halltal; back beside the Halltal road to the sports ground.": "Strada forestale fino al Runstboden; giù verso nord nell’Halltal; ritorno accanto alla strada dell’Halltal fino al campo sportivo.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old second Ladhütte in the Halltal, near the walk": "La vecchia capanna Ladhütte nella Halltal, vicino al percorso"
 });

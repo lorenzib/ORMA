@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Prato di Campoli": "Il parcheggio del Prato di Campoli",
-  "Route map of Forca Palomba from Prato di Campoli: its line and its climb, drawn by ORMA": "Mappa del percorso Forca Palomba da Prato di Campoli: il tracciato e la salita, disegnati da ORMA",
+  "A wide golden plain with a few grazing horses below wooded mountains": "Un’ampia piana dorata con alcuni cavalli al pascolo ai piedi di monti boscosi",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Prato di Campoli (about 1,136 m), where CAI path 616A begins.": "Parti dal parcheggio del Prato di Campoli (circa 1.136 m), dove inizia il sentiero CAI 616A.",
   "Follow the red and white signs for CAI path 616A towards Forca Palomba. It reaches Forca Palomba (about 1,531 m) after 1.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 616A in direzione Forca Palomba. Arriva a Forca Palomba (circa 1.531 m) dopo 1,6 km. Torna per la stessa via.",
   "CAI 616A signs from Prato di Campoli; on to Forca Palomba; back the same way.": "Segnavia CAI 616A dal Prato di Campoli; fino a Forca Palomba; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Open grassland and mountains at Prato di Campoli, near the walk": "La piana erbosa e i monti di Prato di Campoli, vicino al percorso"
 });

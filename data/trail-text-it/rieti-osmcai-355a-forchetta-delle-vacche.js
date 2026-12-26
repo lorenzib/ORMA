@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Strada dei Trocchi": "Il parcheggio di Strada dei Trocchi",
-  "Route map of Forchetta delle Vacche from Strada dei Trocchi: its line and its climb, drawn by ORMA": "Mappa del percorso Forchetta delle Vacche da Strada dei Trocchi: il tracciato e la salita, disegnati da ORMA",
+  "Rolling green wooded hills with a line of higher mountains on the horizon": "Colline verdi e boscose con una fila di monti più alti all’orizzonte",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Strada dei Trocchi (about 812 m), where CAI path 355A begins.": "Parti dal parcheggio di Strada dei Trocchi (circa 812 m), dove inizia il sentiero CAI 355A.",
   "Follow the red and white signs for CAI path 355A towards Forchetta delle Vacche. On the way the path passes La Cavetta after about 0.6 km, Tancia - vetta meridionale after about 3.3 km and Monte Tancia after about 4.0 km. It reaches Forchetta delle Vacche (about 1,168 m) after 4.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 355A in direzione Forchetta delle Vacche. Lungo il percorso il sentiero passa per La Cavetta dopo circa 0,6 km, per Tancia - vetta meridionale dopo circa 3,3 km e per il Monte Tancia dopo circa 4,0 km. Arriva a Forchetta delle Vacche (circa 1.168 m) dopo 4,9 km. Torna per la stessa via.",
   "CAI 355A signs from Strada dei Trocchi; past La Cavetta; past Tancia - vetta meridionale; past Monte Tancia; on to Forchetta delle Vacche; back the same way.": "Segnavia CAI 355A da Strada dei Trocchi; oltre La Cavetta; oltre Tancia - vetta meridionale; oltre il Monte Tancia; fino a Forchetta delle Vacche; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View over the Sabina hills from Monte Tancia, near the walk": "Vista sulle colline della Sabina dal Monte Tancia, vicino al percorso"
 });

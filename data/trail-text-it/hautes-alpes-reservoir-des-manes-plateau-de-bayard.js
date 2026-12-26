@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Réservoir des Manes, Gap, where the waymarked path starts": "Réservoir des Manes, Gap, dove parte il sentiero segnato",
-  "Route map of Plateau de Bayard: its line and its climb, drawn by ORMA": "Mappa del percorso Plateau de Bayard: il tracciato e la salita, disegnati da ORMA",
+  "Still, dark lake between green slopes and conifer woods": "Lago calmo e scuro tra pendii verdi e boschi di conifere",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Réservoir des Manes (Gap), at about 1,146 m. The yellow waymarks for the waymarked path start here.": "Parti da Réservoir des Manes (Gap), a circa 1.146 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through the woods and round back to Réservoir des Manes.": "Segui i segnavia del sentiero segnato nel bosco e torna a Réservoir des Manes.",
   "The waymarked path signs at Réservoir des Manes; back to Réservoir des Manes.": "Segnavia del sentiero segnato a Réservoir des Manes; ritorno a Réservoir des Manes.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake at Col Bayard, near the walk": "Il lago al Col Bayard, vicino al percorso"
 });

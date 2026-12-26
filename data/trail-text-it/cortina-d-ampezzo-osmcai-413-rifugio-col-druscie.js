@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Ronco, where CAI path 413 begins": "Ronco, dove inizia il sentiero CAI 413",
-  "Route map of Rifugio Col Drusciè from Ronco: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Col Drusciè da Ronco: il tracciato e la salita, disegnati da ORMA",
+  "A bright green meadow and houses above a valley town, with a long rocky ridge behind": "Un prato verde brillante e case sopra un paese di valle, con una lunga cresta rocciosa sullo sfondo",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Ronco (about 1,267 m), where CAI path 413 begins by the road; park with care where parking is allowed.": "Parti da Ronco (circa 1.267 m), dove il sentiero CAI 413 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 413 towards Rifugio Col Drusciè. It reaches Rifugio Col Drusciè (about 1,755 m) after 3.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 413 in direzione del Rifugio Col Drusciè. Arriva al Rifugio Col Drusciè (circa 1.755 m) dopo 3,1 km. Torna per la stessa via.",
   "CAI 413 signs from Ronco; on to Rifugio Col Drusciè; back the same way.": "Segnavia CAI 413 da Ronco; fino al Rifugio Col Drusciè; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadow above Cortina d’Ampezzo with rocky Dolomite peaks behind, near the walk": "Prato sopra Cortina d’Ampezzo con le cime dolomitiche sullo sfondo, vicino al percorso"
 });

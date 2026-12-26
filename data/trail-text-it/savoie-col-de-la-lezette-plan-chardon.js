@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Col de la Lézette, Hauteluce, where the waymarked path starts": "Col de la Lézette, Hauteluce, dove parte il sentiero segnato",
-  "Route map of Plan Chardon from Col de la Lézette: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col de la Lézette al Plan Chardon: il tracciato e la salita, disegnati da ORMA",
+  "Flowery meadow and dark conifers with a rounded green mountain beyond": "Prato fiorito e conifere scure, con una montagna verde e arrotondata sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Col de la Lézette (Hauteluce), at about 1,785 m. The yellow waymarks for the waymarked path start here.": "Parti dal Col de la Lézette (Hauteluce), a circa 1.785 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Col de la Lézette and Plan d'eau de la Lézette to Plan Chardon. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Col de la Lézette e Plan d'eau de la Lézette fino al Plan Chardon. Torna per la stessa via.",
   "The waymarked path signs at Col de la Lézette; Col de la Lézette; Plan d'eau de la Lézette; Plan Chardon; back the same way.": "Segnavia del sentiero segnato al Col de la Lézette; Col de la Lézette; Plan d'eau de la Lézette; Plan Chardon; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Bisanne, seen from near the walk": "Vista sul Mont Bisanne, vicino al percorso"
 });

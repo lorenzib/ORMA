@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "La Grande Montagne, Saint-Baldoph, where the waymarked path starts": "La Grande Montagne, Saint-Baldoph, dove parte il sentiero segnato",
-  "Route map of Sous le Bec du Corbeau from La Grande Montagne: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Grande Montagne a Sous le Bec du Corbeau: il tracciato e la salita, disegnati da ORMA",
+  "Pale cliff rising above a dense wood under a deep blue sky": "Parete di roccia chiara sopra un bosco fitto, sotto un cielo blu intenso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Grande Montagne (Saint-Baldoph), at about 747 m. The yellow waymarks for the waymarked path start here.": "Parti da La Grande Montagne (Saint-Baldoph), a circa 747 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sous le Bec du Corbeau. The path keeps roughly level to Sous le Bec du Corbeau, at about 739 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sous le Bec du Corbeau. Il percorso resta più o meno in quota fino a Sous le Bec du Corbeau, a circa 739 m. Torna per la stessa via.",
   "The waymarked path signs at La Grande Montagne; Sous le Bec du Corbeau; back the same way.": "Segnavia del sentiero segnato a La Grande Montagne; Sous le Bec du Corbeau; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bec du Corbeau cliff at Montagnole, near the walk": "La falesia del Bec du Corbeau a Montagnole, vicino al percorso"
 });

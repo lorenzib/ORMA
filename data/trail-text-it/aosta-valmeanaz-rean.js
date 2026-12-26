@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Valmeanaz, Saint-Marcel, where waymarked path 12 starts": "Valmeanaz, Saint-Marcel, dove parte il sentiero 12",
-  "Route map of Rean from Valmeanaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valmeanaz a Rean: il tracciato e la salita, disegnati da ORMA",
+  "Small white shrine beside a bare tree and bushes, with mountains in the distance": "Piccola edicola bianca accanto a un albero spoglio e a cespugli, con montagne lontane",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Valmeanaz (Saint-Marcel), at about 574 m; there is a car park. The red and white signs for waymarked path 12 start here.": "Parti da Valmeanaz (Saint-Marcel), a circa 574 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 12.",
   "Follow the signs for waymarked path 12 to Rean. Come back the same way.": "Segui i segnavia del sentiero 12 fino a Rean. Torna per la stessa via.",
   "Waymarked path 12 signs at Valmeanaz; Rean; back the same way.": "Segnavia del sentiero 12 a Valmeanaz; Rean; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wayside shrine at Seissogne, Saint-Marcel, near the walk": "Edicola votiva a Seissogne, Saint-Marcel, vicino al percorso"
 });

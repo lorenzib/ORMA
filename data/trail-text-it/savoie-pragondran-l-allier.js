@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Pragondran, Verel-Pragondran, where the waymarked path starts": "Pragondran, Verel-Pragondran, dove parte il sentiero segnato",
-  "Route map of L'Allier from Pragondran: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pragondran a L'Allier: il tracciato e la salita, disegnati da ORMA",
+  "A long blue lake below mountains, with fields and scattered houses in the foreground": "Un lungo lago blu ai piedi delle montagne, con campi e case sparse in primo piano",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pragondran (Verel-Pragondran), at about 820 m. The yellow waymarks for the waymarked path start here.": "Parti da Pragondran (Verel-Pragondran), a circa 820 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to L'Allier. The path climbs about 140 m to L'Allier, at about 963 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a L'Allier. Si sale di circa 140 m fino a L'Allier, a circa 963 m. Torna per la stessa via.",
   "The waymarked path signs at Pragondran; L'Allier; back the same way.": "Segnavia del sentiero segnato a Pragondran; L'Allier; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lac du Bourget from the heights of Pragondran, near the walk": "Il Lac du Bourget dalle alture di Pragondran, vicino al percorso"
 });

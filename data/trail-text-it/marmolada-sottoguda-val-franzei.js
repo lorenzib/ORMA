@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steady climb of about 370 m: keep your dog close on the way back down": "Una salita costante di circa 370 m: tieni il cane vicino nella discesa",
   "Woodland path": "Sentiero nel bosco",
   "The lay-by on the SP641 at Sottoguda, towards Malga Ciapela, the published start": "Lo spiazzo lungo la SP641 a Sottoguda, in direzione Malga Ciapela, la partenza indicata",
-  "Route map of Sottoguda to the Val Franzei: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sottoguda alla Val Franzei: il tracciato e la salita, disegnati da ORMA",
+  "Deep wooded gorge between rock walls, with mountains behind": "Profonda gola boscosa tra pareti di roccia, con montagne sullo sfondo",
   "Mostly in spruce and larch wood; the Val Franzei meadows are open.": "Quasi tutto nel bosco di abeti e larici; i prati della Val Franzei sono aperti.",
   "Start at the lay-by on the SP641 at Sottoguda, on the side towards Malga Ciapela, the start the Consorzio Turistico Marmolada gives.": "Parti dallo spiazzo lungo la SP641 a Sottoguda, sul lato verso Malga Ciapela, la partenza indicata dal Consorzio Turistico Marmolada.",
   "Take the path into the wood and climb on a comfortable path through the forest, with views opening to the Marmolada, the Piz de Guda, the Monte Sasso Bianco, the Cernera group and the Pelmo. Higher up the wood thins out onto the flat of the Val Franzei, a quiet valley of meadows and hay barns under the Cime d’Auta, where the published line ends. Come back the same way.": "Prendi il sentiero nel bosco e sali su un comodo sentiero nella foresta, con la vista che si apre sulla Marmolada, il Piz de Guda, il Monte Sasso Bianco, il gruppo del Cernera e il Pelmo. Più in alto il bosco si dirada sulla piana della Val Franzei, una valle tranquilla di prati e fienili sotto le Cime d’Auta, dove termina la traccia pubblicata. Torna per la stessa via.",
   "Path from the lay-by at Sottoguda into the wood; up through the forest; onto the flat meadows of the Val Franzei; back the same way.": "Sentiero dallo spiazzo di Sottoguda nel bosco; su nella foresta; sulla piana prativa della Val Franzei; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Serrai di Sottoguda gorge, near the walk": "Gola dei Serrai di Sottoguda, vicino al percorso"
 });

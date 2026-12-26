@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Lanciano, Ameno, where waymarked path VE7 starts": "Lanciano, Ameno, dove parte il sentiero VE7",
-  "Route map of Tre Fontane from Lanciano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lanciano a Tre Fontane: il tracciato e la salita, disegnati da ORMA",
+  "A small ochre chapel among bare trees, with fallen leaves and a wooden fence": "Una piccola cappella color ocra tra alberi spogli, con foglie cadute e una staccionata di legno",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Lanciano (Ameno), at about 613 m. The red and white signs for waymarked path VE7 start here.": "Parti da Lanciano (Ameno), a circa 613 m. Qui partono i segnavia bianco-rossi del sentiero VE7.",
   "Follow the signs for waymarked path VE7 to Tre Fontane. Come back the same way.": "Segui i segnavia del sentiero VE7 fino a Tre Fontane. Torna per la stessa via.",
   "Waymarked path VE7 signs at Lanciano; Tre Fontane; back the same way.": "Segnavia del sentiero VE7 a Lanciano; Tre Fontane; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cappella del Vago in the woods at Ameno, near the walk": "La Cappella del Vago nel bosco ad Ameno, vicino al percorso"
 });

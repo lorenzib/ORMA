@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Motte, Sinard, where the waymarked path starts": "La Motte, Sinard, dove parte il sentiero segnato",
-  "Route map of Le Vert from La Motte: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Motte a Le Vert: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and small meadows, with high rocky mountains behind": "Colline boscose e piccoli prati, con alte montagne rocciose sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Motte (Sinard), at about 694 m. The yellow waymarks for the waymarked path start here.": "Parti da La Motte (Sinard), a circa 694 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Vert. The path climbs about 30 m to Le Vert, at about 727 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Vert. Si sale di circa 30 m fino a Le Vert, a circa 727 m. Torna per la stessa via.",
   "The waymarked path signs at La Motte; Le Vert; back the same way.": "Segnavia del sentiero segnato a La Motte; Le Vert; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Green hills and mountains, near the walk": "Colline verdi e montagne, vicino al percorso"
 });

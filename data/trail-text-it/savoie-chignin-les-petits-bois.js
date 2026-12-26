@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Chignin, where the waymarked path starts": "Chignin, dove parte il sentiero segnato",
-  "Route map of Les Petits Bois from Chignin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chignin a Les Petits Bois: il tracciato e la salita, disegnati da ORMA",
+  "Rows of vines below a small church and trees, with a cliff-edged mountain behind": "Filari di vite ai piedi di una chiesetta con alberi, con una montagna dalle pareti rocciose sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chignin, at about 407 m. The yellow waymarks for the waymarked path start here.": "Parti da Chignin, a circa 407 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Petits Bois. The path climbs about 430 m to Les Petits Bois, at about 838 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Petits Bois. Si sale di circa 430 m fino a Les Petits Bois, a circa 838 m. Torna per la stessa via.",
   "The waymarked path signs at Chignin; Les Petits Bois; back the same way.": "Segnavia del sentiero segnato a Chignin; Les Petits Bois; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vineyards and church at Chignin with Mont Granier, near the walk": "Vigneti e chiesa di Chignin con il Mont Granier, vicino al percorso"
 });

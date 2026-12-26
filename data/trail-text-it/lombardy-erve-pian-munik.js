@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 240 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 240 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Erve, where waymarked path 801D starts": "Erve, dove parte il sentiero 801D",
-  "Route map of Pian Munik from Erve: its line and its climb, drawn by ORMA": "Mappa del percorso Da Erve al Pian Munik: il tracciato e la salita, disegnati da ORMA",
+  "Small waterfall flowing between large dark rocks into a pool": "Piccola cascata che scende tra grandi rocce scure in una pozza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Erve, at about 573 m; there is a car park. The red and white signs for waymarked path 801D start here.": "Parti da Erve, a circa 573 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 801D.",
   "Follow the signs for waymarked path 801D past Chiesa della Beata Vergine di Lourdes to Pian Munik. Come back the same way.": "Segui i segnavia del sentiero 801D passando per Chiesa della Beata Vergine di Lourdes fino al Pian Munik. Torna per la stessa via.",
   "Waymarked path 801D signs at Erve; Chiesa della Beata Vergine di Lourdes; Pian Munik; back the same way.": "Segnavia del sentiero 801D a Erve; Chiesa della Beata Vergine di Lourdes; Pian Munik; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pools of the Gallavesa stream at Erve, near the walk": "Pozze del torrente Gallavesa a Erve, vicino al percorso"
 });

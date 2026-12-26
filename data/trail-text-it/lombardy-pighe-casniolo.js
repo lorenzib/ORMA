@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 9.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 9,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Pighè, Vercana, where the waymarked path starts": "Pighè, Vercana, dove parte il sentiero segnato",
-  "Route map of Casniolo from Pighè: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pighè a Casniolo: il tracciato e la salita, disegnati da ORMA",
+  "Mountain meadow with trees, wooded slopes and low clouds beyond": "Prato di montagna con alberi, pendii boscosi e nuvole basse sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pighè (Vercana), at about 1,052 m. The red and white signs for the waymarked path start here.": "Parti da Pighè (Vercana), a circa 1.052 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Trobbio, Puii and Barro to Casniolo. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Trobbio, Puii e Barro fino a Casniolo. Torna per la stessa via.",
   "The waymarked path signs at Pighè; Trobbio; Puii; Barro; Casniolo; back the same way.": "Segnavia del sentiero segnato a Pighè; Trobbio; Puii; Barro; Casniolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View over Val Darengo from Livo, near the walk": "Vista sulla Val Darengo da Livo, vicino al percorso"
 });

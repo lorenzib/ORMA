@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "La Cascina, Malesco, where waymarked path M14V starts": "La Cascina, Malesco, dove parte il sentiero M14V",
-  "Route map of Crotte from La Cascina: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Cascina a Crotte: il tracciato e la salita, disegnati da ORMA",
+  "A donkey lying in a green pasture, with cattle behind and wooded slopes around": "Un asino sdraiato su un pascolo verde, con mucche e versanti boscosi dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Cascina (Malesco), at about 1,253 m. The red and white signs for waymarked path M14V start here.": "Parti da La Cascina (Malesco), a circa 1.253 m. Qui partono i segnavia bianco-rossi del sentiero M14V.",
   "Follow the signs for waymarked path M14V past Crottetto to Crotte. Come back the same way.": "Segui i segnavia del sentiero M14V passando per Crottetto fino a Crotte. Torna per la stessa via.",
   "Waymarked path M14V signs at La Cascina; Crottetto; Crotte; back the same way.": "Segnavia del sentiero M14V a La Cascina; Crottetto; Crotte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A donkey and cattle on a pasture among wooded slopes, near the walk": "Un asino e delle mucche su un pascolo tra versanti boscosi, vicino al percorso"
 });

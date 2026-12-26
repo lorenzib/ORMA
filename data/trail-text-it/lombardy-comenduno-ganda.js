@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Comenduno, Albino, where CAI path 538 starts": "Comenduno, Albino, dove parte il sentiero CAI 538",
-  "Route map of Ganda from Comenduno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Comenduno a Ganda: il tracciato e la salita, disegnati da ORMA",
+  "Grassy hillside with a gravel track and distant mountains under a blue sky": "Pendio erboso con una strada sterrata e montagne lontane sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Comenduno (Albino), at about 381 m; there is a car park. The red and white signs for CAI path 538 start here.": "Parti da Comenduno (Albino), a circa 381 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 538.",
   "Follow the signs for CAI path 538 past Chiesa di Santa Maria and Cappella degli Alpini to Ganda. Come back the same way.": "Segui i segnavia del sentiero CAI 538 passando per Chiesa di Santa Maria e Cappella degli Alpini fino a Ganda. Torna per la stessa via.",
   "CAI path 538 signs at Comenduno; Chiesa di Santa Maria; Cappella degli Alpini; Ganda; back the same way.": "Segnavia del sentiero CAI 538 a Comenduno; Chiesa di Santa Maria; Cappella degli Alpini; Ganda; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View towards Ganda from the Rena, near the walk": "Vista verso Ganda dal Rena, vicino al percorso"
 });

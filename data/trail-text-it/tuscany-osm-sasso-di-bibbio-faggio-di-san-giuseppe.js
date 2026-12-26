@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Faggio di San Giuseppe, where path 427A starts": "Faggio di San Giuseppe, dove parte il sentiero 427A",
-  "Route map of Faggio di San Giuseppe to Sasso di Bibbio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Faggio di San Giuseppe al Sasso di Bibbio: il tracciato e la salita, disegnati da ORMA",
+  "Ruined stone walls in a grassy clearing with trees in spring leaf": "Muri in pietra diroccati in una radura erbosa con alberi in primavera",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Faggio di San Giuseppe. Path 427A starts here: follow its red and white waymarks.": "Parti da Faggio di San Giuseppe. Il sentiero 427A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 427A to Sasso di Bibbio. Come back the same way.": "Segui i segnavia del sentiero 427A fino al Sasso di Bibbio. Torna per la stessa via.",
   "Path 427A waymarks from Faggio di San Giuseppe; Sasso di Bibbio; back the same way.": "Segnavia del sentiero 427A da Faggio di San Giuseppe; Sasso di Bibbio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Stone ruins of Ca’ di Santone in a green clearing, near the walk": "I ruderi in pietra di Ca’ di Santone in una radura verde, vicino al percorso"
 });

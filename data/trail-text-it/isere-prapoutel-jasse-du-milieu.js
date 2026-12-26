@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Prapoutel, Les Adrets, where the waymarked path starts": "Prapoutel, Les Adrets, dove parte il sentiero segnato",
-  "Route map of Jasse du Milieu from Prapoutel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prapoutel a Jasse du Milieu: il tracciato e la salita, disegnati da ORMA",
+  "Rugged mountains with green slopes above a dark conifer wood": "Montagne aspre con pendii verdi sopra un bosco scuro di conifere",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Prapoutel (Les Adrets), at about 1,335 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Prapoutel (Les Adrets), a circa 1.335 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Jasse du Milieu. The path climbs about 240 m to Jasse du Milieu, at about 1,572 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Jasse du Milieu. Si sale di circa 240 m fino a Jasse du Milieu, a circa 1.572 m. Torna per la stessa via.",
   "The waymarked path signs at Prapoutel; Jasse du Milieu; back the same way.": "Segnavia del sentiero segnato a Prapoutel; Jasse du Milieu; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cime de la Jasse in the Belledonne range, seen from near the walk": "La Cime de la Jasse nel massiccio di Belledonne, vista da vicino al percorso"
 });

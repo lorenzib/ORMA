@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Chiesa di Santa Maria Assunta, Alto Reno Terme, where CAI path 131 starts": "Chiesa di Santa Maria Assunta, Alto Reno Terme, dove parte il sentiero CAI 131",
-  "Route map of Tre Casoni from Chiesa di Santa Maria Assunta: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di Santa Maria Assunta a Tre Casoni: il tracciato e la salita, disegnati da ORMA",
+  "A rocky river between thick green trees with a wooded mountain behind": "Un fiume con massi tra fitti alberi verdi e un monte boscoso sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Chiesa di Santa Maria Assunta (Alto Reno Terme), at about 403 m. The red and white signs for CAI path 131 start here.": "Parti dalla Chiesa di Santa Maria Assunta (Alto Reno Terme), a circa 403 m. Qui partono i segnavia bianco-rossi del sentiero CAI 131.",
   "Follow the signs for CAI path 131 past Oratorio del Casone and Pieve di Borgo Capanne to Tre Casoni. Come back the same way.": "Segui i segnavia del sentiero CAI 131 passando per Oratorio del Casone e Pieve di Borgo Capanne fino a Tre Casoni. Torna per la stessa via.",
   "CAI path 131 signs at Chiesa di Santa Maria Assunta; Oratorio del Casone; Pieve di Borgo Capanne; Tre Casoni; back the same way.": "Segnavia del sentiero CAI 131 alla Chiesa di Santa Maria Assunta; Oratorio del Casone; Pieve di Borgo Capanne; Tre Casoni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The River Reno at Ponte della Venturina, near the walk": "Il fiume Reno a Ponte della Venturina, vicino al percorso"
 });

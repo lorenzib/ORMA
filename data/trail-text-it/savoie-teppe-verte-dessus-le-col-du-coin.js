@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Teppe Verte, Saint-Alban-d'Hurtières, where the waymarked path starts": "Teppe Verte, Saint-Alban-d'Hurtières, dove parte il sentiero segnato",
-  "Route map of Dessus le Col du Coin from Teppe Verte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Teppe Verte a Dessus le Col du Coin: il tracciato e la salita, disegnati da ORMA",
+  "A green clearing edged by trees, with a snow-topped mountain range behind": "Una radura verde bordata da alberi, con una catena montuosa innevata sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Teppe Verte (Saint-Alban-d'Hurtières), at about 1,529 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Teppe Verte (Saint-Alban-d'Hurtières), a circa 1.529 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Dessus le Col du Coin. The path climbs about 90 m to Dessus le Col du Coin, at about 1,614 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Dessus le Col du Coin. Si sale di circa 90 m fino a Dessus le Col du Coin, a circa 1.614 m. Torna per la stessa via.",
   "The waymarked path signs at Teppe Verte; Dessus le Col du Coin; back the same way.": "Segnavia del sentiero segnato a Teppe Verte; Dessus le Col du Coin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lauzière mountains from Saint-Alban-d’Hurtières, near the walk": "Il massiccio della Lauzière da Saint-Alban-d’Hurtières, vicino al percorso"
 });

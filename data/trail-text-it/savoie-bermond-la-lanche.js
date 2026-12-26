@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bermond, Pallud, where the waymarked path starts": "Bermond, Pallud, dove parte il sentiero segnato",
-  "Route map of La Lanche from Bermond: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bermond a La Lanche: il tracciato e la salita, disegnati da ORMA",
+  "A steep wooded mountain above meadows and a small village among trees": "Una ripida montagna boscosa sopra prati e un piccolo villaggio tra gli alberi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Bermond (Pallud), at about 752 m. The yellow waymarks for the waymarked path start here.": "Parti da Bermond (Pallud), a circa 752 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Lanche. The path climbs about 30 m to La Lanche, at about 786 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Lanche. Si sale di circa 30 m fino a La Lanche, a circa 786 m. Torna per la stessa via.",
   "The waymarked path signs at Bermond; La Lanche; back the same way.": "Segnavia del sentiero segnato a Bermond; La Lanche; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Allondaz at the foot of the Bauges mountains, near the walk": "Allondaz ai piedi del massiccio dei Bauges, vicino al percorso"
 });

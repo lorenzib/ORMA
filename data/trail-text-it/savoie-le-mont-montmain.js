@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Le Mont, Ontex, where the waymarked path starts": "Le Mont, Ontex, dove parte il sentiero segnato",
-  "Route map of Montmain from Le Mont: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Mont a Montmain: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise lake below long hills, with an abbey among trees on the near shore": "Un lago turchese ai piedi di lunghe colline, con un’abbazia tra gli alberi sulla riva vicina",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Mont (Ontex), at about 745 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Mont (Ontex), a circa 745 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Montmain. The path climbs about 80 m to Montmain, at about 829 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Montmain. Si sale di circa 80 m fino a Montmain, a circa 829 m. Torna per la stessa via.",
   "The waymarked path signs at Le Mont; Montmain; back the same way.": "Segnavia del sentiero segnato a Le Mont; Montmain; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lac du Bourget and Hautecombe Abbey from above, near the walk": "Il Lac du Bourget e l’abbazia di Hautecombe dall’alto, vicino al percorso"
 });

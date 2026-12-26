@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 244 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 244 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path": "Sentiero nel bosco",
   "Bivio Roccaranieri, where CAI path 01 begins": "Bivio Roccaranieri, dove inizia il sentiero CAI 01",
-  "Route map of Roccaranieri from Bivio Roccaranieri: its line and its climb, drawn by ORMA": "Mappa del percorso Roccaranieri da Bivio Roccaranieri: il tracciato e la salita, disegnati da ORMA",
+  "Old stone buildings on top of a green, wooded hill under a blue sky": "Vecchi edifici in pietra in cima a una collina verde e boscosa sotto un cielo azzurro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Bivio Roccaranieri (about 421 m), where CAI path 01 begins by the road; park with care where parking is allowed.": "Parti da Bivio Roccaranieri (circa 421 m), dove il sentiero CAI 01 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 01 towards Roccaranieri. On the way the path passes Ripone del riparo after about 1.0 km and La Grotta di Feliciano after about 1.6 km. It reaches Roccaranieri (about 689 m) after 2.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 01 in direzione Roccaranieri. Lungo il percorso il sentiero passa per Ripone del riparo dopo circa 1,0 km e per La Grotta di Feliciano dopo circa 1,6 km. Arriva a Roccaranieri (circa 689 m) dopo 2,2 km. Torna per la stessa via.",
   "CAI 01 signs from Bivio Roccaranieri; past Ripone del riparo; past La Grotta di Feliciano; on to Roccaranieri; back the same way.": "Segnavia CAI 01 da Bivio Roccaranieri; oltre Ripone del riparo; oltre La Grotta di Feliciano; fino a Roccaranieri; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hilltop hamlet of Roccaranieri in spring, near the walk": "Il borgo di Roccaranieri sulla collina, in primavera, vicino al percorso"
 });

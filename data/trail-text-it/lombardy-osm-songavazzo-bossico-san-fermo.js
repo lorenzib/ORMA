@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Songavazzo, where path 556 starts": "Songavazzo, dove parte il sentiero 556",
-  "Route map of Songavazzo to Bossico (San Fermo): its line and its climb, drawn by ORMA": "Mappa del percorso Da Songavazzo a Bossico (San Fermo): il tracciato e la salita, disegnati da ORMA",
+  "Small white chapel with a wooden porch roof on a green meadow with trees and hills": "Piccola cappella bianca con tettoia in legno su un prato verde con alberi e colline",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Songavazzo. Path 556 starts here: follow its red and white waymarks.": "Parti da Songavazzo. Il sentiero 556 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 556 to Bossico (San Fermo). Come back the same way.": "Segui i segnavia del sentiero 556 fino a Bossico (San Fermo). Torna per la stessa via.",
   "Path 556 waymarks from Songavazzo; Bossico (San Fermo); back the same way.": "Segnavia del sentiero 556 da Songavazzo; Bossico (San Fermo); ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A small chapel among meadows, near the walk": "Una piccola cappella tra i prati, vicino al percorso"
 });

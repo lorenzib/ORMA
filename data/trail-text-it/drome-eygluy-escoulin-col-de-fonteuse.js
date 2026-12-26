@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Eygluy-Escoulin, where the waymarked path starts": "Eygluy-Escoulin, dove parte il sentiero segnato",
-  "Route map of Col de Fonteuse from Eygluy-Escoulin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Eygluy-Escoulin al Col de Fonteuse: il tracciato e la salita, disegnati da ORMA",
+  "Small church on a green hillside with wooded mountains behind": "Chiesetta su un pendio verde, con montagne boscose alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Eygluy-Escoulin, at about 508 m. The yellow and green waymarks for the waymarked path start here.": "Parti da Eygluy-Escoulin, a circa 508 m. Qui partono i segnavia giallo-verdi del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de Fonteuse. The path climbs about 310 m to Col de Fonteuse, at about 821 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de Fonteuse. Si sale di circa 310 m fino al Col de Fonteuse, a circa 821 m. Torna per la stessa via.",
   "The waymarked path signs at Eygluy-Escoulin; Col de Fonteuse; back the same way.": "Segnavia del sentiero segnato a Eygluy-Escoulin; Col de Fonteuse; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Church of Saint-Pierre at Eygluy-Escoulin, near the walk": "Chiesa di Saint-Pierre a Eygluy-Escoulin, vicino al percorso"
 });
