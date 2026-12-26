@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Mazet, Saint-Jacques-en-Valgodemard, where the waymarked path starts": "Mazet, Saint-Jacques-en-Valgodemard, dove parte il sentiero segnato",
-  "Route map of Lac artificiel de Roaffan from Mazet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mazet al Lac artificiel de Roaffan: il tracciato e la salita, disegnati da ORMA",
+  "Blue lake below a rocky mountain with a light dusting of snow on top": "Lago blu sotto una montagna rocciosa con una spolverata di neve in cima",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mazet (Saint-Jacques-en-Valgodemard), at about 1,066 m. The yellow waymarks for the waymarked path start here.": "Parti da Mazet (Saint-Jacques-en-Valgodemard), a circa 1.066 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Clot de Raofam to Lac artificiel de Roaffan. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Clot de Raofam fino al Lac artificiel de Roaffan. Torna per la stessa via.",
   "The waymarked path signs at Mazet; Clot de Raofam; Lac artificiel de Roaffan; back the same way.": "Segnavia del sentiero segnato a Mazet; Clot de Raofam; Lac artificiel de Roaffan; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Roaffan lake and the Banc du Peyron, near the walk": "Il lago di Roaffan e il Banc du Peyron, vicino al percorso"
 });

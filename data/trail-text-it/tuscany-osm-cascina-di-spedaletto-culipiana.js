@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Cascina di Spedaletto, where path 413 starts": "Cascina di Spedaletto, dove parte il sentiero 413",
   "Route map of Cascina di Spedaletto to Culipiana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cascina di Spedaletto a Culipiana: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cascina di Spedaletto. Path 413 starts here: follow its red and white waymarks.": "Parti dalla Cascina di Spedaletto. Il sentiero 413 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 413 to Culipiana. Come back the same way.": "Segui i segnavia del sentiero 413 fino a Culipiana. Torna per la stessa via.",
   "Path 413 waymarks from Cascina di Spedaletto; Culipiana; back the same way.": "Segnavia del sentiero 413 dalla Cascina di Spedaletto; Culipiana; ritorno per la stessa via.",

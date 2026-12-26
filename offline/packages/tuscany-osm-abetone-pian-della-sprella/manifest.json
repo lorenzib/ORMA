@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-abetone-pian-della-sprella",
   "name": "Abetone to Pian della Sprella",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:35:19.482Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.068Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 572827,
@@ -233,7 +233,7 @@
       "label": "Abetone to Pian della Sprella safety information",
       "url": "safety.json",
       "bytes": 1575,
-      "sha256": "e54d0a04b84eb526a8c08dc426963d2d9101661672e458c42a644356e79225c8"
+      "sha256": "99e8617076f52c41efd52d86281277b9127cc7c3bdb0d7f82fb03665db351a53"
     }
   ]
 }

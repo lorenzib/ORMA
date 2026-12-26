@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-chenevarie-croix-de-lichou",
   "name": "Croix de Lichou from Chenevarie",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:24:09.594Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.234Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 309569,
@@ -233,7 +233,7 @@
       "label": "Croix de Lichou from Chenevarie safety information",
       "url": "safety.json",
       "bytes": 1616,
-      "sha256": "b81404676e40ca5514b8eb59a2b1a6ec686d813cabd1f35aa2fce1d07318a97d"
+      "sha256": "03f9e49c73aba75c5b3d1e42196cf99194386f003e32dc45d005f592c7abba23"
     }
   ]
 }

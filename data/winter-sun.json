@@ -76,11 +76,6 @@
       "noSunShare": 0.13,
       "points": 15
     },
-    "albeck-path-14-schloss-albeck-gurk": {
-      "hours": 2.3,
-      "noSunShare": 0.4,
-      "points": 15
-    },
     "albiano-biotopo-monte-barco": {
       "hours": 6.1,
       "noSunShare": 0.05,
@@ -2676,16 +2671,6 @@
       "noSunShare": 0,
       "points": 12
     },
-    "bad-bleiberg-path-288a-schwandnock": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "bad-kleinkirchheim-path-1591-falkertscharte": {
-      "hours": 2.3,
-      "noSunShare": 0.38,
-      "points": 16
-    },
     "barcis-cai-974a-san-daniele-del-monte": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -4096,21 +4081,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "eberstein-path-339-felsenkreuz": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 14
-    },
-    "eberstein-path-342-wolfsberger-hutte": {
-      "hours": 7.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "eberstein-path-5d-speikkogel": {
-      "hours": 7.4,
-      "noSunShare": 0,
-      "points": 16
-    },
     "eggental-cinema-steineggerhof": {
       "hours": 1.8,
       "noSunShare": 0.45,
@@ -4210,16 +4180,6 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 10
-    },
-    "eisenkappel-vellach-path-627-zingerc": {
-      "hours": 3.9,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "eisenkappel-vellach-path-645-preverniksattel": {
-      "hours": 1.1,
-      "noSunShare": 0.6,
-      "points": 20
     },
     "emberger-alm-nassfeldriegel": {
       "hours": 8.3,
@@ -4866,11 +4826,6 @@
       "noSunShare": 0,
       "points": 12
     },
-    "feistritz-im-rosental-path-660-oreinzasattel": {
-      "hours": 1.1,
-      "noSunShare": 0.6,
-      "points": 20
-    },
     "feltre-cai-resistenza": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -4880,11 +4835,6 @@
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
-    },
-    "ferndorf-path-1901-neugartenhutte": {
-      "hours": 6.3,
-      "noSunShare": 0,
-      "points": 17
     },
     "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
       "hours": 7.1,
@@ -5138,16 +5088,6 @@
     },
     "fregona-osmcai-982a-passo-crosetta": {
       "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "fresach-path-1781-palnock": {
-      "hours": 8.1,
-      "noSunShare": 0,
-      "points": 19
-    },
-    "fresach-path-189-gingerhutte": {
-      "hours": 7.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -6596,11 +6536,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
-      "hours": 0,
-      "noSunShare": 1,
-      "points": 15
-    },
     "heiligenblut-apriach-rundweg": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -6613,36 +6548,6 @@
     },
     "heiligenblut-jungfernsprung": {
       "hours": 2.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "hermagor-pressegger-see-path-10-radnig": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 17
-    },
-    "hermagor-pressegger-see-path-12-pressegger-see": {
-      "hours": 6.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "hermagor-pressegger-see-path-18-brusn-brunnl": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 18
-    },
-    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
-      "hours": 2.5,
-      "noSunShare": 0.22,
-      "points": 9
-    },
-    "hermagor-pressegger-see-path-72-micheldorf": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 19
-    },
-    "huttenberg-path-g-geierkogel": {
-      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -7761,11 +7666,6 @@
       "noSunShare": 0,
       "points": 18
     },
-    "keutschach-am-see-path-w17-pyramidenkogel": {
-      "hours": 2.8,
-      "noSunShare": 0.5,
-      "points": 20
-    },
     "kiens-hoefeweg-st-sigmund": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -7799,11 +7699,6 @@
     "kitzbuehel-schleierwasserfall": {
       "hours": 4.2,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "klagenfurt-am-worthersee-path-44-predigtstuhl": {
-      "hours": 6.1,
-      "noSunShare": 0,
       "points": 20
     },
     "kreuth-koenigsalm": {
@@ -8074,11 +7969,6 @@
     "lesachtal-obergail-steineckenalm": {
       "hours": 1.3,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "lesachtal-path-441-kreuthner-hutte": {
-      "hours": 2.3,
-      "noSunShare": 0,
       "points": 20
     },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
@@ -12866,21 +12756,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "mallnitz-path-521-auernigbodenhutte": {
-      "hours": 2.6,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "malta-path-555-frido-kordon-hutte": {
-      "hours": 7.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "malta-path-557-stubeck": {
-      "hours": 7.5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "maranza-boschi-della-maranza": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -13128,16 +13003,6 @@
     },
     "morino-osmcai-b-morino-vecchio": {
       "hours": 5.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "mortschach-path-151-schobertorl": {
-      "hours": 2.5,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "mortschach-path-152-glocknerblick": {
-      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -21106,11 +20971,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "reichenau-path-seebachrunde-seebachrunde": {
-      "hours": 2.8,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -21420,21 +21280,6 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 11
-    },
-    "sankt-paul-im-lavanttal-path-335-eis": {
-      "hours": 5.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "sankt-paul-im-lavanttal-path-336-sternitzkreuz": {
-      "hours": 5.2,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "sankt-paul-im-lavanttal-path-336a-unterhaus": {
-      "hours": 5.5,
-      "noSunShare": 0,
-      "points": 20
     },
     "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": {
       "hours": 6.1,
@@ -25256,11 +25101,6 @@
       "noSunShare": 0.5,
       "points": 20
     },
-    "weissensee-path-28-naggler-alm": {
-      "hours": 4,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "weissensee-slow-trail": {
       "hours": 1.6,
       "noSunShare": 0.6,
@@ -25438,11 +25278,6 @@
     },
     "wipptal-zum-obernbergersee": {
       "hours": 3.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "wolfsberg-path-334-wolfsberger-hutte": {
-      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },

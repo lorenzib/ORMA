@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-lagobisione-loop",
   "name": "Lagobisione to Pianelli",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:58:54.083Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.324Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 271879,
@@ -233,7 +233,7 @@
       "label": "Lagobisione to Pianelli safety information",
       "url": "safety.json",
       "bytes": 1556,
-      "sha256": "1f3873b6df1ae4dc20126cdead27966659855b9f2265d0d29a9787ea69fd69fc"
+      "sha256": "24c5fef3ae354eb137605f0cd8b6d53aca47dd906d5536d46b10361abcf5da5a"
     }
   ]
 }

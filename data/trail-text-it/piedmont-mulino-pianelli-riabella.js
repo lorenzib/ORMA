@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Mulino Pianelli, Campiglia Cervo, where waymarked path E20 starts": "Mulino Pianelli, Campiglia Cervo, dove parte il sentiero E20",
-  "Route map of Riabella from Mulino Pianelli: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Mulino Pianelli a Riabella: il tracciato e la salita, disegnati da ORMA",
+  "Large old houses with stone roofs and a small tower on a wooded slope": "Grandi case antiche con tetti in pietra e una torretta su un versante boscoso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mulino Pianelli (Campiglia Cervo), at about 713 m. The red and white signs for waymarked path E20 start here.": "Parti dal Mulino Pianelli (Campiglia Cervo), a circa 713 m. Qui partono i segnavia bianco-rossi del sentiero E20.",
   "Follow the signs for waymarked path E20 past Oratorio di San Paolo Apostolo and Driagno to Riabella. Come back the same way.": "Segui i segnavia del sentiero E20 passando per Oratorio di San Paolo Apostolo e Driagno fino a Riabella. Torna per la stessa via.",
   "Waymarked path E20 signs at Mulino Pianelli; Oratorio di San Paolo Apostolo; Driagno; Riabella; back the same way.": "Segnavia del sentiero E20 al Mulino Pianelli; Oratorio di San Paolo Apostolo; Driagno; Riabella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Roreto and Villa Piatti in the Valle Cervo, near the walk": "Roreto e Villa Piatti in Valle Cervo, vicino al percorso"
 });

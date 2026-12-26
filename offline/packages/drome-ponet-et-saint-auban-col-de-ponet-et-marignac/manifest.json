@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-ponet-et-saint-auban-col-de-ponet-et-marignac",
   "name": "Col de Ponet et Marignac from Ponet-et-Saint-Auban",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:46:01.956Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.458Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 231911,
@@ -233,7 +233,7 @@
       "label": "Col de Ponet et Marignac from Ponet-et-Saint-Auban safety information",
       "url": "safety.json",
       "bytes": 1649,
-      "sha256": "d0b23eb533f581b53f18cbb7c5d9fdaad73fb25039e54bd916ddbd5877c49196"
+      "sha256": "b2e1842c77e569beb0ca8ec19760442c4cff4805c5a3a6654d582921d431320a"
     }
   ]
 }

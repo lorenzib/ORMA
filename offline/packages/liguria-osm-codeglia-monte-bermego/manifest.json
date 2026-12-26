@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-codeglia-monte-bermego",
   "name": "Codeglia to Monte Bermego",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:40:27.128Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.046Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 286504,
@@ -233,7 +233,7 @@
       "label": "Codeglia to Monte Bermego safety information",
       "url": "safety.json",
       "bytes": 1738,
-      "sha256": "910fdd4174fd94805eecb24e74b1d40f48123807004bd4bd073ae212bb116994"
+      "sha256": "bdc462a5c77836770176d5bdbb47de6328336024455251f9532666403e2a21b2"
     }
   ]
 }

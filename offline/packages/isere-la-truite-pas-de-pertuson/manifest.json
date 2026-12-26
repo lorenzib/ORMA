@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-truite-pas-de-pertuson",
   "name": "Pas de Pertuson from La Truite",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:27:44.188Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.255Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 244373,
+  "packageBytes": 244372,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14626,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pas de Pertuson from La Truite safety information",
       "url": "safety.json",
-      "bytes": 2101,
-      "sha256": "297a590b8add7e34c6f9d2795eb8fc99504b022c2210a6f6d9b6f07e314874fd"
+      "bytes": 2100,
+      "sha256": "312b08d95e1b5f7dd888bbdf190847a9f2b550618b0bc1a289a9d1e1b40b3780"
     }
   ]
 }

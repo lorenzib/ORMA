@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-lorenzo-della-costa-sella-gaixella",
   "name": "San Lorenzo della Costa to Sella Gaixella",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:13:19.903Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.469Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 558123,
@@ -233,7 +233,7 @@
       "label": "San Lorenzo della Costa to Sella Gaixella safety information",
       "url": "safety.json",
       "bytes": 1658,
-      "sha256": "9728f653d6b876125105bfaff95733a08c86a5c8cb20fab5f7d68c3d1a99d731"
+      "sha256": "259ce8c1f007af30da48086009a0cc2133545fba4d75480fec2899be1d7f4e3b"
     }
   ]
 }

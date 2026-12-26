@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-suiffet-sous-casse-massion",
   "name": "Sous Casse Massion from Le Suiffet",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:19.714Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.734Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 405947,
@@ -233,7 +233,7 @@
       "label": "Sous Casse Massion from Le Suiffet safety information",
       "url": "safety.json",
       "bytes": 1754,
-      "sha256": "8d38a723da5d0327aeba21360b621ec5a44ce6190e7565a00ae684ab0aa0f658"
+      "sha256": "c0c2e6efb9d5f5a462dd8210cc8cb2a81ca88b7f7a03c89e2549294e5d4af440"
     }
   ]
 }

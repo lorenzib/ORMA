@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-querciola-poggio-pratone",
   "name": "Querciola to Poggio Pratone",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:49:59.385Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.948Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 404135,
@@ -233,7 +233,7 @@
       "label": "Querciola to Poggio Pratone safety information",
       "url": "safety.json",
       "bytes": 1569,
-      "sha256": "b8ed9f97d53f6061c874dc4799fda6c9921f58f5187b2545f1ea04a7468290f3"
+      "sha256": "7c412655fc58767105019902d58778ee9a8c103af40712b6a7f5e4dac25a2878"
     }
   ]
 }

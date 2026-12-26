@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-velva-monte-pietra-di-vasca-west-side",
   "name": "Velva to Monte Pietra di Vasca (west side)",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:53:49.446Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.548Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 409539,
@@ -233,7 +233,7 @@
       "label": "Velva to Monte Pietra di Vasca (west side) safety information",
       "url": "safety.json",
       "bytes": 1778,
-      "sha256": "f8e383b8411b2e3d9ddfbf7dac516c606c22f3e1ae7f71d7a2e38b2d249ae9d7"
+      "sha256": "858a495675bfef740734e93a9917a9a80712314ac43f7e331883ebb3f804e1ce"
     }
   ]
 }

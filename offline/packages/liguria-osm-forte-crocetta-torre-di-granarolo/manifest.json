@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-forte-crocetta-torre-di-granarolo",
   "name": "Forte Crocetta to Torre di Granarolo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:20:14.255Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.709Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 818380,
@@ -233,7 +233,7 @@
       "label": "Forte Crocetta to Torre di Granarolo safety information",
       "url": "safety.json",
       "bytes": 1633,
-      "sha256": "32219f64eaad7096e67a0f6e82e7598093bc6d7a520eda1cc844a32d0ed3a8ac"
+      "sha256": "3b519548b973cd36c59f02ae6e008315a9bf1c6546416b72e531b90f19e8725b"
     }
   ]
 }

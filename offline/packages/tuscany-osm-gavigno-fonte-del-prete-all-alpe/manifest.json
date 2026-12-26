@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-gavigno-fonte-del-prete-all-alpe",
   "name": "Gavigno to Fonte del prete all’Alpe",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:27.857Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.035Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 324467,
@@ -233,7 +233,7 @@
       "label": "Gavigno to Fonte del prete all’Alpe safety information",
       "url": "safety.json",
       "bytes": 1912,
-      "sha256": "bb7243d91787fc7fc6e9088061351c5ccd8df9edb1e9a67f88a8979b179729b1"
+      "sha256": "333c6140ddf949bc668819d07043e37e5a140317bf0d31b2e434f41c73b027f2"
     }
   ]
 }

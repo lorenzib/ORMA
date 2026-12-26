@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-giogo-di-corella-corella",
   "name": "Corella to Giogo di Corella",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.522Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.085Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 770367,
@@ -233,7 +233,7 @@
       "label": "Corella to Giogo di Corella safety information",
       "url": "safety.json",
       "bytes": 1564,
-      "sha256": "3221367e8db0b3fb3fbcfd357109ddb26257769642a112d7c86d6d5f7e06b495"
+      "sha256": "7d731b7ee1474803c7772d43fb28963c68d79c4564e48ac30a395aa6980e4019"
     }
   ]
 }

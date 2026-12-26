@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-piazzale-leonardo-da-vinci-malafrasca",
   "name": "Piazzale Leonardo da Vinci to Malafrasca",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:26.355Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.429Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 817561,
@@ -233,7 +233,7 @@
       "label": "Piazzale Leonardo da Vinci to Malafrasca safety information",
       "url": "safety.json",
       "bytes": 1675,
-      "sha256": "7bb00afff3dd404941842b0ee8a52620dcb5b77c3870608bff5a1cf6cc2bc34b"
+      "sha256": "0a67a6494ef2f0697c1b19a928e26f876dbf49dcc4c9b3f2f7e0c38eea4b5546"
     }
   ]
 }

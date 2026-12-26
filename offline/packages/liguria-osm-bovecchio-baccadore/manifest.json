@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bovecchio-baccadore",
   "name": "Bovecchio to Baccadore",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:52:12.635Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.960Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 379089,
@@ -233,7 +233,7 @@
       "label": "Bovecchio to Baccadore safety information",
       "url": "safety.json",
       "bytes": 1568,
-      "sha256": "1250764abe317796501da7088bb553c8cc433bf53ad1a5f4ed4b5c9ad262923f"
+      "sha256": "efb161948289ec667d1b8a9dc902dce2d5aef5397c8c86ff0d2d6d5a946daf59"
     }
   ]
 }

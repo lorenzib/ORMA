@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pian-delle-capanne-monte-dei-frati",
   "name": "Pian delle Capanne to Monte dei Frati",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:49:19.718Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.815Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 312349,
@@ -233,7 +233,7 @@
       "label": "Pian delle Capanne to Monte dei Frati safety information",
       "url": "safety.json",
       "bytes": 1643,
-      "sha256": "839daf43f47a64dfc171d9ba038a0b7934f3ac4ded7cb05c18ebda12907ffdbc"
+      "sha256": "8c97d92bd02a9f0a2f67ef86feed17cf8d5150b262b8953210840bfe1ff3c692"
     }
   ]
 }

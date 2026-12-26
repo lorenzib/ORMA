@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-cornalba-loop",
   "name": "Cornalba loop",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:07:29.854Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.280Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 434351,
@@ -233,7 +233,7 @@
       "label": "Cornalba loop safety information",
       "url": "safety.json",
       "bytes": 1995,
-      "sha256": "ef0423a04d714263838b6f6ba9fd3a7674f9ecebcc1e7f3ec898fc3c104d3fde"
+      "sha256": "ce688717c0f8182a24d6d90866889ac39f74ea03dcff1a1b4c114b4ad8886343"
     }
   ]
 }

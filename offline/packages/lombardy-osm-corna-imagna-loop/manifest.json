@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-corna-imagna-loop",
   "name": "Corna Imagna loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:52:11.325Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.512Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 688122,
@@ -233,7 +233,7 @@
       "label": "Corna Imagna loop safety information",
       "url": "safety.json",
       "bytes": 1891,
-      "sha256": "9bfc9813842267bca3a2fb692f729688274efe419b6866f079a9819bcfaa2afa"
+      "sha256": "ce5b4db70e5c4fd0195ac2191dda49bb3dfc6b9384b0e213be89b1104fb949bf"
     }
   ]
 }

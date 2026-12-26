@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-agna-monte-caio",
   "name": "Agna to Monte Caio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:36:11.896Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.648Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 400590,
@@ -233,7 +233,7 @@
       "label": "Agna to Monte Caio safety information",
       "url": "safety.json",
       "bytes": 1545,
-      "sha256": "f35a02ee6d1930a2d278af86dc8d507e7dfcbd1c37572683bb6bd5d1282c889d"
+      "sha256": "3edec09affd62b69277863a235b422dcd5b53668312bfedfb8a4cd296c919fba"
     }
   ]
 }

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 794 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 794 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "Lago di Nemi, where CAI path 515A begins": "Il Lago di Nemi, dove inizia il sentiero CAI 515A",
-  "Route map of Nemi from Lago di Nemi: its line and its climb, drawn by ORMA": "Mappa del percorso Nemi da Lago di Nemi: il tracciato e la salita, disegnati da ORMA",
+  "A round lake ringed by wooded hills, with low sun shining on the water": "Un lago tondo circondato da colline boscose, con il sole basso che brilla sull’acqua",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Lago di Nemi (about 342 m), where CAI path 515A begins by the road; park with care where parking is allowed.": "Parti dal Lago di Nemi (circa 342 m), dove il sentiero CAI 515A inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 515A towards Nemi. It reaches Nemi (about 517 m) after 1.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 515A in direzione Nemi. Arriva a Nemi (circa 517 m) dopo 1,1 km. Torna per la stessa via.",
   "CAI 515A signs from Lago di Nemi; on to Nemi; back the same way.": "Segnavia CAI 515A dal Lago di Nemi; fino a Nemi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Nemi with the sun on the water, near the walk": "Il Lago di Nemi con il sole sull’acqua, vicino al percorso"
 });

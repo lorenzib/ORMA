@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-villanoce-re-di-coppe",
   "name": "Villanoce to Re di Coppe",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:19:45.384Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.248Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 779876,
@@ -233,7 +233,7 @@
       "label": "Villanoce to Re di Coppe safety information",
       "url": "safety.json",
       "bytes": 1735,
-      "sha256": "8a00c766345e7f2dca301f8a8559e899ff59c1bc6b7cc0c6e2bb9ee1bd2c17cf"
+      "sha256": "29fabdb8236f0c477bf8ca934dd4a833cc99dace968e8d96dcb3466a17375240"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-luceto-pian-del-pero-loop",
   "name": "Pian del Pero loop from Luceto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:29:59.373Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.908Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 998756,
@@ -233,7 +233,7 @@
       "label": "Pian del Pero loop from Luceto safety information",
       "url": "safety.json",
       "bytes": 1595,
-      "sha256": "1ea5bdca6057fbb1415d580a668587cf28d0542744938a31465c7ff69226d8f3"
+      "sha256": "993d42ade71d966ec70ca5f16354fd8351772c6af5dd85fa82524e55b68ca3fc"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-rafour-lac-de-la-grenouillere",
   "name": "Lac de la Grenouillère from Le Rafour",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:11:50.190Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.599Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 345439,
@@ -233,7 +233,7 @@
       "label": "Lac de la Grenouillère from Le Rafour safety information",
       "url": "safety.json",
       "bytes": 2071,
-      "sha256": "5f33c181ae6a61b3b4689f95576c2632ad242946b6f778e8e9248e1592f4a64b"
+      "sha256": "78e4089b540149624e2159ea986e619bf9a6aeb4e26b32fc8dd872a57a063e8a"
     }
   ]
 }

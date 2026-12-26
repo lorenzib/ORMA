@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-rasa-di-varese-santa-maria-del-monte",
   "name": "Rasa di Varese to Santa Maria del Monte",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:19:27.695Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.920Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 686986,
@@ -233,7 +233,7 @@
       "label": "Rasa di Varese to Santa Maria del Monte safety information",
       "url": "safety.json",
       "bytes": 1794,
-      "sha256": "dfeb6af7867b56b59f0d009233d67f9d1e968c4924030cfd3e58e9d5c32fb03c"
+      "sha256": "233b67d4568bf9769c2a036e7295ff8c3dc151b16d7832c253227690b3840aa2"
     }
   ]
 }

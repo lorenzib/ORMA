@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-prairie-croix-chabaud",
   "name": "Croix Chabaud from La Prairie",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:56.317Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.420Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 333864,
@@ -233,7 +233,7 @@
       "label": "Croix Chabaud from La Prairie safety information",
       "url": "safety.json",
       "bytes": 1705,
-      "sha256": "caf6f5b0590818f42b3541e5dffb331751df98066a8d8418ae27a4eca62e7f19"
+      "sha256": "f9eaf48150f5ccc6ae2320d1a448d9c602dd5a91b9904690c9dfc0094aa9fb6e"
     }
   ]
 }

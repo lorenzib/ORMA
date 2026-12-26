@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-case-lavacchini-rombiciaio",
   "name": "Case Lavacchini to Rombiciaio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:44.824Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 302649,
@@ -233,7 +233,7 @@
       "label": "Case Lavacchini to Rombiciaio safety information",
       "url": "safety.json",
       "bytes": 1768,
-      "sha256": "19019739cfd845e276a7165aa121b755f7f61ff4c8cd0c160f6448e3dd7415c6"
+      "sha256": "bd1e6bb480bca4e18977c664dc86e77d1ab15386b53c4f94f5cae0ee10534988"
     }
   ]
 }

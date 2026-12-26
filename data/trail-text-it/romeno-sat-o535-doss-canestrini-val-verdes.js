@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Salter, where SAT path 535 begins": "Salter, dove inizia il sentiero SAT 535",
-  "Route map of Doss Canestrini - Val Verdès from Salter: its line and its climb, drawn by ORMA": "Mappa del percorso Doss Canestrini - Val Verdès da Salter: il tracciato e la salita, disegnati da ORMA",
+  "Old hilltop sanctuary with a pointed spire, framed by green trees": "Antico santuario in alto con guglia appuntita, incorniciato da alberi verdi",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Salter (about 944 m), where SAT path 535 begins by the road; park with care where parking is allowed.": "Parti da Salter (circa 944 m), dove il sentiero SAT 535 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 535 towards Doss Canestrini - Val Verdès. On the way the path passes XI after about 1.5 km and XII after about 1.8 km. It reaches Doss Canestrini - Val Verdès (about 811 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 535 in direzione del Doss Canestrini - Val Verdès. Lungo il percorso il sentiero passa per XI dopo circa 1,5 km e per XII dopo circa 1,8 km. Arriva al Doss Canestrini - Val Verdès (circa 811 m) dopo 2,7 km. Torna per la stessa via.",
   "SAT 535 signs from Salter; past XI; past XII; on to Doss Canestrini - Val Verdès; back the same way.": "Segnavia SAT 535 da Salter; oltre XI; oltre XII; fino al Doss Canestrini - Val Verdès; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sanctuary of San Romedio among trees, near the walk": "Santuario di San Romedio tra gli alberi, vicino al percorso"
 });

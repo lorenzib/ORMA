@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-tour-sous-le-suit",
   "name": "Sous le Suit from La Tour",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:10:33.297Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.774Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 291604,
@@ -233,7 +233,7 @@
       "label": "Sous le Suit from La Tour safety information",
       "url": "safety.json",
       "bytes": 1768,
-      "sha256": "84e9021e14ea261b13ab98d735cf6d6c27e14b8da5667e82c422ec21588ba149"
+      "sha256": "c5680c9c915c0e04a121c907b0d0cc9f8ca9c7bbb0d72843734377929f3661ca"
     }
   ]
 }

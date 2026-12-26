@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 150 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Artò, Madonna del Sasso, where waymarked path T36 starts": "Artò, Madonna del Sasso, dove parte il sentiero T36",
-  "Route map of Cappella ossario from Artò: its line and its climb, drawn by ORMA": "Mappa del percorso Da Artò alla Cappella ossario: il tracciato e la salita, disegnati da ORMA",
+  "A small chapel with a stone roof and iron gate in a sunlit beech and birch wood": "Una piccola cappella con tetto in pietra e cancello in ferro in un bosco soleggiato di faggi e betulle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Artò (Madonna del Sasso), at about 664 m. The red and white signs for waymarked path T36 start here.": "Parti da Artò (Madonna del Sasso), a circa 664 m. Qui partono i segnavia bianco-rossi del sentiero T36.",
   "Follow the signs for waymarked path T36 past Oratorio di San Giuseppe, Passo di Cambocciolo, Cappella del Turlo and Chiesa di Santa Maria Assunta to Cappella ossario. Come back the same way.": "Segui i segnavia del sentiero T36 passando per Oratorio di San Giuseppe, Passo di Cambocciolo, Cappella del Turlo e Chiesa di Santa Maria Assunta fino alla Cappella ossario. Torna per la stessa via.",
   "Waymarked path T36 signs at Artò; Oratorio di San Giuseppe; Passo di Cambocciolo; Cappella del Turlo; Chiesa di Santa Maria Assunta; Cappella ossario; back the same way.": "Segnavia del sentiero T36 ad Artò; Oratorio di San Giuseppe; Passo di Cambocciolo; Cappella del Turlo; Chiesa di Santa Maria Assunta; Cappella ossario; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Turlo chapel in the woods at Piana dei Monti, near the walk": "La cappella del Turlo nel bosco a Piana dei Monti, vicino al percorso"
 });

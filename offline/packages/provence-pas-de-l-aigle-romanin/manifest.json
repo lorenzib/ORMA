@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-pas-de-l-aigle-romanin",
   "name": "Pas de l’Aigle from the Château de Romanin",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:20:03.842Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.725Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 396361,
+  "packageBytes": 396362,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.752,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pas de l’Aigle from the Château de Romanin safety information",
       "url": "safety.json",
-      "bytes": 3279,
-      "sha256": "5ec71b5c2e69d27dd5a213c726b0c9cdd1959cdc23417392d047c76b822be3dc"
+      "bytes": 3280,
+      "sha256": "0270fd528a9950d459fa9f88d958fce9f30bbb8a83368eb157d1c4eb02bd6724"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-piagna-loop",
   "name": "Piagna loop",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:30:55.079Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.138Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 535486,
+  "packageBytes": 535765,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.32162,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piagna loop safety information",
       "url": "safety.json",
-      "bytes": 1544,
-      "sha256": "93012c843c72dd68ff117161926fc1b8522edd750007d5728ffb97dd19d0df3a"
+      "bytes": 1823,
+      "sha256": "9967aebfca0d9e35949eaf6e0fac23862e7ddc776588e7007f2bcc9c4441d2af"
     }
   ]
 }

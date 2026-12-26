@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 110 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 110 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "San Michele, Torre de' Busi, where waymarked path 821 starts": "San Michele, Torre de' Busi, dove parte il sentiero 821",
-  "Route map of Chiesa di San Rocco from San Michele: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Michele alla Chiesa di San Rocco: il tracciato e la salita, disegnati da ORMA",
+  "Small stone shrine on a wooded slope covered in autumn leaves": "Piccola edicola in pietra su un pendio boscoso coperto di foglie autunnali",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at San Michele (Torre de' Busi), at about 468 m. The red and white signs for waymarked path 821 start here.": "Parti da San Michele (Torre de' Busi), a circa 468 m. Qui partono i segnavia bianco-rossi del sentiero 821.",
   "Follow the signs for waymarked path 821 past Valcava to Chiesa di San Rocco. Come back the same way.": "Segui i segnavia del sentiero 821 passando per Valcava fino alla Chiesa di San Rocco. Torna per la stessa via.",
   "Waymarked path 821 signs at San Michele; Valcava; Chiesa di San Rocco; back the same way.": "Segnavia del sentiero 821 a San Michele; Valcava; Chiesa di San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wayside shrine in the woods between San Michele and Sogno, near the walk": "Tribulina nel bosco tra San Michele e Sogno, vicino al percorso"
 });

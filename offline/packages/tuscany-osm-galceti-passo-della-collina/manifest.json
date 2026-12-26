@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-galceti-passo-della-collina",
   "name": "Galceti to Passo della Collina",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:26.075Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.871Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1272303,
@@ -233,7 +233,7 @@
       "label": "Galceti to Passo della Collina safety information",
       "url": "safety.json",
       "bytes": 1587,
-      "sha256": "1df952d5b18e092870121f406e3495af2f4161f7ef3f8b0caae251353bd8b112"
+      "sha256": "05b5043e9800f3fa32bc07190e61e04d8f8eeb83f974323280bad5094e71212f"
     }
   ]
 }

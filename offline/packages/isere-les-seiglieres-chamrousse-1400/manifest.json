@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-seiglieres-chamrousse-1400",
   "name": "Chamrousse 1400 from Les Seiglières",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:52.615Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.392Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 326937,
@@ -233,7 +233,7 @@
       "label": "Chamrousse 1400 from Les Seiglières safety information",
       "url": "safety.json",
       "bytes": 1782,
-      "sha256": "16b1468462bd6c0b567e57e725ada84aef77b0339f252a246cc34af375586a1c"
+      "sha256": "af55b335edb0aff1c989219e54aea742b88a200dc79d5bd7a40949a237ccd054"
     }
   ]
 }

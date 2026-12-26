@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-molino-del-piano-vallecchia",
   "name": "Molino del Piano to Vallecchia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:02:48.628Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.285Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 822590,
@@ -233,7 +233,7 @@
       "label": "Molino del Piano to Vallecchia safety information",
       "url": "safety.json",
       "bytes": 1599,
-      "sha256": "f2a15bd7047668cd1e6b013af384574ceab2b385c569def0d6ab796225122211"
+      "sha256": "03c125a3e2e475681e641924332d1da2d86a14142242b73827cf073183b0dadb"
     }
   ]
 }

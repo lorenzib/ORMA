@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-gerards-torrent-des-eyssirolles",
   "name": "Torrent des Eyssirolles from Les Gérards",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:38.084Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.378Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 461338,
@@ -233,7 +233,7 @@
       "label": "Torrent des Eyssirolles from Les Gérards safety information",
       "url": "safety.json",
       "bytes": 2107,
-      "sha256": "3c3014472f5352a8620a196f1e6ab4f183aae75fa14706f8dcd0684a8110fee9"
+      "sha256": "87c6bc66bd64da09b7b26740dc340156a664c50a24a03906362c994418a5ae22"
     }
   ]
 }

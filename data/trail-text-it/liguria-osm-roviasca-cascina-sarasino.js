@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Roviasca, where path 463C starts": "Roviasca, dove parte il sentiero 463C",
   "Route map of Roviasca to Cascina Sarasino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roviasca alla Cascina Sarasino: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Roviasca. Path 463C starts here: follow its red and white waymarks.": "Parti da Roviasca. Il sentiero 463C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 463C to Cascina Sarasino. Come back the same way.": "Segui i segnavia del sentiero 463C fino alla Cascina Sarasino. Torna per la stessa via.",
   "Path 463C waymarks from Roviasca; Cascina Sarasino; back the same way.": "Segnavia del sentiero 463C da Roviasca; Cascina Sarasino; ritorno per la stessa via.",

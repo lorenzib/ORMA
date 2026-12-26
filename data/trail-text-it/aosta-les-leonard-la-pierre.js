@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Léonard, Aymavilles, where waymarked path 8 starts": "Les Léonard, Aymavilles, dove parte il sentiero 8",
-  "Route map of La Pierre from Les Léonard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Léonard a La Pierre: il tracciato e la salita, disegnati da ORMA",
+  "A village on a terraced autumn slope, with snowy peaks behind": "Un paese su un pendio terrazzato in autunno, con cime innevate dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Les Léonard (Aymavilles), at about 1,382 m. The red and white signs for waymarked path 8 start here.": "Parti da Les Léonard (Aymavilles), a circa 1.382 m. Qui partono i segnavia bianco-rossi del sentiero 8.",
   "Follow the signs for waymarked path 8 past Le Chantel and La Rui to La Pierre. Come back the same way.": "Segui i segnavia del sentiero 8 passando per Le Chantel e La Rui fino a La Pierre. Torna per la stessa via.",
   "Waymarked path 8 signs at Les Léonard; Le Chantel; La Rui; La Pierre; back the same way.": "Segnavia del sentiero 8 a Les Léonard; Le Chantel; La Rui; La Pierre; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ozein on its terraced slope in autumn, near the walk": "Ozein sul suo versante terrazzato in autunno, vicino al percorso"
 });

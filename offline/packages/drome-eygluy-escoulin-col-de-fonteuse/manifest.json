@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-eygluy-escoulin-col-de-fonteuse",
   "name": "Col de Fonteuse from Eygluy-Escoulin",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:43:48.664Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.422Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 432856,
@@ -233,7 +233,7 @@
       "label": "Col de Fonteuse from Eygluy-Escoulin safety information",
       "url": "safety.json",
       "bytes": 1593,
-      "sha256": "ac8f952a51253650f769fabc082842e459dca915da0b3ea7daedffdfda97d59a"
+      "sha256": "77142084f33d9bb88f6147f34f47a4215d5c59139df83090ddabb8c4a64f5982"
     }
   ]
 }

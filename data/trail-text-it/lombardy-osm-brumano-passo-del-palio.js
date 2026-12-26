@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km of path 577 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,8 km del sentiero 577 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Brumano, where path 577 starts": "Brumano, dove parte il sentiero 577",
-  "Route map of Brumano to Passo del Palio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Brumano al Passo del Palio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Old log trough on a dry grassy ridge with mountains in the distance": "Vecchio abbeveratoio ricavato da un tronco su un crinale di erba secca, con montagne in lontananza",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Brumano. Path 577 starts here: follow its red and white waymarks.": "Parti da Brumano. Il sentiero 577 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 577 to Passo del Palio. Come back the same way.": "Segui i segnavia del sentiero 577 fino al Passo del Palio. Torna per la stessa via.",
   "Path 577 waymarks from Brumano; Passo del Palio; back the same way.": "Segnavia del sentiero 577 da Brumano; Passo del Palio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wooden trough on a grassy ridge, near the walk": "Un abbeveratoio di legno su un crinale erboso, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Alpe di Crinco, Carate Urio, where the waymarked path starts": "Alpe di Crinco, Carate Urio, dove parte il sentiero segnato",
-  "Route map of Rifugio Bugone from Alpe di Crinco: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe di Crinco al Rifugio Bugone: il tracciato e la salita, disegnati da ORMA",
+  "Green broom bushes in front of wooded mountain slopes under a blue sky": "Ginestre verdi davanti a versanti montani boscosi sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe di Crinco (Carate Urio), at about 1,182 m. The red and white signs for the waymarked path start here.": "Parti dall’Alpe di Crinco (Carate Urio), a circa 1.182 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Colma Murelli, Rifugio Murelli, Phende Ling and Colma del Bugone to Rifugio Bugone. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Colma Murelli, Rifugio Murelli, Phende Ling e Colma del Bugone fino al Rifugio Bugone. Torna per la stessa via.",
   "The waymarked path signs at Alpe di Crinco; Colma Murelli; Rifugio Murelli; Phende Ling; Colma del Bugone; Rifugio Bugone; back the same way.": "Segnavia del sentiero segnato all’Alpe di Crinco; Colma Murelli; Rifugio Murelli; Phende Ling; Colma del Bugone; Rifugio Bugone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Green slopes between Rifugio Murelli and Roccolo San Bernardo, near the walk": "Pendii verdi tra il Rifugio Murelli e il Roccolo San Bernardo, vicino al percorso"
 });

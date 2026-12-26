@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Equi Terme, where path 176 starts": "Equi Terme, dove parte il sentiero 176",
-  "Route map of Equi Terme to Ugliancaldo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Equi Terme a Ugliancaldo: il tracciato e la salita, disegnati da ORMA",
+  "Tall grey rock walls and bright green trees in a narrow gorge": "Alte pareti di roccia grigia e alberi verde brillante in una gola stretta",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Equi Terme. Path 176 starts here: follow its red and white waymarks.": "Parti da Equi Terme. Il sentiero 176 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 176 to Ugliancaldo. Come back the same way.": "Segui i segnavia del sentiero 176 fino a Ugliancaldo. Torna per la stessa via.",
   "Path 176 waymarks from Equi Terme; Ugliancaldo; back the same way.": "Segnavia del sentiero 176 da Equi Terme; Ugliancaldo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Solco di Equi gorge, near the walk": "La gola del Solco di Equi, vicino al percorso"
 });

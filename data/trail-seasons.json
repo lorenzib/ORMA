@@ -7187,6 +7187,18 @@
         "highPoint": 1502
       }
     },
+    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+      "highPoint": 1139,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1139
+      }
+    },
     "bad-kleinkirchheim-path-1591-falkertscharte": {
       "highPoint": 2182,
       "snow": {
@@ -7280,6 +7292,18 @@
           "url": "https://www.outdooractive.com/de/r/1370692",
           "accessedAt": "2026-12-04"
         }
+      }
+    },
+    "bayrischzell-path-660c-bergcafe-siglhof": {
+      "highPoint": 991,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 991
       }
     },
     "bayrischzell-soinsee-ursprungtal": {
@@ -7915,6 +7939,18 @@
           "url": "https://www.outdooractive.com/de/r/5580459",
           "accessedAt": "2026-12-11"
         }
+      }
+    },
+    "brannenburg-path-7-kirchbach": {
+      "highPoint": 800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 800
       }
     },
     "breggia-gole-castel-san-pietro-morbio": {
@@ -14152,6 +14188,18 @@
         }
       }
     },
+    "fischbachau-path-665-breitenstein": {
+      "highPoint": 1582,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1582
+      }
+    },
     "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
       "highPoint": 105,
       "snow": {
@@ -15630,6 +15678,18 @@
           "url": "https://www.outdooractive.com/it/r/1479853",
           "accessedAt": "2026-12-16"
         }
+      }
+    },
+    "gmund-path-683-neureuth": {
+      "highPoint": 1242,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1242
       }
     },
     "goms-kneippweg-blitzingen": {
@@ -19613,6 +19673,18 @@
         "highPoint": 1234
       }
     },
+    "isere-la-bonnetiere-collaron": {
+      "highPoint": 1223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1223
+      }
+    },
     "isere-la-bourgeat-le-naysord": {
       "highPoint": 703,
       "snow": {
@@ -19925,6 +19997,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 892
+      }
+    },
+    "isere-le-chargeoir-les-gelinottes": {
+      "highPoint": 1350,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1350
       }
     },
     "isere-le-chateau-les-blancs": {
@@ -20347,6 +20431,18 @@
         "highPoint": 937
       }
     },
+    "isere-les-3-fontaines-les-quatres-pierres": {
+      "highPoint": 1241,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1241
+      }
+    },
     "isere-les-adrets-le-lanat-villard-chateau": {
       "highPoint": 891,
       "snow": {
@@ -20695,6 +20791,18 @@
         "highPoint": 1076
       }
     },
+    "isere-les-monts-le-cuchet": {
+      "highPoint": 859,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 859
+      }
+    },
     "isere-les-orgieres-col-du-sabot": {
       "highPoint": 2115,
       "snow": {
@@ -20757,6 +20865,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1171
+      }
+    },
+    "isere-les-riperts-au-fontaniou": {
+      "highPoint": 912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 912
       }
     },
     "isere-les-ruines-du-clos-du-merle-la-carriere": {
@@ -21394,6 +21514,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1042
+      }
+    },
+    "isere-trou-du-veau-pas-de-la-chevre": {
+      "highPoint": 1536,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1536
       }
     },
     "isere-uclaire-pas-du-bru": {
@@ -35318,6 +35450,32 @@
           "url": "https://www.outdooractive.com/it/r/802918288",
           "accessedAt": "2026-12-14"
         }
+      }
+    },
+    "oberaudorf-path-5c-wildbarren": {
+      "highPoint": 1432,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1432
+      }
+    },
+    "obermaiselstein-path-pwb-beslerrunde": {
+      "highPoint": 1652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1652
       }
     },
     "obwalden-haldimattstock": {
@@ -56234,6 +56392,66 @@
         "highPoint": 2297
       }
     },
+    "ramsau-bei-berchtesgaden-path-61-seeklause": {
+      "highPoint": 1007,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1007
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+      "highPoint": 809,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 809
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-63-halsalm": {
+      "highPoint": 1228,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1228
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+      "highPoint": 1372,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1372
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+      "highPoint": 1019,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1019
+      }
+    },
     "rauris-bucheben-steinalm-feldereralm": {
       "highPoint": 1673,
       "recommended": {
@@ -56712,6 +56930,18 @@
         "highPoint": 1578
       }
     },
+    "ruhpolding-path-33-kaitlalm": {
+      "highPoint": 973,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 973
+      }
+    },
     "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi": {
       "highPoint": 1821,
       "snow": {
@@ -57015,6 +57245,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 832
+      }
+    },
+    "samerberg-path-216d-hochries": {
+      "highPoint": 1546,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1546
       }
     },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
@@ -57706,6 +57948,18 @@
         }
       }
     },
+    "savoie-calypso-la-conduite-forcee": {
+      "highPoint": 983,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 983
+      }
+    },
     "savoie-celliers-dessus-le-petit-mucillon": {
       "highPoint": 1585,
       "snow": {
@@ -57716,6 +57970,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1585
+      }
+    },
+    "savoie-celliers-dessus-sous-les-charmettes": {
+      "highPoint": 1470,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1470
       }
     },
     "savoie-chaffardon-peintures-rupestres-du-trou-de-la-feclaz": {
@@ -58249,6 +58515,18 @@
         "highPoint": 1114
       }
     },
+    "savoie-la-cochette-le-villard-sambuis": {
+      "highPoint": 1394,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1394
+      }
+    },
     "savoie-la-cochette-les-crozets": {
       "highPoint": 1490,
       "snow": {
@@ -58468,6 +58746,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2023
+      }
+    },
+    "savoie-la-pissoire-les-rousses": {
+      "highPoint": 957,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 957
       }
     },
     "savoie-la-ramaz-la-belle-etoile": {
@@ -59152,6 +59442,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1686
+      }
+    },
+    "savoie-les-chapelles-les-batteries": {
+      "highPoint": 715,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 715
       }
     },
     "savoie-les-cheseaux-les-batteries": {
@@ -61484,6 +61786,288 @@
         ],
         "likelihood": "likely",
         "highPoint": 1617
+      }
+    },
+    "swiss-ardeve-from-grugnay": {
+      "highPoint": 1454,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1454
+      }
+    },
+    "swiss-bemont-from-bovernier": {
+      "highPoint": 849,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 849
+      }
+    },
+    "swiss-bovine-from-plan-de-lau": {
+      "highPoint": 1965,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1965
+      }
+    },
+    "swiss-champex-ladray-champex-den-bas": {
+      "highPoint": 1618,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1618
+      }
+    },
+    "swiss-champex-le-signal-from-chez-les-reuses": {
+      "highPoint": 1495,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1495
+      }
+    },
+    "swiss-chemin-dessous-from-martigny": {
+      "highPoint": 774,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 774
+      }
+    },
+    "swiss-coude-du-rhone-from-dorenaz": {
+      "highPoint": 462,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 462
+      }
+    },
+    "swiss-durnand-bemont-from-le-borgeaud": {
+      "highPoint": 850,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 850
+      }
+    },
+    "swiss-giw-gibidum-lake-loop": {
+      "highPoint": 2300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2300
+      }
+    },
+    "swiss-la-crevasse-from-col-des-planches": {
+      "highPoint": 1794,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1794
+      }
+    },
+    "swiss-la-garde-from-la-douay": {
+      "highPoint": 912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 912
+      }
+    },
+    "swiss-les-avants-narcissus-path": {
+      "highPoint": 1198,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1198
+      }
+    },
+    "swiss-les-moulins-from-etiez": {
+      "highPoint": 764,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 764
+      }
+    },
+    "swiss-les-shlerondes-from-sarreyer": {
+      "highPoint": 1955,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1955
+      }
+    },
+    "swiss-passerelle-a-farinet-from-saillon": {
+      "highPoint": 832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 832
+      }
+    },
+    "swiss-planajeur-from-les-granges": {
+      "highPoint": 1283,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1283
+      }
+    },
+    "swiss-saillon-from-la-cleusette": {
+      "highPoint": 533,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 533
+      }
+    },
+    "swiss-salvan-from-vernayaz": {
+      "highPoint": 966,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 966
+      }
+    },
+    "swiss-sarine-chateau-doex-gerignoz": {
+      "highPoint": 986,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 986
+      }
+    },
+    "swiss-sommet-des-vignes-from-la-batiaz": {
+      "highPoint": 746,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 746
+      }
+    },
+    "swiss-turtmanntal-gruben-holustei-loop": {
+      "highPoint": 2352,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2352
+      }
+    },
+    "swiss-wysswasser-path-from-fiesch": {
+      "highPoint": 1115,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1115
       }
     },
     "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-fattoria-monte-senario",
   "name": "Fattoria to Il Giogo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.976Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.079Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 207655,
+  "packageBytes": 207656,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.9002,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fattoria to Il Giogo safety information",
       "url": "safety.json",
-      "bytes": 1733,
-      "sha256": "c1e9e4f40a73cade638c2c6e3455d08e87fb9f7ac2c06057d55fe925cdc63883"
+      "bytes": 1734,
+      "sha256": "78355d93ad7f7801a3377c75981ee80f951995481ada791a2bb790a05e5567d8"
     }
   ]
 }

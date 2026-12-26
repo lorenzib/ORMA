@@ -51,13 +51,6 @@
       ],
       "highPoint": 1134
     },
-    "albeck-path-14-schloss-albeck-gurk": {
-      "regions": [
-        "AT-02-05",
-        "AT-02-05-02"
-      ],
-      "highPoint": 847
-    },
     "albiano-biotopo-monte-barco": {
       "regions": [
         "IT-32-TN-15"
@@ -1780,20 +1773,6 @@
       ],
       "highPoint": 1292
     },
-    "bad-bleiberg-path-288a-schwandnock": {
-      "regions": [
-        "AT-02-12",
-        "AT-02-12-01"
-      ],
-      "highPoint": 1502
-    },
-    "bad-kleinkirchheim-path-1591-falkertscharte": {
-      "regions": [
-        "AT-02-04",
-        "AT-02-04-01"
-      ],
-      "highPoint": 2182
-    },
     "barcis-cai-974a-san-daniele-del-monte": {
       "regions": [
         "IT-36-PN-01"
@@ -3012,27 +2991,6 @@
       ],
       "highPoint": 1972
     },
-    "eberstein-path-339-felsenkreuz": {
-      "regions": [
-        "AT-02-06",
-        "AT-02-06-02"
-      ],
-      "highPoint": 1442
-    },
-    "eberstein-path-342-wolfsberger-hutte": {
-      "regions": [
-        "AT-02-06",
-        "AT-02-06-02"
-      ],
-      "highPoint": 1878
-    },
-    "eberstein-path-5d-speikkogel": {
-      "regions": [
-        "AT-02-06",
-        "AT-02-06-02"
-      ],
-      "highPoint": 1893
-    },
     "eggental-cinema-steineggerhof": {
       "regions": [
         "IT-32-BZ-17",
@@ -3169,18 +3127,6 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 845
-    },
-    "eisenkappel-vellach-path-627-zingerc": {
-      "regions": [
-        "AT-02-19"
-      ],
-      "highPoint": 1354
-    },
-    "eisenkappel-vellach-path-645-preverniksattel": {
-      "regions": [
-        "AT-02-19"
-      ],
-      "highPoint": 1182
     },
     "emberger-alm-nassfeldriegel": {
       "regions": [
@@ -3505,12 +3451,6 @@
       ],
       "highPoint": 1876
     },
-    "feistritz-im-rosental-path-660-oreinzasattel": {
-      "regions": [
-        "AT-02-18"
-      ],
-      "highPoint": 1143
-    },
     "feltre-cai-resistenza": {
       "regions": [
         "IT-34-BL-06"
@@ -3522,13 +3462,6 @@
         "IT-34-BL-06"
       ],
       "highPoint": 940
-    },
-    "ferndorf-path-1901-neugartenhutte": {
-      "regions": [
-        "AT-02-04",
-        "AT-02-04-02"
-      ],
-      "highPoint": 1618
     },
     "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
       "regions": [
@@ -3818,20 +3751,6 @@
         "IT-36-PN-01"
       ],
       "highPoint": 1131
-    },
-    "fresach-path-1781-palnock": {
-      "regions": [
-        "AT-02-04",
-        "AT-02-04-02"
-      ],
-      "highPoint": 1879
-    },
-    "fresach-path-189-gingerhutte": {
-      "regions": [
-        "AT-02-04",
-        "AT-02-04-02"
-      ],
-      "highPoint": 1706
     },
     "fvg-anello-casera-vas-monte-buoi": {
       "regions": [
@@ -4233,12 +4152,6 @@
       ],
       "highPoint": 637
     },
-    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
-      "regions": [
-        "AT-02-02"
-      ],
-      "highPoint": 1315
-    },
     "heiligenblut-apriach-rundweg": {
       "regions": [
         "AT-02-01",
@@ -4263,49 +4176,6 @@
         "AT-02-02"
       ],
       "highPoint": 1311
-    },
-    "hermagor-pressegger-see-path-10-radnig": {
-      "regions": [
-        "AT-02-12",
-        "AT-02-12-01"
-      ],
-      "highPoint": 751
-    },
-    "hermagor-pressegger-see-path-12-pressegger-see": {
-      "regions": [
-        "AT-02-12",
-        "AT-02-12-01"
-      ],
-      "highPoint": 720
-    },
-    "hermagor-pressegger-see-path-18-brusn-brunnl": {
-      "regions": [
-        "AT-02-12",
-        "AT-02-12-01"
-      ],
-      "highPoint": 751
-    },
-    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
-      "regions": [
-        "AT-02-15",
-        "AT-02-15-02"
-      ],
-      "highPoint": 707
-    },
-    "hermagor-pressegger-see-path-72-micheldorf": {
-      "regions": [
-        "AT-02-12",
-        "AT-02-12-01"
-      ],
-      "highPoint": 661
-    },
-    "huttenberg-path-g-geierkogel": {
-      "regions": [
-        "AT-02-06",
-        "AT-02-06-01",
-        "AT-02-06-02"
-      ],
-      "highPoint": 1905
     },
     "il-rifugio-alpe-granda": {
       "regions": [
@@ -4761,12 +4631,6 @@
         "AT-02-14"
       ],
       "highPoint": 1195
-    },
-    "lesachtal-path-441-kreuthner-hutte": {
-      "regions": [
-        "AT-02-14"
-      ],
-      "highPoint": 1465
     },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "regions": [
@@ -9120,28 +8984,6 @@
       ],
       "highPoint": 1851
     },
-    "mallnitz-path-521-auernigbodenhutte": {
-      "regions": [
-        "AT-02-03",
-        "AT-02-03-01",
-        "AT-02-03-01-01"
-      ],
-      "highPoint": 1605
-    },
-    "malta-path-555-frido-kordon-hutte": {
-      "regions": [
-        "AT-02-03",
-        "AT-02-03-02"
-      ],
-      "highPoint": 1850
-    },
-    "malta-path-557-stubeck": {
-      "regions": [
-        "AT-02-03",
-        "AT-02-03-02"
-      ],
-      "highPoint": 2356
-    },
     "maranza-boschi-della-maranza": {
       "regions": [
         "IT-32-TN-10"
@@ -9375,24 +9217,6 @@
         "IT-32-TN-03"
       ],
       "highPoint": 776
-    },
-    "mortschach-path-151-schobertorl": {
-      "regions": [
-        "AT-02-01",
-        "AT-02-01-02",
-        "AT-02-01-02-01",
-        "AT-02-01-02-02"
-      ],
-      "highPoint": 2349
-    },
-    "mortschach-path-152-glocknerblick": {
-      "regions": [
-        "AT-02-01",
-        "AT-02-01-02",
-        "AT-02-01-02-01",
-        "AT-02-01-02-02"
-      ],
-      "highPoint": 2069
     },
     "nago-monte-corno": {
       "regions": [
@@ -16842,15 +16666,6 @@
       ],
       "highPoint": 1138
     },
-    "reichenau-path-seebachrunde-seebachrunde": {
-      "regions": [
-        "AT-02-04",
-        "AT-02-04-01",
-        "AT-02-05",
-        "AT-02-05-02"
-      ],
-      "highPoint": 1096
-    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "regions": [
         "IT-32-TN-01",
@@ -19092,13 +18907,6 @@
       ],
       "highPoint": 1052
     },
-    "weissensee-path-28-naggler-alm": {
-      "regions": [
-        "AT-02-12",
-        "AT-02-12-01"
-      ],
-      "highPoint": 1335
-    },
     "weissensee-slow-trail": {
       "regions": [
         "AT-02-12",
@@ -19347,13 +19155,6 @@
         "AT-07-22"
       ],
       "highPoint": 1599
-    },
-    "wolfsberg-path-334-wolfsberger-hutte": {
-      "regions": [
-        "AT-02-06",
-        "AT-02-06-02"
-      ],
-      "highPoint": 1825
     },
     "zoldo-bosco-secolare": {
       "regions": [

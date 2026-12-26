@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-migliana-campi-bassi-vespaio",
   "name": "Migliana to Campi bassi Vespaio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:37.158Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.311Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 348124,
@@ -233,7 +233,7 @@
       "label": "Migliana to Campi bassi Vespaio safety information",
       "url": "safety.json",
       "bytes": 1758,
-      "sha256": "082564cc377b6b2a9b569cd58155e942a4708f4ff990087d8474259104ca0012"
+      "sha256": "791c1f2fc9f62989e5ff0cf2fc3da4d99f67ae5f123c6aa2631a8bd66b9027b6"
     }
   ]
 }

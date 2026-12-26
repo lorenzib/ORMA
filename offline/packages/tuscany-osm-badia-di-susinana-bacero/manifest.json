@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-badia-di-susinana-bacero",
   "name": "Badia di Susinana to Bacero",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:05.651Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.543Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 585172,
@@ -233,7 +233,7 @@
       "label": "Badia di Susinana to Bacero safety information",
       "url": "safety.json",
       "bytes": 1767,
-      "sha256": "8fc9e4ef89716aff199d968c0e622a52887773eef217d93a2bf70cc9da889792"
+      "sha256": "1bc89d8cddad05454fc6a62516c42794689a66282dafbd7dc40d6baca2e82036"
     }
   ]
 }

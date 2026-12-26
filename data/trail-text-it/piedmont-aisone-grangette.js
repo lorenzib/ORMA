@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Aisone, where waymarked path P64 starts": "Aisone, dove parte il sentiero P64",
-  "Route map of Grangette from Aisone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Aisone a Grangette: il tracciato e la salita, disegnati da ORMA",
+  "Village houses beside a green valley, with mountains behind": "Case di paese accanto a una valle verde, con montagne dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Aisone, at about 870 m. The red and white signs for waymarked path P64 start here.": "Parti da Aisone, a circa 870 m. Qui partono i segnavia bianco-rossi del sentiero P64.",
   "Follow the signs for waymarked path P64 past Chiesa di San Pietro and Pirone to Grangette. Come back the same way.": "Segui i segnavia del sentiero P64 passando per Chiesa di San Pietro e Pirone fino a Grangette. Torna per la stessa via.",
   "Waymarked path P64 signs at Aisone; Chiesa di San Pietro; Pirone; Grangette; back the same way.": "Segnavia del sentiero P64 ad Aisone; Chiesa di San Pietro; Pirone; Grangette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Aisone in the Stura valley, near the walk": "Aisone in valle Stura, vicino al percorso"
 });

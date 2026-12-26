@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-passo-della-doganaccia-passo-della-calanca",
   "name": "Passo della Doganaccia to Passo della Calanca",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:32:50.437Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.674Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 446372,
+  "packageBytes": 446371,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.11792,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo della Doganaccia to Passo della Calanca safety information",
       "url": "safety.json",
-      "bytes": 2470,
-      "sha256": "14443828b9c63bd98c835b465e2fd5a213c952997c570ed7429d31128408a8d8"
+      "bytes": 2469,
+      "sha256": "0e8f3d6ca2a5db8706dea241ccefb79eec8db198f47b591539ced48dc60f5d3f"
     }
   ]
 }

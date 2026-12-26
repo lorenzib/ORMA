@@ -10,7 +10,7 @@
     "highestPointM": 1077,
     "expectedDuration": "1 h 50 min",
     "difficulty": "Moderate",
-    "shadePercent": 72
+    "shadePercent": 29
   },
   "trailhead": {
     "lat": 45.899902,
@@ -20,6 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +43,7 @@
   "textIt": {
     "Miniere del Paglio to Villa": "Da Miniere del Paglio a Villa",
     "Miniere del Paglio, where path 599L starts": "Miniere del Paglio, dove parte il sentiero 599L",
-    "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

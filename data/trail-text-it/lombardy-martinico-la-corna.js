@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Martinico, Dongo, where the waymarked path starts": "Martinico, Dongo, dove parte il sentiero segnato",
-  "Route map of La Corna from Martinico: its line and its climb, drawn by ORMA": "Mappa del percorso Da Martinico a La Corna: il tracciato e la salita, disegnati da ORMA",
+  "A grassy lake shore with large trees and a bench, with hazy mountains across the water": "Una riva erbosa con grandi alberi e una panchina, con montagne velate oltre l’acqua",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Martinico (Dongo), at about 216 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Martinico (Dongo), a circa 216 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Santa Maria in Martinico to La Corna. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Santa Maria in Martinico fino a La Corna. Torna per la stessa via.",
   "The waymarked path signs at Martinico; Santa Maria in Martinico; La Corna; back the same way.": "Segnavia del sentiero segnato a Martinico; Santa Maria in Martinico; La Corna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como from the shore at Dongo, near the walk": "Il Lago di Como dalla riva di Dongo, vicino al percorso"
 });

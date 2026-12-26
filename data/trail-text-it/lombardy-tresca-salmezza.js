@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 49% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 49% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tresca, Alzano Lombardo, where waymarked path 534 starts": "Tresca, Alzano Lombardo, dove parte il sentiero 534",
-  "Route map of Salmezza from Tresca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tresca a Salmezza: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow with yellow flowers, trees behind": "Un prato verde con fiori gialli e alberi sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Tresca (Alzano Lombardo), at about 319 m. The red and white signs for waymarked path 534 start here.": "Parti da Tresca (Alzano Lombardo), a circa 319 m. Qui partono i segnavia bianco-rossi del sentiero 534.",
   "Follow the signs for waymarked path 534 past Chiesa di Sant'Antonio Abate and Lonno to Salmezza. Come back the same way.": "Segui i segnavia del sentiero 534 passando per Chiesa di Sant'Antonio Abate e Lonno fino a Salmezza. Torna per la stessa via.",
   "Waymarked path 534 signs at Tresca; Chiesa di Sant'Antonio Abate; Lonno; Salmezza; back the same way.": "Segnavia del sentiero 534 a Tresca; Chiesa di Sant'Antonio Abate; Lonno; Salmezza; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A flowery meadow at the edge of the woods near Nesa, near the walk": "Un prato fiorito ai margini del bosco presso Nesa, vicino al percorso"
 });

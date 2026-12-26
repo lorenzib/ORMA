@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-correrie-pont-sarret",
   "name": "Pont Sarret from La Correrie",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:47.538Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.906Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 376591,
@@ -233,7 +233,7 @@
       "label": "Pont Sarret from La Correrie safety information",
       "url": "safety.json",
       "bytes": 1611,
-      "sha256": "4149f93ead9c52127bd6c1fc4c7b71a92c66a1be7a7d59f20cbf37cc4ebff28e"
+      "sha256": "3b28df06e450fb34e7e22c5f78e3cbed0381c650fabbace917357a134e6a4041"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-rifugio-cantore-vivo-d-orcia",
   "name": "Rifugio Cantore to Vivo d’Orcia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:37:50.408Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.960Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 738827,
@@ -233,7 +233,7 @@
       "label": "Rifugio Cantore to Vivo d’Orcia safety information",
       "url": "safety.json",
       "bytes": 1778,
-      "sha256": "e1eed025483918907a32f16e72e6043f1d2411d62cb99adc43a3ae6ef46a045f"
+      "sha256": "2f49384d748489d61c4a27110373be61979be574a34522a4033385d9b8cf3095"
     }
   ]
 }

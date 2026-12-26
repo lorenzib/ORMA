@@ -1,0 +1,19 @@
+// fischbachau-path-665-breitenstein in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 665 from Birkenstein above Fischbachau, in the Leitzach valley, up through woods and clearings, past Kesselalm (1,278 m), to Breitenstein, and back the same way": "il sentiero 665 da Birkenstein sopra Fischbachau, nella valle della Leitzach, su tra boschi e radure, oltre Kesselalm (1.278 m), fino a Breitenstein, e ritorno per la stessa via",
+  "Path 665 from Birkenstein through woods and clearings, past Kesselalm (1,278 m), to Breitenstein at about 1,580 m: 9.1 km there and back with 717 m of climb, about 5 h.": "Il sentiero 665 da Birkenstein tra boschi e radure, oltre Kesselalm (1.278 m), fino a Breitenstein a circa 1.580 m: 9,1 km andata e ritorno con 717 m di dislivello, circa 5 h.",
+  "Start at Birkenstein: 4.6 km and about 717 m of climbing to Breitenstein, then the same way back, about 5 h in all, measured by ORMA.": "Parti da Birkenstein: 4,6 km e circa 717 m di salita fino a Breitenstein, poi ritorno per la stessa via, circa 5 h in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk": "Tieni il cane al guinzaglio per tutto il percorso",
+  "About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 2,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 438 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 438 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Cows may graze around Kesselalm and Zachalm in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno a Kesselalm e a Zachalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "The car park at Birkenstein": "Il parcheggio di Birkenstein",
+  "A stony path crosses a green mountain meadow to a wooden hut with a red roof, with blue ridges behind": "Un sentiero sassoso attraversa un prato di montagna verso un rifugio di legno con il tetto rosso, con creste azzurre sullo sfondo",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at the car park at Birkenstein (about 864 m), where path 665 begins.": "Parti dal parcheggio di Birkenstein (circa 864 m), dove inizia il sentiero 665.",
+  "Follow the waymark signs for path 665 towards Breitenstein. On the way the path passes Kesselalm (1,278 m) after about 2.8 km. It reaches Breitenstein (about 1,580 m) after 4.6 km. Come back the same way.": "Segui i segnavia del sentiero 665 in direzione Breitenstein. Lungo il percorso il sentiero passa per Kesselalm (1.278 m) dopo circa 2,8 km. Arriva a Breitenstein (circa 1.580 m) dopo 4,6 km. Torna per la stessa via.",
+  "665 signs from Birkenstein; past Kesselalm; on to Breitenstein; back the same way.": "Segnavia 665 da Birkenstein; oltre Kesselalm; fino a Breitenstein; ritorno per la stessa via.",
+  "The Hubertushütte below the Breitenstein summit, on path 665": "La Hubertushütte sotto la cima del Breitenstein, sul sentiero 665"
+});

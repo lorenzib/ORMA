@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 50 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cantone, Piedimulera, where waymarked path B001 starts": "Cantone, Piedimulera, dove parte il sentiero B001",
-  "Route map of Pecciola from Cantone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cantone a Pecciola: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel on a grassy spur above a wide valley with snowy peaks": "Una piccola cappella bianca su uno sperone erboso sopra un’ampia valle con cime innevate",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cantone (Piedimulera), at about 253 m; there is a car park. The red and white signs for waymarked path B001 start here.": "Parti da Cantone (Piedimulera), a circa 253 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B001.",
   "Follow the signs for waymarked path B001 past Oratorio di San Giovanni Nepomuceno, Oratorio di San Rocco, Oratorio di San Carlo and Castiglione to Pecciola. Come back the same way.": "Segui i segnavia del sentiero B001 passando per Oratorio di San Giovanni Nepomuceno, Oratorio di San Rocco, Oratorio di San Carlo e Castiglione fino a Pecciola. Torna per la stessa via.",
   "Waymarked path B001 signs at Cantone; Oratorio di San Giovanni Nepomuceno; Oratorio di San Rocco; Oratorio di San Carlo; Castiglione; Pecciola; back the same way.": "Segnavia del sentiero B001 a Cantone; Oratorio di San Giovanni Nepomuceno; Oratorio di San Rocco; Oratorio di San Carlo; Castiglione; Pecciola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna della Pace above Piedimulera, near the walk": "La cappella della Madonna della Pace sopra Piedimulera, vicino al percorso"
 });

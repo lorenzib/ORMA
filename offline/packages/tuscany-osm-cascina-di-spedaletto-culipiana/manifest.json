@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cascina-di-spedaletto-culipiana",
   "name": "Cascina di Spedaletto to Culipiana",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:16.962Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.063Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349728,
@@ -233,7 +233,7 @@
       "label": "Cascina di Spedaletto to Culipiana safety information",
       "url": "safety.json",
       "bytes": 1801,
-      "sha256": "3ca46432908700a0d0fac8c6c4f24cfb16b0a92e3374ace142f0ea0f9e61c9fe"
+      "sha256": "feabdc588187a73dd3733491bb1e9e63731bf4ddba165e85ca2369e2b05cac11"
     }
   ]
 }

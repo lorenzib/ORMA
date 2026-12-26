@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-stazzema-alpe-della-grotta",
   "name": "Le Scalette to Alpe della Grotta",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.853Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.601Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 364934,
+  "packageBytes": 364933,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.98988,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Scalette to Alpe della Grotta safety information",
       "url": "safety.json",
-      "bytes": 1759,
-      "sha256": "edba9353ceed857ea0807217baf703cce4f1c04e91604d409dca24da72938df5"
+      "bytes": 1758,
+      "sha256": "16659d75460c5e279fd62af4a1d736ecc6bfaa2157224d04ff9c112655733de5"
     }
   ]
 }

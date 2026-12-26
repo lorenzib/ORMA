@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-plan-pitton-le-villaret",
   "name": "Le Villaret from Plan Pitton",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:48.207Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.001Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 268894,
@@ -233,7 +233,7 @@
       "label": "Le Villaret from Plan Pitton safety information",
       "url": "safety.json",
       "bytes": 1631,
-      "sha256": "65a3815ea61c3c4eb59876cb3337e7fb21516988c9017d09d1e28db7277c7483"
+      "sha256": "b1adcf833d0b61c964cb6d659c2ac15144eecfc1b9525a37b164ec85132e9550"
     }
   ]
 }

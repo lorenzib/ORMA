@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cerreta-monte-coloreta",
   "name": "Cerreta to Monte Coloreta",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:40.719Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.252Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 384401,
@@ -233,7 +233,7 @@
       "label": "Cerreta to Monte Coloreta safety information",
       "url": "safety.json",
       "bytes": 1571,
-      "sha256": "3043118e11262a13a1e057bddbdf76ff257636cc8eebe164b38640999616f1f1"
+      "sha256": "2f314cce73fffdcbc2e39a076ff74a2790b4524f6dd20249fa7183674478b5ac"
     }
   ]
 }

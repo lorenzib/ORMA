@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Castelletto, Usseglio, where CAI path 111B starts": "Castelletto, Usseglio, dove parte il sentiero CAI 111B",
-  "Route map of Castelletto to the path 118 junction: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castelletto al bivio col sentiero 118: il tracciato e la salita, disegnati da ORMA",
+  "A green mountain lake below rocky slopes and high peaks": "Un lago di montagna verde sotto pendii rocciosi e alte cime",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Castelletto (Usseglio), at about 1,816 m. The red and white signs for CAI path 111B start here.": "Parti da Castelletto (Usseglio), a circa 1.816 m. Qui partono i segnavia bianco-rossi del sentiero CAI 111B.",
   "Follow the signs for CAI path 111B to the path 118 junction. Come back the same way.": "Segui i segnavia del sentiero CAI 111B fino al bivio col sentiero 118. Torna per la stessa via.",
   "CAI path 111B signs at Castelletto; the path 118 junction; back the same way.": "Segnavia del sentiero CAI 111B a Castelletto; bivio col sentiero 118; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Malciaussia in September, near the walk": "Il Lago di Malciaussia a settembre, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chevronnet, Mercury, where the waymarked path starts": "Chevronnet, Mercury, dove parte il sentiero segnato",
-  "Route map of Champlong from Chevronnet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chevronnet a Champlong: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Green meadow and trees with a village and steep mountains beyond": "Prato verde e alberi, con un paese e montagne ripide sullo sfondo",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Chevronnet (Mercury), at about 601 m. The yellow waymarks for the waymarked path start here.": "Parti da Chevronnet (Mercury), a circa 601 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle de Chevronnet to Champlong. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle de Chevronnet fino a Champlong. Torna per la stessa via.",
   "The waymarked path signs at Chevronnet; Chapelle de Chevronnet; Champlong; back the same way.": "Segnavia del sentiero segnato a Chevronnet; Chapelle de Chevronnet; Champlong; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View towards Mercury and the Bauges, near the walk": "Vista verso Mercury e i Bauges, vicino al percorso"
 });

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Camoglieres, Macra, where waymarked path T03 starts": "Camoglieres, Macra, dove parte il sentiero T03",
-  "Route map of Grange Rubbio from Camoglieres: its line and its climb, drawn by ORMA": "Mappa del percorso Da Camoglieres alle Grange Rubbio: il tracciato e la salita, disegnati da ORMA",
+  "Pale rock cliffs above a dry slope with pines": "Chiare pareti di roccia sopra un pendio secco con pini",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Camoglieres (Macra), at about 998 m. The red and white signs for waymarked path T03 start here.": "Parti da Camoglieres (Macra), a circa 998 m. Qui partono i segnavia bianco-rossi del sentiero T03.",
   "Follow the signs for waymarked path T03 past Cappella San Bernardo, bivio \"i cucet\" and I Cucet to Grange Rubbio. Come back the same way.": "Segui i segnavia del sentiero T03 passando per Cappella San Bernardo, bivio \"i cucet\" e I Cucet fino alle Grange Rubbio. Torna per la stessa via.",
   "Waymarked path T03 signs at Camoglieres; Cappella San Bernardo; bivio \"i cucet\"; I Cucet; Grange Rubbio; back the same way.": "Segnavia del sentiero T03 a Camoglieres; Cappella San Bernardo; bivio \"i cucet\"; I Cucet; Grange Rubbio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The cliffs of Camoglieres above the pines, near the walk": "Le falesie di Camoglieres sopra i pini, vicino al percorso"
 });

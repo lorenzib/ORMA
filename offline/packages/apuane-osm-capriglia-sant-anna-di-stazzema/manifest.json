@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-capriglia-sant-anna-di-stazzema",
   "name": "Capriglia to Sant’Anna di Stazzema",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:29:25.349Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.653Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 487336,
@@ -233,7 +233,7 @@
       "label": "Capriglia to Sant’Anna di Stazzema safety information",
       "url": "safety.json",
       "bytes": 1618,
-      "sha256": "23fd09d14f3eb5977db47d4a1c1d75c85a250aa1e46507d83e67f07c1f1fb1dc"
+      "sha256": "417b99fc413401351d15664d89170a87002c8cf6b1bb77010e7f6d04de00fe4c"
     }
   ]
 }

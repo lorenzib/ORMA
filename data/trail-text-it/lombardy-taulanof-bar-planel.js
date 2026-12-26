@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Taulanof, Livigno, where waymarked path 100 starts": "Taulanof, Livigno, dove parte il sentiero 100",
-  "Route map of Bar Planel from Taulanof: its line and its climb, drawn by ORMA": "Mappa del percorso Da Taulanof a Bar Planel: il tracciato e la salita, disegnati da ORMA",
+  "A mountain lake with muddy shallows in front, between steep green slopes and rocky peaks": "Un lago di montagna con secche fangose in primo piano, tra ripidi pendii verdi e cime rocciose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Taulanof (Livigno), at about 1,814 m. The red and white signs for waymarked path 100 start here.": "Parti da Taulanof (Livigno), a circa 1.814 m. Qui partono i segnavia bianco-rossi del sentiero 100.",
   "Follow the signs for waymarked path 100 to Bar Planel. Come back the same way.": "Segui i segnavia del sentiero 100 fino a Bar Planel. Torna per la stessa via.",
   "Waymarked path 100 signs at Taulanof; Bar Planel; back the same way.": "Segnavia del sentiero 100 a Taulanof; Bar Planel; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lake of Livigno between green slopes, near the walk": "Il lago di Livigno tra pendii verdi, vicino al percorso"
 });

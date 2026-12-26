@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 100 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Case Mut, Corio, where waymarked path 412A starts": "Case Mut, Corio, dove parte il sentiero 412A",
-  "Route map of Case Dottora from Case Mut: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Case Mut alle Case Dottora: il tracciato e la salita, disegnati da ORMA",
+  "White wayside shrine among green trees": "Pilone votivo bianco tra alberi verdi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Case Mut (Corio), at about 658 m. The red and white signs for waymarked path 412A start here.": "Parti dalle Case Mut (Corio), a circa 658 m. Qui partono i segnavia bianco-rossi del sentiero 412A.",
   "Follow the signs for waymarked path 412A past Case Bellom and Case Moia to Case Dottora. Come back the same way.": "Segui i segnavia del sentiero 412A passando per Case Bellom e Case Moia fino alle Case Dottora. Torna per la stessa via.",
   "Waymarked path 412A signs at Case Mut; Case Bellom; Case Moia; Case Dottora; back the same way.": "Segnavia del sentiero 412A alle Case Mut; Case Bellom; Case Moia; Case Dottora; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wayside shrine in the woods at Corio, near the walk": "Pilone votivo nel bosco a Corio, vicino al percorso"
 });

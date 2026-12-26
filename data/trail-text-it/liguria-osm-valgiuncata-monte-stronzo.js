@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Valgiuncata, where path 133 starts": "Valgiuncata, dove parte il sentiero 133",
   "Route map of Valgiuncata to Monte Stronzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valgiuncata al Monte Stronzo: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Valgiuncata. Path 133 starts here: follow its red and white waymarks.": "Parti da Valgiuncata. Il sentiero 133 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 133 to Monte Stronzo. Come back the same way.": "Segui i segnavia del sentiero 133 fino al Monte Stronzo. Torna per la stessa via.",
   "Path 133 waymarks from Valgiuncata; Monte Stronzo; back the same way.": "Segnavia del sentiero 133 da Valgiuncata; Monte Stronzo; ritorno per la stessa via.",

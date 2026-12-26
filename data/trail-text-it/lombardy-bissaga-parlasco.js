@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bissaga, Taceno, where waymarked path 674 starts": "Bissaga, Taceno, dove parte il sentiero 674",
-  "Route map of Parlasco from Bissaga: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bissaga a Parlasco: il tracciato e la salita, disegnati da ORMA",
+  "White church with a bell tower on a grassy hill under big clouds": "Chiesa bianca con campanile su una collina erbosa, sotto grandi nuvole",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Bissaga (Taceno), at about 435 m. The red and white signs for waymarked path 674 start here.": "Parti da Bissaga (Taceno), a circa 435 m. Qui partono i segnavia bianco-rossi del sentiero 674.",
   "Follow the signs for waymarked path 674 to Parlasco. Come back the same way.": "Segui i segnavia del sentiero 674 fino a Parlasco. Torna per la stessa via.",
   "Waymarked path 674 signs at Bissaga; Parlasco; back the same way.": "Segnavia del sentiero 674 a Bissaga; Parlasco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Church of Sant’Antonio Abate at Parlasco, near the walk": "Chiesa di Sant’Antonio Abate a Parlasco, vicino al percorso"
 });
