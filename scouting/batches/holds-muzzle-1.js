@@ -21,7 +21,7 @@ const SRC_OSM = {
     authority: 'Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)',
     tag: 'CAI/SAT waymarked paths (OSM)',
     name: 'Sentieri CAI/SAT (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the path’s waymarked line`,
     linkLabel: w => `Path ${w.code}: ${w.pageName}`,
@@ -80,7 +80,7 @@ const walks = [
    "switches": "CAI 190 signs from Località Busa; past Casot de Tecia; past Prati di Borso; on to Località Campocroce; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 190 and Località Campocroce from Località Busa, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 190 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano sottosezione Pedemontana Grappa), between Località Busa and Località Campocroce; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.5 km with 781 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 190 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano sottosezione Pedemontana Grappa), between Località Busa and Località Campocroce. ORMA walks it there and back on the same path: 6.5 km with 781 m of climb, about 5 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 190 (relation 6457315), between Località Busa and Località Campocroce, there and back on the same path: 6.5 km with 781 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -164,7 +164,7 @@ const walks = [
    "switches": "CAI 599 signs from Ponte Rio Torto; past La Casa del masadór; past Valle dei Frati; past El Gorgo de la Fornase; on to Sella del Cavallo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 599 and Sella del Cavallo from Ponte Rio Torto, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 599 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ponte Rio Torto and Sella del Cavallo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.1 km with 357 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 599 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ponte Rio Torto and Sella del Cavallo. ORMA walks it there and back on the same path: 5.1 km with 357 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 599 (relation 6022026), between Ponte Rio Torto and Sella del Cavallo, there and back on the same path: 5.1 km with 357 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -246,7 +246,7 @@ const walks = [
    "switches": "CAI 595 signs from Carotte di Pedemonte; on to Baiti dei Sordi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 595 and Baiti dei Sordi from Carotte di Pedemonte, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 595 is a waymarked path kept by the Club Alpino Italiano (CAI), between Carotte di Pedemonte and Baiti dei Sordi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.7 km with 216 m of climb, about 1 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 595 is a waymarked path kept by the Club Alpino Italiano (CAI), between Carotte di Pedemonte and Baiti dei Sordi. ORMA walks it there and back on the same path: 2.7 km with 216 m of climb, about 1 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 595 (relation 6033773), between Carotte di Pedemonte and Baiti dei Sordi, there and back on the same path: 2.7 km with 216 m of climb in all, about 1 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -327,7 +327,7 @@ const walks = [
    "switches": "SAT 295 signs from Dazio; past Covelo di Rio Malo; on to Baiti dei Sordi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for SAT path 295 and Baiti dei Sordi from Dazio, as the SAT path network numbers it, and come back the same way.",
-  "shapeNote": "Path 295 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Dazio and Baiti dei Sordi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.6 km with 305 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 295 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Dazio and Baiti dei Sordi. ORMA walks it there and back on the same path: 4.6 km with 305 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of SAT path 295 (relation 7134377), between Dazio and Baiti dei Sordi, there and back on the same path: 4.6 km with 305 m of climb in all, about 2 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -420,7 +420,7 @@ const walks = [
    "switches": "CAI 105A signs from Malga Rinbianco; on to Sotto Forcella dell’Arghena; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 105A and Sotto Forcella dell’Arghena from Malga Rinbianco, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 105A is a waymarked path kept by the Club Alpino Italiano (CAI), between Malga Rinbianco and Sotto Forcella dell’Arghena; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.6 km with 233 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 105A is a waymarked path kept by the Club Alpino Italiano (CAI), between Malga Rinbianco and Sotto Forcella dell’Arghena. ORMA walks it there and back on the same path: 3.6 km with 233 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 105A (relation 7392619), between Malga Rinbianco and Sotto Forcella dell’Arghena, there and back on the same path: 3.6 km with 233 m of climb in all, about 1 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -504,7 +504,7 @@ const walks = [
    "switches": "CAI 120A signs from Misurina; on to Bus de Pogofa; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 120A and Bus de Pogofa from Misurina, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 120A is a waymarked path kept by the Club Alpino Italiano (CAI), between Misurina and Bus de Pogofa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.7 km with 414 m of climb, about 3 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 120A is a waymarked path kept by the Club Alpino Italiano (CAI), between Misurina and Bus de Pogofa. ORMA walks it there and back on the same path: 7.7 km with 414 m of climb, about 3 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 120A (relation 7450133), between Misurina and Bus de Pogofa, there and back on the same path: 7.7 km with 414 m of climb in all, about 3 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -581,7 +581,7 @@ const walks = [
    "switches": "CAI 201 signs from Pian di Casa; past Cavernetta di Clap Grande; on to Rifugio de Gasperi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 201 and Rifugio de Gasperi from Pian di Casa, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 201 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pian di Casa and Rifugio de Gasperi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.8 km with 551 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 201 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pian di Casa and Rifugio de Gasperi. ORMA walks it there and back on the same path: 5.8 km with 551 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 201 (relation 140764), between Pian di Casa and Rifugio de Gasperi, there and back on the same path: 5.8 km with 551 m of climb in all, about 3 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -660,7 +660,7 @@ const walks = [
    "switches": "CAI 509a signs from Val Bartolo; on to Cima Muli; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 509a and Cima Muli from Val Bartolo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 509a is a waymarked path kept by the Club Alpino Italiano (CAI), between Val Bartolo and Cima Muli; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.4 km with 520 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 509a is a waymarked path kept by the Club Alpino Italiano (CAI), between Val Bartolo and Cima Muli. ORMA walks it there and back on the same path: 5.4 km with 520 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 509a (relation 3835891), between Val Bartolo and Cima Muli, there and back on the same path: 5.4 km with 520 m of climb in all, about 3 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",

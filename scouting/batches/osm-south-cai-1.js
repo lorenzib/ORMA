@@ -31,7 +31,7 @@ const walks = [
    "switches": "CAI 701 signs from Selva di Cori; past Monte Della Noce; past Monte Ardigheta; past Su Stampu; on to Monte Lupone; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 701 and Monte Lupone from Selva di Cori, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 701 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between Selva di Cori and Monte Lupone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.5 km with 767 m of climb, about 5 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 701 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between Selva di Cori and Monte Lupone. ORMA walks it there and back on the same path: 10.5 km with 767 m of climb, about 5 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 701 (relation 11622356), between Selva di Cori and Monte Lupone, there and back on the same path: 10.5 km with 767 m of climb in all, about 5 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -119,7 +119,7 @@ const walks = [
    "switches": "CAI 704 signs from Ospedaletto; on to Sella dell'Ardigheta; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 704 and Sella dell'Ardigheta from Ospedaletto, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 704 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between Ospedaletto and Sella dell'Ardigheta; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.2 km with 668 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 704 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between Ospedaletto and Sella dell'Ardigheta. ORMA walks it there and back on the same path: 11.2 km with 668 m of climb, about 5 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 704 (relation 11624070), between Ospedaletto and Sella dell'Ardigheta, there and back on the same path: 11.2 km with 668 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -208,7 +208,7 @@ const walks = [
    "switches": "CAI 726 signs from Patrica; on to Monte Cacume; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 726 and Monte Cacume from Patrica, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 726 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Patrica and Monte Cacume; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.2 km with 617 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 726 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Patrica and Monte Cacume. ORMA walks it there and back on the same path: 7.2 km with 617 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 726 (relation 1368353), between Patrica and Monte Cacume, there and back on the same path: 7.2 km with 617 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -292,7 +292,7 @@ const walks = [
    "switches": "CAI 949 signs from Contrada Raino; on to Santuario Madonna della Civita; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 949 and Santuario Madonna della Civita from Contrada Raino, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 949 is a waymarked path kept by the Club Alpino Italiano (Parco Naturale dei Monti Aurunci), between Contrada Raino and Santuario Madonna della Civita; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.2 km with 417 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 949 is a waymarked path kept by the Club Alpino Italiano (Parco Naturale dei Monti Aurunci), between Contrada Raino and Santuario Madonna della Civita. ORMA walks it there and back on the same path: 5.2 km with 417 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 949 (relation 7815975), between Contrada Raino and Santuario Madonna della Civita, there and back on the same path: 5.2 km with 417 m of climb in all, about 2 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -374,7 +374,7 @@ const walks = [
    "switches": "CAI 723 signs from Fonte di Santa Serena; on to Monte Gemma; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 723 and Monte Gemma from Fonte di Santa Serena, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 723 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Fonte di Santa Serena and Monte Gemma; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.4 km with 370 m of climb, about 2 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 723 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Fonte di Santa Serena and Monte Gemma. ORMA walks it there and back on the same path: 5.4 km with 370 m of climb, about 2 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 723 (relation 10583966), between Fonte di Santa Serena and Monte Gemma, there and back on the same path: 5.4 km with 370 m of climb in all, about 2 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -458,7 +458,7 @@ const walks = [
    "switches": "CAI 708 signs from Pian della Faggeta; past Ouso di Pozzo Comune; on to Monte Pizzone; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 708 and Monte Pizzone from Pian della Faggeta, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 708 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Pian della Faggeta and Monte Pizzone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.8 km with 429 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 708 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Pian della Faggeta and Monte Pizzone. ORMA walks it there and back on the same path: 8.8 km with 429 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 708 (relation 11632712), between Pian della Faggeta and Monte Pizzone, there and back on the same path: 8.8 km with 429 m of climb in all, about 3 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -538,7 +538,7 @@ const walks = [
    "switches": "CAI 718 signs from Pian della Croce; past Grotta di Monte Fato; on to Monte Malaina; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 718 and Monte Malaina from Pian della Croce, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 718 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Pian della Croce and Monte Malaina; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.0 km with 364 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 718 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Pian della Croce and Monte Malaina. ORMA walks it there and back on the same path: 5.0 km with 364 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 718 (relation 11636544), between Pian della Croce and Monte Malaina, there and back on the same path: 5.0 km with 364 m of climb in all, about 2 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -625,7 +625,7 @@ const walks = [
    "switches": "CAI 535 signs from Ravicelle; past In ricordo dei torciaroli deceduti; past Jo Caturo; on to Monte delle Fate; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 535 and Monte delle Fate from Ravicelle, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 535 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Ravicelle and Monte delle Fate; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.7 km with 592 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 535 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Ravicelle and Monte delle Fate. ORMA walks it there and back on the same path: 7.7 km with 592 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 535 (relation 12306617), between Ravicelle and Monte delle Fate, there and back on the same path: 7.7 km with 592 m of climb in all, about 4 h 05 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -708,7 +708,7 @@ const walks = [
    "switches": "CAI 905 signs from Portelle; past Ciauca dell'Orticara; on to Sella di Monte Faggeto; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 905 and Sella di Monte Faggeto from Portelle, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 905 is a waymarked path kept by the Club Alpino Italiano (Parco Naturale dei Monti Aurunci), between Portelle and Sella di Monte Faggeto; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.1 km with 564 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 905 is a waymarked path kept by the Club Alpino Italiano (Parco Naturale dei Monti Aurunci), between Portelle and Sella di Monte Faggeto. ORMA walks it there and back on the same path: 6.1 km with 564 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 905 (relation 12337593), between Portelle and Sella di Monte Faggeto, there and back on the same path: 6.1 km with 564 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -791,7 +791,7 @@ const walks = [
    "switches": "CAI 544 signs from La Fiora; on to Sella Leano; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 544 and Sella Leano from La Fiora, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 544 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between La Fiora and Sella Leano; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.0 km with 410 m of climb, about 3 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 544 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between La Fiora and Sella Leano. ORMA walks it there and back on the same path: 8.0 km with 410 m of climb, about 3 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 544 (relation 13501072), between La Fiora and Sella Leano, there and back on the same path: 8.0 km with 410 m of climb in all, about 3 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -873,7 +873,7 @@ const walks = [
    "switches": "CAI 737 signs from Chiesa Madonna de Viano; on to Rifugio Santa Maria; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 737 and Rifugio Santa Maria from Chiesa Madonna de Viano, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 737 is a waymarked path kept by the Club Alpino Italiano (CAI), between Chiesa Madonna de Viano and Rifugio Santa Maria; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.3 km with 540 m of climb, about 3 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 737 is a waymarked path kept by the Club Alpino Italiano (CAI), between Chiesa Madonna de Viano and Rifugio Santa Maria. ORMA walks it there and back on the same path: 3.3 km with 540 m of climb, about 3 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 737 (relation 13657819), between Chiesa Madonna de Viano and Rifugio Santa Maria, there and back on the same path: 3.3 km with 540 m of climb in all, about 3 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -954,7 +954,7 @@ const walks = [
    "switches": "CAI 733 signs from Fontana del Gatto; on to Monte Siserno; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 733 and Monte Siserno from Fontana del Gatto, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 733 is a waymarked path kept by the Club Alpino Italiano (Sezione Cai di Frosinone), between Fontana del Gatto and Monte Siserno; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.3 km with 580 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 733 is a waymarked path kept by the Club Alpino Italiano (Sezione Cai di Frosinone), between Fontana del Gatto and Monte Siserno. ORMA walks it there and back on the same path: 7.3 km with 580 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 733 (relation 15508441), between Fontana del Gatto and Monte Siserno, there and back on the same path: 7.3 km with 580 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1035,7 +1035,7 @@ const walks = [
    "switches": "CAI 503 signs from Ponte dei Ladri; past Chiesa della Madonna della Pietà; on to Rifugio Gasperone; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 503 and Rifugio Gasperone from Ponte dei Ladri, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 503 is a waymarked path kept by the Club Alpino Italiano (Associazione Brigante Gasbarrone), between Ponte dei Ladri and Rifugio Gasperone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.9 km with 473 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 503 is a waymarked path kept by the Club Alpino Italiano (Associazione Brigante Gasbarrone), between Ponte dei Ladri and Rifugio Gasperone. ORMA walks it there and back on the same path: 9.9 km with 473 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 503 (relation 15810804), between Ponte dei Ladri and Rifugio Gasperone, there and back on the same path: 9.9 km with 473 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1117,7 +1117,7 @@ const walks = [
    "switches": "CAI 739 signs from Prossedi; past Le Cimate; round to Prossedi."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 739 from Prossedi, round the loop past Le Cimate and back to Prossedi, as the CAI path network numbers it.",
-  "shapeNote": "Path 739 is a waymarked loop from Prossedi kept by the Club Alpino Italiano (Sezione CAI Latina); no length, climb or time is published for it. ORMA measured them on its OSM line: 11.2 km with 499 m of climb, about 4 h 10.",
+  "shapeNote": "Path 739 is a waymarked loop from Prossedi kept by the Club Alpino Italiano (Sezione CAI Latina). ORMA measured them on its OSM line: 11.2 km with 499 m of climb, about 4 h 10.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 739 (relation 18089264): 11.2 km with 499 m of climb, about 4 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1194,7 +1194,7 @@ const walks = [
    "switches": "CAI 740 signs from La Badia; on to Punta la Lenza; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 740 and Punta la Lenza from La Badia, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 740 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between La Badia and Punta la Lenza; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.3 km with 586 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 740 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between La Badia and Punta la Lenza. ORMA walks it there and back on the same path: 8.3 km with 586 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 740 (relation 18089685), between La Badia and Punta la Lenza, there and back on the same path: 8.3 km with 586 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1274,7 +1274,7 @@ const walks = [
    "switches": "CAI M6 signs from San Michele a Foce; on to Rifugio del Falco; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path M6 and Rifugio del Falco from San Michele a Foce, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path M6 is a waymarked path kept by the Club Alpino Italiano (PNALM), between San Michele a Foce and Rifugio del Falco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.6 km with 599 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path M6 is a waymarked path kept by the Club Alpino Italiano (PNALM), between San Michele a Foce and Rifugio del Falco. ORMA walks it there and back on the same path: 13.6 km with 599 m of climb, about 5 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path M6 (relation 10479182), between San Michele a Foce and Rifugio del Falco, there and back on the same path: 13.6 km with 599 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1364,7 +1364,7 @@ const walks = [
    "switches": "CAI 801 signs from Monacato; past Aia di Murro; on to Montecassino; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 801 and Montecassino from Monacato, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 801 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Monacato and Montecassino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.3 km with 463 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 801 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Monacato and Montecassino. ORMA walks it there and back on the same path: 9.3 km with 463 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 801 (relation 12227231), between Monacato and Montecassino, there and back on the same path: 9.3 km with 463 m of climb in all, about 3 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1435,7 +1435,7 @@ const walks = [
    "switches": "CAI 973 signs from Coreno Ausonio; on to Monte Maio; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 973 and Monte Maio from Coreno Ausonio, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 973 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Coreno Ausonio and Monte Maio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.0 km with 722 m of climb, about 5 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 973 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Coreno Ausonio and Monte Maio. ORMA walks it there and back on the same path: 13.0 km with 722 m of climb, about 5 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 973 (relation 12609411), between Coreno Ausonio and Monte Maio, there and back on the same path: 13.0 km with 722 m of climb in all, about 5 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1511,7 +1511,7 @@ const walks = [
    "switches": "CAI 975B signs from Vallemaio; on to Sella Costa Carosa; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 975B and Sella Costa Carosa from Vallemaio, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 975B is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Vallemaio and Sella Costa Carosa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.5 km with 389 m of climb, about 2 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 975B is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Vallemaio and Sella Costa Carosa. ORMA walks it there and back on the same path: 4.5 km with 389 m of climb, about 2 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 975B (relation 12612277), between Vallemaio and Sella Costa Carosa, there and back on the same path: 4.5 km with 389 m of climb in all, about 2 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1586,7 +1586,7 @@ const walks = [
    "switches": "CAI 974 signs from Piedi di Serra; on to Colle Vallicella; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 974 and Colle Vallicella from Piedi di Serra, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 974 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Piedi di Serra and Colle Vallicella; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.0 km with 170 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 974 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Piedi di Serra and Colle Vallicella. ORMA walks it there and back on the same path: 2.0 km with 170 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 974 (relation 12615055), between Piedi di Serra and Colle Vallicella, there and back on the same path: 2.0 km with 170 m of climb in all, about 1 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1661,7 +1661,7 @@ const walks = [
    "switches": "CAI 976 signs from Località Ventosa; past Monte Feuci; on to Monte Maio; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 976 and Monte Maio from Località Ventosa, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 976 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Località Ventosa and Monte Maio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.2 km with 727 m of climb, about 5 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 976 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Località Ventosa and Monte Maio. ORMA walks it there and back on the same path: 13.2 km with 727 m of climb, about 5 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 976 (relation 12617294), between Località Ventosa and Monte Maio, there and back on the same path: 13.2 km with 727 m of climb in all, about 5 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1740,7 +1740,7 @@ const walks = [
    "switches": "CAI 964 signs from Monticelli; on to Santuario Madonna di Monte Vetro; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 964 and Santuario Madonna di Monte Vetro from Monticelli, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 964 is a waymarked path kept by the Club Alpino Italiano (CAI Esperia), between Monticelli and Santuario Madonna di Monte Vetro; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.5 km with 379 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 964 is a waymarked path kept by the Club Alpino Italiano (CAI Esperia), between Monticelli and Santuario Madonna di Monte Vetro. ORMA walks it there and back on the same path: 4.5 km with 379 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 964 (relation 14140204), between Monticelli and Santuario Madonna di Monte Vetro, there and back on the same path: 4.5 km with 379 m of climb in all, about 2 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1820,7 +1820,7 @@ const walks = [
    "switches": "CAI 965 signs from Valle Rio Polleca; past Valle Lago; on to Monte Lago; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 965 and Monte Lago from Valle Rio Polleca, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 965 is a waymarked path kept by the Club Alpino Italiano (CAI Esperia), between Valle Rio Polleca and Monte Lago; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.2 km with 241 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 965 is a waymarked path kept by the Club Alpino Italiano (CAI Esperia), between Valle Rio Polleca and Monte Lago. ORMA walks it there and back on the same path: 3.2 km with 241 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 965 (relation 14140317), between Valle Rio Polleca and Monte Lago, there and back on the same path: 3.2 km with 241 m of climb in all, about 1 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1900,7 +1900,7 @@ const walks = [
    "switches": "CAI 141 signs from Fontana Vecchia; on to Monte Monna Casale; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 141 and Monte Monna Casale from Fontana Vecchia, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 141 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Fontana Vecchia and Monte Monna Casale; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.9 km with 591 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 141 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Fontana Vecchia and Monte Monna Casale. ORMA walks it there and back on the same path: 7.9 km with 591 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 141 (relation 18884916), between Fontana Vecchia and Monte Monna Casale, there and back on the same path: 7.9 km with 591 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1975,7 +1975,7 @@ const walks = [
    "switches": "CAI 140 signs from Acquafondata; on to Monte Monna Acquafondata; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 140 and Monte Monna Acquafondata from Acquafondata, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 140 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Acquafondata and Monte Monna Acquafondata; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.4 km with 368 m of climb, about 2 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 140 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Acquafondata and Monte Monna Acquafondata. ORMA walks it there and back on the same path: 6.4 km with 368 m of climb, about 2 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 140 (relation 18884945), between Acquafondata and Monte Monna Acquafondata, there and back on the same path: 6.4 km with 368 m of climb in all, about 2 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2050,7 +2050,7 @@ const walks = [
    "switches": "CAI 831 signs from Tigione; on to Rifugio Pozzacone; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 831 and Rifugio Pozzacone from Tigione, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 831 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Tigione and Rifugio Pozzacone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.3 km with 656 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 831 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Tigione and Rifugio Pozzacone. ORMA walks it there and back on the same path: 8.3 km with 656 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 831 (relation 21166868), between Tigione and Rifugio Pozzacone, there and back on the same path: 8.3 km with 656 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2135,7 +2135,7 @@ const walks = [
    "switches": "CAI 825 signs from Terelle; past Rifugio Otraturo; on to Monte Obachelle; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 825 and Monte Obachelle from Terelle, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 825 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Terelle and Monte Obachelle; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.5 km with 595 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 825 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Terelle and Monte Obachelle. ORMA walks it there and back on the same path: 13.5 km with 595 m of climb, about 5 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 825 (relation 21167177), between Terelle and Monte Obachelle, there and back on the same path: 13.5 km with 595 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2222,7 +2222,7 @@ const walks = [
    "switches": "CAI 685 signs from Santuario della Santissima Trinità; round to Santuario della Santissima Trinità."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 685 from Santuario della Santissima Trinità, round the loop and back to Santuario della Santissima Trinità, as the CAI path network numbers it.",
-  "shapeNote": "Path 685 is a waymarked loop from Santuario della Santissima Trinità kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 6.3 km with 315 m of climb, about 2 h 30.",
+  "shapeNote": "Path 685 is a waymarked loop from Santuario della Santissima Trinità kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 6.3 km with 315 m of climb, about 2 h 30.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 685 (relation 12032481): 6.3 km with 315 m of climb, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2311,7 +2311,7 @@ const walks = [
    "switches": "CAI 540C signs from Poggiofilippo Fontanile; past Monte Tagliata; past Monte Castiglione; on to Madonnina delle Nevi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 540C and Madonnina delle Nevi from Poggiofilippo Fontanile, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 540C is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Poggiofilippo Fontanile and Madonnina delle Nevi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.4 km with 297 m of climb, about 2 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 540C is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Poggiofilippo Fontanile and Madonnina delle Nevi. ORMA walks it there and back on the same path: 6.4 km with 297 m of climb, about 2 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 540C (relation 15056668), between Poggiofilippo Fontanile and Madonnina delle Nevi, there and back on the same path: 6.4 km with 297 m of climb in all, about 2 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2390,7 +2390,7 @@ const walks = [
    "switches": "CAI 579 signs from Campo Rotondo; past Osservatorio; on to Croce Trinità; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 579 and Croce Trinità from Campo Rotondo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 579 is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Campo Rotondo and Croce Trinità; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.9 km with 540 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 579 is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Campo Rotondo and Croce Trinità. ORMA walks it there and back on the same path: 6.9 km with 540 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 579 (relation 16072124), between Campo Rotondo and Croce Trinità, there and back on the same path: 6.9 km with 540 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2474,7 +2474,7 @@ const walks = [
    "switches": "CAI 582 signs from Cappadocia; past Santa Margherita; past Grotta di Mallalate; past Vecchia Sorgente di San Tommaso; round to Cappadocia."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 582 from Cappadocia, round the loop past Santa Margherita and back to Cappadocia, as the CAI path network numbers it.",
-  "shapeNote": "Path 582 is a waymarked loop from Cappadocia kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo); no length, climb or time is published for it. ORMA measured them on its OSM line: 4.5 km with 261 m of climb, about 2 h.",
+  "shapeNote": "Path 582 is a waymarked loop from Cappadocia kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo). ORMA measured them on its OSM line: 4.5 km with 261 m of climb, about 2 h.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 582 (relation 17732825): 4.5 km with 261 m of climb, about 2 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2555,7 +2555,7 @@ const walks = [
    "switches": "CAI 512 signs from Valico la Serra; past Colle Secco; past Monte Padiglione; on to Le Fossette; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 512 and Le Fossette from Valico la Serra, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 512 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Valico la Serra and Le Fossette; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.9 km with 588 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 512 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Valico la Serra and Le Fossette. ORMA walks it there and back on the same path: 9.9 km with 588 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 512 (relation 19118843), between Valico la Serra and Le Fossette, there and back on the same path: 9.9 km with 588 m of climb in all, about 4 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2637,7 +2637,7 @@ const walks = [
    "switches": "CAI 518 signs from Via delle Dolomiti; past Chiesetta di San Quirico; on to Tremonti; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 518 and Tremonti from Via delle Dolomiti, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 518 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Via delle Dolomiti and Tremonti; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.5 km with 326 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 518 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Via delle Dolomiti and Tremonti. ORMA walks it there and back on the same path: 10.5 km with 326 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 518 (relation 19134070), between Via delle Dolomiti and Tremonti, there and back on the same path: 10.5 km with 326 m of climb in all, about 3 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2715,7 +2715,7 @@ const walks = [
    "switches": "CAI 577A signs from Campo Rotondo; on to Rifugio Pratalata; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 577A and Rifugio Pratalata from Campo Rotondo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 577A is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Campo Rotondo and Rifugio Pratalata; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.9 km with 268 m of climb, about 2 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 577A is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Campo Rotondo and Rifugio Pratalata. ORMA walks it there and back on the same path: 4.9 km with 268 m of climb, about 2 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 577A (relation 19383662), between Campo Rotondo and Rifugio Pratalata, there and back on the same path: 4.9 km with 268 m of climb in all, about 2 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2797,7 +2797,7 @@ const walks = [
    "switches": "CAI 574A signs from Camporotondo; on to Pian delle Scagne; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 574A and Pian delle Scagne from Camporotondo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 574A is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Camporotondo and Pian delle Scagne; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.0 km with 45 m of climb, about 0 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 574A is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Camporotondo and Pian delle Scagne. ORMA walks it there and back on the same path: 2.0 km with 45 m of climb, about 0 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 574A (relation 19672926), between Camporotondo and Pian delle Scagne, there and back on the same path: 2.0 km with 45 m of climb in all, about 0 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2881,7 +2881,7 @@ const walks = [
    "switches": "CAI C2 signs from Colle Carpio; on to Vallone Pesco di Lordo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path C2 and Vallone Pesco di Lordo from Colle Carpio, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path C2 is a waymarked path kept by the Club Alpino Italiano (CAI), between Colle Carpio and Vallone Pesco di Lordo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.3 km with 237 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path C2 is a waymarked path kept by the Club Alpino Italiano (CAI), between Colle Carpio and Vallone Pesco di Lordo. ORMA walks it there and back on the same path: 7.3 km with 237 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path C2 (relation 9634567), between Colle Carpio and Vallone Pesco di Lordo, there and back on the same path: 7.3 km with 237 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2970,7 +2970,7 @@ const walks = [
    "switches": "CAI Y6 signs from Serra di Zio Mas; on to Valico del Campitello; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path Y6 and Valico del Campitello from Serra di Zio Mas, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path Y6 is a waymarked path kept by the Club Alpino Italiano (CAI), between Serra di Zio Mas and Valico del Campitello; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.8 km with 293 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path Y6 is a waymarked path kept by the Club Alpino Italiano (CAI), between Serra di Zio Mas and Valico del Campitello. ORMA walks it there and back on the same path: 6.8 km with 293 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path Y6 (relation 9796381), between Serra di Zio Mas and Valico del Campitello, there and back on the same path: 6.8 km with 293 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3061,7 +3061,7 @@ const walks = [
    "switches": "CAI H3 signs from Villetta Barrea; on to Pian del Molino; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path H3 and Pian del Molino from Villetta Barrea, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path H3 is a waymarked path kept by the Club Alpino Italiano (CAI), between Villetta Barrea and Pian del Molino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 156 m of climb, about 1 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path H3 is a waymarked path kept by the Club Alpino Italiano (CAI), between Villetta Barrea and Pian del Molino. ORMA walks it there and back on the same path: 4.4 km with 156 m of climb, about 1 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path H3 (relation 9797028), between Villetta Barrea and Pian del Molino, there and back on the same path: 4.4 km with 156 m of climb in all, about 1 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3153,7 +3153,7 @@ const walks = [
    "switches": "CAI I6 signs from Civitella Alfedena; on to Colle Pizzuto; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path I6 and Colle Pizzuto from Civitella Alfedena, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path I6 is a waymarked path kept by the Club Alpino Italiano (CAI), between Civitella Alfedena and Colle Pizzuto; no length, climb or time is published for it. ORMA walks it there and back on the same path: 1.8 km with 47 m of climb, about 0 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path I6 is a waymarked path kept by the Club Alpino Italiano (CAI), between Civitella Alfedena and Colle Pizzuto. ORMA walks it there and back on the same path: 1.8 km with 47 m of climb, about 0 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path I6 (relation 10639543), between Civitella Alfedena and Colle Pizzuto, there and back on the same path: 1.8 km with 47 m of climb in all, about 0 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3244,7 +3244,7 @@ const walks = [
    "switches": "CAI 425 signs from Fontenova; past Sassetelli; on to Prato dei Sassi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 425 and Prato dei Sassi from Fontenova, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 425 is a waymarked path kept by the Club Alpino Italiano (CAI Leonessa), between Fontenova and Prato dei Sassi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.9 km with 578 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 425 is a waymarked path kept by the Club Alpino Italiano (CAI Leonessa), between Fontenova and Prato dei Sassi. ORMA walks it there and back on the same path: 5.9 km with 578 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 425 (relation 10646158), between Fontenova and Prato dei Sassi, there and back on the same path: 5.9 km with 578 m of climb in all, about 3 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3324,7 +3324,7 @@ const walks = [
    "switches": "CAI 441 signs from Poggio Bustone; past Colle la Forca; on to Monte Ceresa; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 441 and Monte Ceresa from Poggio Bustone, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 441 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Rieti sottosezione Poggio Bustone), between Poggio Bustone and Monte Ceresa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.4 km with 741 m of climb, about 5 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 441 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Rieti sottosezione Poggio Bustone), between Poggio Bustone and Monte Ceresa. ORMA walks it there and back on the same path: 11.4 km with 741 m of climb, about 5 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 441 (relation 11211872), between Poggio Bustone and Monte Ceresa, there and back on the same path: 11.4 km with 741 m of climb in all, about 5 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3406,7 +3406,7 @@ const walks = [
    "switches": "CAI 351A signs from Piazzetta di Pomonte; past Monte Acuziano; on to Fontanile Quattroventi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 351A and Fontanile Quattroventi from Piazzetta di Pomonte, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 351A is a waymarked path kept by the Club Alpino Italiano (C.A.I. SEZ. RIETI), between Piazzetta di Pomonte and Fontanile Quattroventi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.1 km with 303 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 351A is a waymarked path kept by the Club Alpino Italiano (C.A.I. SEZ. RIETI), between Piazzetta di Pomonte and Fontanile Quattroventi. ORMA walks it there and back on the same path: 4.1 km with 303 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 351A (relation 12326759), between Piazzetta di Pomonte and Fontanile Quattroventi, there and back on the same path: 4.1 km with 303 m of climb in all, about 2 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3483,7 +3483,7 @@ const walks = [
    "switches": "CAI 478E signs from Santa Lucia Giove Rotondo; on to Colle Staglino; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 478E and Colle Staglino from Santa Lucia Giove Rotondo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 478E is a waymarked path kept by the Club Alpino Italiano (CAI), between Santa Lucia Giove Rotondo and Colle Staglino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.2 km with 284 m of climb, about 1 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 478E is a waymarked path kept by the Club Alpino Italiano (CAI), between Santa Lucia Giove Rotondo and Colle Staglino. ORMA walks it there and back on the same path: 3.2 km with 284 m of climb, about 1 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 478E (relation 13895164), between Santa Lucia Giove Rotondo and Colle Staglino, there and back on the same path: 3.2 km with 284 m of climb in all, about 1 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3560,7 +3560,7 @@ const walks = [
    "switches": "CAI 20D signs from Stazione di Fontecchio; on to Chiesa di Sant'Anna; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 20D and Chiesa di Sant'Anna from Stazione di Fontecchio, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 20D is a waymarked path kept by the Club Alpino Italiano (CAI), between Stazione di Fontecchio and Chiesa di Sant'Anna; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.2 km with 502 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 20D is a waymarked path kept by the Club Alpino Italiano (CAI), between Stazione di Fontecchio and Chiesa di Sant'Anna. ORMA walks it there and back on the same path: 7.2 km with 502 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 20D (relation 9864610), between Stazione di Fontecchio and Chiesa di Sant'Anna, there and back on the same path: 7.2 km with 502 m of climb in all, about 3 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3649,7 +3649,7 @@ const walks = [
    "switches": "CAI R10 signs from La Cona; past Settacque; on to Monte Ocre; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path R10 and Monte Ocre from La Cona, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path R10 is a waymarked path kept by the Club Alpino Italiano (CAI), between La Cona and Monte Ocre; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.1 km with 773 m of climb, about 6 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path R10 is a waymarked path kept by the Club Alpino Italiano (CAI), between La Cona and Monte Ocre. ORMA walks it there and back on the same path: 15.1 km with 773 m of climb, about 6 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path R10 (relation 9865082), between La Cona and Monte Ocre, there and back on the same path: 15.1 km with 773 m of climb in all, about 6 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3749,7 +3749,7 @@ const walks = [
    "switches": "CAI 11 signs from Via della Fonte; on to Bivacco Naturale la Serra; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 11 and Bivacco Naturale la Serra from Via della Fonte, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 11 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale Sirente Velino), between Via della Fonte and Bivacco Naturale la Serra; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.9 km with 493 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 11 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale Sirente Velino), between Via della Fonte and Bivacco Naturale la Serra. ORMA walks it there and back on the same path: 10.9 km with 493 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 11 (relation 9870034), between Via della Fonte and Bivacco Naturale la Serra, there and back on the same path: 10.9 km with 493 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3841,7 +3841,7 @@ const walks = [
    "switches": "CAI 491 signs from Settefonti; round to Settefonti."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 491 from Settefonti, round the loop and back to Settefonti, as the CAI path network numbers it.",
-  "shapeNote": "Path 491 is a waymarked loop from Settefonti kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 7.7 km with 336 m of climb, about 2 h 45.",
+  "shapeNote": "Path 491 is a waymarked loop from Settefonti kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 7.7 km with 336 m of climb, about 2 h 45.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 491 (relation 12216979): 7.7 km with 336 m of climb, about 2 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3916,7 +3916,7 @@ const walks = [
    "switches": "CAI 468 signs from Santa Maria del Monte; on to Monte Gabbia; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 468 and Monte Gabbia from Santa Maria del Monte, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 468 is a waymarked path kept by the Club Alpino Italiano (CAI), between Santa Maria del Monte and Monte Gabbia; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.5 km with 511 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 468 is a waymarked path kept by the Club Alpino Italiano (CAI), between Santa Maria del Monte and Monte Gabbia. ORMA walks it there and back on the same path: 8.5 km with 511 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 468 (relation 14187761), between Santa Maria del Monte and Monte Gabbia, there and back on the same path: 8.5 km with 511 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -3995,7 +3995,7 @@ const walks = [
    "switches": "CAI 11 D signs from San Potito; round to San Potito."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 11 D from San Potito, round the loop and back to San Potito, as the CAI path network numbers it.",
-  "shapeNote": "Path 11 D is a waymarked loop from San Potito kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 4.7 km with 405 m of climb, about 2 h 50.",
+  "shapeNote": "Path 11 D is a waymarked loop from San Potito kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 4.7 km with 405 m of climb, about 2 h 50.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 11 D (relation 14965091): 4.7 km with 405 m of climb, about 2 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4086,7 +4086,7 @@ const walks = [
    "switches": "CAI 536 signs from San Nicandro; on to Castel Camponeschi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 536 and Castel Camponeschi from San Nicandro, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 536 is a waymarked path kept by the Club Alpino Italiano (CAI L'Aquila), between San Nicandro and Castel Camponeschi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.2 km with 122 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 536 is a waymarked path kept by the Club Alpino Italiano (CAI L'Aquila), between San Nicandro and Castel Camponeschi. ORMA walks it there and back on the same path: 10.2 km with 122 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 536 (relation 20737465), between San Nicandro and Castel Camponeschi, there and back on the same path: 10.2 km with 122 m of climb in all, about 2 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4161,7 +4161,7 @@ const walks = [
    "switches": "CAI 22 signs from Succiano; on to Chiesa di Sant'Erasmo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 22 and Chiesa di Sant'Erasmo from Succiano, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 22 is a waymarked path kept by the Club Alpino Italiano (CAI), between Succiano and Chiesa di Sant'Erasmo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.5 km with 520 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 22 is a waymarked path kept by the Club Alpino Italiano (CAI), between Succiano and Chiesa di Sant'Erasmo. ORMA walks it there and back on the same path: 6.5 km with 520 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 22 (relation 9856957), between Succiano and Chiesa di Sant'Erasmo, there and back on the same path: 6.5 km with 520 m of climb in all, about 3 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4252,7 +4252,7 @@ const walks = [
    "switches": "CAI 22A signs from Roccapreturo; on to Chiesa di Sant'Erasmo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 22A and Chiesa di Sant'Erasmo from Roccapreturo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 22A is a waymarked path kept by the Club Alpino Italiano (CAI), between Roccapreturo and Chiesa di Sant'Erasmo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.5 km with 456 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 22A is a waymarked path kept by the Club Alpino Italiano (CAI), between Roccapreturo and Chiesa di Sant'Erasmo. ORMA walks it there and back on the same path: 5.5 km with 456 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 22A (relation 9864623), between Roccapreturo and Chiesa di Sant'Erasmo, there and back on the same path: 5.5 km with 456 m of climb in all, about 3 h 05 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4343,7 +4343,7 @@ const walks = [
    "switches": "CAI 22B signs from Roccapreturo; past Chiesa Madonna della Valle; on to Colle della Difensa; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 22B and Colle della Difensa from Roccapreturo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 22B is a waymarked path kept by the Club Alpino Italiano (CAI), between Roccapreturo and Colle della Difensa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.9 km with 403 m of climb, about 3 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 22B is a waymarked path kept by the Club Alpino Italiano (CAI), between Roccapreturo and Colle della Difensa. ORMA walks it there and back on the same path: 6.9 km with 403 m of climb, about 3 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 22B (relation 9864626), between Roccapreturo and Colle della Difensa, there and back on the same path: 6.9 km with 403 m of climb in all, about 3 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4434,7 +4434,7 @@ const walks = [
    "switches": "CAI LA2 signs from Stazione di Acciano; past Chiesa di Santa Maria Silvana al Fiume; on to Rovine del Castello di Beffi; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path LA2 and Rovine del Castello di Beffi from Stazione di Acciano, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path LA2 is a waymarked path kept by the Club Alpino Italiano (CAI), between Stazione di Acciano and Rovine del Castello di Beffi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.4 km with 145 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path LA2 is a waymarked path kept by the Club Alpino Italiano (CAI), between Stazione di Acciano and Rovine del Castello di Beffi. ORMA walks it there and back on the same path: 8.4 km with 145 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path LA2 (relation 9864932), between Stazione di Acciano and Rovine del Castello di Beffi, there and back on the same path: 8.4 km with 145 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4522,7 +4522,7 @@ const walks = [
    "switches": "CAI 575 signs from San Benedetto in Perillis; on to Colle Acquare; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 575 and Colle Acquare from San Benedetto in Perillis, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 575 is a waymarked path kept by the Club Alpino Italiano (CAI), between San Benedetto in Perillis and Colle Acquare; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.8 km with 295 m of climb, about 2 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 575 is a waymarked path kept by the Club Alpino Italiano (CAI), between San Benedetto in Perillis and Colle Acquare. ORMA walks it there and back on the same path: 5.8 km with 295 m of climb, about 2 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 575 (relation 18229956), between San Benedetto in Perillis and Colle Acquare, there and back on the same path: 5.8 km with 295 m of climb in all, about 2 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4610,7 +4610,7 @@ const walks = [
    "switches": "CAI 576 signs from San Benedetto in Perillis; on to Forcella di Acciano; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 576 and Forcella di Acciano from San Benedetto in Perillis, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 576 is a waymarked path kept by the Club Alpino Italiano (CAI), between San Benedetto in Perillis and Forcella di Acciano; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.9 km with 187 m of climb, about 1 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 576 is a waymarked path kept by the Club Alpino Italiano (CAI), between San Benedetto in Perillis and Forcella di Acciano. ORMA walks it there and back on the same path: 4.9 km with 187 m of climb, about 1 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 576 (relation 18230371), between San Benedetto in Perillis and Forcella di Acciano, there and back on the same path: 4.9 km with 187 m of climb in all, about 1 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4691,7 +4691,7 @@ const walks = [
    "switches": "CAI 421 signs from Poggio Bustone; past Piccola Grotta (vicino alla croce di ferro); on to Cima d'Arme; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 421 and Cima d'Arme from Poggio Bustone, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 421 is a waymarked path kept by the Club Alpino Italiano (CAI Rieti Sottosezione Poggio Bustone), between Poggio Bustone and Cima d'Arme; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.3 km with 796 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 421 is a waymarked path kept by the Club Alpino Italiano (CAI Rieti Sottosezione Poggio Bustone), between Poggio Bustone and Cima d'Arme. ORMA walks it there and back on the same path: 8.3 km with 796 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 421 (relation 11211746), between Poggio Bustone and Cima d'Arme, there and back on the same path: 8.3 km with 796 m of climb in all, about 5 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4775,7 +4775,7 @@ const walks = [
    "switches": "CAI 381F signs from Casale Gentile; on to Eremo della Croce; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 381F and Eremo della Croce from Casale Gentile, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 381F is a waymarked path kept by the Club Alpino Italiano (Comune di Amatrice), between Casale Gentile and Eremo della Croce; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.3 km with 78 m of climb, about 0 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 381F is a waymarked path kept by the Club Alpino Italiano (Comune di Amatrice), between Casale Gentile and Eremo della Croce. ORMA walks it there and back on the same path: 2.3 km with 78 m of climb, about 0 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 381F (relation 12626706), between Casale Gentile and Eremo della Croce, there and back on the same path: 2.3 km with 78 m of climb in all, about 0 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4850,7 +4850,7 @@ const walks = [
    "switches": "CAI 474 signs from Cittareale; on to Monte Prato; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 474 and Monte Prato from Cittareale, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 474 is a waymarked path kept by the Club Alpino Italiano (CAI), between Cittareale and Monte Prato; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.9 km with 778 m of climb, about 5 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 474 is a waymarked path kept by the Club Alpino Italiano (CAI), between Cittareale and Monte Prato. ORMA walks it there and back on the same path: 12.9 km with 778 m of climb, about 5 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 474 (relation 12757220), between Cittareale and Monte Prato, there and back on the same path: 12.9 km with 778 m of climb in all, about 5 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -4917,7 +4917,7 @@ module.exports = {
     authority: 'Club Alpino Italiano (CAI)',
     tag: 'CAI waymarked paths (OSM)',
     name: 'Sentieri CAI (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: CAI path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the CAI path’s waymarked line`,
     linkLabel: w => `CAI path ${w.code}: ${w.pageName}`,
