@@ -341,11 +341,6 @@
       "noSunShare": 0,
       "points": 15
     },
-    "antrodoco-osmcai-410a-chiesetta-degli-alpini": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "aosta-ampaillan-sainte-colombe": {
       "hours": 1.8,
       "noSunShare": 0.09,
@@ -3371,11 +3366,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "cervara-di-roma-osmcai-663-campaegli": {
-      "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "cervaro-osmcai-806-rudere-castello-monte-trocchio": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -4551,16 +4541,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "fiamignano-osmcai-493a-colle-ciccone": {
-      "hours": 8.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "fiamignano-osmcai-496-lago-del-salto": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -5203,21 +5183,6 @@
     },
     "grindelwald-bussalp-bort": {
       "hours": 6.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "guarcino-osmcai-603-campocatino": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "guarcino-osmcai-692c-bocca-della-selva": {
-      "hours": 5.3,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "guarcino-osmcai-vf-campo-catino": {
-      "hours": 6.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -13156,21 +13121,6 @@
       "noSunShare": 0,
       "points": 14
     },
-    "petrella-salto-osmcai-498a-monte-marelli": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 17
-    },
-    "petrella-salto-osmcai-499-lago-della-petrella": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "petrella-salto-osmcai-499a-grotta-di-san-nicola": {
-      "hours": 7.6,
-      "noSunShare": 0,
-      "points": 14
-    },
     "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -20091,11 +20041,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "sambuci-osmcai-562-saracinesco": {
-      "hours": 6.9,
-      "noSunShare": 0,
-      "points": 20
-    },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -20200,16 +20145,6 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 19
-    },
-    "saracinesco-osmcai-561-saracinesco": {
-      "hours": 5.3,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "saracinesco-osmcai-563-saracinesco": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 20
     },
     "sarmede-osmcai-982b-pian-della-loc": {
       "hours": 7.2,
@@ -21069,26 +21004,6 @@
     "storo-sat-o443-fienili-di-spessa": {
       "hours": 0.5,
       "noSunShare": 0.7,
-      "points": 20
-    },
-    "subiaco-osmcai-671c-le-valli": {
-      "hours": 8.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "subiaco-osmcai-672a-livata": {
-      "hours": 8.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "subiaco-osmcai-672c-livata": {
-      "hours": 8.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "subiaco-osmcai-673d-monte-autore": {
-      "hours": 7.4,
-      "noSunShare": 0,
       "points": 20
     },
     "sulmona-osmcai-353-fonte-sulmontina": {
@@ -22851,11 +22766,6 @@
       "noSunShare": 0,
       "points": 19
     },
-    "vallepietra-osmcai-683b-colle-campitellino": {
-      "hours": 3.6,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "vallepietra-osmcai-685-piazzale-della-ss-trinita": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -23091,11 +23001,6 @@
       "noSunShare": 0.4,
       "points": 20
     },
-    "varco-sabino-osmcai-337-la-cimata": {
-      "hours": 7.8,
-      "noSunShare": 0,
-      "points": 20
-    },
     "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
       "hours": 1.8,
       "noSunShare": 0.47,
@@ -23210,11 +23115,6 @@
       "hours": 4.9,
       "noSunShare": 0,
       "points": 11
-    },
-    "veroli-osmcai-616a-forca-palomba": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 15
     },
     "verona-osmcai-268-contrada-maso": {
       "hours": 7.1,
