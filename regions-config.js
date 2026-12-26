@@ -393,7 +393,6 @@
     ['Faak am See', 46.5662, 13.9081, 'Faaker See', 'tyrol', 'villach-land'],
     // Carinthia (OSM Austria lane, 24 Dec 2026)
     ['St. Paul im Lavanttal', 46.6996, 14.8728, 'Lavanttal', 'tyrol', 'wolfsberg'],
-    ['Prebl / Wolfsberg', 46.9136, 14.7977, 'Lavanttal', 'tyrol', 'wolfsberg'],
     ['Gießlhütte / Saualpe', 46.8398, 14.7182, 'Saualpe', 'tyrol', 'wolfsberg'],
     ['Druckerhütte / Saualpe', 46.8288, 14.6197, 'Saualpe', 'tyrol', 'st-veit-an-der-glan'],
     ['Klippitztörl', 46.9367, 14.6741, 'Saualpe', 'tyrol', 'st-veit-an-der-glan'],

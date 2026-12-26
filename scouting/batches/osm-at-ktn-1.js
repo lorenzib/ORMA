@@ -23,7 +23,7 @@ const walks = [
   "distance": 4.4,
   "elevation": 582,
   "hours": "3.66",
-  "comment": "Communes: Fresach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Fresach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 88 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 178-1 (ÖAV Villach), in no published register: OSM hiking relation 11960977 (ref 178-1, operator ÖAV Villach, sac_scale -), chained 2203 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 582 m up and 0 m down one way, high point 1879 m. Start access: public road within 200 m (OSM). Shade 60% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Fresach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Fresach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 88 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 178-1 (ÖAV Villach), in no published register: OSM hiking relation 11960977 (ref 178-1, operator ÖAV Villach, sac_scale -), chained 2203 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 582 m up and 0 m down one way, high point 1879 m. Start access: public road within 200 m (OSM). Shade 58% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Palnock, 3 m from the line.",
   "startLabel": "Amberg, where Alpenverein path 178-1 begins",
   "guidance": {
    "mode": "landmarks",
@@ -32,12 +32,23 @@ const walks = [
    "switches": "Alpenverein 178-1 signs from Amberg; on to Palnock; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 178-1 and Palnock from Amberg, and come back the same way.",
-  "shapeNote": "Alpenverein path 178-1 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Amberg and Palnock; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 4.4 km with 582 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 178-1 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Amberg and Palnock. ORMA walks it there and back on the same path: 4.4 km with 582 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 178-1 (relation 11960977), between Amberg and Palnock, there and back on the same path: 4.4 km with 582 m of climb in all, about 3 h 40 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 60,
-  "heat": "low",
+  "photo": {
+   "platform": "commons",
+   "file": "Verditz Alm (1900 m ü.A.) Nockberge, Kärnten 04.jpg",
+   "local": "fresach-path-1781-palnock.jpg",
+   "src": "osm-at-ktn-1/img/fresach-path-1781-palnock.jpg",
+   "creator": "Naturpuur",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "12 September 2021",
+   "distance": "no position recorded; it shows Palnock, 3",
+   "credit": "The Palnock seen from the Verditz Alm, in September",
+   "alt": "A rounded grassy summit rises above dark spruce woods, with a dry meadow and larches in front"
+  },
+  "shade": 58,
+  "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
@@ -81,7 +92,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il Palnock visto dalla Verditz Alm, a settembre",
+   "alt": "Una cima erbosa e arrotondata sopra boschi scuri di abete rosso, con un prato secco e larici in primo piano"
   }
  },
  {
@@ -101,7 +114,7 @@ const walks = [
   "distance": 5.7,
   "elevation": 97,
   "hours": "1.69",
-  "comment": "Communes: Reichenau. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Reichenau: no dog order beyond the dog tax in RIS; Nockberge Biosphere Park, care or development zone: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Biosphärenpark Nockberge - Entwicklungszone [Verordnung: LGBL. 124/2012]. Roads: 0 m of tertiary or bigger road in all, 2,742 m of quiet lanes in all; no T2 or harder grade. the “Seebachrunde” trail (Gemeinde Ebene Reichenau), in no published register: OSM hiking relation 13278858 (ref None, operator Gemeinde Ebene Reichenau, sac_scale -), chained 5731 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 97 m up and 100 m down one way, high point 1096 m. Start access: public road within 200 m (OSM). Shade 44% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Reichenau. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Reichenau: no dog order beyond the dog tax in RIS; Nockberge Biosphere Park, care or development zone: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Biosphärenpark Nockberge - Entwicklungszone [Verordnung: LGBL. 124/2012]. Roads: 0 m of tertiary or bigger road in all, 2,742 m of quiet lanes in all; no T2 or harder grade. the “Seebachrunde” trail (Gemeinde Ebene Reichenau), in no published register: OSM hiking relation 13278858 (ref None, operator Gemeinde Ebene Reichenau, sac_scale -), chained 5731 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 97 m up and 100 m down one way, high point 1096 m. Start access: public road within 200 m (OSM). Shade 47% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 124 m from the line.",
   "startLabel": "Waidach, where the “Seebachrunde” trail begins",
   "guidance": {
    "mode": "landmarks",
@@ -110,11 +123,22 @@ const walks = [
    "switches": "“Seebachrunde” signs from Waidach; round to Waidach."
   },
   "routeNumbers": "Follow the waymark signs for the “Seebachrunde” trail from Waidach, round the loop and back to Waidach.",
-  "shapeNote": "The “Seebachrunde” trail is a waymarked loop from Waidach kept by the commune of Reichenau; its mapped route carries no official length, climb or time. ORMA measured them on its OSM line: 5.7 km with 97 m of climb, about 1 h 40.",
+  "shapeNote": "The “Seebachrunde” trail is a waymarked loop from Waidach kept by the commune of Reichenau. ORMA measured its length, climb and time on its OSM line: 5.7 km with 97 m of climb, about 1 h 40.",
   "elevationText": "Measured by ORMA on the OSM line of the “Seebachrunde” trail (relation 13278858): 5.7 km with 97 m of climb, about 1 h 40 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 44,
+  "photo": {
+   "platform": "commons",
+   "file": "Seebach Fließgewässer in der Gemeinde Ebene Reichenau, Kärnten, Austria.jpg",
+   "local": "reichenau-path-seebachrunde-seebachrunde.jpg",
+   "src": "osm-at-ktn-1/img/reichenau-path-seebachrunde-seebachrunde.jpg",
+   "creator": "Naturpuur",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2 August 2026",
+   "distance": 124,
+   "credit": "The Seebach near the loop at Ebene Reichenau, in August",
+   "alt": "A clear shallow stream runs between leafy trees and green banks"
+  },
+  "shade": 47,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -160,7 +184,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 2,7 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il Seebach vicino all'anello di Ebene Reichenau, ad agosto",
+   "alt": "Un torrente limpido e poco profondo scorre tra alberi frondosi e rive verdi"
   }
  },
  {
@@ -171,7 +197,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/15488725",
   "name": "Kreuthner Hütte from Niedergail",
   "slug": "kreuthner-hutte-niedergail",
-  "gloss": "Alpenverein path 441 from Niedergail in the Lesachtal, up through woods and clearings to Kreuthner Hütte, and back the same way",
+  "gloss": "Alpenverein path 441 from Niedergail in the Lesachtal, up through woods and open meadows to Kreuthner Hütte, and back the same way",
   "pageName": "Niedergail – Kreuthner Hütte",
   "loop": false,
   "quote": "ÖAV Austria · Weg 441 ·  – ",
@@ -180,7 +206,7 @@ const walks = [
   "distance": 10.1,
   "elevation": 403,
   "hours": "3.61",
-  "comment": "Communes: Lesachtal. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Lesachtal: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 441 (ÖAV Austria), in no published register: OSM hiking relation 15488725 (ref 441, operator ÖAV Austria, sac_scale -), chained 5062 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 369 m up and 34 m down one way, high point 1467 m. Start access: public road within 200 m (OSM). Shade 52% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Lesachtal. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Lesachtal: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 441 (ÖAV Austria), in no published register: OSM hiking relation 15488725 (ref 441, operator ÖAV Austria, sac_scale -), chained 5062 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 369 m up and 34 m down one way, high point 1467 m. Start access: public road within 200 m (OSM). Shade 40% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Niedergail, 221 m from the line.",
   "startLabel": "Niedergail, where Alpenverein path 441 begins",
   "guidance": {
    "mode": "landmarks",
@@ -189,23 +215,34 @@ const walks = [
    "switches": "Alpenverein 441 signs from Niedergail; on to Kreuthner Hütte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 441 and Kreuthner Hütte from Niedergail, and come back the same way.",
-  "shapeNote": "Alpenverein path 441 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Austria section, between Niedergail and Kreuthner Hütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 10.1 km with 403 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 441 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Austria section, between Niedergail and Kreuthner Hütte. ORMA walks it there and back on the same path: 10.1 km with 403 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 441 (relation 15488725), between Niedergail and Kreuthner Hütte, there and back on the same path: 10.1 km with 403 m of climb in all, about 3 h 35 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 52,
+  "photo": {
+   "platform": "commons",
+   "file": "Liesing Niedergail 3 Peintnerhof Eadahaeusl 13062014 011.jpg",
+   "local": "lesachtal-path-441-kreuthner-hutte.jpg",
+   "src": "osm-at-ktn-1/img/lesachtal-path-441-kreuthner-hutte.jpg",
+   "creator": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0 AT",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+   "date": "13 June 2014",
+   "distance": "no position recorded; it shows Niedergail, 221",
+   "credit": "An old hay barn at Niedergail in the Lesachtal, where the walk starts, in June",
+   "alt": "A roofed wooden hay rack stands at the edge of a flowering meadow, below tall spruce woods"
+  },
+  "shade": 40,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "From late autumn to spring the path can hold snow and ice"
   ],
   "terrainType": "Forest track",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet Alpenverein path in the Lesachtal: from Niedergail (about 1,126 m) through woods and clearings to Kreuthner Hütte (about 1,467 m).",
+  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+  "terrainDesc": "A quiet Alpenverein path in the Lesachtal: from Niedergail (about 1,126 m) through woods and open meadows to Kreuthner Hütte (about 1,467 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Lesachtal has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Niedergail: 5.1 km and about 369 m of climbing to Kreuthner Hütte, then the same way back, about 3 h 35 in all, measured by ORMA.",
-  "desc": "Alpenverein path 441 from Niedergail through woods and clearings to Kreuthner Hütte at about 1,467 m: 10.1 km there and back with 403 m of climb, about 3 h 35.",
+  "desc": "Alpenverein path 441 from Niedergail through woods and open meadows to Kreuthner Hütte at about 1,467 m: 10.1 km there and back with 403 m of climb, about 3 h 35.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Lesachtal: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)"
@@ -221,12 +258,12 @@ const walks = [
   },
   "itName": "Kreuthner Hütte da Niedergail",
   "it": {
-   "gloss": "il sentiero dell’Alpenverein 441 da Niedergail nella Lesachtal, su tra boschi e radure fino a Kreuthner Hütte, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 441 da Niedergail tra boschi e radure fino a Kreuthner Hütte a circa 1.467 m: 10,1 km andata e ritorno con 403 m di dislivello, circa 3 h 35.",
+   "gloss": "il sentiero dell’Alpenverein 441 da Niedergail nella Lesachtal, su tra boschi e prati aperti fino a Kreuthner Hütte, e ritorno per la stessa via",
+   "desc": "Il sentiero dell’Alpenverein 441 da Niedergail tra boschi e prati aperti fino a Kreuthner Hütte a circa 1.467 m: 10,1 km andata e ritorno con 403 m di dislivello, circa 3 h 35.",
    "tips": "Parti da Niedergail: 5,1 km e circa 369 m di salita fino a Kreuthner Hütte, poi ritorno per la stessa via, circa 3 h 35 in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein nella Lesachtal: da Niedergail (circa 1.126 m) tra boschi e radure fino a Kreuthner Hütte (circa 1.467 m).",
+   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein nella Lesachtal: da Niedergail (circa 1.126 m) tra boschi e prati aperti fino a Kreuthner Hütte (circa 1.467 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Lesachtal non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Niedergail, dove inizia il sentiero dell’Alpenverein 441",
@@ -236,7 +273,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Un vecchio fienile a Niedergail nella Lesachtal, dove inizia il percorso, a giugno",
+   "alt": "Un fienile di legno a rastrelliera al margine di un prato fiorito, sotto alti boschi di abete rosso"
   }
  },
  {
@@ -256,7 +295,7 @@ const walks = [
   "distance": 9.3,
   "elevation": 651,
   "hours": "4.63",
-  "comment": "Communes: Fresach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Fresach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 128 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 189 (ÖAV Villach), in no published register: OSM hiking relation 15509292 (ref 189, operator ÖAV Villach, sac_scale -), chained 4636 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 651 m up and 0 m down one way, high point 1706 m. Start access: public road within 200 m (OSM). Shade 68% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Fresach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Fresach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 128 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 189 (ÖAV Villach), in no published register: OSM hiking relation 15509292 (ref 189, operator ÖAV Villach, sac_scale -), chained 4636 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 651 m up and 0 m down one way, high point 1706 m. Start access: public road within 200 m (OSM). Shade 60% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 124 m from the line.",
   "startLabel": "Mooswald, where Alpenverein path 189 begins",
   "guidance": {
    "mode": "landmarks",
@@ -265,11 +304,22 @@ const walks = [
    "switches": "Alpenverein 189 signs from Mooswald; on to Gingerhütte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 189 and Gingerhütte from Mooswald, and come back the same way.",
-  "shapeNote": "Alpenverein path 189 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Mooswald and Gingerhütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 9.3 km with 651 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 189 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Mooswald and Gingerhütte. ORMA walks it there and back on the same path: 9.3 km with 651 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 189 (relation 15509292), between Mooswald and Gingerhütte, there and back on the same path: 9.3 km with 651 m of climb in all, about 4 h 40 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 68,
+  "photo": {
+   "platform": "commons",
+   "file": "Gingerhütte 2.jpg",
+   "local": "fresach-path-189-gingerhutte.jpg",
+   "src": "osm-at-ktn-1/img/fresach-path-189-gingerhutte.jpg",
+   "creator": "Schreckgespenst",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "30 August 2026",
+   "distance": 124,
+   "credit": "The Gingerhütte on the Mirnock, in August",
+   "alt": "A small wooden hut stands on a steep open slope beside two tall spruces, with blue mountains behind"
+  },
+  "shade": 60,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -314,7 +364,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 128 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "La Gingerhütte sul Mirnock, ad agosto",
+   "alt": "Una piccola baita di legno su un pendio ripido e aperto accanto a due alti abeti rossi, con montagne azzurre sullo sfondo"
   }
  },
  {
@@ -325,7 +377,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/15509328",
   "name": "Neugartenhütte from Gschriet",
   "slug": "neugartenhutte-gschriet",
-  "gloss": "Alpenverein path 190-1 from Gschriet on the Mirnock, above the Drau valley, up through woods and clearings to Neugartenhütte, and back the same way",
+  "gloss": "Alpenverein path 190-1 from Gschriet on the Mirnock, above the Drau valley, up through woods and open meadows to Neugartenhütte, and back the same way",
   "pageName": "Gschriet – Neugartenhütte",
   "loop": false,
   "quote": "ÖAV Villach · Weg 190-1 · -1",
@@ -334,7 +386,7 @@ const walks = [
   "distance": 4.0,
   "elevation": 448,
   "hours": "2.89",
-  "comment": "Communes: Ferndorf, Fresach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Ferndorf: no dog order beyond the dog tax in RIS; Fresach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 478 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 190-1 (ÖAV Villach), in no published register: OSM hiking relation 15509328 (ref 190-1, operator ÖAV Villach, sac_scale -), chained 2015 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 448 m up and 0 m down one way, high point 1625 m. Start access: public road within 200 m (OSM). Shade 74% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Ferndorf, Fresach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Ferndorf: no dog order beyond the dog tax in RIS; Fresach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 478 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 190-1 (ÖAV Villach), in no published register: OSM hiking relation 15509328 (ref 190-1, operator ÖAV Villach, sac_scale -), chained 2015 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 448 m up and 0 m down one way, high point 1625 m. Start access: public road within 200 m (OSM). Shade 47% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 5 m from the line.",
   "startLabel": "Gschriet, where Alpenverein path 190-1 begins",
   "guidance": {
    "mode": "landmarks",
@@ -343,25 +395,36 @@ const walks = [
    "switches": "Alpenverein 190-1 signs from Gschriet; on to Neugartenhütte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 190-1 and Neugartenhütte from Gschriet, and come back the same way.",
-  "shapeNote": "Alpenverein path 190-1 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Gschriet and Neugartenhütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 4.0 km with 448 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 190-1 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Gschriet and Neugartenhütte. ORMA walks it there and back on the same path: 4.0 km with 448 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 190-1 (relation 15509328), between Gschriet and Neugartenhütte, there and back on the same path: 4.0 km with 448 m of climb in all, about 2 h 55 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 74,
-  "heat": "low",
+  "photo": {
+   "platform": "commons",
+   "file": "Millstätter See-Rücken.jpg",
+   "local": "ferndorf-path-1901-neugartenhutte.jpg",
+   "src": "osm-at-ktn-1/img/ferndorf-path-1901-neugartenhutte.jpg",
+   "creator": "Schreckgespenst",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "30 August 2026",
+   "distance": 5,
+   "credit": "The view from the path over the Millstätter See and the Drau valley, in August",
+   "alt": "A sunlit grassy slope with spruces drops towards a long blue lake and a wide valley"
+  },
+  "shade": 47,
+  "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
    "About 478 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there",
    "From late autumn to spring the path can hold snow and ice"
   ],
-  "terrainType": "Woodland path, with stretches of quiet lane",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet Alpenverein path on the Mirnock, above the Drau valley: from Gschriet (about 1,176 m) through woods and clearings to Neugartenhütte (about 1,625 m).",
+  "terrainType": "Mountain path through woods and meadows, with stretches of quiet lane",
+  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+  "terrainDesc": "A quiet Alpenverein path on the Mirnock, above the Drau valley: from Gschriet (about 1,176 m) through woods and open meadows to Neugartenhütte (about 1,625 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Ferndorf and Fresach have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Gschriet: 2.0 km and about 448 m of climbing to Neugartenhütte, then the same way back, about 2 h 55 in all, measured by ORMA.",
-  "desc": "Alpenverein path 190-1 from Gschriet through woods and clearings to Neugartenhütte at about 1,625 m: 4.0 km there and back with 448 m of climb, about 2 h 55.",
+  "desc": "Alpenverein path 190-1 from Gschriet through woods and open meadows to Neugartenhütte at about 1,625 m: 4.0 km there and back with 448 m of climb, about 2 h 55.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Ferndorf: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
@@ -378,12 +441,12 @@ const walks = [
   },
   "itName": "Neugartenhütte da Gschriet",
   "it": {
-   "gloss": "il sentiero dell’Alpenverein 190-1 da Gschriet sul Mirnock, sopra la valle della Drava, su tra boschi e radure fino a Neugartenhütte, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 190-1 da Gschriet tra boschi e radure fino a Neugartenhütte a circa 1.625 m: 4,0 km andata e ritorno con 448 m di dislivello, circa 2 h 55.",
+   "gloss": "il sentiero dell’Alpenverein 190-1 da Gschriet sul Mirnock, sopra la valle della Drava, su tra boschi e prati aperti fino a Neugartenhütte, e ritorno per la stessa via",
+   "desc": "Il sentiero dell’Alpenverein 190-1 da Gschriet tra boschi e prati aperti fino a Neugartenhütte a circa 1.625 m: 4,0 km andata e ritorno con 448 m di dislivello, circa 2 h 55.",
    "tips": "Parti da Gschriet: 2,0 km e circa 448 m di salita fino a Neugartenhütte, poi ritorno per la stessa via, circa 2 h 55 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco, con tratti di stradina tranquilla",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sul Mirnock, sopra la valle della Drava: da Gschriet (circa 1.176 m) tra boschi e radure fino a Neugartenhütte (circa 1.625 m).",
+   "terrainType": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sul Mirnock, sopra la valle della Drava: da Gschriet (circa 1.176 m) tra boschi e prati aperti fino a Neugartenhütte (circa 1.625 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Ferndorf e Fresach non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Gschriet, dove inizia il sentiero dell’Alpenverein 190-1",
@@ -395,7 +458,9 @@ const walks = [
     "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Circa 478 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "La vista dal sentiero sul Millstätter See e sulla valle della Drava, ad agosto",
+   "alt": "Un pendio erboso al sole con abeti rossi scende verso un lungo lago azzurro e un'ampia valle"
   }
  },
  {
@@ -406,7 +471,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/15509474",
   "name": "Schwandnock from Kadutschen",
   "slug": "schwandnock-kadutschen",
-  "gloss": "Alpenverein path 288A from Kadutschen above Bad Bleiberg, up through the woods, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock, and back the same way",
+  "gloss": "Alpenverein path 288A from Kadutschen above Bad Bleiberg, up through woods and clearings, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock, and back the same way",
   "pageName": "Kadutschen – Schwandnock",
   "loop": false,
   "quote": "ÖAV Villach · Weg 288A ·  – ",
@@ -415,7 +480,7 @@ const walks = [
   "distance": 11.4,
   "elevation": 752,
   "hours": "5.44",
-  "comment": "Communes: Bad Bleiberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Bad Bleiberg: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 36 m of quiet lanes in all; 1.4 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 288A (ÖAV Villach), in no published register: OSM hiking relation 15509474 (ref 288A, operator ÖAV Villach, sac_scale -), chained 5705 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 679 m up and 73 m down one way, high point 1501 m. Start access: public road within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Bad Bleiberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Bad Bleiberg: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 36 m of quiet lanes in all; 1.4 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 288A (ÖAV Villach), in no published register: OSM hiking relation 15509474 (ref 288A, operator ÖAV Villach, sac_scale -), chained 5705 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 679 m up and 73 m down one way, high point 1501 m. Start access: public road within 200 m (OSM). Shade 73% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 282 m from the line.",
   "startLabel": "Kadutschen, where Alpenverein path 288A begins",
   "guidance": {
    "mode": "landmarks",
@@ -424,11 +489,22 @@ const walks = [
    "switches": "Alpenverein 288A signs from Kadutschen; past Spitzeck; past Mittagskofel; on to Schwandnock; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 288A and Schwandnock from Kadutschen, and come back the same way.",
-  "shapeNote": "Alpenverein path 288A is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Kadutschen and Schwandnock; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 11.4 km with 752 m of climb, about 5 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 288A is a waymarked route kept by the Austrian Alpine Club (ÖAV), Villach section, between Kadutschen and Schwandnock. ORMA walks it there and back on the same path: 11.4 km with 752 m of climb, about 5 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 288A (relation 15509474), between Kadutschen and Schwandnock, there and back on the same path: 11.4 km with 752 m of climb in all, about 5 h 25 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 89,
+  "photo": {
+   "platform": "commons",
+   "file": "BleibergerErzberg23.jpg",
+   "local": "bad-bleiberg-path-288a-schwandnock.jpg",
+   "src": "osm-at-ktn-1/img/bad-bleiberg-path-288a-schwandnock.jpg",
+   "creator": "TheRunnerUp",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "23 July 2020",
+   "distance": 282,
+   "credit": "A path across an overgrown scree slope on the Bleiberger Erzberg, near the walk, in July",
+   "alt": "A faint path crosses pale stones under sparse pines and spruces"
+  },
+  "shade": 73,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -436,12 +512,12 @@ const walks = [
    "From late autumn to spring the path can hold snow and ice"
   ],
   "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet Alpenverein path above Bad Bleiberg: from Kadutschen (about 895 m) through the woods, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock (about 1,501 m).",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet Alpenverein path above Bad Bleiberg: from Kadutschen (about 895 m) through woods and clearings, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock (about 1,501 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Bad Bleiberg has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Kadutschen: 5.7 km and about 679 m of climbing to Schwandnock, then the same way back, about 5 h 25 in all, measured by ORMA.",
-  "desc": "Alpenverein path 288A from Kadutschen through the woods, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock at about 1,501 m: 11.4 km there and back with 752 m of climb, about 5 h 25.",
+  "desc": "Alpenverein path 288A from Kadutschen through woods and clearings, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock at about 1,501 m: 11.4 km there and back with 752 m of climb, about 5 h 25.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Bad Bleiberg: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)"
@@ -457,12 +533,12 @@ const walks = [
   },
   "itName": "Schwandnock da Kadutschen",
   "it": {
-   "gloss": "il sentiero dell’Alpenverein 288A da Kadutschen sopra Bad Bleiberg, su nel bosco, oltre Spitzeck (1.332 m) e oltre Mittagskofel (1.426 m), fino a Schwandnock, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 288A da Kadutschen nel bosco, oltre Spitzeck (1.332 m) e oltre Mittagskofel (1.426 m), fino a Schwandnock a circa 1.501 m: 11,4 km andata e ritorno con 752 m di dislivello, circa 5 h 25.",
+   "gloss": "il sentiero dell’Alpenverein 288A da Kadutschen sopra Bad Bleiberg, su tra boschi e radure, oltre Spitzeck (1.332 m) e oltre Mittagskofel (1.426 m), fino a Schwandnock, e ritorno per la stessa via",
+   "desc": "Il sentiero dell’Alpenverein 288A da Kadutschen tra boschi e radure, oltre Spitzeck (1.332 m) e oltre Mittagskofel (1.426 m), fino a Schwandnock a circa 1.501 m: 11,4 km andata e ritorno con 752 m di dislivello, circa 5 h 25.",
    "tips": "Parti da Kadutschen: 5,7 km e circa 679 m di salita fino a Schwandnock, poi ritorno per la stessa via, circa 5 h 25 in tutto, misurate da ORMA.",
    "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sopra Bad Bleiberg: da Kadutschen (circa 895 m) nel bosco, oltre Spitzeck (1.332 m) e oltre Mittagskofel (1.426 m), fino a Schwandnock (circa 1.501 m).",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sopra Bad Bleiberg: da Kadutschen (circa 895 m) tra boschi e radure, oltre Spitzeck (1.332 m) e oltre Mittagskofel (1.426 m), fino a Schwandnock (circa 1.501 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Bad Bleiberg non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Kadutschen, dove inizia il sentiero dell’Alpenverein 288A",
@@ -473,90 +549,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 1,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
-  "id": "steinfeld-path-259-alm-hinterm-brunn",
-  "code": "259",
-  "rel": 15532551,
-  "pathName": "Alpenverein path 259",
-  "page": "https://www.openstreetmap.org/relation/15532551",
-  "name": "Alm Hinterm Brunn from Neusach",
-  "slug": "alm-hinterm-brunn-neusach",
-  "gloss": "Alpenverein path 259 from Neusach by the Weissensee, up through the woods to Alm Hinterm Brunn, and back the same way",
-  "pageName": "Neusach – Alm Hinterm Brunn",
-  "loop": false,
-  "quote": "ÖAV · Weg 259 ·  – ",
-  "area": "Neusach – Alm Hinterm Brunn (Steinfeld, Weißensee, Weissensee)",
-  "km1": 2.7,
-  "distance": 5.3,
-  "elevation": 270,
-  "hours": "2.11",
-  "comment": "Communes: Steinfeld, Weißensee. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Steinfeld: no dog order beyond the dog tax in RIS; Weißensee: no dog order beyond the dog tax in RIS; LSG Weißensee: no dog clause in RIS; Naturpark Weißensee: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Weißensee [Verordnung: LGBL. 48/1970], Naturparks - Naturpark Weißensee [LGBL_KA_20060606_29]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.6 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 259 (ÖAV), in no published register: OSM hiking relation 15532551 (ref 259, operator ÖAV, sac_scale -), chained 2664 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 270 m up and 0 m down one way, high point 1277 m. Start access: public road within 200 m (OSM). Shade 86% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Neusach, where Alpenverein path 259 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Neusach (about 1,001 m), where Alpenverein path 259 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red-white-red signs for Alpenverein path 259 towards Alm Hinterm Brunn. It reaches Alm Hinterm Brunn (about 1,277 m) after 2.7 km. Come back the same way.",
-   "switches": "Alpenverein 259 signs from Neusach; on to Alm Hinterm Brunn; back the same way."
-  },
-  "routeNumbers": "Follow the red-white-red signs for Alpenverein path 259 and Alm Hinterm Brunn from Neusach, and come back the same way.",
-  "shapeNote": "Alpenverein path 259 is a waymarked route kept by the Austrian Alpine Club (ÖAV), between Neusach and Alm Hinterm Brunn; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 5.3 km with 270 m of climb, about 2 h 05, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 259 (relation 15532551), between Neusach and Alm Hinterm Brunn, there and back on the same path: 5.3 km with 270 m of climb in all, about 2 h 05 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 86,
-  "heat": "low",
-  "hazards": [
-   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
-   "About 3.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "Cows may graze around Alm Hinterm Brunn in summer: keep your dog on a short lead near the herd and walk calmly past",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Forest track",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet Alpenverein path by the Weissensee: from Neusach (about 1,001 m) through the woods to Alm Hinterm Brunn (about 1,277 m).",
-  "waterDesc": "OpenStreetMap shows a spring at about 2.0 km from the start; check it is flowing, and bring water and a bowl for your dog. Alm Hinterm Brunn serves drinks in its open season.",
-  "dogNotes": "Steinfeld and Weißensee have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49). Keep it on a short lead near grazing cows.",
-  "tips": "Start at Neusach: 2.7 km and about 270 m of climbing to Alm Hinterm Brunn, then the same way back, about 2 h 05 in all, measured by ORMA.",
-  "desc": "Alpenverein path 259 from Neusach through the woods to Alm Hinterm Brunn at about 1,277 m: 5.3 km there and back with 270 m of climb, about 2 h 05.",
-  "sources": [
-   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
-   "Steinfeld: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Weißensee: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Landschaftsschutzgebiet „Weißensee“ (LGBl. 48/1970): no dog clause in RIS, which carries the title entry only (read 24 December 2026)",
-   "Naturpark „Weißensee“ order (LGBl. 29/2006): no dog clause (RIS, searched for „Hund“ and „Leine“, 24 December 2026)"
-  ],
-  "links": [
-   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
-  ],
-  "line": {
-   "guidefile": "osm-at-ktn-1/osm-259-15532551.gpx",
-   "km": 5.3,
-   "ascent": 270,
-   "time": "2:07"
-  },
-  "itName": "Alm Hinterm Brunn da Neusach",
-  "it": {
-   "gloss": "il sentiero dell’Alpenverein 259 da Neusach sul Weissensee, su nel bosco fino a Alm Hinterm Brunn, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 259 da Neusach nel bosco fino a Alm Hinterm Brunn a circa 1.277 m: 5,3 km andata e ritorno con 270 m di dislivello, circa 2 h 05.",
-   "tips": "Parti da Neusach: 2,7 km e circa 270 m di salita fino a Alm Hinterm Brunn, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sul Weissensee: da Neusach (circa 1.001 m) nel bosco fino a Alm Hinterm Brunn (circa 1.277 m).",
-   "waterDesc": "OpenStreetMap indica una sorgente a circa 2,0 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane. Alm Hinterm Brunn offre da bere nella stagione di apertura.",
-   "dogNotes": "Steinfeld e Weißensee non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49). Tienilo al guinzaglio corto vicino alle mucche al pascolo.",
-   "startLabel": "Neusach, dove inizia il sentiero dell’Alpenverein 259",
-   "start": "Parti da Neusach (circa 1.001 m), dove il sentiero dell’Alpenverein 259 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 259 in direzione Alm Hinterm Brunn. Arriva a Alm Hinterm Brunn (circa 1.277 m) dopo 2,7 km. Torna per la stessa via.",
-   "switches": "Segnavia Alpenverein 259 da Neusach; fino a Alm Hinterm Brunn; ritorno per la stessa via.",
-   "hazards": [
-    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
-    "Circa 3,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "D’estate possono pascolare mucche intorno a Alm Hinterm Brunn: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Un sentiero su un ghiaione ricoperto di vegetazione sul Bleiberger Erzberg, vicino al percorso, a luglio",
+   "alt": "Una traccia di sentiero attraversa pietre chiare sotto pini e abeti radi"
   }
  },
  {
@@ -576,7 +571,7 @@ const walks = [
   "distance": 6.5,
   "elevation": 375,
   "hours": "2.81",
-  "comment": "Communes: Weißensee. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Weißensee: no dog order beyond the dog tax in RIS; LSG Weißensee: no dog clause in RIS; Naturpark Weißensee: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Weißensee [Verordnung: LGBL. 48/1970], Naturparks - Naturpark Weißensee [LGBL_KA_20060606_29]. Roads: 0 m of tertiary or bigger road in all, 972 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 28 (ÖAV), in no published register: OSM hiking relation 15532556 (ref 28, operator ÖAV, sac_scale -), chained 3226 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 375 m up and 0 m down one way, high point 1335 m. Start access: public road within 200 m (OSM). Shade 71% from OSM forest polygons. Largest overlap with a live walk 4%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Weißensee. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Weißensee: no dog order beyond the dog tax in RIS; LSG Weißensee: no dog clause in RIS; Naturpark Weißensee: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Weißensee [Verordnung: LGBL. 48/1970], Naturparks - Naturpark Weißensee [LGBL_KA_20060606_29]. Roads: 0 m of tertiary or bigger road in all, 972 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 28 (ÖAV), in no published register: OSM hiking relation 15532556 (ref 28, operator ÖAV, sac_scale -), chained 3226 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 375 m up and 0 m down one way, high point 1335 m. Start access: public road within 200 m (OSM). Shade 67% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 4%. Photo: Wikimedia Commons, 15 m from the line.",
   "startLabel": "Naggl, where Alpenverein path 28 begins",
   "guidance": {
    "mode": "landmarks",
@@ -585,11 +580,22 @@ const walks = [
    "switches": "Alpenverein 28 signs from Naggl; on to Naggler Alm; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 28 and Naggler Alm from Naggl, and come back the same way.",
-  "shapeNote": "Alpenverein path 28 is a waymarked route kept by the Austrian Alpine Club (ÖAV), between Naggl and Naggler Alm; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 6.5 km with 375 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 28 is a waymarked route kept by the Austrian Alpine Club (ÖAV), between Naggl and Naggler Alm. ORMA walks it there and back on the same path: 6.5 km with 375 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 28 (relation 15532556), between Naggl and Naggler Alm, there and back on the same path: 6.5 km with 375 m of climb in all, about 2 h 50 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 71,
+  "photo": {
+   "platform": "commons",
+   "file": "Weissensee Richtung Ronacherfelsen und Ostufer von Naggl aus (2021-09).jpg",
+   "local": "weissensee-path-28-naggler-alm.jpg",
+   "src": "osm-at-ktn-1/img/weissensee-path-28-naggler-alm.jpg",
+   "creator": "Mfchris84",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "date": "18 September 2021",
+   "distance": 15,
+   "credit": "The Weissensee seen from Naggl, at the start of the walk, in September",
+   "alt": "A green meadow slopes down to a long blue lake between wooded mountains"
+  },
+  "shade": 67,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -638,7 +644,9 @@ const walks = [
     "Circa 972 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "D’estate possono pascolare mucche intorno a Naggler Alm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il Weissensee visto da Naggl, alla partenza del percorso, a settembre",
+   "alt": "Un prato verde scende verso un lungo lago azzurro tra montagne boscose"
   }
  },
  {
@@ -658,7 +666,7 @@ const walks = [
   "distance": 7.6,
   "elevation": 365,
   "hours": "2.90",
-  "comment": "Communes: Sankt Paul im Lavanttal. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Sankt Paul im Lavanttal: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 462 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 336 (Alpenverein Wolfsberg), in no published register: OSM hiking relation 15590624 (ref 336, operator Alpenverein Wolfsberg, sac_scale -), chained 3810 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 339 m up and 26 m down one way, high point 743 m. Start access: public road within 200 m (OSM). Shade 74% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Sankt Paul im Lavanttal. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Sankt Paul im Lavanttal: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 462 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 336 (Alpenverein Wolfsberg), in no published register: OSM hiking relation 15590624 (ref 336, operator Alpenverein Wolfsberg, sac_scale -), chained 3810 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 339 m up and 26 m down one way, high point 743 m. Start access: public road within 200 m (OSM). Shade 66% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 91 m from the line.",
   "startLabel": "St. Paul im Lavanttal, where Alpenverein path 336 begins",
   "guidance": {
    "mode": "landmarks",
@@ -667,11 +675,22 @@ const walks = [
    "switches": "Alpenverein 336 signs from St. Paul im Lavanttal; past Einsiedlerklause; past Unterhaus; on to Sternitzkreuz; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 336 and Sternitzkreuz from St. Paul im Lavanttal, and come back the same way.",
-  "shapeNote": "Alpenverein path 336 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between St. Paul im Lavanttal and Sternitzkreuz; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 7.6 km with 365 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 336 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between St. Paul im Lavanttal and Sternitzkreuz. ORMA walks it there and back on the same path: 7.6 km with 365 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 336 (relation 15590624), between St. Paul im Lavanttal and Sternitzkreuz, there and back on the same path: 7.6 km with 365 m of climb in all, about 2 h 55 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 74,
+  "photo": {
+   "platform": "commons",
+   "file": "Stift St. Paul mit Barockgarten.jpg",
+   "local": "sankt-paul-im-lavanttal-path-336-sternitzkreuz.jpg",
+   "src": "osm-at-ktn-1/img/sankt-paul-im-lavanttal-path-336-sternitzkreuz.jpg",
+   "creator": "Palmburg",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "14 July 2020",
+   "distance": 91,
+   "credit": "St. Paul Abbey and its baroque garden, near the start of the walk, in July",
+   "alt": "A large white abbey with grey roofs stands above a formal garden, with wooded hills behind"
+  },
+  "shade": 66,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -716,7 +735,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Circa 462 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "L'abbazia di St. Paul e il suo giardino barocco, vicino alla partenza del percorso, a luglio",
+   "alt": "Una grande abbazia bianca con tetti grigi sopra un giardino geometrico, con colline boscose alle spalle"
   }
  },
  {
@@ -736,7 +757,7 @@ const walks = [
   "distance": 5.7,
   "elevation": 301,
   "hours": "2.31",
-  "comment": "Communes: Sankt Paul im Lavanttal. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Sankt Paul im Lavanttal: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,630 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 336A (Alpenverein Wolfsberg), in no published register: OSM hiking relation 15590626 (ref 336A, operator Alpenverein Wolfsberg, sac_scale -), chained 2827 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 301 m up and 0 m down one way, high point 708 m. Start access: car park within 200 m (OSM). Shade 72% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Sankt Paul im Lavanttal. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Sankt Paul im Lavanttal: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,630 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 336A (Alpenverein Wolfsberg), in no published register: OSM hiking relation 15590626 (ref 336A, operator Alpenverein Wolfsberg, sac_scale -), chained 2827 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 301 m up and 0 m down one way, high point 708 m. Start access: car park within 200 m (OSM). Shade 61% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 10 m from the line.",
   "startLabel": "The car park at St. Paul im Lavanttal",
   "guidance": {
    "mode": "landmarks",
@@ -745,11 +766,22 @@ const walks = [
    "switches": "Alpenverein 336A signs from St. Paul im Lavanttal; on to Unterhaus; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 336A and Unterhaus from St. Paul im Lavanttal, and come back the same way.",
-  "shapeNote": "Alpenverein path 336A is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between St. Paul im Lavanttal and Unterhaus; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 5.7 km with 301 m of climb, about 2 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 336A is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between St. Paul im Lavanttal and Unterhaus. ORMA walks it there and back on the same path: 5.7 km with 301 m of climb, about 2 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 336A (relation 15590626), between St. Paul im Lavanttal and Unterhaus, there and back on the same path: 5.7 km with 301 m of climb in all, about 2 h 20 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 72,
+  "photo": {
+   "platform": "commons",
+   "file": "Stift St Paul Kärnten 220.jpg",
+   "local": "sankt-paul-im-lavanttal-path-336a-unterhaus.jpg",
+   "src": "osm-at-ktn-1/img/sankt-paul-im-lavanttal-path-336a-unterhaus.jpg",
+   "creator": "Jacquesverlaeken",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "24 August 2016",
+   "distance": 10,
+   "credit": "St. Paul Abbey from the south, beside the path, in August",
+   "alt": "A white abbey with a red-roofed garden pavilion stands behind a hedge and a fenced meadow"
+  },
+  "shade": 61,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -792,7 +824,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 1,6 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "L'abbazia di St. Paul da sud, accanto al sentiero, ad agosto",
+   "alt": "Un'abbazia bianca con un padiglione dal tetto rosso dietro una siepe e un prato recintato"
   }
  },
  {
@@ -803,7 +837,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/15686432",
   "name": "Wolfsberger Hütte from Gießlhütte",
   "slug": "wolfsberger-hutte-giesslhutte",
-  "gloss": "Alpenverein path 334 from Gießlhütte on the Saualpe, up through woods and clearings to Wolfsberger Hütte, and back the same way",
+  "gloss": "Alpenverein path 334 from Gießlhütte on the Saualpe, up through woods and open meadows to Wolfsberger Hütte, and back the same way",
   "pageName": "Gießlhütte – Wolfsberger Hütte",
   "loop": false,
   "quote": "ÖAV Wolfsberg · Weg 334 ·  – ",
@@ -812,7 +846,7 @@ const walks = [
   "distance": 10.8,
   "elevation": 495,
   "hours": "4.02",
-  "comment": "Communes: Wolfsberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Wolfsberg: its order of 2006 covers only dog mess. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,504 m of quiet lanes in all; 4.3 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 334 (ÖAV Wolfsberg), in no published register: OSM hiking relation 15686432 (ref 334, operator ÖAV Wolfsberg, sac_scale -), chained 5393 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 483 m up and 12 m down one way, high point 1824 m. Start access: car park within 200 m (OSM). Shade 56% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Wolfsberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Wolfsberg: its order of 2006 covers only dog mess. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,504 m of quiet lanes in all; 4.3 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 334 (ÖAV Wolfsberg), in no published register: OSM hiking relation 15686432 (ref 334, operator ÖAV Wolfsberg, sac_scale -), chained 5393 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 483 m up and 12 m down one way, high point 1824 m. Start access: car park within 200 m (OSM). Shade 40% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Wolfsberger Hütte, 6 m from the line.",
   "startLabel": "The car park at Gießlhütte",
   "guidance": {
    "mode": "landmarks",
@@ -821,11 +855,22 @@ const walks = [
    "switches": "Alpenverein 334 signs from Gießlhütte; on to Wolfsberger Hütte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 334 and Wolfsberger Hütte from Gießlhütte, and come back the same way.",
-  "shapeNote": "Alpenverein path 334 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Gießlhütte and Wolfsberger Hütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 10.8 km with 495 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 334 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Gießlhütte and Wolfsberger Hütte. ORMA walks it there and back on the same path: 10.8 km with 495 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 334 (relation 15686432), between Gießlhütte and Wolfsberger Hütte, there and back on the same path: 10.8 km with 495 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 56,
+  "photo": {
+   "platform": "commons",
+   "file": "Wolfsberg Lading Saualpe Wolfsberger Hütte SW-Ansicht 03092019 7122.jpg",
+   "local": "wolfsberg-path-334-wolfsberger-hutte.jpg",
+   "src": "osm-at-ktn-1/img/wolfsberg-path-334-wolfsberger-hutte.jpg",
+   "creator": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "3 September 2019",
+   "distance": "no position recorded; it shows Wolfsberger Hütte, 6",
+   "credit": "The Wolfsberger Hütte on the Saualpe, in September",
+   "alt": "A stone mountain hut with red and white shutters stands on open grass beside a gravel track"
+  },
+  "shade": 40,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -833,13 +878,13 @@ const walks = [
    "About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there",
    "From late autumn to spring the path can hold snow and ice"
   ],
-  "terrainType": "Woodland path, with stretches of quiet lane",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet Alpenverein path on the Saualpe: from Gießlhütte (about 1,343 m) through woods and clearings to Wolfsberger Hütte (about 1,824 m).",
+  "terrainType": "Mountain path through woods and meadows, with stretches of quiet lane",
+  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+  "terrainDesc": "A quiet Alpenverein path on the Saualpe: from Gießlhütte (about 1,343 m) through woods and open meadows to Wolfsberger Hütte (about 1,824 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Wolfsberger Hütte serves drinks in its open season.",
   "dogNotes": "Wolfsberg has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Gießlhütte: 5.4 km and about 483 m of climbing to Wolfsberger Hütte, then the same way back, about 4 h in all, measured by ORMA.",
-  "desc": "Alpenverein path 334 from Gießlhütte through woods and clearings to Wolfsberger Hütte at about 1,824 m: 10.8 km there and back with 495 m of climb, about 4 h.",
+  "desc": "Alpenverein path 334 from Gießlhütte through woods and open meadows to Wolfsberger Hütte at about 1,824 m: 10.8 km there and back with 495 m of climb, about 4 h.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Wolfsberg: no lead order for paths; its order of 2006 covers only dog mess (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)"
@@ -855,12 +900,12 @@ const walks = [
   },
   "itName": "Wolfsberger Hütte da Gießlhütte",
   "it": {
-   "gloss": "il sentiero dell’Alpenverein 334 da Gießlhütte sulla Saualpe, su tra boschi e radure fino a Wolfsberger Hütte, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 334 da Gießlhütte tra boschi e radure fino a Wolfsberger Hütte a circa 1.824 m: 10,8 km andata e ritorno con 495 m di dislivello, circa 4 h.",
+   "gloss": "il sentiero dell’Alpenverein 334 da Gießlhütte sulla Saualpe, su tra boschi e prati aperti fino a Wolfsberger Hütte, e ritorno per la stessa via",
+   "desc": "Il sentiero dell’Alpenverein 334 da Gießlhütte tra boschi e prati aperti fino a Wolfsberger Hütte a circa 1.824 m: 10,8 km andata e ritorno con 495 m di dislivello, circa 4 h.",
    "tips": "Parti da Gießlhütte: 5,4 km e circa 483 m di salita fino a Wolfsberger Hütte, poi ritorno per la stessa via, circa 4 h in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco, con tratti di stradina tranquilla",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sulla Saualpe: da Gießlhütte (circa 1.343 m) tra boschi e radure fino a Wolfsberger Hütte (circa 1.824 m).",
+   "terrainType": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sulla Saualpe: da Gießlhütte (circa 1.343 m) tra boschi e prati aperti fino a Wolfsberger Hütte (circa 1.824 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane. Wolfsberger Hütte offre da bere nella stagione di apertura.",
    "dogNotes": "Wolfsberg non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Il parcheggio di Gießlhütte",
@@ -872,7 +917,9 @@ const walks = [
     "Circa 4,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Circa 1,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "La Wolfsberger Hütte sulla Saualpe, a settembre",
+   "alt": "Un rifugio in pietra con persiane bianche e rosse su un prato aperto accanto a una strada sterrata"
   }
  },
  {
@@ -892,7 +939,7 @@ const walks = [
   "distance": 7.1,
   "elevation": 439,
   "hours": "3.23",
-  "comment": "Communes: Eberstein, Wolfsberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eberstein: no dog order beyond the dog tax in RIS; Wolfsberg: its order of 2006 covers only dog mess. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,214 m of quiet lanes in all; 4.4 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 342 (ÖAV Wolfsberg), in no published register: OSM hiking relation 15686494 (ref 342, operator ÖAV Wolfsberg, sac_scale -), chained 3553 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 391 m up and 48 m down one way, high point 1878 m. Start access: car park within 200 m (OSM). Shade 30% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Eberstein, Wolfsberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eberstein: no dog order beyond the dog tax in RIS; Wolfsberg: its order of 2006 covers only dog mess. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,214 m of quiet lanes in all; 4.4 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 342 (ÖAV Wolfsberg), in no published register: OSM hiking relation 15686494 (ref 342, operator ÖAV Wolfsberg, sac_scale -), chained 3553 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 391 m up and 48 m down one way, high point 1878 m. Start access: car park within 200 m (OSM). Shade 35% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Wolfsberger Hütte, 6 m from the line.",
   "startLabel": "The car park at Druckerhütte",
   "guidance": {
    "mode": "landmarks",
@@ -901,11 +948,22 @@ const walks = [
    "switches": "Alpenverein 342 signs from Druckerhütte; on to Wolfsberger Hütte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 342 and Wolfsberger Hütte from Druckerhütte, and come back the same way.",
-  "shapeNote": "Alpenverein path 342 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Druckerhütte and Wolfsberger Hütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 7.1 km with 439 m of climb, about 3 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 342 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Druckerhütte and Wolfsberger Hütte. ORMA walks it there and back on the same path: 7.1 km with 439 m of climb, about 3 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 342 (relation 15686494), between Druckerhütte and Wolfsberger Hütte, there and back on the same path: 7.1 km with 439 m of climb in all, about 3 h 15 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 30,
+  "photo": {
+   "platform": "commons",
+   "file": "Wolfsberg Lading Saualpe Wolfsberger Hütte W-Ansicht 03092019 7110.jpg",
+   "local": "eberstein-path-342-wolfsberger-hutte.jpg",
+   "src": "osm-at-ktn-1/img/eberstein-path-342-wolfsberger-hutte.jpg",
+   "creator": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "3 September 2019",
+   "distance": "no position recorded; it shows Wolfsberger Hütte, 6",
+   "credit": "The Wolfsberger Hütte on the open ridge of the Saualpe, in September",
+   "alt": "A small hut stands on a bare grassy hill with a winding track, above a hazy blue valley"
+  },
+  "shade": 35,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -953,85 +1011,9 @@ const walks = [
     "Circa 4,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Circa 2,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
-  "id": "wolfsberg-path-331-preims",
-  "code": "331",
-  "rel": 15699599,
-  "pathName": "Alpenverein path 331",
-  "page": "https://www.openstreetmap.org/relation/15699599",
-  "name": "Preims from Prebl",
-  "slug": "preims-prebl",
-  "gloss": "Alpenverein path 331 from Prebl in the Lavanttal, up through woods and clearings to Preims, and back the same way",
-  "pageName": "Prebl – Preims",
-  "loop": false,
-  "quote": "ÖAV Wolfsberg · Weg 331 ·  – ",
-  "area": "Prebl – Preims (Wolfsberg, Lavanttal)",
-  "km1": 7.6,
-  "distance": 15.2,
-  "elevation": 745,
-  "hours": "5.88",
-  "comment": "Communes: Wolfsberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Wolfsberg: its order of 2006 covers only dog mess. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 3,128 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 331 (ÖAV Wolfsberg), in no published register: OSM hiking relation 15699599 (ref 331, operator ÖAV Wolfsberg, sac_scale -), chained 7622 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 413 m up and 332 m down one way, high point 1175 m. Start access: public road within 200 m (OSM). Shade 64% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Prebl, where Alpenverein path 331 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Prebl (about 915 m), where Alpenverein path 331 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red-white-red signs for Alpenverein path 331 towards Preims. It reaches Preims (about 995 m) after 7.6 km. Come back the same way.",
-   "switches": "Alpenverein 331 signs from Prebl; on to Preims; back the same way."
-  },
-  "routeNumbers": "Follow the red-white-red signs for Alpenverein path 331 and Preims from Prebl, and come back the same way.",
-  "shapeNote": "Alpenverein path 331 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Prebl and Preims; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 15.2 km with 745 m of climb, about 5 h 55, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 331 (relation 15699599), between Prebl and Preims, there and back on the same path: 15.2 km with 745 m of climb in all, about 5 h 55 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 64,
-  "heat": "low",
-  "hazards": [
-   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
-   "About 3.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Forest track, with stretches of quiet lane",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet Alpenverein path in the Lavanttal: from Prebl (about 915 m) through woods and clearings to Preims (about 995 m).",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "Wolfsberg has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Prebl: 7.6 km and about 413 m of climbing to Preims, then the same way back, about 5 h 55 in all, measured by ORMA.",
-  "desc": "Alpenverein path 331 from Prebl through woods and clearings to Preims at about 995 m: 15.2 km there and back with 745 m of climb, about 5 h 55.",
-  "sources": [
-   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
-   "Wolfsberg: no lead order for paths; its order of 2006 covers only dog mess (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)"
-  ],
-  "links": [
-   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
-  ],
-  "line": {
-   "guidefile": "osm-at-ktn-1/osm-331-15699599.gpx",
-   "km": 15.2,
-   "ascent": 745,
-   "time": "5:53"
-  },
-  "itName": "Preims da Prebl",
-  "it": {
-   "gloss": "il sentiero dell’Alpenverein 331 da Prebl nella Lavanttal, su tra boschi e radure fino a Preims, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 331 da Prebl tra boschi e radure fino a Preims a circa 995 m: 15,2 km andata e ritorno con 745 m di dislivello, circa 5 h 55.",
-   "tips": "Parti da Prebl: 7,6 km e circa 413 m di salita fino a Preims, poi ritorno per la stessa via, circa 5 h 55 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale, con tratti di stradina tranquilla",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein nella Lavanttal: da Prebl (circa 915 m) tra boschi e radure fino a Preims (circa 995 m).",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "Wolfsberg non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
-   "startLabel": "Prebl, dove inizia il sentiero dell’Alpenverein 331",
-   "start": "Parti da Prebl (circa 915 m), dove il sentiero dell’Alpenverein 331 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 331 in direzione Preims. Arriva a Preims (circa 995 m) dopo 7,6 km. Torna per la stessa via.",
-   "switches": "Segnavia Alpenverein 331 da Prebl; fino a Preims; ritorno per la stessa via.",
-   "hazards": [
-    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
-    "Circa 3,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "La Wolfsberger Hütte sulla dorsale aperta della Saualpe, a settembre",
+   "alt": "Un piccolo rifugio su una collina erbosa e spoglia con una strada tortuosa, sopra una valle azzurra velata"
   }
  },
  {
@@ -1051,7 +1033,7 @@ const walks = [
   "distance": 6.0,
   "elevation": 263,
   "hours": "2.20",
-  "comment": "Communes: Mörtschach, Großkirchheim. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Mörtschach: no dog order beyond the dog tax in RIS; Großkirchheim: its order of 2008 bans dogs only from the cemetery, playground, school garden, parks, pool and sports ground. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 254 m of quiet lanes in all; 1.3 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 152 (ÖAV Grosskirchheim), in no published register: OSM hiking relation 16086721 (ref 152, operator ÖAV Grosskirchheim, sac_scale -), chained 2997 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 217 m up and 46 m down one way, high point 2069 m. Start access: car park within 200 m (OSM). Shade 38% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Mörtschach, Großkirchheim. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Mörtschach: no dog order beyond the dog tax in RIS; Großkirchheim: its order of 2008 bans dogs only from the cemetery, playground, school garden, parks, pool and sports ground. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 254 m of quiet lanes in all; 1.3 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 152 (ÖAV Grosskirchheim), in no published register: OSM hiking relation 16086721 (ref 152, operator ÖAV Grosskirchheim, sac_scale -), chained 2997 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 217 m up and 46 m down one way, high point 2069 m. Start access: car park within 200 m (OSM). Shade 42% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Sadnighaus, 19 m from the line.",
   "startLabel": "The car park at Sadnighaus",
   "guidance": {
    "mode": "landmarks",
@@ -1060,11 +1042,22 @@ const walks = [
    "switches": "Alpenverein 152 signs from Sadnighaus; on to Glocknerblick; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 152 and Glocknerblick from Sadnighaus, and come back the same way.",
-  "shapeNote": "Alpenverein path 152 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Großkirchheim section, between Sadnighaus and Glocknerblick; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 6.0 km with 263 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 152 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Großkirchheim section, between Sadnighaus and Glocknerblick. ORMA walks it there and back on the same path: 6.0 km with 263 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 152 (relation 16086721), between Sadnighaus and Glocknerblick, there and back on the same path: 6.0 km with 263 m of climb in all, about 2 h 10 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 38,
+  "photo": {
+   "platform": "commons",
+   "file": "Blick vom Sadnighaus (1880 m ü.A), Richtung Großkirchheim, Kärnten.jpg",
+   "local": "mortschach-path-152-glocknerblick.jpg",
+   "src": "osm-at-ktn-1/img/mortschach-path-152-glocknerblick.jpg",
+   "creator": "Naturpuur",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "26 October 2024",
+   "distance": "no position recorded; it shows Sadnighaus, 19",
+   "credit": "The Astental seen from the Sadnighaus, where the walk starts, in October",
+   "alt": "Autumn larches cover both sides of a grassy valley with two small wooden huts"
+  },
+  "shade": 42,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -1114,7 +1107,9 @@ const walks = [
     "Circa 254 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "D’estate possono pascolare mucche intorno a Wollaalm e a Sagritzer Wirtsalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "L'Astental visto dal Sadnighaus, dove inizia il percorso, a ottobre",
+   "alt": "Larici autunnali coprono i due lati di una valle erbosa con due piccole baite di legno"
   }
  },
  {
@@ -1134,7 +1129,7 @@ const walks = [
   "distance": 3.6,
   "elevation": 263,
   "hours": "1.85",
-  "comment": "Communes: Eberstein, Wolfsberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eberstein: no dog order beyond the dog tax in RIS; Wolfsberg: its order of 2006 covers only dog mess. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.4 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 5d (ÖAV Wolfsberg), in no published register: OSM hiking relation 16546387 (ref 5d, operator ÖAV Wolfsberg, sac_scale -), chained 1799 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 263 m up and 0 m down one way, high point 1893 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Eberstein, Wolfsberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eberstein: no dog order beyond the dog tax in RIS; Wolfsberg: its order of 2006 covers only dog mess. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.4 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 5d (ÖAV Wolfsberg), in no published register: OSM hiking relation 16546387 (ref 5d, operator ÖAV Wolfsberg, sac_scale -), chained 1799 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 263 m up and 0 m down one way, high point 1893 m. Start access: public road within 200 m (OSM). Shade 4% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 190 m from the line.",
   "startLabel": "Pöllinger Hütte, where Alpenverein path 5d begins",
   "guidance": {
    "mode": "landmarks",
@@ -1143,11 +1138,22 @@ const walks = [
    "switches": "Alpenverein 5d signs from Pöllinger Hütte; on to Speikkogel; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 5d and Speikkogel from Pöllinger Hütte, and come back the same way.",
-  "shapeNote": "Alpenverein path 5d is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Pöllinger Hütte and Speikkogel; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 3.6 km with 263 m of climb, about 1 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 5d is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Pöllinger Hütte and Speikkogel. ORMA walks it there and back on the same path: 3.6 km with 263 m of climb, about 1 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 5d (relation 16546387), between Pöllinger Hütte and Speikkogel, there and back on the same path: 3.6 km with 263 m of climb in all, about 1 h 50 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 0,
+  "photo": {
+   "platform": "commons",
+   "file": "Wandern Saualpe GroßerSauofen.jpg",
+   "local": "eberstein-path-5d-speikkogel.jpg",
+   "src": "osm-at-ktn-1/img/eberstein-path-5d-speikkogel.jpg",
+   "creator": "Niki.L",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "4 July 2020",
+   "distance": 190,
+   "credit": "The path over the open ridge of the Saualpe, near the walk, in July",
+   "alt": "Three walkers with rucksacks follow a narrow path across a broad grassy ridge under grey clouds"
+  },
+  "shade": 4,
   "heat": "high",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -1195,7 +1201,9 @@ const walks = [
     "Circa 1,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il sentiero sulla dorsale aperta della Saualpe, vicino al percorso, a luglio",
+   "alt": "Tre escursionisti con lo zaino seguono un sentiero stretto su un'ampia dorsale erbosa sotto nuvole grigie"
   }
  },
  {
@@ -1206,7 +1214,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/16758303",
   "name": "Žingerc from Trögern",
   "slug": "zingerc-trogern",
-  "gloss": "path 627 from Trögern in the Karawanken, up through the woods to Žingerc, and back the same way",
+  "gloss": "path 627 from Trögern in the Karawanken, up through woods and clearings to Žingerc, and back the same way",
   "pageName": "Trögern – Žingerc",
   "loop": false,
   "quote": "ÖTK Sektion Südkärnten · Weg 627 ·  – ",
@@ -1215,7 +1223,7 @@ const walks = [
   "distance": 10.4,
   "elevation": 487,
   "hours": "3.90",
-  "comment": "Communes: Eisenkappel-Vellach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eisenkappel-Vellach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,172 m of quiet lanes in all; no T2 or harder grade. path 627 (ÖTK Sektion Südkärnten), in no published register: OSM hiking relation 16758303 (ref 627, operator ÖTK Sektion Südkärnten, sac_scale -), chained 5214 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 472 m up and 15 m down one way, high point 1353 m. Start access: public road within 200 m (OSM). Shade 90% from OSM forest polygons. Largest overlap with a live walk 0%. The walk ends at the Žingerc saddle on the Slovenian border; the line stays in Austria up to it. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Eisenkappel-Vellach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eisenkappel-Vellach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,172 m of quiet lanes in all; no T2 or harder grade. path 627 (ÖTK Sektion Südkärnten), in no published register: OSM hiking relation 16758303 (ref 627, operator ÖTK Sektion Südkärnten, sac_scale -), chained 5214 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 472 m up and 15 m down one way, high point 1353 m. Start access: public road within 200 m (OSM). Shade 69% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. The walk ends at the Žingerc saddle on the Slovenian border; the line stays in Austria up to it. Photo: Wikimedia Commons, 7 m from the line.",
   "startLabel": "Trögern, where path 627 begins",
   "guidance": {
    "mode": "landmarks",
@@ -1224,11 +1232,22 @@ const walks = [
    "switches": "627 signs from Trögern; on to Žingerc; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 627 and Žingerc from Trögern, and come back the same way.",
-  "shapeNote": "Path 627 is a waymarked route kept by the Austrian Tourist Club (ÖTK), between Trögern and Žingerc; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 10.4 km with 487 m of climb, about 3 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 627 is a waymarked route kept by the Austrian Tourist Club (ÖTK), between Trögern and Žingerc. ORMA walks it there and back on the same path: 10.4 km with 487 m of climb, about 3 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 627 (relation 16758303), between Trögern and Žingerc, there and back on the same path: 10.4 km with 487 m of climb in all, about 3 h 55 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 90,
+  "photo": {
+   "platform": "commons",
+   "file": "Tolsta Kosuta, view from Korte 02.jpg",
+   "local": "eisenkappel-vellach-path-627-zingerc.jpg",
+   "src": "osm-at-ktn-1/img/eisenkappel-vellach-path-627-zingerc.jpg",
+   "creator": "Ajznponar",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "date": "15 September 2026",
+   "distance": 7,
+   "credit": "The Tolsta Košuta seen from Trögern, at the walk, in September",
+   "alt": "A pale rocky mountain rises above dark wooded hills under a clear blue sky"
+  },
+  "shade": 69,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -1236,12 +1255,12 @@ const walks = [
    "From late autumn to spring the path can hold snow and ice"
   ],
   "terrainType": "Forest track, with stretches of quiet lane",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet waymarked path in the Karawanken: from Trögern (about 888 m) through the woods to Žingerc (about 1,353 m).",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet waymarked path in the Karawanken: from Trögern (about 888 m) through woods and clearings to Žingerc (about 1,353 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Eisenkappel-Vellach has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Trögern: 5.2 km and about 472 m of climbing to Žingerc, then the same way back, about 3 h 55 in all, measured by ORMA.",
-  "desc": "Path 627 from Trögern through the woods to Žingerc at about 1,353 m: 10.4 km there and back with 487 m of climb, about 3 h 55.",
+  "desc": "Path 627 from Trögern through woods and clearings to Žingerc at about 1,353 m: 10.4 km there and back with 487 m of climb, about 3 h 55.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Eisenkappel-Vellach: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)"
@@ -1257,12 +1276,12 @@ const walks = [
   },
   "itName": "Žingerc da Trögern",
   "it": {
-   "gloss": "il sentiero 627 da Trögern nelle Caravanche, su nel bosco fino a Žingerc, e ritorno per la stessa via",
-   "desc": "Il sentiero 627 da Trögern nel bosco fino a Žingerc a circa 1.353 m: 10,4 km andata e ritorno con 487 m di dislivello, circa 3 h 55.",
+   "gloss": "il sentiero 627 da Trögern nelle Caravanche, su tra boschi e radure fino a Žingerc, e ritorno per la stessa via",
+   "desc": "Il sentiero 627 da Trögern tra boschi e radure fino a Žingerc a circa 1.353 m: 10,4 km andata e ritorno con 487 m di dislivello, circa 3 h 55.",
    "tips": "Parti da Trögern: 5,2 km e circa 472 m di salita fino a Žingerc, poi ritorno per la stessa via, circa 3 h 55 in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale, con tratti di stradina tranquilla",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero segnalato nelle Caravanche: da Trögern (circa 888 m) nel bosco fino a Žingerc (circa 1.353 m).",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero segnalato nelle Caravanche: da Trögern (circa 888 m) tra boschi e radure fino a Žingerc (circa 1.353 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Eisenkappel-Vellach non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Trögern, dove inizia il sentiero 627",
@@ -1273,7 +1292,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 1,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "La Tolsta Košuta vista da Trögern, lungo il percorso, a settembre",
+   "alt": "Una montagna di roccia chiara si alza sopra colline boscose scure sotto un cielo azzurro limpido"
   }
  },
  {
@@ -1293,7 +1314,7 @@ const walks = [
   "distance": 3.0,
   "elevation": 133,
   "hours": "1.10",
-  "comment": "Communes: Eberstein, Diex. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eberstein: no dog order beyond the dog tax in RIS; Diex: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 339 (ÖAV Wolfsberg), in no published register: OSM hiking relation 16804941 (ref 339, operator ÖAV Wolfsberg, sac_scale -), chained 1501 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 133 m up and 0 m down one way, high point 1442 m. Start access: public road within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Eberstein, Diex. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eberstein: no dog order beyond the dog tax in RIS; Diex: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 339 (ÖAV Wolfsberg), in no published register: OSM hiking relation 16804941 (ref 339, operator ÖAV Wolfsberg, sac_scale -), chained 1501 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 133 m up and 0 m down one way, high point 1442 m. Start access: public road within 200 m (OSM). Shade 96% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 16 m from the line.",
   "startLabel": "Gasthaus Jauntalblick, where Alpenverein path 339 begins",
   "guidance": {
    "mode": "landmarks",
@@ -1302,11 +1323,22 @@ const walks = [
    "switches": "Alpenverein 339 signs from Gasthaus Jauntalblick; past Diexer Alpe; on to Felsenkreuz; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 339 and Felsenkreuz from Gasthaus Jauntalblick, and come back the same way.",
-  "shapeNote": "Alpenverein path 339 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Gasthaus Jauntalblick and Felsenkreuz; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 3.0 km with 133 m of climb, about 1 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 339 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Gasthaus Jauntalblick and Felsenkreuz. ORMA walks it there and back on the same path: 3.0 km with 133 m of climb, about 1 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 339 (relation 16804941), between Gasthaus Jauntalblick and Felsenkreuz, there and back on the same path: 3.0 km with 133 m of climb in all, about 1 h 05 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 92,
+  "photo": {
+   "platform": "commons",
+   "file": "Grenzstein Nähe Sapotnigofen 03.jpg",
+   "local": "eberstein-path-339-felsenkreuz.jpg",
+   "src": "osm-at-ktn-1/img/eberstein-path-339-felsenkreuz.jpg",
+   "creator": "Niki.L",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "4 July 2020",
+   "distance": 16,
+   "credit": "A boundary stone from 1810 beside the path, in July",
+   "alt": "A mossy old stone with a carved letter stands at the edge of a spruce wood"
+  },
+  "shade": 96,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -1352,7 +1384,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "D’estate possono pascolare mucche intorno a Diexer Alpe: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Un cippo di confine del 1810 accanto al sentiero, a luglio",
+   "alt": "Una vecchia pietra coperta di muschio con una lettera incisa al margine di un bosco di abeti rossi"
   }
  },
  {
@@ -1361,31 +1395,42 @@ const walks = [
   "rel": 16833914,
   "pathName": "Alpenverein path 660",
   "page": "https://www.openstreetmap.org/relation/16833914",
-  "name": "Oreinzasattel from Hundsdorf",
-  "slug": "oreinzasattel-hundsdorf",
-  "gloss": "Alpenverein path 660 from Hundsdorf in the Rosental, under the Karawanken, up through woods and clearings to Oreinzasattel, and back the same way",
-  "pageName": "Hundsdorf – Oreinzasattel",
+  "name": "Oreinzasattel from Sinacher Straße, Feistritz im Rosental",
+  "slug": "oreinzasattel-sinacher-strasse-feistritz-im-rosental",
+  "gloss": "Alpenverein path 660 from Sinacher Straße, Feistritz im Rosental in the Rosental, under the Karawanken, up through woods and clearings to Oreinzasattel, and back the same way",
+  "pageName": "Sinacher Straße, Feistritz im Rosental – Oreinzasattel",
   "loop": false,
   "quote": "ÖAV Klagenfurt · Weg 660 ·  – ",
-  "area": "Hundsdorf – Oreinzasattel (Feistritz im Rosental, Ferlach, Rosental – Karawanken)",
+  "area": "Sinacher Straße, Feistritz im Rosental – Oreinzasattel (Feistritz im Rosental, Ferlach, Rosental – Karawanken)",
   "km1": 3.9,
   "distance": 7.9,
   "elevation": 524,
   "hours": "3.78",
-  "comment": "Communes: Feistritz im Rosental, Ferlach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Feistritz im Rosental: no dog order beyond the dog tax in RIS; Ferlach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,208 m of quiet lanes in all; 3.2 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 660 (ÖAV Klagenfurt), in no published register: OSM hiking relation 16833914 (ref 660, operator ÖAV Klagenfurt, sac_scale -), chained 3939 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 514 m up and 11 m down one way, high point 1143 m. Start access: public road within 200 m (OSM). Shade 61% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Hundsdorf, where Alpenverein path 660 begins",
+  "comment": "Communes: Feistritz im Rosental, Ferlach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Feistritz im Rosental: no dog order beyond the dog tax in RIS; Ferlach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,208 m of quiet lanes in all; 3.2 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 660 (ÖAV Klagenfurt), in no published register: OSM hiking relation 16833914 (ref 660, operator ÖAV Klagenfurt, sac_scale -), chained 3939 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 514 m up and 11 m down one way, high point 1143 m. Start access: public road within 200 m (OSM). Shade 73% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 27 m from the line.",
+  "startLabel": "Sinacher Straße, Feistritz im Rosental, where Alpenverein path 660 begins",
   "guidance": {
    "mode": "landmarks",
-   "start": "Start at Hundsdorf (about 637 m), where Alpenverein path 660 begins by the road; park with care where parking is allowed.",
+   "start": "Start at Sinacher Straße, Feistritz im Rosental (about 637 m), where Alpenverein path 660 begins by the road; park with care where parking is allowed.",
    "sequence": "Follow the red-white-red signs for Alpenverein path 660 towards Oreinzasattel. It reaches Oreinzasattel (about 1,143 m) after 3.9 km. Come back the same way.",
-   "switches": "Alpenverein 660 signs from Hundsdorf; on to Oreinzasattel; back the same way."
+   "switches": "Alpenverein 660 signs from Sinacher Straße, Feistritz im Rosental; on to Oreinzasattel; back the same way."
   },
-  "routeNumbers": "Follow the red-white-red signs for Alpenverein path 660 and Oreinzasattel from Hundsdorf, and come back the same way.",
-  "shapeNote": "Alpenverein path 660 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Klagenfurt section, between Hundsdorf and Oreinzasattel; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 7.9 km with 524 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 660 (relation 16833914), between Hundsdorf and Oreinzasattel, there and back on the same path: 7.9 km with 524 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 61,
+  "routeNumbers": "Follow the red-white-red signs for Alpenverein path 660 and Oreinzasattel from Sinacher Straße, Feistritz im Rosental, and come back the same way.",
+  "shapeNote": "Alpenverein path 660 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Klagenfurt section, between Sinacher Straße, Feistritz im Rosental and Oreinzasattel. ORMA walks it there and back on the same path: 7.9 km with 524 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 660 (relation 16833914), between Sinacher Straße, Feistritz im Rosental and Oreinzasattel, there and back on the same path: 7.9 km with 524 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
+  "photo": {
+   "platform": "commons",
+   "file": "Oreinzasattel.jpg",
+   "local": "feistritz-im-rosental-path-660-oreinzasattel.jpg",
+   "src": "osm-at-ktn-1/img/feistritz-im-rosental-path-660-oreinzasattel.jpg",
+   "creator": "Schreckgespenst",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "27 October 2025",
+   "distance": 27,
+   "credit": "The fork in the track at the Oreinzasattel, in October",
+   "alt": "Two gravel tracks covered in brown leaves split around young spruces and a yellow signpost"
+  },
+  "shade": 73,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -1395,11 +1440,11 @@ const walks = [
   ],
   "terrainType": "Forest track and mountain path, with stretches of quiet lane",
   "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet Alpenverein path in the Rosental, under the Karawanken: from Hundsdorf (about 637 m) through woods and clearings to Oreinzasattel (about 1,143 m).",
+  "terrainDesc": "A quiet Alpenverein path in the Rosental, under the Karawanken: from Sinacher Straße, Feistritz im Rosental (about 637 m) through woods and clearings to Oreinzasattel (about 1,143 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Feistritz im Rosental and Ferlach have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Hundsdorf: 3.9 km and about 514 m of climbing to Oreinzasattel, then the same way back, about 3 h 45 in all, measured by ORMA.",
-  "desc": "Alpenverein path 660 from Hundsdorf through woods and clearings to Oreinzasattel at about 1,143 m: 7.9 km there and back with 524 m of climb, about 3 h 45.",
+  "tips": "Start at Sinacher Straße, Feistritz im Rosental: 3.9 km and about 514 m of climbing to Oreinzasattel, then the same way back, about 3 h 45 in all, measured by ORMA.",
+  "desc": "Alpenverein path 660 from Sinacher Straße, Feistritz im Rosental through woods and clearings to Oreinzasattel at about 1,143 m: 7.9 km there and back with 524 m of climb, about 3 h 45.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Feistritz im Rosental: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
@@ -1414,26 +1459,28 @@ const walks = [
    "ascent": 524,
    "time": "3:47"
   },
-  "itName": "Oreinzasattel da Hundsdorf",
+  "itName": "Oreinzasattel da Sinacher Straße, Feistritz im Rosental",
   "it": {
-   "gloss": "il sentiero dell’Alpenverein 660 da Hundsdorf nella Rosental, sotto le Caravanche, su tra boschi e radure fino a Oreinzasattel, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 660 da Hundsdorf tra boschi e radure fino a Oreinzasattel a circa 1.143 m: 7,9 km andata e ritorno con 524 m di dislivello, circa 3 h 45.",
-   "tips": "Parti da Hundsdorf: 3,9 km e circa 514 m di salita fino a Oreinzasattel, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurate da ORMA.",
+   "gloss": "il sentiero dell’Alpenverein 660 da Sinacher Straße, Feistritz im Rosental nella Rosental, sotto le Caravanche, su tra boschi e radure fino a Oreinzasattel, e ritorno per la stessa via",
+   "desc": "Il sentiero dell’Alpenverein 660 da Sinacher Straße, Feistritz im Rosental tra boschi e radure fino a Oreinzasattel a circa 1.143 m: 7,9 km andata e ritorno con 524 m di dislivello, circa 3 h 45.",
+   "tips": "Parti da Sinacher Straße, Feistritz im Rosental: 3,9 km e circa 514 m di salita fino a Oreinzasattel, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
    "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein nella Rosental, sotto le Caravanche: da Hundsdorf (circa 637 m) tra boschi e radure fino a Oreinzasattel (circa 1.143 m).",
+   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein nella Rosental, sotto le Caravanche: da Sinacher Straße, Feistritz im Rosental (circa 637 m) tra boschi e radure fino a Oreinzasattel (circa 1.143 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Feistritz im Rosental e Ferlach non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
-   "startLabel": "Hundsdorf, dove inizia il sentiero dell’Alpenverein 660",
-   "start": "Parti da Hundsdorf (circa 637 m), dove il sentiero dell’Alpenverein 660 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+   "startLabel": "Sinacher Straße, Feistritz im Rosental, dove inizia il sentiero dell’Alpenverein 660",
+   "start": "Parti da Sinacher Straße, Feistritz im Rosental (circa 637 m), dove il sentiero dell’Alpenverein 660 inizia vicino alla strada; parcheggia con cura dove è consentito.",
    "sequence": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 660 in direzione Oreinzasattel. Arriva a Oreinzasattel (circa 1.143 m) dopo 3,9 km. Torna per la stessa via.",
-   "switches": "Segnavia Alpenverein 660 da Hundsdorf; fino a Oreinzasattel; ritorno per la stessa via.",
+   "switches": "Segnavia Alpenverein 660 da Sinacher Straße, Feistritz im Rosental; fino a Oreinzasattel; ritorno per la stessa via.",
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 3,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Circa 1,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il bivio all'Oreinzasattel, a ottobre",
+   "alt": "Due strade sterrate coperte di foglie marroni si dividono attorno a giovani abeti rossi e a un cartello giallo"
   }
  },
  {
@@ -1453,7 +1500,7 @@ const walks = [
   "distance": 1.9,
   "elevation": 97,
   "hours": "0.76",
-  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 716 m of quiet lanes in all; no T2 or harder grade. path 27 (TIB Stadtgemeinde Hermagor - Pressegger See), in no published register: OSM hiking relation 1721130 (ref 27, operator TIB Stadtgemeinde Hermagor - Pressegger See, sac_scale -), chained 947 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 97 m up and 0 m down one way, high point 707 m. Start access: public road within 200 m (OSM). Shade 38% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 716 m of quiet lanes in all; no T2 or harder grade. path 27 (TIB Stadtgemeinde Hermagor - Pressegger See), in no published register: OSM hiking relation 1721130 (ref 27, operator TIB Stadtgemeinde Hermagor - Pressegger See, sac_scale -), chained 947 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 97 m up and 0 m down one way, high point 707 m. Start access: public road within 200 m (OSM). Shade 35% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 194 m from the line.",
   "startLabel": "Tröpolach, where path 27 begins",
   "guidance": {
    "mode": "landmarks",
@@ -1462,11 +1509,22 @@ const walks = [
    "switches": "27 signs from Tröpolach; on to Kirche St. Leonhard; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 27 and Kirche St. Leonhard from Tröpolach, and come back the same way.",
-  "shapeNote": "Path 27 is a waymarked route kept by the town of Hermagor-Pressegger See, between Tröpolach and Kirche St. Leonhard; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 1.9 km with 97 m of climb, about 45 min, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 27 is a waymarked route kept by the town of Hermagor-Pressegger See, between Tröpolach and Kirche St. Leonhard. ORMA walks it there and back on the same path: 1.9 km with 97 m of climb, about 45 min, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 27 (relation 1721130), between Tröpolach and Kirche St. Leonhard, there and back on the same path: 1.9 km with 97 m of climb in all, about 45 min (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 38,
+  "photo": {
+   "platform": "commons",
+   "file": "Gailtal Radweg near Tröpolach.jpg",
+   "local": "hermagor-pressegger-see-path-27-kirche-st-leonhard.jpg",
+   "src": "osm-at-ktn-1/img/hermagor-pressegger-see-path-27-kirche-st-leonhard.jpg",
+   "creator": "Codas",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "23 August 2024",
+   "distance": 194,
+   "credit": "The cycle path near Tröpolach, close to the walk, in August",
+   "alt": "A narrow paved path runs beside green fields towards a village with a pointed church tower"
+  },
+  "shade": 35,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -1509,7 +1567,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 716 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "La ciclabile vicino a Tröpolach, non lontano dal percorso, ad agosto",
+   "alt": "Una stretta pista asfaltata corre lungo campi verdi verso un paese con un campanile appuntito"
   }
  },
  {
@@ -1518,43 +1578,54 @@ const walks = [
   "rel": 1951075,
   "pathName": "The “Naturlehrweg Gößnitzfall - Kachlmoor” trail",
   "page": "https://www.openstreetmap.org/relation/1951075",
-  "name": "Kachlmoor from Winkl",
-  "slug": "kachlmoor-winkl",
-  "gloss": "the “Naturlehrweg Gößnitzfall - Kachlmoor” trail from Winkl at Heiligenblut, in the upper Mölltal, along through the woods to Kachlmoor, and back the same way",
-  "pageName": "Winkl – Kachlmoor",
+  "name": "Kachlmoor from Bricciusweg",
+  "slug": "kachlmoor-bricciusweg",
+  "gloss": "the “Naturlehrweg Gößnitzfall - Kachlmoor” trail from the Bricciusweg car park at Heiligenblut, in the upper Mölltal, through woods and open meadows to Kachlmoor, and back the same way",
+  "pageName": "Bricciusweg – Kachlmoor",
   "loop": false,
   "quote": "Nationalpark Hohe Tauern · Weg Naturlehrweg Gößnitzfall - Kachlmoor · Naturlehrweg Gößnitzfall - Kachlmoor",
-  "area": "Winkl – Kachlmoor (Heiligenblut am Großglockner, Mölltal – Heiligenblut)",
+  "area": "Bricciusweg – Kachlmoor (Heiligenblut am Großglockner, Mölltal – Heiligenblut)",
   "km1": 1.6,
   "distance": 3.3,
   "elevation": 109,
   "hours": "1.12",
-  "comment": "Communes: Heiligenblut am Großglockner. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Heiligenblut am Großglockner: no dog order beyond the dog tax in RIS; Hohe Tauern NP outer zone (Carinthia): no dog clause; Natura 2000 Hohe Tauern: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Nationalpark Hohe Tauern - Außenzone [Verordnung: LGBL 74/1986 A: 66/1991 5/1993 96/1996 84/2001 39/2005 73/2011], Natura2000-/Europaschutzgebiet - SCI - SCI Hohe Tauern, Kärnten I [Verordnung LGBL 81/2018], Natura2000-/Europaschutzgebiet - SPA - SPA Hohe Tauern, Kärnten II [Verordnung LGBL 81/2018]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. the “Naturlehrweg Gößnitzfall - Kachlmoor” trail (Nationalpark Hohe Tauern), in no published register: OSM hiking relation 1951075 (ref None, operator Nationalpark Hohe Tauern, sac_scale -), chained 1650 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 73 m up and 36 m down one way, high point 1310 m. Start access: public road within 200 m (OSM). Shade 90% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Winkl, where the “Naturlehrweg Gößnitzfall - Kachlmoor” trail begins",
+  "comment": "Communes: Heiligenblut am Großglockner. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Heiligenblut am Großglockner: no dog order beyond the dog tax in RIS; Hohe Tauern NP outer zone (Carinthia): no dog clause; Natura 2000 Hohe Tauern: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Nationalpark Hohe Tauern - Außenzone [Verordnung: LGBL 74/1986 A: 66/1991 5/1993 96/1996 84/2001 39/2005 73/2011], Natura2000-/Europaschutzgebiet - SCI - SCI Hohe Tauern, Kärnten I [Verordnung LGBL 81/2018], Natura2000-/Europaschutzgebiet - SPA - SPA Hohe Tauern, Kärnten II [Verordnung LGBL 81/2018]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. the “Naturlehrweg Gößnitzfall - Kachlmoor” trail (Nationalpark Hohe Tauern), in no published register: OSM hiking relation 1951075 (ref None, operator Nationalpark Hohe Tauern, sac_scale -), chained 1650 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 73 m up and 36 m down one way, high point 1310 m. Start access: public road within 200 m (OSM). Shade 31% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 342 m from the line.",
+  "startLabel": "The Bricciusweg car park, where the “Naturlehrweg Gößnitzfall - Kachlmoor” trail begins",
   "guidance": {
    "mode": "landmarks",
-   "start": "Start at Winkl (about 1,260 m), where the “Naturlehrweg Gößnitzfall - Kachlmoor” trail begins by the road; park with care where parking is allowed.",
+   "start": "Start at the Bricciusweg car park below Heiligenblut (about 1,260 m), where the “Naturlehrweg Gößnitzfall - Kachlmoor” trail begins.",
    "sequence": "Follow the waymark signs for the “Naturlehrweg Gößnitzfall - Kachlmoor” trail towards Kachlmoor. It reaches Kachlmoor (about 1,294 m) after 1.6 km. Come back the same way.",
-   "switches": "“Naturlehrweg Gößnitzfall - Kachlmoor” signs from Winkl; on to Kachlmoor; back the same way."
+   "switches": "“Naturlehrweg Gößnitzfall - Kachlmoor” signs from the Bricciusweg car park; on to Kachlmoor; back the same way."
   },
-  "routeNumbers": "Follow the waymark signs for the “Naturlehrweg Gößnitzfall - Kachlmoor” trail and Kachlmoor from Winkl, and come back the same way.",
-  "shapeNote": "The “Naturlehrweg Gößnitzfall - Kachlmoor” trail is a waymarked route kept by the Hohe Tauern National Park, between Winkl and Kachlmoor; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 3.3 km with 109 m of climb, about 1 h 05, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of the “Naturlehrweg Gößnitzfall - Kachlmoor” trail (relation 1951075), between Winkl and Kachlmoor, there and back on the same path: 3.3 km with 109 m of climb in all, about 1 h 05 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 90,
-  "heat": "low",
+  "routeNumbers": "Follow the waymark signs for the “Naturlehrweg Gößnitzfall - Kachlmoor” trail from the Bricciusweg car park, and come back the same way.",
+  "shapeNote": "The “Naturlehrweg Gößnitzfall - Kachlmoor” trail is a waymarked route kept by the Hohe Tauern National Park, between the Bricciusweg car park and Kachlmoor. ORMA walks it there and back on the same path: 3.3 km with 109 m of climb, about 1 h 05, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of the “Naturlehrweg Gößnitzfall - Kachlmoor” trail (relation 1951075), between the Bricciusweg car park and Kachlmoor, there and back on the same path: 3.3 km with 109 m of climb in all, about 1 h 05 (EU-DEM 25 m, DIN 33466).",
+  "photo": {
+   "platform": "commons",
+   "file": "IMG HEILIGENBLUT 9637.jpg",
+   "local": "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor.jpg",
+   "src": "osm-at-ktn-1/img/heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor.jpg",
+   "creator": "Augustinzhang",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "6 August 2018",
+   "distance": 342,
+   "credit": "A mountain stream near the walk at Heiligenblut, in August",
+   "alt": "White water runs over rocks between spruces, with a stony path along the bank"
+  },
+  "shade": 31,
+  "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "From late autumn to spring the path can hold snow and ice"
   ],
   "terrainType": "Forest track and mountain path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet waymarked trail at Heiligenblut, in the upper Mölltal: from Winkl (about 1,260 m) through the woods to Kachlmoor (about 1,294 m).",
+  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+  "terrainDesc": "A quiet waymarked trail at Heiligenblut, in the upper Mölltal: from the Bricciusweg car park (about 1,260 m) through woods and open meadows to Kachlmoor (about 1,294 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Heiligenblut am Großglockner has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Winkl: 1.6 km and about 73 m of climbing to Kachlmoor, then the same way back, about 1 h 05 in all, measured by ORMA.",
-  "desc": "The “Naturlehrweg Gößnitzfall - Kachlmoor” trail from Winkl through the woods to Kachlmoor at about 1,294 m: 3.3 km there and back with 109 m of climb, about 1 h 05.",
+  "tips": "Start at the Bricciusweg car park: 1.6 km and about 73 m of climbing to Kachlmoor, then the same way back, about 1 h 05 in all, measured by ORMA.",
+  "desc": "The “Naturlehrweg Gößnitzfall - Kachlmoor” trail from the Bricciusweg car park through woods and open meadows to Kachlmoor at about 1,294 m: 3.3 km there and back with 109 m of climb, about 1 h 05.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Heiligenblut am Großglockner: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
@@ -1570,262 +1641,26 @@ const walks = [
    "ascent": 109,
    "time": "1:07"
   },
-  "itName": "Kachlmoor da Winkl",
+  "itName": "Kachlmoor da Bricciusweg",
   "it": {
-   "gloss": "il percorso “Naturlehrweg Gößnitzfall - Kachlmoor” da Winkl a Heiligenblut, nell’alta Mölltal, nel bosco fino a Kachlmoor, e ritorno per la stessa via",
-   "desc": "Il percorso “Naturlehrweg Gößnitzfall - Kachlmoor” da Winkl nel bosco fino a Kachlmoor a circa 1.294 m: 3,3 km andata e ritorno con 109 m di dislivello, circa 1 h 05.",
-   "tips": "Parti da Winkl: 1,6 km e circa 73 m di salita fino a Kachlmoor, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurate da ORMA.",
+   "gloss": "il percorso “Naturlehrweg Gößnitzfall - Kachlmoor” dal parcheggio Bricciusweg a Heiligenblut, nell’alta Mölltal, tra boschi e prati aperti fino a Kachlmoor, e ritorno per la stessa via",
+   "desc": "Il percorso “Naturlehrweg Gößnitzfall - Kachlmoor” dal parcheggio Bricciusweg tra boschi e prati aperti fino a Kachlmoor a circa 1.294 m: 3,3 km andata e ritorno con 109 m di dislivello, circa 1 h 05.",
+   "tips": "Parti dal parcheggio Bricciusweg: 1,6 km e circa 73 m di salita fino a Kachlmoor, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale e sentiero di montagna",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo percorso segnalato a Heiligenblut, nell’alta Mölltal: da Winkl (circa 1.260 m) nel bosco fino a Kachlmoor (circa 1.294 m).",
+   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+   "terrainDesc": "Un tranquillo percorso segnalato a Heiligenblut, nell’alta Mölltal: dal parcheggio Bricciusweg (circa 1.260 m) tra boschi e prati aperti fino a Kachlmoor (circa 1.294 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Heiligenblut am Großglockner non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
-   "startLabel": "Winkl, dove inizia il percorso “Naturlehrweg Gößnitzfall - Kachlmoor”",
-   "start": "Parti da Winkl (circa 1.260 m), dove il percorso “Naturlehrweg Gößnitzfall - Kachlmoor” inizia vicino alla strada; parcheggia con cura dove è consentito.",
+   "startLabel": "Il parcheggio Bricciusweg, dove inizia il percorso “Naturlehrweg Gößnitzfall - Kachlmoor”",
+   "start": "Parti dal parcheggio Bricciusweg, sotto Heiligenblut (circa 1.260 m), dove inizia il percorso “Naturlehrweg Gößnitzfall - Kachlmoor”.",
    "sequence": "Segui i segnavia del percorso “Naturlehrweg Gößnitzfall - Kachlmoor” in direzione Kachlmoor. Arriva a Kachlmoor (circa 1.294 m) dopo 1,6 km. Torna per la stessa via.",
-   "switches": "Segnavia “Naturlehrweg Gößnitzfall - Kachlmoor” da Winkl; fino a Kachlmoor; ritorno per la stessa via.",
+   "switches": "Segnavia “Naturlehrweg Gößnitzfall - Kachlmoor” dal parcheggio Bricciusweg; fino a Kachlmoor; ritorno per la stessa via.",
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
-  "id": "weissensee-path-2d-quelle-brunn",
-  "code": "2D",
-  "rel": 17233992,
-  "pathName": "Path 2d",
-  "page": "https://www.openstreetmap.org/relation/17233992",
-  "name": "Quelle Brunn from Neusach",
-  "slug": "quelle-brunn-neusach",
-  "gloss": "path 2d from Neusach by the Weissensee, up through the woods to Quelle Brunn, and back the same way",
-  "pageName": "Neusach – Quelle Brunn",
-  "loop": false,
-  "quote": "Gemeinde Weißensee · Weg 2d ·  – ",
-  "area": "Neusach – Quelle Brunn (Weißensee, Weissensee)",
-  "km1": 1.2,
-  "distance": 2.4,
-  "elevation": 236,
-  "hours": "1.56",
-  "comment": "Communes: Weißensee. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Weißensee: no dog order beyond the dog tax in RIS; LSG Weißensee: no dog clause in RIS; Naturpark Weißensee: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Weißensee [Verordnung: LGBL. 48/1970], Naturparks - Naturpark Weißensee [LGBL_KA_20060606_29]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. path 2d (Gemeinde Weißensee), in no published register: OSM hiking relation 17233992 (ref 2d, operator Gemeinde Weißensee, sac_scale -), chained 1206 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 236 m up and 0 m down one way, high point 1249 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Neusach, where path 2d begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Neusach (about 1,013 m), where path 2d begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the waymark signs for path 2d towards Quelle Brunn. It reaches Quelle Brunn (about 1,249 m) after 1.2 km. Come back the same way.",
-   "switches": "2d signs from Neusach; on to Quelle Brunn; back the same way."
-  },
-  "routeNumbers": "Follow the waymark signs for path 2d and Quelle Brunn from Neusach, and come back the same way.",
-  "shapeNote": "Path 2d is a waymarked route kept by the commune of Weißensee, between Neusach and Quelle Brunn; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 2.4 km with 236 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of path 2d (relation 17233992), between Neusach and Quelle Brunn, there and back on the same path: 2.4 km with 236 m of climb in all, about 1 h 35 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 100,
-  "heat": "low",
-  "hazards": [
-   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet waymarked path by the Weissensee: from Neusach (about 1,013 m) through the woods to Quelle Brunn (about 1,249 m).",
-  "waterDesc": "OpenStreetMap shows a spring at about 1.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
-  "dogNotes": "Weißensee has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Neusach: 1.2 km and about 236 m of climbing to Quelle Brunn, then the same way back, about 1 h 35 in all, measured by ORMA.",
-  "desc": "Path 2d from Neusach through the woods to Quelle Brunn at about 1,249 m: 2.4 km there and back with 236 m of climb, about 1 h 35.",
-  "sources": [
-   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
-   "Weißensee: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Landschaftsschutzgebiet „Weißensee“ (LGBl. 48/1970): no dog clause in RIS, which carries the title entry only (read 24 December 2026)",
-   "Naturpark „Weißensee“ order (LGBl. 29/2006): no dog clause (RIS, searched for „Hund“ and „Leine“, 24 December 2026)"
-  ],
-  "links": [
-   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
-  ],
-  "line": {
-   "guidefile": "osm-at-ktn-1/osm-2D-17233992.gpx",
-   "km": 2.4,
-   "ascent": 236,
-   "time": "1:34"
-  },
-  "itName": "Quelle Brunn da Neusach",
-  "it": {
-   "gloss": "il sentiero 2d da Neusach sul Weissensee, su nel bosco fino a Quelle Brunn, e ritorno per la stessa via",
-   "desc": "Il sentiero 2d da Neusach nel bosco fino a Quelle Brunn a circa 1.249 m: 2,4 km andata e ritorno con 236 m di dislivello, circa 1 h 35.",
-   "tips": "Parti da Neusach: 1,2 km e circa 236 m di salita fino a Quelle Brunn, poi ritorno per la stessa via, circa 1 h 35 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero segnalato sul Weissensee: da Neusach (circa 1.013 m) nel bosco fino a Quelle Brunn (circa 1.249 m).",
-   "waterDesc": "OpenStreetMap indica una sorgente a circa 1,2 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "Weißensee non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
-   "startLabel": "Neusach, dove inizia il sentiero 2d",
-   "start": "Parti da Neusach (circa 1.013 m), dove il sentiero 2d inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia del sentiero 2d in direzione Quelle Brunn. Arriva a Quelle Brunn (circa 1.249 m) dopo 1,2 km. Torna per la stessa via.",
-   "switches": "Segnavia 2d da Neusach; fino a Quelle Brunn; ritorno per la stessa via.",
-   "hazards": [
-    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
-  "id": "weissensee-path-4-urschitzhutte",
-  "code": "4",
-  "rel": 17245544,
-  "pathName": "Path 4",
-  "page": "https://www.openstreetmap.org/relation/17245544",
-  "name": "Urschitzhütte from Praditz",
-  "slug": "urschitzhutte-praditz",
-  "gloss": "path 4 from Praditz by the Weissensee, up through woods and open meadows to Urschitzhütte, and back the same way",
-  "pageName": "Praditz – Urschitzhütte",
-  "loop": false,
-  "quote": "Gemeinde Weißensee · Weg 4 · Urschitz – Parkplatz Praditz West",
-  "area": "Praditz – Urschitzhütte (Weißensee, Weissensee)",
-  "km1": 1.1,
-  "distance": 2.2,
-  "elevation": 161,
-  "hours": "1.13",
-  "comment": "Communes: Weißensee. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Weißensee: no dog order beyond the dog tax in RIS; LSG Weißensee: no dog clause in RIS; Naturpark Weißensee: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Weißensee [Verordnung: LGBL. 48/1970], Naturparks - Naturpark Weißensee [LGBL_KA_20060606_29]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.2 km OSM sac_scale mountain_hiking (T2): caution line. path 4 (Gemeinde Weißensee), in no published register: OSM hiking relation 17245544 (ref 4, operator Gemeinde Weißensee, sac_scale -), chained 1079 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 146 m up and 15 m down one way, high point 1089 m. Start access: car park within 200 m (OSM). Shade 38% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "The car park at Praditz",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at the car park at Praditz (about 950 m), where path 4 begins.",
-   "sequence": "Follow the waymark signs for path 4 towards Urschitzhütte. It reaches Urschitzhütte (about 1,089 m) after 1.1 km. Come back the same way.",
-   "switches": "4 signs from Praditz; on to Urschitzhütte; back the same way."
-  },
-  "routeNumbers": "Follow the waymark signs for path 4 and Urschitzhütte from Praditz, and come back the same way.",
-  "shapeNote": "Path 4 is a waymarked route kept by the commune of Weißensee, between Praditz and Urschitzhütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 2.2 km with 161 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of path 4 (relation 17245544), between Praditz and Urschitzhütte, there and back on the same path: 2.2 km with 161 m of climb in all, about 1 h 10 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 38,
-  "heat": "moderate",
-  "hazards": [
-   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
-   "About 1.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Mountain path through woods and meadows",
-  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
-  "terrainDesc": "A quiet waymarked path by the Weissensee: from Praditz (about 950 m) through woods and open meadows to Urschitzhütte (about 1,089 m).",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "Weißensee has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Praditz: 1.1 km and about 146 m of climbing to Urschitzhütte, then the same way back, about 1 h 10 in all, measured by ORMA.",
-  "desc": "Path 4 from Praditz through woods and open meadows to Urschitzhütte at about 1,089 m: 2.2 km there and back with 161 m of climb, about 1 h 10.",
-  "sources": [
-   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
-   "Weißensee: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Landschaftsschutzgebiet „Weißensee“ (LGBl. 48/1970): no dog clause in RIS, which carries the title entry only (read 24 December 2026)",
-   "Naturpark „Weißensee“ order (LGBl. 29/2006): no dog clause (RIS, searched for „Hund“ and „Leine“, 24 December 2026)"
-  ],
-  "links": [
-   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
-  ],
-  "line": {
-   "guidefile": "osm-at-ktn-1/osm-4-17245544.gpx",
-   "km": 2.2,
-   "ascent": 161,
-   "time": "1:08"
-  },
-  "itName": "Urschitzhütte da Praditz",
-  "it": {
-   "gloss": "il sentiero 4 da Praditz sul Weissensee, su tra boschi e prati aperti fino a Urschitzhütte, e ritorno per la stessa via",
-   "desc": "Il sentiero 4 da Praditz tra boschi e prati aperti fino a Urschitzhütte a circa 1.089 m: 2,2 km andata e ritorno con 161 m di dislivello, circa 1 h 10.",
-   "tips": "Parti da Praditz: 1,1 km e circa 146 m di salita fino a Urschitzhütte, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero di montagna tra boschi e prati",
-   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
-   "terrainDesc": "Un tranquillo sentiero segnalato sul Weissensee: da Praditz (circa 950 m) tra boschi e prati aperti fino a Urschitzhütte (circa 1.089 m).",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "Weißensee non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
-   "startLabel": "Il parcheggio di Praditz",
-   "start": "Parti dal parcheggio di Praditz (circa 950 m), dove inizia il sentiero 4.",
-   "sequence": "Segui i segnavia del sentiero 4 in direzione Urschitzhütte. Arriva a Urschitzhütte (circa 1.089 m) dopo 1,1 km. Torna per la stessa via.",
-   "switches": "Segnavia 4 da Praditz; fino a Urschitzhütte; ritorno per la stessa via.",
-   "hazards": [
-    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
-    "Circa 1,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
-  "id": "weissensee-path-252-trobelsberg",
-  "code": "252",
-  "rel": 17315923,
-  "pathName": "Alpenverein path 252",
-  "page": "https://www.openstreetmap.org/relation/17315923",
-  "name": "Tröbelsberg from Kreuzberg",
-  "slug": "trobelsberg-kreuzberg",
-  "gloss": "Alpenverein path 252 from Kreuzberg by the Weissensee, down through woods and clearings to Tröbelsberg, and back the same way",
-  "pageName": "Kreuzberg – Tröbelsberg",
-  "loop": false,
-  "quote": "ÖAV · Weg 252 · Steinfeld – Kreuzberg",
-  "area": "Kreuzberg – Tröbelsberg (Weißensee, Greifenburg, Steinfeld, Weissensee)",
-  "km1": 2.0,
-  "distance": 4.1,
-  "elevation": 138,
-  "hours": "1.39",
-  "comment": "Communes: Weißensee, Greifenburg, Steinfeld. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Weißensee: no dog order beyond the dog tax in RIS; Greifenburg: no dog order beyond the dog tax in RIS; Steinfeld: no dog order beyond the dog tax in RIS; LSG Weißensee: no dog clause in RIS; Naturpark Weißensee: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Weißensee [Verordnung: LGBL. 48/1970], Naturparks - Naturpark Weißensee [LGBL_KA_20060606_29]. Roads: 0 m of tertiary or bigger road in all, 308 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 252 (ÖAV), in no published register: OSM hiking relation 17315923 (ref 252, operator ÖAV, sac_scale -), chained 2048 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 0 m up and 138 m down one way, high point 978 m. Start access: public road within 200 m (OSM). Shade 59% from OSM forest polygons. Largest overlap with a live walk 11%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Kreuzberg, where Alpenverein path 252 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Kreuzberg (about 978 m), where Alpenverein path 252 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red-white-red signs for Alpenverein path 252 towards Tröbelsberg. It reaches Tröbelsberg (about 844 m) after 2.0 km. Come back the same way.",
-   "switches": "Alpenverein 252 signs from Kreuzberg; on to Tröbelsberg; back the same way."
-  },
-  "routeNumbers": "Follow the red-white-red signs for Alpenverein path 252 and Tröbelsberg from Kreuzberg, and come back the same way.",
-  "shapeNote": "Alpenverein path 252 is a waymarked route kept by the Austrian Alpine Club (ÖAV), between Kreuzberg and Tröbelsberg; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 4.1 km with 138 m of climb, about 1 h 25, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 252 (relation 17315923), between Kreuzberg and Tröbelsberg, there and back on the same path: 4.1 km with 138 m of climb in all, about 1 h 25 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 59,
-  "heat": "moderate",
-  "hazards": [
-   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
-   "About 308 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
-  ],
-  "terrainType": "Forest track, with stretches of quiet lane",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet Alpenverein path by the Weissensee: from Kreuzberg (about 978 m) through woods and clearings to Tröbelsberg (about 844 m).",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "Weißensee, Greifenburg and Steinfeld have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Kreuzberg: 2.0 km and about 0 m of climbing to Tröbelsberg, then the same way back, about 1 h 25 in all, measured by ORMA.",
-  "desc": "Alpenverein path 252 from Kreuzberg through woods and clearings to Tröbelsberg at about 844 m: 4.1 km there and back with 138 m of climb, about 1 h 25.",
-  "sources": [
-   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
-   "Weißensee: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Greifenburg: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Steinfeld: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Landschaftsschutzgebiet „Weißensee“ (LGBl. 48/1970): no dog clause in RIS, which carries the title entry only (read 24 December 2026)",
-   "Naturpark „Weißensee“ order (LGBl. 29/2006): no dog clause (RIS, searched for „Hund“ and „Leine“, 24 December 2026)"
-  ],
-  "links": [
-   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
-  ],
-  "line": {
-   "guidefile": "osm-at-ktn-1/osm-252-17315923.gpx",
-   "km": 4.1,
-   "ascent": 138,
-   "time": "1:23"
-  },
-  "itName": "Tröbelsberg da Kreuzberg",
-  "it": {
-   "gloss": "il sentiero dell’Alpenverein 252 da Kreuzberg sul Weissensee, giù tra boschi e radure fino a Tröbelsberg, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 252 da Kreuzberg tra boschi e radure fino a Tröbelsberg a circa 844 m: 4,1 km andata e ritorno con 138 m di dislivello, circa 1 h 25.",
-   "tips": "Parti da Kreuzberg: 2,0 km e circa 0 m di salita fino a Tröbelsberg, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale, con tratti di stradina tranquilla",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sul Weissensee: da Kreuzberg (circa 978 m) tra boschi e radure fino a Tröbelsberg (circa 844 m).",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "Weißensee, Greifenburg e Steinfeld non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
-   "startLabel": "Kreuzberg, dove inizia il sentiero dell’Alpenverein 252",
-   "start": "Parti da Kreuzberg (circa 978 m), dove il sentiero dell’Alpenverein 252 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 252 in direzione Tröbelsberg. Arriva a Tröbelsberg (circa 844 m) dopo 2,0 km. Torna per la stessa via.",
-   "switches": "Segnavia Alpenverein 252 da Kreuzberg; fino a Tröbelsberg; ritorno per la stessa via.",
-   "hazards": [
-    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
-    "Circa 308 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "Un torrente di montagna vicino al percorso a Heiligenblut, ad agosto",
+   "alt": "Acqua bianca scorre sulle rocce tra gli abeti rossi, con un sentiero sassoso lungo la riva"
   }
  },
  {
@@ -1845,7 +1680,7 @@ const walks = [
   "distance": 3.7,
   "elevation": 302,
   "hours": "2.08",
-  "comment": "Communes: Bad Kleinkirchheim, Reichenau. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Bad Kleinkirchheim: no dog order beyond the dog tax in RIS; Reichenau: no dog order beyond the dog tax in RIS; Nockberge Biosphere Park, care or development zone: no dog clause; Nockberge nature zone: no free-running dogs; Natura 2000 Nockberge: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Biosphärenpark Nockberge - Entwicklungszone [Verordnung: LGBL. 124/2012], Biosphärenpark Nockberge - Naturzone [Verordnung: LGBL. 124/2012], Natura2000-/Europaschutzgebiet - SCI - SCI Nockberge [Verordnung LGBL 80/2018]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.1 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 1591 (Österreichischer Alpenverein Sektion Feldkirchen), in no published register: OSM hiking relation 19381340 (ref 1591, operator Österreichischer Alpenverein Sektion Feldkirchen, sac_scale -), chained 1873 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 302 m up and 0 m down one way, high point 2180 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Bad Kleinkirchheim, Reichenau. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Bad Kleinkirchheim: no dog order beyond the dog tax in RIS; Reichenau: no dog order beyond the dog tax in RIS; Nockberge Biosphere Park, care or development zone: no dog clause; Nockberge nature zone: no free-running dogs; Natura 2000 Nockberge: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Biosphärenpark Nockberge - Entwicklungszone [Verordnung: LGBL. 124/2012], Biosphärenpark Nockberge - Naturzone [Verordnung: LGBL. 124/2012], Natura2000-/Europaschutzgebiet - SCI - SCI Nockberge [Verordnung LGBL 80/2018]. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.1 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 1591 (Österreichischer Alpenverein Sektion Feldkirchen), in no published register: OSM hiking relation 19381340 (ref 1591, operator Österreichischer Alpenverein Sektion Feldkirchen, sac_scale -), chained 1873 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 302 m up and 0 m down one way, high point 2180 m. Start access: public road within 200 m (OSM). Shade 2% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 72 m from the line.",
   "startLabel": "Falkertsee, where Alpenverein path 1591 begins",
   "guidance": {
    "mode": "landmarks",
@@ -1854,11 +1689,22 @@ const walks = [
    "switches": "Alpenverein 1591 signs from Falkertsee; on to Falkertscharte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 1591 and Falkertscharte from Falkertsee, and come back the same way.",
-  "shapeNote": "Alpenverein path 1591 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Feldkirchen section, between Falkertsee and Falkertscharte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 3.7 km with 302 m of climb, about 2 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 1591 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Feldkirchen section, between Falkertsee and Falkertscharte. ORMA walks it there and back on the same path: 3.7 km with 302 m of climb, about 2 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 1591 (relation 19381340), between Falkertsee and Falkertscharte, there and back on the same path: 3.7 km with 302 m of climb in all, about 2 h 05 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 0,
+  "photo": {
+   "platform": "commons",
+   "file": "Descending path from Falkert - panoramio.jpg",
+   "local": "bad-kleinkirchheim-path-1591-falkertscharte.jpg",
+   "src": "osm-at-ktn-1/img/bad-kleinkirchheim-path-1591-falkertscharte.jpg",
+   "creator": "emax",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "2 August 2013",
+   "distance": 72,
+   "credit": "The path below the Falkert, in August",
+   "alt": "A thin path winds down a green valley between rocky slopes, with rounded hills behind"
+  },
+  "shade": 2,
   "heat": "high",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -1910,7 +1756,9 @@ const walks = [
     "Circa 3,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il sentiero sotto il Falkert, ad agosto",
+   "alt": "Un sentiero sottile scende serpeggiando in una valle verde tra pendii rocciosi, con colline arrotondate sullo sfondo"
   }
  },
  {
@@ -1930,7 +1778,7 @@ const walks = [
   "distance": 9.0,
   "elevation": 287,
   "hours": "3.01",
-  "comment": "Communes: Hüttenberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hüttenberg: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 70 m of quiet lanes in all; 8.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path G (Wolfsberg), in no published register: OSM hiking relation 179843 (ref G, operator Wolfsberg, sac_scale -), chained 4494 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 271 m up and 16 m down one way, high point 1904 m. Start access: public road within 200 m (OSM). Shade 58% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Hüttenberg. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hüttenberg: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 70 m of quiet lanes in all; 8.9 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path G (Wolfsberg), in no published register: OSM hiking relation 179843 (ref G, operator Wolfsberg, sac_scale -), chained 4494 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 271 m up and 16 m down one way, high point 1904 m. Start access: public road within 200 m (OSM). Shade 53% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 177 m from the line.",
   "startLabel": "Klippitztörl, where Alpenverein path G begins",
   "guidance": {
    "mode": "landmarks",
@@ -1939,18 +1787,29 @@ const walks = [
    "switches": "Alpenverein G signs from Klippitztörl; past Litzer Talen; on to Geierkogel; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path G and Geierkogel from Klippitztörl, and come back the same way.",
-  "shapeNote": "Alpenverein path G is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Klippitztörl and Geierkogel; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 9.0 km with 287 m of climb, about 3 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path G is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between Klippitztörl and Geierkogel. ORMA walks it there and back on the same path: 9.0 km with 287 m of climb, about 3 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path G (relation 179843), between Klippitztörl and Geierkogel, there and back on the same path: 9.0 km with 287 m of climb in all, about 3 h (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 58,
+  "photo": {
+   "platform": "commons",
+   "file": "Geierkogel Saualpe 01.jpg",
+   "local": "huttenberg-path-g-geierkogel.jpg",
+   "src": "osm-at-ktn-1/img/huttenberg-path-g-geierkogel.jpg",
+   "creator": "Niki.L",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "4 July 2020",
+   "distance": 177,
+   "credit": "The ridge of the Geierkogel on the Saualpe, in July",
+   "alt": "Three walkers follow a stony path beside a wooden fence along a grassy ridge under a blue sky"
+  },
+  "shade": 53,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 8.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
    "From late autumn to spring the path can hold snow and ice"
   ],
-  "terrainType": "Woodland path",
+  "terrainType": "Mountain path through woods and meadows",
   "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
   "terrainDesc": "A quiet Alpenverein path on the Saualpe: from Klippitztörl (about 1,640 m) through woods and clearings, past Litzer Talen (1,829 m), to Geierkogel (about 1,904 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Naturfreundehaus serves drinks in its open season.",
@@ -1975,7 +1834,7 @@ const walks = [
    "gloss": "il sentiero dell’Alpenverein G da Klippitztörl sulla Saualpe, su tra boschi e radure, oltre Litzer Talen (1.829 m), fino a Geierkogel, e ritorno per la stessa via",
    "desc": "Il sentiero dell’Alpenverein G da Klippitztörl tra boschi e radure, oltre Litzer Talen (1.829 m), fino a Geierkogel a circa 1.904 m: 9,0 km andata e ritorno con 287 m di dislivello, circa 3 h.",
    "tips": "Parti da Klippitztörl: 4,5 km e circa 271 m di salita fino a Geierkogel, poi ritorno per la stessa via, circa 3 h in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
+   "terrainType": "Sentiero di montagna tra boschi e prati",
    "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
    "terrainDesc": "Un tranquillo sentiero dell’Alpenverein sulla Saualpe: da Klippitztörl (circa 1.640 m) tra boschi e radure, oltre Litzer Talen (1.829 m), fino a Geierkogel (circa 1.904 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane. Naturfreundehaus offre da bere nella stagione di apertura.",
@@ -1988,7 +1847,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 8,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "La cresta del Geierkogel sulla Saualpe, a luglio",
+   "alt": "Tre escursionisti seguono un sentiero sassoso accanto a una staccionata lungo una cresta erbosa sotto un cielo azzurro"
   }
  },
  {
@@ -1999,7 +1860,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/282406",
   "name": "Eis from St. Martin",
   "slug": "eis-st-martin",
-  "gloss": "Alpenverein path 335 from St. Martin in the Lavanttal, along through the woods to Eis, and back the same way",
+  "gloss": "Alpenverein path 335 from St. Martin in the Lavanttal, through woods and clearings to Eis, and back the same way",
   "pageName": "St. Martin – Eis",
   "loop": false,
   "quote": "Alpenverein Wolfsberg · Weg 335 · St. Martin – ehemaliger Bhf. Eis/Ruden",
@@ -2008,7 +1869,7 @@ const walks = [
   "distance": 7.8,
   "elevation": 477,
   "hours": "3.52",
-  "comment": "Communes: Sankt Paul im Lavanttal, Ruden. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Sankt Paul im Lavanttal: no dog order beyond the dog tax in RIS; Ruden: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,392 m of quiet lanes in all; 2.1 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 335 (Alpenverein Wolfsberg), in no published register: OSM hiking relation 282406 (ref 335, operator Alpenverein Wolfsberg, sac_scale -), chained 3910 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 241 m up and 236 m down one way, high point 676 m. Start access: car park within 200 m (OSM). Shade 78% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Sankt Paul im Lavanttal, Ruden. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Sankt Paul im Lavanttal: no dog order beyond the dog tax in RIS; Ruden: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,392 m of quiet lanes in all; 2.1 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 335 (Alpenverein Wolfsberg), in no published register: OSM hiking relation 282406 (ref 335, operator Alpenverein Wolfsberg, sac_scale -), chained 3910 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 241 m up and 236 m down one way, high point 676 m. Start access: car park within 200 m (OSM). Shade 59% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 77 m from the line.",
   "startLabel": "The car park at St. Martin",
   "guidance": {
    "mode": "landmarks",
@@ -2017,24 +1878,35 @@ const walks = [
    "switches": "Alpenverein 335 signs from St. Martin; on to Eis; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 335 and Eis from St. Martin, and come back the same way.",
-  "shapeNote": "Alpenverein path 335 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between St. Martin and Eis; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 7.8 km with 477 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 335 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Wolfsberg section, between St. Martin and Eis. ORMA walks it there and back on the same path: 7.8 km with 477 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 335 (relation 282406), between St. Martin and Eis, there and back on the same path: 7.8 km with 477 m of climb in all, about 3 h 30 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 78,
-  "heat": "low",
+  "photo": {
+   "platform": "commons",
+   "file": "Sankt Paul Sankt Martin 10052008 02.jpg",
+   "local": "sankt-paul-im-lavanttal-path-335-eis.jpg",
+   "src": "osm-at-ktn-1/img/sankt-paul-im-lavanttal-path-335-eis.jpg",
+   "creator": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "10 May 2008",
+   "distance": 77,
+   "credit": "St. Martin in the Granitztal, where the walk starts, in May",
+   "alt": "A white church with a red spire stands among farmhouses, blossoming trees and green slopes"
+  },
+  "shade": 59,
+  "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 2.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
    "About 2.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
   ],
   "terrainType": "Forest track and mountain path, with stretches of quiet lane",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet Alpenverein path in the Lavanttal: from St. Martin (about 445 m) through the woods to Eis (about 450 m).",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet Alpenverein path in the Lavanttal: from St. Martin (about 445 m) through woods and clearings to Eis (about 450 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Sankt Paul im Lavanttal and Ruden have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at St. Martin: 3.9 km and about 241 m of climbing to Eis, then the same way back, about 3 h 30 in all, measured by ORMA.",
-  "desc": "Alpenverein path 335 from St. Martin through the woods to Eis at about 450 m: 7.8 km there and back with 477 m of climb, about 3 h 30.",
+  "desc": "Alpenverein path 335 from St. Martin through woods and clearings to Eis at about 450 m: 7.8 km there and back with 477 m of climb, about 3 h 30.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Sankt Paul im Lavanttal: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
@@ -2051,12 +1923,12 @@ const walks = [
   },
   "itName": "Eis da St. Martin",
   "it": {
-   "gloss": "il sentiero dell’Alpenverein 335 da St. Martin nella Lavanttal, nel bosco fino a Eis, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 335 da St. Martin nel bosco fino a Eis a circa 450 m: 7,8 km andata e ritorno con 477 m di dislivello, circa 3 h 30.",
+   "gloss": "il sentiero dell’Alpenverein 335 da St. Martin nella Lavanttal, tra boschi e radure fino a Eis, e ritorno per la stessa via",
+   "desc": "Il sentiero dell’Alpenverein 335 da St. Martin tra boschi e radure fino a Eis a circa 450 m: 7,8 km andata e ritorno con 477 m di dislivello, circa 3 h 30.",
    "tips": "Parti da St. Martin: 3,9 km e circa 241 m di salita fino a Eis, poi ritorno per la stessa via, circa 3 h 30 in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein nella Lavanttal: da St. Martin (circa 445 m) nel bosco fino a Eis (circa 450 m).",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein nella Lavanttal: da St. Martin (circa 445 m) tra boschi e radure fino a Eis (circa 450 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Sankt Paul im Lavanttal e Ruden non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Il parcheggio di St. Martin",
@@ -2067,7 +1939,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 2,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Circa 2,4 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "St. Martin nella Granitztal, dove inizia il percorso, a maggio",
+   "alt": "Una chiesa bianca con la guglia rossa tra case rurali, alberi in fiore e pendii verdi"
   }
  },
  {
@@ -2087,7 +1961,7 @@ const walks = [
   "distance": 7.9,
   "elevation": 523,
   "hours": "3.78",
-  "comment": "Communes: Mörtschach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Mörtschach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 108 m of quiet lanes in all; 4.6 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 151 (ÖAV Grosskirchheim), in no published register: OSM hiking relation 3787162 (ref 151, operator ÖAV Grosskirchheim, sac_scale mountain_hiking), chained 3937 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 501 m up and 22 m down one way, high point 2349 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Mörtschach. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Mörtschach: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 108 m of quiet lanes in all; 4.6 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 151 (ÖAV Grosskirchheim), in no published register: OSM hiking relation 3787162 (ref 151, operator ÖAV Grosskirchheim, sac_scale mountain_hiking), chained 3937 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 501 m up and 22 m down one way, high point 2349 m. Start access: public road within 200 m (OSM). Shade 15% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Astener Moos, 7 m from the line.",
   "startLabel": "Sadnighaus, where Alpenverein path 151 begins",
   "guidance": {
    "mode": "landmarks",
@@ -2096,11 +1970,22 @@ const walks = [
    "switches": "Alpenverein 151 signs from Sadnighaus; past Astener Moos; past Bartleralm; past Burgstalleralm; on to Schobertörl; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 151 and Schobertörl from Sadnighaus, and come back the same way.",
-  "shapeNote": "Alpenverein path 151 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Großkirchheim section, between Sadnighaus and Schobertörl; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 7.9 km with 523 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 151 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Großkirchheim section, between Sadnighaus and Schobertörl. ORMA walks it there and back on the same path: 7.9 km with 523 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 151 (relation 3787162), between Sadnighaus and Schobertörl, there and back on the same path: 7.9 km with 523 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 0,
+  "photo": {
+   "platform": "commons",
+   "file": "Astener moos.JPG",
+   "local": "mortschach-path-151-schobertorl.jpg",
+   "src": "osm-at-ktn-1/img/mortschach-path-151-schobertorl.jpg",
+   "creator": "Enzo irnfried",
+   "licence": "CC BY-SA 3.0 AT",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+   "date": "19 July 2009",
+   "distance": "no position recorded; it shows Astener Moos, 7",
+   "credit": "The Astener Moos in the Astental, beside the path, in July",
+   "alt": "A small stream loops across a bright green marsh with a wooden hut, below dark spruce woods"
+  },
+  "shade": 15,
   "heat": "high",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -2151,7 +2036,9 @@ const walks = [
     "D’estate possono pascolare mucche intorno a Bartleralm e a Burgstalleralm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "L'Astener Moos nell'Astental, accanto al sentiero, a luglio",
+   "alt": "Un ruscello serpeggia in una palude verde brillante con una baita di legno, sotto boschi scuri di abete rosso"
   }
  },
  {
@@ -2171,7 +2058,7 @@ const walks = [
   "distance": 6.2,
   "elevation": 717,
   "hours": "4.60",
-  "comment": "Communes: Malta. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Malta: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.5 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 557 (ÖAV Gmünd), in no published register: OSM hiking relation 3984590 (ref 557, operator ÖAV Gmünd, sac_scale -), chained 3099 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 717 m up and 0 m down one way, high point 2349 m. Start access: car park within 200 m (OSM). Shade 16% from OSM forest polygons. Largest overlap with a live walk 14%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Malta. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Malta: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.5 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 557 (ÖAV Gmünd), in no published register: OSM hiking relation 3984590 (ref 557, operator ÖAV Gmünd, sac_scale -), chained 3099 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 717 m up and 0 m down one way, high point 2349 m. Start access: car park within 200 m (OSM). Shade 8% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 14%. Photo: Wikimedia Commons, no position recorded; it shows Stubeck, 4 m from the line.",
   "startLabel": "The car park at Maltaberg",
   "guidance": {
    "mode": "landmarks",
@@ -2180,11 +2067,22 @@ const walks = [
    "switches": "Alpenverein 557 signs from Maltaberg; on to Stubeck; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 557 and Stubeck from Maltaberg, and come back the same way.",
-  "shapeNote": "Alpenverein path 557 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Gmünd section, between Maltaberg and Stubeck; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 6.2 km with 717 m of climb, about 4 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 557 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Gmünd section, between Maltaberg and Stubeck. ORMA walks it there and back on the same path: 6.2 km with 717 m of climb, about 4 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 557 (relation 3984590), between Maltaberg and Stubeck, there and back on the same path: 6.2 km with 717 m of climb in all, about 4 h 35 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 16,
+  "photo": {
+   "platform": "commons",
+   "file": "Top of Stubeck mountain.jpg",
+   "local": "malta-path-557-stubeck.jpg",
+   "src": "osm-at-ktn-1/img/malta-path-557-stubeck.jpg",
+   "creator": "MPhernambucq",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "28 July 2021",
+   "distance": "no position recorded; it shows Stubeck, 4",
+   "credit": "The summit cross on the Stubeck, in July",
+   "alt": "A wooden cross stands on a pile of flat stones on a grassy summit under broken clouds"
+  },
+  "shade": 8,
   "heat": "high",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -2231,7 +2129,9 @@ const walks = [
     "Circa 1,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "La croce di vetta sullo Stubeck, a luglio",
+   "alt": "Una croce di legno su un mucchio di pietre piatte in cima a un monte erboso sotto nuvole sparse"
   }
  },
  {
@@ -2242,7 +2142,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/4017522",
   "name": "Frido-Kordon-Hütte from Maltaberg",
   "slug": "frido-kordon-hutte-maltaberg",
-  "gloss": "Alpenverein path 555 from Maltaberg above the Maltatal, along through woods and open meadows to Frido-Kordon-Hütte, and back the same way",
+  "gloss": "Alpenverein path 555 from Maltaberg above the Maltatal, through woods and open meadows to Frido-Kordon-Hütte, and back the same way",
   "pageName": "Maltaberg – Frido-Kordon-Hütte",
   "loop": false,
   "quote": "ÖAV · Weg 555 ·  – ",
@@ -2251,7 +2151,7 @@ const walks = [
   "distance": 9.4,
   "elevation": 448,
   "hours": "3.56",
-  "comment": "Communes: Malta, Gmünd in Kärnten. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Malta: no dog order beyond the dog tax in RIS; Gmünd in Kärnten: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 780 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 555 (ÖAV), in no published register: OSM hiking relation 4017522 (ref 555, operator ÖAV, sac_scale -), chained 4688 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 241 m up and 207 m down one way, high point 1849 m. Start access: car park within 200 m (OSM). Shade 35% from OSM forest polygons. Largest overlap with a live walk 5%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Malta, Gmünd in Kärnten. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Malta: no dog order beyond the dog tax in RIS; Gmünd in Kärnten: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 780 m of quiet lanes in all; no T2 or harder grade. Alpenverein path 555 (ÖAV), in no published register: OSM hiking relation 4017522 (ref 555, operator ÖAV, sac_scale -), chained 4688 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 241 m up and 207 m down one way, high point 1849 m. Start access: car park within 200 m (OSM). Shade 33% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 5%. Photo: Wikimedia Commons, 17 m from the line.",
   "startLabel": "The car park at Maltaberg",
   "guidance": {
    "mode": "landmarks",
@@ -2260,11 +2160,22 @@ const walks = [
    "switches": "Alpenverein 555 signs from Maltaberg; on to Frido-Kordon-Hütte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 555 and Frido-Kordon-Hütte from Maltaberg, and come back the same way.",
-  "shapeNote": "Alpenverein path 555 is a waymarked route kept by the Austrian Alpine Club (ÖAV), between Maltaberg and Frido-Kordon-Hütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 9.4 km with 448 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 555 is a waymarked route kept by the Austrian Alpine Club (ÖAV), between Maltaberg and Frido-Kordon-Hütte. ORMA walks it there and back on the same path: 9.4 km with 448 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 555 (relation 4017522), between Maltaberg and Frido-Kordon-Hütte, there and back on the same path: 9.4 km with 448 m of climb in all, about 3 h 35 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 35,
+  "photo": {
+   "platform": "commons",
+   "file": "Pohlia annotina (b, 133038-465840) 8680.JPG",
+   "local": "malta-path-555-frido-kordon-hutte.jpg",
+   "src": "osm-at-ktn-1/img/malta-path-555-frido-kordon-hutte.jpg",
+   "creator": "HermannSchachner",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "date": "25 August 2021",
+   "distance": 17,
+   "credit": "A track beside the walk on the Maltaberg, in August",
+   "alt": "A stony track with a grassy middle strip leads to a gate below tall spruces"
+  },
+  "shade": 33,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -2310,7 +2221,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 780 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Una strada sterrata accanto al percorso sul Maltaberg, ad agosto",
+   "alt": "Una strada sassosa con una striscia d'erba al centro porta a un cancello sotto alti abeti rossi"
   }
  },
  {
@@ -2321,7 +2234,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/4834647",
   "name": "Predigtstuhl from Klagenfurt-St. Ruprecht",
   "slug": "predigtstuhl-klagenfurt-st-ruprecht",
-  "gloss": "path 44 from Klagenfurt-St. Ruprecht on the edge of Klagenfurt, up through the woods, past Hirschensprung, to Predigtstuhl, and back the same way",
+  "gloss": "path 44 from Klagenfurt-St. Ruprecht on the edge of Klagenfurt, up through woods and clearings, past Hirschensprung, to Predigtstuhl, and back the same way",
   "pageName": "Klagenfurt-St. Ruprecht – Predigtstuhl",
   "loop": false,
   "quote": "Stadtgarten Klagenfurt · Weg 44 · Zwanzigerberg",
@@ -2330,7 +2243,7 @@ const walks = [
   "distance": 12.5,
   "elevation": 334,
   "hours": "4.02",
-  "comment": "Communes: Klagenfurt am Wörthersee, Ebenthal in Kärnten. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Klagenfurt am Wörthersee: the mayor’s dog orders repeat the lead outside built-up areas for the winter months; the state rule of 2025 now asks for it all year; Ebenthal in Kärnten: its order of 2013 only sets up signed no-dog plots. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,034 m of quiet lanes in all; no T2 or harder grade. path 44 (Stadtgarten Klagenfurt), in no published register: OSM hiking relation 4834647 (ref 44, operator Stadtgarten Klagenfurt, sac_scale -), chained 6261 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 280 m up and 54 m down one way, high point 678 m. Start access: car park within 200 m (OSM). Shade 75% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Klagenfurt am Wörthersee, Ebenthal in Kärnten. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Klagenfurt am Wörthersee: the mayor’s dog orders repeat the lead outside built-up areas for the winter months; the state rule of 2025 now asks for it all year; Ebenthal in Kärnten: its order of 2013 only sets up signed no-dog plots. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,034 m of quiet lanes in all; no T2 or harder grade. path 44 (Stadtgarten Klagenfurt), in no published register: OSM hiking relation 4834647 (ref 44, operator Stadtgarten Klagenfurt, sac_scale -), chained 6261 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 280 m up and 54 m down one way, high point 678 m. Start access: car park within 200 m (OSM). Shade 64% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, no position recorded; it shows Predigtstuhl, 3 m from the line.",
   "startLabel": "The car park at Klagenfurt-St. Ruprecht",
   "guidance": {
    "mode": "landmarks",
@@ -2339,23 +2252,34 @@ const walks = [
    "switches": "44 signs from Klagenfurt-St. Ruprecht; past Hirschensprung; on to Predigtstuhl; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 44 and Predigtstuhl from Klagenfurt-St. Ruprecht, and come back the same way.",
-  "shapeNote": "Path 44 is a waymarked route kept by the city of Klagenfurt, between Klagenfurt-St. Ruprecht and Predigtstuhl; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 12.5 km with 334 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 44 is a waymarked route kept by the city of Klagenfurt, between Klagenfurt-St. Ruprecht and Predigtstuhl. ORMA walks it there and back on the same path: 12.5 km with 334 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 44 (relation 4834647), between Klagenfurt-St. Ruprecht and Predigtstuhl, there and back on the same path: 12.5 km with 334 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 75,
+  "photo": {
+   "platform": "commons",
+   "file": "Blick vom Predigtstuhl 711m nach Klagenfurt Nord.jpg",
+   "local": "klagenfurt-am-worthersee-path-44-predigtstuhl.jpg",
+   "src": "osm-at-ktn-1/img/klagenfurt-am-worthersee-path-44-predigtstuhl.jpg",
+   "creator": "Naturpuur",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "10 May 2017",
+   "distance": "no position recorded; it shows Predigtstuhl, 3",
+   "credit": "The view over Klagenfurt from the Predigtstuhl, in May",
+   "alt": "A wide plain with fields, ponds and town buildings stretches to blue hills, seen from a wooded edge"
+  },
+  "shade": 64,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 1.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
   ],
   "terrainType": "Forest track and mountain path, with stretches of quiet lane",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet waymarked path on the edge of Klagenfurt: from Klagenfurt-St. Ruprecht (about 439 m) through the woods, past Hirschensprung, to Predigtstuhl (about 661 m).",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet waymarked path on the edge of Klagenfurt: from Klagenfurt-St. Ruprecht (about 439 m) through woods and clearings, past Hirschensprung, to Predigtstuhl (about 661 m).",
   "waterDesc": "OpenStreetMap shows a spring at about 4.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
   "dogNotes": "Klagenfurt’s own dog orders ask for a lead outside built-up areas in the winter months, and the state rule now asks for it all year. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Klagenfurt-St. Ruprecht: 6.3 km and about 280 m of climbing to Predigtstuhl, then the same way back, about 4 h in all, measured by ORMA.",
-  "desc": "Path 44 from Klagenfurt-St. Ruprecht through the woods, past Hirschensprung, to Predigtstuhl at about 661 m: 12.5 km there and back with 334 m of climb, about 4 h.",
+  "desc": "Path 44 from Klagenfurt-St. Ruprecht through woods and clearings, past Hirschensprung, to Predigtstuhl at about 661 m: 12.5 km there and back with 334 m of climb, about 4 h.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Klagenfurt am Wörthersee: the mayor’s dog orders repeat the lead outside built-up areas for the winter months; the state rule of 2025 now asks for it all year (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
@@ -2372,12 +2296,12 @@ const walks = [
   },
   "itName": "Predigtstuhl da Klagenfurt-St. Ruprecht",
   "it": {
-   "gloss": "il sentiero 44 da Klagenfurt-St. Ruprecht ai margini di Klagenfurt, su nel bosco, oltre Hirschensprung, fino a Predigtstuhl, e ritorno per la stessa via",
-   "desc": "Il sentiero 44 da Klagenfurt-St. Ruprecht nel bosco, oltre Hirschensprung, fino a Predigtstuhl a circa 661 m: 12,5 km andata e ritorno con 334 m di dislivello, circa 4 h.",
+   "gloss": "il sentiero 44 da Klagenfurt-St. Ruprecht ai margini di Klagenfurt, su tra boschi e radure, oltre Hirschensprung, fino a Predigtstuhl, e ritorno per la stessa via",
+   "desc": "Il sentiero 44 da Klagenfurt-St. Ruprecht tra boschi e radure, oltre Hirschensprung, fino a Predigtstuhl a circa 661 m: 12,5 km andata e ritorno con 334 m di dislivello, circa 4 h.",
    "tips": "Parti da Klagenfurt-St. Ruprecht: 6,3 km e circa 280 m di salita fino a Predigtstuhl, poi ritorno per la stessa via, circa 4 h in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero segnalato ai margini di Klagenfurt: da Klagenfurt-St. Ruprecht (circa 439 m) nel bosco, oltre Hirschensprung, fino a Predigtstuhl (circa 661 m).",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero segnalato ai margini di Klagenfurt: da Klagenfurt-St. Ruprecht (circa 439 m) tra boschi e radure, oltre Hirschensprung, fino a Predigtstuhl (circa 661 m).",
    "waterDesc": "OpenStreetMap indica una sorgente a circa 4,0 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
    "dogNotes": "Le ordinanze di Klagenfurt chiedono il guinzaglio fuori dal centro abitato nei mesi invernali, e la regola della Carinzia ora lo chiede tutto l’anno. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Il parcheggio di Klagenfurt-St. Ruprecht",
@@ -2387,7 +2311,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 1,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "La vista su Klagenfurt dal Predigtstuhl, a maggio",
+   "alt": "Un'ampia pianura con campi, laghetti ed edifici fino a colline azzurre, vista dal margine di un bosco"
   }
  },
  {
@@ -2398,7 +2324,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/5171950",
   "name": "Auernigbodenhütte from Mallnitz-Seebachtal",
   "slug": "auernigbodenhutte-mallnitz-seebachtal",
-  "gloss": "Alpenverein path 521 from Mallnitz-Seebachtal at Mallnitz, in the Hohe Tauern, up through the woods, past Lubitzhütte, to Auernigbodenhütte, and back the same way",
+  "gloss": "Alpenverein path 521 from Mallnitz-Seebachtal at Mallnitz, in the Hohe Tauern, up through woods and clearings, past Lubitzhütte, to Auernigbodenhütte, and back the same way",
   "pageName": "Mallnitz-Seebachtal – Auernigbodenhütte",
   "loop": false,
   "quote": "ÖAV Mallnitz · Weg 521 ·  – ",
@@ -2407,7 +2333,7 @@ const walks = [
   "distance": 6.0,
   "elevation": 390,
   "hours": "2.83",
-  "comment": "Communes: Mallnitz. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Mallnitz: no dog order beyond the dog tax in RIS; Hohe Tauern NP outer zone (Carinthia): no dog clause; Natura 2000 Hohe Tauern: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Nationalpark Hohe Tauern - Außenzone [Verordnung: LGBL 74/1986 A: 66/1991 5/1993 96/1996 84/2001 39/2005 73/2011], Natura2000-/Europaschutzgebiet - SCI - SCI Hohe Tauern, Kärnten I [Verordnung LGBL 81/2018], Natura2000-/Europaschutzgebiet - SPA - SPA Hohe Tauern, Kärnten II [Verordnung LGBL 81/2018]. Roads: 0 m of tertiary or bigger road in all, 72 m of quiet lanes in all; 4.6 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 521 (ÖAV Mallnitz), in no published register: OSM hiking relation 5171950 (ref 521, operator ÖAV Mallnitz, sac_scale -), chained 3003 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 358 m up and 32 m down one way, high point 1605 m. Start access: car park within 200 m (OSM). Shade 78% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Mallnitz. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Mallnitz: no dog order beyond the dog tax in RIS; Hohe Tauern NP outer zone (Carinthia): no dog clause; Natura 2000 Hohe Tauern: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Nationalpark Hohe Tauern - Außenzone [Verordnung: LGBL 74/1986 A: 66/1991 5/1993 96/1996 84/2001 39/2005 73/2011], Natura2000-/Europaschutzgebiet - SCI - SCI Hohe Tauern, Kärnten I [Verordnung LGBL 81/2018], Natura2000-/Europaschutzgebiet - SPA - SPA Hohe Tauern, Kärnten II [Verordnung LGBL 81/2018]. Roads: 0 m of tertiary or bigger road in all, 72 m of quiet lanes in all; 4.6 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 521 (ÖAV Mallnitz), in no published register: OSM hiking relation 5171950 (ref 521, operator ÖAV Mallnitz, sac_scale -), chained 3003 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 358 m up and 32 m down one way, high point 1605 m. Start access: car park within 200 m (OSM). Shade 56% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 23 m from the line.",
   "startLabel": "Parkplatz Seebachtal at Mallnitz-Seebachtal",
   "guidance": {
    "mode": "landmarks",
@@ -2416,24 +2342,35 @@ const walks = [
    "switches": "Alpenverein 521 signs from Mallnitz-Seebachtal; past Lubitzhütte; on to Auernigbodenhütte; back the same way."
   },
   "routeNumbers": "Follow the red-white-red signs for Alpenverein path 521 and Auernigbodenhütte from Mallnitz-Seebachtal, and come back the same way.",
-  "shapeNote": "Alpenverein path 521 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Mallnitz section, between Mallnitz-Seebachtal and Auernigbodenhütte; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 6.0 km with 390 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Alpenverein path 521 is a waymarked route kept by the Austrian Alpine Club (ÖAV), Mallnitz section, between Mallnitz-Seebachtal and Auernigbodenhütte. ORMA walks it there and back on the same path: 6.0 km with 390 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of Alpenverein path 521 (relation 5171950), between Mallnitz-Seebachtal and Auernigbodenhütte, there and back on the same path: 6.0 km with 390 m of climb in all, about 2 h 50 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 78,
-  "heat": "low",
+  "photo": {
+   "platform": "commons",
+   "file": "Mallnitz Seebachtal 02.jpg",
+   "local": "mallnitz-path-521-auernigbodenhutte.jpg",
+   "src": "osm-at-ktn-1/img/mallnitz-path-521-auernigbodenhutte.jpg",
+   "creator": "Uoaei1",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "31 October 2016",
+   "distance": 23,
+   "credit": "The Seebachtal and the Ankogel near Mallnitz, in October",
+   "alt": "A calm stream runs through a flat valley with golden larches, below snowy peaks"
+  },
+  "shade": 56,
+  "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 4.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
    "From late autumn to spring the path can hold snow and ice"
   ],
   "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet Alpenverein path at Mallnitz, in the Hohe Tauern: from Mallnitz-Seebachtal (about 1,279 m) through the woods, past Lubitzhütte, to Auernigbodenhütte (about 1,605 m).",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet Alpenverein path at Mallnitz, in the Hohe Tauern: from Mallnitz-Seebachtal (about 1,279 m) through woods and clearings, past Lubitzhütte, to Auernigbodenhütte (about 1,605 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Mallnitz has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Mallnitz-Seebachtal: 3.0 km and about 358 m of climbing to Auernigbodenhütte, then the same way back, about 2 h 50 in all, measured by ORMA.",
-  "desc": "Alpenverein path 521 from Mallnitz-Seebachtal through the woods, past Lubitzhütte, to Auernigbodenhütte at about 1,605 m: 6.0 km there and back with 390 m of climb, about 2 h 50.",
+  "desc": "Alpenverein path 521 from Mallnitz-Seebachtal through woods and clearings, past Lubitzhütte, to Auernigbodenhütte at about 1,605 m: 6.0 km there and back with 390 m of climb, about 2 h 50.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Mallnitz: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
@@ -2451,12 +2388,12 @@ const walks = [
   },
   "itName": "Auernigbodenhütte da Mallnitz-Seebachtal",
   "it": {
-   "gloss": "il sentiero dell’Alpenverein 521 da Mallnitz-Seebachtal a Mallnitz, negli Alti Tauri, su nel bosco, oltre Lubitzhütte, fino a Auernigbodenhütte, e ritorno per la stessa via",
-   "desc": "Il sentiero dell’Alpenverein 521 da Mallnitz-Seebachtal nel bosco, oltre Lubitzhütte, fino a Auernigbodenhütte a circa 1.605 m: 6,0 km andata e ritorno con 390 m di dislivello, circa 2 h 50.",
+   "gloss": "il sentiero dell’Alpenverein 521 da Mallnitz-Seebachtal a Mallnitz, negli Alti Tauri, su tra boschi e radure, oltre Lubitzhütte, fino a Auernigbodenhütte, e ritorno per la stessa via",
+   "desc": "Il sentiero dell’Alpenverein 521 da Mallnitz-Seebachtal tra boschi e radure, oltre Lubitzhütte, fino a Auernigbodenhütte a circa 1.605 m: 6,0 km andata e ritorno con 390 m di dislivello, circa 2 h 50.",
    "tips": "Parti da Mallnitz-Seebachtal: 3,0 km e circa 358 m di salita fino a Auernigbodenhütte, poi ritorno per la stessa via, circa 2 h 50 in tutto, misurate da ORMA.",
    "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein a Mallnitz, negli Alti Tauri: da Mallnitz-Seebachtal (circa 1.279 m) nel bosco, oltre Lubitzhütte, fino a Auernigbodenhütte (circa 1.605 m).",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero dell’Alpenverein a Mallnitz, negli Alti Tauri: da Mallnitz-Seebachtal (circa 1.279 m) tra boschi e radure, oltre Lubitzhütte, fino a Auernigbodenhütte (circa 1.605 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Mallnitz non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Parkplatz Seebachtal a Mallnitz-Seebachtal",
@@ -2467,7 +2404,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 4,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il Seebachtal e l'Ankogel vicino a Mallnitz, a ottobre",
+   "alt": "Un ruscello calmo attraversa una valle piatta con larici dorati, sotto cime innevate"
   }
  },
  {
@@ -2478,7 +2417,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/5575465",
   "name": "Preverniksattel from Rechberg",
   "slug": "preverniksattel-rechberg",
-  "gloss": "path 645 from Rechberg in the Karawanken, up through the woods to Preverniksattel, and back the same way",
+  "gloss": "path 645 from Rechberg in the Karawanken, up through woods and open meadows to Preverniksattel, and back the same way",
   "pageName": "Rechberg – Preverniksattel",
   "loop": false,
   "quote": "ÖTK · Weg 645 ·  – ",
@@ -2487,7 +2426,7 @@ const walks = [
   "distance": 12.1,
   "elevation": 695,
   "hours": "5.22",
-  "comment": "Communes: Eisenkappel-Vellach, Sittersdorf. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eisenkappel-Vellach: no dog order beyond the dog tax in RIS; Sittersdorf: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 5,552 m of quiet lanes in all; 0.7 km OSM sac_scale mountain_hiking (T2): caution line. path 645 (ÖTK), in no published register: OSM hiking relation 5575465 (ref 645, operator ÖTK, sac_scale -), chained 6053 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 680 m up and 15 m down one way, high point 1182 m. Start access: bus stop within 200 m (OSM). Shade 83% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Eisenkappel-Vellach, Sittersdorf. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Eisenkappel-Vellach: no dog order beyond the dog tax in RIS; Sittersdorf: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 5,552 m of quiet lanes in all; 0.7 km OSM sac_scale mountain_hiking (T2): caution line. path 645 (ÖTK), in no published register: OSM hiking relation 5575465 (ref 645, operator ÖTK, sac_scale -), chained 6053 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 680 m up and 15 m down one way, high point 1182 m. Start access: bus stop within 200 m (OSM). Shade 49% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 333 m from the line.",
   "startLabel": "Rechberg, where path 645 begins",
   "guidance": {
    "mode": "landmarks",
@@ -2496,12 +2435,23 @@ const walks = [
    "switches": "645 signs from Rechberg; on to Preverniksattel; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 645 and Preverniksattel from Rechberg, and come back the same way.",
-  "shapeNote": "Path 645 is a waymarked route kept by the Austrian Tourist Club (ÖTK), between Rechberg and Preverniksattel; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 12.1 km with 695 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 645 is a waymarked route kept by the Austrian Tourist Club (ÖTK), between Rechberg and Preverniksattel. ORMA walks it there and back on the same path: 12.1 km with 695 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 645 (relation 5575465), between Rechberg and Preverniksattel, there and back on the same path: 12.1 km with 695 m of climb in all, about 5 h 15 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 83,
-  "heat": "low",
+  "photo": {
+   "platform": "commons",
+   "file": "Schloss Rechberg 20120828 163245.jpg",
+   "local": "eisenkappel-vellach-path-645-preverniksattel.jpg",
+   "src": "osm-at-ktn-1/img/eisenkappel-vellach-path-645-preverniksattel.jpg",
+   "creator": "Gugganij",
+   "licence": "CC BY-SA 3.0 AT",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+   "date": "28 August 2012",
+   "distance": 333,
+   "credit": "The old castle at Rechberg, near the start of the walk, in August",
+   "alt": "White buildings with steep grey roofs stand around a big tree, with a rocky wooded hill behind"
+  },
+  "shade": 49,
+  "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 0.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
@@ -2509,12 +2459,12 @@ const walks = [
    "From late autumn to spring the path can hold snow and ice"
   ],
   "terrainType": "Forest track and mountain path, with stretches of quiet lane",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet waymarked path in the Karawanken: from Rechberg (about 515 m) through the woods to Preverniksattel (about 1,182 m).",
+  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+  "terrainDesc": "A quiet waymarked path in the Karawanken: from Rechberg (about 515 m) through woods and open meadows to Preverniksattel (about 1,182 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Eisenkappel-Vellach and Sittersdorf have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
   "tips": "Start at Rechberg: 6.1 km and about 680 m of climbing to Preverniksattel, then the same way back, about 5 h 15 in all, measured by ORMA.",
-  "desc": "Path 645 from Rechberg through the woods to Preverniksattel at about 1,182 m: 12.1 km there and back with 695 m of climb, about 5 h 15.",
+  "desc": "Path 645 from Rechberg through woods and open meadows to Preverniksattel at about 1,182 m: 12.1 km there and back with 695 m of climb, about 5 h 15.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Eisenkappel-Vellach: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
@@ -2531,12 +2481,12 @@ const walks = [
   },
   "itName": "Preverniksattel da Rechberg",
   "it": {
-   "gloss": "il sentiero 645 da Rechberg nelle Caravanche, su nel bosco fino a Preverniksattel, e ritorno per la stessa via",
-   "desc": "Il sentiero 645 da Rechberg nel bosco fino a Preverniksattel a circa 1.182 m: 12,1 km andata e ritorno con 695 m di dislivello, circa 5 h 15.",
+   "gloss": "il sentiero 645 da Rechberg nelle Caravanche, su tra boschi e prati aperti fino a Preverniksattel, e ritorno per la stessa via",
+   "desc": "Il sentiero 645 da Rechberg tra boschi e prati aperti fino a Preverniksattel a circa 1.182 m: 12,1 km andata e ritorno con 695 m di dislivello, circa 5 h 15.",
    "tips": "Parti da Rechberg: 6,1 km e circa 680 m di salita fino a Preverniksattel, poi ritorno per la stessa via, circa 5 h 15 in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero segnalato nelle Caravanche: da Rechberg (circa 515 m) nel bosco fino a Preverniksattel (circa 1.182 m).",
+   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+   "terrainDesc": "Un tranquillo sentiero segnalato nelle Caravanche: da Rechberg (circa 515 m) tra boschi e prati aperti fino a Preverniksattel (circa 1.182 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Eisenkappel-Vellach e Sittersdorf non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Rechberg, dove inizia il sentiero 645",
@@ -2548,52 +2498,65 @@ const walks = [
     "Circa 0,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
     "Circa 5,6 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
+   ],
+   "credit": "Il vecchio castello di Rechberg, vicino alla partenza del percorso, ad agosto",
+   "alt": "Edifici bianchi con tetti grigi spioventi attorno a un grande albero, con una collina rocciosa e boscosa alle spalle"
   }
  },
  {
-  "id": "albeck-path-14-enge-gurk",
+  "id": "albeck-path-14-schloss-albeck-gurk",
   "code": "14",
   "rel": 6190635,
   "pathName": "Path 14",
   "page": "https://www.openstreetmap.org/relation/6190635",
-  "name": "Enge Gurk from Sirnitz",
-  "slug": "enge-gurk-sirnitz",
-  "gloss": "path 14 from Sirnitz around Sirnitz, in the Gurk valley, along through the woods, past Schloss Albeck, to Enge Gurk, and back the same way",
-  "pageName": "Sirnitz – Enge Gurk",
+  "name": "Schloss Albeck and the Gurk from Sirnitz",
+  "slug": "schloss-albeck-gurk-sirnitz",
+  "gloss": "path 14 from Sirnitz, in the Gurk valley, through woods and clearings, past Schloss Albeck, to the river Gurk, and back the same way",
+  "pageName": "Sirnitz – Gurk",
   "loop": false,
   "quote": "Gemeinde Sirnitz · Weg 14 · Kneippweg",
-  "area": "Sirnitz – Enge Gurk (Albeck, Gurktal – Sirnitz)",
+  "area": "Sirnitz – Gurk (Albeck, Gurktal – Sirnitz)",
   "km1": 1.7,
   "distance": 3.5,
   "elevation": 63,
   "hours": "1.04",
-  "comment": "Communes: Albeck. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Albeck: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,430 m of quiet lanes in all; no T2 or harder grade. path 14 (Gemeinde Sirnitz), in no published register: OSM hiking relation 6190635 (ref 14, operator Gemeinde Sirnitz, sac_scale -), chained 1736 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 25 m up and 38 m down one way, high point 845 m. Start access: car park within 200 m (OSM). Shade 79% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Albeck. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Albeck: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,430 m of quiet lanes in all; no T2 or harder grade. path 14 (Gemeinde Sirnitz), in no published register: OSM hiking relation 6190635 (ref 14, operator Gemeinde Sirnitz, sac_scale -), chained 1736 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 25 m up and 38 m down one way, high point 845 m. Start access: car park within 200 m (OSM). Shade 55% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 54 m from the line.",
   "startLabel": "The car park at Sirnitz",
   "guidance": {
    "mode": "landmarks",
    "start": "Start at the car park at Sirnitz (about 820 m), where path 14 begins.",
-   "sequence": "Follow the waymark signs for path 14 towards Enge Gurk. On the way the path passes Schloss Albeck after about 1.1 km. It reaches Enge Gurk (about 799 m) after 1.7 km. Come back the same way.",
-   "switches": "14 signs from Sirnitz; past Schloss Albeck; on to Enge Gurk; back the same way."
+   "sequence": "Follow the waymark signs for path 14 towards Schloss Albeck. On the way the path passes Schloss Albeck after about 1.1 km. It reaches the river Gurk (about 799 m) after 1.7 km. Come back the same way.",
+   "switches": "14 signs from Sirnitz; past Schloss Albeck; on to the river Gurk; back the same way."
   },
-  "routeNumbers": "Follow the waymark signs for path 14 and Enge Gurk from Sirnitz, and come back the same way.",
-  "shapeNote": "Path 14 is a waymarked route kept by the commune of Albeck, between Sirnitz and Enge Gurk; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 3.5 km with 63 m of climb, about 1 h, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of path 14 (relation 6190635), between Sirnitz and Enge Gurk, there and back on the same path: 3.5 km with 63 m of climb in all, about 1 h (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 79,
-  "heat": "low",
+  "routeNumbers": "Follow the waymark signs for path 14 from Sirnitz, and come back the same way.",
+  "shapeNote": "Path 14 is a waymarked route kept by the commune of Albeck, between Sirnitz and the river Gurk. ORMA walks it there and back on the same path: 3.5 km with 63 m of climb, about 1 h, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of path 14 (relation 6190635), between Sirnitz and the river Gurk, there and back on the same path: 3.5 km with 63 m of climb in all, about 1 h (EU-DEM 25 m, DIN 33466).",
+  "photo": {
+   "platform": "commons",
+   "file": "Schloss Albeck Holzskulpturen.jpg",
+   "local": "albeck-path-14-schloss-albeck-gurk.jpg",
+   "src": "osm-at-ktn-1/img/albeck-path-14-schloss-albeck-gurk.jpg",
+   "creator": "Niki.L",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "18 August 2018",
+   "distance": 54,
+   "credit": "Wooden sculptures in front of Schloss Albeck, on the walk, in August",
+   "alt": "Tall carved wooden figures stand on a green lawn, with a pale manor house and spruce woods behind"
+  },
+  "shade": 55,
+  "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
    "About 1.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
   ],
   "terrainType": "Forest track and mountain path, with stretches of quiet lane",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet waymarked path around Sirnitz, in the Gurk valley: from Sirnitz (about 820 m) through the woods, past Schloss Albeck, to Enge Gurk (about 799 m).",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet waymarked path around Sirnitz, in the Gurk valley: from Sirnitz (about 820 m) through woods and clearings, past Schloss Albeck, to the river Gurk (about 799 m).",
   "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
   "dogNotes": "Albeck has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Sirnitz: 1.7 km and about 25 m of climbing to Enge Gurk, then the same way back, about 1 h in all, measured by ORMA.",
-  "desc": "Path 14 from Sirnitz through the woods, past Schloss Albeck, to Enge Gurk at about 799 m: 3.5 km there and back with 63 m of climb, about 1 h.",
+  "tips": "Start at Sirnitz: 1.7 km and about 25 m of climbing to the river Gurk, then the same way back, about 1 h in all, measured by ORMA.",
+  "desc": "Path 14 from Sirnitz through woods and clearings, past Schloss Albeck, to the river Gurk at about 799 m: 3.5 km there and back with 63 m of climb, about 1 h.",
   "sources": [
    "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
    "Albeck: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)"
@@ -2607,24 +2570,26 @@ const walks = [
    "ascent": 63,
    "time": "1:02"
   },
-  "itName": "Enge Gurk da Sirnitz",
+  "itName": "Schloss Albeck e il fiume Gurk da Sirnitz",
   "it": {
-   "gloss": "il sentiero 14 da Sirnitz a Sirnitz, nella valle della Gurk, nel bosco, oltre Schloss Albeck, fino a Enge Gurk, e ritorno per la stessa via",
-   "desc": "Il sentiero 14 da Sirnitz nel bosco, oltre Schloss Albeck, fino a Enge Gurk a circa 799 m: 3,5 km andata e ritorno con 63 m di dislivello, circa 1 h.",
-   "tips": "Parti da Sirnitz: 1,7 km e circa 25 m di salita fino a Enge Gurk, poi ritorno per la stessa via, circa 1 h in tutto, misurate da ORMA.",
+   "gloss": "il sentiero 14 da Sirnitz, nella valle della Gurk, tra boschi e radure, oltre Schloss Albeck, fino al fiume Gurk, e ritorno per la stessa via",
+   "desc": "Il sentiero 14 da Sirnitz tra boschi e radure, oltre Schloss Albeck, fino al fiume Gurk a circa 799 m: 3,5 km andata e ritorno con 63 m di dislivello, circa 1 h.",
+   "tips": "Parti da Sirnitz: 1,7 km e circa 25 m di salita fino al fiume Gurk, poi ritorno per la stessa via, circa 1 h in tutto, misurate da ORMA.",
    "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero segnalato a Sirnitz, nella valle della Gurk: da Sirnitz (circa 820 m) nel bosco, oltre Schloss Albeck, fino a Enge Gurk (circa 799 m).",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero segnalato a Sirnitz, nella valle della Gurk: da Sirnitz (circa 820 m) tra boschi e radure, oltre Schloss Albeck, fino al fiume Gurk (circa 799 m).",
    "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
    "dogNotes": "Albeck non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
    "startLabel": "Il parcheggio di Sirnitz",
    "start": "Parti dal parcheggio di Sirnitz (circa 820 m), dove inizia il sentiero 14.",
-   "sequence": "Segui i segnavia del sentiero 14 in direzione Enge Gurk. Lungo il percorso il sentiero passa per Schloss Albeck dopo circa 1,1 km. Arriva a Enge Gurk (circa 799 m) dopo 1,7 km. Torna per la stessa via.",
-   "switches": "Segnavia 14 da Sirnitz; oltre Schloss Albeck; fino a Enge Gurk; ritorno per la stessa via.",
+   "sequence": "Segui i segnavia del sentiero 14 in direzione Schloss Albeck. Lungo il percorso il sentiero passa per Schloss Albeck dopo circa 1,1 km. Arriva al fiume Gurk (circa 799 m) dopo 1,7 km. Torna per la stessa via.",
+   "switches": "Segnavia 14 da Sirnitz; oltre Schloss Albeck; fino al fiume Gurk; ritorno per la stessa via.",
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 1,4 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "Sculture di legno davanti allo Schloss Albeck, lungo il percorso, ad agosto",
+   "alt": "Alte figure di legno intagliato su un prato verde, con una residenza chiara e boschi di abete rosso alle spalle"
   }
  },
  {
@@ -2644,7 +2609,7 @@ const walks = [
   "distance": 4.2,
   "elevation": 196,
   "hours": "1.57",
-  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 198 m of quiet lanes in all; no T2 or harder grade. path 18 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8335381 (ref 18, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 2099 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 185 m up and 11 m down one way, high point 753 m. Start access: car park within 200 m (OSM). Shade 62% from OSM forest polygons. Largest overlap with a live walk 11%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 198 m of quiet lanes in all; no T2 or harder grade. path 18 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8335381 (ref 18, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 2099 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 185 m up and 11 m down one way, high point 753 m. Start access: car park within 200 m (OSM). Shade 69% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 11%. Photo: Wikimedia Commons, 307 m from the line.",
   "startLabel": "The car park at Pressegger See",
   "guidance": {
    "mode": "landmarks",
@@ -2653,11 +2618,22 @@ const walks = [
    "switches": "18 signs from Pressegger See; on to Brusn-Brünnl; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 18 and Brusn-Brünnl from Pressegger See, and come back the same way.",
-  "shapeNote": "Path 18 is a waymarked route kept by the town of Hermagor-Pressegger See, between Pressegger See and Brusn-Brünnl; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 4.2 km with 196 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 18 is a waymarked route kept by the town of Hermagor-Pressegger See, between Pressegger See and Brusn-Brünnl. ORMA walks it there and back on the same path: 4.2 km with 196 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 18 (relation 8335381), between Pressegger See and Brusn-Brünnl, there and back on the same path: 4.2 km with 196 m of climb in all, about 1 h 35 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 62,
+  "photo": {
+   "platform": "commons",
+   "file": "Bergfried Burgruine Khünburg-Panorama Südwest.jpg",
+   "local": "hermagor-pressegger-see-path-18-brusn-brunnl.jpg",
+   "src": "osm-at-ktn-1/img/hermagor-pressegger-see-path-18-brusn-brunnl.jpg",
+   "creator": "Muck",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "29 June 2021",
+   "distance": 307,
+   "credit": "The Gailtal seen from the Khünburg ruin, near the walk, in June",
+   "alt": "Dark spruce tops open onto a wide green valley with villages, below a long mountain chain"
+  },
+  "shade": 69,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -2700,7 +2676,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 198 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "La Gailtal vista dalle rovine della Khünburg, vicino al percorso, a giugno",
+   "alt": "Cime scure di abeti rossi si aprono su un'ampia valle verde con paesi, sotto una lunga catena di montagne"
   }
  },
  {
@@ -2720,7 +2698,7 @@ const walks = [
   "distance": 13.2,
   "elevation": 295,
   "hours": "4.08",
-  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,922 m of quiet lanes in all; no T2 or harder grade. path 12 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8336481 (ref 12, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 6587 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 113 m up and 183 m down one way, high point 716 m. Start access: car park within 200 m (OSM). Shade 69% from OSM forest polygons. Largest overlap with a live walk 15%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,922 m of quiet lanes in all; no T2 or harder grade. path 12 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8336481 (ref 12, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 6587 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 113 m up and 183 m down one way, high point 716 m. Start access: car park within 200 m (OSM). Shade 64% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 15%. Photo: Wikimedia Commons, no position recorded; it shows Pressegger See, 51 m from the line.",
   "startLabel": "The car park at Hermagor",
   "guidance": {
    "mode": "landmarks",
@@ -2729,11 +2707,22 @@ const walks = [
    "switches": "12 signs from Hermagor; on to Pressegger See; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 12 and Pressegger See from Hermagor, and come back the same way.",
-  "shapeNote": "Path 12 is a waymarked route kept by the town of Hermagor-Pressegger See, between Hermagor and Pressegger See; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 13.2 km with 295 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 12 is a waymarked route kept by the town of Hermagor-Pressegger See, between Hermagor and Pressegger See. ORMA walks it there and back on the same path: 13.2 km with 295 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 12 (relation 8336481), between Hermagor and Pressegger See, there and back on the same path: 13.2 km with 295 m of climb in all, about 4 h 05 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 69,
+  "photo": {
+   "platform": "commons",
+   "file": "Pressegger See 02.jpg",
+   "local": "hermagor-pressegger-see-path-12-pressegger-see.jpg",
+   "src": "osm-at-ktn-1/img/hermagor-pressegger-see-path-12-pressegger-see.jpg",
+   "creator": "Naturpuur",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "26 May 2017",
+   "distance": "no position recorded; it shows Pressegger See, 51",
+   "credit": "The Pressegger See, where the walk ends, in May",
+   "alt": "Reeds frame a small bay of a calm blue lake, with a red canoe on the bank and mountains behind"
+  },
+  "shade": 64,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -2776,7 +2765,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 1,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "Il Pressegger See, dove arriva il percorso, a maggio",
+   "alt": "Le canne incorniciano una piccola insenatura di un lago azzurro e calmo, con una canoa rossa sulla riva e montagne sullo sfondo"
   }
  },
  {
@@ -2787,7 +2778,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/8337595",
   "name": "Micheldorf from Obervellach",
   "slug": "micheldorf-obervellach",
-  "gloss": "path 72 from Obervellach in the Gailtal, along through woods and open meadows to Micheldorf, and back the same way",
+  "gloss": "path 72 from Obervellach in the Gailtal, through woods and open meadows to Micheldorf, and back the same way",
   "pageName": "Obervellach – Micheldorf",
   "loop": false,
   "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 72 · Waldweg Egg - Obervellach",
@@ -2796,7 +2787,7 @@ const walks = [
   "distance": 4.4,
   "elevation": 101,
   "hours": "1.38",
-  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 148 m of tertiary or bigger road in all, 1,518 m of quiet lanes in all; no T2 or harder grade. path 72 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8337595 (ref 72, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 2219 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 60 m up and 41 m down one way, high point 661 m. Start access: bus stop within 200 m (OSM). Shade 38% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 148 m of tertiary or bigger road in all, 1,518 m of quiet lanes in all; no T2 or harder grade. path 72 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8337595 (ref 72, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 2219 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 60 m up and 41 m down one way, high point 661 m. Start access: bus stop within 200 m (OSM). Shade 44% judged by eye on basemap.at orthophoto, 24 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 18 m from the line.",
   "startLabel": "Obervellach, where path 72 begins",
   "guidance": {
    "mode": "landmarks",
@@ -2805,11 +2796,22 @@ const walks = [
    "switches": "72 signs from Obervellach; on to Micheldorf; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 72 and Micheldorf from Obervellach, and come back the same way.",
-  "shapeNote": "Path 72 is a waymarked route kept by the town of Hermagor-Pressegger See, between Obervellach and Micheldorf; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 4.4 km with 101 m of climb, about 1 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 72 is a waymarked route kept by the town of Hermagor-Pressegger See, between Obervellach and Micheldorf. ORMA walks it there and back on the same path: 4.4 km with 101 m of climb, about 1 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 72 (relation 8337595), between Obervellach and Micheldorf, there and back on the same path: 4.4 km with 101 m of climb in all, about 1 h 25 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 38,
+  "photo": {
+   "platform": "commons",
+   "file": "Hügelgräberfeld Eggforst 01.jpg",
+   "local": "hermagor-pressegger-see-path-72-micheldorf.jpg",
+   "src": "osm-at-ktn-1/img/hermagor-pressegger-see-path-72-micheldorf.jpg",
+   "creator": "Naturpuur",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "24 April 2020",
+   "distance": 18,
+   "credit": "The burial mounds of the Eggforst, beside the path, in April",
+   "alt": "Low grassy mounds lie in front of a spruce wood, with a rocky mountain behind"
+  },
+  "shade": 44,
   "heat": "moderate",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -2854,7 +2856,9 @@ const walks = [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Il percorso attraversa o segue per breve tratto una strada principale (circa 148 m in tutto): lì tieni il cane al guinzaglio corto",
     "Circa 1,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "I tumuli dell'Eggforst, accanto al sentiero, ad aprile",
+   "alt": "Bassi tumuli erbosi davanti a un bosco di abeti rossi, con una montagna rocciosa alle spalle"
   }
  },
  {
@@ -2874,7 +2878,7 @@ const walks = [
   "distance": 3.8,
   "elevation": 107,
   "hours": "1.24",
-  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 714 m of quiet lanes in all; no T2 or harder grade. path 10 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8343374 (ref 10, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 1900 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 93 m up and 14 m down one way, high point 751 m. Start access: car park within 200 m (OSM). Shade 73% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Hermagor-Pressegger See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Hermagor-Pressegger See: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 714 m of quiet lanes in all; no T2 or harder grade. path 10 (TIB Stadtgemeinde Hermagor-Pressegger See), in no published register: OSM hiking relation 8343374 (ref 10, operator TIB Stadtgemeinde Hermagor-Pressegger See, sac_scale -), chained 1900 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 93 m up and 14 m down one way, high point 751 m. Start access: car park within 200 m (OSM). Shade 74% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, taken farther away; it shows Hermagor, 194 m from the line.",
   "startLabel": "The car park at Hermagor",
   "guidance": {
    "mode": "landmarks",
@@ -2883,11 +2887,22 @@ const walks = [
    "switches": "10 signs from Hermagor; on to Radnig; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path 10 and Radnig from Hermagor, and come back the same way.",
-  "shapeNote": "Path 10 is a waymarked route kept by the town of Hermagor-Pressegger See, between Hermagor and Radnig; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 3.8 km with 107 m of climb, about 1 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 10 is a waymarked route kept by the town of Hermagor-Pressegger See, between Hermagor and Radnig. ORMA walks it there and back on the same path: 3.8 km with 107 m of climb, about 1 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path 10 (relation 8343374), between Hermagor and Radnig, there and back on the same path: 3.8 km with 107 m of climb in all, about 1 h 15 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 73,
+  "photo": {
+   "platform": "commons",
+   "file": "Blick auf Hermagor1.jpg",
+   "local": "hermagor-pressegger-see-path-10-radnig.jpg",
+   "src": "osm-at-ktn-1/img/hermagor-pressegger-see-path-10-radnig.jpg",
+   "creator": "Markus Wurzer",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "29 October 2006",
+   "distance": "taken farther away; it shows Hermagor, 194",
+   "credit": "Hermagor in the Gailtal, where the walk starts, in October",
+   "alt": "A small town lies in a green valley below a row of steep wooded mountains"
+  },
+  "shade": 74,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -2930,7 +2945,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 714 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "Hermagor nella Gailtal, dove inizia il percorso, a ottobre",
+   "alt": "Una cittadina in una valle verde sotto una fila di ripide montagne boscose"
   }
  },
  {
@@ -2950,7 +2967,7 @@ const walks = [
   "distance": 10.7,
   "elevation": 424,
   "hours": "3.81",
-  "comment": "Communes: Keutschach am See, Maria Wörth. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Keutschach am See: no dog order beyond the dog tax in RIS; Maria Wörth: no dog order beyond the dog tax in RIS; LSG Pyramidenkogel: no dog clause in RIS; Natura 2000 Reifnitzbach: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Pyramidenkogel [Verordnung: LGBL. 73/1970], Natura2000-/Europaschutzgebiet - SCI - SCI Reifnitzbach [LGBL 80/2023]. Roads: 0 m of tertiary or bigger road in all, 1,926 m of quiet lanes in all; no T2 or harder grade. path W17 (Wörthersee Tourismus), in no published register: OSM hiking relation 10955042 (ref W17, operator Wörthersee Tourismus, sac_scale -), chained 5372 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 413 m up and 11 m down one way, high point 851 m. Start access: car park within 200 m (OSM). Shade 61% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "comment": "Communes: Keutschach am See, Maria Wörth. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Keutschach am See: no dog order beyond the dog tax in RIS; Maria Wörth: no dog order beyond the dog tax in RIS; LSG Pyramidenkogel: no dog clause in RIS; Natura 2000 Reifnitzbach: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Pyramidenkogel [Verordnung: LGBL. 73/1970], Natura2000-/Europaschutzgebiet - SCI - SCI Reifnitzbach [LGBL 80/2023]. Roads: 0 m of tertiary or bigger road in all, 1,926 m of quiet lanes in all; no T2 or harder grade. path W17 (Wörthersee Tourismus), in no published register: OSM hiking relation 10955042 (ref W17, operator Wörthersee Tourismus, sac_scale -), chained 5372 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 413 m up and 11 m down one way, high point 851 m. Start access: car park within 200 m (OSM). Shade 71% judged by eye on basemap.at orthophoto, 48 points. Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 24 m from the line.",
   "startLabel": "The car park at Reifnitz",
   "guidance": {
    "mode": "landmarks",
@@ -2959,11 +2976,22 @@ const walks = [
    "switches": "W17 signs from Reifnitz; past Reitsportzentrum Reifnitz; on to Pyramidenkogel; back the same way."
   },
   "routeNumbers": "Follow the waymark signs for path W17 and Pyramidenkogel from Reifnitz, and come back the same way.",
-  "shapeNote": "Path W17 is a waymarked route kept by Wörthersee Tourismus, between Reifnitz and Pyramidenkogel; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 10.7 km with 424 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path W17 is a waymarked route kept by Wörthersee Tourismus, between Reifnitz and Pyramidenkogel. ORMA walks it there and back on the same path: 10.7 km with 424 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of path W17 (relation 10955042), between Reifnitz and Pyramidenkogel, there and back on the same path: 10.7 km with 424 m of climb in all, about 3 h 50 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 61,
+  "photo": {
+   "platform": "commons",
+   "file": "Blick vom ehemaligen Aussichtsturm am Pyramidenkogel Richtung Klagenfurt.jpg",
+   "local": "keutschach-am-see-path-w17-pyramidenkogel.jpg",
+   "src": "osm-at-ktn-1/img/keutschach-am-see-path-w17-pyramidenkogel.jpg",
+   "creator": "Florian Fuchs",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "3 September 2011",
+   "distance": 24,
+   "credit": "The Wörthersee from the old lookout tower on the Pyramidenkogel, in September",
+   "alt": "A long blue lake winds between wooded hills towards a distant town"
+  },
+  "shade": 71,
   "heat": "low",
   "hazards": [
    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
@@ -3009,7 +3037,9 @@ const walks = [
    "hazards": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
     "Circa 1,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
+   ],
+   "credit": "Il Wörthersee dalla vecchia torre panoramica sul Pyramidenkogel, a settembre",
+   "alt": "Un lungo lago azzurro si snoda tra colline boscose verso una città lontana"
   }
  }
 ];
@@ -3024,12 +3054,12 @@ module.exports = {
     authority: 'the path keeper named on each walk',
     tag: 'Austrian waymarked paths (OSM)',
     name: 'Austrian waymarked paths (OpenStreetMap)',
-    oneWayNote: 'and the mapped route carries no official length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: ${w.pathName} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.pathName} (relation ${w.rel}), the waymarked line`,
     linkLabel: w => `${w.pathName}: ${w.pageName}`,
     header: () => "OSM Austria lane, Carinthia batch 1: waymarked paths of the Alpine Club, tourist boards and communes in the Lavanttal, on the Saualpe, in the Karawanken, the Nockberge, the Gailtal, at the Weissensee, on the Mirnock and in the upper M\u00f6lltal",
   },
-  countNote: "with 38 walks on waymarked paths in Carinthia, measured by ORMA on the OpenStreetMap line",
+  countNote: "with 33 walks on waymarked paths in Carinthia, measured by ORMA on the OpenStreetMap line",
   walks,
 };

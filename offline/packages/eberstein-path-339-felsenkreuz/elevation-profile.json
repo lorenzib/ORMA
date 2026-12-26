@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eberstein-path-339-felsenkreuz",
+  "distanceKm": 3,
+  "ascentM": 133,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1305
+    },
+    {
+      "km": 0.2,
+      "elev": 1345
+    },
+    {
+      "km": 0.5,
+      "elev": 1382
+    },
+    {
+      "km": 0.7,
+      "elev": 1407
+    },
+    {
+      "km": 1,
+      "elev": 1439
+    },
+    {
+      "km": 1.1,
+      "elev": 1442
+    },
+    {
+      "km": 1.4,
+      "elev": 1431
+    },
+    {
+      "km": 1.6,
+      "elev": 1431
+    },
+    {
+      "km": 1.8,
+      "elev": 1441
+    },
+    {
+      "km": 2.1,
+      "elev": 1438
+    },
+    {
+      "km": 2.3,
+      "elev": 1407
+    },
+    {
+      "km": 2.5,
+      "elev": 1382
+    },
+    {
+      "km": 2.8,
+      "elev": 1347
+    },
+    {
+      "km": 3,
+      "elev": 1310
+    }
+  ]
+}

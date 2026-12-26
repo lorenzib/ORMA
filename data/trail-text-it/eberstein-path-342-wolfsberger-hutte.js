@@ -1,0 +1,18 @@
+// eberstein-path-342-wolfsberger-hutte in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "Alpenverein path 342 from Druckerhütte on the Saualpe, up through woods and open meadows to Wolfsberger Hütte, and back the same way": "il sentiero dell’Alpenverein 342 da Druckerhütte sulla Saualpe, su tra boschi e prati aperti fino a Wolfsberger Hütte, e ritorno per la stessa via",
+  "Alpenverein path 342 from Druckerhütte through woods and open meadows to Wolfsberger Hütte at about 1,824 m: 7.1 km there and back with 439 m of climb, about 3 h 15.": "Il sentiero dell’Alpenverein 342 da Druckerhütte tra boschi e prati aperti fino a Wolfsberger Hütte a circa 1.824 m: 7,1 km andata e ritorno con 439 m di dislivello, circa 3 h 15.",
+  "Start at Druckerhütte: 3.6 km and about 391 m of climbing to Wolfsberger Hütte, then the same way back, about 3 h 15 in all, measured by ORMA.": "Parti da Druckerhütte: 3,6 km e circa 391 m di salita fino a Wolfsberger Hütte, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurate da ORMA.",
+  "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
+  "About 4.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 4,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 2.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+  "The car park at Druckerhütte": "Il parcheggio di Druckerhütte",
+  "A small hut stands on a bare grassy hill with a winding track, above a hazy blue valley": "Un piccolo rifugio su una collina erbosa e spoglia con una strada tortuosa, sopra una valle azzurra velata",
+  "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+  "Start at the car park at Druckerhütte (about 1,488 m), where Alpenverein path 342 begins.": "Parti dal parcheggio di Druckerhütte (circa 1.488 m), dove inizia il sentiero dell’Alpenverein 342.",
+  "Follow the red-white-red signs for Alpenverein path 342 towards Wolfsberger Hütte. It reaches Wolfsberger Hütte (about 1,824 m) after 3.6 km. Come back the same way.": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 342 in direzione Wolfsberger Hütte. Arriva a Wolfsberger Hütte (circa 1.824 m) dopo 3,6 km. Torna per la stessa via.",
+  "Alpenverein 342 signs from Druckerhütte; on to Wolfsberger Hütte; back the same way.": "Segnavia Alpenverein 342 da Druckerhütte; fino a Wolfsberger Hütte; ritorno per la stessa via.",
+  "The Wolfsberger Hütte on the open ridge of the Saualpe, in September": "La Wolfsberger Hütte sulla dorsale aperta della Saualpe, a settembre"
+});

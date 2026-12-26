@@ -40297,6 +40297,270 @@
       "quote": "OpenStreetMap hiking route 14036377 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "fresach-path-1781-palnock": {
+      "url": "https://www.openstreetmap.org/relation/11960977",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Amberg – Palnock",
+      "quote": "ÖAV Villach · Weg 178-1 · -1 Amberg - Palnock",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "reichenau-path-seebachrunde-seebachrunde": {
+      "url": "https://www.openstreetmap.org/relation/13278858",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Waidach",
+      "quote": "Gemeinde Ebene Reichenau · Weg Seebachrunde · Seebachrunde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "lesachtal-path-441-kreuthner-hutte": {
+      "url": "https://www.openstreetmap.org/relation/15488725",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Niedergail – Kreuthner Hütte",
+      "quote": "ÖAV Austria · Weg 441 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "fresach-path-189-gingerhutte": {
+      "url": "https://www.openstreetmap.org/relation/15509292",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mooswald – Gingerhütte",
+      "quote": "ÖAV Villach · Weg 189 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "ferndorf-path-1901-neugartenhutte": {
+      "url": "https://www.openstreetmap.org/relation/15509328",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gschriet – Neugartenhütte",
+      "quote": "ÖAV Villach · Weg 190-1 · -1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "bad-bleiberg-path-288a-schwandnock": {
+      "url": "https://www.openstreetmap.org/relation/15509474",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Kadutschen – Schwandnock",
+      "quote": "ÖAV Villach · Weg 288A ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "weissensee-path-28-naggler-alm": {
+      "url": "https://www.openstreetmap.org/relation/15532556",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Naggl – Naggler Alm",
+      "quote": "ÖAV · Weg 28 · Naggl – Naggler Alm",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "sankt-paul-im-lavanttal-path-336-sternitzkreuz": {
+      "url": "https://www.openstreetmap.org/relation/15590624",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "St. Paul im Lavanttal – Sternitzkreuz",
+      "quote": "Alpenverein Wolfsberg · Weg 336 · Sternitzkreuz – St. Paul im Lavanttal Stift",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "sankt-paul-im-lavanttal-path-336a-unterhaus": {
+      "url": "https://www.openstreetmap.org/relation/15590626",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "St. Paul im Lavanttal – Unterhaus",
+      "quote": "Alpenverein Wolfsberg · Weg 336A ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "wolfsberg-path-334-wolfsberger-hutte": {
+      "url": "https://www.openstreetmap.org/relation/15686432",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gießlhütte – Wolfsberger Hütte",
+      "quote": "ÖAV Wolfsberg · Weg 334 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eberstein-path-342-wolfsberger-hutte": {
+      "url": "https://www.openstreetmap.org/relation/15686494",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Druckerhütte – Wolfsberger Hütte",
+      "quote": "ÖAV Wolfsberg · Weg 342 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "mortschach-path-152-glocknerblick": {
+      "url": "https://www.openstreetmap.org/relation/16086721",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sadnighaus – Glocknerblick",
+      "quote": "ÖAV Grosskirchheim · Weg 152 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eberstein-path-5d-speikkogel": {
+      "url": "https://www.openstreetmap.org/relation/16546387",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pöllinger Hütte – Speikkogel",
+      "quote": "ÖAV Wolfsberg · Weg 5d ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eisenkappel-vellach-path-627-zingerc": {
+      "url": "https://www.openstreetmap.org/relation/16758303",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Trögern – Žingerc",
+      "quote": "ÖTK Sektion Südkärnten · Weg 627 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eberstein-path-339-felsenkreuz": {
+      "url": "https://www.openstreetmap.org/relation/16804941",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gasthaus Jauntalblick – Felsenkreuz",
+      "quote": "ÖAV Wolfsberg · Weg 339 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "feistritz-im-rosental-path-660-oreinzasattel": {
+      "url": "https://www.openstreetmap.org/relation/16833914",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sinacher Straße, Feistritz im Rosental – Oreinzasattel",
+      "quote": "ÖAV Klagenfurt · Weg 660 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
+      "url": "https://www.openstreetmap.org/relation/1721130",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tröpolach – Kirche St. Leonhard",
+      "quote": "TIB Stadtgemeinde Hermagor - Pressegger See · Weg 27 · Tröpolach - Kirche St. Leonhard",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
+      "url": "https://www.openstreetmap.org/relation/1951075",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bricciusweg – Kachlmoor",
+      "quote": "Nationalpark Hohe Tauern · Weg Naturlehrweg Gößnitzfall - Kachlmoor · Naturlehrweg Gößnitzfall - Kachlmoor",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "bad-kleinkirchheim-path-1591-falkertscharte": {
+      "url": "https://www.openstreetmap.org/relation/19381340",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Falkertsee – Falkertscharte",
+      "quote": "Österreichischer Alpenverein Sektion Feldkirchen · Weg 1591 · Falkertsee – Falkertscharte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "huttenberg-path-g-geierkogel": {
+      "url": "https://www.openstreetmap.org/relation/179843",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Klippitztörl – Geierkogel",
+      "quote": "Wolfsberg · Weg G · Geierkogelrunde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "sankt-paul-im-lavanttal-path-335-eis": {
+      "url": "https://www.openstreetmap.org/relation/282406",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "St. Martin – Eis",
+      "quote": "Alpenverein Wolfsberg · Weg 335 · St. Martin – ehemaliger Bhf. Eis/Ruden",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "mortschach-path-151-schobertorl": {
+      "url": "https://www.openstreetmap.org/relation/3787162",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sadnighaus – Schobertörl",
+      "quote": "ÖAV Grosskirchheim · Weg 151 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "malta-path-557-stubeck": {
+      "url": "https://www.openstreetmap.org/relation/3984590",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Maltaberg – Stubeck",
+      "quote": "ÖAV Gmünd · Weg 557 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "malta-path-555-frido-kordon-hutte": {
+      "url": "https://www.openstreetmap.org/relation/4017522",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Maltaberg – Frido-Kordon-Hütte",
+      "quote": "ÖAV · Weg 555 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "klagenfurt-am-worthersee-path-44-predigtstuhl": {
+      "url": "https://www.openstreetmap.org/relation/4834647",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Klagenfurt-St. Ruprecht – Predigtstuhl",
+      "quote": "Stadtgarten Klagenfurt · Weg 44 · Zwanzigerberg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "mallnitz-path-521-auernigbodenhutte": {
+      "url": "https://www.openstreetmap.org/relation/5171950",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mallnitz-Seebachtal – Auernigbodenhütte",
+      "quote": "ÖAV Mallnitz · Weg 521 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "eisenkappel-vellach-path-645-preverniksattel": {
+      "url": "https://www.openstreetmap.org/relation/5575465",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Rechberg – Preverniksattel",
+      "quote": "ÖTK · Weg 645 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "albeck-path-14-schloss-albeck-gurk": {
+      "url": "https://www.openstreetmap.org/relation/6190635",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sirnitz – Gurk",
+      "quote": "Gemeinde Sirnitz · Weg 14 · Kneippweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-18-brusn-brunnl": {
+      "url": "https://www.openstreetmap.org/relation/8335381",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pressegger See – Brusn-Brünnl",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 18 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-12-pressegger-see": {
+      "url": "https://www.openstreetmap.org/relation/8336481",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hermagor – Pressegger See",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 12 · Hermagor - Khünburg - Pressegger See",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-72-micheldorf": {
+      "url": "https://www.openstreetmap.org/relation/8337595",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Obervellach – Micheldorf",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 72 · Waldweg Egg - Obervellach",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "hermagor-pressegger-see-path-10-radnig": {
+      "url": "https://www.openstreetmap.org/relation/8343374",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hermagor – Radnig",
+      "quote": "TIB Stadtgemeinde Hermagor-Pressegger See · Weg 10 · Hermagor - Radnig",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
+    },
+    "keutschach-am-see-path-w17-pyramidenkogel": {
+      "url": "https://www.openstreetmap.org/relation/10955042",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Reifnitz – Pyramidenkogel",
+      "quote": "Wörthersee Tourismus · Weg W17 · Pyramidenkogelweg Reifnitz",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T13:30:00.000Z"
     }
   }
 }

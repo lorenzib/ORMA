@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lesachtal-path-441-kreuthner-hutte",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.1,
+    "ascentM": 403,
+    "highestPointM": 1465,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.678054,
+    "lng": 12.836491,
+    "label": "Niedergail, where Alpenverein path 441 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Kreuthner Hütte from Niedergail": "Kreuthner Hütte da Niedergail",
+    "Niedergail, where Alpenverein path 441 begins": "Niedergail, dove inizia il sentiero dell’Alpenverein 441",
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

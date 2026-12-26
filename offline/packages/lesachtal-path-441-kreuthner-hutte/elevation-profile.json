@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lesachtal-path-441-kreuthner-hutte",
+  "distanceKm": 10.1,
+  "ascentM": 403,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1126
+    },
+    {
+      "km": 0.8,
+      "elev": 1129
+    },
+    {
+      "km": 1.5,
+      "elev": 1200
+    },
+    {
+      "km": 2.3,
+      "elev": 1240
+    },
+    {
+      "km": 3.1,
+      "elev": 1316
+    },
+    {
+      "km": 3.9,
+      "elev": 1369
+    },
+    {
+      "km": 4.6,
+      "elev": 1418
+    },
+    {
+      "km": 5.1,
+      "elev": 1465
+    },
+    {
+      "km": 5.3,
+      "elev": 1437
+    },
+    {
+      "km": 6,
+      "elev": 1385
+    },
+    {
+      "km": 6.8,
+      "elev": 1320
+    },
+    {
+      "km": 7.5,
+      "elev": 1282
+    },
+    {
+      "km": 8.3,
+      "elev": 1222
+    },
+    {
+      "km": 9.1,
+      "elev": 1148
+    },
+    {
+      "km": 9.3,
+      "elev": 1120
+    },
+    {
+      "km": 9.8,
+      "elev": 1132
+    },
+    {
+      "km": 10.1,
+      "elev": 1126
+    }
+  ]
+}

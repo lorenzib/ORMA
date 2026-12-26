@@ -227,6 +227,23 @@
       }
     },
     {
+      "id": "albeck-path-14-schloss-albeck-gurk",
+      "approvedReviewId": "commons-albeck-path-14-schloss-albeck-gurk-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/albeck-path-14-schloss-albeck-gurk.jpg",
+        "heroImage": "images/trails/albeck-path-14-schloss-albeck-gurk.jpg",
+        "imageAlt": "Tall carved wooden figures stand on a green lawn, with a pale manor house and spruce woods behind",
+        "imageCredit": "Wooden sculptures in front of Schloss Albeck, on the walk, in August",
+        "imageCreditText": "Wooden sculptures in front of Schloss Albeck, on the walk, in August by Niki.L",
+        "imageCreator": "Niki.L",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Albeck_Holzskulpturen.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "albiano-biotopo-monte-barco",
       "approvedReviewId": "orma-route-map-albiano-biotopo-monte-barco",
       "approvedAt": "2026-12-14T16:00:00.000Z",
@@ -8438,6 +8455,40 @@
       }
     },
     {
+      "id": "bad-bleiberg-path-288a-schwandnock",
+      "approvedReviewId": "commons-bad-bleiberg-path-288a-schwandnock-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bad-bleiberg-path-288a-schwandnock.jpg",
+        "heroImage": "images/trails/bad-bleiberg-path-288a-schwandnock.jpg",
+        "imageAlt": "A faint path crosses pale stones under sparse pines and spruces",
+        "imageCredit": "A path across an overgrown scree slope on the Bleiberger Erzberg, near the walk, in July",
+        "imageCreditText": "A path across an overgrown scree slope on the Bleiberger Erzberg, near the walk, in July by TheRunnerUp",
+        "imageCreator": "TheRunnerUp",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:BleibergerErzberg23.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bad-kleinkirchheim-path-1591-falkertscharte",
+      "approvedReviewId": "commons-bad-kleinkirchheim-path-1591-falkertscharte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bad-kleinkirchheim-path-1591-falkertscharte.jpg",
+        "heroImage": "images/trails/bad-kleinkirchheim-path-1591-falkertscharte.jpg",
+        "imageAlt": "A thin path winds down a green valley between rocky slopes, with rounded hills behind",
+        "imageCredit": "The path below the Falkert, in August",
+        "imageCreditText": "The path below the Falkert, in August by emax",
+        "imageCreator": "emax",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Descending_path_from_Falkert_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "barcis-cai-974a-san-daniele-del-monte",
       "approvedReviewId": "commons-barcis-cai-974a-san-daniele-del-monte-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -12989,6 +13040,57 @@
       }
     },
     {
+      "id": "eberstein-path-339-felsenkreuz",
+      "approvedReviewId": "commons-eberstein-path-339-felsenkreuz-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eberstein-path-339-felsenkreuz.jpg",
+        "heroImage": "images/trails/eberstein-path-339-felsenkreuz.jpg",
+        "imageAlt": "A mossy old stone with a carved letter stands at the edge of a spruce wood",
+        "imageCredit": "A boundary stone from 1810 beside the path, in July",
+        "imageCreditText": "A boundary stone from 1810 beside the path, in July by Niki.L",
+        "imageCreator": "Niki.L",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grenzstein_N%C3%A4he_Sapotnigofen_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eberstein-path-342-wolfsberger-hutte",
+      "approvedReviewId": "commons-eberstein-path-342-wolfsberger-hutte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eberstein-path-342-wolfsberger-hutte.jpg",
+        "heroImage": "images/trails/eberstein-path-342-wolfsberger-hutte.jpg",
+        "imageAlt": "A small hut stands on a bare grassy hill with a winding track, above a hazy blue valley",
+        "imageCredit": "The Wolfsberger Hütte on the open ridge of the Saualpe, in September",
+        "imageCreditText": "The Wolfsberger Hütte on the open ridge of the Saualpe, in September by Johann Jaritz",
+        "imageCreator": "Johann Jaritz",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wolfsberg_Lading_Saualpe_Wolfsberger_H%C3%BCtte_W-Ansicht_03092019_7110.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eberstein-path-5d-speikkogel",
+      "approvedReviewId": "commons-eberstein-path-5d-speikkogel-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eberstein-path-5d-speikkogel.jpg",
+        "heroImage": "images/trails/eberstein-path-5d-speikkogel.jpg",
+        "imageAlt": "Three walkers with rucksacks follow a narrow path across a broad grassy ridge under grey clouds",
+        "imageCredit": "The path over the open ridge of the Saualpe, near the walk, in July",
+        "imageCreditText": "The path over the open ridge of the Saualpe, near the walk, in July by Niki.L",
+        "imageCreator": "Niki.L",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wandern_Saualpe_Gro%C3%9FerSauofen.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "eggental-cinema-steineggerhof",
       "approvedReviewId": "orma-route-map-eggental-cinema-steineggerhof",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -13317,6 +13419,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Biotop_Raier_Moos_-_Biotopo_Pal%C3%B9_Raier.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eisenkappel-vellach-path-627-zingerc",
+      "approvedReviewId": "commons-eisenkappel-vellach-path-627-zingerc-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eisenkappel-vellach-path-627-zingerc.jpg",
+        "heroImage": "images/trails/eisenkappel-vellach-path-627-zingerc.jpg",
+        "imageAlt": "A pale rocky mountain rises above dark wooded hills under a clear blue sky",
+        "imageCredit": "The Tolsta Košuta seen from Trögern, at the walk, in September",
+        "imageCreditText": "The Tolsta Košuta seen from Trögern, at the walk, in September by Ajznponar",
+        "imageCreator": "Ajznponar",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tolsta_Kosuta,_view_from_Korte_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eisenkappel-vellach-path-645-preverniksattel",
+      "approvedReviewId": "commons-eisenkappel-vellach-path-645-preverniksattel-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eisenkappel-vellach-path-645-preverniksattel.jpg",
+        "heroImage": "images/trails/eisenkappel-vellach-path-645-preverniksattel.jpg",
+        "imageAlt": "White buildings with steep grey roofs stand around a big tree, with a rocky wooded hill behind",
+        "imageCredit": "The old castle at Rechberg, near the start of the walk, in August",
+        "imageCreditText": "The old castle at Rechberg, near the start of the walk, in August by Gugganij",
+        "imageCreator": "Gugganij",
+        "imageLicence": "CC BY-SA 3.0 AT",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schloss_Rechberg_20120828_163245.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -15394,6 +15530,23 @@
       }
     },
     {
+      "id": "feistritz-im-rosental-path-660-oreinzasattel",
+      "approvedReviewId": "commons-feistritz-im-rosental-path-660-oreinzasattel-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/feistritz-im-rosental-path-660-oreinzasattel.jpg",
+        "heroImage": "images/trails/feistritz-im-rosental-path-660-oreinzasattel.jpg",
+        "imageAlt": "Two gravel tracks covered in brown leaves split around young spruces and a yellow signpost",
+        "imageCredit": "The fork in the track at the Oreinzasattel, in October",
+        "imageCreditText": "The fork in the track at the Oreinzasattel, in October by Schreckgespenst",
+        "imageCreator": "Schreckgespenst",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Oreinzasattel.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "feltre-cai-resistenza",
       "approvedReviewId": "commons-feltre-cai-resistenza-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -15427,6 +15580,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "ferndorf-path-1901-neugartenhutte",
+      "approvedReviewId": "commons-ferndorf-path-1901-neugartenhutte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ferndorf-path-1901-neugartenhutte.jpg",
+        "heroImage": "images/trails/ferndorf-path-1901-neugartenhutte.jpg",
+        "imageAlt": "A sunlit grassy slope with spruces drops towards a long blue lake and a wide valley",
+        "imageCredit": "The view from the path over the Millstätter See and the Drau valley, in August",
+        "imageCreditText": "The view from the path over the Millstätter See and the Drau valley, in August by Schreckgespenst",
+        "imageCreator": "Schreckgespenst",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Millst%C3%A4tter_See-R%C3%BCcken.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -16242,6 +16412,40 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "fresach-path-1781-palnock",
+      "approvedReviewId": "commons-fresach-path-1781-palnock-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fresach-path-1781-palnock.jpg",
+        "heroImage": "images/trails/fresach-path-1781-palnock.jpg",
+        "imageAlt": "A rounded grassy summit rises above dark spruce woods, with a dry meadow and larches in front",
+        "imageCredit": "The Palnock seen from the Verditz Alm, in September",
+        "imageCreditText": "The Palnock seen from the Verditz Alm, in September by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Verditz_Alm_(1900_m_%C3%BC.A.)_Nockberge,_K%C3%A4rnten_04.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fresach-path-189-gingerhutte",
+      "approvedReviewId": "commons-fresach-path-189-gingerhutte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fresach-path-189-gingerhutte.jpg",
+        "heroImage": "images/trails/fresach-path-189-gingerhutte.jpg",
+        "imageAlt": "A small wooden hut stands on a steep open slope beside two tall spruces, with blue mountains behind",
+        "imageCredit": "The Gingerhütte on the Mirnock, in August",
+        "imageCreditText": "The Gingerhütte on the Mirnock, in August by Schreckgespenst",
+        "imageCreator": "Schreckgespenst",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gingerh%C3%BCtte_2.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -20894,6 +21098,23 @@
       }
     },
     {
+      "id": "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor",
+      "approvedReviewId": "commons-heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor.jpg",
+        "heroImage": "images/trails/heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor.jpg",
+        "imageAlt": "White water runs over rocks between spruces, with a stony path along the bank",
+        "imageCredit": "A mountain stream near the walk at Heiligenblut, in August",
+        "imageCreditText": "A mountain stream near the walk at Heiligenblut, in August by Augustinzhang",
+        "imageCreator": "Augustinzhang",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:IMG_HEILIGENBLUT_9637.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "heiligenblut-apriach-rundweg",
       "approvedReviewId": "orma-route-map-heiligenblut-apriach-rundweg",
       "approvedAt": "2026-12-16T18:00:00.000Z",
@@ -20939,6 +21160,108 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Gro%C3%9Fglockner_(2).JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hermagor-pressegger-see-path-10-radnig",
+      "approvedReviewId": "commons-hermagor-pressegger-see-path-10-radnig-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hermagor-pressegger-see-path-10-radnig.jpg",
+        "heroImage": "images/trails/hermagor-pressegger-see-path-10-radnig.jpg",
+        "imageAlt": "A small town lies in a green valley below a row of steep wooded mountains",
+        "imageCredit": "Hermagor in the Gailtal, where the walk starts, in October",
+        "imageCreditText": "Hermagor in the Gailtal, where the walk starts, in October by Markus Wurzer",
+        "imageCreator": "Markus Wurzer",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_Hermagor1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hermagor-pressegger-see-path-12-pressegger-see",
+      "approvedReviewId": "commons-hermagor-pressegger-see-path-12-pressegger-see-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hermagor-pressegger-see-path-12-pressegger-see.jpg",
+        "heroImage": "images/trails/hermagor-pressegger-see-path-12-pressegger-see.jpg",
+        "imageAlt": "Reeds frame a small bay of a calm blue lake, with a red canoe on the bank and mountains behind",
+        "imageCredit": "The Pressegger See, where the walk ends, in May",
+        "imageCreditText": "The Pressegger See, where the walk ends, in May by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pressegger_See_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hermagor-pressegger-see-path-18-brusn-brunnl",
+      "approvedReviewId": "commons-hermagor-pressegger-see-path-18-brusn-brunnl-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hermagor-pressegger-see-path-18-brusn-brunnl.jpg",
+        "heroImage": "images/trails/hermagor-pressegger-see-path-18-brusn-brunnl.jpg",
+        "imageAlt": "Dark spruce tops open onto a wide green valley with villages, below a long mountain chain",
+        "imageCredit": "The Gailtal seen from the Khünburg ruin, near the walk, in June",
+        "imageCreditText": "The Gailtal seen from the Khünburg ruin, near the walk, in June by Muck",
+        "imageCreator": "Muck",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bergfried_Burgruine_Kh%C3%BCnburg-Panorama_S%C3%BCdwest.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hermagor-pressegger-see-path-27-kirche-st-leonhard",
+      "approvedReviewId": "commons-hermagor-pressegger-see-path-27-kirche-st-leonhard-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hermagor-pressegger-see-path-27-kirche-st-leonhard.jpg",
+        "heroImage": "images/trails/hermagor-pressegger-see-path-27-kirche-st-leonhard.jpg",
+        "imageAlt": "A narrow paved path runs beside green fields towards a village with a pointed church tower",
+        "imageCredit": "The cycle path near Tröpolach, close to the walk, in August",
+        "imageCreditText": "The cycle path near Tröpolach, close to the walk, in August by Codas",
+        "imageCreator": "Codas",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gailtal_Radweg_near_Tr%C3%B6polach.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hermagor-pressegger-see-path-72-micheldorf",
+      "approvedReviewId": "commons-hermagor-pressegger-see-path-72-micheldorf-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hermagor-pressegger-see-path-72-micheldorf.jpg",
+        "heroImage": "images/trails/hermagor-pressegger-see-path-72-micheldorf.jpg",
+        "imageAlt": "Low grassy mounds lie in front of a spruce wood, with a rocky mountain behind",
+        "imageCredit": "The burial mounds of the Eggforst, beside the path, in April",
+        "imageCreditText": "The burial mounds of the Eggforst, beside the path, in April by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%BCgelgr%C3%A4berfeld_Eggforst_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "huttenberg-path-g-geierkogel",
+      "approvedReviewId": "commons-huttenberg-path-g-geierkogel-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/huttenberg-path-g-geierkogel.jpg",
+        "heroImage": "images/trails/huttenberg-path-g-geierkogel.jpg",
+        "imageAlt": "Three walkers follow a stony path beside a wooden fence along a grassy ridge under a blue sky",
+        "imageCredit": "The ridge of the Geierkogel on the Saualpe, in July",
+        "imageCreditText": "The ridge of the Geierkogel on the Saualpe, in July by Niki.L",
+        "imageCreator": "Niki.L",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Geierkogel_Saualpe_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -24390,6 +24713,23 @@
       }
     },
     {
+      "id": "keutschach-am-see-path-w17-pyramidenkogel",
+      "approvedReviewId": "commons-keutschach-am-see-path-w17-pyramidenkogel-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/keutschach-am-see-path-w17-pyramidenkogel.jpg",
+        "heroImage": "images/trails/keutschach-am-see-path-w17-pyramidenkogel.jpg",
+        "imageAlt": "A long blue lake winds between wooded hills towards a distant town",
+        "imageCredit": "The Wörthersee from the old lookout tower on the Pyramidenkogel, in September",
+        "imageCreditText": "The Wörthersee from the old lookout tower on the Pyramidenkogel, in September by Florian Fuchs",
+        "imageCreator": "Florian Fuchs",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_ehemaligen_Aussichtsturm_am_Pyramidenkogel_Richtung_Klagenfurt.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "kiens-hoefeweg-st-sigmund",
       "approvedReviewId": "orma-route-map-kiens-hoefeweg-st-sigmund",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -24498,6 +24838,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "klagenfurt-am-worthersee-path-44-predigtstuhl",
+      "approvedReviewId": "commons-klagenfurt-am-worthersee-path-44-predigtstuhl-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/klagenfurt-am-worthersee-path-44-predigtstuhl.jpg",
+        "heroImage": "images/trails/klagenfurt-am-worthersee-path-44-predigtstuhl.jpg",
+        "imageAlt": "A wide plain with fields, ponds and town buildings stretches to blue hills, seen from a wooded edge",
+        "imageCredit": "The view over Klagenfurt from the Predigtstuhl, in May",
+        "imageCreditText": "The view over Klagenfurt from the Predigtstuhl, in May by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_Predigtstuhl_711m_nach_Klagenfurt_Nord.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -25390,6 +25747,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lesachtal-path-441-kreuthner-hutte",
+      "approvedReviewId": "commons-lesachtal-path-441-kreuthner-hutte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lesachtal-path-441-kreuthner-hutte.jpg",
+        "heroImage": "images/trails/lesachtal-path-441-kreuthner-hutte.jpg",
+        "imageAlt": "A roofed wooden hay rack stands at the edge of a flowering meadow, below tall spruce woods",
+        "imageCredit": "An old hay barn at Niedergail in the Lesachtal, where the walk starts, in June",
+        "imageCreditText": "An old hay barn at Niedergail in the Lesachtal, where the walk starts, in June by Johann Jaritz",
+        "imageCreator": "Johann Jaritz",
+        "imageLicence": "CC BY-SA 3.0 AT",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Liesing_Niedergail_3_Peintnerhof_Eadahaeusl_13062014_011.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -40632,6 +41006,57 @@
       }
     },
     {
+      "id": "mallnitz-path-521-auernigbodenhutte",
+      "approvedReviewId": "commons-mallnitz-path-521-auernigbodenhutte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mallnitz-path-521-auernigbodenhutte.jpg",
+        "heroImage": "images/trails/mallnitz-path-521-auernigbodenhutte.jpg",
+        "imageAlt": "A calm stream runs through a flat valley with golden larches, below snowy peaks",
+        "imageCredit": "The Seebachtal and the Ankogel near Mallnitz, in October",
+        "imageCreditText": "The Seebachtal and the Ankogel near Mallnitz, in October by Uoaei1",
+        "imageCreator": "Uoaei1",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mallnitz_Seebachtal_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "malta-path-555-frido-kordon-hutte",
+      "approvedReviewId": "commons-malta-path-555-frido-kordon-hutte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/malta-path-555-frido-kordon-hutte.jpg",
+        "heroImage": "images/trails/malta-path-555-frido-kordon-hutte.jpg",
+        "imageAlt": "A stony track with a grassy middle strip leads to a gate below tall spruces",
+        "imageCredit": "A track beside the walk on the Maltaberg, in August",
+        "imageCreditText": "A track beside the walk on the Maltaberg, in August by HermannSchachner",
+        "imageCreator": "HermannSchachner",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pohlia_annotina_(b,_133038-465840)_8680.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "malta-path-557-stubeck",
+      "approvedReviewId": "commons-malta-path-557-stubeck-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/malta-path-557-stubeck.jpg",
+        "heroImage": "images/trails/malta-path-557-stubeck.jpg",
+        "imageAlt": "A wooden cross stands on a pile of flat stones on a grassy summit under broken clouds",
+        "imageCredit": "The summit cross on the Stubeck, in July",
+        "imageCreditText": "The summit cross on the Stubeck, in July by MPhernambucq",
+        "imageCreator": "MPhernambucq",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Top_of_Stubeck_mountain.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "maranza-boschi-della-maranza",
       "approvedReviewId": "commons-maranza-boschi-della-maranza-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -41446,6 +41871,40 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascata_Zompo_Lo_Schioppo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mortschach-path-151-schobertorl",
+      "approvedReviewId": "commons-mortschach-path-151-schobertorl-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mortschach-path-151-schobertorl.jpg",
+        "heroImage": "images/trails/mortschach-path-151-schobertorl.jpg",
+        "imageAlt": "A small stream loops across a bright green marsh with a wooden hut, below dark spruce woods",
+        "imageCredit": "The Astener Moos in the Astental, beside the path, in July",
+        "imageCreditText": "The Astener Moos in the Astental, beside the path, in July by Enzo irnfried",
+        "imageCreator": "Enzo irnfried",
+        "imageLicence": "CC BY-SA 3.0 AT",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Astener_moos.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mortschach-path-152-glocknerblick",
+      "approvedReviewId": "commons-mortschach-path-152-glocknerblick-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mortschach-path-152-glocknerblick.jpg",
+        "heroImage": "images/trails/mortschach-path-152-glocknerblick.jpg",
+        "imageAlt": "Autumn larches cover both sides of a grassy valley with two small wooden huts",
+        "imageCredit": "The Astental seen from the Sadnighaus, where the walk starts, in October",
+        "imageCreditText": "The Astental seen from the Sadnighaus, where the walk starts, in October by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_Sadnighaus_(1880_m_%C3%BC.A),_Richtung_Gro%C3%9Fkirchheim,_K%C3%A4rnten.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -66736,6 +67195,23 @@
       }
     },
     {
+      "id": "reichenau-path-seebachrunde-seebachrunde",
+      "approvedReviewId": "commons-reichenau-path-seebachrunde-seebachrunde-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/reichenau-path-seebachrunde-seebachrunde.jpg",
+        "heroImage": "images/trails/reichenau-path-seebachrunde-seebachrunde.jpg",
+        "imageAlt": "A clear shallow stream runs between leafy trees and green banks",
+        "imageCredit": "The Seebach near the loop at Ebene Reichenau, in August",
+        "imageCreditText": "The Seebach near the loop at Ebene Reichenau, in August by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Seebach_Flie%C3%9Fgew%C3%A4sser_in_der_Gemeinde_Ebene_Reichenau,_K%C3%A4rnten,_Austria.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "rendena-ciclabile-javre-dare-vigo-pelugo",
       "approvedReviewId": "commons-rendena-ciclabile-javre-dare-vigo-pelugo-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -67739,6 +68215,57 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "sankt-paul-im-lavanttal-path-335-eis",
+      "approvedReviewId": "commons-sankt-paul-im-lavanttal-path-335-eis-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-paul-im-lavanttal-path-335-eis.jpg",
+        "heroImage": "images/trails/sankt-paul-im-lavanttal-path-335-eis.jpg",
+        "imageAlt": "A white church with a red spire stands among farmhouses, blossoming trees and green slopes",
+        "imageCredit": "St. Martin in the Granitztal, where the walk starts, in May",
+        "imageCreditText": "St. Martin in the Granitztal, where the walk starts, in May by Johann Jaritz",
+        "imageCreator": "Johann Jaritz",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sankt_Paul_Sankt_Martin_10052008_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-paul-im-lavanttal-path-336-sternitzkreuz",
+      "approvedReviewId": "commons-sankt-paul-im-lavanttal-path-336-sternitzkreuz-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-paul-im-lavanttal-path-336-sternitzkreuz.jpg",
+        "heroImage": "images/trails/sankt-paul-im-lavanttal-path-336-sternitzkreuz.jpg",
+        "imageAlt": "A large white abbey with grey roofs stands above a formal garden, with wooded hills behind",
+        "imageCredit": "St. Paul Abbey and its baroque garden, near the start of the walk, in July",
+        "imageCreditText": "St. Paul Abbey and its baroque garden, near the start of the walk, in July by Palmburg",
+        "imageCreator": "Palmburg",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stift_St._Paul_mit_Barockgarten.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-paul-im-lavanttal-path-336a-unterhaus",
+      "approvedReviewId": "commons-sankt-paul-im-lavanttal-path-336a-unterhaus-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-paul-im-lavanttal-path-336a-unterhaus.jpg",
+        "heroImage": "images/trails/sankt-paul-im-lavanttal-path-336a-unterhaus.jpg",
+        "imageAlt": "A white abbey with a red-roofed garden pavilion stands behind a hedge and a fenced meadow",
+        "imageCredit": "St. Paul Abbey from the south, beside the path, in August",
+        "imageCreditText": "St. Paul Abbey from the south, beside the path, in August by Jacquesverlaeken",
+        "imageCreator": "Jacquesverlaeken",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stift_St_Paul_K%C3%A4rnten_220.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -79959,6 +80486,23 @@
       }
     },
     {
+      "id": "weissensee-path-28-naggler-alm",
+      "approvedReviewId": "commons-weissensee-path-28-naggler-alm-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/weissensee-path-28-naggler-alm.jpg",
+        "heroImage": "images/trails/weissensee-path-28-naggler-alm.jpg",
+        "imageAlt": "A green meadow slopes down to a long blue lake between wooded mountains",
+        "imageCredit": "The Weissensee seen from Naggl, at the start of the walk, in September",
+        "imageCreditText": "The Weissensee seen from Naggl, at the start of the walk, in September by Mfchris84",
+        "imageCreator": "Mfchris84",
+        "imageLicence": "CC0 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weissensee_Richtung_Ronacherfelsen_und_Ostufer_von_Naggl_aus_(2021-09).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "weissensee-slow-trail",
       "approvedReviewId": "commons-weissensee-slow-trail-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -80535,6 +81079,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Obernberger_See_-BT-_06.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "wolfsberg-path-334-wolfsberger-hutte",
+      "approvedReviewId": "commons-wolfsberg-path-334-wolfsberger-hutte-on-route",
+      "approvedAt": "2026-12-24T13:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wolfsberg-path-334-wolfsberger-hutte.jpg",
+        "heroImage": "images/trails/wolfsberg-path-334-wolfsberger-hutte.jpg",
+        "imageAlt": "A stone mountain hut with red and white shutters stands on open grass beside a gravel track",
+        "imageCredit": "The Wolfsberger Hütte on the Saualpe, in September",
+        "imageCreditText": "The Wolfsberger Hütte on the Saualpe, in September by Johann Jaritz",
+        "imageCreator": "Johann Jaritz",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wolfsberg_Lading_Saualpe_Wolfsberger_H%C3%BCtte_SW-Ansicht_03092019_7122.jpg",
         "imageSourceType": "licensed-source"
       }
     },

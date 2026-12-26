@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sankt-paul-im-lavanttal-path-336a-unterhaus",
+  "distanceKm": 5.7,
+  "ascentM": 301,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 404
+    },
+    {
+      "km": 0.4,
+      "elev": 443
+    },
+    {
+      "km": 0.9,
+      "elev": 500
+    },
+    {
+      "km": 1.3,
+      "elev": 555
+    },
+    {
+      "km": 1.7,
+      "elev": 593
+    },
+    {
+      "km": 2.2,
+      "elev": 628
+    },
+    {
+      "km": 2.6,
+      "elev": 666
+    },
+    {
+      "km": 2.8,
+      "elev": 708
+    },
+    {
+      "km": 3,
+      "elev": 686
+    },
+    {
+      "km": 3.4,
+      "elev": 629
+    },
+    {
+      "km": 3.8,
+      "elev": 603
+    },
+    {
+      "km": 4.2,
+      "elev": 570
+    },
+    {
+      "km": 4.7,
+      "elev": 535
+    },
+    {
+      "km": 5.1,
+      "elev": 449
+    },
+    {
+      "km": 5.5,
+      "elev": 406
+    },
+    {
+      "km": 5.6,
+      "elev": 404
+    },
+    {
+      "km": 5.7,
+      "elev": 404
+    }
+  ]
+}

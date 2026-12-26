@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bad-bleiberg-path-288a-schwandnock",
+  "distanceKm": 11.4,
+  "ascentM": 752,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 895
+    },
+    {
+      "km": 0.9,
+      "elev": 1154
+    },
+    {
+      "km": 1.7,
+      "elev": 1322
+    },
+    {
+      "km": 2.6,
+      "elev": 1351
+    },
+    {
+      "km": 3.5,
+      "elev": 1453
+    },
+    {
+      "km": 4.3,
+      "elev": 1406
+    },
+    {
+      "km": 5.2,
+      "elev": 1401
+    },
+    {
+      "km": 5.7,
+      "elev": 1502
+    },
+    {
+      "km": 5.9,
+      "elev": 1457
+    },
+    {
+      "km": 6.8,
+      "elev": 1389
+    },
+    {
+      "km": 7.6,
+      "elev": 1439
+    },
+    {
+      "km": 8.5,
+      "elev": 1432
+    },
+    {
+      "km": 9.4,
+      "elev": 1324
+    },
+    {
+      "km": 10.2,
+      "elev": 1219
+    },
+    {
+      "km": 11.1,
+      "elev": 962
+    },
+    {
+      "km": 11.4,
+      "elev": 895
+    }
+  ]
+}

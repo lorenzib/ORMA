@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eisenkappel-vellach-path-645-preverniksattel",
+  "distanceKm": 12.1,
+  "ascentM": 695,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 515
+    },
+    {
+      "km": 1,
+      "elev": 604
+    },
+    {
+      "km": 1.9,
+      "elev": 684
+    },
+    {
+      "km": 2.8,
+      "elev": 772
+    },
+    {
+      "km": 3.7,
+      "elev": 931
+    },
+    {
+      "km": 4.6,
+      "elev": 1042
+    },
+    {
+      "km": 5.5,
+      "elev": 1138
+    },
+    {
+      "km": 6,
+      "elev": 1182
+    },
+    {
+      "km": 6.3,
+      "elev": 1133
+    },
+    {
+      "km": 7.2,
+      "elev": 1075
+    },
+    {
+      "km": 8.1,
+      "elev": 977
+    },
+    {
+      "km": 9,
+      "elev": 824
+    },
+    {
+      "km": 9.9,
+      "elev": 704
+    },
+    {
+      "km": 10.9,
+      "elev": 616
+    },
+    {
+      "km": 11.8,
+      "elev": 523
+    },
+    {
+      "km": 12.1,
+      "elev": 515
+    }
+  ]
+}

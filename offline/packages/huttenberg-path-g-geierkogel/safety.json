@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "huttenberg-path-g-geierkogel",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 287,
+    "highestPointM": 1905,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 46.936696,
+    "lng": 14.674143,
+    "label": "Klippitztörl, where Alpenverein path G begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.",
+    "About 8.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Geierkogel from Klippitztörl": "Geierkogel da Klippitztörl",
+    "Klippitztörl, where Alpenverein path G begins": "Klippitztörl, dove inizia il sentiero dell’Alpenverein G",
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
+    "About 8.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 8,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

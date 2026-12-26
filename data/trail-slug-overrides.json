@@ -25616,6 +25616,171 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "fresach-path-1781-palnock": {
+      "name": "Palnock from Amberg",
+      "slug": "palnock-amberg",
+      "gloss": "Alpenverein path 178-1 from Amberg on the Mirnock, above the Drau valley, up through woods and clearings to Palnock, and back the same way"
+    },
+    "reichenau-path-seebachrunde-seebachrunde": {
+      "name": "Seebachrunde from Waidach",
+      "slug": "seebachrunde-waidach",
+      "gloss": "the “Seebachrunde” trail, a loop from Waidach through woods and open meadows and back to the start"
+    },
+    "lesachtal-path-441-kreuthner-hutte": {
+      "name": "Kreuthner Hütte from Niedergail",
+      "slug": "kreuthner-hutte-niedergail",
+      "gloss": "Alpenverein path 441 from Niedergail in the Lesachtal, up through woods and open meadows to Kreuthner Hütte, and back the same way"
+    },
+    "fresach-path-189-gingerhutte": {
+      "name": "Gingerhütte from Mooswald",
+      "slug": "gingerhutte-mooswald",
+      "gloss": "Alpenverein path 189 from Mooswald on the Mirnock, above the Drau valley, up through woods and clearings to Gingerhütte, and back the same way"
+    },
+    "ferndorf-path-1901-neugartenhutte": {
+      "name": "Neugartenhütte from Gschriet",
+      "slug": "neugartenhutte-gschriet",
+      "gloss": "Alpenverein path 190-1 from Gschriet on the Mirnock, above the Drau valley, up through woods and open meadows to Neugartenhütte, and back the same way"
+    },
+    "bad-bleiberg-path-288a-schwandnock": {
+      "name": "Schwandnock from Kadutschen",
+      "slug": "schwandnock-kadutschen",
+      "gloss": "Alpenverein path 288A from Kadutschen above Bad Bleiberg, up through woods and clearings, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock, and back the same way"
+    },
+    "weissensee-path-28-naggler-alm": {
+      "name": "Naggler Alm from Naggl",
+      "slug": "naggler-alm-naggl",
+      "gloss": "Alpenverein path 28 from Naggl by the Weissensee, up through woods and clearings to Naggler Alm, and back the same way"
+    },
+    "sankt-paul-im-lavanttal-path-336-sternitzkreuz": {
+      "name": "Sternitzkreuz from St. Paul im Lavanttal",
+      "slug": "sternitzkreuz-st-paul-im-lavanttal",
+      "gloss": "Alpenverein path 336 from St. Paul im Lavanttal in the Lavanttal, up through woods and clearings, past Einsiedlerklause and Unterhaus, to Sternitzkreuz, and back the same way"
+    },
+    "sankt-paul-im-lavanttal-path-336a-unterhaus": {
+      "name": "Unterhaus from St. Paul im Lavanttal",
+      "slug": "unterhaus-st-paul-im-lavanttal",
+      "gloss": "Alpenverein path 336A from St. Paul im Lavanttal in the Lavanttal, up through woods and clearings to Unterhaus, and back the same way"
+    },
+    "wolfsberg-path-334-wolfsberger-hutte": {
+      "name": "Wolfsberger Hütte from Gießlhütte",
+      "slug": "wolfsberger-hutte-giesslhutte",
+      "gloss": "Alpenverein path 334 from Gießlhütte on the Saualpe, up through woods and open meadows to Wolfsberger Hütte, and back the same way"
+    },
+    "eberstein-path-342-wolfsberger-hutte": {
+      "name": "Wolfsberger Hütte from Druckerhütte",
+      "slug": "wolfsberger-hutte-druckerhutte",
+      "gloss": "Alpenverein path 342 from Druckerhütte on the Saualpe, up through woods and open meadows to Wolfsberger Hütte, and back the same way"
+    },
+    "mortschach-path-152-glocknerblick": {
+      "name": "Glocknerblick from Sadnighaus",
+      "slug": "glocknerblick-sadnighaus",
+      "gloss": "Alpenverein path 152 from Sadnighaus in the Astental, above the Mölltal, up through woods and open meadows to Glocknerblick, and back the same way"
+    },
+    "eberstein-path-5d-speikkogel": {
+      "name": "Speikkogel from Pöllinger Hütte",
+      "slug": "speikkogel-pollinger-hutte",
+      "gloss": "Alpenverein path 5d from Pöllinger Hütte on the Saualpe, up over open pastures and slopes to Speikkogel, and back the same way"
+    },
+    "eisenkappel-vellach-path-627-zingerc": {
+      "name": "Žingerc from Trögern",
+      "slug": "zingerc-trogern",
+      "gloss": "path 627 from Trögern in the Karawanken, up through woods and clearings to Žingerc, and back the same way"
+    },
+    "eberstein-path-339-felsenkreuz": {
+      "name": "Felsenkreuz from Gasthaus Jauntalblick",
+      "slug": "felsenkreuz-gasthaus-jauntalblick",
+      "gloss": "Alpenverein path 339 from Gasthaus Jauntalblick around Diex, on the south side of the Saualpe, up through the woods, past Diexer Alpe (1,437 m), to Felsenkreuz, and back the same way"
+    },
+    "feistritz-im-rosental-path-660-oreinzasattel": {
+      "name": "Oreinzasattel from Sinacher Straße, Feistritz im Rosental",
+      "slug": "oreinzasattel-sinacher-strasse-feistritz-im-rosental",
+      "gloss": "Alpenverein path 660 from Sinacher Straße, Feistritz im Rosental in the Rosental, under the Karawanken, up through woods and clearings to Oreinzasattel, and back the same way"
+    },
+    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
+      "name": "Kirche St. Leonhard from Tröpolach",
+      "slug": "kirche-st-leonhard-tropolach",
+      "gloss": "path 27 from Tröpolach in the Gailtal, up through woods and open meadows to Kirche St. Leonhard, and back the same way"
+    },
+    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
+      "name": "Kachlmoor from Bricciusweg",
+      "slug": "kachlmoor-bricciusweg",
+      "gloss": "the “Naturlehrweg Gößnitzfall - Kachlmoor” trail from the Bricciusweg car park at Heiligenblut, in the upper Mölltal, through woods and open meadows to Kachlmoor, and back the same way"
+    },
+    "bad-kleinkirchheim-path-1591-falkertscharte": {
+      "name": "Falkertscharte from Falkertsee",
+      "slug": "falkertscharte-falkertsee",
+      "gloss": "Alpenverein path 1591 from Falkertsee in the Nockberge, up over open pastures and slopes to Falkertscharte, and back the same way"
+    },
+    "huttenberg-path-g-geierkogel": {
+      "name": "Geierkogel from Klippitztörl",
+      "slug": "geierkogel-klippitztorl",
+      "gloss": "Alpenverein path G from Klippitztörl on the Saualpe, up through woods and clearings, past Litzer Talen (1,829 m), to Geierkogel, and back the same way"
+    },
+    "sankt-paul-im-lavanttal-path-335-eis": {
+      "name": "Eis from St. Martin",
+      "slug": "eis-st-martin",
+      "gloss": "Alpenverein path 335 from St. Martin in the Lavanttal, through woods and clearings to Eis, and back the same way"
+    },
+    "mortschach-path-151-schobertorl": {
+      "name": "Schobertörl from Sadnighaus",
+      "slug": "schobertorl-sadnighaus",
+      "gloss": "Alpenverein path 151 from Sadnighaus in the Astental, above the Mölltal, up over open pastures and slopes, past Astener Moos and Bartleralm (1,857 m), to Schobertörl, and back the same way"
+    },
+    "malta-path-557-stubeck": {
+      "name": "Stubeck from Maltaberg",
+      "slug": "stubeck-maltaberg",
+      "gloss": "Alpenverein path 557 from Maltaberg above the Maltatal, up over open pastures and slopes to Stubeck, and back the same way"
+    },
+    "malta-path-555-frido-kordon-hutte": {
+      "name": "Frido-Kordon-Hütte from Maltaberg",
+      "slug": "frido-kordon-hutte-maltaberg",
+      "gloss": "Alpenverein path 555 from Maltaberg above the Maltatal, through woods and open meadows to Frido-Kordon-Hütte, and back the same way"
+    },
+    "klagenfurt-am-worthersee-path-44-predigtstuhl": {
+      "name": "Predigtstuhl from Klagenfurt-St. Ruprecht",
+      "slug": "predigtstuhl-klagenfurt-st-ruprecht",
+      "gloss": "path 44 from Klagenfurt-St. Ruprecht on the edge of Klagenfurt, up through woods and clearings, past Hirschensprung, to Predigtstuhl, and back the same way"
+    },
+    "mallnitz-path-521-auernigbodenhutte": {
+      "name": "Auernigbodenhütte from Mallnitz-Seebachtal",
+      "slug": "auernigbodenhutte-mallnitz-seebachtal",
+      "gloss": "Alpenverein path 521 from Mallnitz-Seebachtal at Mallnitz, in the Hohe Tauern, up through woods and clearings, past Lubitzhütte, to Auernigbodenhütte, and back the same way"
+    },
+    "eisenkappel-vellach-path-645-preverniksattel": {
+      "name": "Preverniksattel from Rechberg",
+      "slug": "preverniksattel-rechberg",
+      "gloss": "path 645 from Rechberg in the Karawanken, up through woods and open meadows to Preverniksattel, and back the same way"
+    },
+    "albeck-path-14-schloss-albeck-gurk": {
+      "name": "Schloss Albeck and the Gurk from Sirnitz",
+      "slug": "schloss-albeck-gurk-sirnitz",
+      "gloss": "path 14 from Sirnitz, in the Gurk valley, through woods and clearings, past Schloss Albeck, to the river Gurk, and back the same way"
+    },
+    "hermagor-pressegger-see-path-18-brusn-brunnl": {
+      "name": "Brusn-Brünnl from Pressegger See",
+      "slug": "brusn-brunnl-pressegger-see",
+      "gloss": "path 18 from Pressegger See in the Gailtal, up through woods and clearings to Brusn-Brünnl, and back the same way"
+    },
+    "hermagor-pressegger-see-path-12-pressegger-see": {
+      "name": "Pressegger See from Hermagor",
+      "slug": "pressegger-see-hermagor",
+      "gloss": "path 12 from Hermagor in the Gailtal, down through woods and clearings to Pressegger See, and back the same way"
+    },
+    "hermagor-pressegger-see-path-72-micheldorf": {
+      "name": "Micheldorf from Obervellach",
+      "slug": "micheldorf-obervellach",
+      "gloss": "path 72 from Obervellach in the Gailtal, through woods and open meadows to Micheldorf, and back the same way"
+    },
+    "hermagor-pressegger-see-path-10-radnig": {
+      "name": "Radnig from Hermagor",
+      "slug": "radnig-hermagor",
+      "gloss": "path 10 from Hermagor in the Gailtal, up through woods and clearings to Radnig, and back the same way"
+    },
+    "keutschach-am-see-path-w17-pyramidenkogel": {
+      "name": "Pyramidenkogel from Reifnitz",
+      "slug": "pyramidenkogel-reifnitz",
+      "gloss": "path W17 from Reifnitz by the Wörthersee, up through woods and clearings, past Reitsportzentrum Reifnitz, to Pyramidenkogel, and back the same way"
     }
   }
 }

@@ -203,6 +203,18 @@
         }
       }
     },
+    "albeck-path-14-schloss-albeck-gurk": {
+      "highPoint": 847,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 847
+      }
+    },
     "albiano-biotopo-monte-barco": {
       "highPoint": 900,
       "recommended": {
@@ -7163,6 +7175,34 @@
         "highPoint": 1292
       }
     },
+    "bad-bleiberg-path-288a-schwandnock": {
+      "highPoint": 1502,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1502
+      }
+    },
+    "bad-kleinkirchheim-path-1591-falkertscharte": {
+      "highPoint": 2182,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2182
+      }
+    },
     "barcis-cai-974a-san-daniele-del-monte": {
       "highPoint": 1048,
       "snow": {
@@ -11079,6 +11119,48 @@
         "highPoint": 266
       }
     },
+    "eberstein-path-339-felsenkreuz": {
+      "highPoint": 1442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1442
+      }
+    },
+    "eberstein-path-342-wolfsberger-hutte": {
+      "highPoint": 1878,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1878
+      }
+    },
+    "eberstein-path-5d-speikkogel": {
+      "highPoint": 1893,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1893
+      }
+    },
     "eggental-cinema-steineggerhof": {
       "highPoint": 994,
       "recommended": {
@@ -11457,6 +11539,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 845
+      }
+    },
+    "eisenkappel-vellach-path-627-zingerc": {
+      "highPoint": 1354,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1354
+      }
+    },
+    "eisenkappel-vellach-path-645-preverniksattel": {
+      "highPoint": 1182,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1182
       }
     },
     "emberger-alm-nassfeldriegel": {
@@ -13426,6 +13532,18 @@
         "why": "Fails the summer roads check: the whole line is on the unclassified road to Fuciade and its spur to the Rifugio Flora Alpina (OSM, 4 Dec 2026), lanes 100% of the walk against the half allowed; in winter it is the prepared winter path."
       }
     },
+    "feistritz-im-rosental-path-660-oreinzasattel": {
+      "highPoint": 1143,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1143
+      }
+    },
     "feltre-cai-resistenza": {
       "highPoint": 1455,
       "snow": {
@@ -13456,6 +13574,20 @@
           "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/due-passi-alle-porte-del-parco/il-sentiero-dei-castelli-perduti/",
           "accessedAt": "2026-12-10"
         }
+      }
+    },
+    "ferndorf-path-1901-neugartenhutte": {
+      "highPoint": 1618,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1618
       }
     },
     "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
@@ -14272,6 +14404,35 @@
         ],
         "likelihood": "possible",
         "highPoint": 1131
+      }
+    },
+    "fresach-path-1781-palnock": {
+      "highPoint": 1879,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1879
+      }
+    },
+    "fresach-path-189-gingerhutte": {
+      "highPoint": 1706,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1706
       }
     },
     "fvg-anello-casera-vas-monte-buoi": {
@@ -18462,6 +18623,18 @@
         "highPoint": 637
       }
     },
+    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
+      "highPoint": 1315,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1315
+      }
+    },
     "heiligenblut-apriach-rundweg": {
       "highPoint": 1855,
       "recommended": {
@@ -18515,6 +18688,81 @@
           "url": "https://www.outdooractive.com/it/r/800338114",
           "accessedAt": "2026-12-07"
         }
+      }
+    },
+    "hermagor-pressegger-see-path-10-radnig": {
+      "highPoint": 751,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 751
+      }
+    },
+    "hermagor-pressegger-see-path-12-pressegger-see": {
+      "highPoint": 720,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 720
+      }
+    },
+    "hermagor-pressegger-see-path-18-brusn-brunnl": {
+      "highPoint": 751,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 751
+      }
+    },
+    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
+      "highPoint": 707,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 707
+      }
+    },
+    "hermagor-pressegger-see-path-72-micheldorf": {
+      "highPoint": 661,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 661
+      }
+    },
+    "huttenberg-path-g-geierkogel": {
+      "highPoint": 1905,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1905
       }
     },
     "il-rifugio-alpe-granda": {
@@ -21211,6 +21459,18 @@
         "highPoint": 1854
       }
     },
+    "keutschach-am-see-path-w17-pyramidenkogel": {
+      "highPoint": 847,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 847
+      }
+    },
     "kiens-hoefeweg-st-sigmund": {
       "highPoint": 1058,
       "recommended": {
@@ -21335,6 +21595,18 @@
           "url": "https://www.outdooractive.com/it/r/803916745",
           "accessedAt": "2026-12-16"
         }
+      }
+    },
+    "klagenfurt-am-worthersee-path-44-predigtstuhl": {
+      "highPoint": 678,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 678
       }
     },
     "kreuth-koenigsalm": {
@@ -22129,6 +22401,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1195
+      }
+    },
+    "lesachtal-path-441-kreuthner-hutte": {
+      "highPoint": 1465,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1465
       }
     },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
@@ -33991,6 +34275,51 @@
         "highPoint": 1851
       }
     },
+    "mallnitz-path-521-auernigbodenhutte": {
+      "highPoint": 1605,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1605
+      }
+    },
+    "malta-path-555-frido-kordon-hutte": {
+      "highPoint": 1850,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1850
+      }
+    },
+    "malta-path-557-stubeck": {
+      "highPoint": 2356,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2356
+      }
+    },
     "maranza-boschi-della-maranza": {
       "highPoint": 1258,
       "recommended": {
@@ -34810,6 +35139,38 @@
         ],
         "likelihood": "occasional",
         "highPoint": 659
+      }
+    },
+    "mortschach-path-151-schobertorl": {
+      "highPoint": 2349,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2349
+      }
+    },
+    "mortschach-path-152-glocknerblick": {
+      "highPoint": 2069,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2069
       }
     },
     "nago-monte-corno": {
@@ -55916,6 +56277,18 @@
         "highPoint": 1138
       }
     },
+    "reichenau-path-seebachrunde-seebachrunde": {
+      "highPoint": 1096,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1096
+      }
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "highPoint": 620,
       "recommended": {
@@ -56809,6 +57182,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1383
+      }
+    },
+    "sankt-paul-im-lavanttal-path-335-eis": {
+      "highPoint": 679,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 679
+      }
+    },
+    "sankt-paul-im-lavanttal-path-336-sternitzkreuz": {
+      "highPoint": 743,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 743
+      }
+    },
+    "sankt-paul-im-lavanttal-path-336a-unterhaus": {
+      "highPoint": 708,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 708
       }
     },
     "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": {
@@ -67618,6 +68027,18 @@
         "highPoint": 1052
       }
     },
+    "weissensee-path-28-naggler-alm": {
+      "highPoint": 1335,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1335
+      }
+    },
     "weissensee-slow-trail": {
       "highPoint": 1066,
       "snow": {
@@ -68481,6 +68902,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1599
+      }
+    },
+    "wolfsberg-path-334-wolfsberger-hutte": {
+      "highPoint": 1825,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1825
       }
     },
     "zoldo-casera-la-grava-spiz-zuel": {

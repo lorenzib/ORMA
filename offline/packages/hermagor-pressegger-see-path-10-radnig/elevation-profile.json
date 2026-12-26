@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hermagor-pressegger-see-path-10-radnig",
+  "distanceKm": 3.8,
+  "ascentM": 107,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 652
+    },
+    {
+      "km": 0.3,
+      "elev": 678
+    },
+    {
+      "km": 0.6,
+      "elev": 707
+    },
+    {
+      "km": 0.9,
+      "elev": 692
+    },
+    {
+      "km": 1.2,
+      "elev": 720
+    },
+    {
+      "km": 1.4,
+      "elev": 751
+    },
+    {
+      "km": 1.5,
+      "elev": 749
+    },
+    {
+      "km": 1.8,
+      "elev": 726
+    },
+    {
+      "km": 2.1,
+      "elev": 729
+    },
+    {
+      "km": 2.3,
+      "elev": 749
+    },
+    {
+      "km": 2.6,
+      "elev": 724
+    },
+    {
+      "km": 2.9,
+      "elev": 692
+    },
+    {
+      "km": 3.2,
+      "elev": 710
+    },
+    {
+      "km": 3.5,
+      "elev": 678
+    },
+    {
+      "km": 3.8,
+      "elev": 656
+    }
+  ]
+}

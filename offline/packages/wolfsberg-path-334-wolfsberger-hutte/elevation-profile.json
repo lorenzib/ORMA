@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wolfsberg-path-334-wolfsberger-hutte",
+  "distanceKm": 10.8,
+  "ascentM": 495,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1343
+    },
+    {
+      "km": 0.8,
+      "elev": 1415
+    },
+    {
+      "km": 1.7,
+      "elev": 1542
+    },
+    {
+      "km": 2.5,
+      "elev": 1592
+    },
+    {
+      "km": 3.3,
+      "elev": 1642
+    },
+    {
+      "km": 4.1,
+      "elev": 1784
+    },
+    {
+      "km": 4.9,
+      "elev": 1820
+    },
+    {
+      "km": 5.2,
+      "elev": 1825
+    },
+    {
+      "km": 5.6,
+      "elev": 1824
+    },
+    {
+      "km": 6.5,
+      "elev": 1793
+    },
+    {
+      "km": 7.2,
+      "elev": 1680
+    },
+    {
+      "km": 8.1,
+      "elev": 1602
+    },
+    {
+      "km": 8.9,
+      "elev": 1566
+    },
+    {
+      "km": 9.7,
+      "elev": 1471
+    },
+    {
+      "km": 10.5,
+      "elev": 1348
+    },
+    {
+      "km": 10.8,
+      "elev": 1343
+    }
+  ]
+}

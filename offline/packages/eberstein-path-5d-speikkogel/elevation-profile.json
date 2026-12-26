@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eberstein-path-5d-speikkogel",
+  "distanceKm": 3.6,
+  "ascentM": 263,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1621
+    },
+    {
+      "km": 0.3,
+      "elev": 1685
+    },
+    {
+      "km": 0.6,
+      "elev": 1719
+    },
+    {
+      "km": 0.8,
+      "elev": 1794
+    },
+    {
+      "km": 1.1,
+      "elev": 1852
+    },
+    {
+      "km": 1.4,
+      "elev": 1880
+    },
+    {
+      "km": 1.7,
+      "elev": 1892
+    },
+    {
+      "km": 1.9,
+      "elev": 1892
+    },
+    {
+      "km": 2.2,
+      "elev": 1880
+    },
+    {
+      "km": 2.5,
+      "elev": 1862
+    },
+    {
+      "km": 2.7,
+      "elev": 1800
+    },
+    {
+      "km": 3,
+      "elev": 1724
+    },
+    {
+      "km": 3.3,
+      "elev": 1685
+    },
+    {
+      "km": 3.6,
+      "elev": 1627
+    }
+  ]
+}
