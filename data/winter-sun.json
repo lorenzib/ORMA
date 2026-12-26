@@ -8146,16 +8146,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "liguria-osm-allegrezze-moglia-dell-anguilla": {
-      "hours": 8.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "liguria-osm-anello-delle-moglie": {
-      "hours": 8.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "liguria-osm-apricale-perinaldo": {
       "hours": 4.4,
       "noSunShare": 0.1,
@@ -8193,11 +8183,6 @@
     },
     "liguria-osm-bardineto-giogo-di-giustenice-pianfieno": {
       "hours": 7.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "liguria-osm-bardineto-monte-subanco": {
-      "hours": 7.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -8381,20 +8366,10 @@
       "noSunShare": 0,
       "points": 20
     },
-    "liguria-osm-casella-costa-dei-fontanini": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "liguria-osm-castellaro-monte-sette-fontane-loop": {
       "hours": 8.4,
       "noSunShare": 0,
       "points": 20
-    },
-    "liguria-osm-castello-di-calizzano-loop": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 9
     },
     "liguria-osm-castiglione-chiavarese-santuario-di-velva": {
       "hours": 7.8,
@@ -8471,11 +8446,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "liguria-osm-crociera-di-pino-colle-di-creto": {
-      "hours": 8.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "liguria-osm-curlo-passo-della-gava": {
       "hours": 6.9,
       "noSunShare": 0.1,
@@ -8489,11 +8459,6 @@
     "liguria-osm-dolceacqua-cima-tramontina": {
       "hours": 7,
       "noSunShare": 0,
-      "points": 20
-    },
-    "liguria-osm-dolcedo-loop": {
-      "hours": 6,
-      "noSunShare": 0.1,
       "points": 20
     },
     "liguria-osm-dolcina-alta-costa-secca": {
@@ -8513,11 +8478,6 @@
     },
     "liguria-osm-evigno-la-colla": {
       "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "liguria-osm-faie-prato-rotondo": {
-      "hours": 8.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -8661,11 +8621,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "liguria-osm-magnasco-passo-pre-de-lame": {
-      "hours": 5.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "liguria-osm-mallare-colla-di-san-giacomo": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -8685,11 +8640,6 @@
       "hours": 7.7,
       "noSunShare": 0,
       "points": 20
-    },
-    "liguria-osm-minceto-monte-reale": {
-      "hours": 7.6,
-      "noSunShare": 0,
-      "points": 16
     },
     "liguria-osm-molino-del-piano-vallecchia": {
       "hours": 7,
@@ -8861,11 +8811,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "liguria-osm-prato-del-gatto-loop": {
-      "hours": 6.4,
-      "noSunShare": 0.05,
-      "points": 20
-    },
     "liguria-osm-priosa-monte-pagliaro": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -8893,16 +8838,6 @@
     },
     "liguria-osm-recco-sant-uberto": {
       "hours": 7.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "liguria-osm-rimessa-passo-del-colletto": {
-      "hours": 8.4,
-      "noSunShare": 0,
-      "points": 19
-    },
-    "liguria-osm-rocchetta-nervina-case-caussaniglia": {
-      "hours": 5.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -9061,11 +8996,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "liguria-osm-sciarborasca-rocche-di-vatterasca": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "liguria-osm-sella-rifugio-ciae": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -9143,11 +9073,6 @@
     },
     "liguria-osm-tre-fontane-monte-bano": {
       "hours": 6.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "liguria-osm-triora-loop": {
-      "hours": 7.3,
       "noSunShare": 0,
       "points": 20
     },

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta",
   "name": "Sorgenti di Firenze Trekking loop",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:09:37.485Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.236Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 559731,
@@ -233,7 +233,7 @@
       "label": "Sorgenti di Firenze Trekking loop safety information",
       "url": "safety.json",
       "bytes": 1634,
-      "sha256": "8ce47137cadd56bb29c0b882bb386d763e0665dce9a014606c9dceabec4618b8"
+      "sha256": "971b996ca7ba3cbadf767fe2ff2ffaa825ff66d45bc41d05ab900796d5211043"
     }
   ]
 }

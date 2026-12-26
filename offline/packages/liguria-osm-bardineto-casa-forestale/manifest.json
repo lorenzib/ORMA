@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bardineto-casa-forestale",
   "name": "Bardineto to Casa Forestale",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:47:09.856Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.739Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 681487,
@@ -233,7 +233,7 @@
       "label": "Bardineto to Casa Forestale safety information",
       "url": "safety.json",
       "bytes": 1794,
-      "sha256": "b64f9c3d2bae06d4219748fa25f6ee87d61138afe4336b033afe7a00c92d7fa5"
+      "sha256": "a584f1f06d6bbc900288430f6908d2c6139527f3239e2f4085181d9321eb8839"
     }
   ]
 }

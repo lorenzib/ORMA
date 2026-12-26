@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Cirano (Gandino), where path 548 starts": "Cirano (Gandino), dove parte il sentiero 548",
   "Route map of Cirano (Gandino) to Campo d’Avene: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cirano (Gandino) al Campo d’Avene: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Cirano (Gandino). Path 548 starts here: follow its red and white waymarks.": "Parti da Cirano (Gandino). Il sentiero 548 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 548 to Campo d’Avene. Come back the same way.": "Segui i segnavia del sentiero 548 fino al Campo d’Avene. Torna per la stessa via.",
   "Path 548 waymarks from Cirano (Gandino); Campo d’Avene; back the same way.": "Segnavia del sentiero 548 da Cirano (Gandino); Campo d’Avene; ritorno per la stessa via.",

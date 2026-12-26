@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-castello-di-ravarano-loop",
   "name": "Castello di Ravarano loop",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:35:34.922Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.376Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 482628,
+  "packageBytes": 482627,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.55405,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Castello di Ravarano loop safety information",
       "url": "safety.json",
-      "bytes": 1617,
-      "sha256": "b4af205909e8de5d2809cef4c1842d2221b2c0e4330e06c91046c2b680fb2d70"
+      "bytes": 1616,
+      "sha256": "b52cfa797ea8cf8fae923cad519a8d0ff2e4080e3bd639edfa26e207ec1638ed"
     }
   ]
 }

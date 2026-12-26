@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-les-shlerondes-from-sarreyer",
+  "distanceKm": 6.4,
+  "ascentM": 722,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1236
+    },
+    {
+      "km": 0.5,
+      "elev": 1323
+    },
+    {
+      "km": 1,
+      "elev": 1421
+    },
+    {
+      "km": 1.5,
+      "elev": 1522
+    },
+    {
+      "km": 2,
+      "elev": 1634
+    },
+    {
+      "km": 2.4,
+      "elev": 1755
+    },
+    {
+      "km": 2.9,
+      "elev": 1907
+    },
+    {
+      "km": 3.2,
+      "elev": 1955
+    },
+    {
+      "km": 3.4,
+      "elev": 1933
+    },
+    {
+      "km": 3.8,
+      "elev": 1796
+    },
+    {
+      "km": 4.3,
+      "elev": 1662
+    },
+    {
+      "km": 4.8,
+      "elev": 1560
+    },
+    {
+      "km": 5.3,
+      "elev": 1464
+    },
+    {
+      "km": 5.8,
+      "elev": 1368
+    },
+    {
+      "km": 6.3,
+      "elev": 1262
+    },
+    {
+      "km": 6.4,
+      "elev": 1236
+    }
+  ]
+}

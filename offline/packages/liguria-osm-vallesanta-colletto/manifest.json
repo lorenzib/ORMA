@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-vallesanta-colletto",
   "name": "Vallesanta to Colletto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:00:37.859Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.201Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 921941,
+  "packageBytes": 922294,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.1694,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vallesanta to Colletto safety information",
       "url": "safety.json",
-      "bytes": 1867,
-      "sha256": "56e94a8f8c8328910423325562e0e508c55c2d59c0e1fbc263d8552bb7f68a0c"
+      "bytes": 2220,
+      "sha256": "947dadd4b538a9ad1ec595252b9797b950c18bc05ef5d24f57870ef36c53ad68"
     }
   ]
 }

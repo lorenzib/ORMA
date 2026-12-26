@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vorno-monte-zano",
   "name": "Vorno to Monte Zano",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:39:44.496Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.520Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 429704,
@@ -233,7 +233,7 @@
       "label": "Vorno to Monte Zano safety information",
       "url": "safety.json",
       "bytes": 1708,
-      "sha256": "60c6e0042a6b688aec7a86c94b77f99ed40942c7823e68127d16344692e5519a"
+      "sha256": "e2046931f8f182dce9c25f6b499681c495cb5dd2bb3c966c5e1baa82621e1494"
     }
   ]
 }

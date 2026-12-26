@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-celliers-dessus-sous-les-charmettes",
+  "distanceKm": 6,
+  "ascentM": 319,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1333
+    },
+    {
+      "km": 0.5,
+      "elev": 1305
+    },
+    {
+      "km": 0.9,
+      "elev": 1314
+    },
+    {
+      "km": 1.4,
+      "elev": 1338
+    },
+    {
+      "km": 1.8,
+      "elev": 1362
+    },
+    {
+      "km": 2.3,
+      "elev": 1333
+    },
+    {
+      "km": 2.7,
+      "elev": 1413
+    },
+    {
+      "km": 3,
+      "elev": 1470
+    },
+    {
+      "km": 3.1,
+      "elev": 1450
+    },
+    {
+      "km": 3.6,
+      "elev": 1342
+    },
+    {
+      "km": 4,
+      "elev": 1362
+    },
+    {
+      "km": 4.5,
+      "elev": 1353
+    },
+    {
+      "km": 4.9,
+      "elev": 1319
+    },
+    {
+      "km": 5.3,
+      "elev": 1276
+    },
+    {
+      "km": 5.4,
+      "elev": 1276
+    },
+    {
+      "km": 5.8,
+      "elev": 1339
+    },
+    {
+      "km": 6,
+      "elev": 1333
+    }
+  ]
+}

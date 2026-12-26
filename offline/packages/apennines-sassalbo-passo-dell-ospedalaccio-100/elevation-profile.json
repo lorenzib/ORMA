@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-sassalbo-passo-dell-ospedalaccio-100",
+  "distanceKm": 7.9,
+  "ascentM": 682,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 855
+    },
+    {
+      "km": 0.6,
+      "elev": 853
+    },
+    {
+      "km": 1.2,
+      "elev": 964
+    },
+    {
+      "km": 1.8,
+      "elev": 1003
+    },
+    {
+      "km": 2.4,
+      "elev": 1075
+    },
+    {
+      "km": 3,
+      "elev": 1143
+    },
+    {
+      "km": 3.6,
+      "elev": 1269
+    },
+    {
+      "km": 3.9,
+      "elev": 1284
+    },
+    {
+      "km": 4.2,
+      "elev": 1269
+    },
+    {
+      "km": 4.8,
+      "elev": 1140
+    },
+    {
+      "km": 5.4,
+      "elev": 1081
+    },
+    {
+      "km": 6,
+      "elev": 1000
+    },
+    {
+      "km": 6.6,
+      "elev": 986
+    },
+    {
+      "km": 7.2,
+      "elev": 861
+    },
+    {
+      "km": 7.6,
+      "elev": 849
+    },
+    {
+      "km": 7.8,
+      "elev": 858
+    },
+    {
+      "km": 7.9,
+      "elev": 855
+    }
+  ]
+}

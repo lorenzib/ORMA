@@ -30,7 +30,7 @@
    "path": 1510,
    "unpaved": 12
   },
-  "shade": 50,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -51,7 +51,8 @@
   "parkNames": [],
   "pageName": "703: Le Falle – Poggio Pratone",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-querciola-poggio-pratone",
@@ -90,7 +91,7 @@
     "SP54"
    ]
   },
-  "shade": 50,
+  "shade": 46,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -111,7 +112,8 @@
   "parkNames": [],
   "pageName": "709: Querciola – Poggio Pratone",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-polcanto-monte-rotondo",
@@ -149,7 +151,7 @@
    "track": 690,
    "path": 3098
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -170,7 +172,8 @@
   "parkNames": [],
   "pageName": "303: Polcanto – Monte Rotondo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-martino-a-scopeto-tamburino",
@@ -201,7 +204,7 @@
    "lane": 769,
    "track": 3711
   },
-  "shade": 50,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -222,7 +225,8 @@
   "parkNames": [],
   "pageName": "312: San Martino a Scopeto – Tamburino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-madonna-del-sasso-pratellino",
@@ -257,7 +261,7 @@
    "track": 68,
    "path": 1954
   },
-  "shade": 50,
+  "shade": 91,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -278,7 +282,8 @@
   "parkNames": [],
   "pageName": "201: Madonna del Sasso – Sentiero 204, nei pressi di Pratellino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-madonna-del-sasso-il-giogo",
@@ -313,7 +318,7 @@
    "track": 68,
    "path": 1793
   },
-  "shade": 50,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -334,7 +339,8 @@
   "parkNames": [],
   "pageName": "202: Madonna del Sasso – sentiero 00 (il Giogo)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-santa-brigida-cascina-di-monterotondo",
@@ -371,7 +377,7 @@
    "path": 754,
    "T2": 533
   },
-  "shade": 50,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -392,7 +398,8 @@
   "parkNames": [],
   "pageName": "209: Santa Brigida – Cascina di Monterotondo (Percorso 00)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-il-giogo-santa-brigida",
@@ -427,7 +434,7 @@
    "lane": 772,
    "path": 2238
   },
-  "shade": 50,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -448,7 +455,8 @@
   "parkNames": [],
   "pageName": "205: Il Giogo (Percorso 00) – Santa Brigida",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-santa-brigida-valico-di-aceraia",
@@ -478,7 +486,7 @@
    "lane": 165,
    "track": 3316
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -499,7 +507,8 @@
   "parkNames": [],
   "pageName": "206: sentiero 00 (pressi valico di Aceraia) – Santa Brigida",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-scopeti-monte-di-pomino",
@@ -530,7 +539,7 @@
    "lane": 31,
    "track": 5907
   },
-  "shade": 50,
+  "shade": 46,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -551,7 +560,8 @@
   "parkNames": [],
   "pageName": "265A: Scopeti – Monte di Pomino sent. 215",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-londa-pieve-vecchia",
@@ -582,7 +592,7 @@
    "path": 2765,
    "track": 1457
   },
-  "shade": 50,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -603,7 +613,8 @@
   "parkNames": [],
   "pageName": "205B: Londa – Pieve Vecchia sent. 5",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-case-monte-tavianella-quattro-strade",
@@ -634,7 +645,7 @@
    "track": 1727,
    "path": 1556
   },
-  "shade": 50,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -655,7 +666,8 @@
   "parkNames": [],
   "pageName": "429: Case Monte Tavianella – Quattro strade",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-piero-a-sieve-monte-di-fo",
@@ -690,7 +702,7 @@
    ],
    "other": 1542
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -712,7 +724,8 @@
   "pageName": "VD alt: San Piero a Sieve – Monte di Fò",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "itName": "Dal Passo della Futa al Bivio sentiero 352A"
+  "itName": "Dal Passo della Futa al Bivio sentiero 352A",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-secchieta-vallombrosa",
@@ -756,7 +769,7 @@
    "track": 5067,
    "path": 116
   },
-  "shade": 50,
+  "shade": 89,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -777,7 +790,8 @@
   "parkNames": [],
   "pageName": "912: Secchieta – Vallombrosa",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-campigno-crespino-del-lamone",
@@ -810,7 +824,7 @@
    "unpaved": 444,
    "lane": 105
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -831,7 +845,8 @@
   "parkNames": [],
   "pageName": "539: Campigno – Crespino del Lamone",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-badia-a-taona-santo-stefano-a-monachino",
@@ -868,7 +883,7 @@
    "path": 2312,
    "T2": 673
   },
-  "shade": 50,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -889,6 +904,7 @@
   "parkNames": [],
   "pageName": "117: Badia a Taona – Santo Stefano a Monachino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

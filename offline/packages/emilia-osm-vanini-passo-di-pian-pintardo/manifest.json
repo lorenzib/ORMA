@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-vanini-passo-di-pian-pintardo",
   "name": "Vanini to Passo di Pian Pintardo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:49:23.381Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.436Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 404567,
@@ -233,7 +233,7 @@
       "label": "Vanini to Passo di Pian Pintardo safety information",
       "url": "safety.json",
       "bytes": 1590,
-      "sha256": "6284c4d35aa187d530104dbc1ab96edf87b25d44e40288478dc84a4022475ebc"
+      "sha256": "a9cd25363a4e1be091b3ae2dde08a9880ef6fe5515212953821c7175ef58f665"
     }
   ]
 }

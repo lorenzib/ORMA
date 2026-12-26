@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-travalle-filettole",
   "name": "Travalle to Filettole",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:00.269Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.346Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 676253,
@@ -233,7 +233,7 @@
       "label": "Travalle to Filettole safety information",
       "url": "safety.json",
       "bytes": 2009,
-      "sha256": "7feee5c3ae4a9180253eec65aaff5ca8d1167a2cde1a276d8ace1711b48b8f71"
+      "sha256": "385753ffe7e98b7e3b10afc666d19dda9a9f58798e6a8aded9a59a03d00fd191"
     }
   ]
 }

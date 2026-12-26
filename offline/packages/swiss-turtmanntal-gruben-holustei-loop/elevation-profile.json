@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-turtmanntal-gruben-holustei-loop",
+  "distanceKm": 11.5,
+  "ascentM": 725,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1830
+    },
+    {
+      "km": 0.2,
+      "elev": 1822
+    },
+    {
+      "km": 0.9,
+      "elev": 1852
+    },
+    {
+      "km": 1.8,
+      "elev": 1883
+    },
+    {
+      "km": 2.6,
+      "elev": 1894
+    },
+    {
+      "km": 3.5,
+      "elev": 1924
+    },
+    {
+      "km": 4.4,
+      "elev": 2065
+    },
+    {
+      "km": 5.1,
+      "elev": 2227
+    },
+    {
+      "km": 6,
+      "elev": 2332
+    },
+    {
+      "km": 6.8,
+      "elev": 2253
+    },
+    {
+      "km": 7.7,
+      "elev": 2305
+    },
+    {
+      "km": 8,
+      "elev": 2352
+    },
+    {
+      "km": 8.6,
+      "elev": 2325
+    },
+    {
+      "km": 9.5,
+      "elev": 2218
+    },
+    {
+      "km": 10.3,
+      "elev": 2064
+    },
+    {
+      "km": 11.2,
+      "elev": 1897
+    },
+    {
+      "km": 11.5,
+      "elev": 1830
+    }
+  ]
+}

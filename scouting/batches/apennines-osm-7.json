@@ -1,0 +1,1745 @@
+[
+ {
+  "rel": 7625097,
+  "ref": "113",
+  "osmName": null,
+  "from_": "Rifugio Segavecchia",
+  "to": "Monteacuto delle Alpi",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio Segavecchia",
+   "parking": true
+  },
+  "dest": {
+   "name": "Monteacuto delle Alpi",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 92,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 36,
+  "communes": [
+   "Lizzano in Belvedere"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Corno alle Scale"
+  ],
+  "parkLead": true,
+  "overlap": 2,
+  "km": 10.64,
+  "km1": 5.32,
+  "up": 482,
+  "up1": 211,
+  "timeMin": 237,
+  "emin": 846,
+  "emax": 1054,
+  "e0": 943,
+  "e1": 880,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050002",
+    "name": "CORNO ALLE SCALE",
+    "m": 9600,
+    "dog": [
+     "E’ vietato fare vagare i cani al di fuori di sentieri o delle aree appositamente attrezzate e segnalate, ad eccezione",
+     "E’ vietata l’attività di addestramento e di allenamento di cani da caccia, con o senza sparo.",
+     "E’ vietato far vagare i cani al di fuori di sentieri e delle aree appositamente attrezzate; sono fatte salve le attività",
+     "E’ vietato il rilascio di animali vivi (es. quaglie, ecc.) al fine di addestramento cani"
+    ]
+   }
+  ],
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Monteacuto delle Alpi - Vista aerea del paese.JPG",
+   "local": "apennines-monteacuto-delle-alpi.jpg",
+   "src": "apennines-osm-7/img/apennines-monteacuto-delle-alpi.jpg",
+   "creator": "Cava84",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "20 September 2012",
+   "distance": 25,
+   "credit": "Monteacuto delle Alpi, where the walk turns back",
+   "alt": "A village of stone houses on a wooded hilltop, with roofs in front and forested slopes behind",
+   "creditIt": "Monteacuto delle Alpi, dove la camminata torna indietro",
+   "altIt": "Un paese di case in pietra in cima a un colle boscoso, con tetti in primo piano e versanti coperti di boschi"
+  },
+  "id": "apennines-rifugio-segavecchia-monteacuto-delle-alpi-113",
+  "slug": "monteacuto-delle-alpi-from-rifugio-segavecchia",
+  "area": "Rifugio Segavecchia – Monteacuto delle Alpi (Lizzano in Belvedere)"
+ },
+ {
+  "rel": 7752849,
+  "ref": "440",
+  "osmName": "Percorso CAI 440",
+  "from_": "Fosso di Bago",
+  "to": "Percorso CAI 400/3",
+  "op": "Comunità Montana Appennino Modena Est",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Montese",
+   "parking": false
+  },
+  "dest": {
+   "name": "Molino del Paiarolo",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "sorgente il Cotto",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 21,
+  "mainm": 50,
+  "trackPct": 11,
+  "communes": [
+   "Montese",
+   "Castel d'Aiano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 4,
+  "km": 11.6,
+  "km1": 5.8,
+  "up": 523,
+  "up1": 201,
+  "timeMin": 258,
+  "emin": 607,
+  "emax": 794,
+  "e0": 718,
+  "e1": 607,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Postazioni del Monte Terminale abc4.jpg",
+   "local": "apennines-monte-terminale-chestnut-wood.jpg",
+   "src": "apennines-osm-7/img/apennines-monte-terminale-chestnut-wood.jpg",
+   "creator": "Una tantum",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "3 August 2024",
+   "distance": 250,
+   "credit": "A chestnut wood on Monte Terminale, near the walk",
+   "alt": "Slender chestnut trunks and green leaves above a floor of dry leaves",
+   "creditIt": "Un castagneto sul Monte Terminale, vicino al percorso",
+   "altIt": "Tronchi sottili di castagno e foglie verdi sopra un tappeto di foglie secche"
+  },
+  "id": "apennines-montese-molino-del-paiarolo-440",
+  "slug": "molino-del-paiarolo-from-montese",
+  "area": "Montese – Molino del Paiarolo (Montese)",
+  "tin": true
+ },
+ {
+  "rel": 7793096,
+  "ref": "009",
+  "osmName": "Percorso CAI 009",
+  "from_": "Percorso 155",
+  "to": "Barbamozza",
+  "op": "CAI Bologna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Val di Noce",
+   "parking": true
+  },
+  "dest": {
+   "name": "Barbamozza",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 85,
+  "t2m": 775,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 18,
+  "communes": [
+   "Camugnano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Laghi Suviana e Brasimone"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.14,
+  "km1": 4.07,
+  "up": 435,
+  "up1": 235,
+  "timeMin": 200,
+  "emin": 873,
+  "emax": 1108,
+  "e0": 873,
+  "e1": 908,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050020",
+    "name": "LAGHI DI SUVIANA E BRASIMONE",
+    "m": 7425,
+    "dog": [
+     "E’ vietato fare vagare i cani al di fuori di sentieri o delle aree appositamente attrezzate e segnalate, ad eccezione",
+     "E’ vietata l’attività di addestramento e di allenamento di cani da caccia, con o senza sparo.",
+     "E’ vietato far vagare i cani al di fuori di sentieri e delle aree appositamente attrezzate; sono fatte salve le attività",
+     "E’ vietato il rilascio di animali vivi (es. quaglie, ecc.) al fine di addestramento cani"
+    ]
+   }
+  ],
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "82 Turismo Emilia Romagna 8 giugno 2019 Parco dei laghi di Suviana e Brasimone, un ringraziamento speciale alle guide Eugenia e Walter.jpg",
+   "local": "apennines-suviana-brasimone-broom.jpg",
+   "src": "apennines-osm-7/img/apennines-suviana-brasimone-broom.jpg",
+   "creator": "Roberto Schieppati",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "8 June 2019",
+   "distance": 316,
+   "credit": "Broom in flower in the Suviana and Brasimone park, near the walk",
+   "alt": "A slope covered in yellow broom below a green wood",
+   "creditIt": "Ginestre in fiore nel Parco dei laghi di Suviana e Brasimone, vicino al percorso",
+   "altIt": "Un pendio coperto di ginestre gialle sotto un bosco verde"
+  },
+  "id": "apennines-val-di-noce-barbamozza-009",
+  "slug": "barbamozza-from-val-di-noce",
+  "area": "Val di Noce – Barbamozza (Camugnano)"
+ },
+ {
+  "rel": 7800022,
+  "ref": "923",
+  "osmName": "Percorso CAI 923",
+  "from_": "Cedrecchia",
+  "to": "Madonna dei Fornelli",
+  "op": "CAI Bologna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cedrecchia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Madonna dei Fornelli",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 54,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 28,
+  "mainm": 125,
+  "trackPct": 7,
+  "communes": [
+   "San Benedetto Val di Sambro"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.04,
+  "km1": 4.52,
+  "up": 346,
+  "up1": 146,
+  "timeMin": 191,
+  "emin": 650,
+  "emax": 850,
+  "e0": 850,
+  "e1": 797,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050032",
+    "name": "MONTE DEI CUCCHI, PIAN DI BALESTRA",
+    "m": 4050,
+    "dog": null
+   }
+  ],
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Frazione di Cedrecchia, San Benedetto Val di Sambro abc1.jpg",
+   "local": "apennines-cedrecchia-hill.jpg",
+   "src": "apennines-osm-7/img/apennines-cedrecchia-hill.jpg",
+   "creator": "Patafisik",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "undated",
+   "distance": 248,
+   "credit": "Cedrecchia on its small hill, where the walk starts",
+   "alt": "A church and a few houses on a small wooded hill, with a meadow in front and rolling hills behind",
+   "creditIt": "Cedrecchia sul suo piccolo colle, dove inizia la camminata",
+   "altIt": "Una chiesa e poche case su un piccolo colle alberato, con un prato davanti e colline dietro"
+  },
+  "id": "apennines-cedrecchia-madonna-dei-fornelli-923",
+  "slug": "madonna-dei-fornelli-from-cedrecchia",
+  "area": "Cedrecchia – Madonna dei Fornelli (San Benedetto Val di Sambro)"
+ },
+ {
+  "rel": 9475618,
+  "ref": "13",
+  "osmName": null,
+  "from_": "Fontana Moneta",
+  "to": null,
+  "op": "UOEI Faenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Fontana Moneta",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "Fontana Moneta",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 52,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 59,
+  "communes": [
+   "Brisighella"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.89,
+  "km1": 7.89,
+  "up": 436,
+  "up1": 436,
+  "timeMin": 198,
+  "emin": 449,
+  "emax": 773,
+  "e0": 634,
+  "e1": 634,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4070016",
+    "name": "ALTA VALLE DEL TORRENTE SINTRIA",
+    "m": 450,
+    "dog": null
+   }
+  ],
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Verso Valnera - panoramio (1).jpg",
+   "local": "apennines-hills-towards-valnera.jpg",
+   "src": "apennines-osm-7/img/apennines-hills-towards-valnera.jpg",
+   "creator": "ildirettore",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "2 October 2013",
+   "distance": 166,
+   "credit": "Fields and woods on the way to Valnera, near the walk",
+   "alt": "A green meadow edged with trees, below a hillside of fields and hedges",
+   "creditIt": "Campi e boschi verso Valnera, vicino al percorso",
+   "altIt": "Un prato verde bordato di alberi, sotto un versante di campi e siepi"
+  },
+  "id": "apennines-fontana-moneta-round-13",
+  "slug": "fontana-moneta-round",
+  "area": "Fontana Moneta (Brisighella)"
+ },
+ {
+  "rel": 12848159,
+  "ref": "107C",
+  "osmName": "Sentiero delle Castagne",
+  "from_": "Cà Marsili (percorso CAI 107)",
+  "to": "Terzo (percorso CAI 107)",
+  "op": "Castanicoltori Alta Valle del Reno",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cà Marsili",
+   "parking": false
+  },
+  "dest": {
+   "name": "Terzo",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 75,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 60,
+  "communes": [
+   "Alto Reno Terme"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.86,
+  "km1": 2.43,
+  "up": 324,
+  "up1": 276,
+  "timeMin": 140,
+  "emin": 623,
+  "emax": 851,
+  "e0": 623,
+  "e1": 845,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Casone del Lupo.jpg",
+   "local": "apennines-casone-del-lupo.jpg",
+   "src": "apennines-osm-7/img/apennines-casone-del-lupo.jpg",
+   "creator": "MaurLe",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "6 May 2021",
+   "distance": 27,
+   "credit": "The Casone del Lupo, an old chestnut-drying house near the walk",
+   "alt": "A small stone house with a slab roof in a meadow, with bare chestnut trees and a wooded mountain behind",
+   "creditIt": "Il Casone del Lupo, un vecchio essiccatoio per castagne vicino al percorso",
+   "altIt": "Una piccola casa in pietra con il tetto in lastre in un prato, con castagni spogli e una montagna boscosa dietro"
+  },
+  "id": "apennines-ca-marsili-terzo-107c",
+  "slug": "terzo-from-ca-marsili",
+  "area": "Cà Marsili – Terzo (Alto Reno Terme)"
+ },
+ {
+  "rel": 15431563,
+  "ref": "053",
+  "osmName": null,
+  "from_": "Rimbocchi",
+  "to": "La Verna",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rimbocchi",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Verna",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 94,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 9,
+  "communes": [
+   "Chiusi della Verna"
+  ],
+  "region": "Toscana",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 11.24,
+  "km1": 5.62,
+  "up": 713,
+  "up1": 636,
+  "timeMin": 312,
+  "emin": 544,
+  "emax": 1143,
+  "e0": 544,
+  "e1": 1104,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Foreste Casentinesi La Verna 2.jpg",
+   "local": "apennines-la-verna-beech-wood.jpg",
+   "src": "apennines-osm-7/img/apennines-la-verna-beech-wood.jpg",
+   "creator": "Anna.Massini",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "19 October 2025",
+   "distance": 5,
+   "credit": "The beech and fir wood at La Verna, near the end of the walk out",
+   "alt": "A wide path covered in fallen leaves beside mossy rocks and an old stone wall, under tall trees",
+   "creditIt": "Il bosco di faggi e abeti alla Verna, vicino al punto in cui si torna indietro",
+   "altIt": "Un largo sentiero coperto di foglie accanto a rocce muschiose e a un vecchio muro in pietra, sotto alberi alti"
+  },
+  "id": "apennines-rimbocchi-la-verna-053",
+  "slug": "la-verna-from-rimbocchi",
+  "area": "Rimbocchi – La Verna (Chiusi della Verna)"
+ },
+ {
+  "rel": 15431644,
+  "ref": "051",
+  "osmName": null,
+  "from_": "Santuario della Verna e anello del monte Penna",
+  "to": "Chiusi della Verna",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Verna",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chiusi della Verna",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte Penna",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 1230
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 96,
+  "t2m": 1250,
+  "t3m": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 10,
+  "communes": [
+   "Chiusi della Verna"
+  ],
+  "region": "Toscana",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 8.28,
+  "km1": 4.14,
+  "up": 480,
+  "up1": 163,
+  "timeMin": 216,
+  "emin": 972,
+  "emax": 1246,
+  "e0": 1134,
+  "e1": 972,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Foreste Casentinesi da La Verna 8.jpg",
+   "local": "apennines-view-from-la-verna.jpg",
+   "src": "apennines-osm-7/img/apennines-view-from-la-verna.jpg",
+   "creator": "Anna.Massini",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "19 October 2025",
+   "distance": 64,
+   "credit": "Autumn woods seen from La Verna, near the walk",
+   "alt": "Treetops in orange, yellow and green, with a dark wooded hill and blue ridges behind",
+   "creditIt": "Boschi autunnali visti dalla Verna, vicino al percorso",
+   "altIt": "Chiome arancioni, gialle e verdi, con una collina boscosa scura e crinali azzurri dietro"
+  },
+  "id": "apennines-la-verna-chiusi-della-verna-051",
+  "slug": "chiusi-della-verna-from-la-verna",
+  "area": "La Verna – Chiusi della Verna (Chiusi della Verna)"
+ },
+ {
+  "rel": 2681463,
+  "ref": "335",
+  "osmName": null,
+  "from_": "Cavone",
+  "to": "Corno alle Scale",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio Cavone",
+   "parking": false
+  },
+  "dest": {
+   "name": "Punta Sofia",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Passo della Porticciola",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 1190
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 31,
+  "t2m": 2125,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Lizzano in Belvedere"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Corno alle Scale"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 4.6,
+  "km1": 2.3,
+  "up": 501,
+  "up1": 501,
+  "timeMin": 195,
+  "emin": 1422,
+  "emax": 1927,
+  "e0": 1426,
+  "e1": 1927,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050002",
+    "name": "CORNO ALLE SCALE",
+    "m": 6825,
+    "dog": [
+     "E’ vietato fare vagare i cani al di fuori di sentieri o delle aree appositamente attrezzate e segnalate, ad eccezione",
+     "E’ vietata l’attività di addestramento e di allenamento di cani da caccia, con o senza sparo.",
+     "E’ vietato far vagare i cani al di fuori di sentieri e delle aree appositamente attrezzate; sono fatte salve le attività",
+     "E’ vietato il rilascio di animali vivi (es. quaglie, ecc.) al fine di addestramento cani"
+    ]
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Corno alle scale, le Malghe, monte Cupolino.jpg",
+   "local": "apennines-corno-alle-scale-autumn.jpg",
+   "src": "apennines-osm-7/img/apennines-corno-alle-scale-autumn.jpg",
+   "creator": "Lapillo Primo",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "undated",
+   "distance": 454,
+   "credit": "The slopes of the Corno alle Scale in autumn, near the walk",
+   "alt": "Rusty and green mountain slopes with rocks, junipers and yellow beeches in front",
+   "creditIt": "I versanti del Corno alle Scale in autunno, vicino al percorso",
+   "altIt": "Versanti di montagna rossicci e verdi, con rocce, ginepri e faggi gialli in primo piano"
+  },
+  "id": "apennines-rifugio-cavone-punta-sofia-335",
+  "slug": "punta-sofia-from-rifugio-cavone",
+  "area": "Rifugio Cavone – Punta Sofia (Lizzano in Belvedere)",
+  "tin": true
+ },
+ {
+  "rel": 2707436,
+  "ref": "427",
+  "osmName": null,
+  "from_": "Fellicarolo",
+  "to": "Passo del Colombino",
+  "op": "CAI Modena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fellicarolo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo del Colombino",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 73,
+  "t2m": 2450,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 6,
+  "communes": [
+   "Fanano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": true,
+  "overlap": 2,
+  "km": 9.46,
+  "km1": 4.73,
+  "up": 671,
+  "up1": 645,
+  "timeMin": 286,
+  "emin": 907,
+  "emax": 1544,
+  "e0": 921,
+  "e1": 1542,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4040001",
+    "name": "MONTE CIMONE, LIBRO APERTO, LAGO DI PRATIGNANO",
+    "m": 1275,
+    "dog": null
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": true,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Assaggio dinverno (1659143923).jpg",
+   "local": "apennines-ridge-above-fellicarolo.jpg",
+   "src": "apennines-osm-7/img/apennines-ridge-above-fellicarolo.jpg",
+   "creator": "Roberto Ferrari",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "date": "20 October 2007",
+   "distance": 7,
+   "credit": "The ridge above Fellicarolo under heavy clouds, seen from near the walk",
+   "alt": "A bare mountain ridge with frosted woods below it, under big grey and white clouds",
+   "creditIt": "Il crinale sopra Fellicarolo sotto grandi nuvole, visto da vicino al percorso",
+   "altIt": "Un crinale spoglio con boschi coperti di brina, sotto grandi nuvole grigie e bianche"
+  },
+  "id": "apennines-fellicarolo-passo-del-colombino-427",
+  "slug": "passo-del-colombino-from-fellicarolo",
+  "area": "Fellicarolo – Passo del Colombino (Fanano)",
+  "tin": true
+ },
+ {
+  "rel": 3997179,
+  "ref": "475",
+  "osmName": null,
+  "from_": "Lago della Ninfa",
+  "to": "Rifugio Le Polle",
+  "op": "CAI Modena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lago della Ninfa",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Polle",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 66,
+  "communes": [
+   "Sestola",
+   "Riolunato"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 8.88,
+  "km1": 4.44,
+  "up": 334,
+  "up1": 63,
+  "timeMin": 187,
+  "emin": 1296,
+  "emax": 1559,
+  "e0": 1510,
+  "e1": 1300,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Lago della Ninfa 1 (2974563143).jpg",
+   "local": "apennines-lago-della-ninfa-larches.jpg",
+   "src": "apennines-osm-7/img/apennines-lago-della-ninfa-larches.jpg",
+   "creator": "Roberto Ferrari",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "date": "26 October 2008",
+   "distance": 47,
+   "credit": "The Lago della Ninfa in autumn, where the walk starts",
+   "alt": "Yellow and green larches along a lake shore, mirrored in still blue water",
+   "creditIt": "Il Lago della Ninfa in autunno, dove inizia la camminata",
+   "altIt": "Larici gialli e verdi sulla riva di un lago, riflessi nell’acqua calma e blu"
+  },
+  "id": "apennines-lago-della-ninfa-le-polle-475",
+  "slug": "le-polle-from-lago-della-ninfa",
+  "area": "Lago della Ninfa – Le Polle (Sestola)"
+ },
+ {
+  "rel": 4005719,
+  "ref": "6",
+  "osmName": "Percorso comunale 6",
+  "from_": "Rifugio Ninfa",
+  "to": "Sestola",
+  "op": "Comune di Sestola",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio Ninfa",
+   "parking": true
+  },
+  "dest": {
+   "name": "Sestola",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Passo Serre",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 2020
+   },
+   {
+    "name": "Monte Ardicello",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3440
+   },
+   {
+    "name": "Santa Croce",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 5170
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fontana di Piazza della Vittoria",
+    "kind": "amenity=fountain"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 67,
+  "t2m": 1275,
+  "t3m": 0,
+  "lanePct": 19,
+  "mainm": 0,
+  "trackPct": 16,
+  "communes": [
+   "Sestola"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": true,
+  "overlap": 11,
+  "km": 13.78,
+  "km1": 6.89,
+  "up": 726,
+  "up1": 103,
+  "timeMin": 336,
+  "emin": 1022,
+  "emax": 1559,
+  "e0": 1548,
+  "e1": 1022,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Flickr - lo.tangelini - Lago de la Ninfa.jpg",
+   "local": "apennines-lago-della-ninfa-shore.jpg",
+   "src": "apennines-osm-7/img/apennines-lago-della-ninfa-shore.jpg",
+   "creator": "lo.tangelini",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "date": "27 September 2009",
+   "distance": 327,
+   "credit": "The shore of the Lago della Ninfa, near the walk",
+   "alt": "Tall conifers on a grassy bank, reflected in green water",
+   "creditIt": "La riva del Lago della Ninfa, vicino al percorso",
+   "altIt": "Alte conifere su una riva erbosa, riflesse nell’acqua verde"
+  },
+  "id": "apennines-rifugio-ninfa-sestola-6",
+  "slug": "sestola-from-rifugio-ninfa",
+  "area": "Rifugio Ninfa – Sestola (Sestola)"
+ },
+ {
+  "rel": 4760893,
+  "ref": "643",
+  "osmName": null,
+  "from_": "Ospitaletto",
+  "to": "Passo di Pradarena",
+  "op": "CAI Castelnovo Ne' Monti",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ospitaletto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo di Pradarena",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 75,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 35,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.82,
+  "km1": 5.91,
+  "up": 641,
+  "up1": 532,
+  "timeMin": 294,
+  "emin": 1166,
+  "emax": 1678,
+  "e0": 1166,
+  "e1": 1588,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Pietra Bismantova da Ospitaletto.JPG",
+   "local": "apennines-pietra-di-bismantova-from-ospitaletto.jpg",
+   "src": "apennines-osm-7/img/apennines-pietra-di-bismantova-from-ospitaletto.jpg",
+   "creator": "Hm8011",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "15 August 2010",
+   "distance": 143,
+   "credit": "The Pietra di Bismantova seen from Ospitaletto, near the start of the walk",
+   "alt": "Dark spruces in front of green hills, with a flat-topped rock in the distance under white clouds",
+   "creditIt": "La Pietra di Bismantova vista da Ospitaletto, vicino all’inizio della camminata",
+   "altIt": "Abeti scuri davanti a colline verdi, con una rupe dalla cima piatta in lontananza sotto nuvole bianche"
+  },
+  "id": "apennines-ospitaletto-passo-di-pradarena-643",
+  "slug": "passo-di-pradarena-from-ospitaletto",
+  "area": "Ospitaletto – Passo di Pradarena (Ventasso)"
+ },
+ {
+  "rel": 6417721,
+  "ref": "100",
+  "osmName": null,
+  "from_": "Sassalbo",
+  "to": "Passo dell'Ospedalaccio",
+  "op": "CAI Fivizzano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sassalbo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo dell'Ospedalaccio",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 56,
+  "t2m": 1875,
+  "t3m": 0,
+  "lanePct": 11,
+  "mainm": 0,
+  "trackPct": 13,
+  "communes": [
+   "Fivizzano"
+  ],
+  "region": "Toscana",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.9,
+  "km1": 3.95,
+  "up": 682,
+  "up1": 573,
+  "timeMin": 277,
+  "emin": 822,
+  "emax": 1293,
+  "e0": 822,
+  "e1": 1293,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Untitled - Comano (MS) Italy - July 25, 2010 - panoramio.jpg",
+   "local": "apennines-grassy-hill-riders-comano.jpg",
+   "src": "apennines-osm-7/img/apennines-grassy-hill-riders-comano.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "25 July 2010",
+   "distance": 50,
+   "credit": "Riders on a path below a grassy hill, near the walk",
+   "alt": "A green hill with dark bushes near the top, and small figures on horseback on a path, seen from behind",
+   "creditIt": "Persone a cavallo su un sentiero sotto una collina erbosa, vicino al percorso",
+   "altIt": "Una collina verde con cespugli scuri vicino alla cima e piccole figure a cavallo su un sentiero, viste da dietro"
+  },
+  "id": "apennines-sassalbo-passo-dell-ospedalaccio-100",
+  "slug": "passo-dell-ospedalaccio-from-sassalbo",
+  "area": "Sassalbo – Passo dell'Ospedalaccio (Fivizzano)",
+  "tin": true
+ },
+ {
+  "rel": 6422638,
+  "ref": "659",
+  "osmName": null,
+  "from_": "Diga del Lagastrello",
+  "to": "I Ghiaccioni",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Diga del Lagastrello",
+   "parking": false
+  },
+  "dest": {
+   "name": "I Ghiaccioni",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio Città di Sarzana",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 3620
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 71,
+  "t2m": 3075,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 6,
+  "communes": [
+   "Comano",
+   "Ventasso"
+  ],
+  "region": "Toscana",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.14,
+  "km1": 5.07,
+  "up": 681,
+  "up1": 457,
+  "timeMin": 294,
+  "emin": 1156,
+  "emax": 1597,
+  "e0": 1159,
+  "e1": 1389,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": true,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Lago del Monte Acuto.jpg",
+   "local": "apennines-lago-del-monte-acuto.jpg",
+   "src": "apennines-osm-7/img/apennines-lago-del-monte-acuto.jpg",
+   "creator": "Basilicofresco",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "9 May 2024",
+   "distance": 83,
+   "credit": "The Lago del Monte Acuto in spring, near the walk",
+   "alt": "A dark lake with rocks on its near shore and a wood in young leaf behind, under mist",
+   "creditIt": "Il Lago del Monte Acuto in primavera, vicino al percorso",
+   "altIt": "Un lago scuro con rocce sulla riva e un bosco con le prime foglie dietro, sotto la nebbia"
+  },
+  "id": "apennines-diga-del-lagastrello-i-ghiaccioni-659",
+  "slug": "i-ghiaccioni-from-diga-del-lagastrello",
+  "area": "Diga del Lagastrello – I Ghiaccioni (Comano)"
+ },
+ {
+  "rel": 6610987,
+  "ref": "511",
+  "osmName": null,
+  "from_": "Caprili",
+  "to": "Rotari",
+  "op": "CAI Modena",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Costolo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rotari",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 83,
+  "t2m": 2925,
+  "t3m": 0,
+  "lanePct": 20,
+  "mainm": 25,
+  "trackPct": 9,
+  "communes": [
+   "Fiumalbo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 9.1,
+  "km1": 4.55,
+  "up": 462,
+  "up1": 375,
+  "timeMin": 216,
+  "emin": 983,
+  "emax": 1320,
+  "e0": 983,
+  "e1": 1265,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Fiumalbo dal Costolo.jpg",
+   "local": "apennines-fiumalbo-from-costolo.jpg",
+   "src": "apennines-osm-7/img/apennines-fiumalbo-from-costolo.jpg",
+   "creator": "Massic80",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "30 June 2010",
+   "distance": 231,
+   "credit": "Fiumalbo seen from the Costolo, near the walk",
+   "alt": "A village of slate-roofed houses around a church tower, in a green mountain valley",
+   "creditIt": "Fiumalbo visto dal Costolo, vicino al percorso",
+   "altIt": "Un paese di case con tetti in pietra intorno a un campanile, in una verde valle di montagna"
+  },
+  "id": "apennines-costolo-rotari-511",
+  "slug": "rotari-from-costolo",
+  "area": "Costolo – Rotari (Fiumalbo)"
+ },
+ {
+  "rel": 8303314,
+  "ref": "198",
+  "osmName": null,
+  "from_": "Sassalbo",
+  "to": "Passo del Gatto",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sassalbo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo del Gatto",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 79,
+  "t2m": 1950,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 14,
+  "communes": [
+   "Fivizzano",
+   "Ventasso"
+  ],
+  "region": "Toscana",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 5.66,
+  "km1": 2.83,
+  "up": 434,
+  "up1": 434,
+  "timeMin": 181,
+  "emin": 822,
+  "emax": 1256,
+  "e0": 822,
+  "e1": 1254,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Pietra di Bismantova - Collagna (RE) Italy - July 25, 2010 - panoramio.jpg",
+   "local": "apennines-pietra-di-bismantova-distance.jpg",
+   "src": "apennines-osm-7/img/apennines-pietra-di-bismantova-distance.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "25 July 2010",
+   "distance": 258,
+   "credit": "Beech woods and ridges with the Pietra di Bismantova far off, seen from near the walk",
+   "alt": "Green beech woods in front of a pointed mountain, with a flat-topped rock small on the horizon",
+   "creditIt": "Boschi di faggio e crinali con la Pietra di Bismantova in lontananza, visti da vicino al percorso",
+   "altIt": "Boschi verdi di faggio davanti a una montagna appuntita, con una rupe dalla cima piatta piccola all’orizzonte"
+  },
+  "id": "apennines-sassalbo-passo-del-gatto-198",
+  "slug": "passo-del-gatto-from-sassalbo",
+  "area": "Sassalbo – Passo del Gatto (Fivizzano)",
+  "tin": true
+ },
+ {
+  "rel": 14211339,
+  "ref": "437",
+  "osmName": "I ghiacci del monte Lagoni",
+  "from_": "Rifugio Taburri",
+  "to": "Sella di Monte La Piazza",
+  "op": "CAI Modena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "I Taburri",
+   "parking": true
+  },
+  "dest": {
+   "name": "Sella di Monte La Piazza",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Gran Mogol",
+    "it": null,
+    "kind": "amenity=shelter",
+    "at": 1950
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 71,
+  "t2m": 1250,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 51,
+  "communes": [
+   "Fanano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": true,
+  "overlap": 1,
+  "km": 8.12,
+  "km1": 4.06,
+  "up": 705,
+  "up1": 637,
+  "timeMin": 286,
+  "emin": 1208,
+  "emax": 1813,
+  "e0": 1240,
+  "e1": 1813,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4040001",
+    "name": "MONTE CIMONE, LIBRO APERTO, LAGO DI PRATIGNANO",
+    "m": 5800,
+    "dog": null
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Cascata del Doccione - 3.jpg",
+   "local": "apennines-cascata-del-doccione.jpg",
+   "src": "apennines-osm-7/img/apennines-cascata-del-doccione.jpg",
+   "creator": "Giovanni.mello",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2 March 2019",
+   "distance": 138,
+   "credit": "The Cascata del Doccione in early spring, near the walk",
+   "alt": "A white waterfall dropping over dark rock steps, with bare trees behind",
+   "creditIt": "La Cascata del Doccione a inizio primavera, vicino al percorso",
+   "altIt": "Una cascata bianca che scende su gradoni di roccia scura, con alberi spogli dietro"
+  },
+  "id": "apennines-i-taburri-sella-di-monte-la-piazza-437",
+  "slug": "sella-di-monte-la-piazza-from-i-taburri",
+  "area": "I Taburri – Sella di Monte La Piazza (Fanano)"
+ },
+ {
+  "rel": 17593992,
+  "ref": "13",
+  "osmName": "Percorso comunale 13",
+  "from_": "Lago della Ninfa",
+  "to": "Monte Cimone",
+  "op": "Comune di Sestola",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lago della Ninfa",
+   "parking": true
+  },
+  "dest": {
+   "name": "Monte Cimone",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fontana Bedini",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 38,
+  "t2m": 1200,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 16,
+  "communes": [
+   "Sestola",
+   "Riolunato"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 7.5,
+  "km1": 3.75,
+  "up": 655,
+  "up1": 635,
+  "timeMin": 266,
+  "emin": 1518,
+  "emax": 2136,
+  "e0": 1518,
+  "e1": 2136,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4040001",
+    "name": "MONTE CIMONE, LIBRO APERTO, LAGO DI PRATIGNANO",
+    "m": 6575,
+    "dog": null
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Hiking at Monte Cimone (52089).jpg",
+   "local": "apennines-view-from-monte-cimone.jpg",
+   "src": "apennines-osm-7/img/apennines-view-from-monte-cimone.jpg",
+   "creator": "Daniel Mietchen",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+   "date": "31 May 2025",
+   "distance": 78,
+   "credit": "The view from Monte Cimone, near the top of the walk",
+   "alt": "Bare stony ground in front of green ridges and wooded hills, under broken clouds",
+   "creditIt": "La vista dal Monte Cimone, vicino al punto più alto della camminata",
+   "altIt": "Terreno spoglio e sassoso davanti a crinali verdi e colline boscose, sotto nuvole sparse"
+  },
+  "id": "apennines-lago-della-ninfa-monte-cimone-13",
+  "slug": "monte-cimone-from-lago-della-ninfa",
+  "area": "Lago della Ninfa – Monte Cimone (Sestola)"
+ },
+ {
+  "rel": 8374060,
+  "ref": "559",
+  "osmName": null,
+  "from_": "Rifugio Perugia",
+  "to": "Monte Guaidone",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Forca Ventosola",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Guaidone",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 25,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 33,
+  "communes": [
+   "Norcia"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.78,
+  "km1": 4.89,
+  "up": 304,
+  "up1": 201,
+  "timeMin": 195,
+  "emin": 1405,
+  "emax": 1601,
+  "e0": 1508,
+  "e1": 1601,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "sibillini",
+  "rev": true,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Piana castelluccio (DC) - panoramio - corinasdavide.jpg",
+   "local": "apennines-castelluccio-plain-forca-ventosola.jpg",
+   "src": "apennines-osm-7/img/apennines-castelluccio-plain-forca-ventosola.jpg",
+   "creator": "corinasdavide",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "2 June 2007",
+   "distance": 85,
+   "credit": "The Castelluccio plain from the Forca Ventosola, near the start of the walk",
+   "alt": "A wide green plain between smooth hills, with a large bare mountain behind and white clouds above",
+   "creditIt": "La piana di Castelluccio dalla Forca Ventosola, vicino all’inizio della camminata",
+   "altIt": "Un’ampia piana verde tra colline lisce, con una grande montagna spoglia dietro e nuvole bianche"
+  },
+  "id": "apennines-forca-ventosola-monte-guaidone-559",
+  "slug": "monte-guaidone-from-forca-ventosola",
+  "area": "Forca Ventosola – Monte Guaidone (Norcia)"
+ },
+ {
+  "rel": 6547852,
+  "ref": "109A",
+  "osmName": null,
+  "from_": "Diga del Lagastrello",
+  "to": "Percorso 00",
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Diga del Lagastrello",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo del Lagastrello",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 54,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 53,
+  "communes": [
+   "Comano"
+  ],
+  "region": "Toscana",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.03,
+  "km1": 2.51,
+  "up": 68,
+  "up1": 55,
+  "timeMin": 86,
+  "emin": 1158,
+  "emax": 1203,
+  "e0": 1159,
+  "e1": 1203,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": true,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Diga del Lago Paduli - Comano, Massa-Carrara, Italia - 14 Giugno 2026.jpg",
+   "local": "apennines-lagastrello-dam-slopes.jpg",
+   "src": "apennines-osm-7/img/apennines-lagastrello-dam-slopes.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "14 June 2026",
+   "distance": 80,
+   "credit": "Grass slopes below the Lagastrello dam, near the start of the walk",
+   "alt": "A steep green bank with a concrete spillway below it and wooded hills behind",
+   "creditIt": "Pendii erbosi sotto la diga del Lagastrello, vicino all’inizio della camminata",
+   "altIt": "Una ripida sponda verde con uno scivolo in cemento sotto e colline boscose dietro"
+  },
+  "id": "apennines-diga-del-lagastrello-passo-del-lagastrello-109a",
+  "slug": "passo-del-lagastrello-from-diga-del-lagastrello",
+  "area": "Diga del Lagastrello – Passo del Lagastrello (Comano)"
+ }
+]

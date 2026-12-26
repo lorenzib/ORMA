@@ -10,7 +10,7 @@
     "highestPointM": 1211,
     "expectedDuration": "4 h 5 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 46
   },
   "trailhead": {
     "lat": 44.01447,
@@ -19,7 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +42,6 @@
   "textIt": {
     "Farfareta to Sella di Monte Lavane": "Da Farfareta alla Sella di Monte Lavane",
     "Farfareta, where path 533 starts": "Farfareta, dove parte il sentiero 533",
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

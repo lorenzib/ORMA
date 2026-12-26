@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ontignano-san-clemente",
   "name": "Ontignano to San Clemente",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:10.067Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.912Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 542237,
@@ -233,7 +233,7 @@
       "label": "Ontignano to San Clemente safety information",
       "url": "safety.json",
       "bytes": 2333,
-      "sha256": "9aa2f309ad6e6ebd91a58541cb41d6c084c22fb6886be7626e309447fcbb33e8"
+      "sha256": "28d9305a5c7f6f8f48b37a85f6bf21ab3222b448474573b47f1b0c9d381fa3c8"
     }
   ]
 }

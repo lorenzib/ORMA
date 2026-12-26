@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Ferriere, where path 021 starts": "Ferriere, dove parte il sentiero 021",
   "A wide grassy plain surrounded by wooded hills.": "Un’ampia piana erbosa circondata da colline boscose.",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ferriere. Path 021 starts here: follow its red and white waymarks.": "Parti da Ferriere. Il sentiero 021 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 021 to Lago Bino. Come back the same way.": "Segui i segnavia del sentiero 021 fino al Lago Bino. Torna per la stessa via.",
   "Path 021 waymarks from Ferriere; Lago Bino; back the same way.": "Segnavia del sentiero 021 da Ferriere; Lago Bino; ritorno per la stessa via.",

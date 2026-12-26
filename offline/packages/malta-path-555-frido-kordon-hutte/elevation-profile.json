@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malta-path-555-frido-kordon-hutte",
+  "distanceKm": 9.4,
+  "ascentM": 448,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1626
+    },
+    {
+      "km": 0.7,
+      "elev": 1817
+    },
+    {
+      "km": 1.4,
+      "elev": 1817
+    },
+    {
+      "km": 2.1,
+      "elev": 1774
+    },
+    {
+      "km": 2.8,
+      "elev": 1732
+    },
+    {
+      "km": 3.6,
+      "elev": 1659
+    },
+    {
+      "km": 4.3,
+      "elev": 1637
+    },
+    {
+      "km": 4.9,
+      "elev": 1660
+    },
+    {
+      "km": 5.6,
+      "elev": 1666
+    },
+    {
+      "km": 6.3,
+      "elev": 1702
+    },
+    {
+      "km": 7,
+      "elev": 1771
+    },
+    {
+      "km": 7.7,
+      "elev": 1803
+    },
+    {
+      "km": 8.2,
+      "elev": 1850
+    },
+    {
+      "km": 8.4,
+      "elev": 1834
+    },
+    {
+      "km": 9.1,
+      "elev": 1686
+    },
+    {
+      "km": 9.4,
+      "elev": 1626
+    }
+  ]
+}

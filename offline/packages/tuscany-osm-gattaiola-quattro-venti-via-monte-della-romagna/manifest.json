@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna",
   "name": "Gattaiola to Quattro Venti",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:37:49.845Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.573Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 440686,
@@ -233,7 +233,7 @@
       "label": "Gattaiola to Quattro Venti safety information",
       "url": "safety.json",
       "bytes": 1589,
-      "sha256": "e52e57670425ccc18bddba6bfc3e95f0b87b650fe1a0499fa72fe6a3037d6fa0"
+      "sha256": "224531a84a0afc6c337443bcca63de21ae6a5c1351c5f5bfa9f6527be4ef3f21"
     }
   ]
 }

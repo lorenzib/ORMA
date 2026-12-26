@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Farfareta, where path 541 starts": "Farfareta, dove parte il sentiero 541",
   "Route map of Farfareta to Porcellecchi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Farfareta a Porcellecchi: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Farfareta. Path 541 starts here: follow its red and white waymarks.": "Parti da Farfareta. Il sentiero 541 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 541 to Porcellecchi. Come back the same way.": "Segui i segnavia del sentiero 541 fino a Porcellecchi. Torna per la stessa via.",
   "Path 541 waymarks from Farfareta; Porcellecchi; back the same way.": "Segnavia del sentiero 541 da Farfareta; Porcellecchi; ritorno per la stessa via.",

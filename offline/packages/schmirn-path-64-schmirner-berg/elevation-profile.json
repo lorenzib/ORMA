@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "schmirn-path-64-schmirner-berg",
+  "distanceKm": 3.9,
+  "ascentM": 206,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1457
+    },
+    {
+      "km": 0.3,
+      "elev": 1501
+    },
+    {
+      "km": 0.6,
+      "elev": 1546
+    },
+    {
+      "km": 0.9,
+      "elev": 1584
+    },
+    {
+      "km": 1.2,
+      "elev": 1620
+    },
+    {
+      "km": 1.5,
+      "elev": 1641
+    },
+    {
+      "km": 1.8,
+      "elev": 1672
+    },
+    {
+      "km": 2,
+      "elev": 1660
+    },
+    {
+      "km": 2.3,
+      "elev": 1641
+    },
+    {
+      "km": 2.6,
+      "elev": 1627
+    },
+    {
+      "km": 2.9,
+      "elev": 1585
+    },
+    {
+      "km": 3.2,
+      "elev": 1542
+    },
+    {
+      "km": 3.5,
+      "elev": 1507
+    },
+    {
+      "km": 3.8,
+      "elev": 1467
+    },
+    {
+      "km": 3.9,
+      "elev": 1457
+    }
+  ]
+}

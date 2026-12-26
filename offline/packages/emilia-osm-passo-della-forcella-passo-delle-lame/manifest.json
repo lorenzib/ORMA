@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-passo-della-forcella-passo-delle-lame",
   "name": "Passo della Forcella to Passo delle Lame",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:55:05.341Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.154Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 744443,
@@ -233,7 +233,7 @@
       "label": "Passo della Forcella to Passo delle Lame safety information",
       "url": "safety.json",
       "bytes": 1819,
-      "sha256": "e37cd97678c24196bad728fc1c954054d128be732d89bddde9cae6a89f3cd081"
+      "sha256": "72b0a15d1a62ec83fa5aeb8ad8c906600589353fded68f38a7b4b2c960c95966"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-varsi-contile",
   "name": "Varsi to Contile",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:55.790Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.274Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1101547,
@@ -233,7 +233,7 @@
       "label": "Varsi to Contile safety information",
       "url": "safety.json",
       "bytes": 1836,
-      "sha256": "8f93e25be07e70043b6167292e485b9eacc231fbc9a57928c0dd8a36128693bd"
+      "sha256": "04d5ec878348a969d627e3145249502d4afaba302560f612e31a58ed66fa62c3"
     }
   ]
 }

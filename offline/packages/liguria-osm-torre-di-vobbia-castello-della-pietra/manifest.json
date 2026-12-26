@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-torre-di-vobbia-castello-della-pietra",
   "name": "Torre di Vobbia to Castello della Pietra",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:59:01.291Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.098Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 454511,
@@ -233,7 +233,7 @@
       "label": "Torre di Vobbia to Castello della Pietra safety information",
       "url": "safety.json",
       "bytes": 1800,
-      "sha256": "e35f7cdf2f8d8f6427171d79d88b1eb7af8f87e5e14ad7bf7dea3bbcb4234ead"
+      "sha256": "0d2ffe88446097a7547cdc2df8b4b74c982bd06f32a7837b8feab77f15db3139"
     }
   ]
 }

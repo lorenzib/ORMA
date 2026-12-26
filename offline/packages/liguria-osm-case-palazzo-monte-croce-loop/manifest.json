@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-case-palazzo-monte-croce-loop",
   "name": "Case Palazzo to Monte Croce",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:38:26.737Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.535Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 776514,
@@ -233,7 +233,7 @@
       "label": "Case Palazzo to Monte Croce safety information",
       "url": "safety.json",
       "bytes": 1583,
-      "sha256": "1c3ed0018b962183cd2cc5c1633c11f1255a9af97b3471cd22de3454c8fcb754"
+      "sha256": "c8456dba3d8a461abe5b09413db091db16c8ff84e508bd835deb1b43972ab311"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-il-giogo-santa-brigida",
   "name": "Santa Brigida to Il Giogo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.590Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.378Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 441968,
@@ -233,7 +233,7 @@
       "label": "Santa Brigida to Il Giogo safety information",
       "url": "safety.json",
       "bytes": 1574,
-      "sha256": "7418d4db0d03b3fd6abb58eeb9235f4df916a0a1b65a7a889066a963b24587d2"
+      "sha256": "f7c1f8aa88bca10c064360ef2dd07f5ef36fb5d16b2984de0897cc2b44d2ada2"
     }
   ]
 }

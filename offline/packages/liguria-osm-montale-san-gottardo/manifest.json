@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-montale-san-gottardo",
   "name": "Montale to San Gottardo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:31:49.680Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 713556,
@@ -233,7 +233,7 @@
       "label": "Montale to San Gottardo safety information",
       "url": "safety.json",
       "bytes": 2319,
-      "sha256": "56114b589dc753c74bdb5d0dde793633e41a8a63fee91acb3559923729f930c3"
+      "sha256": "5820972bae45696a762600b61525d1ffc9aaa95b680176c1204c1b6c81763540"
     }
   ]
 }

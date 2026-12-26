@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-piazza-case-ghiara",
   "name": "Piazza to Case Ghiara",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:36:36.240Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.457Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 386879,
@@ -233,7 +233,7 @@
       "label": "Piazza to Case Ghiara safety information",
       "url": "safety.json",
       "bytes": 1539,
-      "sha256": "88034f04fd1759d2ca20f47b7460631c585a6ac32b4992c5aefb6a9d24c09ff6"
+      "sha256": "f9f80484a3f0e6b85cfd47ac07b4cf9df48a3a7628cba3e714b701d3b75df9a4"
     }
   ]
 }

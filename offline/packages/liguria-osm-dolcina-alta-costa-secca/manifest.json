@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-dolcina-alta-costa-secca",
   "name": "Dolcina Alta to Costa Secca",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:05:18.957Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 475692,
@@ -233,7 +233,7 @@
       "label": "Dolcina Alta to Costa Secca safety information",
       "url": "safety.json",
       "bytes": 1754,
-      "sha256": "416454268e673776755d64ae770b8948cae8f76030cdfbbe978cc1572d7f22b1"
+      "sha256": "87dbc1a2d9193e8aa632ec50d2a5525c310c83c770051943ec6c6645a6975ee0"
     }
   ]
 }

@@ -1,0 +1,2106 @@
+[
+ {
+  "rel": 7544867,
+  "ref": "372",
+  "osmName": null,
+  "from_": "Pettino",
+  "to": "Casette Brunette",
+  "op": "CAI Foligno",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pettino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casette Brunette",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte Morigo",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 30,
+  "mainm": 0,
+  "trackPct": 46,
+  "communes": [
+   "Campello sul Clitunno",
+   "Trevi"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.56,
+  "km1": 4.78,
+  "up": 383,
+  "up1": 262,
+  "timeMin": 205,
+  "emin": 1111,
+  "emax": 1361,
+  "e0": 1135,
+  "e1": 1268,
+  "geoAreas": {
+   "Monti Serano - Brunette (sommità)": 3598
+  },
+  "n2k": [
+   {
+    "code": "IT5210047",
+    "name": "Monti Serano - Brunette (sommità)",
+    "m": 3598,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "PettinoCampelloSulClitunno3.jpg",
+   "local": "apennines-pettino-hill.jpg",
+   "src": "apennines-osm-5/img/apennines-pettino-hill.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "6 May 2024",
+   "distance": 7,
+   "credit": "Pettino, where the walk starts, below a bare green hill",
+   "alt": "Stone houses with tiled roofs among trees, with a smooth green hill behind them",
+   "creditIt": "Pettino, dove inizia la camminata, sotto una collina verde e spoglia",
+   "altIt": "Case in pietra con tetti di tegole tra gli alberi, con una collina verde e liscia alle spalle"
+  },
+  "id": "apennines-pettino-casette-brunette-372",
+  "slug": "casette-brunette-from-pettino",
+  "area": "Pettino – Casette Brunette (Campello sul Clitunno)",
+  "valley": "Monti di Trevi"
+ },
+ {
+  "rel": 7560770,
+  "ref": "587",
+  "osmName": null,
+  "from_": "Rasenna",
+  "to": "Lago del Vigi (Sellano)",
+  "op": "CAI Foligno",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rasenna",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lago del Vigi",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di Sant'Apollinare",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 3300
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 42,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 22,
+  "mainm": 25,
+  "trackPct": 57,
+  "communes": [
+   "Visso",
+   "Sellano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 13.94,
+  "km1": 6.97,
+  "up": 584,
+  "up1": 97,
+  "timeMin": 303,
+  "emin": 528,
+  "emax": 1015,
+  "e0": 930,
+  "e1": 539,
+  "geoAreas": {
+   "Fiume Vigi": 713
+  },
+  "n2k": [
+   {
+    "code": "IT5210045",
+    "name": "Fiume Vigi",
+    "m": 713,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Lago di Vigi (Lago Lochness) Sellano. 10.jpg",
+   "local": "apennines-lago-di-vigi.jpg",
+   "src": "apennines-osm-5/img/apennines-lago-di-vigi.jpg",
+   "creator": "Manuelarosi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2 September 2021",
+   "distance": 39,
+   "credit": "The Lago di Vigi, which the walk reaches",
+   "alt": "A small green lake with a gravel path around it, between steep wooded slopes",
+   "creditIt": "Il Lago di Vigi, meta della camminata",
+   "altIt": "Un piccolo lago verde con un sentiero di ghiaia intorno, tra ripidi versanti boscosi"
+  },
+  "id": "apennines-rasenna-lago-del-vigi-587",
+  "slug": "lago-del-vigi-from-rasenna",
+  "area": "Rasenna – Lago del Vigi (Visso)",
+  "valley": "Valnerina"
+ },
+ {
+  "rel": 12201460,
+  "ref": "417",
+  "osmName": "Spina Nuova - Acera - Passo Cattivo",
+  "from_": "Passo Cattivo",
+  "to": "Spina Nuova",
+  "op": "CAI Sezione di Spoleto",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Passo Cattivo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Spina Nuova",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Palazzo Prioreschi",
+    "it": null,
+    "kind": "historic=yes",
+    "at": 1960
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 71,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 35,
+  "communes": [
+   "Vallo di Nera",
+   "Campello sul Clitunno"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 12.2,
+  "km1": 6.1,
+  "up": 549,
+  "up1": 155,
+  "timeMin": 271,
+  "emin": 874,
+  "emax": 1118,
+  "e0": 1113,
+  "e1": 874,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-passo-cattivo-spina-nuova-417",
+  "slug": "spina-nuova-from-passo-cattivo",
+  "area": "Passo Cattivo – Spina Nuova (Vallo di Nera)",
+  "valley": "Valnerina",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ },
+ {
+  "rel": 12210986,
+  "ref": "508",
+  "osmName": "Strada della Salute",
+  "from_": null,
+  "to": null,
+  "op": "CAI Sezione di Spoleto",
+  "sc": "T",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Cerreto di Spoleto",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "San Giacomo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 650
+   },
+   {
+    "name": "Santa Maria",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1340
+   },
+   {
+    "name": "San Paterniano",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1360
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 65,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 33,
+  "mainm": 200,
+  "trackPct": 20,
+  "communes": [
+   "Cerreto di Spoleto"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.8,
+  "km1": 7.8,
+  "up": 268,
+  "up1": 268,
+  "timeMin": 159,
+  "emin": 359,
+  "emax": 568,
+  "e0": 540,
+  "e1": 540,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5210046",
+    "name": "Valnerina",
+    "m": 1080,
+    "dog": null
+   },
+   {
+    "code": "IT5210056",
+    "name": "Monti lo Stiglio - Pagliaro",
+    "m": 152,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "CerretoDiSpoletoTriponzoPanorama2.jpg",
+   "local": "apennines-triponzo.jpg",
+   "src": "apennines-osm-5/img/apennines-triponzo.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "15 June 2019",
+   "distance": 7,
+   "credit": "Triponzo at the foot of its mountain, a village the walk passes",
+   "alt": "A small village on a ledge below a rocky, wooded mountain, with a pale cliff on the left",
+   "creditIt": "Triponzo ai piedi della sua montagna, un paese lungo il percorso",
+   "altIt": "Un piccolo paese su un gradino di roccia sotto una montagna boscosa, con una parete chiara a sinistra"
+  },
+  "id": "apennines-cerreto-di-spoleto-round-508",
+  "slug": "cerreto-di-spoleto-round",
+  "area": "Cerreto di Spoleto (Cerreto di Spoleto)",
+  "valley": "Valnerina",
+  "osmLoopName": "Strada della Salute"
+ },
+ {
+  "rel": 12218743,
+  "ref": "537",
+  "osmName": "Sentiero della Transumanza",
+  "from_": "Gavelli",
+  "to": "Poggiodomo",
+  "op": "CAI Sezione di Spoleto",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Gavelli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Poggiodomo",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Forca della Spina",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 1620
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 25,
+  "trackPct": 41,
+  "communes": [
+   "Sant'Anatolia di Narco",
+   "Poggiodomo"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.4,
+  "km1": 5.7,
+  "up": 602,
+  "up1": 217,
+  "timeMin": 278,
+  "emin": 984,
+  "emax": 1335,
+  "e0": 1152,
+  "e1": 984,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5210063",
+    "name": "Monti Coscerno - Civitella - Aspra (sommità)",
+    "m": 4455,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "PoggiodomoPanorama6.jpg",
+   "local": "apennines-poggiodomo.jpg",
+   "src": "apennines-osm-5/img/apennines-poggiodomo.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "3 October 2023",
+   "distance": 104,
+   "credit": "Poggiodomo above the woods, near the walk",
+   "alt": "A hill village above dense trees, with a meadow in front and mountains behind",
+   "creditIt": "Poggiodomo sopra i boschi, vicino al percorso",
+   "altIt": "Un paese di collina sopra alberi fitti, con un prato davanti e le montagne dietro"
+  },
+  "id": "apennines-gavelli-poggiodomo-537",
+  "slug": "poggiodomo-from-gavelli",
+  "area": "Gavelli – Poggiodomo (Sant'Anatolia di Narco)",
+  "valley": "Valnerina"
+ },
+ {
+  "rel": 12222141,
+  "ref": "550",
+  "osmName": null,
+  "from_": "Scheggino",
+  "to": "Sant'Anatolia di Narco",
+  "op": "CAI Sezione di Spoleto",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Scheggino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Sant'Anatolia di Narco",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 54,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 71,
+  "communes": [
+   "Scheggino",
+   "Sant'Anatolia di Narco"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.98,
+  "km1": 4.49,
+  "up": 456,
+  "up1": 225,
+  "timeMin": 213,
+  "emin": 285,
+  "emax": 510,
+  "e0": 295,
+  "e1": 290,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5210046",
+    "name": "Valnerina",
+    "m": 469,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "06040 Scheggino PG, Italy - panoramio (2).jpg",
+   "local": "apennines-nera-scheggino.jpg",
+   "src": "apennines-osm-5/img/apennines-nera-scheggino.jpg",
+   "creator": "trolvag",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "29 March 2016",
+   "distance": 93,
+   "credit": "The river at Scheggino, near the walk",
+   "alt": "A narrow green river between ivy-covered trees and a meadow, with a few houses on the slope to the right",
+   "creditIt": "Il fiume a Scheggino, vicino al percorso",
+   "altIt": "Un fiume stretto e verde tra alberi coperti d’edera e un prato, con alcune case sul pendio a destra"
+  },
+  "id": "apennines-scheggino-sant-anatolia-di-narco-550",
+  "slug": "sant-anatolia-di-narco-from-scheggino",
+  "area": "Scheggino – Sant'Anatolia di Narco (Scheggino)",
+  "valley": "Valnerina"
+ },
+ {
+  "rel": 13643239,
+  "ref": "370A",
+  "osmName": null,
+  "from_": "Casale",
+  "to": "Collelungo",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casale di Scopoli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Collelungo",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 77,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 23,
+  "communes": [
+   "Foligno"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.22,
+  "km1": 4.11,
+  "up": 292,
+  "up1": 110,
+  "timeMin": 170,
+  "emin": 750,
+  "emax": 910,
+  "e0": 824,
+  "e1": 753,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-casale-di-scopoli-collelungo-370a",
+  "slug": "collelungo-from-casale-di-scopoli",
+  "area": "Casale di Scopoli – Collelungo (Foligno)",
+  "valley": "Appennino Folignate",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ },
+ {
+  "rel": 17076799,
+  "ref": "331",
+  "osmName": null,
+  "from_": "Collattoni",
+  "to": "Piani Lacci",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Collattoni",
+   "parking": false
+  },
+  "dest": {
+   "name": "Piani Lacci",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte dei Marani",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "Fonte i Trocchi",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 46,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 87,
+  "communes": [
+   "Monte Cavallo",
+   "Serravalle di Chienti"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 13.06,
+  "km1": 6.53,
+  "up": 586,
+  "up1": 466,
+  "timeMin": 290,
+  "emin": 1053,
+  "emax": 1434,
+  "e0": 1082,
+  "e1": 1434,
+  "geoAreas": {
+   "Valnerina, Montagna di Torricchio, Monte Fema e Monte Cavallo": 6528,
+   "Boschetto a tasso presso Montecavallo": 5362
+  },
+  "n2k": [
+   {
+    "code": "IT5330030",
+    "name": "Valnerina, Montagna di Torricchio, Monte Fema e Monte Cavallo",
+    "m": 6528,
+    "dog": null
+   },
+   {
+    "code": "IT5330021",
+    "name": "Boschetto a tasso presso Montecavallo",
+    "m": 5362,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-collattoni-piani-lacci-331",
+  "slug": "piani-lacci-from-collattoni",
+  "area": "Collattoni – Piani Lacci (Monte Cavallo)",
+  "valley": "Alto Chienti",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ },
+ {
+  "rel": 7374754,
+  "ref": "672",
+  "osmName": null,
+  "from_": "Cesi",
+  "to": "Area archeologica di Carsulae",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cesi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Carsulae",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Grotta 2a di Santa Caterina",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 3060
+   },
+   {
+    "name": "Grotta 1a di Santa Caterina",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 3090
+   },
+   {
+    "name": "Chiesa di Santa Caterina A Poggio Azzuano",
+    "it": null,
+    "kind": "historic=ruins",
+    "at": 3290
+   }
+  ],
+  "water": [
+   {
+    "name": "Abbeveratorio",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 75,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 14,
+  "mainm": 0,
+  "trackPct": 24,
+  "communes": [
+   "Terni"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 10.78,
+  "km1": 5.39,
+  "up": 481,
+  "up1": 251,
+  "timeMin": 239,
+  "emin": 447,
+  "emax": 640,
+  "e0": 447,
+  "e1": 463,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5220013",
+    "name": "Monte Torre Maggiore (Monti Martani)",
+    "m": 4464,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Carsulae panorama.jpg",
+   "local": "apennines-carsulae-amphitheatre.jpg",
+   "src": "apennines-osm-5/img/apennines-carsulae-amphitheatre.jpg",
+   "creator": "Jan Hazevoet",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "16 June 2010",
+   "distance": 262,
+   "credit": "The Roman amphitheatre of Carsulae below a wooded hill, near the walk",
+   "alt": "Low Roman stone walls in a meadow, with yellow broom, trees and a round wooded hill behind",
+   "creditIt": "L’anfiteatro romano di Carsulae sotto una collina boscosa, vicino al percorso",
+   "altIt": "Bassi muri romani in pietra in un prato, con ginestre gialle, alberi e una collina boscosa e tondeggiante sullo sfondo"
+  },
+  "id": "apennines-cesi-carsulae-672",
+  "slug": "carsulae-from-cesi",
+  "area": "Cesi – Carsulae (Terni)",
+  "valley": "Monti Martani"
+ },
+ {
+  "rel": 7375002,
+  "ref": "673",
+  "osmName": null,
+  "from_": "Cesi",
+  "to": "Località Le Prata",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cesi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Prata",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Biagio",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 820
+   },
+   {
+    "name": "Colle Zannuto",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2330
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 77,
+  "t2m": 600,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 4,
+  "communes": [
+   "Terni"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.54,
+  "km1": 5.27,
+  "up": 440,
+  "up1": 419,
+  "timeMin": 228,
+  "emin": 403,
+  "emax": 820,
+  "e0": 403,
+  "e1": 802,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5220013",
+    "name": "Monte Torre Maggiore (Monti Martani)",
+    "m": 5265,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Aspettando le mongolfiere - Flickr - Un ragazzo chiamato Bi.jpg",
+   "local": "apennines-terni-plain-from-cesi.jpg",
+   "src": "apennines-osm-5/img/apennines-terni-plain-from-cesi.jpg",
+   "creator": "Fabrizio Sciami",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "date": "9 September 2007",
+   "distance": 486,
+   "credit": "The view over Terni and its plain from the Eremo di Sant’Onofrio at Cesi, near the walk",
+   "alt": "A wide plain with fields and a town below wooded hills, under a blue sky with scattered clouds and a rock face on the left",
+   "creditIt": "La vista su Terni e la sua conca dall’Eremo di Sant’Onofrio a Cesi, vicino al percorso",
+   "altIt": "Un’ampia pianura con campi e una città sotto colline boscose, sotto un cielo azzurro con nuvole sparse e una parete di roccia a sinistra"
+  },
+  "id": "apennines-cesi-le-prata-673",
+  "slug": "le-prata-from-cesi",
+  "area": "Cesi – Le Prata (Terni)",
+  "valley": "Monti Martani"
+ },
+ {
+  "rel": 7400113,
+  "ref": "679",
+  "osmName": null,
+  "from_": "Appecano",
+  "to": "Le Piane",
+  "op": "CAI Sezione di Terni",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Appecano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Sella di Appecano",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 97,
+  "communes": [
+   "Terni"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.7,
+  "km1": 3.35,
+  "up": 376,
+  "up1": 358,
+  "timeMin": 171,
+  "emin": 549,
+  "emax": 897,
+  "e0": 553,
+  "e1": 897,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-appecano-sella-di-appecano-679",
+  "slug": "sella-di-appecano-from-appecano",
+  "area": "Appecano – Sella di Appecano (Terni)",
+  "valley": "Monti Martani",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ },
+ {
+  "rel": 7545357,
+  "ref": "375",
+  "osmName": null,
+  "from_": "Trevi",
+  "to": "Casetta Ciccaia",
+  "op": "CAI Foligno",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Trevi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lago delle Vecchie",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": true,
+  "shade": 29,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 82,
+  "communes": [
+   "Trevi"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.7,
+  "km1": 5.35,
+  "up": 792,
+  "up1": 762,
+  "timeMin": 334,
+  "emin": 413,
+  "emax": 1150,
+  "e0": 413,
+  "e1": 1150,
+  "geoAreas": {
+   "Monti Serano - Brunette (sommità)": 1419
+  },
+  "n2k": [
+   {
+    "code": "IT5210047",
+    "name": "Monti Serano - Brunette (sommità)",
+    "m": 1419,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Umbria 202008 (51406833894).jpg",
+   "local": "apennines-trevi-hill.jpg",
+   "src": "apennines-osm-5/img/apennines-trevi-hill.jpg",
+   "creator": "Maarten Heerlien",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "date": "6 August 2020",
+   "distance": 169,
+   "credit": "Trevi on its hill, near the walk",
+   "alt": "A hill town of pale stone houses above olive groves, under a clear blue sky",
+   "creditIt": "Trevi sul suo colle, vicino al percorso",
+   "altIt": "Una cittadina di case in pietra chiara su un colle sopra gli uliveti, sotto un cielo azzurro"
+  },
+  "id": "apennines-trevi-lago-delle-vecchie-375",
+  "slug": "lago-delle-vecchie-from-trevi",
+  "area": "Trevi – Lago delle Vecchie (Trevi)",
+  "valley": "Monti di Trevi"
+ },
+ {
+  "rel": 8173588,
+  "ref": "674A",
+  "osmName": null,
+  "from_": "Cesi",
+  "to": "San Erasmo",
+  "op": "CAI sezione di Terni",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cesi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Sant'Erasmo",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di Sant'Onofrio",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 440
+   },
+   {
+    "name": "Belvedere Stefano Zavka (Alpinista)",
+    "it": null,
+    "kind": "tourism=viewpoint",
+    "at": 460
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 77,
+  "t2m": 50,
+  "t3m": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 15,
+  "communes": [
+   "Terni"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 2,
+  "km": 4.9,
+  "km1": 2.45,
+  "up": 316,
+  "up1": 316,
+  "timeMin": 138,
+  "emin": 450,
+  "emax": 770,
+  "e0": 450,
+  "e1": 765,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5220013",
+    "name": "Monte Torre Maggiore (Monti Martani)",
+    "m": 1938,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "CesiTerni1.jpg",
+   "local": "apennines-cesi-below-cliffs.jpg",
+   "src": "apennines-osm-5/img/apennines-cesi-below-cliffs.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "6 November 2022",
+   "distance": 98,
+   "credit": "Cesi, where the walk starts, below the rocky mountainside",
+   "alt": "A line of village houses at the foot of a steep, wooded mountain with grey cliffs, above olive groves",
+   "creditIt": "Cesi, dove inizia la camminata, sotto il versante roccioso",
+   "altIt": "Una fila di case ai piedi di una montagna ripida e boscosa con pareti grigie, sopra gli uliveti"
+  },
+  "id": "apennines-cesi-sant-erasmo-674a",
+  "slug": "sant-erasmo-from-cesi",
+  "area": "Cesi – Sant'Erasmo (Terni)",
+  "valley": "Monti Martani"
+ },
+ {
+  "rel": 8368128,
+  "ref": "674",
+  "osmName": null,
+  "from_": "Cesi",
+  "to": "Torre Maggiore",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cesi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Torre Maggiore",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Belvedere Stefano Zavka (Alpinista)",
+    "it": null,
+    "kind": "tourism=viewpoint",
+    "at": 420
+   },
+   {
+    "name": "Tempio Italico di Monte Torre Maggiore",
+    "it": null,
+    "kind": "historic=ruins",
+    "at": 4300
+   },
+   {
+    "name": "Tempio Italico di Monte Torre Maggiore - Ara Major",
+    "it": null,
+    "kind": "historic=archaeological_site",
+    "at": 4300
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 850,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 33,
+  "communes": [
+   "Terni"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 11,
+  "km": 9.4,
+  "km1": 4.7,
+  "up": 655,
+  "up1": 655,
+  "timeMin": 280,
+  "emin": 450,
+  "emax": 1105,
+  "e0": 450,
+  "e1": 1105,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5220013",
+    "name": "Monte Torre Maggiore (Monti Martani)",
+    "m": 4278,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "CesiTerni4.jpg",
+   "local": "apennines-cesi-from-above.jpg",
+   "src": "apennines-osm-5/img/apennines-cesi-from-above.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "7 October 2023",
+   "distance": 98,
+   "credit": "The roofs of Cesi, where the walk starts, seen from above",
+   "alt": "Tiled village roofs seen from above, with trees in front and olive groves behind",
+   "creditIt": "I tetti di Cesi, dove inizia la camminata, visti dall’alto",
+   "altIt": "Tetti di tegole visti dall’alto, con alberi in primo piano e uliveti sullo sfondo"
+  },
+  "id": "apennines-cesi-monte-torre-maggiore-674",
+  "slug": "monte-torre-maggiore-from-cesi",
+  "area": "Cesi – Monte Torre Maggiore (Terni)",
+  "valley": "Monti Martani"
+ },
+ {
+  "rel": 8368264,
+  "ref": "685",
+  "osmName": null,
+  "from_": "Poggio Lavarino",
+  "to": "Fonte Acquasalce",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Poggio Lavarino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Acquasalce",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 40,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 89,
+  "communes": [
+   "Terni",
+   "Spoleto"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.54,
+  "km1": 5.27,
+  "up": 601,
+  "up1": 601,
+  "timeMin": 271,
+  "emin": 362,
+  "emax": 968,
+  "e0": 362,
+  "e1": 968,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5220014",
+    "name": "Valle del Serra (Monti Martani)",
+    "m": 303,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "PoggioLavarinoTerniTorrenteSerra10.jpg",
+   "local": "apennines-serra-stream-poggio-lavarino.jpg",
+   "src": "apennines-osm-5/img/apennines-serra-stream-poggio-lavarino.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "28 April 2025",
+   "distance": 56,
+   "credit": "The Serra stream at Poggio Lavarino, near the walk",
+   "alt": "A clear stream dropping over low rock ledges between green banks",
+   "creditIt": "Il torrente Serra a Poggio Lavarino, vicino al percorso",
+   "altIt": "Un torrente limpido che scende su bassi gradini di roccia tra sponde verdi"
+  },
+  "id": "apennines-poggio-lavarino-monte-acquasalce-685",
+  "slug": "monte-acquasalce-from-poggio-lavarino",
+  "area": "Poggio Lavarino – Monte Acquasalce (Terni)",
+  "valley": "Monti Martani",
+  "nameIt": "Da Poggio Lavarino al Monte Acquasalce"
+ },
+ {
+  "rel": 12165512,
+  "ref": "410",
+  "osmName": "Strada dei Patricani",
+  "from_": "Spoleto Testaccio",
+  "to": "Patrico",
+  "op": "CAI Sezione di Spoleto",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "I Cappuccini",
+   "parking": false
+  },
+  "dest": {
+   "name": "Patrico",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Grotta di Sant'Anna",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 1890
+   },
+   {
+    "name": "Forcella Vellana",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 2750
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 71,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 78,
+  "communes": [
+   "Spoleto"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.61,
+  "km1": 5.3,
+  "up": 621,
+  "up1": 621,
+  "timeMin": 278,
+  "emin": 380,
+  "emax": 1010,
+  "e0": 388,
+  "e1": 1010,
+  "geoAreas": {
+   "Monteluco di Spoleto": 278
+  },
+  "n2k": [
+   {
+    "code": "IT5210064",
+    "name": "Monteluco di Spoleto",
+    "m": 278,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Convento dei Cappuccini (Spoleto) 32.jpg",
+   "local": "apennines-cappuccini-trees-spoleto.jpg",
+   "src": "apennines-osm-5/img/apennines-cappuccini-trees-spoleto.jpg",
+   "creator": "Manuelarosi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "6 January 2022",
+   "distance": 210,
+   "credit": "Old trees by the Cappuccini convent in Spoleto, near the walk",
+   "alt": "Two thick-trunked evergreen trees over stone benches, beside a gravel yard and a low wall",
+   "creditIt": "Vecchi alberi presso il Convento dei Cappuccini a Spoleto, vicino al percorso",
+   "altIt": "Due alberi sempreverdi dal tronco grosso sopra panche di pietra, accanto a uno spiazzo di ghiaia e a un muretto"
+  },
+  "id": "apennines-i-cappuccini-patrico-410",
+  "slug": "patrico-from-i-cappuccini",
+  "area": "I Cappuccini – Patrico (Spoleto)",
+  "valley": "Monti di Spoleto"
+ },
+ {
+  "rel": 12316347,
+  "ref": "406",
+  "osmName": "Sentiero Pio IX Spoleto - Monteleone di Spoleto",
+  "from_": "Spoleto",
+  "to": "Castelmonte",
+  "op": "CAI Sezione di Spoleto",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fortilizio dei Mulini",
+   "parking": false
+  },
+  "dest": {
+   "name": "Forcella di Castelmonte",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di Santa Maria delle Grazie",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 900
+   },
+   {
+    "name": "Madonna degli Scout",
+    "it": null,
+    "kind": "historic=wayside_shrine",
+    "at": 1060
+   },
+   {
+    "name": "Cappella di S. Caterina",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1780
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fontanella di San Francesco",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fontanelle del Fortlizio dei Mulini",
+    "kind": "amenity=fountain"
+   },
+   {
+    "name": "Fontanella del Fortilizio dei Mulini",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 92,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 125,
+  "trackPct": 20,
+  "communes": [
+   "Spoleto"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 12.42,
+  "km1": 6.21,
+  "up": 712,
+  "up1": 616,
+  "timeMin": 321,
+  "emin": 415,
+  "emax": 935,
+  "e0": 415,
+  "e1": 935,
+  "geoAreas": {
+   "Monteluco di Spoleto": 3468
+  },
+  "n2k": [
+   {
+    "code": "IT5210064",
+    "name": "Monteluco di Spoleto",
+    "m": 3488,
+    "dog": null
+   }
+  ],
+  "pool": "valnerina",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Bosco sacro di Monteloro.jpg",
+   "local": "apennines-monteluco-sacred-wood.jpg",
+   "src": "apennines-osm-5/img/apennines-monteluco-sacred-wood.jpg",
+   "creator": "Giaccai",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "20 July 2017",
+   "distance": 82,
+   "credit": "The Bosco Sacro of Monteluco, a wood near the walk",
+   "alt": "A leaf-covered path with a wooden fence through tall, twisted trees",
+   "creditIt": "Il Bosco Sacro di Monteluco, vicino al percorso",
+   "altIt": "Un sentiero coperto di foglie con una staccionata di legno tra alberi alti e contorti"
+  },
+  "id": "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406",
+  "slug": "forcella-di-castelmonte-from-fortilizio-dei-mulini",
+  "area": "Fortilizio dei Mulini – Forcella di Castelmonte (Spoleto)",
+  "valley": "Monti di Spoleto"
+ },
+ {
+  "rel": 7452773,
+  "ref": "730",
+  "osmName": null,
+  "from_": "Santa Restituta",
+  "to": "Macchie",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Santa Restituta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Macchie",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Sorgente di Capita",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "communes": [
+   "Avigliano Umbro",
+   "Amelia"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 12.94,
+  "km1": 6.47,
+  "up": 400,
+  "up1": 125,
+  "timeMin": 258,
+  "emin": 457,
+  "emax": 706,
+  "e0": 626,
+  "e1": 477,
+  "geoAreas": {
+   "Monti Amerini": 5611
+  },
+  "n2k": [
+   {
+    "code": "IT5220008",
+    "name": "Monti Amerini",
+    "m": 5611,
+    "dog": null
+   }
+  ],
+  "pool": "umbriasud",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-santa-restituta-macchie-730",
+  "slug": "macchie-from-santa-restituta",
+  "area": "Santa Restituta – Macchie (Avigliano Umbro)",
+  "valley": "Monti Amerini",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ },
+ {
+  "rel": 7485331,
+  "ref": "745",
+  "osmName": null,
+  "from_": "Montecchio",
+  "to": "Santa Restituta",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Montecchio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Santa Restituta",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Posta del Prete",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 4670
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 40,
+  "t2m": 1100,
+  "t3m": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 70,
+  "communes": [
+   "Montecchio",
+   "Avigliano Umbro"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 12.24,
+  "km1": 6.12,
+  "up": 693,
+  "up1": 477,
+  "timeMin": 314,
+  "emin": 367,
+  "emax": 833,
+  "e0": 367,
+  "e1": 626,
+  "geoAreas": {
+   "Monti Amerini": 4531
+  },
+  "n2k": [
+   {
+    "code": "IT5220008",
+    "name": "Monti Amerini",
+    "m": 4531,
+    "dog": null
+   }
+  ],
+  "pool": "umbriasud",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-montecchio-santa-restituta-745",
+  "slug": "santa-restituta-from-montecchio",
+  "area": "Montecchio – Santa Restituta (Montecchio)",
+  "valley": "Monti Amerini",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ },
+ {
+  "rel": 7577469,
+  "ref": "637",
+  "osmName": null,
+  "from_": "Vasciano",
+  "to": "Croce San Valentino",
+  "op": "CAI",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vasciano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Croce di San Valentino",
+   "kind": "place",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Sacro Speco Francescano",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1220
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 17,
+  "communes": [
+   "Stroncone",
+   "Narni"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.6,
+  "km1": 3.3,
+  "up": 324,
+  "up1": 259,
+  "timeMin": 153,
+  "emin": 439,
+  "emax": 633,
+  "e0": 439,
+  "e1": 633,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "umbriasud",
+  "rev": true,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-vasciano-croce-di-san-valentino-637",
+  "slug": "croce-di-san-valentino-from-vasciano",
+  "area": "Vasciano – Croce di San Valentino (Stroncone)",
+  "valley": "Monti Narnesi",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ },
+ {
+  "rel": 8342166,
+  "ref": "646",
+  "osmName": null,
+  "from_": "Poggio",
+  "to": "Croce San Valentino",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Poggio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Croce di San Valentino",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 73,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 97,
+  "communes": [
+   "Otricoli",
+   "Narni"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 7.84,
+  "km1": 3.92,
+  "up": 257,
+  "up1": 257,
+  "timeMin": 159,
+  "emin": 377,
+  "emax": 634,
+  "e0": 377,
+  "e1": 631,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5220023",
+    "name": "Monti San Pancrazio - Oriolo",
+    "m": 1012,
+    "dog": null
+   }
+  ],
+  "pool": "umbriasud",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "PoggioOtricoliPanorama1.JPG",
+   "local": "apennines-poggio-otricoli.jpg",
+   "src": "apennines-osm-5/img/apennines-poggio-otricoli.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "4 October 2015",
+   "distance": 41,
+   "credit": "Poggio, where the walk starts, below a wooded slope",
+   "alt": "A small walled village with a square tower in front of a hillside covered in trees",
+   "creditIt": "Poggio, dove inizia la camminata, sotto un versante boscoso",
+   "altIt": "Un piccolo borgo murato con una torre quadrata davanti a un pendio coperto di alberi"
+  },
+  "id": "apennines-poggio-croce-di-san-valentino-646",
+  "slug": "croce-di-san-valentino-from-poggio",
+  "area": "Poggio – Croce di San Valentino (Otricoli)",
+  "valley": "Monti Narnesi",
+  "nameIt": "Da Poggio alla Croce di San Valentino"
+ },
+ {
+  "rel": 8379288,
+  "ref": "638",
+  "osmName": null,
+  "from_": "Vasciano",
+  "to": "Monumento Caduti Partigiani",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vasciano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monumento ai Caduti Partigiani",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 71,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 14,
+  "communes": [
+   "Stroncone"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 7,
+  "km": 4.28,
+  "km1": 2.14,
+  "up": 385,
+  "up1": 385,
+  "timeMin": 155,
+  "emin": 438,
+  "emax": 824,
+  "e0": 438,
+  "e1": 824,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "umbriasud",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": null,
+  "id": "apennines-vasciano-monumento-ai-caduti-partigiani-638",
+  "slug": "monumento-ai-caduti-partigiani-from-vasciano",
+  "area": "Vasciano – Monumento ai Caduti Partigiani (Stroncone)",
+  "valley": "Monti Narnesi",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)",
+  "nameIt": "Da Vasciano al Monumento ai Caduti Partigiani"
+ },
+ {
+  "rel": 8382307,
+  "ref": "642",
+  "osmName": null,
+  "from_": "Calvi",
+  "to": "Valle Saglianese",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Calvi dell'Umbria",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valle Saglianese",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 90,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 11,
+  "communes": [
+   "Calvi dell'Umbria"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 13.26,
+  "km1": 6.63,
+  "up": 464,
+  "up1": 367,
+  "timeMin": 273,
+  "emin": 429,
+  "emax": 789,
+  "e0": 430,
+  "e1": 694,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5220023",
+    "name": "Monti San Pancrazio - Oriolo",
+    "m": 8,
+    "dog": null
+   }
+  ],
+  "pool": "umbriasud",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "CalviDellUmbriaPanorama3.jpg",
+   "local": "apennines-calvi-dell-umbria.jpg",
+   "src": "apennines-osm-5/img/apennines-calvi-dell-umbria.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "1 May 2023",
+   "distance": 144,
+   "credit": "Calvi dell’Umbria on its rocky hill, near the walk",
+   "alt": "A village of stone houses along the top of a steep hill, with trees and rock below",
+   "creditIt": "Calvi dell’Umbria sul suo colle roccioso, vicino al percorso",
+   "altIt": "Un paese di case in pietra in cima a un colle ripido, con alberi e roccia più in basso"
+  },
+  "id": "apennines-calvi-dell-umbria-valle-saglianese-642",
+  "slug": "valle-saglianese-from-calvi-dell-umbria",
+  "area": "Calvi dell'Umbria – Valle Saglianese (Calvi dell'Umbria)",
+  "valley": "Monti Narnesi",
+  "nameIt": "Da Calvi dell'Umbria a Valle Saglianese"
+ },
+ {
+  "rel": 11796788,
+  "ref": "725",
+  "osmName": "Percorso circolare Collicello - Breve",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Collicello",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Speco Francescano",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1600
+   },
+   {
+    "name": "Grotta Presso Il Convento di San Francesco",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 1630
+   },
+   {
+    "name": "Convento Benedettino",
+    "it": null,
+    "kind": "historic=ruins",
+    "at": 1750
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 79,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 6,
+  "mainm": 225,
+  "trackPct": 54,
+  "communes": [
+   "Amelia"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.36,
+  "km1": 5.36,
+  "up": 186,
+  "up1": 186,
+  "timeMin": 110,
+  "emin": 430,
+  "emax": 586,
+  "e0": 445,
+  "e1": 445,
+  "geoAreas": {
+   "Monti Amerini": 4375
+  },
+  "n2k": [
+   {
+    "code": "IT5220008",
+    "name": "Monti Amerini",
+    "m": 4375,
+    "dog": null
+   }
+  ],
+  "pool": "umbriasud",
+  "rev": false,
+  "checked": "24 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "CollicelloAmeliaPanorama2.jpg",
+   "local": "apennines-collicello.jpg",
+   "src": "apennines-osm-5/img/apennines-collicello.jpg",
+   "creator": "LigaDue",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "5 June 2022",
+   "distance": 34,
+   "credit": "Collicello above the trees, where the walk starts and ends",
+   "alt": "A row of stone houses and small towers above a dense green wood",
+   "creditIt": "Collicello sopra gli alberi, dove la camminata inizia e finisce",
+   "altIt": "Una fila di case in pietra e piccole torri sopra un bosco verde e fitto"
+  },
+  "id": "apennines-collicello-round-725",
+  "slug": "collicello-round",
+  "area": "Collicello (Amelia)",
+  "valley": "Monti Amerini",
+  "osmLoopName": "Percorso circolare Collicello - Breve"
+ },
+ {
+  "rel": 19983351,
+  "ref": "251F",
+  "osmName": null,
+  "from_": "Costa Campalto",
+  "to": "Calcina (Camerino)",
+  "op": "CAI Sezione di Camerino",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Calcina",
+   "parking": false
+  },
+  "dest": {
+   "name": "Costa Campalto",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte Troccola",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 60,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 15,
+  "communes": [
+   "Camerino"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.36,
+  "km1": 3.18,
+  "up": 473,
+  "up1": 473,
+  "timeMin": 199,
+  "emin": 724,
+  "emax": 1197,
+  "e0": 724,
+  "e1": 1197,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "calcina",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-calcina-costa-campalto-251f",
+  "slug": "costa-campalto-from-calcina",
+  "area": "Calcina – Costa Campalto (Camerino)",
+  "valley": "Alto Chienti",
+  "photoWanted": "no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)"
+ }
+]

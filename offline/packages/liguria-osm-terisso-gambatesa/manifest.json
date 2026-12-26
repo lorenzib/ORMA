@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-terisso-gambatesa",
   "name": "Terisso to Gambatesa",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:38:31.797Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.180Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 771259,
@@ -233,7 +233,7 @@
       "label": "Terisso to Gambatesa safety information",
       "url": "safety.json",
       "bytes": 2001,
-      "sha256": "6b1ba6ec179c9efec765a65caad3ba995b74bd33526b285900c3fb9a0f24f224"
+      "sha256": "812956f3a9b3b49b125bdb306382e925bbbe4d4e5be0727eb975646d0ca83539"
     }
   ]
 }

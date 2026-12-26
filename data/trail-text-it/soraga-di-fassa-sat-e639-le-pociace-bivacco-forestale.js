@@ -7,12 +7,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Soraga - Località Pènt": "Il parcheggio di Soraga - Località Pènt",
-  "Route map of Le Pociace - Bivacco Forestale from Soraga - Località Pènt: its line and its climb, drawn by ORMA": "Mappa del percorso Le Pociace - Bivacco Forestale da Soraga - Località Pènt: il tracciato e la salita, disegnati da ORMA",
+  "A river beside a green park with a path, a mountain behind": "Un fiume accanto a un parco verde con un sentiero, una montagna dietro",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Soraga - Località Pènt (about 1,215 m), where SAT path 639 begins.": "Parti dal parcheggio di Soraga - Località Pènt (circa 1.215 m), dove inizia il sentiero SAT 639.",
   "Follow the red and white signs for SAT path 639 towards Le Pociace - Bivacco Forestale. It reaches Le Pociace - Bivacco Forestale (about 1,704 m) after 2.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 639 in direzione Le Pociace - Bivacco Forestale. Arriva a Le Pociace - Bivacco Forestale (circa 1.704 m) dopo 2,8 km. Torna per la stessa via.",
   "SAT 639 signs from Soraga - Località Pènt; on to Le Pociace - Bivacco Forestale; back the same way.": "Segnavia SAT 639 da Soraga - Località Pènt; fino a Le Pociace - Bivacco Forestale; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
   "Fontana - Comune di Soraga": "Fontana - Comune di Soraga",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Soraga and its riverside park, near the walk": "Il lago di Soraga e il parco fluviale, vicino al percorso"
 });

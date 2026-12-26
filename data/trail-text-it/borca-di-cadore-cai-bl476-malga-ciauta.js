@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Borca - Ponte di Cancia, where CAI path 476 begins": "Borca - Ponte di Cancia, dove inizia il sentiero CAI 476",
-  "Route map of Malga Ciauta from Borca - Ponte di Cancia: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Ciauta da Borca - Ponte di Cancia: il tracciato e la salita, disegnati da ORMA",
+  "A village among autumn woods below pale rock peaks": "Un paese tra boschi autunnali sotto cime di roccia chiara",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Borca - Ponte di Cancia (about 897 m), where CAI path 476 begins by the road; park with care where parking is allowed.": "Parti da Borca - Ponte di Cancia (circa 897 m), dove il sentiero CAI 476 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 476 towards Malga Ciauta. It reaches Malga Ciauta (about 1,482 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 476 in direzione della Malga Ciauta. Arriva alla Malga Ciauta (circa 1.482 m) dopo 3,6 km. Torna per la stessa via.",
   "CAI 476 signs from Borca - Ponte di Cancia; on to Malga Ciauta; back the same way.": "Segnavia CAI 476 da Borca - Ponte di Cancia; fino alla Malga Ciauta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Borca di Cadore below Monte Pelmo in autumn": "Borca di Cadore sotto il Monte Pelmo in autunno"
 });

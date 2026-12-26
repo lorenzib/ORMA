@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ossegna-salterana",
   "name": "Ossegna to Salterana",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:15.026Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.964Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 620227,
@@ -233,7 +233,7 @@
       "label": "Ossegna to Salterana safety information",
       "url": "safety.json",
       "bytes": 1541,
-      "sha256": "454d3825ce79149b428c2122dcd05d48d90b99e2c529b266566073a13ada7b81"
+      "sha256": "33d30f8d3d5b7a9f8c28d49e8d6c8004b4b2d9294a5f52a80f28ff0397391d22"
     }
   ]
 }

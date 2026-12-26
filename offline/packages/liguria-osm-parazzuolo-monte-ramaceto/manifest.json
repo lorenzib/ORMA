@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-parazzuolo-monte-ramaceto",
   "name": "Parazzuolo to Monte Ramaceto",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:46:17.909Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.589Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 841190,
+  "packageBytes": 841497,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.42944,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Parazzuolo to Monte Ramaceto safety information",
       "url": "safety.json",
-      "bytes": 2040,
-      "sha256": "41519be34cdec8424f7edb39697abc2192851d2d120b855ac09711e58aaa6797"
+      "bytes": 2347,
+      "sha256": "790982d48641f77c2b26c838a0b8b20ebf15dbafccfe83134a7bf5ca54047718"
     }
   ]
 }

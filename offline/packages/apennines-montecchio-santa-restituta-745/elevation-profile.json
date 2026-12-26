@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-montecchio-santa-restituta-745",
+  "distanceKm": 12.2,
+  "ascentM": 693,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 367
+    },
+    {
+      "km": 0.9,
+      "elev": 436
+    },
+    {
+      "km": 1.9,
+      "elev": 503
+    },
+    {
+      "km": 2.8,
+      "elev": 651
+    },
+    {
+      "km": 3.7,
+      "elev": 758
+    },
+    {
+      "km": 4.2,
+      "elev": 834
+    },
+    {
+      "km": 4.7,
+      "elev": 809
+    },
+    {
+      "km": 5.6,
+      "elev": 754
+    },
+    {
+      "km": 6.4,
+      "elev": 698
+    },
+    {
+      "km": 7.3,
+      "elev": 794
+    },
+    {
+      "km": 8.2,
+      "elev": 818
+    },
+    {
+      "km": 9.1,
+      "elev": 656
+    },
+    {
+      "km": 10.1,
+      "elev": 545
+    },
+    {
+      "km": 11,
+      "elev": 448
+    },
+    {
+      "km": 11.9,
+      "elev": 396
+    },
+    {
+      "km": 12.2,
+      "elev": 367
+    }
+  ]
+}

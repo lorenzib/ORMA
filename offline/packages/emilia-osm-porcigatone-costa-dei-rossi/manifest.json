@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-porcigatone-costa-dei-rossi",
   "name": "Costa dei Rossi to Porcigatone",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.546Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.715Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 449772,
@@ -233,7 +233,7 @@
       "label": "Costa dei Rossi to Porcigatone safety information",
       "url": "safety.json",
       "bytes": 1599,
-      "sha256": "f153a675e52f0954590b99284491a519c8fbb7c075ba11941fc069bf7b180698"
+      "sha256": "0cdd76b8bcdab63cee64f280965d09de97a5cf1c078d313a29bf2b3f2751cc57"
     }
   ]
 }

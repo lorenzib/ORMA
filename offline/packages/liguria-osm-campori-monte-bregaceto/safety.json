@@ -10,7 +10,7 @@
     "highestPointM": 1122,
     "expectedDuration": "4 h 25 min",
     "difficulty": "Hard",
-    "shadePercent": 64
+    "shadePercent": 41
   },
   "trailhead": {
     "lat": 44.455139,
@@ -21,6 +21,7 @@
   "cautions": [
     "About 2.6 km of path 302 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +45,7 @@
     "Campori to Monte Bregaceto": "Da Campori al Monte Bregaceto",
     "Campori, where path 302 starts": "Campori, dove parte il sentiero 302",
     "About 2.6 km of path 302 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,6 km del sentiero 302 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

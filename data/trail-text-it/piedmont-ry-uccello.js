@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 120 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 120 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ry, Donato, where waymarked path B35 starts": "Ry, Donato, dove parte il sentiero B35",
-  "Route map of Uccello from Ry: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ry a Uccello: il tracciato e la salita, disegnati da ORMA",
+  "A church and red-roofed houses between green meadows and woods": "Una chiesa e case dai tetti rossi tra prati verdi e boschi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ry (Donato), at about 707 m. The red and white signs for waymarked path B35 start here.": "Parti da Ry (Donato), a circa 707 m. Qui partono i segnavia bianco-rossi del sentiero B35.",
   "Follow the signs for waymarked path B35 past Casale, Gallina - Ceresito, Ramer and Uccello to Uccello. Come back the same way.": "Segui i segnavia del sentiero B35 passando per Casale, Gallina - Ceresito, Ramer e Uccello fino a Uccello. Torna per la stessa via.",
   "Waymarked path B35 signs at Ry; Casale; Gallina - Ceresito; Ramer; Uccello; Uccello; back the same way.": "Segnavia del sentiero B35 a Ry; Casale; Gallina - Ceresito; Ramer; Uccello; Uccello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Ceresito in Donato, near the walk": "La frazione Ceresito di Donato, vicino al percorso"
 });

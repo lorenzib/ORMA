@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-giucano-localita-la-vagina",
   "name": "Giucano to La Vagina",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:58:32.605Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.125Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 314004,
@@ -233,7 +233,7 @@
       "label": "Giucano to La Vagina safety information",
       "url": "safety.json",
       "bytes": 1562,
-      "sha256": "211d1703b236901cfd1e534751e132e229afa1704710461436483dfbd5ba8a48"
+      "sha256": "6b4c42b3bb6964b5f7534839182cf143b8a0f9c6e00dd9d51b9ac2b366777358"
     }
   ]
 }

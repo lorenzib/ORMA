@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-secchieta-vallombrosa",
   "name": "Secchieta to Vallombrosa",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:01:54.790Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.891Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 496816,
@@ -233,7 +233,7 @@
       "label": "Secchieta to Vallombrosa safety information",
       "url": "safety.json",
       "bytes": 1575,
-      "sha256": "6c051c1f22bc87f791cc9e99768e550b20a40626b9a6def6cb9243d117465b0d"
+      "sha256": "5c3250449788ac50b43d9b9a9500b3768b8e0112224f4ffc295b0738aa476ed1"
     }
   ]
 }

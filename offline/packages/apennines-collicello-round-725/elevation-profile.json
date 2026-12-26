@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-collicello-round-725",
+  "distanceKm": 5.4,
+  "ascentM": 186,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 445
+    },
+    {
+      "km": 0.1,
+      "elev": 426
+    },
+    {
+      "km": 0.4,
+      "elev": 433
+    },
+    {
+      "km": 0.8,
+      "elev": 462
+    },
+    {
+      "km": 1.2,
+      "elev": 514
+    },
+    {
+      "km": 1.6,
+      "elev": 527
+    },
+    {
+      "km": 2,
+      "elev": 543
+    },
+    {
+      "km": 2.4,
+      "elev": 540
+    },
+    {
+      "km": 2.8,
+      "elev": 535
+    },
+    {
+      "km": 3.3,
+      "elev": 531
+    },
+    {
+      "km": 3.6,
+      "elev": 552
+    },
+    {
+      "km": 4,
+      "elev": 569
+    },
+    {
+      "km": 4.1,
+      "elev": 586
+    },
+    {
+      "km": 4.4,
+      "elev": 552
+    },
+    {
+      "km": 4.8,
+      "elev": 521
+    },
+    {
+      "km": 5.2,
+      "elev": 451
+    },
+    {
+      "km": 5.4,
+      "elev": 445
+    }
+  ]
+}

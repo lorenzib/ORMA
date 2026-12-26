@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-vobbietta-bric-delle-camere",
   "name": "Vobbietta to Bric delle Camere",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:33:37.299Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.952Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 531830,
@@ -233,7 +233,7 @@
       "label": "Vobbietta to Bric delle Camere safety information",
       "url": "safety.json",
       "bytes": 2039,
-      "sha256": "9893bda151a724a6c85954d2ad4f7ed894a3fbc6825ce8c782d541faa0b030bb"
+      "sha256": "112456d3d4a8130b728bd227238ff6953ecb25931e834185f1761ef2332d77f0"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe",
   "name": "Faggio di San Giuseppe to Sasso di Bibbio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T21:33:32.609Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.630Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 304037,
@@ -233,7 +233,7 @@
       "label": "Faggio di San Giuseppe to Sasso di Bibbio safety information",
       "url": "safety.json",
       "bytes": 1671,
-      "sha256": "fc183dd91cad01ef329bd0d60aeea0ec6ef71e7e63ba73c662f63a2e1a9f2156"
+      "sha256": "9774dd87fb871a4c2289dc4c0ce091e7958410e6e2838b74d8f3a50624762ea0"
     }
   ]
 }

@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 1,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
   "Forest track": "Strada forestale",
   "The car park at Ponte Rio Torto": "Il parcheggio del Ponte Rio Torto",
-  "Route map of Sella del Cavallo from Ponte Rio Torto: its line and its climb, drawn by ORMA": "Mappa del percorso Sella del Cavallo da Ponte Rio Torto: il tracciato e la salita, disegnati da ORMA",
+  "Villages along a narrow green valley between wooded mountains": "Paesi lungo una stretta valle verde tra montagne boscose",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Ponte Rio Torto (about 462 m), where CAI path 599 begins.": "Parti dal parcheggio del Ponte Rio Torto (circa 462 m), dove inizia il sentiero CAI 599.",
   "Follow the red and white signs for CAI path 599 towards Sella del Cavallo. On the way the path passes La Casa del masadór after about 0.5 km, Valle dei Frati after about 0.9 km and El Gorgo de la Fornase after about 1.5 km. It reaches Sella del Cavallo (about 822 m) after 2.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 599 in direzione della Sella del Cavallo. Lungo il percorso il sentiero passa per La Casa del masadór dopo circa 0,5 km, per la Valle dei Frati dopo circa 0,9 km e per El Gorgo de la Fornase dopo circa 1,5 km. Arriva alla Sella del Cavallo (circa 822 m) dopo 2,6 km. Torna per la stessa via.",
   "CAI 599 signs from Ponte Rio Torto; past La Casa del masadór; past Valle dei Frati; past El Gorgo de la Fornase; on to Sella del Cavallo; back the same way.": "Segnavia CAI 599 dal Ponte Rio Torto; oltre La Casa del masadór; oltre la Valle dei Frati; oltre El Gorgo de la Fornase; fino alla Sella del Cavallo; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pedemonte on the valley floor, seen from Forte Belvedere": "Pedemonte nel fondovalle, visto dal Forte Belvedere"
 });

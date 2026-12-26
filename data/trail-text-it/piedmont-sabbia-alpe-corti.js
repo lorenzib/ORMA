@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 5.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Sabbia, Varallo, where waymarked path 561 starts": "Sabbia, Varallo, dove parte il sentiero 561",
-  "Route map of Alpe Corti from Sabbia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sabbia all’Alpe Corti: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of old stone houses on a wooded slope below rocky peaks": "Un gruppo di vecchie case in pietra su un versante boscoso sotto cime rocciose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Sabbia (Varallo), at about 764 m. The red and white signs for waymarked path 561 start here.": "Parti da Sabbia (Varallo), a circa 764 m. Qui partono i segnavia bianco-rossi del sentiero 561.",
   "Follow the signs for waymarked path 561 past Chiesuola di San Giuseppe, Santuario della Madonna del Rovaccio, Tencia and Montata to Alpe Corti. Come back the same way.": "Segui i segnavia del sentiero 561 passando per Chiesuola di San Giuseppe, Santuario della Madonna del Rovaccio, Tencia e Montata fino all’Alpe Corti. Torna per la stessa via.",
   "Waymarked path 561 signs at Sabbia; Chiesuola di San Giuseppe; Santuario della Madonna del Rovaccio; Tencia; Montata; Alpe Corti; back the same way.": "Segnavia del sentiero 561 a Sabbia; Chiesuola di San Giuseppe; Santuario della Madonna del Rovaccio; Tencia; Montata; Alpe Corti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Erbareti among its woods, near the walk": "Erbareti tra i suoi boschi, vicino al percorso"
 });

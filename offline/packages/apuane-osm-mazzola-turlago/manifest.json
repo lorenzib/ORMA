@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-mazzola-turlago",
   "name": "Mazzola to Turlago",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:45:32.444Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.693Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 372075,
@@ -233,7 +233,7 @@
       "label": "Mazzola to Turlago safety information",
       "url": "safety.json",
       "bytes": 1870,
-      "sha256": "3977e41c7ca88c1edb26c8874e183f0cac881f4bb28cfaad306cbd39ab2a4696"
+      "sha256": "cad4c2d17cd2fdb1d8d8214f103ca6cf4bdd2f7bdd946425b144503b04cf9c2d"
     }
   ]
 }
