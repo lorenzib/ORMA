@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-gola-della-rossa-valico-colle-di-cupi-107a",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.3,
+    "ascentM": 505,
+    "highestPointM": 708,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 43.425485,
+    "lng": 12.994594,
+    "label": "Gola della Rossa, Serra San Quirico, where waymarked path 107A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Valico Colle di Cupi from Gola della Rossa": "Da Gola della Rossa a Valico Colle di Cupi",
+    "Gola della Rossa, Serra San Quirico, where waymarked path 107A starts": "Gola della Rossa, Serra San Quirico, dove parte il sentiero 107A",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

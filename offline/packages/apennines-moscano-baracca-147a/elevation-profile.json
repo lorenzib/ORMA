@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-moscano-baracca-147a",
+  "distanceKm": 14.5,
+  "ascentM": 587,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 448
+    },
+    {
+      "km": 1.1,
+      "elev": 445
+    },
+    {
+      "km": 2,
+      "elev": 410
+    },
+    {
+      "km": 2.2,
+      "elev": 424
+    },
+    {
+      "km": 3.3,
+      "elev": 546
+    },
+    {
+      "km": 4.4,
+      "elev": 627
+    },
+    {
+      "km": 5.3,
+      "elev": 705
+    },
+    {
+      "km": 6.2,
+      "elev": 873
+    },
+    {
+      "km": 6.4,
+      "elev": 854
+    },
+    {
+      "km": 7.5,
+      "elev": 825
+    },
+    {
+      "km": 8.6,
+      "elev": 795
+    },
+    {
+      "km": 9.8,
+      "elev": 722
+    },
+    {
+      "km": 10.8,
+      "elev": 556
+    },
+    {
+      "km": 11.9,
+      "elev": 458
+    },
+    {
+      "km": 13,
+      "elev": 462
+    },
+    {
+      "km": 14.1,
+      "elev": 430
+    },
+    {
+      "km": 14.5,
+      "elev": 448
+    }
+  ]
+}

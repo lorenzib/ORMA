@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-valrapara-borgo-tufico-157",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.4,
+    "ascentM": 333,
+    "highestPointM": 395,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 47
+  },
+  "trailhead": {
+    "lat": 43.347499,
+    "lng": 12.992968,
+    "label": "Borgo Tufico, Fabriano, where waymarked path 157 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A short steep pitch of about 25 m is graded T3 in OSM: take it slowly and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Valrapara from Borgo Tufico": "Dal Borgo Tufico a Valrapara",
+    "Borgo Tufico, Fabriano, where waymarked path 157 starts": "Borgo Tufico, Fabriano, dove parte il sentiero 157",
+    "A short steep pitch of about 25 m is graded T3 in OSM: take it slowly and keep your dog close.": "Un breve tratto ripido di circa 25 m è classificato T3 in OSM: affrontalo con calma e tieni il cane vicino."
+  }
+}

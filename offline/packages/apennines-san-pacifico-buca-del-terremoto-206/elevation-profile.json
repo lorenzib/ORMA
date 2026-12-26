@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-pacifico-buca-del-terremoto-206",
+  "distanceKm": 6.7,
+  "ascentM": 387,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 402
+    },
+    {
+      "km": 0.5,
+      "elev": 490
+    },
+    {
+      "km": 1,
+      "elev": 538
+    },
+    {
+      "km": 1.6,
+      "elev": 614
+    },
+    {
+      "km": 2,
+      "elev": 685
+    },
+    {
+      "km": 2.5,
+      "elev": 762
+    },
+    {
+      "km": 3.1,
+      "elev": 786
+    },
+    {
+      "km": 3.3,
+      "elev": 788
+    },
+    {
+      "km": 3.5,
+      "elev": 786
+    },
+    {
+      "km": 4.1,
+      "elev": 772
+    },
+    {
+      "km": 4.6,
+      "elev": 691
+    },
+    {
+      "km": 5.1,
+      "elev": 614
+    },
+    {
+      "km": 5.6,
+      "elev": 549
+    },
+    {
+      "km": 6.1,
+      "elev": 498
+    },
+    {
+      "km": 6.6,
+      "elev": 422
+    },
+    {
+      "km": 6.7,
+      "elev": 402
+    }
+  ]
+}

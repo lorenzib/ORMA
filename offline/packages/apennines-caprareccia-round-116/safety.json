@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-caprareccia-round-116",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 316,
+    "highestPointM": 981,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 59
+  },
+  "trailhead": {
+    "lat": 43.343811,
+    "lng": 13.036129,
+    "label": "Caprareccia, Fabriano, where CAI path 116 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Eremo dell'Acquarella from Caprareccia": "Da Caprareccia all’Eremo dell'Acquarella",
+    "Caprareccia, Fabriano, where CAI path 116 starts": "Caprareccia, Fabriano, dove parte il sentiero CAI 116",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

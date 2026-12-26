@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-pian-delle-vescole-campodonico-135",
+  "distanceKm": 11.9,
+  "ascentM": 758,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1250
+    },
+    {
+      "km": 0.9,
+      "elev": 1078
+    },
+    {
+      "km": 1.8,
+      "elev": 904
+    },
+    {
+      "km": 2.9,
+      "elev": 734
+    },
+    {
+      "km": 3.7,
+      "elev": 662
+    },
+    {
+      "km": 4.6,
+      "elev": 650
+    },
+    {
+      "km": 5.5,
+      "elev": 577
+    },
+    {
+      "km": 6,
+      "elev": 556
+    },
+    {
+      "km": 6.4,
+      "elev": 577
+    },
+    {
+      "km": 7.3,
+      "elev": 643
+    },
+    {
+      "km": 8.2,
+      "elev": 658
+    },
+    {
+      "km": 9.1,
+      "elev": 734
+    },
+    {
+      "km": 10,
+      "elev": 882
+    },
+    {
+      "km": 10.9,
+      "elev": 1051
+    },
+    {
+      "km": 11.8,
+      "elev": 1237
+    },
+    {
+      "km": 11.9,
+      "elev": 1250
+    }
+  ]
+}

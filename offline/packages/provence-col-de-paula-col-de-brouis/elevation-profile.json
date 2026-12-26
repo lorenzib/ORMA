@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-paula-col-de-brouis",
+  "distanceKm": 6.9,
+  "ascentM": 294,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 872
+    },
+    {
+      "km": 0.5,
+      "elev": 895
+    },
+    {
+      "km": 1,
+      "elev": 935
+    },
+    {
+      "km": 1.1,
+      "elev": 924
+    },
+    {
+      "km": 1.6,
+      "elev": 878
+    },
+    {
+      "km": 2.1,
+      "elev": 839
+    },
+    {
+      "km": 2.7,
+      "elev": 803
+    },
+    {
+      "km": 3.2,
+      "elev": 769
+    },
+    {
+      "km": 3.4,
+      "elev": 736
+    },
+    {
+      "km": 3.6,
+      "elev": 754
+    },
+    {
+      "km": 4.1,
+      "elev": 780
+    },
+    {
+      "km": 4.6,
+      "elev": 841
+    },
+    {
+      "km": 5.1,
+      "elev": 866
+    },
+    {
+      "km": 5.7,
+      "elev": 926
+    },
+    {
+      "km": 6.2,
+      "elev": 923
+    },
+    {
+      "km": 6.7,
+      "elev": 882
+    },
+    {
+      "km": 6.9,
+      "elev": 872
+    }
+  ]
+}

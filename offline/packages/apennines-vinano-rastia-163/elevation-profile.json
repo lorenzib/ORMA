@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-vinano-rastia-163",
+  "distanceKm": 11.6,
+  "ascentM": 777,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 529
+    },
+    {
+      "km": 0.9,
+      "elev": 633
+    },
+    {
+      "km": 1.8,
+      "elev": 834
+    },
+    {
+      "km": 2.7,
+      "elev": 830
+    },
+    {
+      "km": 3.5,
+      "elev": 701
+    },
+    {
+      "km": 4.4,
+      "elev": 571
+    },
+    {
+      "km": 5.2,
+      "elev": 492
+    },
+    {
+      "km": 5.8,
+      "elev": 431
+    },
+    {
+      "km": 6,
+      "elev": 448
+    },
+    {
+      "km": 6.9,
+      "elev": 550
+    },
+    {
+      "km": 7.8,
+      "elev": 665
+    },
+    {
+      "km": 8.7,
+      "elev": 811
+    },
+    {
+      "km": 9.5,
+      "elev": 865
+    },
+    {
+      "km": 9.6,
+      "elev": 854
+    },
+    {
+      "km": 10.5,
+      "elev": 683
+    },
+    {
+      "km": 11.4,
+      "elev": 543
+    },
+    {
+      "km": 11.6,
+      "elev": 529
+    }
+  ]
+}

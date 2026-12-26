@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-varano-round-svc",
+  "distanceKm": 10.9,
+  "ascentM": 571,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 440
+    },
+    {
+      "km": 0.8,
+      "elev": 577
+    },
+    {
+      "km": 1.7,
+      "elev": 667
+    },
+    {
+      "km": 2.5,
+      "elev": 581
+    },
+    {
+      "km": 3.4,
+      "elev": 457
+    },
+    {
+      "km": 4.2,
+      "elev": 470
+    },
+    {
+      "km": 5,
+      "elev": 515
+    },
+    {
+      "km": 5.7,
+      "elev": 491
+    },
+    {
+      "km": 6.5,
+      "elev": 469
+    },
+    {
+      "km": 7.4,
+      "elev": 457
+    },
+    {
+      "km": 8.2,
+      "elev": 603
+    },
+    {
+      "km": 9,
+      "elev": 644
+    },
+    {
+      "km": 9.5,
+      "elev": 706
+    },
+    {
+      "km": 9.8,
+      "elev": 629
+    },
+    {
+      "km": 10.7,
+      "elev": 462
+    },
+    {
+      "km": 10.9,
+      "elev": 440
+    }
+  ]
+}

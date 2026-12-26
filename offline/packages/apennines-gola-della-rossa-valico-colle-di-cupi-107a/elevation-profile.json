@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-gola-della-rossa-valico-colle-di-cupi-107a",
+  "distanceKm": 6.3,
+  "ascentM": 505,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 216
+    },
+    {
+      "km": 0.6,
+      "elev": 325
+    },
+    {
+      "km": 1,
+      "elev": 357
+    },
+    {
+      "km": 1.5,
+      "elev": 444
+    },
+    {
+      "km": 1.9,
+      "elev": 523
+    },
+    {
+      "km": 2.4,
+      "elev": 609
+    },
+    {
+      "km": 2.6,
+      "elev": 708
+    },
+    {
+      "km": 2.9,
+      "elev": 676
+    },
+    {
+      "km": 3.3,
+      "elev": 658
+    },
+    {
+      "km": 3.8,
+      "elev": 683
+    },
+    {
+      "km": 4.2,
+      "elev": 556
+    },
+    {
+      "km": 4.7,
+      "elev": 487
+    },
+    {
+      "km": 5.2,
+      "elev": 409
+    },
+    {
+      "km": 5.7,
+      "elev": 325
+    },
+    {
+      "km": 6.1,
+      "elev": 238
+    },
+    {
+      "km": 6.3,
+      "elev": 216
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "lesachtal-obergail-steineckenalm",
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-25T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -36,13 +36,12 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-20",
+      "downloadedAt": "2026-12-25",
       "licence": "ODbL"
     }
   ],
   "textIt": {
     "From Obergail to the Steineckenalm": "Da Obergail alla Steineckenalm",
-    "Hofschenke Mühlenstüberl, Obergail (Lesachtal)": "Locanda Mühlenstüberl a Obergail (Lesachtal)",
     "The forest road is the access to the alm: the odd farm vehicle may come by, so keep your dog close.": "La strada forestale è l’accesso alla malga: può passare qualche mezzo agricolo, quindi tieni il cane vicino.",
     "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
   }

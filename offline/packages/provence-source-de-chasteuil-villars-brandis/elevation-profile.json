@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-source-de-chasteuil-villars-brandis",
+  "distanceKm": 10.3,
+  "ascentM": 471,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 890
+    },
+    {
+      "km": 0.8,
+      "elev": 870
+    },
+    {
+      "km": 1.6,
+      "elev": 905
+    },
+    {
+      "km": 2.4,
+      "elev": 984
+    },
+    {
+      "km": 3.1,
+      "elev": 949
+    },
+    {
+      "km": 3.9,
+      "elev": 903
+    },
+    {
+      "km": 4.7,
+      "elev": 876
+    },
+    {
+      "km": 5.4,
+      "elev": 873
+    },
+    {
+      "km": 6.1,
+      "elev": 897
+    },
+    {
+      "km": 6.9,
+      "elev": 962
+    },
+    {
+      "km": 7.7,
+      "elev": 961
+    },
+    {
+      "km": 8.5,
+      "elev": 923
+    },
+    {
+      "km": 9.2,
+      "elev": 903
+    },
+    {
+      "km": 9.4,
+      "elev": 863
+    },
+    {
+      "km": 10,
+      "elev": 870
+    },
+    {
+      "km": 10.3,
+      "elev": 890
+    }
+  ]
+}

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lesachtal-obergail-steineckenalm",
   "name": "From Obergail to the Steineckenalm",
-  "version": "2026.12.20-beta.2",
-  "generatedAt": "2026-12-20T11:26:35.561Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T17:51:47.571Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 299522,
+  "packageBytes": 299416,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.6721,
@@ -217,7 +217,7 @@
       "label": "From Obergail to the Steineckenalm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 33740,
-      "sha256": "568591329ae05f83e8c668330c96e40fe33eeb217cc755b992e57ab28e8d6739"
+      "sha256": "07d8dbbefc466d22cbb8fbfa5ca44ff0fcba9ce8619c3b4b16bba08f9f80eb0b"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "From Obergail to the Steineckenalm safety information",
       "url": "safety.json",
-      "bytes": 2109,
-      "sha256": "04e3f7a4db707a49eff01c43be2035df9c4e2f6425f058b63658f6ec8cef9b93"
+      "bytes": 2003,
+      "sha256": "0b188f2d73f8cbbfed705acd4a3d8c8106fab355706cf4106dc85002e16d18b4"
     }
   ]
 }

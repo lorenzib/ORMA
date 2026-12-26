@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-genga-passo-di-monte-frasassi-121",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.1,
+    "ascentM": 373,
+    "highestPointM": 643,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 43.427705,
+    "lng": 12.932774,
+    "label": "Genga, where waymarked path 121 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 50 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo di Monte Frasassi from Genga": "Da Genga al Passo di Monte Frasassi",
+    "Genga, where waymarked path 121 starts": "Genga, dove parte il sentiero 121",
+    "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 33% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 50 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

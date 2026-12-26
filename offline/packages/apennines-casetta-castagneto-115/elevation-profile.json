@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casetta-castagneto-115",
+  "distanceKm": 7.8,
+  "ascentM": 370,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 914
+    },
+    {
+      "km": 0.6,
+      "elev": 959
+    },
+    {
+      "km": 0.9,
+      "elev": 970
+    },
+    {
+      "km": 1.2,
+      "elev": 930
+    },
+    {
+      "km": 1.8,
+      "elev": 919
+    },
+    {
+      "km": 2.4,
+      "elev": 825
+    },
+    {
+      "km": 3,
+      "elev": 749
+    },
+    {
+      "km": 3.6,
+      "elev": 682
+    },
+    {
+      "km": 3.9,
+      "elev": 657
+    },
+    {
+      "km": 4.1,
+      "elev": 671
+    },
+    {
+      "km": 4.6,
+      "elev": 740
+    },
+    {
+      "km": 5.3,
+      "elev": 810
+    },
+    {
+      "km": 5.8,
+      "elev": 894
+    },
+    {
+      "km": 6.4,
+      "elev": 924
+    },
+    {
+      "km": 7,
+      "elev": 960
+    },
+    {
+      "km": 7.6,
+      "elev": 925
+    },
+    {
+      "km": 7.8,
+      "elev": 914
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-aie-di-macciano-forra-bocca-de-pecu-172",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 321,
+    "highestPointM": 906,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 43.299973,
+    "lng": 13.051825,
+    "label": "Aie di Macciano, Matelica, where CAI path 172 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A short steep pitch of about 25 m is graded T3 in OSM: take it slowly and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forra Bocca de Pecu from Aie di Macciano": "Da Aie di Macciano a Forra Bocca de Pecu",
+    "Aie di Macciano, Matelica, where CAI path 172 starts": "Aie di Macciano, Matelica, dove parte il sentiero CAI 172",
+    "A short steep pitch of about 25 m is graded T3 in OSM: take it slowly and keep your dog close.": "Un breve tratto ripido di circa 25 m è classificato T3 in OSM: affrontalo con calma e tieni il cane vicino."
+  }
+}

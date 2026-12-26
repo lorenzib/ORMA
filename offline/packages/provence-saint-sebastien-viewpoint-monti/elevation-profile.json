@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-saint-sebastien-viewpoint-monti",
+  "distanceKm": 9.8,
+  "ascentM": 551,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 193
+    },
+    {
+      "km": 0.8,
+      "elev": 314
+    },
+    {
+      "km": 1.5,
+      "elev": 344
+    },
+    {
+      "km": 2.2,
+      "elev": 417
+    },
+    {
+      "km": 3,
+      "elev": 456
+    },
+    {
+      "km": 3.7,
+      "elev": 506
+    },
+    {
+      "km": 4.5,
+      "elev": 585
+    },
+    {
+      "km": 4.8,
+      "elev": 679
+    },
+    {
+      "km": 5.1,
+      "elev": 613
+    },
+    {
+      "km": 5.8,
+      "elev": 535
+    },
+    {
+      "km": 6.6,
+      "elev": 465
+    },
+    {
+      "km": 7.3,
+      "elev": 447
+    },
+    {
+      "km": 8,
+      "elev": 367
+    },
+    {
+      "km": 8.8,
+      "elev": 332
+    },
+    {
+      "km": 9.5,
+      "elev": 239
+    },
+    {
+      "km": 9.8,
+      "elev": 193
+    }
+  ]
+}
