@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Disdiroli, Locatello, where CAI path 580 starts": "Disdiroli, Locatello, dove parte il sentiero CAI 580",
-  "Route map of Tre Faggi from Disdiroli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Disdiroli a Tre Faggi: il tracciato e la salita, disegnati da ORMA",
+  "Large leafy trees beside a small pond, with hills in the distance": "Grandi alberi frondosi accanto a una piccola pozza, con colline in lontananza",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Disdiroli (Locatello), at about 670 m. The red and white signs for CAI path 580 start here.": "Parti da Disdiroli (Locatello), a circa 670 m. Qui partono i segnavia bianco-rossi del sentiero CAI 580.",
   "Follow the signs for CAI path 580 past Costa dei Campi to Tre Faggi. Come back the same way.": "Segui i segnavia del sentiero CAI 580 passando per Costa dei Campi fino a Tre Faggi. Torna per la stessa via.",
   "CAI path 580 signs at Disdiroli; Costa dei Campi; Tre Faggi; back the same way.": "Segnavia del sentiero CAI 580 a Disdiroli; Costa dei Campi; Tre Faggi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Beech trees beside a small pond, near the walk": "Faggi accanto a una piccola pozza, vicino al percorso"
 });

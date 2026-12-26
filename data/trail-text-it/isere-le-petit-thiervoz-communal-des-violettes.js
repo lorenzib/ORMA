@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Le Petit Thiervoz, Le Haut-Bréda, where the waymarked path starts": "Le Petit Thiervoz, Le Haut-Bréda, dove parte il sentiero segnato",
-  "Route map of Communal des Violettes from Le Petit Thiervoz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Petit Thiervoz a Communal des Violettes: il tracciato e la salita, disegnati da ORMA",
+  "High grassy slopes and scattered trees, with a long line of rocky peaks behind": "Alti pendii erbosi con alberi sparsi e una lunga fila di cime rocciose sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Petit Thiervoz (Le Haut-Bréda), at about 1,041 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Petit Thiervoz (Le Haut-Bréda), a circa 1.041 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Communal des Violettes. The path climbs about 730 m to Communal des Violettes, at about 1,768 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Communal des Violettes. Si sale di circa 730 m fino a Communal des Violettes, a circa 1.768 m. Torna per la stessa via.",
   "The waymarked path signs at Le Petit Thiervoz; Communal des Violettes; back the same way.": "Segnavia del sentiero segnato a Le Petit Thiervoz; Communal des Violettes; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Sept-Laux mountains from the Grand Rocher, near the walk": "Il massiccio dei Sept-Laux dal Grand Rocher, vicino al percorso"
 });

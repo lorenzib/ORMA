@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "La Bâtie, Curienne, where the waymarked path starts": "La Bâtie, Curienne, dove parte il sentiero segnato",
-  "Route map of Le Roc du Petit Essart from La Bâtie: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Bâtie a Le Roc du Petit Essart: il tracciato e la salita, disegnati da ORMA",
+  "A flat-topped limestone mountain above a wide flowery meadow and a line of trees": "Una montagna calcarea dalla cima piatta sopra un ampio prato fiorito e una fila di alberi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Bâtie (Curienne), at about 493 m. The yellow waymarks for the waymarked path start here.": "Parti da La Bâtie (Curienne), a circa 493 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Roc du Petit Essart. The path climbs about 140 m to Le Roc du Petit Essart, at about 635 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Roc du Petit Essart. Si sale di circa 140 m fino a Le Roc du Petit Essart, a circa 635 m. Torna per la stessa via.",
   "The waymarked path signs at La Bâtie; Le Roc du Petit Essart; back the same way.": "Segnavia del sentiero segnato a La Bâtie; Le Roc du Petit Essart; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Peney seen from La Bâtie, near the walk": "Il Mont Peney visto da La Bâtie, vicino al percorso"
 });

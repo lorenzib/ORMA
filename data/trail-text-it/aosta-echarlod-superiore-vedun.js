@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Echarlod superiore, La Salle, where waymarked path 1 starts": "Echarlod superiore, La Salle, dove parte il sentiero 1",
-  "Route map of Vedun from Echarlod superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Echarlod superiore a Vedun: il tracciato e la salita, disegnati da ORMA",
+  "Snowy mountain range above a valley of green meadows and scattered houses": "Catena montuosa innevata sopra una valle di prati verdi e case sparse",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Echarlod superiore (La Salle), at about 1,012 m. The red and white signs for waymarked path 1 start here.": "Parti da Echarlod superiore (La Salle), a circa 1.012 m. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Chez-Béneyton and Moras to Vedun. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Chez-Béneyton e Moras fino a Vedun. Torna per la stessa via.",
   "Waymarked path 1 signs at Echarlod superiore; Chez-Béneyton; Moras; Vedun; back the same way.": "Segnavia del sentiero 1 a Echarlod superiore; Chez-Béneyton; Moras; Vedun; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Blanc and the meadows of La Salle, seen from near the walk": "Il Monte Bianco e i prati di La Salle, visti da vicino al percorso"
 });

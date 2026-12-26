@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Cadelfoglia, Val Brembilla, where CAI path 592F starts": "Cadelfoglia, Val Brembilla, dove parte il sentiero CAI 592F",
-  "Route map of CAT from Cadelfoglia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cadelfoglia a CAT: il tracciato e la salita, disegnati da ORMA",
+  "Grassy clearing with trees and wooded hills behind": "Radura erbosa con alberi e colline boscose sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Cadelfoglia (Val Brembilla), at about 447 m. The red and white signs for CAI path 592F start here.": "Parti da Cadelfoglia (Val Brembilla), a circa 447 m. Qui partono i segnavia bianco-rossi del sentiero CAI 592F.",
   "Follow the signs for CAI path 592F past Brembilla capolinea and Lera to CAT. Come back the same way.": "Segui i segnavia del sentiero CAI 592F passando per Brembilla capolinea e Lera fino a CAT. Torna per la stessa via.",
   "CAI path 592F signs at Cadelfoglia; Brembilla capolinea; Lera; CAT; back the same way.": "Segnavia del sentiero CAI 592F a Cadelfoglia; Brembilla capolinea; Lera; CAT; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadow and wooded hills near Cadelfoglia, near the walk": "Prato e colline boscose vicino a Cadelfoglia, vicino al percorso"
 });

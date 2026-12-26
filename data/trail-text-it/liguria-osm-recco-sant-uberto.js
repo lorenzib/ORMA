@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, quiet lanes and stone steps": "Sentiero, stradine tranquille e scalinate in pietra",
   "Recco, where path 412 starts": "Recco, dove parte il sentiero 412",
-  "Route map of Recco to Sant’Uberto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Recco a Sant’Uberto: il tracciato e la salita, disegnati da ORMA",
+  "Round stone harbour tower at the end of a pier in a calm blue sea": "Torre rotonda in pietra in fondo a un molo su un mare blu calmo",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Recco. Path 412 starts here: follow its red and white waymarks.": "Parti da Recco. Il sentiero 412 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 412 to Sant’Uberto. Come back the same way.": "Segui i segnavia del sentiero 412 fino a Sant’Uberto. Torna per la stessa via.",
   "Path 412 waymarks from Recco; Sant’Uberto; back the same way.": "Segnavia del sentiero 412 da Recco; Sant’Uberto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Harbour light and sea at Recco, near the walk": "Faro del porto e mare a Recco, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Carpio, Cugliate-Fabiasco, where waymarked path 479 starts": "Carpio, Cugliate-Fabiasco, dove parte il sentiero 479",
-  "Route map of Monumento ai Caduti from Carpio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carpio a Monumento ai Caduti: il tracciato e la salita, disegnati da ORMA",
+  "Small stone shrine beside fallen leaves in a golden autumn wood": "Piccola edicola in pietra accanto alle foglie cadute in un bosco dai colori autunnali",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Carpio (Cugliate-Fabiasco), at about 457 m. The red and white signs for waymarked path 479 start here.": "Parti da Carpio (Cugliate-Fabiasco), a circa 457 m. Qui partono i segnavia bianco-rossi del sentiero 479.",
   "Follow the signs for waymarked path 479 past La Pradell, Chiesa di San Giovanni Battista and Boarezzo to Monumento ai Caduti. Come back the same way.": "Segui i segnavia del sentiero 479 passando per La Pradell, Chiesa di San Giovanni Battista e Boarezzo fino a Monumento ai Caduti. Torna per la stessa via.",
   "Waymarked path 479 signs at Carpio; La Pradell; Chiesa di San Giovanni Battista; Boarezzo; Monumento ai Caduti; back the same way.": "Segnavia del sentiero 479 a Carpio; La Pradell; Chiesa di San Giovanni Battista; Boarezzo; Monumento ai Caduti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wayside shrine in autumn woods at Boarezzo, near the walk": "Edicola votiva nel bosco autunnale a Boarezzo, vicino al percorso"
 });

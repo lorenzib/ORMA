@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Santuario della Natività di Maria Vergine, Tornolo, where the waymarked path starts": "Santuario della Natività di Maria Vergine, Tornolo, dove parte il sentiero segnato",
-  "Route map of Pianlavagnolo from Santuario della Natività di Maria Vergine: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Santuario della Natività di Maria Vergine a Pianlavagnolo: il tracciato e la salita, disegnati da ORMA",
+  "A stony river between bushes and trees, with village houses and wooded hills behind": "Un fiume sassoso tra cespugli e alberi, con le case del paese e colline boscose sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Santuario della Natività di Maria Vergine (Tornolo), at about 727 m. The red and white signs for the waymarked path start here.": "Parti dal Santuario della Natività di Maria Vergine (Tornolo), a circa 727 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path to Pianlavagnolo. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Pianlavagnolo. Torna per la stessa via.",
   "The waymarked path signs at Santuario della Natività di Maria Vergine; Pianlavagnolo; back the same way.": "Segnavia del sentiero segnato al Santuario della Natività di Maria Vergine; Pianlavagnolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The River Taro at Santa Maria del Taro, near the walk": "Il fiume Taro a Santa Maria del Taro, vicino al percorso"
 });

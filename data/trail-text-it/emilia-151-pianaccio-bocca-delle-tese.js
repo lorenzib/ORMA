@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steep climb of about 450 m in under 3 km: go at your dog’s pace": "Una salita ripida di circa 450 m in meno di 3 km: segui il ritmo del cane",
   "Woodland path and track": "Sentiero nel bosco e pista",
   "The village of Pianaccio above Lizzano in Belvedere, where CAI path 151 starts": "Il paese di Pianaccio sopra Lizzano in Belvedere, dove parte il sentiero CAI 151",
-  "Route map of From Pianaccio up CAI path 151 past Fiammineda through the beech woods to the Bocca delle Tese: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pianaccio alla Bocca delle Tese per Fiammineda, sentiero CAI 151: il tracciato e la salita, disegnati da ORMA",
+  "A rustic log footbridge with branch handrails in a green wood": "Un rustico ponticello di tronchi con corrimano di rami in un bosco verde",
   "Shaded all the way in the beech woods.": "All’ombra delle faggete per tutto il percorso.",
   "Start in Pianaccio, a mountain village above Lizzano in Belvedere, birthplace of the journalist Enzo Biagi, where CAI path 151 leaves the village lanes.": "Parti da Pianaccio, paese di montagna sopra Lizzano in Belvedere, paese natale del giornalista Enzo Biagi, dove il sentiero CAI 151 lascia le stradine del paese.",
   "Path 151 climbs out of Pianaccio past Serra and Sambuccione on tracks, past a drinking-water point, then up a woodland path across the Fosso di Fiammineda through the beech woods to the Bocca delle Tese, a saddle at about 1,180 m. Come back the same way.": "Il sentiero 151 sale da Pianaccio oltre Serra e Sambuccione su carrarecce, oltre un punto acqua, poi su un sentiero nel bosco attraverso il Fosso di Fiammineda nelle faggete fino alla Bocca delle Tese, una sella a circa 1.180 m. Torna per la stessa via.",
   "CAI 151 signs in Pianaccio; Serra and Sambuccione; the drinking-water point; the Fosso di Fiammineda; the Bocca delle Tese; back the same way.": "Cartelli CAI 151 a Pianaccio; Serra e Sambuccione; il punto acqua; il Fosso di Fiammineda; la Bocca delle Tese; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wooden footbridge in the woods above Pianaccio, near the walk": "Un ponticello di legno nel bosco sopra Pianaccio, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Serre Shafaou, Exilles, where waymarked path 804A starts": "Serre Shafaou, Exilles, dove parte il sentiero 804A",
-  "Route map of Cappella di San Clemente from Serre Shafaou: its line and its climb, drawn by ORMA": "Mappa del percorso Da Serre Shafaou alla Cappella di San Clemente: il tracciato e la salita, disegnati da ORMA",
+  "A clear stream running between boulders, with conifers behind": "Un torrente limpido tra i massi, con conifere sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Serre Shafaou (Exilles), at about 1,782 m; there is a car park. The red and white signs for waymarked path 804A start here.": "Parti da Serre Shafaou (Exilles), a circa 1.782 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 804A.",
   "Follow the signs for waymarked path 804A past Grange Soullier and Combes to Cappella di San Clemente. Come back the same way.": "Segui i segnavia del sentiero 804A passando per Grange Soullier e Combes fino alla Cappella di San Clemente. Torna per la stessa via.",
   "Waymarked path 804A signs at Serre Shafaou; Grange Soullier; Combes; Cappella di San Clemente; back the same way.": "Segnavia del sentiero 804A a Serre Shafaou; Grange Soullier; Combes; Cappella di San Clemente; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A mountain stream among rocks and conifers, near the walk": "Un torrente di montagna tra rocce e conifere, vicino al percorso"
 });

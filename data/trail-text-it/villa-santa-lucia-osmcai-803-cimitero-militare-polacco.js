@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 158 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 158 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path": "Sentiero nel bosco",
   "Santa Scolastica, where CAI path 803 begins": "La Santa Scolastica, dove inizia il sentiero CAI 803",
-  "Route map of Cimitero Militare Polacco from Santa Scolastica: its line and its climb, drawn by ORMA": "Mappa del percorso Cimitero Militare Polacco da Santa Scolastica: il tracciato e la salita, disegnati da ORMA",
+  "Large pale abbey on a terraced green hill framed by pines": "Grande abbazia chiara su una collina verde a terrazze, incorniciata dai pini",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Santa Scolastica (about 107 m), where CAI path 803 begins by the road; park with care where parking is allowed.": "Parti dalla Santa Scolastica (circa 107 m), dove il sentiero CAI 803 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 803 towards Cimitero Militare Polacco. It reaches Cimitero Militare Polacco (about 440 m) after 2.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 803 in direzione del Cimitero Militare Polacco. Arriva al Cimitero Militare Polacco (circa 440 m) dopo 2,6 km. Torna per la stessa via.",
   "CAI 803 signs from Santa Scolastica; on to Cimitero Militare Polacco; back the same way.": "Segnavia CAI 803 dalla Santa Scolastica; fino al Cimitero Militare Polacco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montecassino abbey on its hill, near the walk": "L’abbazia di Montecassino sulla sua collina, vicino al percorso"
 });

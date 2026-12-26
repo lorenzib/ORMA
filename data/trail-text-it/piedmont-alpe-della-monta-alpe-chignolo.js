@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpe della Monta, Boccioleto, where waymarked path 381 starts": "Alpe della Monta, Boccioleto, dove parte il sentiero 381",
-  "Route map of Alpe Chignolo from Alpe della Monta: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe della Monta all’Alpe Chignolo: il tracciato e la salita, disegnati da ORMA",
+  "A small painted chapel with a stone roof and wooden grille on a grassy bank among trees": "Una piccola cappella affrescata con tetto in pietra e grata in legno su un pendio erboso tra gli alberi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe della Monta (Boccioleto), at about 809 m. The red and white signs for waymarked path 381 start here.": "Parti dall’Alpe della Monta (Boccioleto), a circa 809 m. Qui partono i segnavia bianco-rossi del sentiero 381.",
   "Follow the signs for waymarked path 381 past Cappella Madonna del Ponte (in Trono) to Alpe Chignolo. Come back the same way.": "Segui i segnavia del sentiero 381 passando per Cappella Madonna del Ponte (in Trono) fino all’Alpe Chignolo. Torna per la stessa via.",
   "Waymarked path 381 signs at Alpe della Monta; Cappella Madonna del Ponte (in Trono); Alpe Chignolo; back the same way.": "Segnavia del sentiero 381 all’Alpe della Monta; Cappella Madonna del Ponte (in Trono); Alpe Chignolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Madonna del Ponte chapel at Fervento, near the walk": "La cappella della Madonna del Ponte a Fervento, vicino al percorso"
 });

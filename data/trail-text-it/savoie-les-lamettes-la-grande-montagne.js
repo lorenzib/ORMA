@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 270 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 270 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Lamettes, Saint-Baldoph, where the waymarked path starts": "Les Lamettes, Saint-Baldoph, dove parte il sentiero segnato",
-  "Route map of La Grande Montagne from Les Lamettes: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Lamettes a La Grande Montagne: il tracciato e la salita, disegnati da ORMA",
+  "Vineyard and grass with a village and cloud-topped mountains behind": "Vigneto ed erba, con un paese e montagne coperte di nuvole sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Lamettes (Saint-Baldoph), at about 458 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Les Lamettes (Saint-Baldoph), a circa 458 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Grande Montagne. The path climbs about 280 m to La Grande Montagne, at about 742 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Grande Montagne. Si sale di circa 280 m fino a La Grande Montagne, a circa 742 m. Torna per la stessa via.",
   "The waymarked path signs at Les Lamettes; La Grande Montagne; back the same way.": "Segnavia del sentiero segnato a Les Lamettes; La Grande Montagne; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vineyards at Saint-Baldoph, near the walk": "Vigneti a Saint-Baldoph, vicino al percorso"
 });

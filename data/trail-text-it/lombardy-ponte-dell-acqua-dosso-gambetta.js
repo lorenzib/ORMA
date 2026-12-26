@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Ponte dell'Acqua, Mezzoldo, where CAI path 135 starts": "Ponte dell'Acqua, Mezzoldo, dove parte il sentiero CAI 135",
-  "Route map of Dosso Gambetta from Ponte dell'Acqua: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte dell'Acqua al Dosso Gambetta: il tracciato e la salita, disegnati da ORMA",
+  "Small muddy pond in a mountain pasture with a line of peaks behind": "Piccola pozza fangosa in un pascolo di montagna con una fila di cime",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ponte dell'Acqua (Mezzoldo), at about 1,269 m. The red and white signs for CAI path 135 start here.": "Parti dal Ponte dell'Acqua (Mezzoldo), a circa 1.269 m. Qui partono i segnavia bianco-rossi del sentiero CAI 135.",
   "Follow the signs for CAI path 135 to Dosso Gambetta. Come back the same way.": "Segui i segnavia del sentiero CAI 135 fino al Dosso Gambetta. Torna per la stessa via.",
   "CAI path 135 signs at Ponte dell'Acqua; Dosso Gambetta; back the same way.": "Segnavia del sentiero CAI 135 al Ponte dell'Acqua; Dosso Gambetta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pasture pond with mountains behind, near the walk": "Pozza d’alpeggio con montagne sullo sfondo, vicino al percorso"
 });

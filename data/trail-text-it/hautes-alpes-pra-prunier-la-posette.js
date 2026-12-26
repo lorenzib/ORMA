@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pra Prunier, Réallon, where the waymarked path starts": "Pra Prunier, Réallon, dove parte il sentiero segnato",
-  "Route map of La Posette from Pra Prunier: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pra Prunier a La Posette: il tracciato e la salita, disegnati da ORMA",
+  "Green meadows with bushes, a wooded mountain and a distant line of peaks under a blue sky": "Prati verdi con cespugli, un monte boscoso e una catena di cime lontane sotto un cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pra Prunier (Réallon), at about 1,587 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pra Prunier (Réallon), a circa 1.587 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Posette. The path climbs about 30 m to La Posette, at about 1,614 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Posette. Si sale di circa 30 m fino a La Posette, a circa 1.614 m. Torna per la stessa via.",
   "The waymarked path signs at Pra Prunier; La Posette; back the same way.": "Segnavia del sentiero segnato al Pra Prunier; La Posette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view over meadows to distant peaks, from the walk": "La vista sui prati e sulle cime lontane, dal percorso"
 });

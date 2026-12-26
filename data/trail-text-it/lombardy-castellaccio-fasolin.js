@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Castellaccio, Tirano, where waymarked path 427 starts": "Castellaccio, Tirano, dove parte il sentiero 427",
-  "Route map of Fasolin from Castellaccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castellaccio a Fasolin: il tracciato e la salita, disegnati da ORMA",
+  "Old stone tower behind apple trees, with mountains behind": "Antica torre di pietra dietro i meli, con montagne sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Castellaccio (Tirano), at about 465 m. The red and white signs for waymarked path 427 start here.": "Parti da Castellaccio (Tirano), a circa 465 m. Qui partono i segnavia bianco-rossi del sentiero 427.",
   "Follow the signs for waymarked path 427 past Ca' de Campo and Fasolin to Fasolin. Come back the same way.": "Segui i segnavia del sentiero 427 passando per Ca' de Campo e Fasolin fino a Fasolin. Torna per la stessa via.",
   "Waymarked path 427 signs at Castellaccio; Ca' de Campo; Fasolin; Fasolin; back the same way.": "Segnavia del sentiero 427 a Castellaccio; Ca' de Campo; Fasolin; Fasolin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tower of Santa Maria castle at Tirano, near the walk": "Torre del castello di Santa Maria a Tirano, vicino al percorso"
 });

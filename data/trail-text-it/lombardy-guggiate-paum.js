@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 46% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 46% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Guggiate, Bellagio, where the waymarked path starts": "Guggiate, Bellagio, dove parte il sentiero segnato",
-  "Route map of Paum from Guggiate: its line and its climb, drawn by ORMA": "Mappa del percorso Da Guggiate a Paum: il tracciato e la salita, disegnati da ORMA",
+  "Lake Como seen past two stone gate pillars and a balustrade, with mountains under a blue sky": "Il Lago di Como visto oltre due pilastri di pietra e una balaustra, con le montagne sotto un cielo azzurro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Guggiate (Bellagio), at about 212 m. The red and white signs for the waymarked path start here.": "Parti da Guggiate (Bellagio), a circa 212 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Chiesa di Sant'Andrea, Cagnanica, Brogno and Rovenza to Paum. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chiesa di Sant'Andrea, Cagnanica, Brogno e Rovenza fino a Paum. Torna per la stessa via.",
   "The waymarked path signs at Guggiate; Chiesa di Sant'Andrea; Cagnanica; Brogno; Rovenza; Paum; back the same way.": "Segnavia del sentiero segnato a Guggiate; Chiesa di Sant'Andrea; Cagnanica; Brogno; Rovenza; Paum; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como and its mountains from the gardens of Villa Melzi, near the walk": "Il Lago di Como e i suoi monti dai giardini di Villa Melzi, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Tour, Cognin-les-Gorges, where the waymarked path starts": "La Tour, Cognin-les-Gorges, dove parte il sentiero segnato",
-  "Route map of Petit Monchardon from La Tour: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Tour al Petit Monchardon: il tracciato e la salita, disegnati da ORMA",
+  "A waterfall drops between mossy rocks into a clear green pool": "Una cascata scende tra rocce coperte di muschio in una pozza verde e limpida",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Tour (Cognin-les-Gorges), at about 371 m. The yellow waymarks for the waymarked path start here.": "Parti da La Tour (Cognin-les-Gorges), a circa 371 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Cognin-les-Gorges to Petit Monchardon. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Cognin-les-Gorges fino al Petit Monchardon. Torna per la stessa via.",
   "The waymarked path signs at La Tour; Cognin-les-Gorges; Petit Monchardon; back the same way.": "Segnavia del sentiero segnato a La Tour; Cognin-les-Gorges; Petit Monchardon; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Waterfall at Cognin-les-Gorges, near the walk": "Cascata a Cognin-les-Gorges, vicino al percorso"
 });

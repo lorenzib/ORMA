@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Brion, Roissard, where the waymarked path starts": "Brion, Roissard, dove parte il sentiero segnato",
-  "Route map of Le Tiroulet from Brion: its line and its climb, drawn by ORMA": "Mappa del percorso Da Brion a Le Tiroulet: il tracciato e la salita, disegnati da ORMA",
+  "Pale green water winds between steep grey rock walls dotted with pines": "Acqua verde chiaro si snoda tra ripide pareti di roccia grigia punteggiate di pini",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Brion (Roissard), at about 578 m. The yellow waymarks for the waymarked path start here.": "Parti da Brion (Roissard), a circa 578 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Tiroulet. The path climbs about 200 m to Le Tiroulet, at about 778 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Tiroulet. Si sale di circa 200 m fino a Le Tiroulet, a circa 778 m. Torna per la stessa via.",
   "The waymarked path signs at Brion; Le Tiroulet; back the same way.": "Segnavia del sentiero segnato a Brion; Le Tiroulet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Ebron gorge and its green water, near the walk": "La gola dell’Ebron e la sua acqua verde, vicino al percorso"
 });

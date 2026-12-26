@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Sous le Col, Verrens-Arvey, where the waymarked path starts": "Sous le Col, Verrens-Arvey, dove parte il sentiero segnato",
-  "Route map of Les Soufflets from Sous le Col: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sous le Col a Les Soufflets: il tracciato e la salita, disegnati da ORMA",
+  "A meadow of tall grass below wooded mountain slopes under a blue sky": "Un prato con erba alta ai piedi di versanti boscosi sotto un cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sous le Col (Verrens-Arvey), at about 827 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Sous le Col (Verrens-Arvey), a circa 827 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Soufflets. The path climbs about 450 m to Les Soufflets, at about 1,274 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Soufflets. Si sale di circa 450 m fino a Les Soufflets, a circa 1.274 m. Torna per la stessa via.",
   "The waymarked path signs at Sous le Col; Les Soufflets; back the same way.": "Segnavia del sentiero segnato a Sous le Col; Les Soufflets; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows below the Col de Tamié, near the walk": "Prati sotto il Col de Tamié, vicino al percorso"
 });

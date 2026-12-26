@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 80 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Côtes de Gerboux, Saint-Michel-les-Portes, where the waymarked path starts": "Côtes de Gerboux, Saint-Michel-les-Portes, dove parte il sentiero segnato",
-  "Route map of Saint-Michel-les-Portes from Côtes de Gerboux: its line and its climb, drawn by ORMA": "Mappa del percorso Da Côtes de Gerboux a Saint-Michel-les-Portes: il tracciato e la salita, disegnati da ORMA",
+  "Village among autumn trees and meadows below dark forested slopes": "Paese tra alberi autunnali e prati sotto pendii scuri e boscosi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Côtes de Gerboux (Saint-Michel-les-Portes), at about 819 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Côtes de Gerboux (Saint-Michel-les-Portes), a circa 819 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Savouraire to Saint-Michel-les-Portes. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Savouraire fino a Saint-Michel-les-Portes. Torna per la stessa via.",
   "The waymarked path signs at Côtes de Gerboux; Savouraire; Saint-Michel-les-Portes; back the same way.": "Segnavia del sentiero segnato a Côtes de Gerboux; Savouraire; Saint-Michel-les-Portes; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Saint-Michel-les-Portes, near the walk": "Il villaggio di Saint-Michel-les-Portes, vicino al percorso"
 });

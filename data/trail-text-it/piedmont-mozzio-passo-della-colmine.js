@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Mozzio, Crodo, where waymarked path G07 starts": "Mozzio, Crodo, dove parte il sentiero G07",
-  "Route map of Passo della Colmine from Mozzio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mozzio al Passo della Colmine: il tracciato e la salita, disegnati da ORMA",
+  "A small stone and white chapel with a wooden porch in a clearing in front of tall conifers": "Una piccola cappella bianca e in pietra con portico in legno in una radura davanti ad alte conifere",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Mozzio (Crodo), at about 827 m; there is a car park. The red and white signs for waymarked path G07 start here.": "Parti da Mozzio (Crodo), a circa 827 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero G07.",
   "Follow the signs for waymarked path G07 past Nivola and Camplero to Passo della Colmine. Come back the same way.": "Segui i segnavia del sentiero G07 passando per Nivola e Camplero fino al Passo della Colmine. Torna per la stessa via.",
   "Waymarked path G07 signs at Mozzio; Nivola; Camplero; Passo della Colmine; back the same way.": "Segnavia del sentiero G07 a Mozzio; Nivola; Camplero; Passo della Colmine; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The small chapel of Foppiano at the edge of the woods, near the walk": "La cappella di Foppiano al margine del bosco, vicino al percorso"
 });

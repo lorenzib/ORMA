@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Scolaro, Varallo, where waymarked path 627 starts": "Scolaro, Varallo, dove parte il sentiero 627",
-  "Route map of Cima Camossaro from Scolaro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Scolaro alla Cima Camossaro: il tracciato e la salita, disegnati da ORMA",
+  "A small chapel with a stone roof on grass, with autumn woods behind": "Una piccola cappella con il tetto in pietra su un prato, con boschi autunnali sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Scolaro (Varallo), at about 844 m. The red and white signs for waymarked path 627 start here.": "Parti da Scolaro (Varallo), a circa 844 m. Qui partono i segnavia bianco-rossi del sentiero 627.",
   "Follow the signs for waymarked path 627 past Sella di Rolate to Cima Camossaro. Come back the same way.": "Segui i segnavia del sentiero 627 passando per Sella di Rolate fino alla Cima Camossaro. Torna per la stessa via.",
   "Waymarked path 627 signs at Scolaro; Sella di Rolate; Cima Camossaro; back the same way.": "Segnavia del sentiero 627 a Scolaro; Sella di Rolate; Cima Camossaro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chapel of the Madonna del Buon Consiglio, Camasco, near the walk": "La cappella della Madonna del Buon Consiglio, Camasco, vicino al percorso"
 });

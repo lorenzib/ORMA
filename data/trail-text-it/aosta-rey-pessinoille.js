@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Rey, Ollomont, where waymarked path SI starts": "Rey, Ollomont, dove parte il sentiero SI",
-  "Route map of Pessinoille from Rey: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rey a Pessinoille: il tracciato e la salita, disegnati da ORMA",
+  "A deep valley with autumn woods and a line of snowy peaks under pink clouds": "Una valle profonda con boschi autunnali e una fila di cime innevate sotto nuvole rosate",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Rey (Ollomont), at about 1,384 m; there is a car park. The red and white signs for waymarked path SI start here.": "Parti da Rey (Ollomont), a circa 1.384 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Prumayes, Champillon and Notre Dame de la Neige to Pessinoille. Come back the same way.": "Segui i segnavia del sentiero SI passando per Prumayes, Champillon e Notre Dame de la Neige fino a Pessinoille. Torna per la stessa via.",
   "Waymarked path SI signs at Rey; Prumayes; Champillon; Notre Dame de la Neige; Pessinoille; back the same way.": "Segnavia del sentiero SI a Rey; Prumayes; Champillon; Notre Dame de la Neige; Pessinoille; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountains of the Valpelline seen from Champillon, near the walk": "Le montagne della Valpelline viste da Champillon, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 90 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 90 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Galera, Cortenova, where waymarked path 665 starts": "Galera, Cortenova, dove parte il sentiero 665",
-  "Route map of Alpe Morso Alto from Galera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Galera all’Alpe Morso Alto: il tracciato e la salita, disegnati da ORMA",
+  "Ivy-covered ruined villa in a meadow with tall conifers behind": "Villa in rovina coperta di edera in un prato, con alte conifere alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Galera (Cortenova), at about 472 m. The red and white signs for waymarked path 665 start here.": "Parti da Galera (Cortenova), a circa 472 m. Qui partono i segnavia bianco-rossi del sentiero 665.",
   "Follow the signs for waymarked path 665 to Alpe Morso Alto. Come back the same way.": "Segui i segnavia del sentiero 665 fino all’Alpe Morso Alto. Torna per la stessa via.",
   "Waymarked path 665 signs at Galera; Alpe Morso Alto; back the same way.": "Segnavia del sentiero 665 a Galera; Alpe Morso Alto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ruined Villa De Vecchi at Cortenova, near the walk": "Villa De Vecchi in rovina a Cortenova, vicino al percorso"
 });

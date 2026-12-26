@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Alpage de Cenise, Glières-Val-de-Borne, where the waymarked path starts": "Alpage de Cenise, Glières-Val-de-Borne, dove parte il sentiero segnato",
-  "Route map of Col de Cenise from Alpage de Cenise: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpage de Cenise al Col de Cenise: il tracciato e la salita, disegnati da ORMA",
+  "A bright green pasture with a few cows below a steep grey mountain in cloud": "Un pascolo verde acceso con alcune mucche sotto una ripida montagna grigia tra le nuvole",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpage de Cenise (Glières-Val-de-Borne), at about 1,636 m. The yellow waymarks for the waymarked path start here.": "Parti dall’Alpage de Cenise (Glières-Val-de-Borne), a circa 1.636 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Alpage de Cenise to Col de Cenise. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Alpage de Cenise fino al Col de Cenise. Torna per la stessa via.",
   "The waymarked path signs at Alpage de Cenise; Alpage de Cenise; Col de Cenise; back the same way.": "Segnavia del sentiero segnato all’Alpage de Cenise; Alpage de Cenise; Col de Cenise; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Bargy mountains from the Col de Cenise, near the walk": "Il massiccio del Bargy dal Col de Cenise, vicino al percorso"
 });

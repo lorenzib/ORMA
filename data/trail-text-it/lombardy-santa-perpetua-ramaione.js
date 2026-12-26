@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Santa Perpetua, Tirano, where waymarked path SI starts": "Santa Perpetua, Tirano, dove parte il sentiero SI",
-  "Route map of Ramaione from Santa Perpetua: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santa Perpetua a Ramaione: il tracciato e la salita, disegnati da ORMA",
+  "Stony stream below a wooded slope with mountains behind": "Torrente sassoso sotto un pendio boscoso, con montagne sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Santa Perpetua (Tirano), at about 443 m. The red and white signs for waymarked path SI start here.": "Parti da Santa Perpetua (Tirano), a circa 443 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Santuario della Madonna di Tirano, Chiesa di Santa Perpetua and Novaglia to Ramaione. Come back the same way.": "Segui i segnavia del sentiero SI passando per Santuario della Madonna di Tirano, Chiesa di Santa Perpetua e Novaglia fino a Ramaione. Torna per la stessa via.",
   "Waymarked path SI signs at Santa Perpetua; Santuario della Madonna di Tirano; Chiesa di Santa Perpetua; Novaglia; Ramaione; back the same way.": "Segnavia del sentiero SI a Santa Perpetua; Santuario della Madonna di Tirano; Chiesa di Santa Perpetua; Novaglia; Ramaione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Poschiavino stream at Tirano, near the walk": "Il torrente Poschiavino a Tirano, vicino al percorso"
 });

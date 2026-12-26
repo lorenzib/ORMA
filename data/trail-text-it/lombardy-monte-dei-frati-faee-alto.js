@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Monte dei Frati, Valmadrera, where waymarked path 308 starts": "Monte dei Frati, Valmadrera, dove parte il sentiero 308",
-  "Route map of Faée Alto from Monte dei Frati: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Monte dei Frati a Faée Alto: il tracciato e la salita, disegnati da ORMA",
+  "Rocky mountain rising above a blue lake, with a town on the shore": "Montagna rocciosa sopra un lago blu, con una città sulla riva",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Monte dei Frati (Valmadrera), at about 245 m. The red and white signs for waymarked path 308 start here.": "Parti dal Monte dei Frati (Valmadrera), a circa 245 m. Qui partono i segnavia bianco-rossi del sentiero 308.",
   "Follow the signs for waymarked path 308 past Faée Basso to Faée Alto. Come back the same way.": "Segui i segnavia del sentiero 308 passando per Faée Basso fino a Faée Alto. Torna per la stessa via.",
   "Waymarked path 308 signs at Monte dei Frati; Faée Basso; Faée Alto; back the same way.": "Segnavia del sentiero 308 al Monte dei Frati; Faée Basso; Faée Alto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Coltignone and the lake seen from Monte Barro, near the walk": "Il Monte Coltignone e il lago visti dal Monte Barro, vicino al percorso"
 });

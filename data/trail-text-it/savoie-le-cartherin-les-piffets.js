@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Le Cartherin, Mercury, where the waymarked path starts": "Le Cartherin, Mercury, dove parte il sentiero segnato",
-  "Route map of Les Piffets from Le Cartherin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Cartherin a Les Piffets: il tracciato e la salita, disegnati da ORMA",
+  "Wide mown meadow with a hay bale, trees and mountains, one snowy peak far away": "Ampio prato falciato con una balla di fieno, alberi e montagne, con una cima innevata in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Cartherin (Mercury), at about 632 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Cartherin (Mercury), a circa 632 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Piffets. The path climbs about 30 m to Les Piffets, at about 666 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Piffets. Si sale di circa 30 m fino a Les Piffets, a circa 666 m. Torna per la stessa via.",
   "The waymarked path signs at Le Cartherin; Les Piffets; back the same way.": "Segnavia del sentiero segnato a Le Cartherin; Les Piffets; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mown meadow at Plancherine, near the walk": "Prato falciato a Plancherine, vicino al percorso"
 });

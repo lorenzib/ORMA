@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Rivò, Coggiola, where waymarked path G05 starts": "Rivò, Coggiola, dove parte il sentiero G05",
-  "Route map of Bivacco Cascinetta from Rivò: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rivò al Bivacco Cascinetta: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel beside a large old tree in a bright green wood": "Una piccola cappella bianca accanto a un grande albero antico in un bosco verde brillante",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Rivò (Coggiola), at about 768 m; there is a car park. The red and white signs for waymarked path G05 start here.": "Parti da Rivò (Coggiola), a circa 768 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero G05.",
   "Follow the signs for waymarked path G05 past Chiesa di Frazione Rivò, Alpe Canal Secco and Alpe Cascinetta to Bivacco Cascinetta. Come back the same way.": "Segui i segnavia del sentiero G05 passando per Chiesa di Frazione Rivò, Alpe Canal Secco e Alpe Cascinetta fino al Bivacco Cascinetta. Torna per la stessa via.",
   "Waymarked path G05 signs at Rivò; Chiesa di Frazione Rivò; Alpe Canal Secco; Alpe Cascinetta; Bivacco Cascinetta; back the same way.": "Segnavia del sentiero G05 a Rivò; Chiesa di Frazione Rivò; Alpe Canal Secco; Alpe Cascinetta; Bivacco Cascinetta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A small chapel in the woods at Rivò, near the walk": "Una piccola cappella nel bosco a Rivò, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Crosiggia, Domodossola, where waymarked path A01 starts": "Crosiggia, Domodossola, dove parte il sentiero A01",
-  "Route map of Varchignoli from Crosiggia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crosiggia a Varchignoli: il tracciato e la salita, disegnati da ORMA",
+  "Ruined stone walls with arched windows beside a patch of grass, with mountains and a valley town behind": "Mura in rovina con finestre ad arco accanto a un prato, con montagne e una cittadina di fondovalle sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Crosiggia (Domodossola), at about 399 m. The red and white signs for waymarked path A01 start here.": "Parti da Crosiggia (Domodossola), a circa 399 m. Qui partono i segnavia bianco-rossi del sentiero A01.",
   "Follow the signs for waymarked path A01 past Anzuno, Tappia, Alpe Maianco inferiore and Sogno to Varchignoli. Come back the same way.": "Segui i segnavia del sentiero A01 passando per Anzuno, Tappia, Alpe Maianco inferiore e Sogno fino a Varchignoli. Torna per la stessa via.",
   "Waymarked path A01 signs at Crosiggia; Anzuno; Tappia; Alpe Maianco inferiore; Sogno; Varchignoli; back the same way.": "Segnavia del sentiero A01 a Crosiggia; Anzuno; Tappia; Alpe Maianco inferiore; Sogno; Varchignoli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruins of Mattarella castle above Domodossola, near the walk": "I ruderi del castello di Mattarella sopra Domodossola, vicino al percorso"
 });

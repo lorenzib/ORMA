@@ -8,12 +8,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 170 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 170 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Le Fournier, Aymavilles, where waymarked path 3 starts": "Le Fournier, Aymavilles, dove parte il sentiero 3",
-  "Route map of Veulla from Le Fournier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Fournier a Veulla: il tracciato e la salita, disegnati da ORMA",
+  "Autumn woods and a small village on a terrace, with blue mountains behind": "Boschi autunnali e un piccolo paese su un terrazzo, con montagne azzurre sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Fournier (Aymavilles), at about 653 m; there is a car park. The red and white signs for waymarked path 3 start here.": "Parti da Le Fournier (Aymavilles), a circa 653 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 3.",
   "Follow the signs for waymarked path 3 past Chiesa di Saint-Léger, La Poyaz and Noveilloz Dessous to Veulla. Come back the same way.": "Segui i segnavia del sentiero 3 passando per Chiesa di Saint-Léger, La Poyaz e Noveilloz Dessous fino a Veulla. Torna per la stessa via.",
   "Waymarked path 3 signs at Le Fournier; Chiesa di Saint-Léger; La Poyaz; Noveilloz Dessous; Veulla; back the same way.": "Segnavia del sentiero 3 a Le Fournier; Chiesa di Saint-Léger; La Poyaz; Noveilloz Dessous; Veulla; ritorno per la stessa via.",
   "Ozein": "Ozein",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn woods and mountains around Ozein, near the walk": "Boschi autunnali e montagne intorno a Ozein, vicino al percorso"
 });

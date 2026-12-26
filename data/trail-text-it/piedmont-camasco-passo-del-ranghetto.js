@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Camasco, Varallo, where waymarked path 625 starts": "Camasco, Varallo, dove parte il sentiero 625",
-  "Route map of Passo del Ranghetto from Camasco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Camasco al Passo del Ranghetto: il tracciato e la salita, disegnati da ORMA",
+  "Open stone-roofed chapel on a grassy terrace with green hills behind": "Cappella aperta con tetto in pietra su un terrazzo erboso, con colline verdi alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Camasco (Varallo), at about 764 m; there is a car park. The red and white signs for waymarked path 625 start here.": "Parti da Camasco (Varallo), a circa 764 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 625.",
   "Follow the signs for waymarked path 625 past Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista and Corte to Passo del Ranghetto. Come back the same way.": "Segui i segnavia del sentiero 625 passando per Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista e Corte fino al Passo del Ranghetto. Torna per la stessa via.",
   "Waymarked path 625 signs at Camasco; Chiesa della Madonna Addolorata; Oratorio di San Giovanni Battista; Corte; Passo del Ranghetto; back the same way.": "Segnavia del sentiero 625 a Camasco; Chiesa della Madonna Addolorata; Oratorio di San Giovanni Battista; Corte; Passo del Ranghetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chapel at Ranghetto, near the walk": "Cappella al Ranghetto, vicino al percorso"
 });

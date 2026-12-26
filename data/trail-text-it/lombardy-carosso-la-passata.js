@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 8.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 8,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Carosso, Rota d'Imagna, where CAI path 586 starts": "Carosso, Rota d'Imagna, dove parte il sentiero CAI 586",
-  "Route map of La Passata from Carosso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carosso a La Passata: il tracciato e la salita, disegnati da ORMA",
+  "Weathered stone shrine surrounded by green undergrowth": "Santella in pietra consumata dal tempo, circondata da vegetazione verde",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Carosso (Rota d'Imagna), at about 679 m. The red and white signs for CAI path 586 start here.": "Parti da Carosso (Rota d'Imagna), a circa 679 m. Qui partono i segnavia bianco-rossi del sentiero CAI 586.",
   "Follow the signs for CAI path 586 past Ca Bertaglio, Ca Piatone and Passo La Porta to La Passata. Come back the same way.": "Segui i segnavia del sentiero CAI 586 passando per Ca Bertaglio, Ca Piatone e Passo La Porta fino a La Passata. Torna per la stessa via.",
   "CAI path 586 signs at Carosso; Ca Bertaglio; Ca Piatone; Passo La Porta; La Passata; back the same way.": "Segnavia del sentiero CAI 586 a Carosso; Ca Bertaglio; Ca Piatone; Passo La Porta; La Passata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old wayside shrine in the woods near Rota, near the walk": "Vecchia santella nel bosco vicino a Rota, vicino al percorso"
 });

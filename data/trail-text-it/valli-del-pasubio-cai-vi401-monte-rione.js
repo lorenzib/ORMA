@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Colle Xomo, where CAI path 401 begins": "Il Colle Xomo, dove inizia il sentiero CAI 401",
-  "Route map of Monte Rione from Colle Xomo: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Rione da Colle Xomo: il tracciato e la salita, disegnati da ORMA",
+  "A rocky cliff edge with a small shelter, hills far below": "Il bordo di una parete rocciosa con una piccola tettoia e colline in lontananza",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Colle Xomo (about 921 m), where CAI path 401 begins by the road; park with care where parking is allowed.": "Parti dal Colle Xomo (circa 921 m), dove il sentiero CAI 401 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 401 towards Monte Rione. On the way the path passes Monte Cogolo after about 4.3 km and Forte Rione after about 4.8 km. It reaches Monte Rione (about 1,586 m) after 5.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 401 in direzione del Monte Rione. Lungo il percorso il sentiero passa per il Monte Cogolo dopo circa 4,3 km e per il Forte Rione dopo circa 4,8 km. Arriva al Monte Rione (circa 1.586 m) dopo 5,9 km. Torna per la stessa via.",
   "CAI 401 signs from Colle Xomo; past Monte Cogolo; past Forte Rione; on to Monte Rione; back the same way.": "Segnavia CAI 401 dal Colle Xomo; oltre il Monte Cogolo; oltre il Forte Rione; fino al Monte Rione; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The cliff edge at Forte Rione, near the walk": "Il bordo della parete al Forte Rione, vicino al percorso"
 });
