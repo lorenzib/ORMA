@@ -150,7 +150,9 @@ describe('weather warnings by district and by region', () => {
 // The district names the two feeds used on 10 December 2026, for the walks' provinces.
 const NAMES={
   'meteoalarm-austria':['Imst','Innsbruck (Stadt)','Innsbruck (Land)','Kufstein','Kitzbühel','Landeck','Reutte','Schwaz','Lienz',
-    'Spittal an der Drau','Hermagor','Villach (Stadt)','Villach Land','Zell am See','Sankt Johann im Pongau','Tamsweg','Hallein','Salzburg-Umgebung'],
+    'Spittal an der Drau','Hermagor','Villach (Stadt)','Villach Land','Zell am See','Sankt Johann im Pongau','Tamsweg','Hallein','Salzburg-Umgebung',
+    // From archived copies of the feed: no warning named them on 10 December.
+    'Klagenfurt (Stadt)','Klagenfurt (Land)','Feldkirchen','Sankt Veit an der Glan','Völkermarkt','Wolfsberg'],
   'meteoalarm-germany':['Kreis Garmisch-Partenkirchen','Kreis Miesbach','Kreis und Stadt Rosenheim','Kreis Traunstein',
     'Kreis Berchtesgadener Land','Kreis Bad Tölz-Wolfratshausen','Kreis Weilheim-Schongau','Kreis Oberallgäu','Kreis Ostallgäu'],
 };
