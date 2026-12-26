@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pugnano-lecciaia",
   "name": "Pugnano to Lecciaia",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:37:16.464Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.792Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 254926,
@@ -233,7 +233,7 @@
       "label": "Pugnano to Lecciaia safety information",
       "url": "safety.json",
       "bytes": 1531,
-      "sha256": "879a33e8a32a8a776399684db89f60c8f7d39154692a503c62fb1038ce46c2a9"
+      "sha256": "c6912da6047f8550ce619315c9ae553d0a589e3765df17ecd3249d4b5d88d60a"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-cirano-gandino-campo-d-avene",
   "name": "Cirano (Gandino) to Campo d’Avene",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:14:53.115Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.259Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 907282,
@@ -233,7 +233,7 @@
       "label": "Cirano (Gandino) to Campo d’Avene safety information",
       "url": "safety.json",
       "bytes": 2073,
-      "sha256": "8f5bc17a57a72cb6d574123e360eadb7b9720fcfedc812047d773550b4b73767"
+      "sha256": "e8050fce2ef12624b984d52c61795e9e78159c33ba3684df53d690a5d738f1ba"
     }
   ]
 }

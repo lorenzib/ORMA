@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.4,
+    "ascentM": 712,
+    "highestPointM": 933,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 42.732089,
+    "lng": 12.744759,
+    "label": "Fortilizio dei Mulini, Spoleto, where CAI path 406 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 250 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forcella di Castelmonte from Fortilizio dei Mulini": "Da Fortilizio dei Mulini alla Forcella di Castelmonte",
+    "Fortilizio dei Mulini, Spoleto, where CAI path 406 starts": "Fortilizio dei Mulini, Spoleto, dove parte il sentiero CAI 406",
+    "The path crosses or follows a road for about 250 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 250 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

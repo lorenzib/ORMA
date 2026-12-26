@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-castelmaggiore-monte-cascetto",
   "name": "Castelmaggiore to Monte Cascetto",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:28:29.566Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.800Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 414018,
@@ -233,7 +233,7 @@
       "label": "Castelmaggiore to Monte Cascetto safety information",
       "url": "safety.json",
       "bytes": 1774,
-      "sha256": "dda74d506b7a9017fd9f18ab3df33b5c2e71461fc09a99105fa28e626cf42f76"
+      "sha256": "5b4736e12ffd5338024cd23e80c638b9b5dba2498305062be6216f191991f43b"
     }
   ]
 }

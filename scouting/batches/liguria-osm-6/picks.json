@@ -28,7 +28,7 @@
    "track": 150,
    "T2": 108
   },
-  "shade": 50,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -52,7 +52,8 @@
   "name": "Old bridges loop from Creppo",
   "itName": "Anello degli antichi ponti da Creppo",
   "slug": "old-bridges-loop-from-creppo",
-  "keeperBy": "dal Comune di Triora"
+  "keeperBy": "dal Comune di Triora",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-giutte-loop",
@@ -93,7 +94,7 @@
    "T2": 3630,
    "lane": 1591
   },
-  "shade": 50,
+  "shade": 52,
   "via": [],
   "seq": [
    "Passo del Veleno"
@@ -121,7 +122,8 @@
   "name": "Giutte loop",
   "itName": "Anello delle Giutte",
   "slug": "giutte-loop",
-  "keeperBy": "dal Comune di Mele"
+  "keeperBy": "dal Comune di Mele",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-lago-di-giacopiane-loop",
@@ -156,7 +158,7 @@
    "lane": 217,
    "track": 3792
   },
-  "shade": 50,
+  "shade": 26,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -180,7 +182,8 @@
   "name": "Lago di Giacopiane loop",
   "itName": "Anello del lago di Giacopiane",
   "slug": "lago-di-giacopiane-loop",
-  "keeperBy": "dal Comune di Borzonasca"
+  "keeperBy": "dal Comune di Borzonasca",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-castellaro-monte-sette-fontane-loop",
@@ -221,7 +224,7 @@
    "track": 1279,
    "lane": 90
   },
-  "shade": 50,
+  "shade": 10,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -245,7 +248,8 @@
   "name": "Monte Sette Fontane loop from Castellaro",
   "itName": "Anello del Monte Sette Fontane da Castellaro",
   "slug": "monte-sette-fontane-loop-from-castellaro",
-  "keeperBy": "dal Comune di Castellaro"
+  "keeperBy": "dal Comune di Castellaro",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-pompeiana-borgate-loop",
@@ -294,7 +298,7 @@
    "tunnel": 20,
    "paved_foot": 19
   },
-  "shade": 50,
+  "shade": 13,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -318,7 +322,8 @@
   "name": "Hamlets loop from Pompeiana",
   "itName": "Anello delle borgate da Pompeiana",
   "slug": "hamlets-loop-from-pompeiana",
-  "keeperBy": "dal Comune di Pompeiana"
+  "keeperBy": "dal Comune di Pompeiana",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-biscaccia-pre-di-mele-loop",
@@ -352,7 +357,7 @@
    "path": 3302,
    "T2": 1117
   },
-  "shade": 50,
+  "shade": 63,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -376,7 +381,8 @@
   "name": "Prè di Mele loop from Biscaccia",
   "itName": "Anello delle Prè di Mele da Biscaccia",
   "slug": "pre-di-mele-loop-from-biscaccia",
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-bossare-loop",
@@ -407,7 +413,7 @@
    "T2": 3383,
    "lane": 91
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -431,6 +437,7 @@
   "name": "Bossarè loop",
   "itName": "Anello di Bossarè",
   "slug": "bossare-loop",
-  "keeperBy": "dal Comune di Olivetta San Michele"
+  "keeperBy": "dal Comune di Olivetta San Michele",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-basati-terrinca",
   "name": "Basati to Terrinca",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:52:46.379Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.754Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 565852,
@@ -233,7 +233,7 @@
       "label": "Basati to Terrinca safety information",
       "url": "safety.json",
       "bytes": 2015,
-      "sha256": "005f504a0b378eec2c1cb2c9ce72b181f6d750e8f2b1c262d2f8432f9b4f9467"
+      "sha256": "d9c7b0f8228d2652ecc885031743440fdf949ea849363623648649d2b19951b8"
     }
   ]
 }

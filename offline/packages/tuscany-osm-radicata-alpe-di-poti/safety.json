@@ -10,7 +10,7 @@
     "highestPointM": 959,
     "expectedDuration": "2 h 45 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 34
   },
   "trailhead": {
     "lat": 43.447385,
@@ -19,7 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +42,6 @@
   "textIt": {
     "Radicata to Alpe di Poti": "Da Radicata all’Alpe di Poti",
     "Radicata, where path 148 starts": "Radicata, dove parte il sentiero 148",
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

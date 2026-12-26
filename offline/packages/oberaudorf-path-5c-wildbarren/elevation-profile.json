@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oberaudorf-path-5c-wildbarren",
+  "distanceKm": 6.5,
+  "ascentM": 524,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 972
+    },
+    {
+      "km": 0.1,
+      "elev": 970
+    },
+    {
+      "km": 0.5,
+      "elev": 1008
+    },
+    {
+      "km": 1,
+      "elev": 1048
+    },
+    {
+      "km": 1.5,
+      "elev": 1091
+    },
+    {
+      "km": 2,
+      "elev": 1099
+    },
+    {
+      "km": 2.4,
+      "elev": 1216
+    },
+    {
+      "km": 2.9,
+      "elev": 1332
+    },
+    {
+      "km": 3.2,
+      "elev": 1432
+    },
+    {
+      "km": 3.4,
+      "elev": 1418
+    },
+    {
+      "km": 3.9,
+      "elev": 1270
+    },
+    {
+      "km": 4.4,
+      "elev": 1126
+    },
+    {
+      "km": 4.9,
+      "elev": 1129
+    },
+    {
+      "km": 5.4,
+      "elev": 1061
+    },
+    {
+      "km": 5.8,
+      "elev": 1025
+    },
+    {
+      "km": 6.3,
+      "elev": 977
+    },
+    {
+      "km": 6.5,
+      "elev": 972
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-dossena-costa-villa-val-parina",
   "name": "Dossena (Costa Villa) to Val Parina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:24:49.284Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.888Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 819510,
@@ -233,7 +233,7 @@
       "label": "Dossena (Costa Villa) to Val Parina safety information",
       "url": "safety.json",
       "bytes": 1806,
-      "sha256": "ed1d54d9797f05854ce0faf93f3da2afb4766bf4f53944a8ec2fb268626716fc"
+      "sha256": "312facb7273ef60f7a99daec2472a65238bf8a94817f3c227b48eb9b3235c4a4"
     }
   ]
 }

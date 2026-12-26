@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-calvi-dell-umbria-valle-saglianese-642",
+  "distanceKm": 13.3,
+  "ascentM": 464,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 430
+    },
+    {
+      "km": 1.1,
+      "elev": 449
+    },
+    {
+      "km": 1.5,
+      "elev": 428
+    },
+    {
+      "km": 2,
+      "elev": 481
+    },
+    {
+      "km": 3,
+      "elev": 556
+    },
+    {
+      "km": 4,
+      "elev": 682
+    },
+    {
+      "km": 5,
+      "elev": 757
+    },
+    {
+      "km": 6,
+      "elev": 778
+    },
+    {
+      "km": 6.9,
+      "elev": 700
+    },
+    {
+      "km": 7.6,
+      "elev": 789
+    },
+    {
+      "km": 7.9,
+      "elev": 772
+    },
+    {
+      "km": 8.9,
+      "elev": 709
+    },
+    {
+      "km": 9.9,
+      "elev": 608
+    },
+    {
+      "km": 10.9,
+      "elev": 492
+    },
+    {
+      "km": 11.9,
+      "elev": 440
+    },
+    {
+      "km": 12.9,
+      "elev": 446
+    },
+    {
+      "km": 13.3,
+      "elev": 430
+    }
+  ]
+}

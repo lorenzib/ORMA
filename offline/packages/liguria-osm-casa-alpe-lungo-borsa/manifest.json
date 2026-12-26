@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-casa-alpe-lungo-borsa",
   "name": "Lungo Borsa to Casa Alpe",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.903Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.208Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 856669,
@@ -233,7 +233,7 @@
       "label": "Lungo Borsa to Casa Alpe safety information",
       "url": "safety.json",
       "bytes": 2061,
-      "sha256": "aa626a9a82981e68facd4035bf56089278bc1d6720e835d438d74a62429cd0a1"
+      "sha256": "3fc4f17eb41ad102dadaaaf26103e2f3cac236eb2e426da24a32b17eea3b193d"
     }
   ]
 }

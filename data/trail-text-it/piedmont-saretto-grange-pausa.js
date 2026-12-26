@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Saretto, Acceglio, where CAI path S16 starts": "Saretto, Acceglio, dove parte il sentiero CAI S16",
-  "Route map of Grange Pausa from Saretto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saretto alle Grange Pausa: il tracciato e la salita, disegnati da ORMA",
+  "Stone-roofed houses and a bell tower among trees": "Case con tetti in pietra e un campanile tra gli alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Saretto (Acceglio), at about 1,556 m. The red and white signs for CAI path S16 start here.": "Parti da Saretto (Acceglio), a circa 1.556 m. Qui partono i segnavia bianco-rossi del sentiero CAI S16.",
   "Follow the signs for CAI path S16 past Cappella di San Lorenzo to Grange Pausa. Come back the same way.": "Segui i segnavia del sentiero CAI S16 passando per Cappella di San Lorenzo fino alle Grange Pausa. Torna per la stessa via.",
   "CAI path S16 signs at Saretto; Cappella di San Lorenzo; Grange Pausa; back the same way.": "Segnavia del sentiero CAI S16 a Saretto; Cappella di San Lorenzo; Grange Pausa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stone roofs of Saretto, near the walk": "I tetti in pietra di Saretto, vicino al percorso"
 });

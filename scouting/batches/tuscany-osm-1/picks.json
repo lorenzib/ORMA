@@ -33,7 +33,7 @@
    "path": 1492,
    "track": 301
   },
-  "shade": 50,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -54,7 +54,8 @@
   "parkNames": [],
   "pageName": "422: Prato (località Cappuccini) – poggio Castiglione",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-leonardo-fosso-della-valluccia",
@@ -93,7 +94,7 @@
    "lane": 92,
    "track": 2089
   },
-  "shade": 50,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -114,7 +115,8 @@
   "parkNames": [],
   "pageName": "424: San Leonardo – Fosso della Valluccia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-travalle-filettole",
@@ -152,7 +154,7 @@
    "T2": 1441,
    "lane": 654
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -173,7 +175,8 @@
   "parkNames": [],
   "pageName": "426: Via di Travalle – Filettole",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-croce-vecchia-tosi",
@@ -214,7 +217,7 @@
    "track": 2645,
    "lane": 167
   },
-  "shade": 50,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -235,7 +238,8 @@
   "parkNames": [],
   "pageName": "907: Croce Vecchia – Tosi",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-grezzano-varco-di-acquabona",
@@ -265,7 +269,7 @@
    "track": 6497,
    "lane": 135
   },
-  "shade": 50,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -286,7 +290,8 @@
   "parkNames": [],
   "pageName": "336: Grezzano – Varco di Acquabona",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-marradi-ca-mondera",
@@ -317,7 +322,7 @@
    "track": 4216,
    "path": 158
   },
-  "shade": 50,
+  "shade": 38,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -338,7 +343,8 @@
   "parkNames": [],
   "pageName": "519: Marradi – Percorso CAI 505 (Ca’ Mondera)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-galceti-passo-della-collina",
@@ -375,7 +381,7 @@
    "track": 6339,
    "path": 332
   },
-  "shade": 50,
+  "shade": 48,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -396,7 +402,8 @@
   "parkNames": [],
   "pageName": "412: Galceti – Passo della Collina",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-figline-pian-di-gello-monte-lopi-fontanaccio",
@@ -434,7 +441,7 @@
    "path": 1366,
    "unpaved": 198
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -455,7 +462,8 @@
   "parkNames": [],
   "pageName": "412A: Figline (Pian di Gello) – Monte Lopi Fontanaccio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-cantagallo-cerliano",
@@ -498,7 +506,7 @@
     "Via di Cantagallo"
    ]
   },
-  "shade": 50,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -519,7 +527,8 @@
   "parkNames": [],
   "pageName": "436: Cantagallo – Cerliano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-trappola-cima-bottigliana",
@@ -559,7 +568,7 @@
     "Strada Panoramica del Pratomagno"
    ]
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -580,7 +589,8 @@
   "parkNames": [],
   "pageName": "922: Trappola – Sentiero 00 Bottigliana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-case-lavacchini-rombiciaio",
@@ -617,7 +627,7 @@
    "T2": 1932,
    "lane": 80
   },
-  "shade": 50,
+  "shade": 92,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -638,7 +648,8 @@
   "parkNames": [],
   "pageName": "253: Case Lavacchini – Rombiciaio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-moraduccio-loop",
@@ -670,7 +681,7 @@
    "path": 4007,
    "lane": 1125
   },
-  "shade": 50,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -693,7 +704,8 @@
   "keeperBy": "dal Club Alpino Italiano (CAI)",
   "name": "Moraduccio loop",
   "itName": "Anello di Moraduccio",
-  "slug": "moraduccio-loop"
+  "slug": "moraduccio-loop",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-sigliola-passo-dell-osteria-bruciata",
@@ -726,7 +738,7 @@
    "path": 3258,
    "T2": 3258
   },
-  "shade": 50,
+  "shade": 57,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -747,7 +759,8 @@
   "parkNames": [],
   "pageName": "733: Sigliola – Passo dell’Osteria Bruciata",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-tabernacolo-della-tavoletta-gavigno",
@@ -785,7 +798,7 @@
    "lane": 360,
    "T2": 3275
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -806,7 +819,8 @@
   "parkNames": [],
   "pageName": "464: Tabernacolo della Tavoletta – Gavigno",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-cerreto-maggio-sella-delle-colline",
@@ -844,7 +858,7 @@
    "unpaved": 552,
    "T2": 9
   },
-  "shade": 50,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -865,7 +879,8 @@
   "pageName": "607: Cerreto Maggio – Sella delle Colline",
   "more": [],
   "keeperBy": "dal Comune di Sesto Fiorentino",
-  "slug": "cerreto-maggio-to-sella-delle-colline"
+  "slug": "cerreto-maggio-to-sella-delle-colline",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-colonnata-casa-solatio",
@@ -901,7 +916,7 @@
    "path": 1046,
    "track": 1023
   },
-  "shade": 50,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -922,7 +937,8 @@
   "parkNames": [],
   "pageName": "603B: Colonnata – Casa Solatio",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-capannaccia-sella-delle-colline",
@@ -959,7 +975,7 @@
    "T2": 3264,
    "track": 1145
   },
-  "shade": 50,
+  "shade": 92,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -980,7 +996,8 @@
   "parkNames": [],
   "pageName": "607B: Capannaccia – Sella delle Colline",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-morello-poggio-all-aia",
@@ -1019,7 +1036,7 @@
    "track": 168,
    "T2": 2642
   },
-  "shade": 50,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1040,7 +1057,8 @@
   "parkNames": [],
   "pageName": "610: Morello – Poggio all’Aia",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-piazzale-leonardo-da-vinci-malafrasca",
@@ -1076,7 +1094,7 @@
    "path": 1341,
    "track": 778
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1097,7 +1115,8 @@
   "parkNames": [],
   "pageName": "605B: Piazzale L. da Vinci – Via di Malafrasca",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-piazzale-leonardo-da-vinci-poggio-al-giro",
@@ -1132,7 +1151,7 @@
    "track": 17,
    "path": 1192
   },
-  "shade": 50,
+  "shade": 66,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1153,7 +1172,8 @@
   "parkNames": [],
   "pageName": "600A: Piazzale L. da Vinci – Poggio al Giro",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-gattaia-colla-di-casaglia",
@@ -1185,7 +1205,7 @@
    "path": 4741,
    "T2": 4741
   },
-  "shade": 50,
+  "shade": 65,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1206,7 +1226,8 @@
   "pageName": "332: Gattaia – Colla di Casaglia",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "gattaia-to-poggio-pettinelle"
+  "slug": "gattaia-to-poggio-pettinelle",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-quercia-mencola-poggio-leccio",
@@ -1242,7 +1263,7 @@
    "path": 2470,
    "T2": 2445
   },
-  "shade": 50,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1263,7 +1284,8 @@
   "parkNames": [],
   "pageName": "608B: Quercia Mencola – Poggio Leccio (m. 590 - sent. 8 e 9)",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-acqua-zolfina-balze",
@@ -1299,7 +1321,7 @@
    "footway": 25,
    "lane": 625
   },
-  "shade": 50,
+  "shade": 37,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1322,7 +1344,8 @@
   "keeperBy": "dal Club Alpino Italiano (CAI)",
   "name": "Acqua Zolfina loop",
   "itName": "Anello di Acqua Zolfina",
-  "slug": "acqua-zolfina-loop"
+  "slug": "acqua-zolfina-loop",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-castagno-d-andrea-il-casone",
@@ -1353,7 +1376,7 @@
    "track": 939,
    "path": 755
   },
-  "shade": 50,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1374,7 +1397,8 @@
   "parkNames": [],
   "pageName": "914B: Cimitero Castagno d’Andrea – Il Casone",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-molino-valittoli-colla-del-pretagnolo",
@@ -1405,7 +1429,7 @@
    "path": 2033,
    "track": 2058
   },
-  "shade": 50,
+  "shade": 67,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1426,7 +1450,8 @@
   "parkNames": [],
   "pageName": "922: Molino Valitoli - SP 95 Km 0.880 – Colla del Pretagnolo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ponte-a-rigoli-bal-di-carnevale",
@@ -1475,7 +1500,7 @@
    "path": 1338,
    "track": 1180
   },
-  "shade": 50,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1496,7 +1521,8 @@
   "parkNames": [],
   "pageName": "109A: Ponte a Rigoli – Bal di Carnevale",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-grezzano-passo-del-giogo",
@@ -1533,7 +1559,7 @@
    "path": 3055,
    "T2": 2230
   },
-  "shade": 50,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1554,7 +1580,8 @@
   "parkNames": [],
   "pageName": "338: Grezzano – Passo del Giogo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ponte-della-valle-monte-caibano",
@@ -1585,7 +1612,7 @@
    "T2": 1455,
    "path": 214
   },
-  "shade": 50,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1606,7 +1633,8 @@
   "parkNames": [],
   "pageName": "549: Ponte della Valle – Percorso CAI 553 (Monte Caibano)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani",
@@ -1642,7 +1670,7 @@
    "track": 1271,
    "path": 1595
   },
-  "shade": 50,
+  "shade": 35,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1663,7 +1691,8 @@
   "parkNames": [],
   "pageName": "446B: Vaiano (località Le Mura) – Poggio Mandrione/Massipiani",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-usella-tabernacolo-crocetta-al-canvella",
@@ -1716,7 +1745,8 @@
   "parkNames": [],
   "pageName": "416B: Usella – Tabernacolo Crocetta al Canvella",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-lucciana-passo-delle-pescine",
@@ -1747,7 +1777,7 @@
    "path": 1520,
    "track": 1894
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1768,7 +1798,8 @@
   "parkNames": [],
   "pageName": "452: Lucciana – Passo delle Pescine",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-roti-poggio-cattarelle",
@@ -1798,7 +1829,7 @@
    "path": 1096,
    "track": 45
   },
-  "shade": 50,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1819,7 +1850,8 @@
   "parkNames": [],
   "pageName": "454: Rotì – Poggio Cattarelle",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-vallombrosa-secchieta",
@@ -1860,7 +1892,7 @@
    "steps": 15,
    "track": 55
   },
-  "shade": 50,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1882,7 +1914,8 @@
   "pageName": "910: Vallombrosa – Secchieta",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "itName": "Da Vallombrosa al Bivio sentiero 912"
+  "itName": "Da Vallombrosa al Bivio sentiero 912",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-talla-spedale",
@@ -1913,7 +1946,7 @@
    "lane": 2447,
    "track": 400
   },
-  "shade": 50,
+  "shade": 44,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1934,7 +1967,8 @@
   "parkNames": [],
   "pageName": "950: Talla – Spedale",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-faggiotto-sasso-di-castro",
@@ -1969,7 +2003,7 @@
    "track": 591,
    "path": 2106
   },
-  "shade": 50,
+  "shade": 64,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1990,7 +2024,8 @@
   "parkNames": [],
   "pageName": "737: Faggiotto – Sasso di Castro",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-covigliaio-monte-beni",
@@ -2026,7 +2061,7 @@
    "T2": 1097,
    "path": 1046
   },
-  "shade": 50,
+  "shade": 48,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2047,7 +2082,8 @@
   "parkNames": [],
   "pageName": "735: Covigliaio – Monte Beni",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-farfareta-sella-di-monte-lavane",
@@ -2079,7 +2115,7 @@
    "track": 3177,
    "path": 652
   },
-  "shade": 50,
+  "shade": 46,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2100,7 +2136,8 @@
   "parkNames": [],
   "pageName": "533: Farfareta – Sella di Monte Lavane",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ponte-sul-chiosina-poggio-leccio",
@@ -2139,7 +2176,7 @@
    "path": 3882,
    "T2": 1232
   },
-  "shade": 50,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2160,7 +2197,8 @@
   "parkNames": [],
   "pageName": "609: Ponte sul Chiosina – Poggio Leccio (m. 590 sent. 8 e 8B)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ontignano-san-clemente",
@@ -2200,7 +2238,7 @@
    "T2": 705,
    "unpaved": 989
   },
-  "shade": 50,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2221,7 +2259,8 @@
   "parkNames": [],
   "pageName": "706: Ontignano – San Clemente",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-fattoria-monte-senario",
@@ -2252,7 +2291,7 @@
    "T2": 882,
    "track": 240
   },
-  "shade": 50,
+  "shade": 100,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2273,7 +2312,8 @@
   "parkNames": [],
   "pageName": "321A: Fattoria – Monte Senario",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-macchino-vellano",
@@ -2307,7 +2347,7 @@
    "lane": 250,
    "footway": 60
   },
-  "shade": 50,
+  "shade": 65,
   "via": [
    "Cava Regoleta"
   ],
@@ -2330,7 +2370,8 @@
   "pageName": "257A: Macchino – Vellano",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "macchino-to-vellano"
+  "slug": "macchino-to-vellano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina",
@@ -2362,7 +2403,7 @@
    "T2": 751,
    "lane": 784
   },
-  "shade": 50,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2383,7 +2424,8 @@
   "pageName": "523: Campigno – Percorso CAI 555 (Taglio della Regina)",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "campigno-to-taglio-della-regina"
+  "slug": "campigno-to-taglio-della-regina",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-maresca-maceglia",
@@ -2415,7 +2457,7 @@
    "path": 2422,
    "T2": 472
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2436,7 +2478,8 @@
   "parkNames": [],
   "pageName": "201: Maresca – Maceglia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-vetricia-monte-altaretto",
@@ -2476,7 +2519,7 @@
    "T2": 2305,
    "track": 2834
   },
-  "shade": 50,
+  "shade": 67,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2497,7 +2540,8 @@
   "pageName": "26: Vetricia – Monte Altaretto",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "vetricia-to-passo-dell-altaretto"
+  "slug": "vetricia-to-passo-dell-altaretto",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-molinaccio-loop",
@@ -2536,7 +2580,7 @@
    "track": 4599,
    "lane": 283
   },
-  "shade": 50,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2557,7 +2601,8 @@
   "parkNames": [],
   "pageName": "713: Molinaccio – Molinaccio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-molinaccio-cascata-del-rovigo",
@@ -2594,7 +2639,7 @@
    "T2": 2084,
    "path": 1873
   },
-  "shade": 50,
+  "shade": 96,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2615,7 +2660,8 @@
   "parkNames": [],
   "pageName": "711: Molinaccio – Cascata del Rovigo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-sella-di-monte-lavane-giogo-di-corella",
@@ -2651,7 +2697,7 @@
    "track": 2700,
    "T2": 2700
   },
-  "shade": 50,
+  "shade": 23,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2672,7 +2718,8 @@
   "parkNames": [],
   "pageName": "501: Sella di Monte Lavane – Percorso CAI 00 (Giogo di Corella)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pontepetri-poggio-del-ronco",
@@ -2708,7 +2755,7 @@
    "path": 2512,
    "track": 2822
   },
-  "shade": 50,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2729,7 +2776,8 @@
   "parkNames": [],
   "pageName": "213: Pontepetri – Poggio del Ronco",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ospedaletto-foce-a-giovo",
@@ -2765,7 +2813,7 @@
    "unpaved": 886,
    "path": 1798
   },
-  "shade": 50,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2786,7 +2834,8 @@
   "pageName": "16: OSPEDALETTO – FOCE A GIOVO",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "ospedaletto-to-foce-a-giovo"
+  "slug": "ospedaletto-to-foce-a-giovo",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-travalle-casa-villanova",
@@ -2823,7 +2872,7 @@
    "unpaved": 574,
    "lane": 73
   },
-  "shade": 50,
+  "shade": 67,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2844,7 +2893,8 @@
   "parkNames": [],
   "pageName": "428A: Travalle – Casa Villanova",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-rifugio-casentini-fontana-a-troghi",
@@ -2881,7 +2931,7 @@
    "track": 89,
    "path": 4100
   },
-  "shade": 50,
+  "shade": 98,
   "via": [
    "Col della Prada"
   ],
@@ -2904,7 +2954,8 @@
   "pageName": "14: Rifugio Casentini – Fontana a Troghi",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "rifugio-casentini-to-fontana-a-troghi"
+  "slug": "rifugio-casentini-to-fontana-a-troghi",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ponte-a-gaio-colle-del-gabbro",
@@ -2939,7 +2990,7 @@
    "path": 2648,
    "T2": 2648
   },
-  "shade": 50,
+  "shade": 53,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2960,7 +3011,8 @@
   "parkNames": [],
   "pageName": "011: Ponte a Gaio – Colle del Gabbro",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pontito-croce-del-sargentino",
@@ -3002,7 +3054,7 @@
    ],
    "lane": 156
   },
-  "shade": 50,
+  "shade": 81,
   "via": [
    "Mulino del Grillo - Stiappa"
   ],
@@ -3025,7 +3077,8 @@
   "parkNames": [],
   "pageName": "261: Pontito – Croce del Sargentino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-gavigno-fonte-del-prete-all-alpe",
@@ -3065,7 +3118,7 @@
    "track": 62,
    "lane": 369
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3086,7 +3139,8 @@
   "parkNames": [],
   "pageName": "462C: Gavigno – Fonte del prete all’Alpe",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-marcello-monticelli",
@@ -3119,7 +3173,7 @@
    "track": 687,
    "path": 2938
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3140,7 +3194,8 @@
   "parkNames": [],
   "pageName": "278: San Marcello – Monticelli",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-migliana-campi-bassi-vespaio",
@@ -3180,7 +3235,7 @@
    "T2": 501,
    "track": 350
   },
-  "shade": 50,
+  "shade": 96,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3201,7 +3256,8 @@
   "parkNames": [],
   "pageName": "416A: Migliana – Campi bassi Vespaio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-la-castellana-passo-dell-osteria-bruciata",
@@ -3231,7 +3287,7 @@
    "track": 3820,
    "path": 697
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3252,7 +3308,8 @@
   "parkNames": [],
   "pageName": "350: La Castellana – Passo dell’Osteria Bruciata",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-gavinana-monte-terminaccia",
@@ -3284,7 +3341,7 @@
    "T2": 1177,
    "lane": 287
   },
-  "shade": 50,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3305,7 +3362,8 @@
   "parkNames": [],
   "pageName": "272: Gavinana – Monte Terminaccia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-giogo-di-corella-corella",
@@ -3338,7 +3396,7 @@
    "unpaved": 881,
    "lane": 1109
   },
-  "shade": 50,
+  "shade": 52,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3359,7 +3417,8 @@
   "parkNames": [],
   "pageName": "316: Giogo di Corella – Corella",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-alpe-di-vitigliano-vitigliano",
@@ -3390,7 +3449,7 @@
    "path": 3857,
    "T2": 270
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3411,7 +3470,8 @@
   "parkNames": [],
   "pageName": "326: Alpe di Vitigliano – Vitigliano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-cresci-in-valcava-monte-giovi",
@@ -3441,7 +3501,7 @@
    "track": 6062,
    "lane": 193
   },
-  "shade": 50,
+  "shade": 55,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3463,7 +3523,8 @@
   "pageName": "309: San Cresci in Valcava – Monte Giovi",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "itName": "Da San Cresci in Valcava al Bivio sentiero 200"
+  "itName": "Da San Cresci in Valcava al Bivio sentiero 200",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-badia-di-susinana-bacero",
@@ -3495,7 +3556,7 @@
    "path": 1335,
    "T2": 2756
   },
-  "shade": 50,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3516,7 +3577,8 @@
   "parkNames": [],
   "pageName": "687: Badia di Susinana – Bacero",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-quirico-di-vernio-poggio-di-mezzana",
@@ -3547,7 +3609,7 @@
    "lane": 597,
    "path": 4571
   },
-  "shade": 50,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3568,7 +3630,8 @@
   "parkNames": [],
   "pageName": "458: San Quirico di Vernio – Poggio di Mezzana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pianacci-fossato",
@@ -3614,7 +3677,7 @@
    "track": 1403,
    "T2": 160
   },
-  "shade": 50,
+  "shade": 64,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3635,7 +3698,8 @@
   "parkNames": [],
   "pageName": "121B: Pianacci – Fossato",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-biagioni-casoni",
@@ -3666,7 +3730,7 @@
    "footway": 58,
    "lane": 975
   },
-  "shade": 50,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3687,7 +3751,8 @@
   "pageName": "175: Biagioni – Casoni SS64 (percorso 159)",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "biagioni-to-il-puntone"
+  "slug": "biagioni-to-il-puntone",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-campaldaio-di-treppio-monte-felicione",
@@ -3723,7 +3788,7 @@
    "path": 1852,
    "T2": 1310
   },
-  "shade": 50,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3744,7 +3809,8 @@
   "parkNames": [],
   "pageName": "109: Campaldaio di Treppio – Monte Felicione",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-biforco-ponte-di-camurano",
@@ -3798,7 +3864,8 @@
   "pageName": "525: Biforco – Ponte di Camurano",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "biforco-to-ponte-di-camurano"
+  "slug": "biforco-to-ponte-di-camurano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-vallombrosa-bocca-di-lupo",
@@ -3836,7 +3903,7 @@
   "ground": {
    "track": 833
   },
-  "shade": 50,
+  "shade": 100,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3857,7 +3924,8 @@
   "parkNames": [],
   "pageName": "911: Vallombrosa – Bocca di Lupo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-le-mulina-sella-degli-scollini",
@@ -3902,7 +3970,7 @@
     "SP130"
    ]
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3923,7 +3991,8 @@
   "parkNames": [],
   "pageName": "602: Le Mulina – Sella degli Scollini",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-cerreta-monte-coloreta",
@@ -3953,7 +4022,7 @@
    "track": 2235,
    "path": 1943
   },
-  "shade": 50,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -3974,7 +4043,8 @@
   "parkNames": [],
   "pageName": "721: Cerreta – Monte Coloreta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-casaglia-poggio-degli-allocchi",
@@ -4005,7 +4075,7 @@
    "path": 2690,
    "track": 651
   },
-  "shade": 50,
+  "shade": 57,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4026,7 +4096,8 @@
   "parkNames": [],
   "pageName": "535A: Casaglia – Percorso CAI 00 (Poggio degli Allocchi)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-gattaia-giogana",
@@ -4059,7 +4130,7 @@
    "path": 4891,
    "T2": 3016
   },
-  "shade": 50,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4080,7 +4151,8 @@
   "parkNames": [],
   "pageName": "356: Gattaia – Giogana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-piazzale-leonardo-da-vinci-podere-casaccia",
@@ -4115,7 +4187,7 @@
    "path": 1523,
    "track": 37
   },
-  "shade": 50,
+  "shade": 100,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4136,7 +4208,8 @@
   "parkNames": [],
   "pageName": "616A: Piazzale Leonardo da Vinci – Podere Casaccia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-casa-rossa-case-castiglione",
@@ -4173,7 +4246,7 @@
    "lane": 582,
    "path": 1445
   },
-  "shade": 50,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4194,7 +4267,8 @@
   "parkNames": [],
   "pageName": "420A: Casa Rossa – Case Castiglione",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-colonnata-carmignanello",
@@ -4229,7 +4303,7 @@
    "lane": 394,
    "path": 1455
   },
-  "shade": 50,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4250,7 +4324,8 @@
   "parkNames": [],
   "pageName": "603A: Colonnata – Carmignanello",
   "more": [],
-  "keeperBy": "dal Comune di Sesto Fiorentino"
+  "keeperBy": "dal Comune di Sesto Fiorentino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ponte-a-gaio-rifugiani",
@@ -4281,7 +4356,7 @@
    "path": 1307,
    "track": 182
   },
-  "shade": 50,
+  "shade": 98,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4302,7 +4377,8 @@
   "parkNames": [],
   "pageName": "015: Ponte a Gaio – Rifugiani",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-sorana-ponte-alla-torbola",
@@ -4340,7 +4416,7 @@
    "path": 3594,
    "T2": 888
   },
-  "shade": 50,
+  "shade": 69,
   "via": [
    "Montaione - Lignana - Monte Perdoni"
   ],
@@ -4363,7 +4439,8 @@
   "parkNames": [],
   "pageName": "254A: Sorana – Ponte alla Torbola",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-quirico-mulino-del-monti",
@@ -4398,7 +4475,7 @@
    ],
    "lane": 33
   },
-  "shade": 50,
+  "shade": 59,
   "via": [
    "Pontaccio"
   ],
@@ -4421,7 +4498,8 @@
   "parkNames": [],
   "pageName": "263: San Quirico – Mulino del Monti",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-molino-di-corezzo-biforco",
@@ -4457,7 +4535,7 @@
    "track": 578,
    "path": 1147
   },
-  "shade": 50,
+  "shade": 63,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4478,7 +4556,8 @@
   "parkNames": [],
   "pageName": "068: Molino di Corezzo – Biforco Sentiero 069",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-la-cassiana-collina",
@@ -4515,7 +4594,7 @@
    ],
    "track": 1626
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4536,7 +4615,8 @@
   "parkNames": [],
   "pageName": "608C: La Cassiana – Collina",
   "more": [],
-  "keeperBy": "dal Comune di Calenzano"
+  "keeperBy": "dal Comune di Calenzano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-badia-della-valle-passo-della-cavallara",
@@ -4568,7 +4648,7 @@
    "T2": 1349,
    "track": 157
   },
-  "shade": 50,
+  "shade": 68,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4589,7 +4669,8 @@
   "parkNames": [],
   "pageName": "583A: Badia della Valle – Passo della Cavallara",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-la-vetricia-basserella",
@@ -4625,7 +4706,7 @@
    "path": 1672,
    "T2": 1672
   },
-  "shade": 50,
+  "shade": 92,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4646,7 +4727,8 @@
   "parkNames": [],
   "pageName": "520A: La Vetricia – Basserella",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-rufina-mulino-dei-pesci",
@@ -4681,7 +4763,7 @@
     "Via Luciano Celli"
    ]
   },
-  "shade": 50,
+  "shade": 46,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -4702,6 +4784,7 @@
   "parkNames": [],
   "pageName": "CA_RF: Rufina – Mulino dei Pesci",
   "more": [],
-  "keeperBy": "dal Comune di Rufina"
+  "keeperBy": "dal Comune di Rufina",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

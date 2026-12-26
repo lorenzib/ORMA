@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-acquasanta-passo-del-turchino",
   "name": "Acquasanta to Passo del Turchino",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:36:02.675Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.480Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1388197,
@@ -233,7 +233,7 @@
       "label": "Acquasanta to Passo del Turchino safety information",
       "url": "safety.json",
       "bytes": 2047,
-      "sha256": "cd175e2fe44845c0d0d111c7444f49b02f17cc5944f25aee372381b43ad197e5"
+      "sha256": "0be6f6e25795d7e250963ea975c8a1bbc6481aa31351e87e6df22fe1e5711ff3"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-crevasse-from-col-des-planches",
+  "distanceKm": 4,
+  "ascentM": 398,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1413
+    },
+    {
+      "km": 0.3,
+      "elev": 1437
+    },
+    {
+      "km": 0.6,
+      "elev": 1503
+    },
+    {
+      "km": 0.9,
+      "elev": 1573
+    },
+    {
+      "km": 1.2,
+      "elev": 1642
+    },
+    {
+      "km": 1.5,
+      "elev": 1707
+    },
+    {
+      "km": 1.8,
+      "elev": 1768
+    },
+    {
+      "km": 2,
+      "elev": 1794
+    },
+    {
+      "km": 2.1,
+      "elev": 1785
+    },
+    {
+      "km": 2.4,
+      "elev": 1722
+    },
+    {
+      "km": 2.7,
+      "elev": 1655
+    },
+    {
+      "km": 3,
+      "elev": 1593
+    },
+    {
+      "km": 3.3,
+      "elev": 1522
+    },
+    {
+      "km": 3.6,
+      "elev": 1458
+    },
+    {
+      "km": 3.9,
+      "elev": 1421
+    },
+    {
+      "km": 4,
+      "elev": 1413
+    }
+  ]
+}

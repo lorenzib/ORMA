@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Forte Crocetta, where path 304C starts": "Forte Crocetta, dove parte il sentiero 304C",
   "The stone walls of an old tower half hidden by trees beside a woodland path": "I muri di pietra di una vecchia torre seminascosti dagli alberi accanto a un sentiero nel bosco",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Forte Crocetta. Path 304C starts here: follow its red and white waymarks.": "Parti dal Forte Crocetta. Il sentiero 304C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 304C to Torre di Granarolo. Come back the same way.": "Segui i segnavia del sentiero 304C fino alla Torre di Granarolo. Torna per la stessa via.",
   "Path 304C waymarks from Forte Crocetta; Torre di Granarolo; back the same way.": "Segnavia del sentiero 304C dal Forte Crocetta; Torre di Granarolo; ritorno per la stessa via.",

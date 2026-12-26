@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Levanto, where path 575 starts": "Levanto, dove parte il sentiero 575",
   "Route map of Levanto to Campodonia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Levanto a Campodonia: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Levanto. Path 575 starts here: follow its red and white waymarks.": "Parti da Levanto. Il sentiero 575 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 575 to Campodonia. Come back the same way.": "Segui i segnavia del sentiero 575 fino a Campodonia. Torna per la stessa via.",
   "Path 575 waymarks from Levanto; Campodonia; back the same way.": "Segnavia del sentiero 575 da Levanto; Campodonia; ritorno per la stessa via.",

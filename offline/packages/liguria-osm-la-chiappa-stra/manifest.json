@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-la-chiappa-stra",
   "name": "La Chiappa to Stra",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:30:23.596Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.320Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 553482,
@@ -233,7 +233,7 @@
       "label": "La Chiappa to Stra safety information",
       "url": "safety.json",
       "bytes": 1554,
-      "sha256": "51378100f0ddfe9d5231b187d1b5fc6dcf77f9d5938a5b91b571715c559b84e8"
+      "sha256": "67ad65f2b1eeb723cbeb45104fc43223a4b41df7f222c549ddaab81c12995f3a"
     }
   ]
 }

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Campo Ligure, where path 207C starts": "Campo Ligure, dove parte il sentiero 207C",
   "Stone castle with a round tower on a grassy hill under a blue sky": "Castello in pietra con torre rotonda su una collina erbosa sotto un cielo azzurro",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Campo Ligure. Path 207C starts here: follow its red and white waymarks.": "Parti dal Campo Ligure. Il sentiero 207C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 207C to Monte Bellavista. Come back the same way.": "Segui i segnavia del sentiero 207C fino al Monte Bellavista. Torna per la stessa via.",
   "Path 207C waymarks from Campo Ligure; Monte Bellavista; back the same way.": "Segnavia del sentiero 207C dal Campo Ligure; Monte Bellavista; ritorno per la stessa via.",

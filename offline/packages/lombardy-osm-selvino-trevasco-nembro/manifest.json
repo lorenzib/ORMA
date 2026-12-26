@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-selvino-trevasco-nembro",
   "name": "Selvino to Trevasco (Nembro)",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:44:34.824Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.428Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1890118,
@@ -233,7 +233,7 @@
       "label": "Selvino to Trevasco (Nembro) safety information",
       "url": "safety.json",
       "bytes": 2025,
-      "sha256": "c7871974297cfacf5e9d08d7f390c6f0531f3763534d85f15c57180305a0fcd5"
+      "sha256": "205bfdcc46098899e3067d17135547626478d2119373658608b12eaec5b4e266"
     }
   ]
 }

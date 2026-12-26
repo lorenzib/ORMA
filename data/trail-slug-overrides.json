@@ -25617,6 +25617,621 @@
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
     },
+    "savoie-la-pissoire-les-rousses": {
+      "name": "Les Rousses from La Pissoire",
+      "slug": "les-rousses-from-la-pissoire",
+      "gloss": "the waymarked path from La Pissoire through the woods to Les Rousses, and back the same way"
+    },
+    "isere-les-riperts-au-fontaniou": {
+      "name": "Au Fontaniou from Les Riperts",
+      "slug": "au-fontaniou-from-les-riperts",
+      "gloss": "the waymarked path from Les Riperts through the woods to Au Fontaniou, and back the same way"
+    },
+    "isere-les-3-fontaines-les-quatres-pierres": {
+      "name": "Les Quatres Pierres from Les 3 Fontaines",
+      "slug": "les-quatres-pierres-from-les-3-fontaines",
+      "gloss": "the waymarked path from Les 3 Fontaines through the woods to Les Quatres Pierres, and back the same way"
+    },
+    "isere-les-monts-le-cuchet": {
+      "name": "Le Cuchet from Les Monts",
+      "slug": "le-cuchet-from-les-monts",
+      "gloss": "the waymarked path from Les Monts up through the woods past Cabane des bûcherons de Brondelière to Le Cuchet, and back the same way"
+    },
+    "savoie-les-chapelles-les-batteries": {
+      "name": "Les Batteries from Les Chapelles",
+      "slug": "les-batteries-from-les-chapelles",
+      "gloss": "the waymarked path from Les Chapelles up across open slopes and pastures to Les Batteries, and back the same way"
+    },
+    "isere-le-chargeoir-les-gelinottes": {
+      "name": "Les Gelinottes from Le Chargeoir",
+      "slug": "les-gelinottes-from-le-chargeoir",
+      "gloss": "the waymarked path from Le Chargeoir up through the woods to Les Gelinottes, and back the same way"
+    },
+    "isere-trou-du-veau-pas-de-la-chevre": {
+      "name": "Pas de la Chèvre from Trou du Veau",
+      "slug": "pas-de-la-chevre-from-trou-du-veau",
+      "gloss": "the waymarked path from Trou du Veau through the woods to Pas de la Chèvre, and back the same way"
+    },
+    "isere-la-bonnetiere-collaron": {
+      "name": "Collaron from La Bonnetière",
+      "slug": "collaron-from-la-bonnetiere",
+      "gloss": "the waymarked path from La Bonnetière through the woods to Collaron, and back the same way"
+    },
+    "savoie-la-cochette-le-villard-sambuis": {
+      "name": "Le Villard Sambuis from La Cochette",
+      "slug": "le-villard-sambuis-from-la-cochette",
+      "gloss": "the waymarked path from La Cochette through the woods to Le Villard Sambuis, and back the same way"
+    },
+    "savoie-celliers-dessus-sous-les-charmettes": {
+      "name": "Sous les Charmettes from Celliers Dessus",
+      "slug": "sous-les-charmettes-from-celliers-dessus",
+      "gloss": "the waymarked path from Celliers Dessus up through the woods to Sous les Charmettes, and back the same way"
+    },
+    "savoie-calypso-la-conduite-forcee": {
+      "name": "La Conduite Forcée from Calypso",
+      "slug": "la-conduite-forcee-from-calypso",
+      "gloss": "the waymarked path from Calypso up through the woods to La Conduite Forcée, and back the same way"
+    },
+    "brannenburg-path-7-kirchbach": {
+      "name": "Kirchbach from Sankt Margarethen",
+      "slug": "kirchbach-sankt-margarethen",
+      "gloss": "path 7 from Sankt Margarethen above Brannenburg, in the Inn valley, down through woods and open meadows, past Drei Linden, to Kirchbach, and back the same way"
+    },
+    "fischbachau-path-665-breitenstein": {
+      "name": "Breitenstein from Birkenstein",
+      "slug": "breitenstein-birkenstein",
+      "gloss": "path 665 from Birkenstein above Fischbachau, in the Leitzach valley, up through woods and clearings, past Kesselalm (1,278 m), to Breitenstein, and back the same way"
+    },
+    "samerberg-path-216d-hochries": {
+      "name": "Hochries from Spatenau",
+      "slug": "hochries-spatenau",
+      "gloss": "Alpenverein path 216d from Spatenau on the Samerberg, in the Chiemgau Alps, up through woods and clearings, past Seitenalm (1,350 m), to Hochries, and back the same way"
+    },
+    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+      "name": "Georg’s Geowelt Forscherpfad loop from Hirschbach",
+      "slug": "georgs-geowelt-forscherpfad-hirschbach",
+      "gloss": "the “Georg’s Geowelt Forscherpfad” trail, a loop from Hirschbach through woods and clearings, past Steinköpfle (1,076 m), and back to the start"
+    },
+    "ramsau-bei-berchtesgaden-path-61-seeklause": {
+      "name": "Seeklause from Wimbachbrücke",
+      "slug": "seeklause-wimbachbrucke",
+      "gloss": "path 61 from Wimbachbrücke above Ramsau, near Berchtesgaden, up through the woods, past Wimbachklamm and Hintersee-Blick, to Seeklause, and back the same way"
+    },
+    "obermaiselstein-path-pwb-beslerrunde": {
+      "name": "Beslerrunde from Abzweig Wannenkopfhütte",
+      "slug": "beslerrunde-abzweig-wannenkopfhutte",
+      "gloss": "the “Beslerrunde” trail, a loop from Abzweig Wannenkopfhütte through woods and open meadows, past Obere Gundalpe (1,500 m) and Besler (1,679 m), and back to the start"
+    },
+    "bayrischzell-path-660c-bergcafe-siglhof": {
+      "name": "Bergcafé Siglhof from Osterhofen",
+      "slug": "bergcafe-siglhof-osterhofen",
+      "gloss": "path 660c from Osterhofen near Bayrischzell, below the Wendelstein, up through woods and open meadows to Bergcafé Siglhof, and back the same way"
+    },
+    "ramsau-bei-berchtesgaden-path-63-halsalm": {
+      "name": "Halsalm loop from Gasthof Auzinger",
+      "slug": "halsalm-gasthof-auzinger",
+      "gloss": "path 63, a loop from Gasthof Auzinger through woods and clearings, past Klausbachhaus, and back to the start"
+    },
+    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+      "name": "Toter Mann from Wimbachbrücke",
+      "slug": "toter-mann-wimbachbrucke",
+      "gloss": "path 67 from Wimbachbrücke above Ramsau, near Berchtesgaden, up through woods and clearings to Toter Mann, and back the same way"
+    },
+    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+      "name": "Prinzregent-Luitpold-Weg loop from Hintersee",
+      "slug": "prinzregent-luitpold-weg-hintersee",
+      "gloss": "path 62, a loop from Hintersee through woods and clearings, past Stundsäule and Selletlack, and back to the start"
+    },
+    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+      "name": "Pfaffenthal loop from Taubensee",
+      "slug": "pfaffenthal-taubensee",
+      "gloss": "path 73, a loop from Taubensee through woods and open meadows and back to the start"
+    },
+    "gmund-path-683-neureuth": {
+      "name": "Neureuth from Oberbuchberg",
+      "slug": "neureuth-oberbuchberg",
+      "gloss": "path 683 from Oberbuchberg above the Tegernsee, up through the woods to Neureuth, and back the same way"
+    },
+    "oberaudorf-path-5c-wildbarren": {
+      "name": "Wildbarren from Bichlersee",
+      "slug": "wildbarren-bichlersee",
+      "gloss": "path 5c from Bichlersee above Oberaudorf, in the Inn valley, up through the woods, past Dreifaltigkeitskapelle (1,403 m), to Wildbarren, and back the same way"
+    },
+    "ruhpolding-path-33-kaitlalm": {
+      "name": "Kaitlalm from Laubau",
+      "slug": "kaitlalm-laubau",
+      "gloss": "path 33 from Laubau south of Ruhpolding, in the Chiemgau Alps, up through woods and clearings, past Schwarzachen Hütte, to Kaitlalm, and back the same way"
+    },
+    "swiss-turtmanntal-gruben-holustei-loop": {
+      "name": "Turtmanntal high path from Gruben",
+      "slug": "swiss-turtmanntal-gruben-holustei-loop",
+      "gloss": "waymarked path 185, a waymarked loop from Gruben across open slopes and pastures past Vorders Sänntum, Holustei and Grüobu, back to the start"
+    },
+    "swiss-giw-gibidum-lake-loop": {
+      "name": "Gibidum lake loop from Giw",
+      "slug": "swiss-giw-gibidum-lake-loop",
+      "gloss": "a waymarked loop from Giw across open slopes and pastures past Gibidumpass and Gibidum, back to the start"
+    },
+    "swiss-ardeve-from-grugnay": {
+      "name": "L’Ardève from Grugnay",
+      "slug": "swiss-ardeve-from-grugnay",
+      "gloss": "the waymarked path from Grugnay up through the woods past Mayens de l’Ardève to L’Ardève, and back the same way"
+    },
+    "swiss-champex-ladray-champex-den-bas": {
+      "name": "Champex d’en-Bas from L’Adray",
+      "slug": "swiss-champex-ladray-champex-den-bas",
+      "gloss": "the waymarked path from L’Adray down through woods and clearings to Champex d’en-Bas, and back the same way"
+    },
+    "swiss-champex-le-signal-from-chez-les-reuses": {
+      "name": "Le Signal from Chez les Reuses",
+      "slug": "swiss-champex-le-signal-from-chez-les-reuses",
+      "gloss": "the waymarked path from Chez les Reuses up through the woods to Le Signal, and back the same way"
+    },
+    "swiss-sarine-chateau-doex-gerignoz": {
+      "name": "Gérignoz from Château-d’Oex",
+      "slug": "swiss-sarine-chateau-doex-gerignoz",
+      "gloss": "waymarked path 131 from Château-d’Oex through woods and clearings past Pont Turrian to Gérignoz, and back the same way"
+    },
+    "swiss-salvan-from-vernayaz": {
+      "name": "Salvan from Vernayaz",
+      "slug": "swiss-salvan-from-vernayaz",
+      "gloss": "the waymarked path from Vernayaz up through the woods to Salvan, and back the same way"
+    },
+    "swiss-coude-du-rhone-from-dorenaz": {
+      "name": "Coude du Rhône from Dorénaz",
+      "slug": "swiss-coude-du-rhone-from-dorenaz",
+      "gloss": "the waymarked path from Dorénaz through woods and clearings to Coude du Rhône, and back the same way"
+    },
+    "swiss-passerelle-a-farinet-from-saillon": {
+      "name": "Passerelle à Farinet from Saillon",
+      "slug": "swiss-passerelle-a-farinet-from-saillon",
+      "gloss": "the waymarked path from Saillon up through vineyards, then woods to Passerelle à Farinet, and back the same way"
+    },
+    "swiss-saillon-from-la-cleusette": {
+      "name": "Saillon from La Cleusette",
+      "slug": "swiss-saillon-from-la-cleusette",
+      "gloss": "the waymarked path from La Cleusette through the vineyards to Saillon, and back the same way"
+    },
+    "swiss-durnand-bemont-from-le-borgeaud": {
+      "name": "Bémont from Le Borgeaud",
+      "slug": "swiss-durnand-bemont-from-le-borgeaud",
+      "gloss": "the waymarked path from Le Borgeaud up through woods and clearings to Bémont, and back the same way"
+    },
+    "swiss-bemont-from-bovernier": {
+      "name": "Bémont from Bovernier",
+      "slug": "swiss-bemont-from-bovernier",
+      "gloss": "the waymarked path from Bovernier up through woods and clearings to Bémont, and back the same way"
+    },
+    "swiss-les-moulins-from-etiez": {
+      "name": "Les Moulins from Etiez",
+      "slug": "swiss-les-moulins-from-etiez",
+      "gloss": "the waymarked path from Etiez through fields and meadows to Les Moulins, and back the same way"
+    },
+    "swiss-bovine-from-plan-de-lau": {
+      "name": "Bovine from Plan de l’Au",
+      "slug": "swiss-bovine-from-plan-de-lau",
+      "gloss": "the waymarked path from Plan de l’Au up through woods and clearings to Bovine, and back the same way"
+    },
+    "swiss-les-shlerondes-from-sarreyer": {
+      "name": "Les Shlérondes from Sarreyer",
+      "slug": "swiss-les-shlerondes-from-sarreyer",
+      "gloss": "the waymarked path from Sarreyer up across open slopes and pastures past Les Creux to Les Shlérondes, and back the same way"
+    },
+    "swiss-planajeur-from-les-granges": {
+      "name": "Planajeur from Les Granges",
+      "slug": "swiss-planajeur-from-les-granges",
+      "gloss": "the waymarked path from Les Granges up through the woods to Planajeur, and back the same way"
+    },
+    "swiss-sommet-des-vignes-from-la-batiaz": {
+      "name": "Sommet des Vignes from La Bâtiaz",
+      "slug": "swiss-sommet-des-vignes-from-la-batiaz",
+      "gloss": "the waymarked path from La Bâtiaz up through the vineyards past Plan Cerisier to Sommet des Vignes, and back the same way"
+    },
+    "swiss-chemin-dessous-from-martigny": {
+      "name": "Chemin-Dessous from Amphithéâtre de Martigny",
+      "slug": "swiss-chemin-dessous-from-martigny",
+      "gloss": "the waymarked path from Amphithéâtre de Martigny up through the woods past Bisse du Guercet to Chemin-Dessous, and back the same way"
+    },
+    "swiss-wysswasser-path-from-fiesch": {
+      "name": "Fieschertal from Fiesch",
+      "slug": "swiss-wysswasser-path-from-fiesch",
+      "gloss": "waymarked path 257 from Fiesch through meadows and beside the river to Fieschertal, and back the same way"
+    },
+    "swiss-la-garde-from-la-douay": {
+      "name": "La Garde from La Douay",
+      "slug": "swiss-la-garde-from-la-douay",
+      "gloss": "the waymarked path from La Douay through woods and clearings past La Ravenna to La Garde, and back the same way"
+    },
+    "swiss-les-avants-narcissus-path": {
+      "name": "Narcissus path from Les Avants",
+      "slug": "swiss-les-avants-narcissus-path",
+      "gloss": "waymarked path 133, a waymarked loop from Les Avants through woods and clearings past Sonloup, Le Cubly and Azot, back to the start"
+    },
+    "swiss-la-crevasse-from-col-des-planches": {
+      "name": "La Crevasse from Col des Planches",
+      "slug": "swiss-la-crevasse-from-col-des-planches",
+      "gloss": "the waymarked path from Col des Planches up through the woods to La Crevasse, and back the same way"
+    },
+    "fresach-path-1781-palnock": {
+      "name": "Palnock from Amberg",
+      "slug": "palnock-amberg",
+      "gloss": "Alpenverein path 178-1 from Amberg on the Mirnock, above the Drau valley, up through woods and clearings to Palnock, and back the same way"
+    },
+    "reichenau-path-seebachrunde-seebachrunde": {
+      "name": "Seebachrunde from Waidach",
+      "slug": "seebachrunde-waidach",
+      "gloss": "the “Seebachrunde” trail, a loop from Waidach through woods and open meadows and back to the start"
+    },
+    "lesachtal-path-441-kreuthner-hutte": {
+      "name": "Kreuthner Hütte from Niedergail",
+      "slug": "kreuthner-hutte-niedergail",
+      "gloss": "Alpenverein path 441 from Niedergail in the Lesachtal, up through woods and open meadows to Kreuthner Hütte, and back the same way"
+    },
+    "fresach-path-189-gingerhutte": {
+      "name": "Gingerhütte from Mooswald",
+      "slug": "gingerhutte-mooswald",
+      "gloss": "Alpenverein path 189 from Mooswald on the Mirnock, above the Drau valley, up through woods and clearings to Gingerhütte, and back the same way"
+    },
+    "ferndorf-path-1901-neugartenhutte": {
+      "name": "Neugartenhütte from Gschriet",
+      "slug": "neugartenhutte-gschriet",
+      "gloss": "Alpenverein path 190-1 from Gschriet on the Mirnock, above the Drau valley, up through woods and open meadows to Neugartenhütte, and back the same way"
+    },
+    "bad-bleiberg-path-288a-schwandnock": {
+      "name": "Schwandnock from Kadutschen",
+      "slug": "schwandnock-kadutschen",
+      "gloss": "Alpenverein path 288A from Kadutschen above Bad Bleiberg, up through woods and clearings, past Spitzeck (1,332 m) and Mittagskofel (1,426 m), to Schwandnock, and back the same way"
+    },
+    "weissensee-path-28-naggler-alm": {
+      "name": "Naggler Alm from Naggl",
+      "slug": "naggler-alm-naggl",
+      "gloss": "Alpenverein path 28 from Naggl by the Weissensee, up through woods and clearings to Naggler Alm, and back the same way"
+    },
+    "sankt-paul-im-lavanttal-path-336-sternitzkreuz": {
+      "name": "Sternitzkreuz from St. Paul im Lavanttal",
+      "slug": "sternitzkreuz-st-paul-im-lavanttal",
+      "gloss": "Alpenverein path 336 from St. Paul im Lavanttal in the Lavanttal, up through woods and clearings, past Einsiedlerklause and Unterhaus, to Sternitzkreuz, and back the same way"
+    },
+    "sankt-paul-im-lavanttal-path-336a-unterhaus": {
+      "name": "Unterhaus from St. Paul im Lavanttal",
+      "slug": "unterhaus-st-paul-im-lavanttal",
+      "gloss": "Alpenverein path 336A from St. Paul im Lavanttal in the Lavanttal, up through woods and clearings to Unterhaus, and back the same way"
+    },
+    "wolfsberg-path-334-wolfsberger-hutte": {
+      "name": "Wolfsberger Hütte from Gießlhütte",
+      "slug": "wolfsberger-hutte-giesslhutte",
+      "gloss": "Alpenverein path 334 from Gießlhütte on the Saualpe, up through woods and open meadows to Wolfsberger Hütte, and back the same way"
+    },
+    "eberstein-path-342-wolfsberger-hutte": {
+      "name": "Wolfsberger Hütte from Druckerhütte",
+      "slug": "wolfsberger-hutte-druckerhutte",
+      "gloss": "Alpenverein path 342 from Druckerhütte on the Saualpe, up through woods and open meadows to Wolfsberger Hütte, and back the same way"
+    },
+    "mortschach-path-152-glocknerblick": {
+      "name": "Glocknerblick from Sadnighaus",
+      "slug": "glocknerblick-sadnighaus",
+      "gloss": "Alpenverein path 152 from Sadnighaus in the Astental, above the Mölltal, up through woods and open meadows to Glocknerblick, and back the same way"
+    },
+    "eberstein-path-5d-speikkogel": {
+      "name": "Speikkogel from Pöllinger Hütte",
+      "slug": "speikkogel-pollinger-hutte",
+      "gloss": "Alpenverein path 5d from Pöllinger Hütte on the Saualpe, up over open pastures and slopes to Speikkogel, and back the same way"
+    },
+    "eisenkappel-vellach-path-627-zingerc": {
+      "name": "Žingerc from Trögern",
+      "slug": "zingerc-trogern",
+      "gloss": "path 627 from Trögern in the Karawanken, up through woods and clearings to Žingerc, and back the same way"
+    },
+    "eberstein-path-339-felsenkreuz": {
+      "name": "Felsenkreuz from Gasthaus Jauntalblick",
+      "slug": "felsenkreuz-gasthaus-jauntalblick",
+      "gloss": "Alpenverein path 339 from Gasthaus Jauntalblick around Diex, on the south side of the Saualpe, up through the woods, past Diexer Alpe (1,437 m), to Felsenkreuz, and back the same way"
+    },
+    "feistritz-im-rosental-path-660-oreinzasattel": {
+      "name": "Oreinzasattel from Sinacher Straße, Feistritz im Rosental",
+      "slug": "oreinzasattel-sinacher-strasse-feistritz-im-rosental",
+      "gloss": "Alpenverein path 660 from Sinacher Straße, Feistritz im Rosental in the Rosental, under the Karawanken, up through woods and clearings to Oreinzasattel, and back the same way"
+    },
+    "hermagor-pressegger-see-path-27-kirche-st-leonhard": {
+      "name": "Kirche St. Leonhard from Tröpolach",
+      "slug": "kirche-st-leonhard-tropolach",
+      "gloss": "path 27 from Tröpolach in the Gailtal, up through woods and open meadows to Kirche St. Leonhard, and back the same way"
+    },
+    "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
+      "name": "Kachlmoor from Bricciusweg",
+      "slug": "kachlmoor-bricciusweg",
+      "gloss": "the “Naturlehrweg Gößnitzfall - Kachlmoor” trail from the Bricciusweg car park at Heiligenblut, in the upper Mölltal, through woods and open meadows to Kachlmoor, and back the same way"
+    },
+    "bad-kleinkirchheim-path-1591-falkertscharte": {
+      "name": "Falkertscharte from Falkertsee",
+      "slug": "falkertscharte-falkertsee",
+      "gloss": "Alpenverein path 1591 from Falkertsee in the Nockberge, up over open pastures and slopes to Falkertscharte, and back the same way"
+    },
+    "huttenberg-path-g-geierkogel": {
+      "name": "Geierkogel from Klippitztörl",
+      "slug": "geierkogel-klippitztorl",
+      "gloss": "Alpenverein path G from Klippitztörl on the Saualpe, up through woods and clearings, past Litzer Talen (1,829 m), to Geierkogel, and back the same way"
+    },
+    "sankt-paul-im-lavanttal-path-335-eis": {
+      "name": "Eis from St. Martin",
+      "slug": "eis-st-martin",
+      "gloss": "Alpenverein path 335 from St. Martin in the Lavanttal, through woods and clearings to Eis, and back the same way"
+    },
+    "mortschach-path-151-schobertorl": {
+      "name": "Schobertörl from Sadnighaus",
+      "slug": "schobertorl-sadnighaus",
+      "gloss": "Alpenverein path 151 from Sadnighaus in the Astental, above the Mölltal, up over open pastures and slopes, past Astener Moos and Bartleralm (1,857 m), to Schobertörl, and back the same way"
+    },
+    "malta-path-557-stubeck": {
+      "name": "Stubeck from Maltaberg",
+      "slug": "stubeck-maltaberg",
+      "gloss": "Alpenverein path 557 from Maltaberg above the Maltatal, up over open pastures and slopes to Stubeck, and back the same way"
+    },
+    "malta-path-555-frido-kordon-hutte": {
+      "name": "Frido-Kordon-Hütte from Maltaberg",
+      "slug": "frido-kordon-hutte-maltaberg",
+      "gloss": "Alpenverein path 555 from Maltaberg above the Maltatal, through woods and open meadows to Frido-Kordon-Hütte, and back the same way"
+    },
+    "klagenfurt-am-worthersee-path-44-predigtstuhl": {
+      "name": "Predigtstuhl from Klagenfurt-St. Ruprecht",
+      "slug": "predigtstuhl-klagenfurt-st-ruprecht",
+      "gloss": "path 44 from Klagenfurt-St. Ruprecht on the edge of Klagenfurt, up through woods and clearings, past Hirschensprung, to Predigtstuhl, and back the same way"
+    },
+    "mallnitz-path-521-auernigbodenhutte": {
+      "name": "Auernigbodenhütte from Mallnitz-Seebachtal",
+      "slug": "auernigbodenhutte-mallnitz-seebachtal",
+      "gloss": "Alpenverein path 521 from Mallnitz-Seebachtal at Mallnitz, in the Hohe Tauern, up through woods and clearings, past Lubitzhütte, to Auernigbodenhütte, and back the same way"
+    },
+    "eisenkappel-vellach-path-645-preverniksattel": {
+      "name": "Preverniksattel from Rechberg",
+      "slug": "preverniksattel-rechberg",
+      "gloss": "path 645 from Rechberg in the Karawanken, up through woods and open meadows to Preverniksattel, and back the same way"
+    },
+    "albeck-path-14-schloss-albeck-gurk": {
+      "name": "Schloss Albeck and the Gurk from Sirnitz",
+      "slug": "schloss-albeck-gurk-sirnitz",
+      "gloss": "path 14 from Sirnitz, in the Gurk valley, through woods and clearings, past Schloss Albeck, to the river Gurk, and back the same way"
+    },
+    "hermagor-pressegger-see-path-18-brusn-brunnl": {
+      "name": "Brusn-Brünnl from Pressegger See",
+      "slug": "brusn-brunnl-pressegger-see",
+      "gloss": "path 18 from Pressegger See in the Gailtal, up through woods and clearings to Brusn-Brünnl, and back the same way"
+    },
+    "hermagor-pressegger-see-path-12-pressegger-see": {
+      "name": "Pressegger See from Hermagor",
+      "slug": "pressegger-see-hermagor",
+      "gloss": "path 12 from Hermagor in the Gailtal, down through woods and clearings to Pressegger See, and back the same way"
+    },
+    "hermagor-pressegger-see-path-72-micheldorf": {
+      "name": "Micheldorf from Obervellach",
+      "slug": "micheldorf-obervellach",
+      "gloss": "path 72 from Obervellach in the Gailtal, through woods and open meadows to Micheldorf, and back the same way"
+    },
+    "hermagor-pressegger-see-path-10-radnig": {
+      "name": "Radnig from Hermagor",
+      "slug": "radnig-hermagor",
+      "gloss": "path 10 from Hermagor in the Gailtal, up through woods and clearings to Radnig, and back the same way"
+    },
+    "keutschach-am-see-path-w17-pyramidenkogel": {
+      "name": "Pyramidenkogel from Reifnitz",
+      "slug": "pyramidenkogel-reifnitz",
+      "gloss": "path W17 from Reifnitz by the Wörthersee, up through woods and clearings, past Reitsportzentrum Reifnitz, to Pyramidenkogel, and back the same way"
+    },
+    "soelden-path-brunnenbergalm": {
+      "name": "Brunnenbergalm from Windaustraße, Sölden",
+      "slug": "brunnenbergalm-windaustrasse-solden",
+      "gloss": "the “Sölden – Brunnbergalm” trail from Windaustraße, Sölden above Sölden in the Ötztal, up through the woods to Brunnenbergalm, and back the same way"
+    },
+    "untertilliach-path-457-mitterkar-biwak": {
+      "name": "Mitterkar-Biwak from Soldhäuser",
+      "slug": "mitterkar-biwak-soldhauser",
+      "gloss": "Alpenverein path 457 from Soldhäuser in the Tyrolean Gail valley, up through woods and open meadows, past Raabtal, to Mitterkar-Biwak, and back the same way"
+    },
+    "kartitsch-path-463-oberer-stuckensee": {
+      "name": "Oberer Stuckensee from Leiten",
+      "slug": "oberer-stuckensee-leiten",
+      "gloss": "Alpenverein path 463 from Leiten in the Tyrolean Gail valley, up over open pastures and slopes to Oberer Stuckensee, and back the same way"
+    },
+    "kartitsch-path-465-tscharre": {
+      "name": "Tscharre from Neuwinkl",
+      "slug": "tscharre-neuwinkl",
+      "gloss": "Alpenverein path 465 from Neuwinkl in the Tyrolean Gail valley, up through woods and open meadows, past Erschbaumer Tal, to Tscharre, and back the same way"
+    },
+    "assling-path-21-assling": {
+      "name": "Assling from Thal Bruggerhäuser",
+      "slug": "assling-thal-bruggerhauser",
+      "gloss": "path 21 from Thal Bruggerhäuser in the Tyrolean Puster valley, up through woods and clearings to Assling, and back the same way"
+    },
+    "assling-path-15-kontriner-kaser": {
+      "name": "Kontriner Kaser from Bichl",
+      "slug": "kontriner-kaser-bichl",
+      "gloss": "path 15 from Bichl above the Tyrolean Puster valley, up through woods and open meadows to Kontriner Kaser, and back the same way"
+    },
+    "schmirn-path-64-schmirner-berg": {
+      "name": "Schmirner Berg from Holzebensiedlung",
+      "slug": "schmirner-berg-holzebensiedlung",
+      "gloss": "Alpenverein path 64 from Holzebensiedlung in the Schmirn valley, up through woods and open meadows to Schmirner Berg, and back the same way"
+    },
+    "telfes-im-stubai-path-leithensteig-gallhof": {
+      "name": "Gallhof from Gerstbichl",
+      "slug": "gallhof-gerstbichl",
+      "gloss": "the “Leithensteig” trail from Gerstbichl in the Stubai valley, down through the woods, past Arzlannen, to Gallhof, and back the same way"
+    },
+    "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
+      "name": "Gasthof Vergör from Neustift im Stubaital",
+      "slug": "gasthof-vergor-neustift-im-stubaital",
+      "gloss": "the “Sunnseit'n Weg” trail from Neustift im Stubaital in the Stubai valley, up through woods and clearings, past Rückhaltebecken Bachertal and Hängebrücke Sonnenweg, to Gasthof Vergör, and back the same way"
+    },
+    "matrei-in-osttirol-path-512-grunsee": {
+      "name": "Grünsee from Matreier Tauernhaus",
+      "slug": "grunsee-matreier-tauernhaus",
+      "gloss": "Alpenverein path 512 from Matreier Tauernhaus in the Tauern valley above Matrei, up over open pastures and slopes, past Grünseehütte (2,235 m), to Grünsee, and back the same way"
+    },
+    "volders-path-largoz": {
+      "name": "Largoz from Krepperhütte",
+      "slug": "largoz-krepperhutte",
+      "gloss": "the “Krepperhütte – Largoz” trail from Krepperhütte in the Tux Alps above Volders, up through woods and clearings to Largoz, and back the same way"
+    },
+    "nussdorf-debant-path-lienzer-hutte": {
+      "name": "Lienzer Hütte from Seichenbrunn",
+      "slug": "lienzer-hutte-seichenbrunn",
+      "gloss": "the “Natur- und Kulturlehrweg Debanttal” trail from Seichenbrunn in the Debant valley, up through woods and open meadows to Lienzer Hütte, and back the same way"
+    },
+    "wildschonau-path-19-rosskopfhutte": {
+      "name": "Rosskopfhütte from Kirchen",
+      "slug": "rosskopfhutte-kirchen",
+      "gloss": "path 19 from Kirchen in the Wildschönau, up through woods and clearings, past Riedlhof, to Rosskopfhütte, and back the same way"
+    },
+    "gerlos-path-6-grundhaus": {
+      "name": "Grundhaus from Wimmertal",
+      "slug": "grundhaus-wimmertal",
+      "gloss": "path 6 from Wimmertal in the Wimmertal, above Gerlos, up over open ground, past Klammer's Jausenhütte, to Grundhaus, and back the same way"
+    },
+    "schonberg-im-stubaital-path-stollensteig-kirchbrucke": {
+      "name": "Kirchbrücke from Europabrücke",
+      "slug": "kirchbrucke-europabrucke",
+      "gloss": "the “Stollensteig” trail from Europabrücke above the Ruetz gorge, at the mouth of the Stubaital, through the woods, past Antoniuskapelle, to Kirchbrücke, and back the same way"
+    },
+    "achenkirch-path-oberau-kaserstattalm": {
+      "name": "Kaserstattalm from Oberautal",
+      "slug": "kaserstattalm-oberautal",
+      "gloss": "the “Oberau” trail from Oberautal above Achenkirch, in the Karwendel, up through woods and clearings, past Schrambachalm (1,092 m), to Kaserstattalm, and back the same way"
+    },
+    "schwendau-path-2c-gasthaus-zimmereben": {
+      "name": "Gasthaus Zimmereben from Burgstall",
+      "slug": "gasthaus-zimmereben-burgstall",
+      "gloss": "path 2c from Burgstall above the Ziller, by Mayrhofen, up through the woods to Gasthaus Zimmereben, and back the same way"
+    },
+    "gerlos-path-4-seestuberl": {
+      "name": "Seestüberl from Krummbachtal",
+      "slug": "seestuberl-krummbachtal",
+      "gloss": "path 4 from Krummbachtal above Gerlos, by the Durlassboden reservoir, up through woods and open meadows to Seestüberl, and back the same way"
+    },
+    "apennines-pettino-casette-brunette-372": {
+      "name": "Casette Brunette from Pettino",
+      "slug": "casette-brunette-from-pettino",
+      "gloss": "CAI path 372 from Pettino up through woods and clearings to Casette Brunette, and back the same way"
+    },
+    "apennines-rasenna-lago-del-vigi-587": {
+      "name": "Lago del Vigi from Rasenna",
+      "slug": "lago-del-vigi-from-rasenna",
+      "gloss": "CAI path 587 from Rasenna down through woods and clearings past Chiesa di Sant'Apollinare to Lago del Vigi, and back the same way"
+    },
+    "apennines-passo-cattivo-spina-nuova-417": {
+      "name": "Spina Nuova from Passo Cattivo",
+      "slug": "spina-nuova-from-passo-cattivo",
+      "gloss": "CAI path 417 from Passo Cattivo down through the woods past Palazzo Prioreschi to Spina Nuova, and back the same way"
+    },
+    "apennines-cerreto-di-spoleto-round-508": {
+      "name": "Cerreto di Spoleto round",
+      "slug": "cerreto-di-spoleto-round",
+      "gloss": "CAI path 508, a waymarked loop from Cerreto di Spoleto through the woods past San Giacomo, Santa Maria and San Paterniano, back to the start"
+    },
+    "apennines-gavelli-poggiodomo-537": {
+      "name": "Poggiodomo from Gavelli",
+      "slug": "poggiodomo-from-gavelli",
+      "gloss": "CAI path 537 from Gavelli down through woods and clearings past Forca della Spina to Poggiodomo, and back the same way"
+    },
+    "apennines-scheggino-sant-anatolia-di-narco-550": {
+      "name": "Sant'Anatolia di Narco from Scheggino",
+      "slug": "sant-anatolia-di-narco-from-scheggino",
+      "gloss": "CAI path 550 from Scheggino through woods and clearings to Sant'Anatolia di Narco, and back the same way"
+    },
+    "apennines-casale-di-scopoli-collelungo-370a": {
+      "name": "Collelungo from Casale di Scopoli",
+      "slug": "collelungo-from-casale-di-scopoli",
+      "gloss": "waymarked path 370A from Casale di Scopoli through the woods to Collelungo, and back the same way"
+    },
+    "apennines-collattoni-piani-lacci-331": {
+      "name": "Piani Lacci from Collattoni",
+      "slug": "piani-lacci-from-collattoni",
+      "gloss": "waymarked path 331 from Collattoni up through woods and clearings to Piani Lacci, and back the same way"
+    },
+    "apennines-cesi-carsulae-672": {
+      "name": "Carsulae from Cesi",
+      "slug": "carsulae-from-cesi",
+      "gloss": "CAI path 672 from Cesi through the woods past Grotta 2a di Santa Caterina, Grotta 1a di Santa Caterina and Chiesa di Santa Caterina A Poggio Azzuano to Carsulae, and back the same way"
+    },
+    "apennines-cesi-le-prata-673": {
+      "name": "Le Prata from Cesi",
+      "slug": "le-prata-from-cesi",
+      "gloss": "CAI path 673 from Cesi up through the woods past Chiesa di San Biagio and Colle Zannuto to Le Prata, and back the same way"
+    },
+    "apennines-appecano-sella-di-appecano-679": {
+      "name": "Sella di Appecano from Appecano",
+      "slug": "sella-di-appecano-from-appecano",
+      "gloss": "CAI path 679 from Appecano up through the woods to Sella di Appecano, and back the same way"
+    },
+    "apennines-trevi-lago-delle-vecchie-375": {
+      "name": "Lago delle Vecchie from Trevi",
+      "slug": "lago-delle-vecchie-from-trevi",
+      "gloss": "CAI path 375 from Trevi up across open slopes and pastures to Lago delle Vecchie, and back the same way"
+    },
+    "apennines-cesi-sant-erasmo-674a": {
+      "name": "Sant'Erasmo from Cesi",
+      "slug": "sant-erasmo-from-cesi",
+      "gloss": "CAI path 674A from Cesi up through the woods past Chiesa di Sant'Onofrio and Belvedere Stefano Zavka (Alpinista) to Sant'Erasmo, and back the same way"
+    },
+    "apennines-cesi-monte-torre-maggiore-674": {
+      "name": "Monte Torre Maggiore from Cesi",
+      "slug": "monte-torre-maggiore-from-cesi",
+      "gloss": "CAI path 674 from Cesi up through the woods past Belvedere Stefano Zavka (Alpinista), Tempio Italico di Monte Torre Maggiore and Tempio Italico di Monte Torre Maggiore - Ara Major to Monte Torre Maggiore, and back the same way"
+    },
+    "apennines-poggio-lavarino-monte-acquasalce-685": {
+      "name": "Monte Acquasalce from Poggio Lavarino",
+      "slug": "monte-acquasalce-from-poggio-lavarino",
+      "gloss": "CAI path 685 from Poggio Lavarino up through woods and clearings to Monte Acquasalce, and back the same way"
+    },
+    "apennines-i-cappuccini-patrico-410": {
+      "name": "Patrico from I Cappuccini",
+      "slug": "patrico-from-i-cappuccini",
+      "gloss": "CAI path 410 from I Cappuccini up through the woods past Grotta di Sant'Anna and Forcella Vellana to Patrico, and back the same way"
+    },
+    "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406": {
+      "name": "Forcella di Castelmonte from Fortilizio dei Mulini",
+      "slug": "forcella-di-castelmonte-from-fortilizio-dei-mulini",
+      "gloss": "CAI path 406 from Fortilizio dei Mulini up through the woods past Chiesa di Santa Maria delle Grazie, Madonna degli Scout and Cappella di S. Caterina to Forcella di Castelmonte, and back the same way"
+    },
+    "apennines-santa-restituta-macchie-730": {
+      "name": "Macchie from Santa Restituta",
+      "slug": "macchie-from-santa-restituta",
+      "gloss": "waymarked path 730 from Santa Restituta down through the woods to Macchie, and back the same way"
+    },
+    "apennines-montecchio-santa-restituta-745": {
+      "name": "Santa Restituta from Montecchio",
+      "slug": "santa-restituta-from-montecchio",
+      "gloss": "waymarked path 745 from Montecchio up through woods and clearings past Posta del Prete to Santa Restituta, and back the same way"
+    },
+    "apennines-vasciano-croce-di-san-valentino-637": {
+      "name": "Croce di San Valentino from Vasciano",
+      "slug": "croce-di-san-valentino-from-vasciano",
+      "gloss": "CAI path 637 from Vasciano up through the woods past Sacro Speco Francescano to Croce di San Valentino, and back the same way"
+    },
+    "apennines-poggio-croce-di-san-valentino-646": {
+      "name": "Croce di San Valentino from Poggio",
+      "slug": "croce-di-san-valentino-from-poggio",
+      "gloss": "CAI path 646 from Poggio up through the woods to Croce di San Valentino, and back the same way"
+    },
+    "apennines-vasciano-monumento-ai-caduti-partigiani-638": {
+      "name": "Monumento ai Caduti Partigiani from Vasciano",
+      "slug": "monumento-ai-caduti-partigiani-from-vasciano",
+      "gloss": "CAI path 638 from Vasciano up through the woods to Monumento ai Caduti Partigiani, and back the same way"
+    },
+    "apennines-calvi-dell-umbria-valle-saglianese-642": {
+      "name": "Valle Saglianese from Calvi dell'Umbria",
+      "slug": "valle-saglianese-from-calvi-dell-umbria",
+      "gloss": "CAI path 642 from Calvi dell'Umbria up through the woods to Valle Saglianese, and back the same way"
+    },
+    "apennines-collicello-round-725": {
+      "name": "Collicello round",
+      "slug": "collicello-round",
+      "gloss": "waymarked path 725, a waymarked loop from Collicello through the woods past Speco Francescano, Grotta Presso Il Convento di San Francesco and Convento Benedettino, back to the start"
+    },
+    "apennines-calcina-costa-campalto-251f": {
+      "name": "Costa Campalto from Calcina",
+      "slug": "costa-campalto-from-calcina",
+      "gloss": "CAI path 251F from Calcina up through the woods to Costa Campalto, and back the same way"
+    },
     "apennines-rifugio-segavecchia-monteacuto-delle-alpi-113": {
       "name": "Monteacuto delle Alpi from Rifugio Segavecchia",
       "slug": "monteacuto-delle-alpi-from-rifugio-segavecchia",

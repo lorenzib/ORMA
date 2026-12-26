@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Chianale, Pontechianale, where waymarked path U21 starts": "Chianale, Pontechianale, dove parte il sentiero U21",
-  "Route map of Lago Bleu from Chianale: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chianale al Lago Bleu: il tracciato e la salita, disegnati da ORMA",
+  "A small stone village by a stream in a long green mountain valley": "Un piccolo paese in pietra lungo un torrente in una lunga valle verde di montagna",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chianale (Pontechianale), at about 1,810 m; there is a car park. The red and white signs for waymarked path U21 start here.": "Parti da Chianale (Pontechianale), a circa 1.810 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero U21.",
   "Follow the signs for waymarked path U21 past Grange dell'Antolina to Lago Bleu. Come back the same way.": "Segui i segnavia del sentiero U21 passando per Grange dell'Antolina fino al Lago Bleu. Torna per la stessa via.",
   "Waymarked path U21 signs at Chianale; Grange dell'Antolina; Lago Bleu; back the same way.": "Segnavia del sentiero U21 a Chianale; Grange dell'Antolina; Lago Bleu; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chianale on the valley floor, near the walk": "Chianale nel fondovalle, vicino al percorso"
 });

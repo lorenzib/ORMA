@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-collina-via-di-isola",
   "name": "Collina to Via di Isola",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:36:04.677Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.797Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 565055,
@@ -233,7 +233,7 @@
       "label": "Collina to Via di Isola safety information",
       "url": "safety.json",
       "bytes": 1856,
-      "sha256": "7754c0bc9db6c160a7922f645724c77663a4ff22baf8573029803ed2219164fb"
+      "sha256": "de5123a08e649e22a46c3eb73777ff4a12e593dca2c05a941b80419cc64316dc"
     }
   ]
 }

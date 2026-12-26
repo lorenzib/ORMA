@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-vara-pie-di-foce",
   "name": "Pie’ di Foce to Vara",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.733Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.839Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 483624,
+  "packageBytes": 483977,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.1742,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pie’ di Foce to Vara safety information",
       "url": "safety.json",
-      "bytes": 1880,
-      "sha256": "dfda5448988c89a94200b0a056e2ff62c2ad370164145faf38b7d9eaa4dc33f2"
+      "bytes": 2233,
+      "sha256": "bd8a66cc0028a2b8cfec171cdff90f247e688fc46084527d61fdcd4b65110dd9"
     }
   ]
 }

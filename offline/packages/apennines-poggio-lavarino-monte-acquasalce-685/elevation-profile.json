@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-poggio-lavarino-monte-acquasalce-685",
+  "distanceKm": 10.5,
+  "ascentM": 601,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 362
+    },
+    {
+      "km": 0.8,
+      "elev": 423
+    },
+    {
+      "km": 1.7,
+      "elev": 512
+    },
+    {
+      "km": 2.4,
+      "elev": 618
+    },
+    {
+      "km": 3.2,
+      "elev": 758
+    },
+    {
+      "km": 4,
+      "elev": 858
+    },
+    {
+      "km": 4.8,
+      "elev": 951
+    },
+    {
+      "km": 5.2,
+      "elev": 965
+    },
+    {
+      "km": 5.5,
+      "elev": 961
+    },
+    {
+      "km": 6.3,
+      "elev": 883
+    },
+    {
+      "km": 7,
+      "elev": 759
+    },
+    {
+      "km": 7.9,
+      "elev": 652
+    },
+    {
+      "km": 8.6,
+      "elev": 539
+    },
+    {
+      "km": 9.5,
+      "elev": 449
+    },
+    {
+      "km": 10.3,
+      "elev": 383
+    },
+    {
+      "km": 10.5,
+      "elev": 362
+    }
+  ]
+}

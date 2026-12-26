@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-castelmaggiore-campo-di-croce-cai-133",
   "name": "Castelmaggiore to Campo di Croce",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:32:24.362Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.882Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 521731,
@@ -233,7 +233,7 @@
       "label": "Castelmaggiore to Campo di Croce safety information",
       "url": "safety.json",
       "bytes": 1605,
-      "sha256": "12da7024ef68c61743eda7df1c0f19b8532415ad78400853b3995841420ca92b"
+      "sha256": "520da5919c3fa61e688b1491635dc0a7696dd084b598b5c0dfa1de34999a6e6f"
     }
   ]
 }

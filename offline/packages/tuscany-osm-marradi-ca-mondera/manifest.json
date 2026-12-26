@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-marradi-ca-mondera",
   "name": "Marradi to Cà Mondera",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:19.050Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.440Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 759160,
@@ -233,7 +233,7 @@
       "label": "Marradi to Cà Mondera safety information",
       "url": "safety.json",
       "bytes": 1539,
-      "sha256": "7cfaa0af21de36d991b324bf19888656d5b025e2c1aef24489ca2419920f3a91"
+      "sha256": "08b09fa4fb49aaac3c1443d56a36336d1f82028413c8851be08785b7464cec07"
     }
   ]
 }

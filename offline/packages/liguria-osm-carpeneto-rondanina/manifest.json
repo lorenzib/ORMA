@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-carpeneto-rondanina",
   "name": "Carpeneto to Rondanina",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:05:04.310Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.977Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 398916,
@@ -233,7 +233,7 @@
       "label": "Carpeneto to Rondanina safety information",
       "url": "safety.json",
       "bytes": 1566,
-      "sha256": "38cebc9794208e9b98dfdd3bda8a1e83880cc69b94ff1495b4fe77e82166b2b0"
+      "sha256": "2cafa035ce5da2a7d8e60cf63ff155911df59d74f761fc74e5897b773742172d"
     }
   ]
 }

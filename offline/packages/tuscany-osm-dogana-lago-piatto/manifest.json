@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-dogana-lago-piatto",
   "name": "Dogana to Lago Piatto",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:35:41.663Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.722Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1135009,
@@ -233,7 +233,7 @@
       "label": "Dogana to Lago Piatto safety information",
       "url": "safety.json",
       "bytes": 2316,
-      "sha256": "a7647f1f0dc57c4765111afcda3f9f1aaf7df5e6a617dff59884deaf3bd09a18"
+      "sha256": "42a843ac5b6d9cf47e6b873a147c57df9e463bc084ee833fe4a3bb8c7af1269b"
     }
   ]
 }

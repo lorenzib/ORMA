@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406",
+  "distanceKm": 12.4,
+  "ascentM": 712,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 415
+    },
+    {
+      "km": 1,
+      "elev": 593
+    },
+    {
+      "km": 1.9,
+      "elev": 781
+    },
+    {
+      "km": 2.8,
+      "elev": 794
+    },
+    {
+      "km": 3.8,
+      "elev": 840
+    },
+    {
+      "km": 4.8,
+      "elev": 882
+    },
+    {
+      "km": 5.6,
+      "elev": 880
+    },
+    {
+      "km": 6.2,
+      "elev": 933
+    },
+    {
+      "km": 6.4,
+      "elev": 885
+    },
+    {
+      "km": 7.4,
+      "elev": 901
+    },
+    {
+      "km": 8.3,
+      "elev": 905
+    },
+    {
+      "km": 9.2,
+      "elev": 839
+    },
+    {
+      "km": 10.2,
+      "elev": 775
+    },
+    {
+      "km": 11.1,
+      "elev": 641
+    },
+    {
+      "km": 12.1,
+      "elev": 465
+    },
+    {
+      "km": 12.4,
+      "elev": 415
+    }
+  ]
+}

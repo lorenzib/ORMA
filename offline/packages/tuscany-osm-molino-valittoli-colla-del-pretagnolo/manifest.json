@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-molino-valittoli-colla-del-pretagnolo",
   "name": "Molino Valittoli to Colla del Pretagnolo",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:57.492Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.016Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 446924,
@@ -233,7 +233,7 @@
       "label": "Molino Valittoli to Colla del Pretagnolo safety information",
       "url": "safety.json",
       "bytes": 1632,
-      "sha256": "ec1b68dc37fe390353a89863aaf59bf76ab4bee504387cd62f558eb854a458dc"
+      "sha256": "dbc663be3a022ed11423022f386d91ca0fe42572a7672c3d0e38b362dd517d24"
     }
   ]
 }

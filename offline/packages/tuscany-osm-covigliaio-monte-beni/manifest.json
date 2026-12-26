@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-covigliaio-monte-beni",
   "name": "Covigliaio to Monte Beni",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:55.135Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.215Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 409519,
+  "packageBytes": 409826,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.13421,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Covigliaio to Monte Beni safety information",
       "url": "safety.json",
-      "bytes": 1731,
-      "sha256": "7f080b6818c028b3041a381468db27e7ac98ccf182f35329e0d4a87888ead4d8"
+      "bytes": 2038,
+      "sha256": "a52a81e210f9c76eb4296d2e46bf8efa17ec26bc322c3dcf69d30976a45ab337"
     }
   ]
 }

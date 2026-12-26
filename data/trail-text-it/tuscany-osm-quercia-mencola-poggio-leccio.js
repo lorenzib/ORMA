@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Quercia Mencola, where path 608B starts": "Quercia Mencola, dove parte il sentiero 608B",
   "Route map of Quercia Mencola to Poggio Leccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quercia Mencola al Poggio Leccio: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Quercia Mencola. Path 608B starts here: follow its red and white waymarks.": "Parti da Quercia Mencola. Il sentiero 608B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 608B to Poggio Leccio. Come back the same way.": "Segui i segnavia del sentiero 608B fino al Poggio Leccio. Torna per la stessa via.",
   "Path 608B waymarks from Quercia Mencola; Poggio Leccio; back the same way.": "Segnavia del sentiero 608B da Quercia Mencola; Poggio Leccio; ritorno per la stessa via.",

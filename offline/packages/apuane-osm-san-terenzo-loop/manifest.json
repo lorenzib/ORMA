@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-san-terenzo-loop",
   "name": "San Terenzo loop",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:30:44.579Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.348Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 381912,
@@ -233,7 +233,7 @@
       "label": "San Terenzo loop safety information",
       "url": "safety.json",
       "bytes": 1573,
-      "sha256": "10227f2305c9312f4c6806b0ae0e0795c95903cff82622f94b8673ad231aaa1e"
+      "sha256": "c6be53805156d03b93bcb96672ca3d792a4215cfe3b86eafd93b368a69115d41"
     }
   ]
 }

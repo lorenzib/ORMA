@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fresach-path-189-gingerhutte",
+  "distanceKm": 9.2,
+  "ascentM": 651,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1055
+    },
+    {
+      "km": 0.7,
+      "elev": 1169
+    },
+    {
+      "km": 1.5,
+      "elev": 1307
+    },
+    {
+      "km": 2.1,
+      "elev": 1427
+    },
+    {
+      "km": 2.8,
+      "elev": 1498
+    },
+    {
+      "km": 3.5,
+      "elev": 1610
+    },
+    {
+      "km": 4.2,
+      "elev": 1675
+    },
+    {
+      "km": 4.6,
+      "elev": 1706
+    },
+    {
+      "km": 4.8,
+      "elev": 1693
+    },
+    {
+      "km": 5.5,
+      "elev": 1624
+    },
+    {
+      "km": 6.2,
+      "elev": 1545
+    },
+    {
+      "km": 6.9,
+      "elev": 1447
+    },
+    {
+      "km": 7.6,
+      "elev": 1336
+    },
+    {
+      "km": 8.3,
+      "elev": 1204
+    },
+    {
+      "km": 9,
+      "elev": 1096
+    },
+    {
+      "km": 9.2,
+      "elev": 1055
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-capoli-cortia",
   "name": "Capoli to Cortia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:18.903Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.272Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349297,
@@ -233,7 +233,7 @@
       "label": "Capoli to Cortia safety information",
       "url": "safety.json",
       "bytes": 1539,
-      "sha256": "b73986fb80e2a695af74fe4a46db1f094d5edc749e2ff9cf841bc7579dff15c4"
+      "sha256": "d6d7aa1f6f6410a70dc6696e27e45d8481a923ec4d5ce2aaf265a4d4377a6775"
     }
   ]
 }

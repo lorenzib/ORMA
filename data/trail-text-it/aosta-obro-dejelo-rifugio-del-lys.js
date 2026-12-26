@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Obrò Dejelò, Gressoney-La-Trinité, where waymarked path 7A starts": "Obrò Dejelò, Gressoney-La-Trinité, dove parte il sentiero 7A",
-  "Route map of Rifugio del Lys from Obrò Dejelò: its line and its climb, drawn by ORMA": "Mappa del percorso Da Obrò Dejelò al Rifugio del Lys: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise reservoir behind a dam, with glaciers in the distance": "Un bacino turchese dietro una diga, con ghiacciai in lontananza",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Obrò Dejelò (Gressoney-La-Trinité), at about 1,815 m; there is a car park. The red and white signs for waymarked path 7A start here.": "Parti da Obrò Dejelò (Gressoney-La-Trinité), a circa 1.815 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 7A.",
   "Follow the signs for waymarked path 7A past Trollecke and Gabiet to Rifugio del Lys. Come back the same way.": "Segui i segnavia del sentiero 7A passando per Trollecke e Gabiet fino al Rifugio del Lys. Torna per la stessa via.",
   "Waymarked path 7A signs at Obrò Dejelò; Trollecke; Gabiet; Rifugio del Lys; back the same way.": "Segnavia del sentiero 7A a Obrò Dejelò; Trollecke; Gabiet; Rifugio del Lys; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Gabiet below Monte Rosa, near the walk": "Il lago Gabiet sotto il Monte Rosa, vicino al percorso"
 });

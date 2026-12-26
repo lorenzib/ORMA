@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-castagno-d-andrea-il-casone",
   "name": "Castagno d’Andrea to Il Casone",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:52.068Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.240Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 330590,
@@ -233,7 +233,7 @@
       "label": "Castagno d’Andrea to Il Casone safety information",
       "url": "safety.json",
       "bytes": 1613,
-      "sha256": "40f95b8aa466ae18818e940ca7ec97dd9a17468922f2168877453a9476334ded"
+      "sha256": "0f645f9a36ce05d70c4431c7b255c43476abe8da6b603d81af8a400df653d711"
     }
   ]
 }

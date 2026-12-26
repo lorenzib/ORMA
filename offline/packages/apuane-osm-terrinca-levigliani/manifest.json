@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-terrinca-levigliani",
   "name": "Terrinca to Levigliani",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:49:55.690Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.375Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 398569,
@@ -233,7 +233,7 @@
       "label": "Terrinca to Levigliani safety information",
       "url": "safety.json",
       "bytes": 1565,
-      "sha256": "84fcb63c3cd33421af3f538774aad239d41d1840b6dbf588f3a236767b1d3bb6"
+      "sha256": "b166fd4fa60c974299b66899a7d33e4cc618f5dbd4205e2e1d0765e3ba461758"
     }
   ]
 }

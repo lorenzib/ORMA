@@ -33,7 +33,7 @@
       "path": 3087,
       "T2": 2838
     },
-    "shade": 50,
+    "shade": 43,
     "via": [
       "Monte Groppo Rosso"
     ],
@@ -56,7 +56,8 @@
     "parkNames": [],
     "pageName": "307: Santo Stefano d’Aveto – Monte Roncalla",
     "more": [],
-    "keeperBy": "dall’Ente Parco dell’Aveto"
+    "keeperBy": "dall’Ente Parco dell’Aveto",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-tonno-monte-buio",
@@ -91,7 +92,7 @@
       "paved_foot": 303,
       "path": 2081
     },
-    "shade": 50,
+    "shade": 41,
     "via": [
       "Prato del Prete"
     ],
@@ -114,7 +115,8 @@
     "parkNames": [],
     "pageName": "608: Tonno – Monte Buio",
     "more": [],
-    "keeperBy": "dall’Ente Parco Antola"
+    "keeperBy": "dall’Ente Parco Antola",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-case-palazzo-monte-croce-loop",
@@ -146,7 +148,7 @@
       "lane": 862,
       "track": 5194
     },
-    "shade": 50,
+    "shade": 92,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -167,7 +169,8 @@
     "pageName": "241: Case Palazzo – Monte Croce",
     "more": [],
     "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
-    "slug": "case-palazzo-to-monte-croce"
+    "slug": "case-palazzo-to-monte-croce",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-acquasanta-passo-del-turchino",
@@ -201,7 +204,7 @@
       "T2": 2411,
       "track": 2084
     },
-    "shade": 50,
+    "shade": 75,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -222,7 +225,8 @@
     "parkNames": [],
     "pageName": "211: Acquasanta – Passo del Turchino",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-olmarello-monticello-loop",
@@ -254,7 +258,7 @@
       "lane": 1381,
       "path": 2724
     },
-    "shade": 50,
+    "shade": 68,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -275,7 +279,8 @@
     "pageName": "304: Olmarello – Case Bertella",
     "more": [],
     "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
-    "slug": "olmarello-to-case-bertella"
+    "slug": "olmarello-to-case-bertella",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-bastremoli-sella-del-monte-croce",
@@ -312,7 +317,7 @@
       ],
       "paved_foot": 147
     },
-    "shade": 50,
+    "shade": 53,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -333,7 +338,8 @@
     "parkNames": [],
     "pageName": "265: Bastremoli – Sella del Monte Croce",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-bovecchio-baccadore",
@@ -363,7 +369,7 @@
     "ground": {
       "path": 2929
     },
-    "shade": 50,
+    "shade": 94,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -384,7 +390,8 @@
     "parkNames": [],
     "pageName": "555C: Bovecchio – Baccadore",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-velva-monte-pietra-di-vasca-west-side",
@@ -415,7 +422,7 @@
       "T2": 1537,
       "track": 955
     },
-    "shade": 50,
+    "shade": 75,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -436,7 +443,8 @@
     "parkNames": [],
     "pageName": "419: Velva – Monte Pietra di Vasca",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-giacomo-costigliolo",
@@ -468,7 +476,7 @@
       "road": 231,
       "T2": 836
     },
-    "shade": 50,
+    "shade": 81,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -489,7 +497,8 @@
     "parkNames": [],
     "pageName": "427: San Giacomo – Costigliolo",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-valle-di-malacqua-foce-di-lavaggio",
@@ -525,7 +534,7 @@
       "track": 669,
       "unpaved": 67
     },
-    "shade": 50,
+    "shade": 92,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -546,7 +555,8 @@
     "parkNames": [],
     "pageName": "676: Valle di Malacqua – Foce di Lavaggio",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-recco-sant-uberto",
@@ -580,7 +590,7 @@
       "lane": 577,
       "footway": 475
     },
-    "shade": 50,
+    "shade": 59,
     "via": [
       "Chiesa dell’Ascensione"
     ],
@@ -603,7 +613,8 @@
     "parkNames": [],
     "pageName": "412: Recco – Sant’Uberto",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-tuvo-monte-focone",
@@ -640,7 +651,7 @@
       "path": 1677,
       "T2": 1677
     },
-    "shade": 50,
+    "shade": 71,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -661,7 +672,8 @@
     "parkNames": [],
     "pageName": "571: Tuvo – Monte Focone",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-vallesanta-colletto",
@@ -700,7 +712,7 @@
       "path": 3579,
       "track": 225
     },
-    "shade": 50,
+    "shade": 24,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -721,7 +733,8 @@
     "parkNames": [],
     "pageName": "671: Vallesanta – Colletto",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-santa-margherita-ligure-pietre-strette",
@@ -758,7 +771,7 @@
       "steps": 306,
       "track": 341
     },
-    "shade": 50,
+    "shade": 67,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -779,7 +792,8 @@
     "parkNames": [],
     "pageName": "106: Santa Margherita Ligure – Pietre Strette",
     "more": [],
-    "keeperBy": "dall’Ente Parco di Portofino"
+    "keeperBy": "dall’Ente Parco di Portofino",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-caffarella-scorticata",
@@ -811,7 +825,7 @@
       "path": 327,
       "T2": 320
     },
-    "shade": 50,
+    "shade": 94,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -832,7 +846,8 @@
     "parkNames": [],
     "pageName": "240C: Caffarella – Scorticata",
     "more": [],
-    "keeperBy": "dal Comune di Campomorone"
+    "keeperBy": "dal Comune di Campomorone",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-ponterosso-torre",
@@ -864,7 +879,7 @@
       "path": 1644,
       "steps": 10
     },
-    "shade": 50,
+    "shade": 59,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -885,7 +900,8 @@
     "parkNames": [],
     "pageName": "208C: Ponterosso – Torre",
     "more": [],
-    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)"
+    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-dosso-foce-di-dosso-loop",
@@ -916,7 +932,7 @@
       "lane": 128,
       "path": 1433
     },
-    "shade": 50,
+    "shade": 33,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -937,7 +953,8 @@
     "pageName": "675: Dosso - Foce di Dosso – Dosso",
     "more": [],
     "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
-    "slug": "dosso-to-foce-di-dosso"
+    "slug": "dosso-to-foce-di-dosso",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-teglia-cancello-dell-avvocato",
@@ -972,7 +989,7 @@
       "paved_foot": 143,
       "track": 15
     },
-    "shade": 50,
+    "shade": 73,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -993,7 +1010,8 @@
     "parkNames": [],
     "pageName": "306: Teglia – Cancello dell’Avvocato",
     "more": [],
-    "keeperBy": "dal Club Alpino Italiano (CAI)"
+    "keeperBy": "dal Club Alpino Italiano (CAI)",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-lorenzo-della-costa-sella-gaixella",
@@ -1031,7 +1049,7 @@
       "track": 93,
       "path": 630
     },
-    "shade": 50,
+    "shade": 38,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1052,7 +1070,8 @@
     "parkNames": [],
     "pageName": "111: San Lorenzo della Costa – Sella Gaixella",
     "more": [],
-    "keeperBy": "dall’Ente Parco di Portofino"
+    "keeperBy": "dall’Ente Parco di Portofino",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-quaratica-porcale-superiore",
@@ -1089,7 +1108,7 @@
       "steps": 38,
       "lane": 113
     },
-    "shade": 50,
+    "shade": 77,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1110,7 +1129,8 @@
     "parkNames": [],
     "pageName": "565: Quaratica – Porcale Superiore",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-santo-stefano-al-mare-costa-dell-omo",
@@ -1152,7 +1172,7 @@
       "track": 593,
       "footway": 169
     },
-    "shade": 50,
+    "shade": 34,
     "via": [
       "Terzorio"
     ],
@@ -1175,7 +1195,8 @@
     "parkNames": [],
     "pageName": "215C: Santo Stefano al Mare – Costa dell’Omo",
     "more": [],
-    "keeperBy": "dal Comune di Santo Stefano al Mare"
+    "keeperBy": "dal Comune di Santo Stefano al Mare",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-nozarego-molini-di-san-fruttuoso",
@@ -1214,7 +1235,7 @@
       "steps": 57,
       "paved_foot": 43
     },
-    "shade": 50,
+    "shade": 93,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1235,7 +1256,8 @@
     "parkNames": [],
     "pageName": "110: Nozarego – Molini di San Fruttuoso",
     "more": [],
-    "keeperBy": "dall’Ente Parco di Portofino"
+    "keeperBy": "dall’Ente Parco di Portofino",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-ponteacqua-fumeri",
@@ -1268,7 +1290,7 @@
       "T2": 1074,
       "lane": 478
     },
-    "shade": 50,
+    "shade": 54,
     "via": [
       "Monte"
     ],
@@ -1291,7 +1313,8 @@
     "parkNames": [],
     "pageName": "205C: Ponteacqua – Fumeri",
     "more": [],
-    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)"
+    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-apricale-perinaldo",
@@ -1329,7 +1352,7 @@
       ],
       "path": 1245
     },
-    "shade": 50,
+    "shade": 59,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1350,7 +1373,8 @@
     "parkNames": [],
     "pageName": "196C: Apricale – Perinaldo",
     "more": [],
-    "keeperBy": "dal Comune di Apricale"
+    "keeperBy": "dal Comune di Apricale",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-ciappo-dei-ceci-calvisio",
@@ -1380,7 +1404,7 @@
       "track": 208,
       "path": 3265
     },
-    "shade": 50,
+    "shade": 83,
     "via": [
       "Casa Del Vacchè"
     ],
@@ -1403,7 +1427,8 @@
     "parkNames": [],
     "pageName": "419: Ciappo Dei Ceci – Calvisio",
     "more": [],
-    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)"
+    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-mezzema-sella-crocetta",
@@ -1435,7 +1460,7 @@
       "footway": 188,
       "path": 4025
     },
-    "shade": 50,
+    "shade": 34,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1456,7 +1481,8 @@
     "parkNames": [],
     "pageName": "641: Mezzema – Sella Crocetta",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-le-grazie-la-martina",
@@ -1501,7 +1527,7 @@
       "steps": 140,
       "footway": 6
     },
-    "shade": 50,
+    "shade": 70,
     "via": [
       "Forte Muzzerone"
     ],
@@ -1524,7 +1550,8 @@
     "parkNames": [],
     "pageName": "516: Le Grazie – La Martina",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-rebocco-sant-anna",
@@ -1559,7 +1586,7 @@
         "Via Parodi"
       ]
     },
-    "shade": 50,
+    "shade": 38,
     "via": [
       "Maggiano",
       "S. Anna"
@@ -1583,7 +1610,8 @@
     "parkNames": [],
     "pageName": "521: Rebocco – Sant’Anna",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-luceto-pian-del-pero-loop",
@@ -1615,7 +1643,7 @@
       "track": 470,
       "path": 6356
     },
-    "shade": 50,
+    "shade": 76,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1640,7 +1668,8 @@
     "itName": "Anello di Pian del Pero da Luceto",
     "slug": "pian-del-pero-loop-from-luceto",
     "keeperBy": "dal Comune di Albisola Superiore",
-    "shape": "lollipop"
+    "shape": "lollipop",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-arenzano-sentiero-inglesi-loop",
@@ -1672,7 +1701,7 @@
       "path": 3357,
       "T2": 3317
     },
-    "shade": 50,
+    "shade": 41,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1696,7 +1725,8 @@
     "name": "Sentiero degli Inglesi loop from Arenzano",
     "itName": "Anello del Sentiero degli Inglesi da Arenzano",
     "shape": "lollipop",
-    "slug": "sentiero-degli-inglesi-loop-arenzano"
+    "slug": "sentiero-degli-inglesi-loop-arenzano",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-montale-san-gottardo",
@@ -1734,7 +1764,7 @@
         "SP566dir"
       ]
     },
-    "shade": 50,
+    "shade": 47,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1755,7 +1785,8 @@
     "parkNames": [],
     "pageName": "670: Montale – San Gottardo",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-il-piano-case-villano",
@@ -1786,7 +1817,7 @@
       "path": 1719,
       "lane": 60
     },
-    "shade": 50,
+    "shade": 81,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1807,7 +1838,8 @@
     "parkNames": [],
     "pageName": "513: Il Piano – Case Villano",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-zanego-ameglia",
@@ -1844,7 +1876,7 @@
       "path": 1018,
       "lane": 75
     },
-    "shade": 50,
+    "shade": 58,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1865,7 +1897,8 @@
     "parkNames": [],
     "pageName": "424: Zanego – Ameglia",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-romito-magra-san-lorenzo",
@@ -1902,7 +1935,7 @@
       "track": 295,
       "path": 822
     },
-    "shade": 50,
+    "shade": 75,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -1923,7 +1956,8 @@
     "parkNames": [],
     "pageName": "415: Romito Magra – San Lorenzo",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-s-anna-ponte-negrone",
@@ -1967,7 +2001,7 @@
       "unpaved": 81,
       "footway": 10
     },
-    "shade": 50,
+    "shade": 81,
     "via": [
       "Motta"
     ],
@@ -1990,7 +2024,8 @@
     "parkNames": [],
     "pageName": "120: S. Anna – Ponte Negrone",
     "more": [],
-    "keeperBy": "dall’Ente Parco del Beigua"
+    "keeperBy": "dall’Ente Parco del Beigua",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-deiva-marina-sughere-loop",
@@ -2020,7 +2055,7 @@
       "lane": 793,
       "path": 885
     },
-    "shade": 50,
+    "shade": 42,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2044,7 +2079,8 @@
     "name": "Anello delle Sughere from Deiva Marina",
     "itName": "Anello delle Sughere da Deiva Marina",
     "slug": "anello-delle-sughere-deiva-marina",
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-venere-azzurra-pugliola",
@@ -2075,7 +2111,7 @@
       "T2": 274,
       "lane": 198
     },
-    "shade": 50,
+    "shade": 42,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2096,7 +2132,8 @@
     "parkNames": [],
     "pageName": "458: Venere Azzurra – Pugliola",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-calizzano-fonte-della-greppia",
@@ -2130,7 +2167,7 @@
       "path": 458,
       "T2": 3692
     },
-    "shade": 50,
+    "shade": 88,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2151,7 +2188,8 @@
     "parkNames": [],
     "pageName": "359C: Calizzano – Fonte della Greppia",
     "more": [],
-    "keeperBy": "dal Club Alpino Italiano (CAI)"
+    "keeperBy": "dal Club Alpino Italiano (CAI)",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-casa-alpe-lungo-borsa",
@@ -2190,7 +2228,7 @@
       "steps": 161,
       "road": 172
     },
-    "shade": 50,
+    "shade": 75,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2211,7 +2249,8 @@
     "parkNames": [],
     "pageName": "618C: Casa Alpe – Lungo Borsa",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-molino-i-boschi-vezzanelli",
@@ -2247,7 +2286,7 @@
         "SP5"
       ]
     },
-    "shade": 50,
+    "shade": 67,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2268,7 +2307,8 @@
     "parkNames": [],
     "pageName": "137: Molino i Boschi – Vezzanelli",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-cravasco-via-mea-pizzo-guercio",
@@ -2300,7 +2340,7 @@
       "T2": 2274,
       "track": 134
     },
-    "shade": 50,
+    "shade": 46,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2321,7 +2361,8 @@
     "parkNames": [],
     "pageName": "235: Cravasco (Via Mea) – Pizzo Guercio",
     "more": [],
-    "keeperBy": "dal Comune di Campomorone"
+    "keeperBy": "dal Comune di Campomorone",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-panaceto-boscaccio-loop",
@@ -2350,7 +2391,7 @@
     "ground": {
       "track": 1590
     },
-    "shade": 50,
+    "shade": 59,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2371,7 +2412,8 @@
     "pageName": "658: Panaceto – Boscaccio",
     "more": [],
     "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
-    "slug": "panaceto-to-boscaccio"
+    "slug": "panaceto-to-boscaccio",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-cascina-veirera-rossiglione",
@@ -2407,7 +2449,7 @@
       "path": 2933,
       "T2": 2933
     },
-    "shade": 50,
+    "shade": 68,
     "via": [
       "Cascina Marinetti"
     ],
@@ -2430,7 +2472,8 @@
     "parkNames": [],
     "pageName": "124: Cascina Veirera – Rossiglione",
     "more": [],
-    "keeperBy": "dall’Ente Parco del Beigua"
+    "keeperBy": "dall’Ente Parco del Beigua",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-sant-eusebio-forte-ratti",
@@ -2461,7 +2504,7 @@
       "unpaved": 1207,
       "path": 4239
     },
-    "shade": 50,
+    "shade": 67,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2482,7 +2525,8 @@
     "parkNames": [],
     "pageName": "415: Sant’Eusebio – Forte Ratti",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-santuario-dell-acquasanta-pietra-di-issel",
@@ -2515,7 +2559,7 @@
       "T2": 473,
       "track": 1181
     },
-    "shade": 50,
+    "shade": 67,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2536,7 +2580,8 @@
     "parkNames": [],
     "pageName": "229: Santuario dell’Acquasanta – Pietra di Issel",
     "more": [],
-    "keeperBy": "dal Comune di Mele"
+    "keeperBy": "dal Comune di Mele",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-giacomo-san-salvatore",
@@ -2578,7 +2623,7 @@
       "steps": 473,
       "paved_foot": 62
     },
-    "shade": 50,
+    "shade": 67,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2599,7 +2644,8 @@
     "parkNames": [],
     "pageName": "424: San Giacomo – San Salvatore",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-vezzola-la-debbia",
@@ -2631,7 +2677,7 @@
       "track": 672,
       "path": 59
     },
-    "shade": 50,
+    "shade": 44,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2652,7 +2698,8 @@
     "parkNames": [],
     "pageName": "135C: Vezzola – La Debbia",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-desiderio-loop",
@@ -2692,7 +2739,7 @@
         "Via Ettore Bisagno"
       ]
     },
-    "shade": 50,
+    "shade": 59,
     "via": [
       "Pomà"
     ],
@@ -2718,7 +2765,8 @@
     "name": "San Desiderio loop",
     "itName": "Anello di San Desiderio",
     "slug": "san-desiderio-loop",
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-casun-du-rissu-case-luxiata",
@@ -2748,7 +2796,7 @@
       "path": 987,
       "track": 218
     },
-    "shade": 50,
+    "shade": 77,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2769,7 +2817,8 @@
     "parkNames": [],
     "pageName": "621C: Casun du Rissu – Case Luxiata",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-madonna-di-reggio-san-bernardino",
@@ -2815,7 +2864,7 @@
       "T2": 62,
       "paved_foot": 19
     },
-    "shade": 50,
+    "shade": 68,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2836,7 +2885,8 @@
     "parkNames": [],
     "pageName": "581: Madonna di Reggio – San Bernardino",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-corvara-sant-anna",
@@ -2869,7 +2919,7 @@
       "lane": 349,
       "road": 246
     },
-    "shade": 50,
+    "shade": 59,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2890,7 +2940,8 @@
     "parkNames": [],
     "pageName": "562: Corvara – Sant’Anna",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-volastra-case-pianca",
@@ -2926,7 +2977,7 @@
       "footway": 92,
       "path": 2236
     },
-    "shade": 50,
+    "shade": 43,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -2947,7 +2998,8 @@
     "parkNames": [],
     "pageName": "586: Volastra – Case Pianca",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-marola-cave-del-piano",
@@ -2981,7 +3033,7 @@
       "path": 1383,
       "track": 211
     },
-    "shade": 50,
+    "shade": 52,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3002,7 +3054,8 @@
     "parkNames": [],
     "pageName": "529: Marola – Cave del Piano",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-molino-del-piano-vallecchia",
@@ -3033,7 +3086,7 @@
       "path": 2387,
       "track": 2144
     },
-    "shade": 50,
+    "shade": 68,
     "via": [
       "Molino Dogliotti",
       "Marciano",
@@ -3058,7 +3111,8 @@
     "parkNames": [],
     "pageName": "302: Molino del Piano – Vallecchia",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-velva-cottarzo",
@@ -3091,7 +3145,7 @@
       "T2": 592,
       "paved_foot": 43
     },
-    "shade": 50,
+    "shade": 52,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3112,7 +3166,8 @@
     "parkNames": [],
     "pageName": "409C: Velva – Cottarzo",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-dolcina-alta-costa-secca",
@@ -3149,7 +3204,7 @@
       "lane": 52,
       "track": 84
     },
-    "shade": 50,
+    "shade": 88,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3170,7 +3225,8 @@
     "parkNames": [],
     "pageName": "113: Dolcina Alta – Costa Secca",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-levanto-colla-dei-bagari",
@@ -3204,7 +3260,7 @@
       "track": 415,
       "lane": 117
     },
-    "shade": 50,
+    "shade": 47,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3225,7 +3281,8 @@
     "parkNames": [],
     "pageName": "573: Levanto – Colla dei Bagari",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-benedetto-beverino-loop",
@@ -3261,7 +3318,7 @@
         "Via della Repubblica"
       ]
     },
-    "shade": 50,
+    "shade": 69,
     "via": [
       "Debbio",
       "Cima del Perdono"
@@ -3285,7 +3342,8 @@
     "pageName": "240: San Benedetto – Beverino",
     "more": [],
     "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
-    "slug": "san-benedetto-to-arzagiola"
+    "slug": "san-benedetto-to-arzagiola",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-lorenzo-cambia",
@@ -3321,7 +3379,7 @@
       "track": 1097,
       "path": 2592
     },
-    "shade": 50,
+    "shade": 90,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3342,7 +3400,8 @@
     "parkNames": [],
     "pageName": "417: San Lorenzo – Cambia",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-la-serra-campo-di-gia",
@@ -3378,7 +3437,7 @@
       "track": 246,
       "lane": 268
     },
-    "shade": 50,
+    "shade": 71,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3399,7 +3458,8 @@
     "parkNames": [],
     "pageName": "426: La Serra – Campo Di Già",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-passo-di-ri-polverara",
@@ -3430,7 +3490,7 @@
       "path": 951,
       "lane": 895
     },
-    "shade": 50,
+    "shade": 69,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3451,7 +3511,8 @@
     "parkNames": [],
     "pageName": "241C: Passo di Ri – Polverara",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-il-frate-monte-croci",
@@ -3487,7 +3548,7 @@
       "path": 499,
       "T2": 221
     },
-    "shade": 50,
+    "shade": 54,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3508,7 +3569,8 @@
     "parkNames": [],
     "pageName": "108C: Il Frate – Monte Croci",
     "more": [],
-    "keeperBy": "dall’Ente Parco di Portofino"
+    "keeperBy": "dall’Ente Parco di Portofino",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-calvisio-colla-magnone",
@@ -3547,7 +3609,7 @@
       "path": 2365,
       "track": 1410
     },
-    "shade": 50,
+    "shade": 65,
     "via": [
       "Val Ponci"
     ],
@@ -3570,7 +3632,8 @@
     "parkNames": [],
     "pageName": "421: Calvisio – Colla Magnone",
     "more": [],
-    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)"
+    "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-la-piana-la-madonnetta",
@@ -3610,7 +3673,7 @@
       "path": 381,
       "unpaved": 109
     },
-    "shade": 50,
+    "shade": 42,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3631,7 +3694,8 @@
     "parkNames": [],
     "pageName": "630C: La Piana – La Madonnetta",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-valdipino-ponzo",
@@ -3666,7 +3730,7 @@
       "steps": 87,
       "path": 1677
     },
-    "shade": 50,
+    "shade": 67,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3687,7 +3751,8 @@
     "parkNames": [],
     "pageName": "561C: Valdipino – Ponzò",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-termine-di-roverano-carrodano-inferiore",
@@ -3728,7 +3793,7 @@
       "track": 216,
       "path": 267
     },
-    "shade": 50,
+    "shade": 40,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3749,7 +3814,8 @@
     "parkNames": [],
     "pageName": "546C: Termine di Roverano – Carrodano Inferiore",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-vara-pie-di-foce",
@@ -3787,7 +3853,7 @@
       ],
       "path": 1146
     },
-    "shade": 50,
+    "shade": 24,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3808,7 +3874,8 @@
     "parkNames": [],
     "pageName": "262: Vara – Pie’ di Foce",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-ghiaia-costa",
@@ -3838,7 +3905,7 @@
       "lane": 256,
       "path": 2797
     },
-    "shade": 50,
+    "shade": 83,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3859,7 +3926,8 @@
     "parkNames": [],
     "pageName": "652: Ghiaia – Costa",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-bonassola-montaretto",
@@ -3895,7 +3963,7 @@
       "unpaved": 37,
       "T2": 701
     },
-    "shade": 50,
+    "shade": 46,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3916,7 +3984,8 @@
     "parkNames": [],
     "pageName": "661: Bomassola – Montaretto",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-forte-crocetta-torre-di-granarolo",
@@ -3948,7 +4017,7 @@
       "track": 141,
       "lane": 147
     },
-    "shade": 50,
+    "shade": 74,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -3969,7 +4038,8 @@
     "parkNames": [],
     "pageName": "304C: Forte Crocetta – Torre di Granarolo",
     "more": [],
-    "keeperBy": "dal Club Alpino Italiano (CAI)"
+    "keeperBy": "dal Club Alpino Italiano (CAI)",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-casali-masso",
@@ -4001,7 +4071,7 @@
       "path": 634,
       "T2": 634
     },
-    "shade": 50,
+    "shade": 58,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4022,7 +4092,8 @@
     "parkNames": [],
     "pageName": "408C: Casali – Masso",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-montemarcello-monte-marana-loop",
@@ -4058,7 +4129,7 @@
       "path": 1376,
       "track": 165
     },
-    "shade": 50,
+    "shade": 73,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4082,7 +4153,8 @@
     "name": "Monte Marana loop from Montemarcello",
     "itName": "Giro del Monte Marana da Montemarcello",
     "slug": "monte-marana-loop-from-montemarcello",
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-airole-fanghetto",
@@ -4118,7 +4190,7 @@
       "T2": 149,
       "paved_foot": 75
     },
-    "shade": 50,
+    "shade": 52,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4139,7 +4211,8 @@
     "parkNames": [],
     "pageName": "111: Airole – Fanghetto",
     "more": [],
-    "keeperBy": "dal Comune di Airole"
+    "keeperBy": "dal Comune di Airole",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-fezzano-case-villano",
@@ -4170,7 +4243,7 @@
       "paved_foot": 201,
       "path": 207
     },
-    "shade": 50,
+    "shade": 55,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4191,7 +4264,8 @@
     "parkNames": [],
     "pageName": "512: Fezzano – Case Villano",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-pietre-rosse-rovereto",
@@ -4229,7 +4303,7 @@
       "track": 295,
       "lane": 426
     },
-    "shade": 50,
+    "shade": 43,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4250,7 +4324,8 @@
     "parkNames": [],
     "pageName": "654: Pietre Rosse – Rovereto",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-la-chiappa-stra",
@@ -4287,7 +4362,7 @@
       "unpaved": 156,
       "tunnel": 23
     },
-    "shade": 50,
+    "shade": 40,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4308,7 +4383,8 @@
     "parkNames": [],
     "pageName": "223: La Chiappa – Stra",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-piazza-case-ghiara",
@@ -4339,7 +4415,7 @@
       "path": 778,
       "paved_foot": 120
     },
-    "shade": 50,
+    "shade": 58,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4360,7 +4436,8 @@
     "parkNames": [],
     "pageName": "646: Piazza – Case Ghiara",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-bonassola-scernio",
@@ -4393,7 +4470,7 @@
       "steps": 314,
       "footway": 106
     },
-    "shade": 50,
+    "shade": 49,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4414,7 +4491,8 @@
     "parkNames": [],
     "pageName": "664: Bonassola – Scernio",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-rocco-passo-del-barbiere",
@@ -4445,7 +4523,7 @@
       "T2": 561,
       "paved_foot": 125
     },
-    "shade": 50,
+    "shade": 69,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4466,7 +4544,8 @@
     "parkNames": [],
     "pageName": "136C: San Rocco – Passo del Barbiere",
     "more": [],
-    "keeperBy": "dall’Ente Parco di Portofino"
+    "keeperBy": "dall’Ente Parco di Portofino",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-terrizzo-forte-cavour",
@@ -4504,7 +4583,7 @@
       "lane": 120,
       "steps": 77
     },
-    "shade": 50,
+    "shade": 84,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4525,7 +4604,8 @@
     "parkNames": [],
     "pageName": "511: Terrizzo – Forte Cavour",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-fornola-santa-maria",
@@ -4563,7 +4643,7 @@
         "SP16"
       ]
     },
-    "shade": 50,
+    "shade": 21,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4584,7 +4664,8 @@
     "parkNames": [],
     "pageName": "201C: Fornola – S.Maria",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-carozzo-la-pieve",
@@ -4620,7 +4701,7 @@
       ],
       "footway": 79
     },
-    "shade": 50,
+    "shade": 29,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4641,7 +4722,8 @@
     "parkNames": [],
     "pageName": "233: Carozzo – La Pieve",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-san-nicolo-castellaro-loop",
@@ -4673,7 +4755,7 @@
       "T2": 206,
       "steps": 26
     },
-    "shade": 50,
+    "shade": 70,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4694,7 +4776,8 @@
     "pageName": "Chiesa di San Nicolò – Santuario della Pace",
     "more": [],
     "keeperBy": "dal Comune di Albisola Superiore",
-    "slug": "santuario-della-pace-to-albisola-superiore"
+    "slug": "santuario-della-pace-to-albisola-superiore",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-fondocrosa-santuario-dell-acquasanta",
@@ -4732,7 +4815,7 @@
         "SS456"
       ]
     },
-    "shade": 50,
+    "shade": 10,
     "via": [
       "Mele"
     ],
@@ -4755,7 +4838,8 @@
     "parkNames": [],
     "pageName": "132C: Fondocrosa – Santuario dell’Acquasanta",
     "more": [],
-    "keeperBy": "dal Comune di Mele"
+    "keeperBy": "dal Comune di Mele",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   },
   {
     "id": "liguria-osm-le-grazie-sant-antonio",
@@ -4793,7 +4877,7 @@
       "paved_foot": 120,
       "lane": 472
     },
-    "shade": 50,
+    "shade": 28,
     "via": [],
     "seq": [],
     "seqIt": [],
@@ -4814,6 +4898,7 @@
     "parkNames": [],
     "pageName": "518C: Le Grazie – Sant’Antonio",
     "more": [],
-    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+    "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+    "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
   }
 ]

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-caffarella-scorticata",
   "name": "Caffarella to Scorticata",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:06:17.749Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.610Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 307257,
@@ -233,7 +233,7 @@
       "label": "Caffarella to Scorticata safety information",
       "url": "safety.json",
       "bytes": 1742,
-      "sha256": "34c0a72453add5ae699c3f3390d9f6fcaae3f9e9334df694640f72b2c289728d"
+      "sha256": "7e03c9a96cebdce9deecaef858f1e847faac212c7388591ec0cb9b5acb0a8c47"
     }
   ]
 }

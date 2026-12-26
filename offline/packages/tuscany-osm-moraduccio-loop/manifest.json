@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-moraduccio-loop",
   "name": "Moraduccio loop",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:10:48.315Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.087Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 801079,
@@ -233,7 +233,7 @@
       "label": "Moraduccio loop safety information",
       "url": "safety.json",
       "bytes": 2006,
-      "sha256": "3757e3d340cda0821536eb826eff15713f641824044f7bbbd5228da6a0705874"
+      "sha256": "1fe22f7be4156246b3c973c5beabb83c873008e717edb5e4eaac91a365610172"
     }
   ]
 }

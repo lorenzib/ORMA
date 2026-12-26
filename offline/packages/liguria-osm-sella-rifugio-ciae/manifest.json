@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-sella-rifugio-ciae",
   "name": "Sella to Rifugio Ciaè",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:35:14.153Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.988Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 552650,
@@ -233,7 +233,7 @@
       "label": "Sella to Rifugio Ciaè safety information",
       "url": "safety.json",
       "bytes": 2007,
-      "sha256": "a7f1887bec8acab75db11bd102aea4c7fc057d9220bd3bfd1122287a0357ff4b"
+      "sha256": "2c08290b78652f125a07ebfe94e223584bee32e609aaaa0b020b0609f755c450"
     }
   ]
 }

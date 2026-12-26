@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-la-costa-lavaggio",
   "name": "La Costa to Lavaggio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:21:02.117Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.274Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 502150,
@@ -233,7 +233,7 @@
       "label": "La Costa to Lavaggio safety information",
       "url": "safety.json",
       "bytes": 1568,
-      "sha256": "b06f20494882dbe8a082696cbd65f871ce20f005a1365828b3cd42396b021ed2"
+      "sha256": "6a38566551613dc5a0f8087b5d145e1ce37a96cab801f66cf8af0228b7015bdc"
     }
   ]
 }

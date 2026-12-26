@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-lozzole-casetto-di-lozzole",
   "name": "Casetto di Lozzole to Lozzole",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.280Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.541Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 559502,
@@ -233,7 +233,7 @@
       "label": "Casetto di Lozzole to Lozzole safety information",
       "url": "safety.json",
       "bytes": 1776,
-      "sha256": "48b7394c5cd957cea35499e469fbeeceabacb52ee65f5b74845033658c0a903b"
+      "sha256": "3a32cc44625bdb3102158006044972979c146183b1155fddcf8e09c5190b18e6"
     }
   ]
 }

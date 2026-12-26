@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-colle-della-tecchia-passo-della-greppia",
   "name": "Colle della Tecchia to Passo della Greppia",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:39:22.865Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.853Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 285219,
@@ -233,7 +233,7 @@
       "label": "Colle della Tecchia to Passo della Greppia safety information",
       "url": "safety.json",
       "bytes": 1818,
-      "sha256": "953e7fc07a9a55de43c7f2b556aaef2426651e5d25e68ba68a3cdc289e367c8a"
+      "sha256": "25c74e91e699f3b20b046a2ec42d6c6c6c77c2c4fa823506bd75a1cb3e137d66"
     }
   ]
 }

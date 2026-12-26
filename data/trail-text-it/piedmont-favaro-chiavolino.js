@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Favaro, Biella, where waymarked path C26 starts": "Favaro, Biella, dove parte il sentiero C26",
-  "Route map of Chiavolino from Favaro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Favaro a Chiavolino: il tracciato e la salita, disegnati da ORMA",
+  "A hamlet with a bell tower in sunlight below a dark wooded slope": "Una borgata con un campanile al sole sotto un versante boscoso scuro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Favaro (Biella), at about 762 m; there is a car park. The red and white signs for waymarked path C26 start here.": "Parti da Favaro (Biella), a circa 762 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero C26.",
   "Follow the signs for waymarked path C26 to Chiavolino. Come back the same way.": "Segui i segnavia del sentiero C26 fino a Chiavolino. Torna per la stessa via.",
   "Waymarked path C26 signs at Favaro; Chiavolino; back the same way.": "Segnavia del sentiero C26 a Favaro; Chiavolino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Favaro on its hill above Biella, near the walk": "Favaro sulla sua collina sopra Biella, vicino al percorso"
 });

@@ -10,7 +10,7 @@
     "highestPointM": 922,
     "expectedDuration": "2 h 55 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 29
   },
   "trailhead": {
     "lat": 43.478172,
@@ -20,6 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +43,7 @@
   "textIt": {
     "Pomaio to Alpe di Poti": "Da Pomaio all’Alpe di Poti",
     "Pomaio, where path 133 starts": "Pomaio, dove parte il sentiero 133",
-    "About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

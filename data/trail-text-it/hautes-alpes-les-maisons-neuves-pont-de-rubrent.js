@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Pont de Rubrent, Abriès-Ristolas, where the waymarked path starts": "Pont de Rubrent, Abriès-Ristolas, dove parte il sentiero segnato",
-  "A shallow mountain river over pale stones between conifers, with a bare slope behind": "Un fiume di montagna poco profondo tra sassi chiari e conifere, con un pendio brullo sullo sfondo",
+  "Route map of Les Maisons Neuves from Pont de Rubrent: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pont de Rubrent a Les Maisons Neuves: il tracciato e la salita, disegnati da ORMA",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pont de Rubrent (Abriès-Ristolas), at about 1,566 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pont de Rubrent (Abriès-Ristolas), a circa 1.566 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Maisons Neuves. The path climbs about 70 m to Les Maisons Neuves, at about 1,635 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Maisons Neuves. Si sale di circa 70 m fino a Les Maisons Neuves, a circa 1.635 m. Torna per la stessa via.",
   "The waymarked path signs at Pont de Rubrent; Les Maisons Neuves; back the same way.": "Segnavia del sentiero segnato al Pont de Rubrent; Les Maisons Neuves; ritorno per la stessa via.",
-  "The Guil river, near the walk": "Il fiume Guil, vicino al percorso"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

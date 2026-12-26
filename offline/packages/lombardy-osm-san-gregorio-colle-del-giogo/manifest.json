@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-san-gregorio-colle-del-giogo",
   "name": "San Gregorio to Colle del Giogo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:00:08.453Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.064Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 334056,
@@ -233,7 +233,7 @@
       "label": "San Gregorio to Colle del Giogo safety information",
       "url": "safety.json",
       "bytes": 1765,
-      "sha256": "31526725acef5a2f6f35b87673549f78f70a801e7b2b2a95f0296e8a54d5a54d"
+      "sha256": "962298ca1a5ce88796269deae288d6c64d36cb2061b484d1b057c172b822ea8e"
     }
   ]
 }

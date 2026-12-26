@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-benedetto-beverino-loop",
   "name": "San Benedetto to Arzagiola",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:30:26.285Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.066Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1707278,
@@ -233,7 +233,7 @@
       "label": "San Benedetto to Arzagiola safety information",
       "url": "safety.json",
       "bytes": 1581,
-      "sha256": "cbe76dd1162bdd9ef6bb3d32eb72531bc44588a55a996d0c960b00647d7df207"
+      "sha256": "eff40e3a0129a0fe77303ec101ed64f87d888bdfe8c4f47468134b3951077708"
     }
   ]
 }

@@ -1456,11 +1456,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-ca-marsili-terzo-107c": {
-      "hours": 4.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-ca-pavoni-eremo-di-bismantova-697a": {
       "hours": 5.6,
       "noSunShare": 0,
@@ -1611,11 +1606,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-cedrecchia-madonna-dei-fornelli-923": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-cerreto-laghi-round-15917036": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -1731,23 +1721,8 @@
       "noSunShare": 0.21,
       "points": 19
     },
-    "apennines-costolo-rotari-511": {
-      "hours": 5.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-croce-di-petrella-poncema-624a": {
       "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-diga-del-lagastrello-i-ghiaccioni-659": {
-      "hours": 5.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-diga-del-lagastrello-passo-del-lagastrello-109a": {
-      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -1781,11 +1756,6 @@
       "noSunShare": 0.2,
       "points": 20
     },
-    "apennines-fellicarolo-passo-del-colombino-427": {
-      "hours": 5.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-fiumana-mandrioli-di-sopra-269": {
       "hours": 5.9,
       "noSunShare": 0.1,
@@ -1799,11 +1769,6 @@
     "apennines-fontana-della-piazza-di-roncole-frassineto-841b": {
       "hours": 4.6,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "apennines-fontana-moneta-round-13": {
-      "hours": 7.3,
-      "noSunShare": 0,
       "points": 20
     },
     "apennines-fontanachiosa-casaleto-825f": {
@@ -1821,11 +1786,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-forca-ventosola-monte-guaidone-559": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-forcatura-round-216": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -1839,11 +1799,6 @@
     "apennines-gola-della-rossa-valico-colle-di-cupi-107a": {
       "hours": 6.7,
       "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-i-taburri-sella-di-monte-la-piazza-437": {
-      "hours": 4.1,
-      "noSunShare": 0.1,
       "points": 20
     },
     "apennines-il-pittore-rivoloni-10351432": {
@@ -1896,11 +1851,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "apennines-la-verna-chiusi-della-verna-051": {
-      "hours": 8,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-la-villa-round-516": {
       "hours": 8,
       "noSunShare": 0,
@@ -1914,16 +1864,6 @@
     "apennines-lago-cerretano-round-15916940": {
       "hours": 4.8,
       "noSunShare": 0.05,
-      "points": 20
-    },
-    "apennines-lago-della-ninfa-le-polle-475": {
-      "hours": 6.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-lago-della-ninfa-monte-cimone-13": {
-      "hours": 6.4,
-      "noSunShare": 0,
       "points": 20
     },
     "apennines-lago-pontini-verghereto-169": {
@@ -2001,11 +1941,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "apennines-montese-molino-del-paiarolo-440": {
-      "hours": 4.4,
-      "noSunShare": 0.2,
-      "points": 20
-    },
     "apennines-monumento-ai-caduti-monte-maggio-124": {
       "hours": 3.3,
       "noSunShare": 0.2,
@@ -2057,11 +1992,6 @@
       "points": 20
     },
     "apennines-oratorio-del-carmine-valle-di-cacciata-461": {
-      "hours": 6.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-ospitaletto-passo-di-pradarena-643": {
       "hours": 6.2,
       "noSunShare": 0,
       "points": 20
@@ -2151,11 +2081,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-rifugio-cavone-punta-sofia-335": {
-      "hours": 3.1,
-      "noSunShare": 0.2,
-      "points": 20
-    },
     "apennines-rifugio-chiesetta-eremo-di-serrasanta-207": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -2166,19 +2091,9 @@
       "noSunShare": 0,
       "points": 19
     },
-    "apennines-rifugio-ninfa-sestola-6": {
-      "hours": 6.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-rifugio-prato-bovi-casa-valdanda-433": {
       "hours": 6.5,
       "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-rifugio-segavecchia-monteacuto-delle-alpi-113": {
-      "hours": 1.5,
-      "noSunShare": 0.3,
       "points": 20
     },
     "apennines-rifugio-valle-scurosa-forra-lu-bottaone-214": {
@@ -2194,11 +2109,6 @@
     "apennines-rigoso-rifugio-albergo-prato-spilla-703": {
       "hours": 4,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "apennines-rimbocchi-la-verna-053": {
-      "hours": 7,
-      "noSunShare": 0,
       "points": 20
     },
     "apennines-rio-vitoschio-colluccio-230": {
@@ -2321,16 +2231,6 @@
       "noSunShare": 0.2,
       "points": 20
     },
-    "apennines-sassalbo-passo-del-gatto-198": {
-      "hours": 6.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-sassalbo-passo-dell-ospedalaccio-100": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-savini-round-vbt13": {
       "hours": 5.5,
       "noSunShare": 0.05,
@@ -2379,11 +2279,6 @@
     "apennines-tugo-monte-valoria-733": {
       "hours": 6.6,
       "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-val-di-noce-barbamozza-009": {
-      "hours": 5.5,
-      "noSunShare": 0.1,
       "points": 20
     },
     "apennines-valditacca-torrente-cedra-di-trefiumi-pfv": {

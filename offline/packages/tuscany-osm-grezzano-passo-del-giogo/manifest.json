@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-grezzano-passo-del-giogo",
   "name": "Risolaia to Passo del Giogo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.802Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.297Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 748426,
@@ -233,7 +233,7 @@
       "label": "Risolaia to Passo del Giogo safety information",
       "url": "safety.json",
       "bytes": 1741,
-      "sha256": "77d0c2e2b784cc62bc2388047c921956c132ddf1b3b7ec104c970bf1830653cc"
+      "sha256": "a08161f0d9341e004944b33ad4017f16bd905e59ace8e36186b231f3d8fd5092"
     }
   ]
 }
