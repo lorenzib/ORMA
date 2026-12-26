@@ -164,6 +164,16 @@ test('avalanche areas are rebuilt, so a merge takes main\'s and the generate ste
   expect(fs.readFileSync(path.join(ROOT, 'scripts', 'board-batch.js'), 'utf8')).toMatch(/'build:avalanche-regions'/);
 });
 
+test('every file the regional build writes is rebuilt after a merge, the search list too', () => {
+  const source = fs.readFileSync(path.join(ROOT, 'scripts', 'build-regional-runtime-data.js'), 'utf8');
+  const written = [...source.matchAll(/writeFileSync\(\s*path\.join\(root, ((?:'[^']+'(?:, )?)+)\)/g)]
+    .map(match => match[1].split(', ').map(part => part.slice(1, -1)).join('/'));
+  expect(written).toContain('data/search-index.js');
+  for (const file of written) expect(batch.GENERATED).toContain(file);
+  // The generate step runs generate:artifacts, which runs the regional build.
+  expect(require('../package.json').scripts['generate:artifacts']).toContain('build:regional-data');
+});
+
 test('two batches that each add a place to regions-config.js keep both places', () => {
   const { execFileSync } = require('child_process');
   const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'board-batch-places-'));
