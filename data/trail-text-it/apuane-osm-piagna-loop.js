@@ -11,5 +11,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Piagna. The waymarked path starts here: follow its red and white waymarks.": "Parti da Piagna. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path round the loop and back to Piagna.": "Segui i segnavia del sentiero segnato lungo tutto l’anello fino a tornare a Piagna.",
   "The waymarked path waymarks from Piagna; back to Piagna.": "Segnavia del sentiero segnato da Piagna; ritorno a Piagna.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

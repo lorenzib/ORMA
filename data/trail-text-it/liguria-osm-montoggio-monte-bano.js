@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Montoggio, where path 313 starts": "Montoggio, dove parte il sentiero 313",
   "Route map of Montoggio to Monte Bano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montoggio al Monte Bano: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Montoggio. Path 313 starts here: follow its red and white waymarks.": "Parti da Montoggio. Il sentiero 313 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 313 past Valico Monte Bano to Monte Bano. Come back the same way.": "Segui i segnavia del sentiero 313, passando Valico Monte Bano, fino al Monte Bano. Torna per la stessa via.",
   "Path 313 waymarks from Montoggio; Valico Monte Bano; Monte Bano; back the same way.": "Segnavia del sentiero 313 da Montoggio; Valico Monte Bano; Monte Bano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

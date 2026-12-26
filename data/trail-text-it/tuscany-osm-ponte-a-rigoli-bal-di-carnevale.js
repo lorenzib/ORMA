@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Ponte a Rigoli, where path 109A starts": "Ponte a Rigoli, dove parte il sentiero 109A",
   "A wide earth track through a bright green beech forest in spring": "Un’ampia pista di terra in una faggeta verde luminosa in primavera",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ponte a Rigoli. Path 109A starts here: follow its red and white waymarks.": "Parti dal Ponte a Rigoli. Il sentiero 109A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 109A to Bal di Carnevale. Come back the same way.": "Segui i segnavia del sentiero 109A fino a Bal di Carnevale. Torna per la stessa via.",
   "Path 109A waymarks from Ponte a Rigoli; Bal di Carnevale; back the same way.": "Segnavia del sentiero 109A dal Ponte a Rigoli; Bal di Carnevale; ritorno per la stessa via.",
-  "The track through the beech forest towards Bal di Carnevale": "La pista nella faggeta verso Bal di Carnevale"
+  "The track through the beech forest towards Bal di Carnevale": "La pista nella faggeta verso Bal di Carnevale",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

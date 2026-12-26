@@ -9,9 +9,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "San Carlo di Cese, where path 204 starts": "San Carlo di Cese, dove parte il sentiero 204",
   "A rounded hill with a rocky top above wooded slopes and a green hillside": "Un monte arrotondato con la sommità rocciosa sopra versanti boscosi e un pendio verde",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Carlo di Cese. Path 204 starts here: follow its red and white waymarks.": "Parti da San Carlo di Cese. Il sentiero 204 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 204 to Monte Proratado. Come back the same way.": "Segui i segnavia del sentiero 204 fino al Monte Proratado. Torna per la stessa via.",
   "Path 204 waymarks from San Carlo di Cese; Monte Proratado; back the same way.": "Segnavia del sentiero 204 da San Carlo di Cese; Monte Proratado; ritorno per la stessa via.",
-  "Monte Proratado, the hill the walk reaches": "Il Monte Proratado, la cima che il percorso raggiunge"
+  "Monte Proratado, the hill the walk reaches": "Il Monte Proratado, la cima che il percorso raggiunge",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

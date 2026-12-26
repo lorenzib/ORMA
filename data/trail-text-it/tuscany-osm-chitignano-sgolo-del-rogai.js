@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Chitignano, where path 028 starts": "Chitignano, dove parte il sentiero 028",
   "Route map of Chitignano to Sgolo del Rogai: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chitignano a Sgolo del Rogai: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Chitignano. Path 028 starts here: follow its red and white waymarks.": "Parti da Chitignano. Il sentiero 028 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 028 to Sgolo del Rogai. Come back the same way.": "Segui i segnavia del sentiero 028 fino a Sgolo del Rogai. Torna per la stessa via.",
   "Path 028 waymarks from Chitignano; Sgolo del Rogai; back the same way.": "Segnavia del sentiero 028 da Chitignano; Sgolo del Rogai; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

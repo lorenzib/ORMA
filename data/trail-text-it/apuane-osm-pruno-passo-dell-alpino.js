@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Pruno, where path 122 starts": "Pruno, dove parte il sentiero 122",
   "A stone village among woods below a long rocky mountain ridge": "Un paese in pietra tra i boschi, sotto una lunga cresta rocciosa",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Pruno. Path 122 starts here: follow its red and white waymarks.": "Parti da Pruno. Il sentiero 122 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 122 to Passo dell’Alpino. Come back the same way.": "Segui i segnavia del sentiero 122 fino al Passo dell’Alpino. Torna per la stessa via.",
   "Path 122 waymarks from Pruno; Passo dell’Alpino; back the same way.": "Segnavia del sentiero 122 da Pruno; Passo dell’Alpino; ritorno per la stessa via.",
-  "Pruno below the Apuan Alps, near the walk": "Pruno sotto le Alpi Apuane, vicino al percorso"
+  "Pruno below the Apuan Alps, near the walk": "Pruno sotto le Alpi Apuane, vicino al percorso",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

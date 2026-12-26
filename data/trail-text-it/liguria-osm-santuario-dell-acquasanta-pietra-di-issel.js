@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Santuario dell’Acquasanta, where path 229 starts": "Santuario dell’Acquasanta, dove parte il sentiero 229",
   "Route map of Santuario dell’Acquasanta to Pietra di Issel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santuario dell’Acquasanta alla Pietra di Issel: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Santuario dell’Acquasanta. Path 229 starts here: follow its red and white waymarks.": "Parti dal Santuario dell’Acquasanta. Il sentiero 229 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 229 to Pietra di Issel. Come back the same way.": "Segui i segnavia del sentiero 229 fino alla Pietra di Issel. Torna per la stessa via.",
   "Path 229 waymarks from Santuario dell’Acquasanta; Pietra di Issel; back the same way.": "Segnavia del sentiero 229 dal Santuario dell’Acquasanta; Pietra di Issel; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

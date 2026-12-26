@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Molino Valittoli, where path 922 starts": "Molino Valittoli, dove parte il sentiero 922",
   "Route map of Molino Valittoli to Colla del Pretagnolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Molino Valittoli alla Colla del Pretagnolo: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Molino Valittoli. Path 922 starts here: follow its red and white waymarks.": "Parti da Molino Valittoli. Il sentiero 922 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 922 to Colla del Pretagnolo. Come back the same way.": "Segui i segnavia del sentiero 922 fino alla Colla del Pretagnolo. Torna per la stessa via.",
   "Path 922 waymarks from Molino Valittoli; Colla del Pretagnolo; back the same way.": "Segnavia del sentiero 922 da Molino Valittoli; Colla del Pretagnolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

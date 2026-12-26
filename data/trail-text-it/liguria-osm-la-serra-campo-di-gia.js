@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "La Serra, where path 426 starts": "La Serra, dove parte il sentiero 426",
   "A seaside town and its castle beside a blue gulf, seen from green hills.": "Un paese di mare con il suo castello su un golfo azzurro, visto dalle colline verdi.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at La Serra. Path 426 starts here: follow its red and white waymarks.": "Parti da La Serra. Il sentiero 426 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 426 to Campo di Già. Come back the same way.": "Segui i segnavia del sentiero 426 fino al Campo di Già. Torna per la stessa via.",
   "Path 426 waymarks from La Serra; Campo di Già; back the same way.": "Segnavia del sentiero 426 da La Serra; Campo di Già; ritorno per la stessa via.",
-  "Lerici and San Terenzo on the gulf, near the walk": "Lerici e San Terenzo affacciate sul golfo, vicino al percorso"
+  "Lerici and San Terenzo on the gulf, near the walk": "Lerici e San Terenzo affacciate sul golfo, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

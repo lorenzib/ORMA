@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Sella, where path 353C starts": "Sella, dove parte il sentiero 353C",
   "Route map of Sella to Rifugio Ciaè: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sella al Rifugio Ciaè: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Sella. Path 353C starts here: follow its red and white waymarks.": "Parti dalla Sella. Il sentiero 353C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 353C to Rifugio Ciaè. Come back the same way.": "Segui i segnavia del sentiero 353C fino al Rifugio Ciaè. Torna per la stessa via.",
   "Path 353C waymarks from Sella; Rifugio Ciaè; back the same way.": "Segnavia del sentiero 353C dalla Sella; Rifugio Ciaè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

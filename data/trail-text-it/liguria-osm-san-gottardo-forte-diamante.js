@@ -7,9 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "San Gottardo, where path 307 starts": "San Gottardo, dove parte il sentiero 307",
   "A cobbled mule track along a grassy ridge with wooded valleys below": "Una mulattiera acciottolata lungo un crinale erboso con valli boscose sotto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Gottardo. Path 307 starts here: follow its red and white waymarks.": "Parti da San Gottardo. Il sentiero 307 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 307 past Passo Giandino to Forte Diamante. Come back the same way.": "Segui i segnavia del sentiero 307, passando Passo Giandino, fino al Forte Diamante. Torna per la stessa via.",
   "Path 307 waymarks from San Gottardo; Passo Giandino; Forte Diamante; back the same way.": "Segnavia del sentiero 307 da San Gottardo; Passo Giandino; Forte Diamante; ritorno per la stessa via.",
-  "The old paved track up to Forte Diamante": "La vecchia mulattiera lastricata verso il Forte Diamante"
+  "The old paved track up to Forte Diamante": "La vecchia mulattiera lastricata verso il Forte Diamante",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

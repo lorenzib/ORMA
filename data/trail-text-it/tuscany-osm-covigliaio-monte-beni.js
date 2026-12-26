@@ -11,5 +11,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Covigliaio. Path 735 starts here: follow its red and white waymarks.": "Parti da Covigliaio. Il sentiero 735 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 735 to Monte Beni. Come back the same way.": "Segui i segnavia del sentiero 735 fino al Monte Beni. Torna per la stessa via.",
   "Path 735 waymarks from Covigliaio; Monte Beni; back the same way.": "Segnavia del sentiero 735 da Covigliaio; Monte Beni; ritorno per la stessa via.",
-  "Monte Beni seen from Monte Canda, the hill the walk climbs": "Il Monte Beni visto dal Monte Canda, il monte su cui sale il percorso"
+  "Monte Beni seen from Monte Canda, the hill the walk climbs": "Il Monte Beni visto dal Monte Canda, il monte su cui sale il percorso",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

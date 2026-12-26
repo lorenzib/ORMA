@@ -12,5 +12,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Parazzuolo. Path 257C starts here: follow its red and white waymarks.": "Parti da Parazzuolo. Il sentiero 257C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 257C to Monte Ramaceto. Come back the same way.": "Segui i segnavia del sentiero 257C fino al Monte Ramaceto. Torna per la stessa via.",
   "Path 257C waymarks from Parazzuolo; Monte Ramaceto; back the same way.": "Segnavia del sentiero 257C da Parazzuolo; Monte Ramaceto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

@@ -11,5 +11,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Il Melo (Località Casetta). Path 288 starts here: follow its red and white waymarks.": "Parti da Il Melo (Località Casetta). Il sentiero 288 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 288 to Monte Lancino. Come back the same way.": "Segui i segnavia del sentiero 288 fino al Monte Lancino. Torna per la stessa via.",
   "Path 288 waymarks from Il Melo (Località Casetta); Monte Lancino; back the same way.": "Segnavia del sentiero 288 da Il Melo (Località Casetta); Monte Lancino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

@@ -11,5 +11,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Tonno. Path 608 starts here: follow its red and white waymarks.": "Parti da Tonno. Il sentiero 608 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 608 to Monte Buio. Come back the same way.": "Segui i segnavia del sentiero 608 fino al Monte Buio. Torna per la stessa via.",
   "Path 608 waymarks from Tonno; Monte Buio; back the same way.": "Segnavia del sentiero 608 da Tonno; Monte Buio; ritorno per la stessa via.",
-  "Tonno in the Valbrevenna": "Tonno in Valbrevenna"
+  "Tonno in the Valbrevenna": "Tonno in Valbrevenna",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

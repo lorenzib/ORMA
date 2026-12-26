@@ -7,9 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Castellaro, where path 253 starts": "Castellaro, dove parte il sentiero 253",
   "Route map of Monte Sette Fontane loop from Castellaro: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Monte Sette Fontane da Castellaro: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Castellaro. Path 253 starts here: follow its red and white waymarks.": "Parti dal Castellaro. Il sentiero 253 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 253 round the loop and back to Castellaro.": "Segui i segnavia del sentiero 253 lungo tutto l’anello fino a tornare al Castellaro.",
   "Path 253 waymarks from Castellaro; back to Castellaro.": "Segnavia del sentiero 253 dal Castellaro; ritorno al Castellaro.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

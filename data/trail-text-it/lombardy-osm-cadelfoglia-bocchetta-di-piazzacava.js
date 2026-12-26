@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Cadelfoglia, where path 592E starts": "Cadelfoglia, dove parte il sentiero 592E",
   "Route map of Cadelfoglia to Bocchetta di Piazzacava: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cadelfoglia alla Bocchetta di Piazzacava: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cadelfoglia. Path 592E starts here: follow its red and white waymarks.": "Parti da Cadelfoglia. Il sentiero 592E parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 592E to Bocchetta di Piazzacava. Come back the same way.": "Segui i segnavia del sentiero 592E fino alla Bocchetta di Piazzacava. Torna per la stessa via.",
   "Path 592E waymarks from Cadelfoglia; Bocchetta di Piazzacava; back the same way.": "Segnavia del sentiero 592E da Cadelfoglia; Bocchetta di Piazzacava; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

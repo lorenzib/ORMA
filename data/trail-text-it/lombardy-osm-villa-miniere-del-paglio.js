@@ -7,9 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Miniere del Paglio, where path 599L starts": "Miniere del Paglio, dove parte il sentiero 599L",
   "Route map of Miniere del Paglio to Villa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Miniere del Paglio a Villa: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Miniere del Paglio. Path 599L starts here: follow its red and white waymarks.": "Parti da Miniere del Paglio. Il sentiero 599L parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 599L to Villa. Come back the same way.": "Segui i segnavia del sentiero 599L fino a Villa. Torna per la stessa via.",
   "Path 599L waymarks from Miniere del Paglio; Villa; back the same way.": "Segnavia del sentiero 599L da Miniere del Paglio; Villa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

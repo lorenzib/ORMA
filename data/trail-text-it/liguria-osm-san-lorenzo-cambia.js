@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Cambia, where path 417 starts": "Cambia, dove parte il sentiero 417",
   "Route map of Cambia to San Lorenzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cambia a San Lorenzo: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Cambia. Path 417 starts here: follow its red and white waymarks.": "Parti da Cambia. Il sentiero 417 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 417 to San Lorenzo. Come back the same way.": "Segui i segnavia del sentiero 417 fino a San Lorenzo. Torna per la stessa via.",
   "Path 417 waymarks from Cambia; San Lorenzo; back the same way.": "Segnavia del sentiero 417 da Cambia; San Lorenzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

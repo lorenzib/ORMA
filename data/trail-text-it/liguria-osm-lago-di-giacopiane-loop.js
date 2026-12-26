@@ -7,9 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Lago di Giacopiane, where path 358 starts": "Lago di Giacopiane, dove parte il sentiero 358",
   "A calm blue-green lake with low grassy hills on the far shore": "Un lago calmo verde-azzurro con basse colline erbose sulla riva opposta",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Lago di Giacopiane. Path 358 starts here: follow its red and white waymarks.": "Parti dal Lago di Giacopiane. Il sentiero 358 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 358 round the loop and back to Lago di Giacopiane.": "Segui i segnavia del sentiero 358 lungo tutto l’anello fino a tornare al Lago di Giacopiane.",
   "Path 358 waymarks from Lago di Giacopiane; back to Lago di Giacopiane.": "Segnavia del sentiero 358 dal Lago di Giacopiane; ritorno al Lago di Giacopiane.",
-  "Lago di Giacopiane, near the walk": "Il Lago di Giacopiane, vicino al percorso"
+  "Lago di Giacopiane, near the walk": "Il Lago di Giacopiane, vicino al percorso",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Gattaiola, where path 108 starts": "Gattaiola, dove parte il sentiero 108",
   "Route map of Gattaiola to Quattro Venti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gattaiola a Quattro Venti: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Gattaiola. Path 108 starts here: follow its red and white waymarks.": "Parti da Gattaiola. Il sentiero 108 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 108 to Quattro Venti. Come back the same way.": "Segui i segnavia del sentiero 108 fino a Quattro Venti. Torna per la stessa via.",
   "Path 108 waymarks from Gattaiola; Quattro Venti; back the same way.": "Segnavia del sentiero 108 da Gattaiola; Quattro Venti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

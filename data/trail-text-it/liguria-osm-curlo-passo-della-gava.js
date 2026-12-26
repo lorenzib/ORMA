@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Curlo, where path 117 starts": "Curlo, dove parte il sentiero 117",
   "Route map of Curlo to Passo della Gava: its line and its climb, drawn by ORMA": "Mappa del percorso Da Curlo al Passo della Gava: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Curlo. Path 117 starts here: follow its red and white waymarks.": "Parti da Curlo. Il sentiero 117 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 117 to Passo della Gava. Come back the same way.": "Segui i segnavia del sentiero 117 fino al Passo della Gava. Torna per la stessa via.",
   "Path 117 waymarks from Curlo; Passo della Gava; back the same way.": "Segnavia del sentiero 117 da Curlo; Passo della Gava; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

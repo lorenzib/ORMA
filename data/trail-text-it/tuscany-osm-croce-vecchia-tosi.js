@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Croce Vecchia, where path 907 starts": "Croce Vecchia, dove parte il sentiero 907",
   "Sunlight falls between tall straight trunks onto a forest floor covered in brown leaves.": "La luce del sole filtra tra tronchi alti e dritti su un sottobosco coperto di foglie brune.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Croce Vecchia. Path 907 starts here: follow its red and white waymarks.": "Parti dalla Croce Vecchia. Il sentiero 907 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 907 to San Miniato in Alpe. Come back the same way.": "Segui i segnavia del sentiero 907 fino a San Miniato in Alpe. Torna per la stessa via.",
   "Path 907 waymarks from Croce Vecchia; San Miniato in Alpe; back the same way.": "Segnavia del sentiero 907 dalla Croce Vecchia; San Miniato in Alpe; ritorno per la stessa via.",
-  "The Sant’Antonio forest at Vallombrosa, near the walk": "Il bosco di Sant’Antonio a Vallombrosa, vicino al percorso"
+  "The Sant’Antonio forest at Vallombrosa, near the walk": "Il bosco di Sant’Antonio a Vallombrosa, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

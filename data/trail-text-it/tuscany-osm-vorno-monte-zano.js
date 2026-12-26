@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Vorno, where path 126 starts": "Vorno, dove parte il sentiero 126",
   "Route map of Vorno to Monte Zano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vorno al Monte Zano: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vorno. Path 126 starts here: follow its red and white waymarks.": "Parti da Vorno. Il sentiero 126 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 126 to Monte Zano. Come back the same way.": "Segui i segnavia del sentiero 126 fino al Monte Zano. Torna per la stessa via.",
   "Path 126 waymarks from Vorno; Monte Zano; back the same way.": "Segnavia del sentiero 126 da Vorno; Monte Zano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

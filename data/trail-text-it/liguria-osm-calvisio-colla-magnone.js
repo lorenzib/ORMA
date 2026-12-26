@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Calvisio, where path 421 starts": "Calvisio, dove parte il sentiero 421",
   "A mossy arched stone bridge half hidden by green vegetation": "Un ponte ad arco in pietra coperto di muschio, mezzo nascosto dalla vegetazione",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Calvisio. Path 421 starts here: follow its red and white waymarks.": "Parti da Calvisio. Il sentiero 421 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 421 to Colla Magnone. Come back the same way.": "Segui i segnavia del sentiero 421 fino alla Colla Magnone. Torna per la stessa via.",
   "Path 421 waymarks from Calvisio; Colla Magnone; back the same way.": "Segnavia del sentiero 421 da Calvisio; Colla Magnone; ritorno per la stessa via.",
-  "The old Ponte dell’Acqua in the Val Ponci, on the walk": "L’antico Ponte dell’Acqua in Val Ponci, sulla passeggiata"
+  "The old Ponte dell’Acqua in the Val Ponci, on the walk": "L’antico Ponte dell’Acqua in Val Ponci, sulla passeggiata",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

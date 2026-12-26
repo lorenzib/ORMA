@@ -13,5 +13,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Santo Stefano d’Aveto. Path 307 starts here: follow its red and white waymarks.": "Parti da Santo Stefano d’Aveto. Il sentiero 307 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 307 to Monte Roncalla. Come back the same way.": "Segui i segnavia del sentiero 307 fino al Monte Roncalla. Torna per la stessa via.",
   "Path 307 waymarks from Santo Stefano d’Aveto; Monte Roncalla; back the same way.": "Segnavia del sentiero 307 da Santo Stefano d’Aveto; Monte Roncalla; ritorno per la stessa via.",
-  "Monte Groppo Rosso, the rocky peak near the walk": "Il Monte Groppo Rosso, la cima rocciosa vicino al percorso"
+  "Monte Groppo Rosso, the rocky peak near the walk": "Il Monte Groppo Rosso, la cima rocciosa vicino al percorso",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

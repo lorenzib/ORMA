@@ -29,7 +29,7 @@
    "path": 2024,
    "T2": 1818
   },
-  "shade": 50,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -50,7 +50,8 @@
   "parkNames": [],
   "pageName": "350C: Cabanne – Passo del Bozale",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-cerisola-lago-delle-lame",
@@ -82,7 +83,7 @@
    "paved_foot": 45,
    "lane": 85
   },
-  "shade": 50,
+  "shade": 40,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -103,7 +104,8 @@
   "parkNames": [],
   "pageName": "301C: Cascata della Ravezza – Lago delle Lame",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-bormida-madonna-della-neve",
@@ -136,7 +138,7 @@
    "T2": 1838,
    "lane": 194
   },
-  "shade": 50,
+  "shade": 92,
   "via": [
    "Via della Regina"
   ],
@@ -159,7 +161,8 @@
   "parkNames": [],
   "pageName": "456: Bormida – Madonna della Neve",
   "more": [],
-  "keeperBy": "dal Comune di Bormida"
+  "keeperBy": "dal Comune di Bormida",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-san-carlo-di-cese-monte-proratado",
@@ -200,7 +203,7 @@
    "path": 2532,
    "T2": 321
   },
-  "shade": 50,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -221,7 +224,8 @@
   "parkNames": [],
   "pageName": "204: San Carlo di Cese – Monte Proratado",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-montoggio-casa-teitin",
@@ -253,7 +257,7 @@
    "T2": 3093,
    "path": 2999
   },
-  "shade": 50,
+  "shade": 92,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -274,7 +278,8 @@
   "parkNames": [],
   "pageName": "QZ4: Montoggio – Casa Teitin",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-pian-sottano-tre-abeti",
@@ -312,7 +317,7 @@
    "path": 1619,
    "T2": 1004
   },
-  "shade": 50,
+  "shade": 76,
   "via": [
    "Delfini"
   ],
@@ -335,7 +340,8 @@
   "parkNames": [],
   "pageName": "458C: Pian Sottano – Tre Abeti",
   "more": [],
-  "keeperBy": "dal Comune di Bormida"
+  "keeperBy": "dal Comune di Bormida",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-san-martino-di-paravanico-colle-canile",
@@ -379,7 +385,7 @@
    "path": 3277,
    "unpaved": 410
   },
-  "shade": 50,
+  "shade": 57,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -400,7 +406,8 @@
   "parkNames": [],
   "pageName": "254C: San Martino di Paravanico – Colle Canile",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-ronco-scrivia-monte-reale",
@@ -444,7 +451,7 @@
    "footway": 23,
    "tunnel": 20
   },
-  "shade": 50,
+  "shade": 67,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -465,7 +472,8 @@
   "parkNames": [],
   "pageName": "506: Ronco Scrivia – Monte Reale",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-giogo-di-toirano-bardineto",
@@ -506,7 +514,7 @@
     "SP60"
    ]
   },
-  "shade": 50,
+  "shade": 67,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -527,7 +535,8 @@
   "parkNames": [],
   "pageName": "355C: Giogo di Toirano – Bardineto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-quinto-monte-fasce",
@@ -563,7 +572,7 @@
    "path": 3639,
    "T2": 3393
   },
-  "shade": 50,
+  "shade": 27,
   "via": [],
   "seq": [
    "Crocefisso in Metallo"
@@ -588,7 +597,8 @@
   "parkNames": [],
   "pageName": "405: Quinto – Monte Fasce",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-mallare-colla-di-san-giacomo",
@@ -618,7 +628,7 @@
    "lane": 1364,
    "track": 3557
   },
-  "shade": 50,
+  "shade": 42,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -639,7 +649,8 @@
   "parkNames": [],
   "pageName": "460C: Mallare – Colla di San Giacomo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-campo-ligure-monte-bellavista",
@@ -670,7 +681,7 @@
    "path": 1753,
    "T2": 1753
   },
-  "shade": 50,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -691,7 +702,8 @@
   "parkNames": [],
   "pageName": "207C: Campo Ligure – Monte Bellavista",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-ponteacqua-pian-di-reste",
@@ -726,7 +738,7 @@
    "footway": 45,
    "track": 497
   },
-  "shade": 50,
+  "shade": 48,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -747,7 +759,8 @@
   "parkNames": [],
   "pageName": "222: Ponte dell’Acqua – Pian di Reste",
   "more": [],
-  "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)"
+  "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-case-peroni-colli-di-valletti",
@@ -783,7 +796,7 @@
    ],
    "lane": 1203
   },
-  "shade": 50,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -804,7 +817,8 @@
   "parkNames": [],
   "pageName": "611: Case Peroni – Colli di Valletti",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-evigno-la-colla",
@@ -843,7 +857,7 @@
    "path": 1501,
    "T3": 21
   },
-  "shade": 50,
+  "shade": 67,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -864,7 +878,8 @@
   "parkNames": [],
   "pageName": "213: Evigno – La Colla",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-bastia-bric-ciappe-loop",
@@ -902,7 +917,7 @@
   "ground": {
    "path": 2679
   },
-  "shade": 50,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -923,7 +938,8 @@
   "pageName": "501C: Bastia – Sella ovest del Bric Ciappe",
   "more": [],
   "keeperBy": "dall’Ente Parco Antola",
-  "slug": "bastia-to-bric-delle-ciappe"
+  "slug": "bastia-to-bric-delle-ciappe",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-sottocolle-bragalla",
@@ -957,7 +973,7 @@
    "track": 192,
    "lane": 429
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [
    "Colla di Mea"
@@ -983,7 +999,8 @@
   "pageName": "401C: Sottocolle – Bragalla",
   "more": [],
   "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
-  "itName": "Dal Passo della Scoffera a Bragalla"
+  "itName": "Dal Passo della Scoffera a Bragalla",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-nervi-monte-cordona",
@@ -1023,7 +1040,7 @@
    "T2": 3378,
    "path": 3639
   },
-  "shade": 50,
+  "shade": 29,
   "via": [],
   "seq": [
    "Passo La Crocetta"
@@ -1048,7 +1065,8 @@
   "parkNames": [],
   "pageName": "406: Nervi – Monte Cordona",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-pannesi-colle-del-bado",
@@ -1079,7 +1097,7 @@
    "path": 1104,
    "T2": 1059
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1100,7 +1118,8 @@
   "parkNames": [],
   "pageName": "418: Pannesi – Monte Bado",
   "more": [],
-  "keeperBy": "dal Comune di Lumarzo"
+  "keeperBy": "dal Comune di Lumarzo",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-lisorno-groppo",
@@ -1132,7 +1151,7 @@
    "unpaved": 2955,
    "lane": 139
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1153,7 +1172,8 @@
   "parkNames": [],
   "pageName": "117C: Lisorno – Groppo",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-masone-pratorondanino",
@@ -1192,7 +1212,7 @@
    "track": 2144,
    "T2": 83
   },
-  "shade": 50,
+  "shade": 73,
   "via": [
    "Passo della Scisa"
   ],
@@ -1215,7 +1235,8 @@
   "parkNames": [],
   "pageName": "218: Masone – Pratorondanino",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-curlo-passo-della-gava",
@@ -1256,7 +1277,7 @@
    "T2": 355,
    "path": 259
   },
-  "shade": 50,
+  "shade": 23,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1277,7 +1298,8 @@
   "parkNames": [],
   "pageName": "117: Curlo – Passo della Gava",
   "more": [],
-  "keeperBy": "dall’Ente Parco del Beigua"
+  "keeperBy": "dall’Ente Parco del Beigua",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-dolceacqua-cima-tramontina",
@@ -1323,7 +1345,7 @@
    "path": 3822,
    "T2": 2991
   },
-  "shade": 50,
+  "shade": 34,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1344,7 +1366,8 @@
   "parkNames": [],
   "pageName": "103: Dolceacqua – Cima Tramontina",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-san-pietro-di-masone-sella-ovest-del-bric-del-terma",
@@ -1376,7 +1399,7 @@
    "track": 57,
    "T2": 1062
   },
-  "shade": 50,
+  "shade": 57,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1397,7 +1420,8 @@
   "parkNames": [],
   "pageName": "209C: San Pietro di Masone – Sella Ovest Bric del Terma",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-casali-prato",
@@ -1432,7 +1456,7 @@
    "road": 20,
    "T2": 2089
   },
-  "shade": 50,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1453,7 +1477,8 @@
   "parkNames": [],
   "pageName": "407: Casali – Prato",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-pra-cappellina-baiarda",
@@ -1492,7 +1517,7 @@
    "steps": 370,
    "footway": 17
   },
-  "shade": 50,
+  "shade": 13,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1513,7 +1538,8 @@
   "parkNames": [],
   "pageName": "225: Cappellina Baiarda – Prà",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-cascina-gargassina-monte-calvo",
@@ -1554,7 +1580,7 @@
    "path": 4931,
    "T2": 4742
   },
-  "shade": 50,
+  "shade": 53,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1575,7 +1601,8 @@
   "parkNames": [],
   "pageName": "108: Cascina Gargassina (Rossiglione) – Monte Calvo",
   "more": [],
-  "keeperBy": "dall’Ente Parco del Beigua"
+  "keeperBy": "dall’Ente Parco del Beigua",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-valico-della-foce-grata",
@@ -1606,7 +1633,7 @@
    "track": 348,
    "path": 764
   },
-  "shade": 50,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1627,7 +1654,8 @@
   "parkNames": [],
   "pageName": "623C: Valico della Foce – Grata",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-acquasanta-cappellina-baiarda",
@@ -1664,7 +1692,7 @@
    "path": 2610,
    "T2": 1439
   },
-  "shade": 50,
+  "shade": 18,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1685,7 +1713,8 @@
   "parkNames": [],
   "pageName": "224: Stazione FS Acquasanta – Cappellina Baiarda",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-pignone-prato-di-corno",
@@ -1720,7 +1749,7 @@
   "ground": {
    "path": 3379
   },
-  "shade": 50,
+  "shade": 100,
   "via": [
    "Monte Castellaro",
    "Monte Cravadora"
@@ -1744,7 +1773,8 @@
   "parkNames": [],
   "pageName": "556: Pignone – Prato di Corno",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-acquabianca-ca-batin",
@@ -1785,7 +1815,7 @@
    "track": 907,
    "path": 592
   },
-  "shade": 50,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1806,7 +1836,8 @@
   "parkNames": [],
   "pageName": "605C: Acquabianca – Ca’ Batin",
   "more": [],
-  "keeperBy": "dal Comune di Urbe"
+  "keeperBy": "dal Comune di Urbe",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-beverone-rocchetta-vara",
@@ -1836,7 +1867,7 @@
    "lane": 17,
    "track": 3633
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1857,7 +1888,8 @@
   "parkNames": [],
   "pageName": "157: Beverone – Rocchetta Vara",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-l-ago-monte-pistone-loop",
@@ -1888,7 +1920,7 @@
    "track": 188,
    "path": 3359
   },
-  "shade": 50,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1909,7 +1941,8 @@
   "pageName": "547: L’Ago – Monte Pistone",
   "more": [],
   "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
-  "slug": "l-ago-to-monte-pistone"
+  "slug": "l-ago-to-monte-pistone",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-roviasca-colle-del-termine",
@@ -1944,7 +1977,7 @@
    "path": 1357,
    "T2": 1357
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [
    "Colla del Termine"
@@ -1969,7 +2002,8 @@
   "parkNames": [],
   "pageName": "461C: Roviasca – Colle del Termine",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-terisso-gambatesa",
@@ -2012,7 +2046,7 @@
    "lane": 284,
    "track": 1217
   },
-  "shade": 50,
+  "shade": 59,
   "via": [
    "Pontori"
   ],
@@ -2035,7 +2069,8 @@
   "parkNames": [],
   "pageName": "311: Terisso – Gambatesa",
   "more": [],
-  "keeperBy": "dall’Ente Parco dell’Aveto"
+  "keeperBy": "dall’Ente Parco dell’Aveto",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-roviasca-colle-del-baraccone",
@@ -2069,7 +2104,7 @@
    "footway": 15,
    "path": 955
   },
-  "shade": 50,
+  "shade": 58,
   "via": [],
   "seq": [
    "Passo Baraccone"
@@ -2094,7 +2129,8 @@
   "parkNames": [],
   "pageName": "462C: Roviasca – Colle del Baraccone",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-codeglia-monte-bermego",
@@ -2130,7 +2166,7 @@
    "path": 1653,
    "T2": 978
   },
-  "shade": 50,
+  "shade": 92,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2151,7 +2187,8 @@
   "parkNames": [],
   "pageName": "567: Codeglia – Monte Bermego",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-san-giacomo-costa-di-san-giacomo",
@@ -2183,7 +2220,7 @@
    "T2": 846,
    "lane": 414
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2204,7 +2241,8 @@
   "parkNames": [],
   "pageName": "428: San Giacomo – Costa di San Giacomo",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-viga-molino-acerbi",
@@ -2235,7 +2273,7 @@
    "T2": 268,
    "track": 226
   },
-  "shade": 50,
+  "shade": 85,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2256,7 +2294,8 @@
   "parkNames": [],
   "pageName": "134C: Vigà – Molino Acerbi",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo",
@@ -2287,7 +2326,7 @@
    "path": 1899,
    "T2": 1899
   },
-  "shade": 50,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2308,7 +2347,8 @@
   "parkNames": [],
   "pageName": "211C: Passo dei Giovi – Pendici W Bric Montaldo",
   "more": [],
-  "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)"
+  "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-corniglia-la-cigoletta",
@@ -2350,7 +2390,7 @@
     "SP51"
    ]
   },
-  "shade": 50,
+  "shade": 76,
   "via": [
    "C.se Pianca"
   ],
@@ -2373,7 +2413,8 @@
   "parkNames": [],
   "pageName": "587: Corniglia – La Cigoletta",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-san-gottardo-forte-diamante",
@@ -2406,7 +2447,7 @@
    "footway": 94,
    "path": 3763
   },
-  "shade": 50,
+  "shade": 24,
   "via": [],
   "seq": [
    "Passo Giandino"
@@ -2431,7 +2472,8 @@
   "parkNames": [],
   "pageName": "307: San Gottardo – Forte Diamante",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-castiglione-chiavarese-santuario-di-velva",
@@ -2464,7 +2506,7 @@
    "path": 1699,
    "T2": 704
   },
-  "shade": 50,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2485,7 +2527,8 @@
   "parkNames": [],
   "pageName": "422: Castiglione Chiavarese – Santuario di Velva",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-piano-orizzontale-dei-giovi-bric-montaldo",
@@ -2521,7 +2564,7 @@
    "paved_foot": 130,
    "track": 644
   },
-  "shade": 50,
+  "shade": 59,
   "via": [
    "Fumeri",
    "Scala Santa"
@@ -2545,7 +2588,8 @@
   "parkNames": [],
   "pageName": "223: Piano Orizzontale dei Giovi – Pendici W Bric Montaldo",
   "more": [],
-  "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)"
+  "keeperBy": "dalla Federazione Italiana Escursionismo (FIE)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-levanto-campodonia",
@@ -2577,7 +2621,7 @@
    "track": 1050,
    "T2": 2224
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2598,7 +2642,8 @@
   "parkNames": [],
   "pageName": "575: Case Campodomini – Levanto",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-roviasca-cascina-sarasino",
@@ -2631,7 +2676,7 @@
    "lane": 73,
    "path": 2040
   },
-  "shade": 50,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2652,7 +2697,8 @@
   "parkNames": [],
   "pageName": "463C: Roviasca – Cascina Sarasino",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-foce-di-vaggi-colle-gruzze",
@@ -2692,7 +2738,7 @@
     "SS1"
    ]
   },
-  "shade": 50,
+  "shade": 43,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2713,7 +2759,8 @@
   "parkNames": [],
   "pageName": "631: Foce di Vaggi – Colle Gruzze",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-san-rocco-pietre-strette",
@@ -2754,7 +2801,7 @@
    "footway": 229,
    "path": 3349
   },
-  "shade": 50,
+  "shade": 83,
   "via": [
    "Monte Portofino"
   ],
@@ -2777,7 +2824,8 @@
   "parkNames": [],
   "pageName": "103: San Rocco – Pietre Strette",
   "more": [],
-  "keeperBy": "dall’Ente Parco di Portofino"
+  "keeperBy": "dall’Ente Parco di Portofino",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-torre-di-vobbia-castello-della-pietra",
@@ -2819,7 +2867,7 @@
    "T2": 4039,
    "steps": 8
   },
-  "shade": 50,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2840,6 +2888,7 @@
   "parkNames": [],
   "pageName": "503: Torre di Vobbia – Castello della Pietra",
   "more": [],
-  "keeperBy": "dall’Ente Parco Antola"
+  "keeperBy": "dall’Ente Parco Antola",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

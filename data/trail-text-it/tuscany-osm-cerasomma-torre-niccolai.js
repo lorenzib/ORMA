@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Cerasomma, where path 104 starts": "Cerasomma, dove parte il sentiero 104",
   "A ruined stone tower among green woods, with a second tower on a far ridge.": "Una torre in pietra diroccata tra il verde, con una seconda torre su un crinale lontano.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Cerasomma. Path 104 starts here: follow its red and white waymarks.": "Parti da Cerasomma. Il sentiero 104 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 104 to Torre Niccolai. Come back the same way.": "Segui i segnavia del sentiero 104 fino alla Torre Niccolai. Torna per la stessa via.",
   "Path 104 waymarks from Cerasomma; Torre Niccolai; back the same way.": "Segnavia del sentiero 104 da Cerasomma; Torre Niccolai; ritorno per la stessa via.",
-  "Torre Niccolai and the wooded hills near Ripafratta, near the walk": "La torre Niccolai e le colline boscose presso Ripafratta, vicino al percorso"
+  "Torre Niccolai and the wooded hills near Ripafratta, near the walk": "La torre Niccolai e le colline boscose presso Ripafratta, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

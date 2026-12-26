@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Nozarego, where path 110 starts": "Nozarego, dove parte il sentiero 110",
   "Steep wooded slopes falling to a deep blue sea, framed by olive branches": "Ripidi versanti boscosi che scendono verso un mare blu intenso, tra rami di ulivo",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Nozarego. Path 110 starts here: follow its red and white waymarks.": "Parti da Nozarego. Il sentiero 110 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 110 to Molini di San Fruttuoso. Come back the same way.": "Segui i segnavia del sentiero 110 fino a Molini di San Fruttuoso. Torna per la stessa via.",
   "Path 110 waymarks from Nozarego; Molini di San Fruttuoso; back the same way.": "Segnavia del sentiero 110 da Nozarego; Molini di San Fruttuoso; ritorno per la stessa via.",
-  "The sea from the path down to San Fruttuoso": "Il mare dal sentiero che scende a San Fruttuoso"
+  "The sea from the path down to San Fruttuoso": "Il mare dal sentiero che scende a San Fruttuoso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

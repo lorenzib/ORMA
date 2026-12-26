@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and stone steps": "Sentiero e scalinate in pietra",
   "Nervi, where path 406 starts": "Nervi, dove parte il sentiero 406",
   "Blue sea seen past green bushes and coastal rock, with a headland far off": "Mare blu visto oltre cespugli verdi e scogli, con un promontorio lontano",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Nervi. Path 406 starts here: follow its red and white waymarks.": "Parti da Nervi. Il sentiero 406 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 406 past Passo La Crocetta to Monte Cordona. Come back the same way.": "Segui i segnavia del sentiero 406, passando Passo La Crocetta, fino al Monte Cordona. Torna per la stessa via.",
   "Path 406 waymarks from Nervi; Passo La Crocetta; Monte Cordona; back the same way.": "Segnavia del sentiero 406 da Nervi; Passo La Crocetta; Monte Cordona; ritorno per la stessa via.",
-  "Sea view from the Passeggiata Anita Garibaldi, Nervi, near the walk": "Vista sul mare dalla Passeggiata Anita Garibaldi, Nervi, vicino al percorso"
+  "Sea view from the Passeggiata Anita Garibaldi, Nervi, near the walk": "Vista sul mare dalla Passeggiata Anita Garibaldi, Nervi, vicino al percorso",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

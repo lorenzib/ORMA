@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Corna Imagna, where the waymarked path starts": "Corna Imagna, dove parte il sentiero segnato",
   "Route map of Corna Imagna loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Corna Imagna: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Corna Imagna. The waymarked path starts here: follow its red and white waymarks.": "Parti da Corna Imagna. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path round the loop and back to Corna Imagna.": "Segui i segnavia del sentiero segnato lungo tutto l’anello fino a tornare a Corna Imagna.",
   "The waymarked path waymarks from Corna Imagna; back to Corna Imagna.": "Segnavia del sentiero segnato da Corna Imagna; ritorno a Corna Imagna.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

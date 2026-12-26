@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Capoli, where path VP starts": "Capoli, dove parte il sentiero VP",
   "Route map of Capoli to Cortia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Capoli a Cortia: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Capoli. Path VP starts here: follow its red and white waymarks.": "Parti da Capoli. Il sentiero VP parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path VP to Cortia. Come back the same way.": "Segui i segnavia del sentiero VP fino a Cortia. Torna per la stessa via.",
   "Path VP waymarks from Capoli; Cortia; back the same way.": "Segnavia del sentiero VP da Capoli; Cortia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

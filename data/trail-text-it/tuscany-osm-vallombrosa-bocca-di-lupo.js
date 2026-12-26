@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Vallombrosa, where path 911 starts": "Vallombrosa, dove parte il sentiero 911",
   "Tall, straight conifers rise towards a small patch of blue sky, seen from below": "Conifere alte e dritte si alzano verso uno scorcio di cielo azzurro, viste dal basso",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vallombrosa. Path 911 starts here: follow its red and white waymarks.": "Parti da Vallombrosa. Il sentiero 911 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 911 to Bocca di Lupo. Come back the same way.": "Segui i segnavia del sentiero 911 fino a Bocca di Lupo. Torna per la stessa via.",
   "Path 911 waymarks from Vallombrosa; Bocca di Lupo; back the same way.": "Segnavia del sentiero 911 da Vallombrosa; Bocca di Lupo; ritorno per la stessa via.",
-  "Tall Lambert pines at Vallombrosa, near the walk": "Alti pini di Lambert a Vallombrosa, vicino al percorso"
+  "Tall Lambert pines at Vallombrosa, near the walk": "Alti pini di Lambert a Vallombrosa, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

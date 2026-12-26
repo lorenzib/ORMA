@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Parcheggio Sestaione, where path 504 starts": "Parcheggio Sestaione, dove parte il sentiero 504",
   "Tall reeds edge a dark mountain lake below grassy and rocky slopes.": "Alte erbe palustri bordano un lago di montagna scuro sotto pendii erbosi e rocciosi.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Parcheggio Sestaione. Path 504 starts here: follow its red and white waymarks.": "Parti da Parcheggio Sestaione. Il sentiero 504 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 504 to Lago Nero. Come back the same way.": "Segui i segnavia del sentiero 504 fino al Lago Nero. Torna per la stessa via.",
   "Path 504 waymarks from Parcheggio Sestaione; Lago Nero; back the same way.": "Segnavia del sentiero 504 da Parcheggio Sestaione; Lago Nero; ritorno per la stessa via.",
-  "Lago Nero, near the walk": "Il Lago Nero, vicino al percorso"
+  "Lago Nero, near the walk": "Il Lago Nero, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

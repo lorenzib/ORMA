@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Vall’Alta (Albino), where path 512 starts": "Vall’Alta (Albino), dove parte il sentiero 512",
   "Route map of Vall’Alta (Albino) loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Vall’Alta (Albino): il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vall’Alta (Albino). Path 512 starts here: follow its red and white waymarks.": "Parti da Vall’Alta (Albino). Il sentiero 512 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 512 round the loop and back to Vall’Alta (Albino). The waymarks stop short of the start: the last 320 m or so back to it are along Via Colzine, Via Monte Grappa and Via Cantullo, off the numbered path.": "Segui i segnavia del sentiero 512 lungo tutto l’anello fino a tornare a Vall’Alta (Albino). I segnavia finiscono poco prima della partenza: gli ultimi 320 m circa sono lungo Via Colzine, Via Monte Grappa e Via Cantullo, fuori dal sentiero numerato.",
   "Path 512 waymarks from Vall’Alta (Albino); back to Vall’Alta (Albino).": "Segnavia del sentiero 512 da Vall’Alta (Albino); ritorno a Vall’Alta (Albino).",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

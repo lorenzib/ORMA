@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Montepegli, where the waymarked path starts": "Montepegli, dove parte il sentiero segnato",
   "Route map of Montepegli to Monte Pegge: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montepegli al Monte Pegge: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Montepegli. The waymarked path starts here: follow its red and white waymarks.": "Parti da Montepegli. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path to Monte Pegge. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Monte Pegge. Torna per la stessa via.",
   "The waymarked path waymarks from Montepegli; Monte Pegge; back the same way.": "Segnavia del sentiero segnato da Montepegli; Monte Pegge; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

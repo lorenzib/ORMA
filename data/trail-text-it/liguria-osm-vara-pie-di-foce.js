@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Pie’ di Foce, where path 262 starts": "Pie’ di Foce, dove parte il sentiero 262",
   "Route map of Pie’ di Foce to Vara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pie’ di Foce a Vara: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pie’ di Foce. Path 262 starts here: follow its red and white waymarks.": "Parti da Pie’ di Foce. Il sentiero 262 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 262 to Vara. Come back the same way.": "Segui i segnavia del sentiero 262 fino a Vara. Torna per la stessa via.",
   "Path 262 waymarks from Pie’ di Foce; Vara; back the same way.": "Segnavia del sentiero 262 da Pie’ di Foce; Vara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Tabernacolo della Tavoletta, where path 464 starts": "Tabernacolo della Tavoletta, dove parte il sentiero 464",
   "A gravel track starting from a paved square between a fenced meadow and an old house": "Una pista di ghiaia che parte da uno spiazzo lastricato tra un prato recintato e una vecchia casa",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Tabernacolo della Tavoletta. Path 464 starts here: follow its red and white waymarks.": "Parti da Tabernacolo della Tavoletta. Il sentiero 464 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 464 to Gavigno. Come back the same way.": "Segui i segnavia del sentiero 464 fino a Gavigno. Torna per la stessa via.",
   "Path 464 waymarks from Tabernacolo della Tavoletta; Gavigno; back the same way.": "Segnavia del sentiero 464 da Tabernacolo della Tavoletta; Gavigno; ritorno per la stessa via.",
-  "The track at the Tabernacolo della Tavoletta": "La pista al Tabernacolo della Tavoletta"
+  "The track at the Tabernacolo della Tavoletta": "La pista al Tabernacolo della Tavoletta",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

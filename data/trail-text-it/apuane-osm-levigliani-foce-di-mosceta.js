@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Levigliani, where path 119 starts": "Levigliani, dove parte il sentiero 119",
   "Route map of Levigliani to Foce di Mosceta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Levigliani alla Foce di Mosceta: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Levigliani. Path 119 starts here: follow its red and white waymarks.": "Parti da Levigliani. Il sentiero 119 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 119 to Foce di Mosceta. Come back the same way.": "Segui i segnavia del sentiero 119 fino alla Foce di Mosceta. Torna per la stessa via.",
   "Path 119 waymarks from Levigliani; Foce di Mosceta; back the same way.": "Segnavia del sentiero 119 da Levigliani; Foce di Mosceta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

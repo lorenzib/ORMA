@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Colonnata, where path 603A starts": "Colonnata, dove parte il sentiero 603A",
   "An old stone arch bridge over a wooded gully.": "Un vecchio ponte ad arco in pietra sopra un fosso nel bosco.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Colonnata. Path 603A starts here: follow its red and white waymarks.": "Parti da Colonnata. Il sentiero 603A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 603A to Carmignanello. Come back the same way.": "Segui i segnavia del sentiero 603A fino a Carmignanello. Torna per la stessa via.",
   "Path 603A waymarks from Colonnata; Carmignanello; back the same way.": "Segnavia del sentiero 603A da Colonnata; Carmignanello; ritorno per la stessa via.",
-  "The Ponte alla Volpe, an old stone bridge in the woods at Sesto Fiorentino, near the walk": "Il Ponte alla Volpe, un antico ponte in pietra nel bosco a Sesto Fiorentino, vicino al percorso"
+  "The Ponte alla Volpe, an old stone bridge in the woods at Sesto Fiorentino, near the walk": "Il Ponte alla Volpe, un antico ponte in pietra nel bosco a Sesto Fiorentino, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

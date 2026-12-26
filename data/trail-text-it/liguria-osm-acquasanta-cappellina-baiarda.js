@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Acquasanta, where path 224 starts": "Acquasanta, dove parte il sentiero 224",
   "Route map of Acquasanta to Cappellina Baiarda: its line and its climb, drawn by ORMA": "Mappa del percorso Da Acquasanta a Cappellina Baiarda: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Acquasanta. Path 224 starts here: follow its red and white waymarks.": "Parti da Acquasanta. Il sentiero 224 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 224 to Cappellina Baiarda. Come back the same way.": "Segui i segnavia del sentiero 224 fino a Cappellina Baiarda. Torna per la stessa via.",
   "Path 224 waymarks from Acquasanta; Cappellina Baiarda; back the same way.": "Segnavia del sentiero 224 da Acquasanta; Cappellina Baiarda; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

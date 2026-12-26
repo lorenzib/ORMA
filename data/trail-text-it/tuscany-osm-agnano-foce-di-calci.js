@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Agnano, where path 125 starts": "Agnano, dove parte il sentiero 125",
   "Route map of Agnano to Foce di Calci: its line and its climb, drawn by ORMA": "Mappa del percorso Da Agnano alla Foce di Calci: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Agnano. Path 125 starts here: follow its red and white waymarks.": "Parti da Agnano. Il sentiero 125 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 125 to Foce di Calci. Come back the same way.": "Segui i segnavia del sentiero 125 fino alla Foce di Calci. Torna per la stessa via.",
   "Path 125 waymarks from Agnano; Foce di Calci; back the same way.": "Segnavia del sentiero 125 da Agnano; Foce di Calci; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

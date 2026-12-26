@@ -12,5 +12,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Santo Stefano al Mare. Path 215C starts here: follow its red and white waymarks.": "Parti da Santo Stefano al Mare. Il sentiero 215C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 215C to Costa dell’Omo. Come back the same way.": "Segui i segnavia del sentiero 215C fino alla Costa dell’Omo. Torna per la stessa via.",
   "Path 215C waymarks from Santo Stefano al Mare; Costa dell’Omo; back the same way.": "Segnavia del sentiero 215C da Santo Stefano al Mare; Costa dell’Omo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Pian Sottano, where path 458C starts": "Pian Sottano, dove parte il sentiero 458C",
   "Route map of Pian Sottano to Tre Abeti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pian Sottano ai Tre Abeti: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pian Sottano. Path 458C starts here: follow its red and white waymarks.": "Parti dal Pian Sottano. Il sentiero 458C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 458C to Tre Abeti. Come back the same way.": "Segui i segnavia del sentiero 458C fino ai Tre Abeti. Torna per la stessa via.",
   "Path 458C waymarks from Pian Sottano; Tre Abeti; back the same way.": "Segnavia del sentiero 458C dal Pian Sottano; Tre Abeti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

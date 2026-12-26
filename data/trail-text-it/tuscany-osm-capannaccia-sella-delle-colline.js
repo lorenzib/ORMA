@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Capannaccia, where path 607B starts": "Capannaccia, dove parte il sentiero 607B",
   "Route map of Capannaccia to Sella delle Colline: its line and its climb, drawn by ORMA": "Mappa del percorso Da Capannaccia alla Sella delle Colline: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Capannaccia. Path 607B starts here: follow its red and white waymarks.": "Parti da Capannaccia. Il sentiero 607B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 607B to Sella delle Colline. Come back the same way.": "Segui i segnavia del sentiero 607B fino alla Sella delle Colline. Torna per la stessa via.",
   "Path 607B waymarks from Capannaccia; Sella delle Colline; back the same way.": "Segnavia del sentiero 607B da Capannaccia; Sella delle Colline; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and stone steps": "Sentiero e scalinate in pietra",
   "San Benedetto, where path 505 starts": "San Benedetto, dove parte il sentiero 505",
   "Route map of San Benedetto to Aia del Cane: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Benedetto ad Aia del Cane: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Benedetto. Path 505 starts here: follow its red and white waymarks.": "Parti da San Benedetto. Il sentiero 505 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 505 to Aia del Cane. Come back the same way.": "Segui i segnavia del sentiero 505 fino ad Aia del Cane. Torna per la stessa via.",
   "Path 505 waymarks from San Benedetto; Aia del Cane; back the same way.": "Segnavia del sentiero 505 da San Benedetto; Aia del Cane; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

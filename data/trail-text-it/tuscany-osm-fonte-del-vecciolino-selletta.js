@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Fonte del Vecciolino, where path 611 starts": "Fonte del Vecciolino, dove parte il sentiero 611",
   "Route map of Fonte del Vecciolino to Selletta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fonte del Vecciolino alla Selletta: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Fonte del Vecciolino. Path 611 starts here: follow its red and white waymarks.": "Parti dalla Fonte del Vecciolino. Il sentiero 611 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 611 to Selletta. Come back the same way.": "Segui i segnavia del sentiero 611 fino a Selletta. Torna per la stessa via.",
   "Path 611 waymarks from Fonte del Vecciolino; Selletta; back the same way.": "Segnavia del sentiero 611 dalla Fonte del Vecciolino; Selletta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

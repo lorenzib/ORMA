@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Rapallo, where path 127 starts": "Rapallo, dove parte il sentiero 127",
   "A narrow path along a steep grassy slope under a blue sky": "Un sentiero stretto su un ripido pendio erboso sotto il cielo azzurro",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Rapallo. Path 127 starts here: follow its red and white waymarks.": "Parti da Rapallo. Il sentiero 127 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 127 past Passo San Quirico to Monte Pegge. Come back the same way.": "Segui i segnavia del sentiero 127, passando Passo San Quirico, fino al Monte Pegge. Torna per la stessa via.",
   "Path 127 waymarks from Rapallo; Passo San Quirico; Monte Pegge; back the same way.": "Segnavia del sentiero 127 da Rapallo; Passo San Quirico; Monte Pegge; ritorno per la stessa via.",
-  "The path on the last stretch of Monte Pegge, near the walk": "Il sentiero nell’ultimo tratto del Monte Pegge, vicino al percorso"
+  "The path on the last stretch of Monte Pegge, near the walk": "Il sentiero nell’ultimo tratto del Monte Pegge, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

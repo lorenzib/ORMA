@@ -7,9 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Certosa di Calci, where path 141 starts": "Certosa di Calci, dove parte il sentiero 141",
   "A hill hamlet with red roofs among olive groves and woods.": "Un borgo di collina con tetti rossi tra uliveti e boschi.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Certosa di Calci. Path 141 starts here: follow its red and white waymarks.": "Parti da Certosa di Calci. Il sentiero 141 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 141 to Prato a Giovo. Come back the same way.": "Segui i segnavia del sentiero 141 fino al Prato a Giovo. Torna per la stessa via.",
   "Path 141 waymarks from Certosa di Calci; Prato a Giovo; back the same way.": "Segnavia del sentiero 141 da Certosa di Calci; Prato a Giovo; ritorno per la stessa via.",
-  "Montemagno among its olive slopes, near the walk": "Montemagno tra i suoi pendii di ulivi, vicino al percorso"
+  "Montemagno among its olive slopes, near the walk": "Montemagno tra i suoi pendii di ulivi, vicino al percorso",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

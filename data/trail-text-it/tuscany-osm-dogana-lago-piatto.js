@@ -13,5 +13,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Dogana. Path 505 starts here: follow its red and white waymarks.": "Parti da Dogana. Il sentiero 505 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 505 to Lago Piatto. Come back the same way.": "Segui i segnavia del sentiero 505 fino al Lago Piatto. Torna per la stessa via.",
   "Path 505 waymarks from Dogana; Lago Piatto; back the same way.": "Segnavia del sentiero 505 da Dogana; Lago Piatto; ritorno per la stessa via.",
-  "Rifugio Le Terrazze, near the walk": "Il Rifugio Le Terrazze, vicino al percorso"
+  "Rifugio Le Terrazze, near the walk": "Il Rifugio Le Terrazze, vicino al percorso",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia"
 });

@@ -3,7 +3,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "path 641 from Mezzema across through the woods and open slopes of the hills behind Moneglia to Sella Crocetta, and back the same way": "il sentiero 641 da Mezzema prosegue tra i boschi e i pendii aperti delle colline dietro Moneglia alla Sella Crocetta, e ritorno per la stessa via",
   "Path 641 from Mezzema to Sella Crocetta, through the woods and open slopes of the hills behind Moneglia: 8.5 km there and back with 434 m of climb, about 3 h 25.": "Il sentiero 641 da Mezzema alla Sella Crocetta, tra i boschi e i pendii aperti delle colline dietro Moneglia: 8,5 km andata e ritorno con 434 m di dislivello, circa 3 h 25.",
   "Start at Mezzema: 4.3 km and about 230 m up to Sella Crocetta, then the same way back, about 3 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.": "Parti da Mezzema: 4,3 km e circa 230 m di salita fino alla Sella Crocetta, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurate da ORMA. Abbastanza bassa da percorrere tutto l’anno; nelle giornate calde d’estate parti presto.",
-  "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Mezzema, where path 641 starts": "Mezzema, dove parte il sentiero 641",
   "A small village of stone houses among trees, with green hills rising behind": "Un piccolo paese di case in pietra tra gli alberi, con colline verdi alle spalle",
@@ -11,5 +10,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Mezzema. Path 641 starts here: follow its red and white waymarks.": "Parti da Mezzema. Il sentiero 641 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 641 to Sella Crocetta. Come back the same way.": "Segui i segnavia del sentiero 641 fino alla Sella Crocetta. Torna per la stessa via.",
   "Path 641 waymarks from Mezzema; Sella Crocetta; back the same way.": "Segnavia del sentiero 641 da Mezzema; Sella Crocetta; ritorno per la stessa via.",
-  "Mezzema in its green valley, where the walk begins": "Mezzema nella sua valle verde, dove comincia la passeggiata"
+  "Mezzema in its green valley, where the walk begins": "Mezzema nella sua valle verde, dove comincia la passeggiata",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Le Grazie, where path 516 starts": "Le Grazie, dove parte il sentiero 516",
   "Pale cliffs and green scrub drop towards the sea under a sky with white clouds.": "Rocce chiare e macchia verde scendono verso il mare sotto un cielo con nuvole bianche.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Le Grazie. Path 516 starts here: follow its red and white waymarks.": "Parti da Le Grazie. Il sentiero 516 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 516 to La Martina. Come back the same way.": "Segui i segnavia del sentiero 516 fino a La Martina. Torna per la stessa via.",
   "Path 516 waymarks from Le Grazie; La Martina; back the same way.": "Segnavia del sentiero 516 da Le Grazie; La Martina; ritorno per la stessa via.",
-  "The rocky coast around Forte Muzzerone, near the walk": "La costa rocciosa intorno al Forte Muzzerone, vicino al percorso"
+  "The rocky coast around Forte Muzzerone, near the walk": "La costa rocciosa intorno al Forte Muzzerone, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

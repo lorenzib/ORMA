@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Badia della Valle, where path 583A starts": "Badia della Valle, dove parte il sentiero 583A",
   "Route map of Badia della Valle to Passo della Cavallara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Badia della Valle al Passo della Cavallara: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Badia della Valle. Path 583A starts here: follow its red and white waymarks.": "Parti dalla Badia della Valle. Il sentiero 583A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 583A to Passo della Cavallara. Come back the same way.": "Segui i segnavia del sentiero 583A fino al Passo della Cavallara. Torna per la stessa via.",
   "Path 583A waymarks from Badia della Valle; Passo della Cavallara; back the same way.": "Segnavia del sentiero 583A dalla Badia della Valle; Passo della Cavallara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

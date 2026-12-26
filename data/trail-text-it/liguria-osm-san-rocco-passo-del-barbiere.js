@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "San Rocco, where path 136C starts": "San Rocco, dove parte il sentiero 136C",
   "Houses and a domed church on a green wooded headland above a calm blue sea": "Case e una chiesa con cupola su un promontorio verde e boscoso sopra un mare azzurro e calmo",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Rocco. Path 136C starts here: follow its red and white waymarks.": "Parti da San Rocco. Il sentiero 136C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 136C to Passo del Barbiere. Come back the same way.": "Segui i segnavia del sentiero 136C fino al Passo del Barbiere. Torna per la stessa via.",
   "Path 136C waymarks from San Rocco; Passo del Barbiere; back the same way.": "Segnavia del sentiero 136C da San Rocco; Passo del Barbiere; ritorno per la stessa via.",
-  "San Rocco di Camogli above the sea, where the walk starts": "San Rocco di Camogli sopra il mare, dove parte la passeggiata"
+  "San Rocco di Camogli above the sea, where the walk starts": "San Rocco di Camogli sopra il mare, dove parte la passeggiata",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

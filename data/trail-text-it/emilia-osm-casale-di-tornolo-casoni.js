@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Casale di Tornolo, where path 857 starts": "Casale di Tornolo, dove parte il sentiero 857",
   "Route map of Casale di Tornolo to Casoni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casale di Tornolo a Casoni: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Casale di Tornolo. Path 857 starts here: follow its red and white waymarks.": "Parti dal Casale di Tornolo. Il sentiero 857 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 857 to Casoni. Come back the same way.": "Segui i segnavia del sentiero 857 fino a Casoni. Torna per la stessa via.",
   "Path 857 waymarks from Casale di Tornolo; Casoni; back the same way.": "Segnavia del sentiero 857 dal Casale di Tornolo; Casoni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

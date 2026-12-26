@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Fornovolasco, where path 130 starts": "Fornovolasco, dove parte il sentiero 130",
   "A narrow white waterfall drops into a rocky stream in a shady green valley.": "Una stretta cascata bianca scende in un torrente sassoso in una valle verde e ombrosa.",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Fornovolasco. Path 130 starts here: follow its red and white waymarks.": "Parti da Fornovolasco. Il sentiero 130 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 130 to Foce di Valli. Come back the same way.": "Segui i segnavia del sentiero 130 fino alla Foce di Valli. Torna per la stessa via.",
   "Path 130 waymarks from Fornovolasco; Foce di Valli; back the same way.": "Segnavia del sentiero 130 da Fornovolasco; Foce di Valli; ritorno per la stessa via.",
-  "A waterfall on the Turrite di Gallicano stream at Fornovolasco, near the walk": "Una cascata del torrente Turrite di Gallicano a Fornovolasco, vicino al percorso"
+  "A waterfall on the Turrite di Gallicano stream at Fornovolasco, near the walk": "Una cascata del torrente Turrite di Gallicano a Fornovolasco, vicino al percorso",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

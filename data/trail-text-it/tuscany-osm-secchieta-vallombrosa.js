@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Secchieta, where path 912 starts": "Secchieta, dove parte il sentiero 912",
   "Tall, straight trunks cast long shadows across a forest path.": "Tronchi alti e diritti gettano lunghe ombre su un sentiero nel bosco.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Secchieta. Path 912 starts here: follow its red and white waymarks.": "Parti da Secchieta. Il sentiero 912 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 912 to Vallombrosa. Come back the same way.": "Segui i segnavia del sentiero 912 fino a Vallombrosa. Torna per la stessa via.",
   "Path 912 waymarks from Secchieta; Vallombrosa; back the same way.": "Segnavia del sentiero 912 da Secchieta; Vallombrosa; ritorno per la stessa via.",
-  "The Sant’Antonio wood at Vallombrosa, near the walk": "Il bosco di Sant’Antonio a Vallombrosa, vicino al percorso"
+  "The Sant’Antonio wood at Vallombrosa, near the walk": "Il bosco di Sant’Antonio a Vallombrosa, vicino al percorso",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

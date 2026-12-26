@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Quinto, where path 405 starts": "Quinto, dove parte il sentiero 405",
   "A rocky path between yellow broom and red valerian with the sea below": "Un sentiero roccioso tra ginestre gialle e valeriana rossa con il mare sotto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Quinto. Path 405 starts here: follow its red and white waymarks.": "Parti da Quinto. Il sentiero 405 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 405 past Crocefisso in Metallo to Monte Fasce. Come back the same way.": "Segui i segnavia del sentiero 405, passando Crocefisso in Metallo, fino al Monte Fasce. Torna per la stessa via.",
   "Path 405 waymarks from Quinto; Crocefisso in Metallo; Monte Fasce; back the same way.": "Segnavia del sentiero 405 da Quinto; Crocefisso in Metallo; Monte Fasce; ritorno per la stessa via.",
-  "The path on Monte Fasce above the sea": "Il sentiero sul Monte Fasce sopra il mare"
+  "The path on Monte Fasce above the sea": "Il sentiero sul Monte Fasce sopra il mare",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

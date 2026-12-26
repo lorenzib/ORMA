@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "San Carlo di Cese, where path 203 starts": "San Carlo di Cese, dove parte il sentiero 203",
   "A path winding up a grassy rounded hilltop under a pale summer sky": "Un sentiero che sale serpeggiando su una cima tondeggiante ed erbosa sotto un cielo estivo chiaro",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Carlo di Cese. Path 203 starts here: follow its red and white waymarks.": "Parti da San Carlo di Cese. Il sentiero 203 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 203 to Monte Penello. Come back the same way.": "Segui i segnavia del sentiero 203 fino al Monte Penello. Torna per la stessa via.",
   "Path 203 waymarks from San Carlo di Cese; Monte Penello; back the same way.": "Segnavia del sentiero 203 da San Carlo di Cese; Monte Penello; ritorno per la stessa via.",
-  "The path up the grassy top of Monte Penello": "Il sentiero sulla cima erbosa del Monte Penello"
+  "The path up the grassy top of Monte Penello": "Il sentiero sulla cima erbosa del Monte Penello",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

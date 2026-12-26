@@ -8,9 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Quiet lanes and stone steps": "Stradine tranquille e scalinate in pietra",
   "Fondocrosa, where path 132C starts": "Fondocrosa, dove parte il sentiero 132C",
   "Route map of Fondocrosa to Santuario dell’Acquasanta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fondocrosa al Santuario dell’Acquasanta: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Fondocrosa. Path 132C starts here: follow its red and white waymarks.": "Parti da Fondocrosa. Il sentiero 132C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 132C to Santuario dell’Acquasanta. Come back the same way.": "Segui i segnavia del sentiero 132C fino al Santuario dell’Acquasanta. Torna per la stessa via.",
   "Path 132C waymarks from Fondocrosa; Santuario dell’Acquasanta; back the same way.": "Segnavia del sentiero 132C da Fondocrosa; Santuario dell’Acquasanta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

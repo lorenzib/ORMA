@@ -7,9 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Carozzo, where path 233 starts": "Carozzo, dove parte il sentiero 233",
   "Route map of Carozzo to La Pieve: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carozzo a La Pieve: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Carozzo. Path 233 starts here: follow its red and white waymarks.": "Parti da Carozzo. Il sentiero 233 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 233 to La Pieve. Come back the same way.": "Segui i segnavia del sentiero 233 fino a La Pieve. Torna per la stessa via.",
   "Path 233 waymarks from Carozzo; La Pieve; back the same way.": "Segnavia del sentiero 233 da Carozzo; La Pieve; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

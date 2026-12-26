@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "L’Ago, where path 547 starts": "L’Ago, dove parte il sentiero 547",
   "Route map of L’Ago to Monte Pistone: its line and its climb, drawn by ORMA": "Mappa del percorso Da L’Ago al Monte Pistone: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at L’Ago. Path 547 starts here: follow its red and white waymarks.": "Parti da L’Ago. Il sentiero 547 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 547 to Monte Pistone. Come back the same way.": "Segui i segnavia del sentiero 547 fino al Monte Pistone. Torna per la stessa via.",
   "Path 547 waymarks from L’Ago; Monte Pistone; back the same way.": "Segnavia del sentiero 547 da L’Ago; Monte Pistone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure."
 });

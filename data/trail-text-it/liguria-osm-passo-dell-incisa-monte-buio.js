@@ -9,9 +9,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Passo dell’Incisa, where path 625 starts": "Passo dell’Incisa, dove parte il sentiero 625",
   "A rounded grassy and wooded summit above a sloping meadow under a clear blue sky": "Una cima tondeggiante erbosa e boscosa sopra un prato in pendio sotto un cielo azzurro limpido",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Passo dell’Incisa. Path 625 starts here: follow its red and white waymarks.": "Parti dal Passo dell’Incisa. Il sentiero 625 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 625 to Monte Buio. Come back the same way.": "Segui i segnavia del sentiero 625 fino al Monte Buio. Torna per la stessa via.",
   "Path 625 waymarks from Passo dell’Incisa; Monte Buio; back the same way.": "Segnavia del sentiero 625 dal Passo dell’Incisa; Monte Buio; ritorno per la stessa via.",
-  "Monte Buio from the slopes near the Passo dell’Incisa": "Il Monte Buio dai versanti vicino al Passo dell’Incisa"
+  "Monte Buio from the slopes near the Passo dell’Incisa": "Il Monte Buio dai versanti vicino al Passo dell’Incisa",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

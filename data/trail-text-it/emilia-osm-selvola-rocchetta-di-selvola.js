@@ -7,9 +7,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Selvola, where path 821D starts": "Selvola, dove parte il sentiero 821D",
   "Route map of Selvola to Rocchetta di Selvola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Selvola alla Rocchetta di Selvola: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Selvola. Path 821D starts here: follow its red and white waymarks.": "Parti da Selvola. Il sentiero 821D parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 821D to Rocchetta di Selvola. Come back the same way.": "Segui i segnavia del sentiero 821D fino alla Rocchetta di Selvola. Torna per la stessa via.",
   "Path 821D waymarks from Selvola; Rocchetta di Selvola; back the same way.": "Segnavia del sentiero 821D da Selvola; Rocchetta di Selvola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });

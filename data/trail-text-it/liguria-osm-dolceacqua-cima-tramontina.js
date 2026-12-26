@@ -12,5 +12,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Dolceacqua. Path 103 starts here: follow its red and white waymarks.": "Parti da Dolceacqua. Il sentiero 103 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 103 to Cima Tramontina. Come back the same way.": "Segui i segnavia del sentiero 103 fino alla Cima Tramontina. Torna per la stessa via.",
   "Path 103 waymarks from Dolceacqua; Cima Tramontina; back the same way.": "Segnavia del sentiero 103 da Dolceacqua; Cima Tramontina; ritorno per la stessa via.",
-  "The old stone bridge at Dolceacqua": "Il vecchio ponte di pietra di Dolceacqua"
+  "The old stone bridge at Dolceacqua": "Il vecchio ponte di pietra di Dolceacqua",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane"
 });

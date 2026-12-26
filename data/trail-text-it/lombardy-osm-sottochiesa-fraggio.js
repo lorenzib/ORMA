@@ -8,9 +8,9 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Sottochiesa, where path 155 starts": "Sottochiesa, dove parte il sentiero 155",
   "An old church with a bell tower and long farm buildings on a hillside, seen from above in autumn": "Un'antica chiesa con il campanile e lunghi edifici rurali su un pendio, vista dall'alto in autunno",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Sottochiesa. Path 155 starts here: follow its red and white waymarks.": "Parti da Sottochiesa. Il sentiero 155 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 155 to Fraggio. Come back the same way.": "Segui i segnavia del sentiero 155 fino a Fraggio. Torna per la stessa via.",
   "Path 155 waymarks from Sottochiesa; Fraggio; back the same way.": "Segnavia del sentiero 155 da Sottochiesa; Fraggio; ritorno per la stessa via.",
-  "The sanctuary of Madonna di Salzana": "Il santuario della Madonna di Salzana"
+  "The sanctuary of Madonna di Salzana": "Il santuario della Madonna di Salzana",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti."
 });
