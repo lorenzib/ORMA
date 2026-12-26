@@ -25616,6 +25616,111 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "apennines-rifugio-segavecchia-monteacuto-delle-alpi-113": {
+      "name": "Monteacuto delle Alpi from Rifugio Segavecchia",
+      "slug": "monteacuto-delle-alpi-from-rifugio-segavecchia",
+      "gloss": "CAI path 113 from Rifugio Segavecchia through the woods to Monteacuto delle Alpi, and back the same way"
+    },
+    "apennines-montese-molino-del-paiarolo-440": {
+      "name": "Molino del Paiarolo from Montese",
+      "slug": "molino-del-paiarolo-from-montese",
+      "gloss": "waymarked path 440 from Montese through the woods to Molino del Paiarolo, and back the same way"
+    },
+    "apennines-val-di-noce-barbamozza-009": {
+      "name": "Barbamozza from Val di Noce",
+      "slug": "barbamozza-from-val-di-noce",
+      "gloss": "CAI path 009 from Val di Noce through the woods to Barbamozza, and back the same way"
+    },
+    "apennines-cedrecchia-madonna-dei-fornelli-923": {
+      "name": "Madonna dei Fornelli from Cedrecchia",
+      "slug": "madonna-dei-fornelli-from-cedrecchia",
+      "gloss": "CAI path 923 from Cedrecchia through woods and clearings to Madonna dei Fornelli, and back the same way"
+    },
+    "apennines-fontana-moneta-round-13": {
+      "name": "Fontana Moneta round",
+      "slug": "fontana-moneta-round",
+      "gloss": "waymarked path 13, a waymarked loop from Fontana Moneta through woods and clearings, back to the start"
+    },
+    "apennines-ca-marsili-terzo-107c": {
+      "name": "Terzo from Cà Marsili",
+      "slug": "terzo-from-ca-marsili",
+      "gloss": "waymarked path 107C from Cà Marsili up through the woods to Terzo, and back the same way"
+    },
+    "apennines-rimbocchi-la-verna-053": {
+      "name": "La Verna from Rimbocchi",
+      "slug": "la-verna-from-rimbocchi",
+      "gloss": "waymarked path 053 from Rimbocchi up through the woods to La Verna, and back the same way"
+    },
+    "apennines-la-verna-chiusi-della-verna-051": {
+      "name": "Chiusi della Verna from La Verna",
+      "slug": "chiusi-della-verna-from-la-verna",
+      "gloss": "waymarked path 051 from La Verna down through the woods past Monte Penna to Chiusi della Verna, and back the same way"
+    },
+    "apennines-rifugio-cavone-punta-sofia-335": {
+      "name": "Punta Sofia from Rifugio Cavone",
+      "slug": "punta-sofia-from-rifugio-cavone",
+      "gloss": "CAI path 335 from Rifugio Cavone up through woods and clearings past Passo della Porticciola to Punta Sofia, and back the same way"
+    },
+    "apennines-fellicarolo-passo-del-colombino-427": {
+      "name": "Passo del Colombino from Fellicarolo",
+      "slug": "passo-del-colombino-from-fellicarolo",
+      "gloss": "CAI path 427 from Fellicarolo up through the woods to Passo del Colombino, and back the same way"
+    },
+    "apennines-lago-della-ninfa-le-polle-475": {
+      "name": "Le Polle from Lago della Ninfa",
+      "slug": "le-polle-from-lago-della-ninfa",
+      "gloss": "CAI path 475 from Lago della Ninfa down through the woods to Le Polle, and back the same way"
+    },
+    "apennines-rifugio-ninfa-sestola-6": {
+      "name": "Sestola from Rifugio Ninfa",
+      "slug": "sestola-from-rifugio-ninfa",
+      "gloss": "waymarked path 6 from Rifugio Ninfa down through the woods past Passo Serre, Monte Ardicello and Santa Croce to Sestola, and back the same way"
+    },
+    "apennines-ospitaletto-passo-di-pradarena-643": {
+      "name": "Passo di Pradarena from Ospitaletto",
+      "slug": "passo-di-pradarena-from-ospitaletto",
+      "gloss": "CAI path 643 from Ospitaletto up through the woods to Passo di Pradarena, and back the same way"
+    },
+    "apennines-sassalbo-passo-dell-ospedalaccio-100": {
+      "name": "Passo dell'Ospedalaccio from Sassalbo",
+      "slug": "passo-dell-ospedalaccio-from-sassalbo",
+      "gloss": "CAI path 100 from Sassalbo up through the woods to Passo dell'Ospedalaccio, and back the same way"
+    },
+    "apennines-diga-del-lagastrello-i-ghiaccioni-659": {
+      "name": "I Ghiaccioni from Diga del Lagastrello",
+      "slug": "i-ghiaccioni-from-diga-del-lagastrello",
+      "gloss": "CAI path 659 from Diga del Lagastrello up through the woods past Rifugio Città di Sarzana to I Ghiaccioni, and back the same way"
+    },
+    "apennines-costolo-rotari-511": {
+      "name": "Rotari from Costolo",
+      "slug": "rotari-from-costolo",
+      "gloss": "CAI path 511 from Costolo up through the woods to Rotari, and back the same way"
+    },
+    "apennines-sassalbo-passo-del-gatto-198": {
+      "name": "Passo del Gatto from Sassalbo",
+      "slug": "passo-del-gatto-from-sassalbo",
+      "gloss": "waymarked path 198 from Sassalbo up through the woods to Passo del Gatto, and back the same way"
+    },
+    "apennines-i-taburri-sella-di-monte-la-piazza-437": {
+      "name": "Sella di Monte La Piazza from I Taburri",
+      "slug": "sella-di-monte-la-piazza-from-i-taburri",
+      "gloss": "CAI path 437 from I Taburri up through the woods past Gran Mogol to Sella di Monte La Piazza, and back the same way"
+    },
+    "apennines-lago-della-ninfa-monte-cimone-13": {
+      "name": "Monte Cimone from Lago della Ninfa",
+      "slug": "monte-cimone-from-lago-della-ninfa",
+      "gloss": "waymarked path 13 from Lago della Ninfa up through woods and clearings to Monte Cimone, and back the same way"
+    },
+    "apennines-forca-ventosola-monte-guaidone-559": {
+      "name": "Monte Guaidone from Forca Ventosola",
+      "slug": "monte-guaidone-from-forca-ventosola",
+      "gloss": "waymarked path 559 from Forca Ventosola across open slopes and pastures to Monte Guaidone, and back the same way"
+    },
+    "apennines-diga-del-lagastrello-passo-del-lagastrello-109a": {
+      "name": "Passo del Lagastrello from Diga del Lagastrello",
+      "slug": "passo-del-lagastrello-from-diga-del-lagastrello",
+      "gloss": "waymarked path 109A from Diga del Lagastrello through woods and clearings to Passo del Lagastrello, and back the same way"
     }
   }
 }

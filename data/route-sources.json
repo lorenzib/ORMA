@@ -40297,6 +40297,174 @@
       "quote": "OpenStreetMap hiking route 14036377 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "apennines-rifugio-segavecchia-monteacuto-delle-alpi-113": {
+      "url": "https://www.openstreetmap.org/relation/7625097",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Rifugio Segavecchia – Monteacuto delle Alpi",
+      "quote": "OpenStreetMap hiking route 7625097 · ref 113 · to Monteacuto delle Alpi · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-montese-molino-del-paiarolo-440": {
+      "url": "https://www.openstreetmap.org/relation/7752849",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 440",
+      "quote": "OpenStreetMap hiking route 7752849 · name Percorso CAI 440 · ref 440 · to Percorso CAI 400/3 · operator Comunità Montana Appennino Modena Est · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-val-di-noce-barbamozza-009": {
+      "url": "https://www.openstreetmap.org/relation/7793096",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 009",
+      "quote": "OpenStreetMap hiking route 7793096 · name Percorso CAI 009 · ref 009 · to Barbamozza · operator CAI Bologna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-cedrecchia-madonna-dei-fornelli-923": {
+      "url": "https://www.openstreetmap.org/relation/7800022",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 923",
+      "quote": "OpenStreetMap hiking route 7800022 · name Percorso CAI 923 · ref 923 · to Madonna dei Fornelli · operator CAI Bologna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-fontana-moneta-round-13": {
+      "url": "https://www.openstreetmap.org/relation/9475618",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Fontana Moneta – Fontana Moneta",
+      "quote": "OpenStreetMap hiking route 9475618 · ref 13 · operator UOEI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-ca-marsili-terzo-107c": {
+      "url": "https://www.openstreetmap.org/relation/12848159",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero delle Castagne",
+      "quote": "OpenStreetMap hiking route 12848159 · name Sentiero delle Castagne · ref 107C · to Terzo (percorso CAI 107) · operator Castanicoltori Alta Valle del Reno · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-rimbocchi-la-verna-053": {
+      "url": "https://www.openstreetmap.org/relation/15431563",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Rimbocchi – La Verna",
+      "quote": "OpenStreetMap hiking route 15431563 · ref 053 · to La Verna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-la-verna-chiusi-della-verna-051": {
+      "url": "https://www.openstreetmap.org/relation/15431644",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "La Verna – Chiusi della Verna",
+      "quote": "OpenStreetMap hiking route 15431644 · ref 051 · to Chiusi della Verna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-rifugio-cavone-punta-sofia-335": {
+      "url": "https://www.openstreetmap.org/relation/2681463",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Rifugio Cavone – Punta Sofia",
+      "quote": "OpenStreetMap hiking route 2681463 · ref 335 · to Corno alle Scale · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-fellicarolo-passo-del-colombino-427": {
+      "url": "https://www.openstreetmap.org/relation/2707436",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Fellicarolo – Passo del Colombino",
+      "quote": "OpenStreetMap hiking route 2707436 · ref 427 · to Passo del Colombino · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-lago-della-ninfa-le-polle-475": {
+      "url": "https://www.openstreetmap.org/relation/3997179",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Lago della Ninfa – Le Polle",
+      "quote": "OpenStreetMap hiking route 3997179 · ref 475 · to Rifugio Le Polle · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-rifugio-ninfa-sestola-6": {
+      "url": "https://www.openstreetmap.org/relation/4005719",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso comunale 6",
+      "quote": "OpenStreetMap hiking route 4005719 · name Percorso comunale 6 · ref 6 · to Sestola · operator Comune di Sestola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-ospitaletto-passo-di-pradarena-643": {
+      "url": "https://www.openstreetmap.org/relation/4760893",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Ospitaletto – Passo di Pradarena",
+      "quote": "OpenStreetMap hiking route 4760893 · ref 643 · to Passo di Pradarena · operator CAI Castelnovo Ne' Monti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-sassalbo-passo-dell-ospedalaccio-100": {
+      "url": "https://www.openstreetmap.org/relation/6417721",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sassalbo – Passo dell'Ospedalaccio",
+      "quote": "OpenStreetMap hiking route 6417721 · ref 100 · to Passo dell'Ospedalaccio · operator CAI Fivizzano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-diga-del-lagastrello-i-ghiaccioni-659": {
+      "url": "https://www.openstreetmap.org/relation/6422638",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Diga del Lagastrello – I Ghiaccioni",
+      "quote": "OpenStreetMap hiking route 6422638 · ref 659 · to I Ghiaccioni · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-costolo-rotari-511": {
+      "url": "https://www.openstreetmap.org/relation/6610987",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Costolo – Rotari",
+      "quote": "OpenStreetMap hiking route 6610987 · ref 511 · to Rotari · operator CAI Modena · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-sassalbo-passo-del-gatto-198": {
+      "url": "https://www.openstreetmap.org/relation/8303314",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sassalbo – Passo del Gatto",
+      "quote": "OpenStreetMap hiking route 8303314 · ref 198 · to Passo del Gatto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-i-taburri-sella-di-monte-la-piazza-437": {
+      "url": "https://www.openstreetmap.org/relation/14211339",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "I ghiacci del monte Lagoni",
+      "quote": "OpenStreetMap hiking route 14211339 · name I ghiacci del monte Lagoni · ref 437 · to Sella di Monte La Piazza · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-lago-della-ninfa-monte-cimone-13": {
+      "url": "https://www.openstreetmap.org/relation/17593992",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso comunale 13",
+      "quote": "OpenStreetMap hiking route 17593992 · name Percorso comunale 13 · ref 13 · to Monte Cimone · operator Comune di Sestola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-forca-ventosola-monte-guaidone-559": {
+      "url": "https://www.openstreetmap.org/relation/8374060",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Forca Ventosola – Monte Guaidone",
+      "quote": "OpenStreetMap hiking route 8374060 · ref 559 · to Monte Guaidone · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "apennines-diga-del-lagastrello-passo-del-lagastrello-109a": {
+      "url": "https://www.openstreetmap.org/relation/6547852",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Diga del Lagastrello – Passo del Lagastrello",
+      "quote": "OpenStreetMap hiking route 6547852 · ref 109A · to Percorso 00 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
     }
   }
 }

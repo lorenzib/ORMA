@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-fontana-moneta-round-13",
+  "distanceKm": 7.9,
+  "ascentM": 436,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 647
+    },
+    {
+      "km": 0.6,
+      "elev": 694
+    },
+    {
+      "km": 1.2,
+      "elev": 620
+    },
+    {
+      "km": 1.8,
+      "elev": 511
+    },
+    {
+      "km": 2.1,
+      "elev": 460
+    },
+    {
+      "km": 2.4,
+      "elev": 488
+    },
+    {
+      "km": 3,
+      "elev": 581
+    },
+    {
+      "km": 3.5,
+      "elev": 602
+    },
+    {
+      "km": 4.1,
+      "elev": 681
+    },
+    {
+      "km": 4.7,
+      "elev": 750
+    },
+    {
+      "km": 5,
+      "elev": 792
+    },
+    {
+      "km": 5.3,
+      "elev": 737
+    },
+    {
+      "km": 5.9,
+      "elev": 762
+    },
+    {
+      "km": 6.5,
+      "elev": 676
+    },
+    {
+      "km": 7.1,
+      "elev": 636
+    },
+    {
+      "km": 7.7,
+      "elev": 654
+    },
+    {
+      "km": 7.9,
+      "elev": 647
+    }
+  ]
+}

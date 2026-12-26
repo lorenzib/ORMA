@@ -4649,6 +4649,23 @@
       }
     },
     {
+      "id": "apennines-ca-marsili-terzo-107c",
+      "approvedReviewId": "commons-apennines-ca-marsili-terzo-107c-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-casone-del-lupo.jpg",
+        "heroImage": "images/trails/apennines-casone-del-lupo.jpg",
+        "imageAlt": "A small stone house with a slab roof in a meadow, with bare chestnut trees and a wooded mountain behind",
+        "imageCredit": "The Casone del Lupo, an old chestnut-drying house near the walk",
+        "imageCreditText": "The Casone del Lupo, an old chestnut-drying house near the walk by MaurLe",
+        "imageCreator": "MaurLe",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Casone_del_Lupo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-ca-pavoni-eremo-di-bismantova-697a",
       "approvedReviewId": "commons-apennines-ca-pavoni-eremo-di-bismantova-697a-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -5121,6 +5138,23 @@
       }
     },
     {
+      "id": "apennines-cedrecchia-madonna-dei-fornelli-923",
+      "approvedReviewId": "commons-apennines-cedrecchia-madonna-dei-fornelli-923-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-cedrecchia-hill.jpg",
+        "heroImage": "images/trails/apennines-cedrecchia-hill.jpg",
+        "imageAlt": "A church and a few houses on a small wooded hill, with a meadow in front and rolling hills behind",
+        "imageCredit": "Cedrecchia on its small hill, where the walk starts",
+        "imageCreditText": "Cedrecchia on its small hill, where the walk starts by Patafisik",
+        "imageCreator": "Patafisik",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frazione_di_Cedrecchia,_San_Benedetto_Val_di_Sambro_abc1.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-cerreto-laghi-round-15917036",
       "approvedReviewId": "commons-apennines-cerreto-laghi-round-15917036-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -5476,6 +5510,23 @@
       }
     },
     {
+      "id": "apennines-costolo-rotari-511",
+      "approvedReviewId": "commons-apennines-costolo-rotari-511-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-fiumalbo-from-costolo.jpg",
+        "heroImage": "images/trails/apennines-fiumalbo-from-costolo.jpg",
+        "imageAlt": "A village of slate-roofed houses around a church tower, in a green mountain valley",
+        "imageCredit": "Fiumalbo seen from the Costolo, near the walk",
+        "imageCreditText": "Fiumalbo seen from the Costolo, near the walk by Massic80",
+        "imageCreator": "Massic80",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fiumalbo_dal_Costolo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-croce-di-petrella-poncema-624a",
       "approvedReviewId": "orma-route-map-apennines-croce-di-petrella-poncema-624a",
       "approvedAt": "2026-12-15T12:00:00.000Z",
@@ -5488,6 +5539,40 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-diga-del-lagastrello-i-ghiaccioni-659",
+      "approvedReviewId": "commons-apennines-diga-del-lagastrello-i-ghiaccioni-659-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-del-monte-acuto.jpg",
+        "heroImage": "images/trails/apennines-lago-del-monte-acuto.jpg",
+        "imageAlt": "A dark lake with rocks on its near shore and a wood in young leaf behind, under mist",
+        "imageCredit": "The Lago del Monte Acuto in spring, near the walk",
+        "imageCreditText": "The Lago del Monte Acuto in spring, near the walk by Basilicofresco",
+        "imageCreator": "Basilicofresco",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_del_Monte_Acuto.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-diga-del-lagastrello-passo-del-lagastrello-109a",
+      "approvedReviewId": "commons-apennines-diga-del-lagastrello-passo-del-lagastrello-109a-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lagastrello-dam-slopes.jpg",
+        "heroImage": "images/trails/apennines-lagastrello-dam-slopes.jpg",
+        "imageAlt": "A steep green bank with a concrete spillway below it and wooded hills behind",
+        "imageCredit": "Grass slopes below the Lagastrello dam, near the start of the walk",
+        "imageCreditText": "Grass slopes below the Lagastrello dam, near the start of the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Diga_del_Lago_Paduli_-_Comano,_Massa-Carrara,_Italia_-_14_Giugno_2026.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -5581,6 +5666,23 @@
       }
     },
     {
+      "id": "apennines-fellicarolo-passo-del-colombino-427",
+      "approvedReviewId": "commons-apennines-fellicarolo-passo-del-colombino-427-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-ridge-above-fellicarolo.jpg",
+        "heroImage": "images/trails/apennines-ridge-above-fellicarolo.jpg",
+        "imageAlt": "A bare mountain ridge with frosted woods below it, under big grey and white clouds",
+        "imageCredit": "The ridge above Fellicarolo under heavy clouds, seen from near the walk",
+        "imageCreditText": "The ridge above Fellicarolo under heavy clouds, seen from near the walk by Roberto Ferrari",
+        "imageCreator": "Roberto Ferrari",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Assaggio_dinverno_(1659143923).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-fiumana-mandrioli-di-sopra-269",
       "approvedReviewId": "mapillary-apennines-fiumana-mandrioli-di-sopra-269-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -5625,6 +5727,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-fontana-moneta-round-13",
+      "approvedReviewId": "commons-apennines-fontana-moneta-round-13-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-hills-towards-valnera.jpg",
+        "heroImage": "images/trails/apennines-hills-towards-valnera.jpg",
+        "imageAlt": "A green meadow edged with trees, below a hillside of fields and hedges",
+        "imageCredit": "Fields and woods on the way to Valnera, near the walk",
+        "imageCreditText": "Fields and woods on the way to Valnera, near the walk by ildirettore",
+        "imageCreator": "ildirettore",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Verso_Valnera_-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -5673,6 +5792,23 @@
       }
     },
     {
+      "id": "apennines-forca-ventosola-monte-guaidone-559",
+      "approvedReviewId": "commons-apennines-forca-ventosola-monte-guaidone-559-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-castelluccio-plain-forca-ventosola.jpg",
+        "heroImage": "images/trails/apennines-castelluccio-plain-forca-ventosola.jpg",
+        "imageAlt": "A wide green plain between smooth hills, with a large bare mountain behind and white clouds above",
+        "imageCredit": "The Castelluccio plain from the Forca Ventosola, near the start of the walk",
+        "imageCreditText": "The Castelluccio plain from the Forca Ventosola, near the start of the walk by corinasdavide",
+        "imageCreator": "corinasdavide",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Piana_castelluccio_(DC)_-_panoramio_-_corinasdavide.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-forcatura-round-216",
       "approvedReviewId": "orma-route-map-apennines-forcatura-round-216",
       "approvedAt": "2026-12-24T18:00:00.000Z",
@@ -5717,6 +5853,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-i-taburri-sella-di-monte-la-piazza-437",
+      "approvedReviewId": "commons-apennines-i-taburri-sella-di-monte-la-piazza-437-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-cascata-del-doccione.jpg",
+        "heroImage": "images/trails/apennines-cascata-del-doccione.jpg",
+        "imageAlt": "A white waterfall dropping over dark rock steps, with bare trees behind",
+        "imageCredit": "The Cascata del Doccione in early spring, near the walk",
+        "imageCreditText": "The Cascata del Doccione in early spring, near the walk by Giovanni.mello",
+        "imageCreator": "Giovanni.mello",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascata_del_Doccione_-_3.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -5882,6 +6035,23 @@
       }
     },
     {
+      "id": "apennines-la-verna-chiusi-della-verna-051",
+      "approvedReviewId": "commons-apennines-la-verna-chiusi-della-verna-051-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-view-from-la-verna.jpg",
+        "heroImage": "images/trails/apennines-view-from-la-verna.jpg",
+        "imageAlt": "Treetops in orange, yellow and green, with a dark wooded hill and blue ridges behind",
+        "imageCredit": "Autumn woods seen from La Verna, near the walk",
+        "imageCreditText": "Autumn woods seen from La Verna, near the walk by Anna.Massini",
+        "imageCreator": "Anna.Massini",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Foreste_Casentinesi_da_La_Verna_8.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-la-villa-round-516",
       "approvedReviewId": "commons-apennines-la-villa-round-516-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -5929,6 +6099,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_del_Cerreto.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-lago-della-ninfa-le-polle-475",
+      "approvedReviewId": "commons-apennines-lago-della-ninfa-le-polle-475-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-della-ninfa-larches.jpg",
+        "heroImage": "images/trails/apennines-lago-della-ninfa-larches.jpg",
+        "imageAlt": "Yellow and green larches along a lake shore, mirrored in still blue water",
+        "imageCredit": "The Lago della Ninfa in autumn, where the walk starts",
+        "imageCreditText": "The Lago della Ninfa in autumn, where the walk starts by Roberto Ferrari",
+        "imageCreator": "Roberto Ferrari",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_della_Ninfa_1_(2974563143).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-lago-della-ninfa-monte-cimone-13",
+      "approvedReviewId": "commons-apennines-lago-della-ninfa-monte-cimone-13-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-view-from-monte-cimone.jpg",
+        "heroImage": "images/trails/apennines-view-from-monte-cimone.jpg",
+        "imageAlt": "Bare stony ground in front of green ridges and wooded hills, under broken clouds",
+        "imageCredit": "The view from Monte Cimone, near the top of the walk",
+        "imageCreditText": "The view from Monte Cimone, near the top of the walk by Daniel Mietchen",
+        "imageCreator": "Daniel Mietchen",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hiking_at_Monte_Cimone_(52089).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6168,6 +6372,23 @@
       }
     },
     {
+      "id": "apennines-montese-molino-del-paiarolo-440",
+      "approvedReviewId": "commons-apennines-montese-molino-del-paiarolo-440-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-monte-terminale-chestnut-wood.jpg",
+        "heroImage": "images/trails/apennines-monte-terminale-chestnut-wood.jpg",
+        "imageAlt": "Slender chestnut trunks and green leaves above a floor of dry leaves",
+        "imageCredit": "A chestnut wood on Monte Terminale, near the walk",
+        "imageCreditText": "A chestnut wood on Monte Terminale, near the walk by Una tantum",
+        "imageCreator": "Una tantum",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Postazioni_del_Monte_Terminale_abc4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-monumento-ai-caduti-monte-maggio-124",
       "approvedReviewId": "orma-route-map-apennines-monumento-ai-caduti-monte-maggio-124",
       "approvedAt": "2026-12-19T18:09:20Z",
@@ -6334,6 +6555,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-ospitaletto-passo-di-pradarena-643",
+      "approvedReviewId": "commons-apennines-ospitaletto-passo-di-pradarena-643-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-pietra-di-bismantova-from-ospitaletto.jpg",
+        "heroImage": "images/trails/apennines-pietra-di-bismantova-from-ospitaletto.jpg",
+        "imageAlt": "Dark spruces in front of green hills, with a flat-topped rock in the distance under white clouds",
+        "imageCredit": "The Pietra di Bismantova seen from Ospitaletto, near the start of the walk",
+        "imageCreditText": "The Pietra di Bismantova seen from Ospitaletto, near the start of the walk by Hm8011",
+        "imageCreator": "Hm8011",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pietra_Bismantova_da_Ospitaletto.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -6610,6 +6848,23 @@
       }
     },
     {
+      "id": "apennines-rifugio-cavone-punta-sofia-335",
+      "approvedReviewId": "commons-apennines-rifugio-cavone-punta-sofia-335-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-corno-alle-scale-autumn.jpg",
+        "heroImage": "images/trails/apennines-corno-alle-scale-autumn.jpg",
+        "imageAlt": "Rusty and green mountain slopes with rocks, junipers and yellow beeches in front",
+        "imageCredit": "The slopes of the Corno alle Scale in autumn, near the walk",
+        "imageCreditText": "The slopes of the Corno alle Scale in autumn, near the walk by Lapillo Primo",
+        "imageCreator": "Lapillo Primo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Corno_alle_scale,_le_Malghe,_monte_Cupolino.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-rifugio-chiesetta-eremo-di-serrasanta-207",
       "approvedReviewId": "orma-route-map-apennines-rifugio-chiesetta-eremo-di-serrasanta-207",
       "approvedAt": "2026-12-19T18:09:20Z",
@@ -6642,6 +6897,23 @@
       }
     },
     {
+      "id": "apennines-rifugio-ninfa-sestola-6",
+      "approvedReviewId": "commons-apennines-rifugio-ninfa-sestola-6-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-della-ninfa-shore.jpg",
+        "heroImage": "images/trails/apennines-lago-della-ninfa-shore.jpg",
+        "imageAlt": "Tall conifers on a grassy bank, reflected in green water",
+        "imageCredit": "The shore of the Lago della Ninfa, near the walk",
+        "imageCreditText": "The shore of the Lago della Ninfa, near the walk by lo.tangelini",
+        "imageCreator": "lo.tangelini",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Flickr_-_lo.tangelini_-_Lago_de_la_Ninfa.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-rifugio-prato-bovi-casa-valdanda-433",
       "approvedReviewId": "orma-route-map-apennines-rifugio-prato-bovi-casa-valdanda-433",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -6654,6 +6926,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-rifugio-segavecchia-monteacuto-delle-alpi-113",
+      "approvedReviewId": "commons-apennines-rifugio-segavecchia-monteacuto-delle-alpi-113-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-monteacuto-delle-alpi.jpg",
+        "heroImage": "images/trails/apennines-monteacuto-delle-alpi.jpg",
+        "imageAlt": "A village of stone houses on a wooded hilltop, with roofs in front and forested slopes behind",
+        "imageCredit": "Monteacuto delle Alpi, where the walk turns back",
+        "imageCreditText": "Monteacuto delle Alpi, where the walk turns back by Cava84",
+        "imageCreator": "Cava84",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monteacuto_delle_Alpi_-_Vista_aerea_del_paese.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -6700,6 +6989,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Squincio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-rimbocchi-la-verna-053",
+      "approvedReviewId": "commons-apennines-rimbocchi-la-verna-053-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-la-verna-beech-wood.jpg",
+        "heroImage": "images/trails/apennines-la-verna-beech-wood.jpg",
+        "imageAlt": "A wide path covered in fallen leaves beside mossy rocks and an old stone wall, under tall trees",
+        "imageCredit": "The beech and fir wood at La Verna, near the end of the walk out",
+        "imageCreditText": "The beech and fir wood at La Verna, near the end of the walk out by Anna.Massini",
+        "imageCreator": "Anna.Massini",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Foreste_Casentinesi_La_Verna_2.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7086,6 +7392,40 @@
       }
     },
     {
+      "id": "apennines-sassalbo-passo-del-gatto-198",
+      "approvedReviewId": "commons-apennines-sassalbo-passo-del-gatto-198-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-pietra-di-bismantova-distance.jpg",
+        "heroImage": "images/trails/apennines-pietra-di-bismantova-distance.jpg",
+        "imageAlt": "Green beech woods in front of a pointed mountain, with a flat-topped rock small on the horizon",
+        "imageCredit": "Beech woods and ridges with the Pietra di Bismantova far off, seen from near the walk",
+        "imageCreditText": "Beech woods and ridges with the Pietra di Bismantova far off, seen from near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pietra_di_Bismantova_-_Collagna_(RE)_Italy_-_July_25,_2010_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-sassalbo-passo-dell-ospedalaccio-100",
+      "approvedReviewId": "commons-apennines-sassalbo-passo-dell-ospedalaccio-100-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-grassy-hill-riders-comano.jpg",
+        "heroImage": "images/trails/apennines-grassy-hill-riders-comano.jpg",
+        "imageAlt": "A green hill with dark bushes near the top, and small figures on horseback on a path, seen from behind",
+        "imageCredit": "Riders on a path below a grassy hill, near the walk",
+        "imageCreditText": "Riders on a path below a grassy hill, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Untitled_-_Comano_(MS)_Italy_-_July_25,_2010_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-savini-round-vbt13",
       "approvedReviewId": "orma-route-map-apennines-savini-round-vbt13",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -7235,6 +7575,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-val-di-noce-barbamozza-009",
+      "approvedReviewId": "commons-apennines-val-di-noce-barbamozza-009-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-suviana-brasimone-broom.jpg",
+        "heroImage": "images/trails/apennines-suviana-brasimone-broom.jpg",
+        "imageAlt": "A slope covered in yellow broom below a green wood",
+        "imageCredit": "Broom in flower in the Suviana and Brasimone park, near the walk",
+        "imageCreditText": "Broom in flower in the Suviana and Brasimone park, near the walk by Roberto Schieppati",
+        "imageCreator": "Roberto Schieppati",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:82_Turismo_Emilia_Romagna_8_giugno_2019_Parco_dei_laghi_di_Suviana_e_Brasimone,_un_ringraziamento_speciale_alle_guide_Eugenia_e_Walter.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {

@@ -4165,6 +4165,18 @@
         "highPoint": 852
       }
     },
+    "apennines-ca-marsili-terzo-107c": {
+      "highPoint": 857,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 857
+      }
+    },
     "apennines-ca-pavoni-eremo-di-bismantova-697a": {
       "highPoint": 954,
       "snow": {
@@ -4525,6 +4537,18 @@
         "highPoint": 574
       }
     },
+    "apennines-cedrecchia-madonna-dei-fornelli-923": {
+      "highPoint": 853,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 853
+      }
+    },
     "apennines-cerreto-laghi-round-15917036": {
       "highPoint": 1360,
       "snow": {
@@ -4801,6 +4825,18 @@
         "highPoint": 1137
       }
     },
+    "apennines-costolo-rotari-511": {
+      "highPoint": 1320,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1320
+      }
+    },
     "apennines-croce-di-petrella-poncema-624a": {
       "highPoint": 704,
       "snow": {
@@ -4811,6 +4847,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 704
+      }
+    },
+    "apennines-diga-del-lagastrello-i-ghiaccioni-659": {
+      "highPoint": 1598,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1598
+      }
+    },
+    "apennines-diga-del-lagastrello-passo-del-lagastrello-109a": {
+      "highPoint": 1206,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1206
       }
     },
     "apennines-dragodena-vedettola-422c": {
@@ -4885,6 +4945,18 @@
         "highPoint": 720
       }
     },
+    "apennines-fellicarolo-passo-del-colombino-427": {
+      "highPoint": 1511,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1511
+      }
+    },
     "apennines-fiumana-mandrioli-di-sopra-269": {
       "highPoint": 1053,
       "snow": {
@@ -4919,6 +4991,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 829
+      }
+    },
+    "apennines-fontana-moneta-round-13": {
+      "highPoint": 792,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 792
       }
     },
     "apennines-fontanachiosa-casaleto-825f": {
@@ -4957,6 +5041,18 @@
         "highPoint": 640
       }
     },
+    "apennines-forca-ventosola-monte-guaidone-559": {
+      "highPoint": 1592,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1592
+      }
+    },
     "apennines-forcatura-round-216": {
       "highPoint": 1186,
       "snow": {
@@ -4991,6 +5087,21 @@
         ],
         "likelihood": "occasional",
         "highPoint": 708
+      }
+    },
+    "apennines-i-taburri-sella-di-monte-la-piazza-437": {
+      "highPoint": 1813,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1813
       }
     },
     "apennines-il-pittore-rivoloni-10351432": {
@@ -5113,6 +5224,18 @@
         "highPoint": 1047
       }
     },
+    "apennines-la-verna-chiusi-della-verna-051": {
+      "highPoint": 1260,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1260
+      }
+    },
     "apennines-la-villa-round-516": {
       "highPoint": 871,
       "snow": {
@@ -5149,6 +5272,34 @@
         ],
         "likelihood": "likely",
         "highPoint": 1646
+      }
+    },
+    "apennines-lago-della-ninfa-le-polle-475": {
+      "highPoint": 1560,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1560
+      }
+    },
+    "apennines-lago-della-ninfa-monte-cimone-13": {
+      "highPoint": 2134,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2134
       }
     },
     "apennines-lago-pontini-verghereto-169": {
@@ -5331,6 +5482,18 @@
         "highPoint": 893
       }
     },
+    "apennines-montese-molino-del-paiarolo-440": {
+      "highPoint": 789,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 789
+      }
+    },
     "apennines-monumento-ai-caduti-monte-maggio-124": {
       "highPoint": 1335,
       "snow": {
@@ -5461,6 +5624,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 755
+      }
+    },
+    "apennines-ospitaletto-passo-di-pradarena-643": {
+      "highPoint": 1677,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1677
       }
     },
     "apennines-palazzo-saitta-premilcuore-313": {
@@ -5669,6 +5846,21 @@
         "highPoint": 870
       }
     },
+    "apennines-rifugio-cavone-punta-sofia-335": {
+      "highPoint": 1881,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1881
+      }
+    },
     "apennines-rifugio-chiesetta-eremo-di-serrasanta-207": {
       "highPoint": 1421,
       "snow": {
@@ -5693,6 +5885,18 @@
         "highPoint": 1518
       }
     },
+    "apennines-rifugio-ninfa-sestola-6": {
+      "highPoint": 1559,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1559
+      }
+    },
     "apennines-rifugio-prato-bovi-casa-valdanda-433": {
       "highPoint": 945,
       "snow": {
@@ -5703,6 +5907,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 945
+      }
+    },
+    "apennines-rifugio-segavecchia-monteacuto-delle-alpi-113": {
+      "highPoint": 1066,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1066
       }
     },
     "apennines-rifugio-valle-scurosa-forra-lu-bottaone-214": {
@@ -5739,6 +5955,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1461
+      }
+    },
+    "apennines-rimbocchi-la-verna-053": {
+      "highPoint": 1144,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1144
       }
     },
     "apennines-rio-vitoschio-colluccio-230": {
@@ -6029,6 +6257,30 @@
         "highPoint": 892
       }
     },
+    "apennines-sassalbo-passo-del-gatto-198": {
+      "highPoint": 1254,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1254
+      }
+    },
+    "apennines-sassalbo-passo-dell-ospedalaccio-100": {
+      "highPoint": 1284,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1284
+      }
+    },
     "apennines-savini-round-vbt13": {
       "highPoint": 755,
       "snow": {
@@ -6147,6 +6399,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1212
+      }
+    },
+    "apennines-val-di-noce-barbamozza-009": {
+      "highPoint": 1099,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1099
       }
     },
     "apennines-valditacca-torrente-cedra-di-trefiumi-pfv": {
