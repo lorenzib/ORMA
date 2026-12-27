@@ -15471,6 +15471,42 @@
         }
       }
     },
+    "goldegg-path-3-hohenrundweg-um-goldegg": {
+      "highPoint": 935,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 935
+      }
+    },
+    "goldegg-path-5-oberhofrundweg": {
+      "highPoint": 876,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 876
+      }
+    },
+    "goldegg-path-60-haus-eckinger": {
+      "highPoint": 856,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 856
+      }
+    },
     "goms-kneippweg-blitzingen": {
       "highPoint": 1526,
       "recommended": {
@@ -15540,6 +15576,33 @@
           "url": "https://www.outdooractive.com/de/r/23431789",
           "accessedAt": "2026-12-11"
         }
+      }
+    },
+    "grossarl-path-16-waldhof": {
+      "highPoint": 939,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 939
+      }
+    },
+    "grossarl-path-65b-saukaralm": {
+      "highPoint": 1811,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1811
       }
     },
     "guarcino-osmcai-603-campocatino": {
@@ -18515,6 +18578,30 @@
           "url": "https://www.outdooractive.com/it/r/800338114",
           "accessedAt": "2026-12-07"
         }
+      }
+    },
+    "huttschlag-path-20a-rindereben-rundweg": {
+      "highPoint": 1171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1171
+      }
+    },
+    "huttschlag-path-naturkundlicherlehrweg-schodersee": {
+      "highPoint": 1446,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1446
       }
     },
     "il-rifugio-alpe-granda": {
@@ -34015,6 +34102,18 @@
         }
       }
     },
+    "mariapfarr-path-37-kojetsattel": {
+      "highPoint": 1563,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1563
+      }
+    },
     "marittime-147596": {
       "highPoint": 1727,
       "snow": {
@@ -34174,6 +34273,57 @@
           "url": "https://www.outdooractive.com/it/r/57361210",
           "accessedAt": "2026-12-11"
         }
+      }
+    },
+    "mauterndorf-path-38-rundweg-mitterberg": {
+      "highPoint": 1218,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1218
+      }
+    },
+    "mauterndorf-path-39-neusess-begoriach-runde": {
+      "highPoint": 1339,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1339
+      }
+    },
+    "mauterndorf-path-40-traning-rundweg": {
+      "highPoint": 1258,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1258
+      }
+    },
+    "mauterndorf-path-41-trogalm-rundweg": {
+      "highPoint": 1821,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1821
       }
     },
     "mavignola-valchestria": {
@@ -34810,6 +34960,44 @@
         ],
         "likelihood": "occasional",
         "highPoint": 659
+      }
+    },
+    "muhlbach-am-hochkonig-path-430-mitterfeldalm": {
+      "highPoint": 1679,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1679
+      }
+    },
+    "muhlbach-am-hochkonig-path-77-karbachalm": {
+      "highPoint": 1557,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1557
+      }
+    },
+    "muhlbach-am-hochkonig-path-knigsweg-konigsweg": {
+      "highPoint": 1408,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1408
       }
     },
     "nago-monte-corno": {
@@ -56811,6 +56999,78 @@
         "highPoint": 1383
       }
     },
+    "sankt-gilgen-path-17-steinklufte": {
+      "highPoint": 798,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 798
+      }
+    },
+    "sankt-veit-im-pongau-path-22a-larchenwaldrundweg": {
+      "highPoint": 748,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 748
+      }
+    },
+    "sankt-veit-im-pongau-path-23b-kinderalm": {
+      "highPoint": 1272,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1272
+      }
+    },
+    "sankt-veit-im-pongau-path-23c-hochglockerweg": {
+      "highPoint": 1504,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1504
+      }
+    },
+    "sankt-veit-im-pongau-path-23d-hochglocker": {
+      "highPoint": 1581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1581
+      }
+    },
+    "sankt-veit-im-pongau-path-43-oberuntersberg": {
+      "highPoint": 927,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 927
+      }
+    },
     "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": {
       "highPoint": 415,
       "snow": {
@@ -61412,6 +61672,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 838
+      }
+    },
+    "thomatal-path-69-blochlkapelle": {
+      "highPoint": 1261,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1261
       }
     },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
@@ -67664,6 +67936,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1222
+      }
+    },
+    "werfenweng-path-52a-steinberghof": {
+      "highPoint": 1068,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1068
       }
     },
     "wilder-kaiser-asten-runde-going": {

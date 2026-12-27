@@ -389976,6 +389976,1539 @@
       ],
       startPoint: { lat: 45.326084, lng: 6.27779, label: "La Rochette, Saint-Étienne-de-Cuines, where the waymarked path starts" },
       desc: "The waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way: 2.6 km there and back with 343 m of climb, about 2 h 10."
+    },
+    'thomatal-path-69-blochlkapelle': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Gruben – Blöchlkapelle”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Thomatal. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Thomatal: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 238 m of quiet lanes in all; no T2 or harder grade. path 69 (TVB Thomatal), in no published register: OSM hiking relation 10100425 (ref 69, operator TVB Thomatal, sac_scale -), chained 3221 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 183 m up and 0 m down one way, high point 1262 m. Start access: car park within 200 m (OSM). Shade 94% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 26 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gruben – Blöchlkapelle (Thomatal, Lungau – Thomatal)",
+      distance: 6.4,
+      elevation: 183,
+      hours: '2.10',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 69 is a waymarked route kept by the Thomatal tourist board, between Gruben and Blöchlkapelle. ORMA walks it there and back on the same path: 6.4 km with 183 m of climb, about 2 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Gruben (about 1,079 m), where path 69 begins.",
+        "sequence": "Follow the waymark signs for path 69 towards Blöchlkapelle. On the way the path passes Edenvest after about 0.6 km. It reaches Blöchlkapelle (about 1,262 m) after 3.2 km. Come back the same way.",
+        "switches": "69 signs from Gruben; past Edenvest; on to Blöchlkapelle; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 69 (relation 10100425), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10100425",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The path by the Edenvest ruins, close to path 69, in May (Niki.L on Wikimedia Commons, CC BY-SA 4.0), 16 May 2018, 26 m from the line.",
+        route: "Official one-way walk of 3.2 km from The car park at Gruben, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 69 and Blöchlkapelle from Gruben, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 69 (relation 10100425), between Gruben and Blöchlkapelle, there and back on the same path: 6.4 km with 183 m of climb in all, about 2 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10100425: Path 69 “Gruben – Blöchlkapelle”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Thomatal: no lead order found; Salzburg default (oesterreich.gv.at, page of the commune says there is none, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 238 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet waymarked path in the Thomatal, in the Lungau: from Gruben (about 1,079 m) through the woods, past Edenvest, to Blöchlkapelle (about 1,262 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at Gruben: 3.2 km and about 183 m of climbing to Blöchlkapelle, then the same way back, about 2 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 69: Gruben – Blöchlkapelle", url: "https://www.openstreetmap.org/relation/10100425" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.076986, lng: 13.731263, label: "The car park at Gruben" },
+      desc: "Path 69 from Gruben through the woods, past Edenvest, to Blöchlkapelle at about 1,262 m: 6.4 km there and back with 183 m of climb, about 2 h 05."
+    },
+    'mauterndorf-path-39-neusess-begoriach-runde': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Neuseß”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mauterndorf. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mauterndorf: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,501 m of quiet lanes in all; no T2 or harder grade. path 39 (TVB Mauterndorf), in no published register: OSM hiking relation 10108940 (ref 39, operator TVB Mauterndorf, sac_scale -), chained 8138 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 305 m up and 296 m down one way, high point 1338 m. Start access: public road within 200 m (OSM). Shade 33% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 360 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Neuseß (Mauterndorf, Lungau – Mauterndorf)",
+      distance: 8.1,
+      elevation: 305,
+      hours: '2.84',
+      routeShape: 'loop',
+      routeShapeNote: "Path 39 is a waymarked loop from Neuseß kept by the Mauterndorf tourist board. ORMA measured its length, climb and time on its OSM line: 8.1 km with 305 m of climb, about 2 h 50.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Neuseß (about 1,158 m), where path 39 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 39 round the loop. On the way the path passes Petzlkreuz after about 1.4 km and Begöriacher Kapelle after about 4.1 km. The path comes back round to Neuseß after 8.1 km.",
+        "switches": "39 signs from Neuseß; past Petzlkreuz; past Begöriacher Kapelle; round to Neuseß.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 39 (relation 10108940), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10108940",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "View south from Mauterndorf, about 360 m from path 39, in August (DimiTalen on Wikimedia Commons, CC0), 13 August 2023, 360 m from the line.",
+        route: "Official loop of 8.1 km from Neuseß, where path 39 begins, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 18 OSM ways along the published line, 8.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 39 from Neuseß, round the loop past Petzlkreuz and back to Neuseß.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 39 (relation 10108940): 8.1 km with 305 m of climb, about 2 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10108940: Path 39 “Neuseß”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mauterndorf: no lead order found; Salzburg default (commune notice board, RIS, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop near Mauterndorf, in the Lungau: from Neuseß (about 1,158 m) through woods and open meadows, past Petzlkreuz and Begöriacher Kapelle, up to about 1,338 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at Neuseß: the loop is 8.1 km with about 305 m of climbing, about 2 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 39: Neuseß", url: "https://www.openstreetmap.org/relation/10108940" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.111104, lng: 13.69242, label: "Neuseß, where path 39 begins" },
+      desc: "Path 39, a loop from Neuseß through woods and open meadows: 8.1 km with 305 m of climb, about 2 h 50."
+    },
+    'mauterndorf-path-41-trogalm-rundweg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Schizentrum”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mauterndorf. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mauterndorf: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. path 41 (TVB Mauterndorf), in no published register: OSM hiking relation 13219289 (ref 41, operator TVB Mauterndorf, sac_scale -), chained 10691 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 693 m up and 685 m down one way, high point 1821 m. Start access: car park within 200 m (OSM). Shade 42% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 195 m from the line. The OSM route lists this short spur twice, out and back. The line is a lollipop: the first stretch is walked again on the way back.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schizentrum (Mauterndorf, Lungau – Mauterndorf)",
+      distance: 10.7,
+      elevation: 693,
+      hours: '5.02',
+      routeShape: 'loop',
+      routeShapeNote: "Path 41 is a waymarked loop from Schizentrum kept by the Mauterndorf tourist board. ORMA measured its length, climb and time on its OSM line: 10.7 km with 693 m of climb, about 5 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Schizentrum (about 1,168 m), where path 41 begins.",
+        "sequence": "Follow the waymark signs for path 41 round the loop. On the way the path passes Trogalm after about 3.9 km. The path comes back round to Schizentrum after 10.7 km.",
+        "switches": "41 signs from Schizentrum; past Trogalm; round to Schizentrum.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 41 (relation 13219289), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13219289",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Mauterndorf castle and the Lungau from above, near path 41, in August (DimiTalen on Wikimedia Commons, CC0), 14 August 2023, 195 m from the line.",
+        route: "Official loop of 10.7 km from The car park at Schizentrum, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 26 OSM ways along the published line, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 41 from Schizentrum, round the loop past Trogalm and back to Schizentrum.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 41 (relation 13219289): 10.7 km with 693 m of climb, about 5 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 13219289: Path 41 “Schizentrum”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mauterndorf: no lead order found; Salzburg default (commune notice board, RIS, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","Cows may graze around Trogalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop near Mauterndorf, in the Lungau: from Schizentrum (about 1,168 m) through woods and open meadows, past Trogalm, up to about 1,821 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Keep it on a short lead near grazing cows.",
+      tips: "Start at Schizentrum: the loop is 10.7 km with about 693 m of climbing, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 41: Schizentrum", url: "https://www.openstreetmap.org/relation/13219289" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.9,"note":"Out to the Trogalm and back to the loop, as the waymarked route goes."}],
+      walkedTwice: [
+        { from: 0, to: 1.14, note: "The path up from the valley station, on the way out, as the waymarked line goes." },
+        { from: 9.52, to: 10.65, note: "The same path back down to the start." }
+      ],
+      startPoint: { lat: 47.142035, lng: 13.662825, label: "The car park at Schizentrum" },
+      desc: "Path 41, a loop from Schizentrum through woods and open meadows: 10.7 km with 693 m of climb, about 5 h."
+    },
+    'mauterndorf-path-40-traning-rundweg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Schizentrum”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mauterndorf. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mauterndorf: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,239 m of quiet lanes in all; no T2 or harder grade. path 40 (TVB Mauterndorf), in no published register: OSM hiking relation 13219290 (ref 40, operator TVB Mauterndorf, sac_scale -), chained 5864 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 159 m up and 157 m down one way, high point 1258 m. Start access: car park within 200 m (OSM). Shade 44% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 302 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schizentrum (Mauterndorf, Lungau – Mauterndorf)",
+      distance: 5.9,
+      elevation: 159,
+      hours: '1.89',
+      routeShape: 'loop',
+      routeShapeNote: "Path 40 is a waymarked loop from Schizentrum kept by the Mauterndorf tourist board. ORMA measured its length, climb and time on its OSM line: 5.9 km with 159 m of climb, about 1 h 55.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Schizentrum (about 1,170 m), where path 40 begins.",
+        "sequence": "Follow the waymark signs for path 40 round the loop. On the way the path passes Bacherkapelle after about 2.4 km and Gaberl Kapelle after about 2.8 km. The path comes back round to Schizentrum after 5.9 km.",
+        "switches": "40 signs from Schizentrum; past Bacherkapelle; past Gaberl Kapelle; round to Schizentrum.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 40 (relation 13219290), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13219290",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Mauterndorf from the castle tower, about 300 m from path 40, in August (DimiTalen on Wikimedia Commons, CC0), 13 August 2023, 302 m from the line.",
+        route: "Official loop of 5.9 km from The car park at Schizentrum, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 44 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 40 from Schizentrum, round the loop past Bacherkapelle and back to Schizentrum.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 40 (relation 13219290): 5.9 km with 159 m of climb, about 1 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 13219290: Path 40 “Schizentrum”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mauterndorf: no lead order found; Salzburg default (commune notice board, RIS, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (44 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop near Mauterndorf, in the Lungau: from Schizentrum (about 1,170 m) through woods and open meadows, past Bacherkapelle and Gaberl Kapelle, up to about 1,258 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows fountains at about 1.6 and 3.8 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at Schizentrum: the loop is 5.9 km with about 159 m of climbing, about 1 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 40: Schizentrum", url: "https://www.openstreetmap.org/relation/13219290" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.141539, lng: 13.662559, label: "The car park at Schizentrum" },
+      desc: "Path 40, a loop from Schizentrum through woods and open meadows: 5.9 km with 159 m of climb, about 1 h 55."
+    },
+    'huttschlag-path-20a-rindereben-rundweg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Hüttschlag”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Hüttschlag. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Hüttschlag: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,972 m of quiet lanes in all; 1.3 km OSM sac_scale mountain_hiking (T2): caution line. path 20a (Tourismusverband Großarltal), in no published register: OSM hiking relation 13234310 (ref 20a, operator Tourismusverband Großarltal, sac_scale -), chained 3991 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 237 m up and 237 m down one way, high point 1170 m. Start access: bus stop within 200 m (OSM). Shade 42% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 178 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hüttschlag (Hüttschlag, Großarltal)",
+      distance: 4,
+      elevation: 237,
+      hours: '1.76',
+      routeShape: 'loop',
+      routeShapeNote: "Path 20a is a waymarked loop from Hüttschlag kept by the Großarltal tourist board. ORMA measured its length, climb and time on its OSM line: 4.0 km with 237 m of climb, about 1 h 45.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Hüttschlag (about 999 m), where path 20a begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 20a round the loop. The path comes back round to Hüttschlag after 4.0 km.",
+        "switches": "20a signs from Hüttschlag; round to Hüttschlag.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 20a (relation 13234310), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13234310",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Hüttschlag, where the loop starts, from above (Arne Müseler on Wikimedia Commons, CC BY-SA 3.0 de), 2018, 178 m from the line.",
+        route: "Official loop of 4 km from Hüttschlag, where path 20a begins, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 21 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 20a from Hüttschlag, round the loop and back to Hüttschlag.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 20a (relation 13234310): 4.0 km with 237 m of climb, about 1 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 13234310: Path 20a “Hüttschlag”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Hüttschlag: no lead order found; Salzburg default (RIS; the commune website did not answer, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop in the Großarl valley, in the Pongau: from Hüttschlag (about 999 m) through woods and open meadows, up to about 1,170 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 3.9 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at Hüttschlag: the loop is 4.0 km with about 237 m of climbing, about 1 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 20a: Hüttschlag", url: "https://www.openstreetmap.org/relation/13234310" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.175528, lng: 13.232587, label: "Hüttschlag, where path 20a begins" },
+      desc: "Path 20a, a loop from Hüttschlag through woods and open meadows: 4.0 km with 237 m of climb, about 1 h 45."
+    },
+    'muhlbach-am-hochkonig-path-knigsweg-konigsweg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Mühlbach am Hochkönig”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mühlbach am Hochkönig, Sankt Veit im Pongau. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mühlbach am Hochkönig: no lead order found; Sankt Veit im Pongau: lead in the whole commune (order of 20 November 2017). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 49 m of tertiary or bigger road in all, 4,216 m of quiet lanes in all; 0.5 km OSM sac_scale mountain_hiking (T2): caution line. the “Königsweg” trail (Salzburger Land Tourismus), in no published register: OSM hiking relation 17648470 (ref , operator Salzburger Land Tourismus, sac_scale -), chained 11970 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 614 m up and 610 m down one way, high point 1407 m. Start access: car park within 200 m (OSM). Shade 45% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 19 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mühlbach am Hochkönig (Mühlbach am Hochkönig, Sankt Veit im Pongau, Hochkönig – Mühlbach)",
+      distance: 12,
+      elevation: 614,
+      hours: '4.76',
+      routeShape: 'loop',
+      routeShapeNote: "The “Königsweg” trail is a waymarked loop from Mühlbach am Hochkönig kept by the SalzburgerLand tourist board. ORMA measured its length, climb and time on its OSM line: 12.0 km with 614 m of climb, about 4 h 45.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Mühlbach am Hochkönig (about 864 m), where the “Königsweg” trail begins.",
+        "sequence": "Follow the waymark signs for the “Königsweg” trail round the loop. On the way the path passes Hubertuskapelle (1,240 m) after about 4.5 km and Pronebenalm (1,274 m) after about 7.6 km. The path comes back round to Mühlbach am Hochkönig after 12.0 km.",
+        "switches": "“Königsweg” signs from Mühlbach am Hochkönig; past Hubertuskapelle; past Pronebenalm; round to Mühlbach am Hochkönig.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Königsweg” trail (relation 17648470), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17648470",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Mühlbach below the Hochkönig, close to the trail, in October (mawieser on Wikimedia Commons, CC BY-SA 3.0), 23 October 2004, 19 m from the line.",
+        route: "Official loop of 12 km from The car park at Mühlbach am Hochkönig, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 43 OSM ways along the published line, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Königsweg” trail from Mühlbach am Hochkönig, round the loop past Hubertuskapelle and back to Mühlbach am Hochkönig.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Königsweg” trail (relation 17648470): 12.0 km with 614 m of climb, about 4 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 17648470: The “Königsweg” trail “Mühlbach am Hochkönig”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mühlbach am Hochkönig: no lead order found; Salzburg default (oesterreich.gv.at, page of the commune leaves it to the owner, read 26 December 2026)",
+          "Sankt Veit im Pongau, order of 20 November 2017: lead in the whole commune, outside buildings and fenced ground (commune website, read 26 December 2026); § 1 bars dogs from farmed land in the growing season, playgrounds, school grounds and the cemetery",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","The walk crosses or briefly follows a main road (about 49 m in all): keep your dog on a short lead there","About 4.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Pronebenalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop below the Hochkönig, near Mühlbach: from Mühlbach am Hochkönig (about 864 m) through woods and open meadows, past Hubertuskapelle (1,240 m) and Pronebenalm (1,274 m), up to about 1,407 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Pronebenalm serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Sankt Veit im Pongau also orders a lead in the whole commune, and keeps dogs off farmed land in the growing season. Keep it on a short lead near grazing cows.",
+      tips: "Start at Mühlbach am Hochkönig: the loop is 12.0 km with about 614 m of climbing, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Königsweg” trail: Mühlbach am Hochkönig", url: "https://www.openstreetmap.org/relation/17648470" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.37694, lng: 13.125532, label: "The car park at Mühlbach am Hochkönig" },
+      desc: "The “Königsweg” trail, a loop from Mühlbach am Hochkönig through woods and open meadows: 12.0 km with 614 m of climb, about 4 h 45."
+    },
+    'sankt-gilgen-path-17-steinklufte': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Mozartplatz”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Sankt Gilgen. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Sankt Gilgen: lead in the whole commune (commune order on the lead). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 20 m of tertiary or bigger road in all, 1,389 m of quiet lanes in all; 1.3 km OSM sac_scale mountain_hiking (T2): caution line. path 17 (Wolfgangsee Tourismus), in no published register: OSM hiking relation 17931868 (ref 17, operator Wolfgangsee Tourismus, sac_scale -), chained 3991 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 263 m up and 267 m down one way, high point 795 m. Start access: car park within 200 m (OSM). Shade 62% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 17 m from the line. The line is a lollipop: the first stretch is walked again on the way back.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mozartplatz (Sankt Gilgen, Wolfgangsee – St. Gilgen)",
+      distance: 4,
+      elevation: 263,
+      hours: '1.91',
+      routeShape: 'loop',
+      routeShapeNote: "Path 17 is a waymarked loop from Mozartplatz kept by the Wolfgangsee tourist board. ORMA measured its length, climb and time on its OSM line: 4.0 km with 263 m of climb, about 1 h 55.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Mozartplatz (about 555 m), where path 17 begins.",
+        "sequence": "Follow the waymark signs for path 17 round the loop. On the way the path passes Franzosenhöhle after about 1.2 km. The path comes back round to Mozartplatz after 4.0 km.",
+        "switches": "17 signs from Mozartplatz; past Franzosenhöhle; round to Mozartplatz.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 17 (relation 17931868), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17931868",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wolfgangsee and St. Gilgen from the Steinklüfte, beside path 17, in August (C.Stadler/Bwag on Wikimedia Commons, CC BY-SA 4.0), 20 August 2020, 17 m from the line.",
+        route: "Official loop of 4 km from The car park at Mozartplatz, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 42 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 17 from Mozartplatz, round the loop past Franzosenhöhle and back to Mozartplatz.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 17 (relation 17931868): 4.0 km with 263 m of climb, about 1 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 17931868: Path 17 “Mozartplatz”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Sankt Gilgen, commune order on the lead: lead in the whole commune, outside buildings and fenced ground (oesterreich.gv.at, page of the commune, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked loop above the Wolfgangsee, near St. Gilgen: from Mozartplatz (about 555 m) through woods and clearings, past Franzosenhöhle, up to about 795 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Sankt Gilgen also orders a lead in the whole commune.",
+      tips: "Start at Mozartplatz: the loop is 4.0 km with about 263 m of climbing, about 1 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 17: Mozartplatz", url: "https://www.openstreetmap.org/relation/17931868" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.79, note: "The way out of St. Gilgen up to the fork, as the waymarked line goes." },
+        { from: 3.18, to: 3.98, note: "The same way back down into St. Gilgen." }
+      ],
+      startPoint: { lat: 47.767004, lng: 13.363889, label: "The car park at Mozartplatz" },
+      desc: "Path 17, a loop from Mozartplatz through woods and clearings: 4.0 km with 263 m of climb, about 1 h 55."
+    },
+    'grossarl-path-65b-saukaralm': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Saukaralmweg – Saukaralm”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Großarl. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Großarl: lead in the whole commune (commune order on the lead). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. path 65b (TVB Großarltal), in no published register: OSM hiking relation 1842879 (ref 65b, operator TVB Großarltal, sac_scale mountain_hiking), chained 5631 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 716 m up and 11 m down one way, high point 1813 m. Start access: car park within 200 m (OSM). Shade 44% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 305 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saukaralmweg – Saukaralm (Großarl, Großarltal)",
+      distance: 11.3,
+      elevation: 727,
+      hours: '5.29',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 65b is a waymarked route kept by the Großarltal tourist board, between Saukaralmweg and Saukaralm. ORMA walks it there and back on the same path: 11.3 km with 727 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Saukaralmweg (about 1,101 m), where path 65b begins.",
+        "sequence": "Follow the waymark signs for path 65b towards Saukaralm. It reaches Saukaralm (about 1,812 m) after 5.6 km. Come back the same way.",
+        "switches": "65b signs from Saukaralmweg; on to Saukaralm; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 65b (relation 1842879), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1842879",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The summit cross of the Saukarkopf, about 300 m from the end of path 65b, in April (High Contrast on Wikimedia Commons, CC BY 3.0 de), April 2011, 305 m from the line.",
+        route: "Official one-way walk of 5.6 km from The car park at Saukaralmweg, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 65b and Saukaralm from Saukaralmweg, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 65b (relation 1842879), between Saukaralmweg and Saukaralm, there and back on the same path: 11.3 km with 727 m of climb in all, about 5 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1842879: Path 65b “Saukaralmweg – Saukaralm”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Großarl, commune order on the lead: lead in the whole commune, outside buildings and fenced ground (oesterreich.gv.at, page of the commune, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","Cows may graze around Saukaralm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path in the Großarl valley, in the Pongau: from Saukaralmweg (about 1,101 m) through woods and open meadows to Saukaralm (about 1,812 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Großarl also orders a lead in the whole commune. Keep it on a short lead near grazing cows.",
+      tips: "Start at Saukaralmweg: 5.6 km and about 716 m of climbing to Saukaralm, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 65b: Saukaralmweg – Saukaralm", url: "https://www.openstreetmap.org/relation/1842879" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.276126, lng: 13.230743, label: "The car park at Saukaralmweg" },
+      desc: "Path 65b from Saukaralmweg through woods and open meadows to Saukaralm at about 1,812 m: 11.3 km there and back with 727 m of climb, about 5 h 15."
+    },
+    'grossarl-path-16-waldhof': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Großarl – Waldhof”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Großarl. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Großarl: lead in the whole commune (commune order on the lead). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,008 m of quiet lanes in all; no T2 or harder grade. path 16 (TVB Großarl), in no published register: OSM hiking relation 1850441 (ref 16, operator TVB Großarl, sac_scale -), chained 1172 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 47 m up and 60 m down one way, high point 938 m. Start access: car park within 200 m (OSM). Shade 53% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 214 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Großarl – Waldhof (Großarl, Großarltal)",
+      distance: 2.3,
+      elevation: 107,
+      hours: '0.87',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 16 is a waymarked route kept by the Großarl tourist board, between Großarl and Waldhof. ORMA walks it there and back on the same path: 2.3 km with 107 m of climb, about 50 min, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Großarl (about 897 m), where path 16 begins.",
+        "sequence": "Follow the waymark signs for path 16 towards Waldhof. It reaches Waldhof (about 877 m) after 1.2 km. Come back the same way.",
+        "switches": "16 signs from Großarl; on to Waldhof; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 16 (relation 1850441), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1850441",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Großarl, where path 16 starts, from above (Arne Müseler on Wikimedia Commons, CC BY-SA 3.0 de), 2018, 214 m from the line.",
+        route: "Official one-way walk of 1.2 km from The car park at Großarl, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 16 and Waldhof from Großarl, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 16 (relation 1850441), between Großarl and Waldhof, there and back on the same path: 2.3 km with 107 m of climb in all, about 50 min (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1850441: Path 16 “Großarl – Waldhof”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Großarl, commune order on the lead: lead in the whole commune, outside buildings and fenced ground (oesterreich.gv.at, page of the commune, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path in the Großarl valley, in the Pongau: from Großarl (about 897 m) through woods and clearings to Waldhof (about 877 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Großarl also orders a lead in the whole commune.",
+      tips: "Start at Großarl: 1.2 km and about 47 m of climbing to Waldhof, then the same way back, about 50 min in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 16: Großarl – Waldhof", url: "https://www.openstreetmap.org/relation/1850441" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.239176, lng: 13.200475, label: "The car park at Großarl" },
+      desc: "Path 16 from Großarl through woods and clearings to Waldhof at about 877 m: 2.3 km there and back with 107 m of climb, about 50 min."
+    },
+    'goldegg-path-3-hohenrundweg-um-goldegg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Hofmark”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Goldegg. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Goldegg: lead in the whole commune (commune order on the lead); LSG Goldegger See: no dog clause. Protected areas on the line (SAGIS, Land Salzburg, 26 Dec 2026): Goldegger See. Roads: 22 m of tertiary or bigger road in all, 1,974 m of quiet lanes in all; no T2 or harder grade. path 3 (TVB Goldegg), in no published register: OSM hiking relation 1855451 (ref 3, operator TVB Goldegg, sac_scale hiking), chained 4572 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 121 m up and 116 m down one way, high point 935 m. Start access: car park within 200 m (OSM). Shade 19% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 19 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hofmark (Goldegg, Pongau – Goldegg)",
+      distance: 4.6,
+      elevation: 121,
+      hours: '1.46',
+      routeShape: 'loop',
+      routeShapeNote: "Path 3 is a waymarked loop from Hofmark kept by the Goldegg tourist board. ORMA measured its length, climb and time on its OSM line: 4.6 km with 121 m of climb, about 1 h 30.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Hofmark (about 840 m), where path 3 begins.",
+        "sequence": "Follow the waymark signs for path 3 round the loop. The path comes back round to Hofmark after 4.6 km.",
+        "switches": "3 signs from Hofmark; round to Hofmark.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 3 (relation 1855451), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1855451",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Goldegg and its lake, close to path 3, in October (Wald1siedel on Wikimedia Commons, CC BY-SA 4.0), 28 October 2020, 19 m from the line.",
+        route: "Official loop of 4.6 km from The car park at Hofmark, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 30 OSM ways along the published line, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 3 from Hofmark, round the loop and back to Hofmark.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 3 (relation 1855451): 4.6 km with 121 m of climb, about 1 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1855451: Path 3 “Hofmark”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Goldegg, commune order on the lead: lead in the whole commune, outside buildings and fenced ground (oesterreich.gv.at, page of the commune, read 26 December 2026)",
+          "Landschaftsschutzgebiet Goldegger See: not among the Salzburg orders that name dogs (RIS search, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","The walk crosses or briefly follows a main road (about 22 m in all): keep your dog on a short lead there","About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet waymarked loop near Goldegg, in the Pongau: from Hofmark (about 840 m) over open ground, up to about 935 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Goldegg also orders a lead in the whole commune.",
+      tips: "Start at Hofmark: the loop is 4.6 km with about 121 m of climbing, about 1 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 3: Hofmark", url: "https://www.openstreetmap.org/relation/1855451" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.315946, lng: 13.09736, label: "The car park at Hofmark" },
+      desc: "Path 3, a loop from Hofmark over open ground: 4.6 km with 121 m of climb, about 1 h 30."
+    },
+    'goldegg-path-5-oberhofrundweg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Hofmark”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Goldegg. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Goldegg: lead in the whole commune (commune order on the lead); LSG Goldegger See: no dog clause. Protected areas on the line (SAGIS, Land Salzburg, 26 Dec 2026): Goldegger See. Roads: 0 m of tertiary or bigger road in all, 638 m of quiet lanes in all; 0.3 km OSM sac_scale mountain_hiking (T2): caution line. path 5 (TVB Goldegg), in no published register: OSM hiking relation 1855453 (ref 5, operator TVB Goldegg, sac_scale hiking), chained 2517 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 55 m up and 46 m down one way, high point 874 m. Start access: car park within 200 m (OSM). Shade 58% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 96 m from the line. The OSM route lists this short spur twice, out and back. The line is a lollipop: the first stretch is walked again on the way back.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hofmark (Goldegg, Pongau – Goldegg)",
+      distance: 2.5,
+      elevation: 55,
+      hours: '0.77',
+      routeShape: 'loop',
+      routeShapeNote: "Path 5 is a waymarked loop from Hofmark kept by the Goldegg tourist board. ORMA measured its length, climb and time on its OSM line: 2.5 km with 55 m of climb, about 45 min.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Hofmark (about 829 m), where path 5 begins.",
+        "sequence": "Follow the waymark signs for path 5 round the loop. On the way the path passes Kitzbründl (884 m) after about 0.7 km. The path comes back round to Hofmark after 2.5 km.",
+        "switches": "5 signs from Hofmark; past Kitzbründl; round to Hofmark.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 5 (relation 1855453), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1855453",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Goldegg and its lake, near path 5, in October (Wald1siedel on Wikimedia Commons, CC BY-SA 4.0), 28 October 2020, 96 m from the line.",
+        route: "Official loop of 2.5 km from The car park at Hofmark, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 14 OSM ways along the published line, 2.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 5 from Hofmark, round the loop past Kitzbründl and back to Hofmark.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 5 (relation 1855453): 2.5 km with 55 m of climb, about 45 min (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1855453: Path 5 “Hofmark”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Goldegg, commune order on the lead: lead in the whole commune, outside buildings and fenced ground (oesterreich.gv.at, page of the commune, read 26 December 2026)",
+          "Landschaftsschutzgebiet Goldegger See: not among the Salzburg orders that name dogs (RIS search, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 0.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 638 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked loop near Goldegg, in the Pongau: from Hofmark (about 829 m) through woods and clearings, past Kitzbründl (884 m), up to about 874 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.7 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Goldegg also orders a lead in the whole commune.",
+      tips: "Start at Hofmark: the loop is 2.5 km with about 55 m of climbing, about 45 min in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 5: Hofmark", url: "https://www.openstreetmap.org/relation/1855453" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.08,"note":"A few tens of metres out and back near the start, as the waymarked route goes."}],
+      walkedTwice: [
+        { from: 0.13, to: 0.33, note: "The lane out of Hofmark, on the way out, as the waymarked line goes." },
+        { from: 2.33, to: 2.5, note: "The same lane back into Hofmark." }
+      ],
+      startPoint: { lat: 47.315561, lng: 13.098849, label: "The car park at Hofmark" },
+      desc: "Path 5, a loop from Hofmark through woods and clearings: 2.5 km with 55 m of climb, about 45 min."
+    },
+    'werfenweng-path-52a-steinberghof': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Werfenweng – Steinberghof”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Werfenweng. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Werfenweng: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,180 m of quiet lanes in all; no T2 or harder grade. path 52a (Tourismusverband Werfenweng), in no published register: OSM hiking relation 164249 (ref 52a, operator Tourismusverband Werfenweng, sac_scale -), chained 2304 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 162 m up and 0 m down one way, high point 1070 m. Start access: car park within 200 m (OSM). Shade 42% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 108 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Werfenweng – Steinberghof (Werfenweng, Tennengebirge – Werfenweng)",
+      distance: 4.6,
+      elevation: 162,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 52a is a waymarked route kept by the Werfenweng tourist board, between Werfenweng and Steinberghof. ORMA walks it there and back on the same path: 4.6 km with 162 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Werfenweng (about 908 m), where path 52a begins.",
+        "sequence": "Follow the waymark signs for path 52a towards Steinberghof. On the way the path passes Dreifaligkeitskapelle after about 2.0 km. It reaches Steinberghof (about 1,070 m) after 2.3 km. Come back the same way.",
+        "switches": "52a signs from Werfenweng; past Dreifaligkeitskapelle; on to Steinberghof; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 52a (relation 164249), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/164249",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Werfenweng, where path 52a starts, in July (Rico Baumgärtel on Wikimedia Commons, CC BY-SA 3.0), 19 July 2013, 108 m from the line.",
+        route: "Official one-way walk of 2.3 km from The car park at Werfenweng, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 52a and Steinberghof from Werfenweng, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 52a (relation 164249), between Werfenweng and Steinberghof, there and back on the same path: 4.6 km with 162 m of climb in all, about 1 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 164249: Path 52a “Werfenweng – Steinberghof”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Werfenweng: no lead order found; Salzburg default (commune website, RIS, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path near Werfenweng, below the Tennengebirge: from Werfenweng (about 908 m) through woods and open meadows, past Dreifaligkeitskapelle, to Steinberghof (about 1,070 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at Werfenweng: 2.3 km and about 162 m of climbing to Steinberghof, then the same way back, about 1 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 52a: Werfenweng – Steinberghof", url: "https://www.openstreetmap.org/relation/164249" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.461474, lng: 13.258551, label: "The car park at Werfenweng" },
+      desc: "Path 52a from Werfenweng through woods and open meadows, past Dreifaligkeitskapelle, to Steinberghof at about 1,070 m: 4.6 km there and back with 162 m of climb, about 1 h 35."
+    },
+    'sankt-veit-im-pongau-path-23b-kinderalm': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Landesklinik St. Veit – Kinderalm”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sankt Veit im Pongau. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Sankt Veit im Pongau: lead in the whole commune (order of 20 November 2017). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,458 m of quiet lanes in all; 0.4 km OSM sac_scale mountain_hiking (T2): caution line. path 23b (TVB St. Veit - Schwarzach), in no published register: OSM hiking relation 1880167 (ref 23b, operator TVB St. Veit - Schwarzach, sac_scale hiking), chained 3136 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 483 m up and 0 m down one way, high point 1273 m. Start access: car park within 200 m (OSM). Shade 53% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 4 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Landesklinik St. Veit – Kinderalm (Sankt Veit im Pongau, Pongau – St. Veit)",
+      distance: 6.3,
+      elevation: 483,
+      hours: '3.36',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 23b is a waymarked route kept by the St. Veit – Schwarzach tourist board, between Landesklinik St. Veit and Kinderalm. ORMA walks it there and back on the same path: 6.3 km with 483 m of climb, about 3 h 20, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Landesklinik St. Veit (about 790 m), where path 23b begins.",
+        "sequence": "Follow the waymark signs for path 23b towards Kinderalm. On the way the path passes Hochkling Kapelle after about 1.8 km. It reaches Kinderalm (about 1,272 m) after 3.1 km. Come back the same way.",
+        "switches": "23b signs from Landesklinik St. Veit; past Hochkling Kapelle; on to Kinderalm; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 23b (relation 1880167), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1880167",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Kinderalm monastery, where path 23b ends, in December (StVeit Maps on Wikimedia Commons, CC BY-SA 4.0), 14 December 2025, 4 m from the line.",
+        route: "Official one-way walk of 3.1 km from The car park at Landesklinik St. Veit, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 23b and Kinderalm from Landesklinik St. Veit, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 23b (relation 1880167), between Landesklinik St. Veit and Kinderalm, there and back on the same path: 6.3 km with 483 m of climb in all, about 3 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1880167: Path 23b “Landesklinik St. Veit – Kinderalm”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Sankt Veit im Pongau, order of 20 November 2017: lead in the whole commune, outside buildings and fenced ground (commune website, read 26 December 2026); § 1 bars dogs from farmed land in the growing season, playgrounds, school grounds and the cemetery",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 0.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path near St. Veit im Pongau: from Landesklinik St. Veit (about 790 m) through woods and clearings, past Hochkling Kapelle, to Kinderalm (about 1,272 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Sankt Veit im Pongau also orders a lead in the whole commune, and keeps dogs off farmed land in the growing season.",
+      tips: "Start at Landesklinik St. Veit: 3.1 km and about 483 m of climbing to Kinderalm, then the same way back, about 3 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 23b: Landesklinik St. Veit – Kinderalm", url: "https://www.openstreetmap.org/relation/1880167" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.332634, lng: 13.1613, label: "The car park at Landesklinik St. Veit" },
+      desc: "Path 23b from Landesklinik St. Veit through woods and clearings, past Hochkling Kapelle, to Kinderalm at about 1,272 m: 6.3 km there and back with 483 m of climb, about 3 h 20."
+    },
+    'sankt-veit-im-pongau-path-23c-hochglockerweg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Pichl – Hochglockerweg”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sankt Veit im Pongau, Sankt Johann im Pongau. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Sankt Veit im Pongau: lead in the whole commune (order of 20 November 2017); Sankt Johann im Pongau: lead in the area marked on its plan (order of 13 December 2018; plan not read). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 4,894 m of quiet lanes in all; 0.4 km OSM sac_scale mountain_hiking (T2): caution line. path 23c (TVB St. Veit - Schwarzach), in no published register: OSM hiking relation 1895287 (ref 23c, operator TVB St. Veit - Schwarzach, sac_scale hiking), chained 5475 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 549 m up and 74 m down one way, high point 1504 m. Start access: car park within 200 m (OSM). Shade 51% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 105 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pichl – Hochglockerweg (Sankt Veit im Pongau, Sankt Johann im Pongau, Pongau – St. Veit)",
+      distance: 10.9,
+      elevation: 623,
+      hours: '4.69',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 23c is a waymarked route kept by the St. Veit – Schwarzach tourist board, between Pichl and Hochglockerweg. ORMA walks it there and back on the same path: 10.9 km with 623 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Pichl (about 995 m), where path 23c begins.",
+        "sequence": "Follow the waymark signs for path 23c towards Hochglockerweg. On the way the path passes Pfarrachsteinkapelle after about 1.8 km. It reaches Hochglockerweg (about 1,470 m) after 5.5 km. Come back the same way.",
+        "switches": "23c signs from Pichl; past Pfarrachsteinkapelle; on to Hochglockerweg; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 23c (relation 1895287), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1895287",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The summit cross of the Hochglocker, about 100 m from path 23c, in December (StVeit Maps on Wikimedia Commons, CC BY-SA 4.0), 29 December 2025, 105 m from the line.",
+        route: "Official one-way walk of 5.5 km from The car park at Pichl, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 23c and Hochglockerweg from Pichl, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 23c (relation 1895287), between Pichl and Hochglockerweg, there and back on the same path: 10.9 km with 623 m of climb in all, about 4 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1895287: Path 23c “Pichl – Hochglockerweg”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Sankt Veit im Pongau, order of 20 November 2017: lead in the whole commune, outside buildings and fenced ground (commune website, read 26 December 2026); § 1 bars dogs from farmed land in the growing season, playgrounds, school grounds and the cemetery",
+          "Stadtgemeinde St. Johann im Pongau, Hundehalteverordnung of 13 December 2018 § 1: lead in the area marked on its plan (read 26 December 2026, plan not read)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 0.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 4.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path near St. Veit im Pongau: from Pichl (about 995 m) through woods and clearings, past Pfarrachsteinkapelle, to Hochglockerweg (about 1,470 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Sankt Veit im Pongau also orders a lead in the whole commune, and keeps dogs off farmed land in the growing season. Sankt Johann im Pongau requires a lead in a marked zone. Follow the signs on site.",
+      tips: "Start at Pichl: 5.5 km and about 549 m of climbing to Hochglockerweg, then the same way back, about 4 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 23c: Pichl – Hochglockerweg", url: "https://www.openstreetmap.org/relation/1895287" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.338123, lng: 13.136395, label: "The car park at Pichl" },
+      desc: "Path 23c from Pichl through woods and clearings, past Pfarrachsteinkapelle, to Hochglockerweg at about 1,470 m: 10.9 km there and back with 623 m of climb, about 4 h 40."
+    },
+    'goldegg-path-60-haus-eckinger': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Stegfeld – Haus Eckinger”, drawn there and back on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Goldegg, Schwarzach im Pongau. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Goldegg: lead in the whole commune (commune order on the lead); Schwarzach im Pongau: no lead order found; LSG Goldegger See: no dog clause. Protected areas on the line (SAGIS, Land Salzburg, 26 Dec 2026): Goldegger See. Roads: 0 m of tertiary or bigger road in all, 3,212 m of quiet lanes in all; 1.4 km OSM sac_scale mountain_hiking (T2): caution line. path 60 (TVB Goldegg), in no published register: OSM hiking relation 1895517 (ref 60, operator TVB Goldegg, sac_scale hiking), chained 4270 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 218 m up and 34 m down one way, high point 855 m. Start access: public road within 200 m (OSM). Shade 38% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 318 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stegfeld – Haus Eckinger (Goldegg, Schwarzach im Pongau, Pongau – Schwarzach)",
+      distance: 8.5,
+      elevation: 252,
+      hours: '2.81',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 60 is a waymarked route kept by the Goldegg tourist board, between Stegfeld and Haus Eckinger. ORMA walks it there and back on the same path: 8.5 km with 252 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Stegfeld (about 631 m), where path 60 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 60 towards Haus Eckinger. On the way the path passes Buchenkopf (844 m) after about 3.4 km. It reaches the signpost Haus Eckinger, at the edge of Goldegg (about 821 m) after 4.3 km. Come back the same way.",
+        "switches": "60 signs from Stegfeld; past Buchenkopf; on to Haus Eckinger; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 60 (relation 1895517), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1895517",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Goldegg and its lake, about 320 m from path 60, in October (Wald1siedel on Wikimedia Commons, CC BY-SA 4.0), 28 October 2020, 318 m from the line.",
+        route: "Official one-way walk of 4.3 km from Stegfeld, where path 60 begins, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 41 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 60 and Haus Eckinger from Stegfeld, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 60 (relation 1895517), between Stegfeld and Haus Eckinger, there and back on the same path: 8.5 km with 252 m of climb in all, about 2 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1895517: Path 60 “Stegfeld – Haus Eckinger”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Goldegg, commune order on the lead: lead in the whole commune, outside buildings and fenced ground (oesterreich.gv.at, page of the commune, read 26 December 2026)",
+          "Schwarzach im Pongau: no lead order found; Salzburg default (commune website, RIS, read 26 December 2026)",
+          "Landschaftsschutzgebiet Goldegger See: not among the Salzburg orders that name dogs (RIS search, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 3.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path between Schwarzach and Goldegg, in the Pongau: from Stegfeld (about 631 m) through woods and open meadows, past Buchenkopf (844 m), to Haus Eckinger (about 821 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Goldegg also orders a lead in the whole commune.",
+      tips: "Start at Stegfeld: 4.3 km and about 218 m of climbing to Haus Eckinger, then the same way back, about 2 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 60: Stegfeld – Haus Eckinger", url: "https://www.openstreetmap.org/relation/1895517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.317887, lng: 13.135425, label: "Stegfeld, where path 60 begins" },
+      desc: "Path 60 from Stegfeld through woods and open meadows, past Buchenkopf (844 m), to Haus Eckinger at about 821 m: 8.5 km there and back with 252 m of climb, about 2 h 50."
+    },
+    'sankt-veit-im-pongau-path-22a-larchenwaldrundweg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Wimm”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Sankt Veit im Pongau. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Sankt Veit im Pongau: lead in the whole commune (order of 20 November 2017). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 81 m of tertiary or bigger road in all, 759 m of quiet lanes in all; no T2 or harder grade. path 22a (TVB St. Veit - Schwarzach), in no published register: OSM hiking relation 1895518 (ref 22a, operator TVB St. Veit - Schwarzach, sac_scale hiking), chained 2079 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 11 m up and 13 m down one way, high point 748 m. Start access: car park within 200 m (OSM). Shade 19% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 24 m from the line. The OSM route lists this short spur twice, out and back.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wimm (Sankt Veit im Pongau, Pongau – St. Veit)",
+      distance: 2.1,
+      elevation: 11,
+      hours: '0.55',
+      routeShape: 'loop',
+      routeShapeNote: "Path 22a is a waymarked loop from Wimm kept by the St. Veit – Schwarzach tourist board. ORMA measured its length, climb and time on its OSM line: 2.1 km with 11 m of climb, about 35 min.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Wimm (about 740 m), where path 22a begins.",
+        "sequence": "Follow the waymark signs for path 22a round the loop. The path comes back round to Wimm after 2.1 km.",
+        "switches": "22a signs from Wimm; round to Wimm.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 22a (relation 1895518), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1895518",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "St. Veit im Pongau from path 22a, in May (StVeit Maps on Wikimedia Commons, CC BY-SA 4.0), 13 May 2025, 24 m from the line.",
+        route: "Official loop of 2.1 km from The car park at Wimm, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 16 OSM ways along the published line, 2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 22a from Wimm, round the loop and back to Wimm.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 22a (relation 1895518): 2.1 km with 11 m of climb, about 35 min (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1895518: Path 22a “Wimm”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Sankt Veit im Pongau, order of 20 November 2017: lead in the whole commune, outside buildings and fenced ground (commune website, read 26 December 2026); § 1 bars dogs from farmed land in the growing season, playgrounds, school grounds and the cemetery",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","The walk crosses or briefly follows a main road (about 81 m in all): keep your dog on a short lead there","About 759 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet waymarked loop near St. Veit im Pongau: from Wimm (about 740 m) over open ground, up to about 748 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Sankt Veit im Pongau also orders a lead in the whole commune, and keeps dogs off farmed land in the growing season.",
+      tips: "Start at Wimm: the loop is 2.1 km with about 11 m of climbing, about 35 min in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 22a: Wimm", url: "https://www.openstreetmap.org/relation/1895518" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.46,"note":"A few tens of metres out and back by the oaks at the Wimmgut, as the waymarked route goes."}],
+      startPoint: { lat: 47.328546, lng: 13.161015, label: "The car park at Wimm" },
+      desc: "Path 22a, a loop from Wimm over open ground: 2.1 km with 11 m of climb, about 35 min."
+    },
+    'sankt-veit-im-pongau-path-43-oberuntersberg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Niederuntersberg – Oberuntersberg”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sankt Veit im Pongau. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Sankt Veit im Pongau: lead in the whole commune (order of 20 November 2017). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 2,046 m of quiet lanes in all; 0.4 km OSM sac_scale mountain_hiking (T2): caution line. path 43 (TVB St. Veit - Schwarzach), in no published register: OSM hiking relation 1903224 (ref 43, operator TVB St. Veit - Schwarzach, sac_scale hiking), chained 4974 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 300 m up and 229 m down one way, high point 927 m. Start access: public road within 200 m (OSM). Shade 50% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 45 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Niederuntersberg – Oberuntersberg (Sankt Veit im Pongau, Pongau – St. Veit)",
+      distance: 9.9,
+      elevation: 530,
+      hours: '4.07',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 43 is a waymarked route kept by the St. Veit – Schwarzach tourist board, between Niederuntersberg and Oberuntersberg. ORMA walks it there and back on the same path: 9.9 km with 530 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Niederuntersberg (about 658 m), where path 43 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the waymark signs for path 43 towards Oberuntersberg. It reaches Oberuntersberg (about 738 m) after 5.0 km. Come back the same way.",
+        "switches": "43 signs from Niederuntersberg; on to Oberuntersberg; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 43 (relation 1903224), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1903224",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The St. Veit climbing crag at Oberuntersberg, close to path 43, in August (Jeka pes on Wikimedia Commons, CC0), 16 August 2025, 45 m from the line.",
+        route: "Official one-way walk of 5 km from Niederuntersberg, where path 43 begins, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 9.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 43 and Oberuntersberg from Niederuntersberg, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 43 (relation 1903224), between Niederuntersberg and Oberuntersberg, there and back on the same path: 9.9 km with 530 m of climb in all, about 4 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1903224: Path 43 “Niederuntersberg – Oberuntersberg”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Sankt Veit im Pongau, order of 20 November 2017: lead in the whole commune, outside buildings and fenced ground (commune website, read 26 December 2026); § 1 bars dogs from farmed land in the growing season, playgrounds, school grounds and the cemetery",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 0.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path near St. Veit im Pongau: from Niederuntersberg (about 658 m) through woods and clearings to Oberuntersberg (about 738 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Sankt Veit im Pongau also orders a lead in the whole commune, and keeps dogs off farmed land in the growing season.",
+      tips: "Start at Niederuntersberg: 5.0 km and about 300 m of climbing to Oberuntersberg, then the same way back, about 4 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 43: Niederuntersberg – Oberuntersberg", url: "https://www.openstreetmap.org/relation/1903224" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.318684, lng: 13.169915, label: "Niederuntersberg, where path 43 begins" },
+      desc: "Path 43 from Niederuntersberg through woods and clearings to Oberuntersberg at about 738 m: 9.9 km there and back with 530 m of climb, about 4 h 05."
+    },
+    'huttschlag-path-naturkundlicherlehrweg-schodersee': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Talwirt – Schödersee”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Hüttschlag. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Hüttschlag: no lead order found; Hohe Tauern NP, Salzburg: lead is the law (S.NPG § 7). Protected areas on the line (SAGIS, Land Salzburg, 26 Dec 2026): Nationalpark Hohe Tauern. Roads: 0 m of tertiary or bigger road in all, 1,318 m of quiet lanes in all; no T2 or harder grade. the “Naturkundlicher Lehrweg” trail (Nationalpark Hohe Tauern), in no published register: OSM hiking relation 1958329 (ref , operator Nationalpark Hohe Tauern, sac_scale -), chained 5643 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 404 m up and 11 m down one way, high point 1444 m. Start access: car park within 200 m (OSM). Shade 33% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 101 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Talwirt – Schödersee (Hüttschlag, Großarltal)",
+      distance: 11.3,
+      elevation: 415,
+      hours: '3.93',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The “Naturkundlicher Lehrweg” trail is a waymarked route kept by the Hohe Tauern National Park, between Talwirt and Schödersee. ORMA walks it there and back on the same path: 11.3 km with 415 m of climb, about 3 h 55, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Talwirt (about 1,039 m), where the “Naturkundlicher Lehrweg” trail begins.",
+        "sequence": "Follow the waymark signs for the “Naturkundlicher Lehrweg” trail towards Schödersee. It reaches Schödersee (about 1,432 m) after 5.6 km. Come back the same way.",
+        "switches": "“Naturkundlicher Lehrweg” signs from Talwirt; on to Schödersee; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route The “Naturkundlicher Lehrweg” trail (relation 1958329), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1958329",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Schödersee, where the walk ends, in August (Naturpuur on Wikimedia Commons, CC BY 4.0), 6 August 2017, 101 m from the line.",
+        route: "Official one-way walk of 5.6 km from The car park at Talwirt, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for the “Naturkundlicher Lehrweg” trail and Schödersee from Talwirt, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of the “Naturkundlicher Lehrweg” trail (relation 1958329), between Talwirt and Schödersee, there and back on the same path: 11.3 km with 415 m of climb in all, about 3 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1958329: The “Naturkundlicher Lehrweg” trail “Talwirt – Schödersee”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Hüttschlag: no lead order found; Salzburg default (RIS; the commune website did not answer, read 26 December 2026)",
+          "Salzburger Nationalparkgesetz 2014 (S.NPG, LGBl. 3/2015) § 7 Abs. 2 Z 15: in the outer zone of the Hohe Tauern National Park a dog may be let off the lead only with a permit (line checked on SAGIS, 26 December 2026: the upper part of the walk)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked trail in the Großarl valley, in the Pongau: from Talwirt (about 1,039 m) through woods and open meadows to Schödersee (about 1,432 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). The upper part of the walk is in the Hohe Tauern National Park, where the lead is the law.",
+      tips: "Start at Talwirt: 5.6 km and about 404 m of climbing to Schödersee, then the same way back, about 3 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "The “Naturkundlicher Lehrweg” trail: Talwirt – Schödersee", url: "https://www.openstreetmap.org/relation/1958329" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.148368, lng: 13.28722, label: "The car park at Talwirt" },
+      desc: "The “Naturkundlicher Lehrweg” trail from Talwirt through woods and open meadows to Schödersee at about 1,432 m: 11.3 km there and back with 415 m of climb, about 3 h 55."
+    },
+    'muhlbach-am-hochkonig-path-430-mitterfeldalm': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Arthurhaus – Mitterfeldalm”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Mühlbach am Hochkönig, Werfen. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mühlbach am Hochkönig: no lead order found; Werfen: no lead order found; NSG Kalkhochalpen: no unsupervised free-running dogs. Protected areas on the line (SAGIS, Land Salzburg, 26 Dec 2026): Kalkhochalpen. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.8 km OSM sac_scale mountain_hiking (T2): caution line. Alpenverein path 430 (DAV), in no published register: OSM hiking relation 2061534 (ref 430, operator DAV, sac_scale -), chained 1825.4149332661648 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 151 m up and 0 m down one way, high point 1677 m. Start access: car park within 200 m (OSM). Shade 10% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 10 m from the line. ORMA stops at the Mitterfeldalm hut; the waymarked path goes on towards the Hochkönig as a longer mountain path.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Arthurhaus – Mitterfeldalm (Mühlbach am Hochkönig, Werfen, Hochkönig – Mühlbach)",
+      distance: 3.7,
+      elevation: 151,
+      hours: '1.32',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Alpenverein path 430 is a waymarked route kept by the German Alpine Club (DAV), between Arthurhaus and Mitterfeldalm. ORMA walks it there and back on the same path: 3.7 km with 151 m of climb, about 1 h 20, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Arthurhaus (about 1,518 m), where Alpenverein path 430 begins.",
+        "sequence": "Follow the red-white-red signs for Alpenverein path 430 towards Mitterfeldalm. It reaches Mitterfeldalm (about 1,673 m) after 1.8 km. Come back the same way.",
+        "switches": "Alpenverein 430 signs from Arthurhaus; on to Mitterfeldalm; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Alpenverein path 430 (relation 2061534), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/2061534",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A wooden fence on the Mitterfeldalm, where the walk ends, in August (Naturpuur on Wikimedia Commons, CC BY 4.0), 2 August 2020, 10 m from the line.",
+        route: "Official one-way walk of 1.8 km from The car park at Arthurhaus, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-white-red signs for Alpenverein path 430 and Mitterfeldalm from Arthurhaus, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of Alpenverein path 430 (relation 2061534), between Arthurhaus and Mitterfeldalm, there and back on the same path: 3.7 km with 151 m of climb in all, about 1 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 2061534: Alpenverein path 430 “Arthurhaus – Mitterfeldalm”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mühlbach am Hochkönig: no lead order found; Salzburg default (oesterreich.gv.at, page of the commune leaves it to the owner, read 26 December 2026)",
+          "Werfen: no lead order found; Salzburg default (RIS, read 26 December 2026)",
+          "Naturschutzgebiet Kalkhochalpen, reserve order: dogs may not run free unsupervised (RIS, read 5 December 2026; line checked on SAGIS, 26 December 2026: it begins near the Mitterfeldalm)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 1.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Mitterfeldalm in summer: keep your dog on a short lead near the herd and walk calmly past","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet Alpenverein path below the Hochkönig, near Mühlbach: from Arthurhaus (about 1,518 m) over open ground to Mitterfeldalm (about 1,673 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 1.8 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Near the Mitterfeldalm the Kalkhochalpen nature reserve begins, where dogs may not run free. Keep it on a short lead near grazing cows.",
+      tips: "Start at Arthurhaus: 1.8 km and about 151 m of climbing to Mitterfeldalm, then the same way back, about 1 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Alpenverein path 430: Arthurhaus – Mitterfeldalm", url: "https://www.openstreetmap.org/relation/2061534" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.410524, lng: 13.12867, label: "The car park at Arthurhaus" },
+      desc: "Alpenverein path 430 from Arthurhaus over open ground to Mitterfeldalm at about 1,673 m: 3.7 km there and back with 151 m of climb, about 1 h 20."
+    },
+    'muhlbach-am-hochkonig-path-77-karbachalm': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Dientalm – Karbachalm”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Mühlbach am Hochkönig. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mühlbach am Hochkönig: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.2 km OSM sac_scale mountain_hiking (T2): caution line. path 77 (TVB Hochkönig), in no published register: OSM hiking relation 2345180 (ref 77, operator TVB Hochkönig, sac_scale mountain_hiking), chained 4084 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 232 m up and 28 m down one way, high point 1562 m. Start access: car park within 200 m (OSM). Shade 40% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 33 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Dientalm – Karbachalm (Mühlbach am Hochkönig, Hochkönig – Mühlbach)",
+      distance: 8.2,
+      elevation: 261,
+      hours: '2.73',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 77 is a waymarked route kept by the Hochkönig tourist board, between Dientalm and Karbachalm. ORMA walks it there and back on the same path: 8.2 km with 261 m of climb, about 2 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Dientalm (about 1,358 m), where path 77 begins.",
+        "sequence": "Follow the waymark signs for path 77 towards Karbachalm. It reaches Karbachalm (about 1,562 m) after 4.1 km. Come back the same way.",
+        "switches": "77 signs from Dientalm; on to Karbachalm; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 77 (relation 2345180), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/2345180",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Karbachalm below the Hochkönig, where path 77 ends, in July (mawieser on Wikimedia Commons, CC BY-SA 3.0), 19 July 2006, 33 m from the line.",
+        route: "Official one-way walk of 4.1 km from The car park at Dientalm, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 77 and Karbachalm from Dientalm, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 77 (relation 2345180), between Dientalm and Karbachalm, there and back on the same path: 8.2 km with 261 m of climb in all, about 2 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 2345180: Path 77 “Dientalm – Karbachalm”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mühlbach am Hochkönig: no lead order found; Salzburg default (oesterreich.gv.at, page of the commune leaves it to the owner, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 3.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Karbachalm in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked path below the Hochkönig, near Mühlbach: from Dientalm (about 1,358 m) through woods and open meadows to Karbachalm (about 1,562 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Keep it on a short lead near grazing cows.",
+      tips: "Start at Dientalm: 4.1 km and about 232 m of climbing to Karbachalm, then the same way back, about 2 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 77: Dientalm – Karbachalm", url: "https://www.openstreetmap.org/relation/2345180" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.390065, lng: 13.056744, label: "The car park at Dientalm" },
+      desc: "Path 77 from Dientalm through woods and open meadows to Karbachalm at about 1,562 m: 8.2 km there and back with 261 m of climb, about 2 h 45."
+    },
+    'mariapfarr-path-37-kojetsattel': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Schloss Moosham – Kojetsattel”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Mariapfarr, Unternberg. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mariapfarr: no lead order found; Unternberg: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 618 m of quiet lanes in all; no T2 or harder grade. path 37 (TVB Mariapfarr), in no published register: OSM hiking relation 10088746 (ref 37, operator TVB Mariapfarr, sac_scale -), chained 6437 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 461 m up and 215 m down one way, high point 1563 m. Start access: car park within 200 m (OSM). Shade 67% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 314 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schloss Moosham – Kojetsattel (Mariapfarr, Unternberg, Lungau – Moosham)",
+      distance: 12.9,
+      elevation: 676,
+      hours: '5.22',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 37 is a waymarked route kept by the Mariapfarr tourist board, between Schloss Moosham and Kojetsattel. ORMA walks it there and back on the same path: 12.9 km with 676 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Schloss Moosham (about 1,115 m), where path 37 begins.",
+        "sequence": "Follow the waymark signs for path 37 towards Kojetsattel. It reaches Kojetsattel (about 1,357 m) after 6.4 km. Come back the same way.",
+        "switches": "37 signs from Schloss Moosham; on to Kojetsattel; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 37 (relation 10088746), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10088746",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Mur valley towards Unternberg, about 310 m from path 37, in August (DimiTalen on Wikimedia Commons, CC0), 17 August 2023, 314 m from the line.",
+        route: "Official one-way walk of 6.4 km from The car park at Schloss Moosham, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 12.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 37 and Kojetsattel from Schloss Moosham, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 37 (relation 10088746), between Schloss Moosham and Kojetsattel, there and back on the same path: 12.9 km with 676 m of climb in all, about 5 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10088746: Path 37 “Schloss Moosham – Kojetsattel”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mariapfarr: no lead order found; Salzburg default (commune website, RIS, read 26 December 2026)",
+          "Unternberg: no lead order found; Salzburg default (commune notice board, RIS, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 618 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path above Moosham castle, in the Lungau: from Schloss Moosham (about 1,115 m) through woods and clearings to Kojetsattel (about 1,357 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at Schloss Moosham: 6.4 km and about 461 m of climbing to Kojetsattel, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 37: Schloss Moosham – Kojetsattel", url: "https://www.openstreetmap.org/relation/10088746" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.102475, lng: 13.705725, label: "The car park at Schloss Moosham" },
+      desc: "Path 37 from Schloss Moosham through woods and clearings to Kojetsattel at about 1,357 m: 12.9 km there and back with 676 m of climb, about 5 h 15."
+    },
+    'mauterndorf-path-38-rundweg-mitterberg': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Sportplatz Mauterndorf”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mauterndorf. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Mauterndorf: no lead order found. No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 658 m of quiet lanes in all; no T2 or harder grade. path 38 (TVB Mauterndorf), in no published register: OSM hiking relation 10090219 (ref 38, operator TVB Mauterndorf, sac_scale -), chained 7433 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 107 m up and 114 m down one way, high point 1214 m. Start access: car park within 200 m (OSM). Shade 35% judged by eye on basemap.at aerial photos (24 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 465 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sportplatz Mauterndorf (Mauterndorf, Lungau – Mauterndorf)",
+      distance: 7.4,
+      elevation: 107,
+      hours: '2.15',
+      routeShape: 'loop',
+      routeShapeNote: "Path 38 is a waymarked loop from Sportplatz Mauterndorf kept by the Mauterndorf tourist board. ORMA measured its length, climb and time on its OSM line: 7.4 km with 107 m of climb, about 2 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Sportplatz Mauterndorf (about 1,105 m), where path 38 begins.",
+        "sequence": "Follow the waymark signs for path 38 round the loop. On the way the path passes Petzlkreuz after about 1.5 km. The path comes back round to Sportplatz Mauterndorf after 7.4 km.",
+        "switches": "38 signs from Sportplatz Mauterndorf; past Petzlkreuz; round to Sportplatz Mauterndorf.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 38 (relation 10090219), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10090219",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Drei Kreuze chapels at Mauterndorf, about 465 m from path 38, in August (Hubertl on Wikimedia Commons, CC BY-SA 4.0), 13 August 2013, 465 m from the line.",
+        route: "Official loop of 7.4 km from The car park at Sportplatz Mauterndorf, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it; the stored line is drawn on 17 OSM ways along the published line, 7.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 38 from Sportplatz Mauterndorf, round the loop past Petzlkreuz and back to Sportplatz Mauterndorf.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 38 (relation 10090219): 7.4 km with 107 m of climb, about 2 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10090219: Path 38 “Sportplatz Mauterndorf”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Mauterndorf: no lead order found; Salzburg default (commune notice board, RIS, read 26 December 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 658 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet waymarked loop near Mauterndorf, in the Lungau: from Sportplatz Mauterndorf (about 1,105 m) through woods and open meadows, past Petzlkreuz, up to about 1,214 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at Sportplatz Mauterndorf: the loop is 7.4 km with about 107 m of climbing, about 2 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 38: Sportplatz Mauterndorf", url: "https://www.openstreetmap.org/relation/10090219" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.129938, lng: 13.693516, label: "The car park at Sportplatz Mauterndorf" },
+      desc: "Path 38, a loop from Sportplatz Mauterndorf through woods and open meadows: 7.4 km with 107 m of climb, about 2 h 10."
+    },
+    'sankt-veit-im-pongau-path-23d-hochglocker': {
+      // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
+      // waymarked paths in Land Salzburg as mapped in OpenStreetMap: “Hubertuskapelle – Hochglocker”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sankt Veit im Pongau. Dog rules: Austrian standard, Salzburg: lead for the whole walk, muzzle carried (S.LSG § 17, JG § 101 and § 102); Sankt Veit im Pongau: lead in the whole commune (order of 20 November 2017). No protected area on the line (SAGIS, Land Salzburg, 26 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 0.5 km OSM sac_scale mountain_hiking (T2): caution line. path 23d (TVB St. Veit - Schwarzach), in no published register: OSM hiking relation 1895288 (ref 23d, operator TVB St. Veit - Schwarzach, sac_scale hiking), chained 2959 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 362 m up and 12 m down one way, high point 1581 m. Start access: car park within 200 m (OSM). Shade 61% judged by eye on basemap.at aerial photos (48 points). Largest overlap with a live walk 0%. Photo: Wikimedia Commons, 42 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hubertuskapelle – Hochglocker (Sankt Veit im Pongau, Pongau – St. Veit)",
+      distance: 5.9,
+      elevation: 374,
+      hours: '2.73',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 23d is a waymarked route kept by the St. Veit – Schwarzach tourist board, between Hubertuskapelle and Hochglocker. ORMA walks it there and back on the same path: 5.9 km with 374 m of climb, about 2 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Hubertuskapelle (about 1,222 m), where path 23d begins.",
+        "sequence": "Follow the waymark signs for path 23d towards Hochglocker. It reaches Hochglocker (about 1,567 m) after 3.0 km. Come back the same way.",
+        "switches": "23d signs from Hubertuskapelle; on to Hochglocker; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Path 23d (relation 1895288), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1895288",
+            "authority": "the path keeper named on each walk",
+            "tag": "Austrian waymarked paths (OSM)",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The summit cross of the Hochglocker, where path 23d ends, in December (StVeit Maps on Wikimedia Commons, CC BY-SA 4.0), 29 December 2025, 42 m from the line.",
+        route: "Official one-way walk of 3 km from The car park at Hubertuskapelle, as waymarked paths in Land Salzburg as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymark signs for path 23d and Hochglocker from Hubertuskapelle, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of path 23d (relation 1895288), between Hubertuskapelle and Hochglocker, there and back on the same path: 5.9 km with 374 m of climb in all, about 2 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1895288: Path 23d “Hubertuskapelle – Hochglocker”",
+          "Salzburg’s dog rules (ORMA’s Austrian standard, Salzburg section): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 and § 102 (RIS, read 5 December 2026)",
+          "Sankt Veit im Pongau, order of 20 November 2017: lead in the whole commune, outside buildings and fenced ground (commune website, read 26 December 2026); § 1 bars dogs from farmed land in the growing season, playgrounds, school grounds and the cemetery",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Keep your dog on a lead for the whole walk and carry a muzzle","About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet waymarked path near St. Veit im Pongau: from Hubertuskapelle (about 1,222 m) through woods and clearings to Hochglocker (about 1,567 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102). Sankt Veit im Pongau also orders a lead in the whole commune, and keeps dogs off farmed land in the growing season.",
+      tips: "Start at Hubertuskapelle: 3.0 km and about 362 m of climbing to Hochglocker, then the same way back, about 2 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 23d: Hubertuskapelle – Hochglocker", url: "https://www.openstreetmap.org/relation/1895288" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.352148, lng: 13.116725, label: "The car park at Hubertuskapelle" },
+      desc: "Path 23d from Hubertuskapelle through woods and clearings to Hochglocker at about 1,567 m: 5.9 km there and back with 374 m of climb, about 2 h 45."
     }
   };
 

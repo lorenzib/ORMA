@@ -25616,6 +25616,121 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "thomatal-path-69-blochlkapelle": {
+      "name": "Blöchlkapelle from Gruben",
+      "slug": "blochlkapelle-gruben",
+      "gloss": "path 69 from Gruben in the Thomatal, in the Lungau, up through the woods, past Edenvest, to Blöchlkapelle, and back the same way"
+    },
+    "mauterndorf-path-39-neusess-begoriach-runde": {
+      "name": "Neuseß-Begöriach-Runde from Neuseß",
+      "slug": "neusess-begoriach-runde-neusess",
+      "gloss": "path 39, a loop from Neuseß through woods and open meadows, past Petzlkreuz and Begöriacher Kapelle, and back to the start"
+    },
+    "mauterndorf-path-41-trogalm-rundweg": {
+      "name": "Trogalm-Rundweg loop from Schizentrum",
+      "slug": "trogalm-rundweg-schizentrum",
+      "gloss": "path 41, a loop from Schizentrum through woods and open meadows, past Trogalm, and back to the start"
+    },
+    "mauterndorf-path-40-traning-rundweg": {
+      "name": "Traning-Rundweg loop from Schizentrum",
+      "slug": "traning-rundweg-schizentrum",
+      "gloss": "path 40, a loop from Schizentrum through woods and open meadows, past Bacherkapelle and Gaberl Kapelle, and back to the start"
+    },
+    "huttschlag-path-20a-rindereben-rundweg": {
+      "name": "Rindereben-Rundweg loop from Hüttschlag",
+      "slug": "rindereben-rundweg-huttschlag",
+      "gloss": "path 20a, a loop from Hüttschlag through woods and open meadows and back to the start"
+    },
+    "muhlbach-am-hochkonig-path-knigsweg-konigsweg": {
+      "name": "Königsweg loop from Mühlbach am Hochkönig",
+      "slug": "konigsweg-muhlbach-am-hochkonig",
+      "gloss": "the “Königsweg” trail, a loop from Mühlbach am Hochkönig through woods and open meadows, past Hubertuskapelle (1,240 m) and Pronebenalm (1,274 m), and back to the start"
+    },
+    "sankt-gilgen-path-17-steinklufte": {
+      "name": "Steinklüfte loop from Mozartplatz",
+      "slug": "steinklufte-mozartplatz",
+      "gloss": "path 17, a loop from Mozartplatz through woods and clearings, past Franzosenhöhle, and back to the start"
+    },
+    "grossarl-path-65b-saukaralm": {
+      "name": "Saukaralm from Saukaralmweg",
+      "slug": "saukaralm-saukaralmweg",
+      "gloss": "path 65b from Saukaralmweg in the Großarl valley, in the Pongau, up through woods and open meadows to Saukaralm, and back the same way"
+    },
+    "grossarl-path-16-waldhof": {
+      "name": "Waldhof from Großarl",
+      "slug": "waldhof-grossarl",
+      "gloss": "path 16 from Großarl in the Großarl valley, in the Pongau, through woods and clearings to Waldhof, and back the same way"
+    },
+    "goldegg-path-3-hohenrundweg-um-goldegg": {
+      "name": "Höhenrundweg um Goldegg loop from Hofmark",
+      "slug": "hohenrundweg-um-goldegg-hofmark",
+      "gloss": "path 3, a loop from Hofmark over open ground and back to the start"
+    },
+    "goldegg-path-5-oberhofrundweg": {
+      "name": "Oberhofrundweg loop from Hofmark",
+      "slug": "oberhofrundweg-hofmark",
+      "gloss": "path 5, a loop from Hofmark through woods and clearings, past Kitzbründl (884 m), and back to the start"
+    },
+    "werfenweng-path-52a-steinberghof": {
+      "name": "Steinberghof from Werfenweng",
+      "slug": "steinberghof-werfenweng",
+      "gloss": "path 52a from Werfenweng near Werfenweng, below the Tennengebirge, up through woods and open meadows, past Dreifaligkeitskapelle, to Steinberghof, and back the same way"
+    },
+    "sankt-veit-im-pongau-path-23b-kinderalm": {
+      "name": "Kinderalm from Landesklinik St. Veit",
+      "slug": "kinderalm-landesklinik-st-veit",
+      "gloss": "path 23b from Landesklinik St. Veit near St. Veit im Pongau, up through woods and clearings, past Hochkling Kapelle, to Kinderalm, and back the same way"
+    },
+    "sankt-veit-im-pongau-path-23c-hochglockerweg": {
+      "name": "Hochglockerweg from Pichl",
+      "slug": "hochglockerweg-pichl",
+      "gloss": "path 23c from Pichl near St. Veit im Pongau, up through woods and clearings, past Pfarrachsteinkapelle, to Hochglockerweg, and back the same way"
+    },
+    "goldegg-path-60-haus-eckinger": {
+      "name": "Haus Eckinger from Stegfeld",
+      "slug": "haus-eckinger-stegfeld",
+      "gloss": "path 60 from Stegfeld between Schwarzach and Goldegg, in the Pongau, up through woods and open meadows, past Buchenkopf (844 m), to Haus Eckinger, and back the same way"
+    },
+    "sankt-veit-im-pongau-path-22a-larchenwaldrundweg": {
+      "name": "Lärchenwaldrundweg loop from Wimm",
+      "slug": "larchenwaldrundweg-wimm",
+      "gloss": "path 22a, a loop from Wimm over open ground and back to the start"
+    },
+    "sankt-veit-im-pongau-path-43-oberuntersberg": {
+      "name": "Oberuntersberg from Niederuntersberg",
+      "slug": "oberuntersberg-niederuntersberg",
+      "gloss": "path 43 from Niederuntersberg near St. Veit im Pongau, up through woods and clearings to Oberuntersberg, and back the same way"
+    },
+    "huttschlag-path-naturkundlicherlehrweg-schodersee": {
+      "name": "Schödersee from Talwirt",
+      "slug": "schodersee-talwirt",
+      "gloss": "the “Naturkundlicher Lehrweg” trail from Talwirt in the Großarl valley, in the Pongau, up through woods and open meadows to Schödersee, and back the same way"
+    },
+    "muhlbach-am-hochkonig-path-430-mitterfeldalm": {
+      "name": "Mitterfeldalm from Arthurhaus",
+      "slug": "mitterfeldalm-arthurhaus",
+      "gloss": "Alpenverein path 430 from Arthurhaus below the Hochkönig, near Mühlbach, up over open ground to Mitterfeldalm, and back the same way"
+    },
+    "muhlbach-am-hochkonig-path-77-karbachalm": {
+      "name": "Karbachalm from Dientalm",
+      "slug": "karbachalm-dientalm",
+      "gloss": "path 77 from Dientalm below the Hochkönig, near Mühlbach, up through woods and open meadows to Karbachalm, and back the same way"
+    },
+    "mariapfarr-path-37-kojetsattel": {
+      "name": "Kojetsattel from Schloss Moosham",
+      "slug": "kojetsattel-schloss-moosham",
+      "gloss": "path 37 from Schloss Moosham above Moosham castle, in the Lungau, up through woods and clearings to Kojetsattel, and back the same way"
+    },
+    "mauterndorf-path-38-rundweg-mitterberg": {
+      "name": "Rundweg Mitterberg loop from Sportplatz Mauterndorf",
+      "slug": "rundweg-mitterberg-sportplatz-mauterndorf",
+      "gloss": "path 38, a loop from Sportplatz Mauterndorf through woods and open meadows, past Petzlkreuz, and back to the start"
+    },
+    "sankt-veit-im-pongau-path-23d-hochglocker": {
+      "name": "Hochglocker from Hubertuskapelle",
+      "slug": "hochglocker-hubertuskapelle",
+      "gloss": "path 23d from Hubertuskapelle near St. Veit im Pongau, up through woods and clearings to Hochglocker, and back the same way"
     }
   }
 }

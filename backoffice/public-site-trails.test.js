@@ -1145,8 +1145,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 5061 and 5059 with 60 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 12).
-    expect(catalogue).toHaveLength(5061);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5059);
+    // Then 5084 and 5082 with 23 walks on waymarked paths in the Lungau,
+    // the Pongau and at St. Gilgen, measured by ORMA on the OpenStreetMap
+    // line
+    expect(catalogue).toHaveLength(5084);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5082);
   });
 
   test('requires the artwork the public trail page needs',()=>{

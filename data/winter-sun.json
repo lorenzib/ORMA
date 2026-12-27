@@ -5481,6 +5481,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "goldegg-path-3-hohenrundweg-um-goldegg": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "goldegg-path-5-oberhofrundweg": {
+      "hours": 3.2,
+      "noSunShare": 0.25,
+      "points": 12
+    },
+    "goldegg-path-60-haus-eckinger": {
+      "hours": 2.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "goms-kneippweg-blitzingen": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -5499,6 +5514,16 @@
     "grindelwald-bussalp-bort": {
       "hours": 6.3,
       "noSunShare": 0,
+      "points": 20
+    },
+    "grossarl-path-16-waldhof": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "grossarl-path-65b-saukaralm": {
+      "hours": 2.4,
+      "noSunShare": 0.3,
       "points": 20
     },
     "guarcino-osmcai-603-campocatino": {
@@ -6549,6 +6574,16 @@
     "heiligenblut-jungfernsprung": {
       "hours": 2.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "huttschlag-path-20a-rindereben-rundweg": {
+      "hours": 0.8,
+      "noSunShare": 0.47,
+      "points": 17
+    },
+    "huttschlag-path-naturkundlicherlehrweg-schodersee": {
+      "hours": 0.8,
+      "noSunShare": 0.5,
       "points": 20
     },
     "il-rifugio-alpe-granda": {
@@ -12761,6 +12796,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "mariapfarr-path-37-kojetsattel": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "marittime-147596": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -12809,6 +12849,26 @@
     "marmolada-troi-ronch": {
       "hours": 3.8,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "mauterndorf-path-38-rundweg-mitterberg": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "mauterndorf-path-39-neusess-begoriach-runde": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "mauterndorf-path-40-traning-rundweg": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "mauterndorf-path-41-trogalm-rundweg": {
+      "hours": 3.5,
+      "noSunShare": 0.15,
       "points": 20
     },
     "mavignola-valchestria": {
@@ -13004,6 +13064,21 @@
     "morino-osmcai-b-morino-vecchio": {
       "hours": 5.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "muhlbach-am-hochkonig-path-430-mitterfeldalm": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "muhlbach-am-hochkonig-path-77-karbachalm": {
+      "hours": 3.4,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "muhlbach-am-hochkonig-path-knigsweg-konigsweg": {
+      "hours": 2.9,
+      "noSunShare": 0.1,
       "points": 20
     },
     "nago-monte-corno": {
@@ -21281,6 +21356,36 @@
       "noSunShare": 0,
       "points": 11
     },
+    "sankt-gilgen-path-17-steinklufte": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "sankt-veit-im-pongau-path-22a-larchenwaldrundweg": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "sankt-veit-im-pongau-path-23b-kinderalm": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "sankt-veit-im-pongau-path-23c-hochglockerweg": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "sankt-veit-im-pongau-path-23d-hochglocker": {
+      "hours": 4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "sankt-veit-im-pongau-path-43-oberuntersberg": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
     "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -22988,6 +23093,11 @@
     },
     "terre-d-adige-sat-o681-molinel": {
       "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "thomatal-path-69-blochlkapelle": {
+      "hours": 3.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -25120,6 +25230,11 @@
       "hours": 3.8,
       "noSunShare": 0,
       "points": 12
+    },
+    "werfenweng-path-52a-steinberghof": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "wilder-kaiser-asten-runde-going": {
       "hours": 2.8,
