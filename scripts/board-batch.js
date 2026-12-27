@@ -59,6 +59,8 @@ const GENERATED = [
   'data/trail-avalanche-regions.json',
   // The generate step adds the batch's walks to it (build:winter-sun --only).
   'data/winter-sun.json',
+  // build:regional-data writes the search list again from the walks.
+  'data/search-index.js',
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
