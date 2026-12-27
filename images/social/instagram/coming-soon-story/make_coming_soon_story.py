@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageOps
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
 from orma_slides import (  # noqa: E402
-    BG, FOREST, IMAGES, INK, LEFT, LOGO, PAW, RIGHT,
+    BG, FOREST, IMAGES, LEFT, LOGO, PAW, RIGHT,
     body, bold, heading, open_photo, pill, write,
 )
 
@@ -27,12 +27,12 @@ def brand(image: Image.Image) -> None:
 
 
 def photo_frame(photo: Path, across: float) -> Image.Image:
-    """A photo that fills the screen, darkened towards the top so the text reads."""
+    """A photo that fills the screen, under ORMA green towards the top so the text reads."""
     image = ImageOps.fit(open_photo(photo), SIZE, Image.Resampling.LANCZOS, centering=(across, 0.5))
     shade = Image.new("L", (1, SIZE[1]))
     for y in range(SIZE[1]):
-        shade.putpixel((0, y), round(175 * min(1, max(0, (1330 - y) / 520))))
-    image.paste(INK, (0, 0), shade.resize(SIZE))
+        shade.putpixel((0, y), round(236 * min(1, max(0, (1330 - y) / 520))))
+    image.paste(FOREST, (0, 0), shade.resize(SIZE))
     brand(image)
     return image
 
