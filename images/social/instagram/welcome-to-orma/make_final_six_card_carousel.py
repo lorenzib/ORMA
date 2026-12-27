@@ -70,7 +70,7 @@ def card_six() -> Image.Image:
     image = slide(6)
     eyebrow(image, 180, "START EXPLORING")
     photo_in(image, IMAGES / "lago-di-carezza.webp", (600, TOP, RIGHT, 770), anchor=0.2)
-    # The count is in ../SOURCES.md: 4,659 verified walks on 25 December 2026.
+    # The count is in ../SOURCES.md: 5,183 verified walks on 27 December 2026.
     write(
         image, TOP + 100,
         "More than 5,000 verified dog walks in Italy, France, Switzerland, Austria and Germany.",
