@@ -26,10 +26,10 @@ const cost = ({ suitability = {}, metrics = {}, dog = {}, ...rest }) => 100 - en
   ...rest,
 }).score;
 
-test('no points on the page, in either language', () => {
+test('no points on the page, in either language; temperatures below zero are not points', () => {
   [english, italian].forEach(block => {
     const words = block.replace(/<[^>]*>/g, ' ');
-    expect(words).not.toMatch(/[−-]\s?\d/);
+    expect(words).not.toMatch(/[−-]\s?\d+(?!\d| °C)/);
   });
 });
 

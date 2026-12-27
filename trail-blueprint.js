@@ -805,7 +805,8 @@
               confidence: recommendation.confidence ? `${recommendation.confidence} confidence` : '',
             })
             : '';
-          matchSummary.textContent = [verdict ? verdict.label : tx('Personal recommendation'), qualifier]
+          matchSummary.textContent = [verdict ? verdict.label : tx('Personal recommendation'),
+            verdict && window.OrmaMatchVerdict.usualLine ? window.OrmaMatchVerdict.usualLine(recommendation, window.t) : '', qualifier]
             .filter(Boolean).join(' · ');
           matchSummary.dataset.scoringVersion = recommendation.scoringVersion;
         }
@@ -818,6 +819,7 @@
     // The forecast usually arrives after the first paint. Without this the card
     // keeps a score calculated before the day was known.
     window.addEventListener('dolopaws-conditions-ready', paintPersonalMatch);
+    window.addEventListener('orma-area-warnings-ready', paintPersonalMatch);
     window.addEventListener('orma-route-view-changed', paintPersonalMatch);
 
     // Trail description inside the white box
@@ -1262,7 +1264,7 @@
       : hi <= 0 ? { t: 'Cold', label: tx('Cold'), bg: '#F5E4C6', fg: '#8A5A16' }
       : { t: 'Good', label: tx('Good'), bg: '#E4EADF', fg: '#2C5C34' };
 
-    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m,weather_code,precipitation,snowfall,snow_depth,wind_gusts_10m&forecast_days=6&timezone=auto`)
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,weathercode&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&hourly=temperature_2m,apparent_temperature,weather_code,snowfall,snow_depth,wind_gusts_10m&forecast_days=6&timezone=auto`)
       .then(r => r.json())
       .then(d => {
         if (!d || !d.daily) {
@@ -1308,6 +1310,7 @@
                 sunsets:d.daily.sunset,
                 hourlyTimes:d.hourly && d.hourly.time,
                 hourlyTemps:d.hourly && d.hourly.temperature_2m,
+                hourlyCodes:d.hourly && d.hourly.weather_code,
                 preferredDate:planned,
               })
               : null;
@@ -1328,7 +1331,15 @@
             const reference = plannedHours.length
               ? (plannedHours.find(point => String(point.time).slice(11, 16) === '09:00') || plannedHours[0])
               : null;
+            // The walk's own hours and height, as every other page scores it.
+            const walk = {
+              durationHours:t.hours,
+              daily:d.daily,
+              altitudeDeltaC:window.DoloPawsWeatherWindow.altitudeDelta(t, d.elevation),
+            };
             const conditions = window.DoloPawsWeatherWindow.currentConditions(reference ? {
+              ...walk,
+              future:planned !== String(d.current.time).slice(0, 10),
               currentTime:reference.time,
               temperatureC:reference.temp,
               hourlyTimes:plannedHours.map(point => point.time),
@@ -1336,6 +1347,7 @@
               hourly:d.hourly,
               elevationM:d.elevation,
             } : {
+              ...walk,
               currentTime:d.current.time,
               temperatureC:d.current.temperature_2m,
               hourlyTimes:d.hourly && d.hourly.time,

@@ -343,7 +343,7 @@
     },
     {
       "id": "heat-sensitive-dog-hot-day",
-      "decision": "A normally easy route drops to caution when current heat is high for a heat-sensitive dog.",
+      "decision": "A normally easy route drops to caution for a heat-sensitive dog when the walk reaches 25 °C (at 28 °C the day is ruled out).",
       "dog": {
         "ageYears": 4,
         "weightKg": 22,
@@ -356,7 +356,8 @@
       "trail": "easy-reviewed",
       "currentConditions": {
         "status": "known",
-        "heatRisk": "high"
+        "heatRisk": "moderate",
+        "walkMaxC": 25
       },
       "expected": {
         "score": 75,

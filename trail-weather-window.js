@@ -21,6 +21,31 @@
   const WARM_C=22;
   const HOT_C=28;
 
+  // Air cools about 6.5 °C for each 1000 m climbed. The forecast is for the
+  // start; a walk is scored at its highest point.
+  const LAPSE_C_PER_1000M=6.5;
+
+  function highestPoint(trail){
+    const profile=trail&&trail.elevationProfile;
+    if(!Array.isArray(profile))return null;
+    const heights=profile.map(point=>Number(point&&point.elev)).filter(Number.isFinite);
+    return heights.length?Math.max(...heights):null;
+  }
+
+  // How much colder the walk is than the point the forecast is for. Without
+  // both heights nothing is corrected.
+  function altitudeDelta(trail,forecastElevationM){
+    const summit=highestPoint(trail);
+    const base=forecastElevationM===null||forecastElevationM===undefined?NaN:Number(forecastElevationM);
+    if(summit===null||!Number.isFinite(base))return 0;
+    // To the half degree: finer than the forecast is, and lists share snapshots.
+    return Math.round(((summit-base)/1000)*LAPSE_C_PER_1000M*2)/2;
+  }
+
+  const THUNDER_CODES=[95,96,99];
+  // A storm this long after the planned end still counts as during the walk.
+  const STORM_MARGIN_MINUTES=60;
+
   function dayKey(value){return String(value||'').slice(0,10);}
 
   function minuteOfDay(value){
@@ -58,6 +83,7 @@
     const sunsets=Array.isArray(input?.sunsets)?input.sunsets:[];
     const hourlyTimes=Array.isArray(input?.hourlyTimes)?input.hourlyTimes:[];
     const hourlyTemps=Array.isArray(input?.hourlyTemps)?input.hourlyTemps:[];
+    const hourlyCodes=Array.isArray(input?.hourlyCodes)?input.hourlyCodes:[];
     const currentDay=dayKey(input?.currentTime)||dayKey(dailyDates[0]);
     const currentMinute=minuteOfDay(input?.currentTime);
     if(!dailyDates.length||!currentDay||currentMinute===null)return null;
@@ -66,12 +92,14 @@
       day:dayKey(time),
       minute:minuteOfDay(time),
       temp:Number(hourlyTemps[index]),
+      thunder:THUNDER_CODES.includes(Number(hourlyCodes[index])),
     })).filter(hour=>hour.day&&hour.minute!==null);
 
     // A reader who picked a day on the homepage is asking about that day, not
     // about whichever of the next three happens to be coolest. Without one,
     // the scan is unchanged: the first day that offers a usable window wins.
     const preferredDate=/^\d{4}-\d{2}-\d{2}$/.test(input?.preferredDate||'')?input.preferredDate:'';
+    let stormy=null;
     const lastDay=preferredDate?dailyDates.length:Math.min(3,dailyDates.length);
     for(let dayOffset=0;dayOffset<lastDay;dayOffset+=1){
       const date=dayKey(dailyDates[dayOffset]);
@@ -88,7 +116,7 @@
       if(!candidates.length)continue;
 
       const practicalStart=Math.max(earliestStart,PREFERRED_START_MINUTES);
-      const scored=candidates.map(candidate=>{
+      const all=candidates.map(candidate=>{
         const routeTemps=hours
           .filter(hour=>hour.day===date&&hour.minute>=candidate.minute&&hour.minute<candidate.minute+durationMinutes)
           .map(hour=>hour.temp)
@@ -99,8 +127,13 @@
           maxTemp:routeTemps.length?Math.max(...routeTemps):Infinity,
           hasTemperature:routeTemps.length>0,
           practicalDistance:Math.abs(candidate.minute-practicalStart),
+          storm:hours.some(hour=>hour.day===date&&hour.thunder&&hour.minute+60>candidate.minute
+            &&hour.minute<=candidate.minute+durationMinutes+STORM_MARGIN_MINUTES),
         };
       });
+      // A start that keeps clear of thunderstorms comes before a cooler one.
+      const clear=all.filter(candidate=>!candidate.storm);
+      const scored=clear.length?clear:all;
       const weatherCandidates=scored.filter(candidate=>candidate.hasTemperature);
       const comfortable=weatherCandidates.filter(candidate=>candidate.maxTemp<WARM_C);
       let chosen;
@@ -121,7 +154,7 @@
         chosen=scored.sort((a,b)=>(a.practicalDistance-b.practicalDistance)||(a.minute-b.minute))[0];
         reason='daylight-only';
       }
-      return {
+      const result={
         dayOffset,
         date,
         startMinutes:chosen.minute,
@@ -131,9 +164,13 @@
         durationHours,
         maxTemperatureC:Number.isFinite(chosen.maxTemp)?Math.round(chosen.maxTemp):null,
         reason,
+        storm:chosen.storm,
       };
+      if(!chosen.storm)return result;
+      stormy=stormy||result;
     }
-    return null;
+    // Every daylight start on every day looked at meets a storm.
+    return stormy;
   }
 
   function dayLabel(date){
@@ -146,6 +183,7 @@
 
   function markup(result){
     if(!result)return tx('No route-length daylight recommendation is available. Check the official forecast and plan to finish well before dusk.');
+    if(result.storm)return tx('Thunderstorms are forecast at every daylight hour this walk could start. Choose another day.');
     const start=formatTime(result.startMinutes);
     const finish=formatTime(result.finishMinutes);
     // A day a reader picked is now the common case, not the exception, so it
@@ -227,13 +265,31 @@
 
   const DAY_START_MINUTE=8*60;
   const DAY_END_MINUTE=19*60;
-  const THUNDER_CODES=[95,96,99];
   const FREEZING_CODES=[56,57,66,67];
 
-  // Rain, snow, storms and wind over the hours people walk (08:00 to 19:00),
-  // from now on when the day has started. Only what the forecast carries is
-  // returned: an absent field stays absent, and the engine assumes nothing.
-  function dayWeather(input){
+  // The hours of this walk on the day scored: the start the trail page suggests,
+  // for the time the walk takes. Null when the forecast has no daylight hours,
+  // the walk has no length, or no start is left today.
+  function walkWindow(input){
+    const day=dayKey(input&&input.currentTime);
+    const daily=input&&input.daily;
+    if(!day||!daily||!Array.isArray(daily.time)||!Number.isFinite(parseDurationHours(input.durationHours)))return null;
+    return recommendation({
+      // A day to come starts at midnight; today starts now.
+      currentTime:input.future?`${day}T00:00`:input.currentTime,
+      durationHours:input.durationHours,
+      dailyDates:daily.time,sunrises:daily.sunrise,sunsets:daily.sunset,
+      hourlyTimes:input.hourlyTimes,hourlyTemps:input.hourlyTemps,
+      hourlyCodes:input.hourly&&input.hourly.weather_code,
+      preferredDate:day,
+    });
+  }
+
+  // Snow, ice and wind over the hours people walk (08:00 to 19:00), from now on
+  // when the day has started; storms and "feels like" over the walk itself, or
+  // over those hours when its start is not known. Only what the forecast carries
+  // is returned: an absent field stays absent, and the engine assumes nothing.
+  function dayWeather(input,walk){
     const hourly=input&&input.hourly;
     const times=hourly&&Array.isArray(hourly.time)?hourly.time:[];
     const today=dayKey(input&&input.currentTime);
@@ -249,14 +305,23 @@
     const out={};
     const codes=read('weather_code');
     if(codes.length){
-      out.storm=codes.some(code=>THUNDER_CODES.includes(code));
+      const thunder=left.filter(hour=>THUNDER_CODES.includes(Number(hourly.weather_code[hour.index]))).map(hour=>hour.minute);
+      if(walk){
+        const end=walk.finishMinutes+STORM_MARGIN_MINUTES;
+        out.storm=thunder.some(minute=>minute+60>walk.startMinutes&&minute<=end);
+        const later=thunder.find(minute=>minute>end);
+        if(!out.storm&&later!==undefined){
+          out.stormLaterFrom=formatTime(later);
+          out.stormBackBy=formatTime(later-60);
+        }
+      }else out.storm=codes.some(code=>THUNDER_CODES.includes(code));
       out.freezingRain=codes.some(code=>FREEZING_CODES.includes(code));
     }
-    const rain=read('precipitation');
+    const feels=(walk?left.filter(hour=>hour.minute+60>walk.startMinutes&&hour.minute<walk.finishMinutes):hours)
+      .map(hour=>Array.isArray(hourly.apparent_temperature)?hourly.apparent_temperature[hour.index]:null)
+      .filter(value=>value!==null&&value!==undefined&&Number.isFinite(Number(value))).map(Number);
+    if(feels.length)out.feelsLikeMinC=Math.round(Math.min(...feels)-(Number(input.altitudeDeltaC)||0));
     const fresh=read('snowfall');
-    // Precipitation counts melted snow too. Open-Meteo: 7 cm of snowfall is
-    // 10 mm of water, so what is left is the rain.
-    if(rain.length)out.rainMm=Math.max(0,Math.round((sum(rain)-sum(fresh)/0.7)*10)/10);
     if(fresh.length)out.snowfallCm=sum(fresh);
     const depth=read('snow_depth');
     if(depth.length&&input.snowIsLocal!==false)out.snowDepthCm=Math.round(Math.max(...depth)*1000)/10;
@@ -268,9 +333,17 @@
   }
 
   // Today's heat, in the vocabulary the recommendation engine reads.
+  // `altitudeDeltaC` is how much colder the walk is than the forecast point.
   function currentConditions(input){
+    const delta=Number(input&&input.altitudeDeltaC)||0;
+    if(delta&&Number.isFinite(Number(input.temperatureC))){
+      input={...input,temperatureC:Number(input.temperatureC)-delta,
+        hourlyTemps:Array.isArray(input.hourlyTemps)?input.hourlyTemps.map(value=>
+          value===null||!Number.isFinite(Number(value))?value:Number(value)-delta):input.hourlyTemps};
+    }
     const temp=Number(input&&input.temperatureC);
     if(!Number.isFinite(temp))return {status:'not-provided'};
+    const walk=walkWindow(input);
     const heatRisk=temp>=HOT_C?'high':temp>=WARM_C?'moderate':'low';
     const onset=heatOnset(input);
     return {
@@ -285,7 +358,10 @@
       // Only present when the forecast actually crosses the threshold later
       // today. Absent means the engine says nothing about an hour.
       hotFromLabel:onset&&heatRisk!=='high'?onset.label:null,
-      ...dayWeather(input),
+      // The hottest hour of the walk; without a start time the engine reads the
+      // day's high instead.
+      ...(walk&&walk.maxTemperatureC!==null?{walkMaxC:walk.maxTemperatureC}:{}),
+      ...dayWeather(input,walk),
       // SCORE-01 requires a conditions snapshot to carry its observation time
       // and to stop being described as live once stale. Stamping it here means
       // a caller cannot forget it; isFresh() below is the shared expiry rule.
@@ -312,5 +388,5 @@
     return isFresh(conditions,now)?conditions:{status:'not-provided'};
   }
 
-  return {dayWeather,DAYLIGHT_BUFFER_MINUTES,PLANNING_BUFFER_MINUTES,PREFERRED_START_MINUTES,WARM_C,HOT_C,CONDITIONS_MAX_AGE_MS,minuteOfDay,formatTime,dayLabel,parseDurationHours,recommendation,markup,heatOnset,currentConditions,isFresh,scoringConditions};
+  return {LAPSE_C_PER_1000M,highestPoint,altitudeDelta,walkWindow,dayWeather,DAYLIGHT_BUFFER_MINUTES,PLANNING_BUFFER_MINUTES,PREFERRED_START_MINUTES,WARM_C,HOT_C,CONDITIONS_MAX_AGE_MS,minuteOfDay,formatTime,dayLabel,parseDurationHours,recommendation,markup,heatOnset,currentConditions,isFresh,scoringConditions};
 });

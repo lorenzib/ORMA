@@ -97,8 +97,8 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
         const best = words.bestTime(trail.season);
         row.why = best ? tx('Out of season. {best}.', { best }) : tx('Out of season this month.');
         notToday.push(row);
-      } else if(verdict.category === 'not-recommended'){
-        const item = (rec.cautions || [])[0] || (rec.unknowns || [])[0];
+      } else if(/^not-recommended/.test(verdict.category)){
+        const item = (rec.hardStops || [])[0] || (rec.cautions || [])[0] || (rec.unknowns || [])[0];
         // The reasons say "{name}"; who that is, as Explore says it.
         // A sentence with no dictionary entry comes back as the engine wrote it.
         row.why = item

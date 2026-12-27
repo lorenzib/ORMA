@@ -699,6 +699,7 @@
     'strong-option': 'good',
     'possible-with-cautions': 'fair',
     'not-recommended': 'poor',
+    'not-recommended-today': 'poor',
   });
 
   function fitForCategory(category) {

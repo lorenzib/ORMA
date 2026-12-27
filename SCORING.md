@@ -14,16 +14,36 @@ and reviewed examples are documented in
 
 ## Current version
 
-Version `1.11.0` (owner, 25 Dec 2026) gives the mountain and the day a weight.
+Version `1.11.0` (owner, 25 and 27 Dec 2026) gives the mountain and the day a weight.
 
 - **Mountain.** The trail level (`groundOf`, shown by `trail-level.js`) charges:
   Moderate 6, Demanding 16; 3 and 10 for a high-fitness dog with nothing against
   it. Steepness above the dog's limit and exposure charge the same ground, so
   only what the level adds on top of them counts.
-- **Day.** Storms, freezing rain, rain, snow, wind and freezing days charge by
-  level (`WEATHER_COST`), 45 at most together. They come from the forecast for
-  08:00 to 19:00 (`dayWeather` in `trail-weather-window.js`). A storm always
-  keeps a walk out of the strong options.
+- **Day, ruled out.** Category `not-recommended-today`: the score rests at 5 and
+  `usual` carries the score and category without the day. It is set by a
+  thunderstorm from the start of the walk to an hour after its end, an orange or
+  red MeteoAlarm thunderstorm warning on the walk day, the top heat band, or the
+  bottom cold band for a cold-sensitive dog. A ban on dogs or a chairlift stays
+  `not-recommended`. A storm later the same day keeps the walk out of the strong
+  options and says when to be back.
+- **Heat** (`HEAT_BANDS`, the Vets Now bands) reads the hottest hour of the walk
+  (`walkMaxC`), else the day's high. Most dogs: 24 °C −10; 28 °C −25, never
+  strong; 32 °C out. Heat-sensitive: 20 °C −10; 24 °C −25, never strong; 28 °C
+  out. Only the largest of the trail's heat, its shade and the day's heat counts.
+- **Cold** (`COLD_BANDS`) reads the coldest "feels like" of the walk. Hardy:
+  −10 °C note; −15 °C −10. Most: 0 °C note; −10 °C −10; −15 °C −25, never
+  strong. Sensitive: 5 °C note; 0 °C −10; −10 °C −25, never strong; −15 °C out.
+  The −15 °C line and the points are ORMA's judgement: no vet source sets them.
+- **Heat-sensitive**: flat-faced or thick-coated breeds, `HEAT_RISK_BREEDS`,
+  50 kg or more, under 1 or 12 and over, heart, breathing, overweight or heat
+  conditions, low declared tolerance. **Cold-sensitive**: under 5 kg, thin coat,
+  under 1, 11 and over, underweight. **Hardy**: thick-coated breeds otherwise.
+- **Snow, ice and wind** charge by level (`WEATHER_COST`); with cold, 45 at most
+  together. Rain without thunder costs nothing.
+- **The walk's hours** are the start the trail page suggests (`walkWindow` in
+  `trail-weather-window.js`), corrected to the walk's highest point. The start
+  avoids storms first, then heat.
 - **Season.** A walk below 1,600 m whose only season is "snow possible" is
   charged for the snow forecast instead of the flat 25, when the forecast point
   is within 300 m of its highest point. Board months, high walks, ski runs and
@@ -31,8 +51,11 @@ Version `1.11.0` (owner, 25 Dec 2026) gives the mountain and the day a weight.
 - The homepage has one forecast for the whole area, so its snow depth is not
   used there and the season answers. A trail page can differ from its card.
 
-For a guest dog in July with no forecast, strong / care / low moves from
-2588 / 1996 / 112 to 863 / 3415 / 418 on the 4,696 live walks.
+On the 5,220 live walks for an ordinary dog, strong / care / low / ruled out
+moves (1.10.0 to 1.11.0): July with no forecast 3452/1671/97/0 to
+1291/3552/377/0; a 14 to 24 °C July day 3452/1671/97/0 to 1335/3590/295/0; a
+20 to 34 °C day 2319/2737/164/0 to 97/1894/2944/285, and for a Golden Retriever
+to 0/373/223/4624; a dry December day 1056/3466/698/0 to 1334/1663/2223/0.
 
 Version `1.10.0` gave dogs with a limit fairer steepness. A trail's terrain
 rank is its steepest grade anywhere, so one short steep step marked a whole

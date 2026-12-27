@@ -226,7 +226,8 @@
       dogName:profile && profile.name,
       translate:window.t,
     });
-    const score = view.score === null ? '' : `<span class="recommendation-score">${view.score}%</span>`;
+    // A day that is ruled out shows its usual match beneath, not today's 5%.
+    const score = view.score === null || view.usualLine ? '' : `<span class="recommendation-score">${view.score}%</span>`;
     // Confidence rides next to the score as a calm data-completeness chip;
     // the audit trail (scoring version, trail-data gaps) lives in the
     // evidence disclosure, not on the card face.
@@ -269,6 +270,7 @@
         '<div>' +
           `<div class="recommendation-for">${dogIcon()}<div class="recommendation-kicker">${esc(view.contextLabel)}</div></div>` +
           `<h2><span class="recommendation-verdict">${esc(view.conclusion)}</span> ${score} ${chip}</h2>` +
+          (view.usualLine ? `<p class="recommendation-usual">${esc(view.usualLine)}</p>` : '') +
           routeNote +
           gapCta +
         '</div>' +
@@ -322,9 +324,9 @@
           : ` <a class="td2-verdict-add" href="${esc(guestWizardHref())}">${addDogText}</a>`;
       hero.innerHTML =
         (Number.isFinite(view.score)
-          ? `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}">${esc(String(Math.round(view.score)))}%</span> ` +
+          ? (view.usualLine ? '' : `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}">${esc(String(Math.round(view.score)))}%</span> `) +
             `<span class="td2-verdict-mid"><span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
-            (forWhom ? `<span class="td2-verdict-text">${esc(forWhom)}</span>` : '') + `</span> `
+            (view.usualLine || forWhom ? `<span class="td2-verdict-text">${esc(view.usualLine || forWhom)}</span>` : '') + `</span> `
           : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
         `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>` +
         (Number.isFinite(view.score) ? heroAddDog : '');

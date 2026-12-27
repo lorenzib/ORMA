@@ -10,8 +10,9 @@ const vm = require('vm');
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 const html = read('index.html');
 const DOG_KEY = 'dolopaws-pending-dog-profile';
-// Seven since 17 Dec 2026: joints and back each have their own box.
-const CODES = ['joints', 'back', 'recovering', 'cardiac', 'overweight', 'heat', 'vision'];
+// Seven since 17 Dec 2026: joints and back each have their own box. Nine since
+// 27 Dec 2026: breathing (heat) and underweight (cold).
+const CODES = ['joints', 'back', 'recovering', 'cardiac', 'overweight', 'heat', 'vision', 'breathing', 'underweight'];
 
 function setup(existing){
   window.localStorage.clear();
@@ -35,7 +36,7 @@ function tick(code){
 }
 
 describe('the quick form\'s health line', () => {
-  test('is optional, closed, and holds the seven boxes the score reads', () => {
+  test('is optional, closed, and holds the nine boxes the score reads', () => {
     setup();
     const line = document.getElementById('hpDfHealth');
     expect(line.open).toBe(false);

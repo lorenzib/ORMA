@@ -82,8 +82,8 @@ Current conditions are a separate, timestampable input. Version 1 consumes a
 known, unknown, or omitted heat-risk state.
 
 A route's baseline heat classification never changes merely because today's
-snapshot is cool. Conversely, current high heat adds a separate penalty and
-caution. Conditions data must carry its observation time in the production
+snapshot is cool. Conversely, a hot day adds its own caution; only the largest
+of the route's heat, its shade and the day's heat is charged. Conditions data must carry its observation time in the production
 adapter and must not be described as live after it becomes stale.
 
 Weather and temporary trail state are not silently inferred when conditions
@@ -124,8 +124,8 @@ counts for low fitness and for every dog fact in the table above.
 
 From `1.11.0` the trail level and the day's weather are charged as well: the
 ground costs 6 (Moderate) or 16 (Demanding), 3 or 10 for a very fit dog, and
-storms, ice, rain, snow, wind and freezing days cost more on harder ground, up
-to 45 together. `SCORING.md` gives the rules.
+ice, snow and wind cost more on harder ground, up to 45 together with cold.
+`SCORING.md` gives the rules, and the heat and cold bands by dog.
 
 From `1.10.0` a single puppy, senior, orthopedic, cardiac or overweight fact
 leaves a dog of moderate or high fitness terrain tolerance 1, not 0: one limit
@@ -155,8 +155,7 @@ The calculation starts at 100 and never returns less than 5.
 | Shade below 20% | −10 |
 | Shade from 20% through 39% | −5 |
 | Surface hazards (recorded route cautions) | −4 each, maximum −10; ×1.5 and maximum −15 for fragile dogs |
-| Current high heat | −25 heat-sensitive; −10 otherwise |
-| Current moderate heat | −10 heat-sensitive; −4 otherwise |
+| The day's heat and cold | −10 or −25 by band and dog (`HEAT_BANDS`, `COLD_BANDS`); the last band rules the day out |
 | Seasonal dog restrictions | score capped at 84 |
 | Critical unknown evidence | score capped at 80 |
 
@@ -170,6 +169,11 @@ Critical evidence is route, exposure, surface hazards, and dog access.
 A reviewed `dogAccess.status: prohibited` is a hard stop. It forces
 `not-recommended` and caps the score at 5 regardless of distance, terrain,
 weather, or dog fitness.
+
+A day can be ruled out too (from `1.11.0`): a thunderstorm on the walk, an
+orange or red thunderstorm warning, or heat or cold past the dog's last band
+gives `not-recommended-today` at score 5, with the usual score and category in
+`usual`. It says nothing about the trail on another day.
 
 Future hard stops require a scoring-version change and reviewed fixtures. They
 must not be introduced through presentation code.

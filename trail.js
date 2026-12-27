@@ -480,6 +480,7 @@ function nearbyWalkMatch(trail){
       approx: trail.curated === false,
       colour: detailRouteColorForScore(rec.score),
       label: verdict.label || '',
+      usual: window.OrmaMatchVerdict && window.OrmaMatchVerdict.usualLine ? window.OrmaMatchVerdict.usualLine(rec, window.t) : '',
       tone: verdict.tone || '',
     };
   }catch(error){ return null; }
@@ -499,6 +500,7 @@ function escapeNearbyHtml(value){
 // "92% · Strong option", or nothing when no score could be made.
 function nearbyMatchText(match){
   if(!match) return '';
+  if(match.usual) return `${match.label} · ${match.usual}`;
   const pct = `${match.approx ? '≈' : ''}${match.score}%`;
   return match.label ? `${pct} · ${match.label}` : pct;
 }

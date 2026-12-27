@@ -677,6 +677,7 @@ body{background:#EFECE2;}
 .recommendation-head p{margin:0;color:#6B7A6E;font:600 12px 'Inter',sans-serif;}
 /* Data-completeness chip: informational, never alarming. */
 .recommendation-confidence{align-self:center;font:700 10.5px 'Inter',sans-serif;letter-spacing:.02em;background:#EFEDE2;color:#6B7469;border-radius:999px;padding:4px 10px;white-space:nowrap;}
+.recommendation-usual{margin:4px 0 0;font:600 13px/1.4 'Inter',sans-serif;color:#59695D;}
 .recommendation-confidence--high{background:#EAF3EC;color:#2C5C34;}
 .recommendation-confidence--medium{background:#F5EFDC;color:#8A6A1F;}
 .recommendation-gaps{margin:2px 0 0;}

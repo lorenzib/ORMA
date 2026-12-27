@@ -36,6 +36,39 @@
     declaredConditions = conditions || null;
   }
 
+  // Orange and red thunderstorm warnings by walk, for pages that list walks. A
+  // trail page has its own warnings (trail-hazards.js, OrmaAreaWarnings).
+  let stormWarnings = [];
+  function isStorm(warning){
+    return /thunder|gewitter|orage|temporal/i.test(`${warning.event || ''} ${warning.title || ''}`)
+      && /^(severe|extreme)$/i.test(String(warning.severity || ''));
+  }
+
+  async function loadStormWarnings(){
+    const scope = root || {};
+    if(!scope.document || typeof scope.fetch !== 'function') return false;
+    try{
+      const response = await scope.fetch('/data/dynamic-hazards.json');
+      if(!response || !response.ok) return false;
+      const now = Date.now();
+      stormWarnings = ((await response.json()).hazards || []).filter(item => item && item.origin !== 'community'
+        && isStorm(item) && !(Date.parse(item.expiresAt) <= now));
+      return stormWarnings.length > 0;
+    }catch(error){ return false; }
+  }
+
+  function warningsFor(trail){
+    const id = trail && trail.id != null ? String(trail.id) : null;
+    if(!id) return [];
+    const page = (root && Array.isArray(root.OrmaAreaWarnings)) ? root.OrmaAreaWarnings : [];
+    const seen = new Set();
+    return [...page, ...stormWarnings].filter(warning => {
+      if(!(warning.trailIds || []).map(String).includes(id) || seen.has(warning.id)) return false;
+      seen.add(warning.id);
+      return true;
+    });
+  }
+
   function reset(){
     declaredTrailId = null;
     declaredConditions = null;
@@ -51,6 +84,12 @@
    * trail, altitude included, and answers for any trail rather than one.
    */
   function forTrail(trail){
+    const day = forecastFor(trail);
+    const warnings = warningsFor(trail);
+    return warnings.length ? { ...(day || { status:'not-provided' }), warnings } : day;
+  }
+
+  function forecastFor(trail){
     const scope = root || {};
     const area = scope.DoloPawsHomeConditions;
     if(area && typeof area.forTrail === 'function'){
@@ -62,5 +101,5 @@
     return undefined;
   }
 
-  return { forTrail, declareForTrail, reset };
+  return { forTrail, declareForTrail, loadStormWarnings, reset };
 });

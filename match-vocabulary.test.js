@@ -24,9 +24,9 @@ describe('one vocabulary for one score', () => {
     expect(engine).toContain(`score >= ${POSSIBLE_AT} ? 'possible-with-cautions'`);
   });
 
-  test('it uses the three names the owner chose', () => {
+  test('it uses the names the owner chose', () => {
     expect(Object.values(VERDICTS).map(entry=>entry.label))
-      .toEqual(['Strong option','Good with care','Low match']);
+      .toEqual(['Strong option','Good with care','Low match','Not recommended today']);
   });
 
   // How scoring works once said "Good · 65–84%" and "Check · <65%", in words
