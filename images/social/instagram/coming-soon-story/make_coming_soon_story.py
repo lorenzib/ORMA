@@ -1,8 +1,8 @@
 """The "coming soon" Instagram Story: three full-screen frames, 1080 x 1920.
 
 Instagram covers the top and bottom of a story with its own buttons, so all
-text stays between SAFE_TOP and SAFE_BOTTOM. No opening date is named: it is
-not confirmed yet.
+text stays between SAFE_TOP and SAFE_BOTTOM. The copy says "coming soon", never
+"opening", and names no date (owner, 27 December 2026).
 """
 import sys
 from pathlib import Path
@@ -63,7 +63,7 @@ def frame_three() -> Image.Image:
     # The count is in ../SOURCES.md: 5,183 verified walks on 27 December 2026.
     for index, line in enumerate(["More than 5,000 verified dog walks", "in Italy, France, Switzerland,", "Austria and Germany."]):
         draw.text((centre, y + 200 + index * 64), line, font=body(46), fill=BG, anchor="ma")
-    label, selected = "Follow @app.orma for the opening date", bold(40)
+    label, selected = "Follow @app.orma for updates", bold(40)
     half = round(draw.textlength(label, font=selected) / 2) + 44
     top = y + 460
     draw.rounded_rectangle((centre - half, top, centre + half, top + 104), 52, fill=BG)

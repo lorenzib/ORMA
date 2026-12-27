@@ -19,7 +19,8 @@ The logo and colours come from `images/brand/` and `styles.css` through
 ## Coming soon (story)
 
 Three vertical frames in `coming-soon-story/export/`, to go out before the
-carousels. The opening date is not confirmed, so none is named.
+carousels. The copy says "coming soon", never "opening", and names no date
+(owner, 27 December 2026).
 
 | Frame | Claim | Source |
 |---|---|---|
