@@ -56,3 +56,22 @@ Italian, the app, and the other public pages.
   holds texts written by hand, which always win.
 - `scripts/check-trail-wording.js` checks these rules and compares every number,
   name and warning with the original record.
+
+## Putting it on the pages
+
+The site works things out from the original English: the trail level and score
+(`trail-level.js`, `scoring/`) read words such as "T2", "rocky" and "drop" and
+count the warnings; `trail-trust.js` sorts warnings by their words;
+`seasonal-chips.js`, `scripts/dog-seasons.js` and `scripts/check-seal-seasons.js`
+read the summary and tips. So:
+
+- The plain text goes in a field of its own, `plain`. It never replaces `desc`,
+  `tips`, `surfaceHazards` or `routeNumberGuidance`, in the files or in the
+  browser.
+- Only the line that puts text on the screen swaps it in, after all of the
+  above has run on the original. That includes warnings quoted in the match
+  breakdown.
+- Warnings are matched by position, so the plain list has exactly as many lines
+  as the record. The check enforces this.
+- The change that puts it live must compare level, match, seasons and warning
+  groups for every live walk before and after. The expected difference is none.
