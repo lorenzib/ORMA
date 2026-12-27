@@ -144,7 +144,7 @@ def paw_watermark(image: Image.Image, colour: str, strength: float) -> None:
     image.paste(colour, (WIDTH - 500, HEIGHT - 470), alpha.point(lambda value: round(value * strength)))
 
 
-def slide(number: int, cover: bool = False) -> Image.Image:
+def slide(number: int, cover: bool = False, total: int = SLIDES) -> Image.Image:
     """An empty slide: the app's green bar with the logo, on cream, or a full green cover."""
     image = Image.new("RGB", (WIDTH, HEIGHT), FOREST if cover else BG)
     paw_watermark(image, BG if cover else FOREST, 0.12 if cover else 0.07)
@@ -154,12 +154,12 @@ def slide(number: int, cover: bool = False) -> Image.Image:
     logo = Image.open(LOGO).convert("RGBA").resize((84, 84), Image.Resampling.LANCZOS)
     image.paste(logo, (LEFT, 22), logo)
     draw.text((LEFT + 104, 64), "ORMA", font=heading(48), fill=BG, anchor="lm")
-    draw.text((RIGHT, 64), f"{number} / {SLIDES}", font=bold(34), fill=SAGE_DIM, anchor="rm")
+    draw.text((RIGHT, 64), f"{number} / {total}", font=bold(34), fill=SAGE_DIM, anchor="rm")
     return image
 
 
-def cover_slide(label: str, title: str, text: str) -> Image.Image:
-    image = slide(1, cover=True)
+def cover_slide(label: str, title: str, text: str, total: int = SLIDES) -> Image.Image:
+    image = slide(1, cover=True, total=total)
     eyebrow(image, 400, label, SAGE_DIM)
     y = write(image, 470, title, heading(92), 98, BG)
     write(image, y + 36, text, body(43), 58, BG, width=840)

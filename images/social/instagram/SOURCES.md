@@ -1,4 +1,4 @@
-# Instagram carousels: where each claim comes from
+# Instagram posts: where each claim comes from
 
 Checked on 27 December 2026. Read this before changing or posting a slide, and
 recheck the numbers on the day of posting.
@@ -10,22 +10,35 @@ drafts in `welcome-to-orma/export/`, `welcome-to-orma/revised-six-card/` and
 picture and name, and use the old logo and colours. They are not for posting.
 
 The founder is not named or pictured on any slide (owner, 25 December 2026).
+The welcome carousel has five slides: the story of Freddy is left to the About
+page (owner, 27 December 2026).
 ORMA is not spelled out as an acronym (owner, 25 December 2026).
 The logo and colours come from `images/brand/` and `styles.css` through
 `orma_slides.py`.
+
+## Coming soon (story)
+
+Three vertical frames in `coming-soon-story/export/`, to go out before the
+carousels. The opening date is not confirmed, so none is named.
+
+| Frame | Claim | Source |
+|---|---|---|
+| 2 | Find walks that fit your dog, not just your destination | Lead line chosen by the owner, 25 December 2026 |
+| 2 | Matched to fitness, age, health and build | `how-scoring-works.html`, Step 2 |
+| 3 | More than 5,000 verified dog walks in five countries | See Welcome to ORMA, slide 5 |
+| 3 | @app.orma | The Instagram link in the site's footer |
 
 ## Welcome to ORMA
 
 | Slide | Claim | Source |
 |---|---|---|
 | 1 | Walks matched to fitness, age, health and build | `how-scoring-works.html`, Step 2 |
-| 3 | Freddy, a terrier cross, from whirlwind puppy to careful old dog | `about.html`, Our story ("Learning to match my stride to his") |
 | 2 | Born in the Dolomites; the Tre Cime in the logo | `about.html`, Our story |
-| 4 | Plan the walk around the dog; age changes what suits them | `about.html`, Our story; `how-scoring-works.html`, rules on drops, steepness and descents |
-| 5 | Orma means footprint | `about.html`, definition |
-| 6 | More than 5,000 verified dog walks | 5,183 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (5,220 walks in all) |
-| 6 | Italy, France, Switzerland, Austria and Germany | The same files: verified walks in each country |
-| 6 | Find walks that fit your dog, not just your destination | Lead line chosen by the owner, 25 December 2026 |
+| 3 | Plan the walk around the dog; age changes what suits them | `about.html`, Our story; `how-scoring-works.html`, rules on drops, steepness and descents |
+| 4 | Orma means footprint; the paw in the logo | `about.html`, definition; `images/brand/` |
+| 5 | More than 5,000 verified dog walks | 5,183 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (5,220 walks in all) |
+| 5 | Italy, France, Switzerland, Austria and Germany | The same files: verified walks in each country |
+| 5 | Find walks that fit your dog, not just your destination | Lead line chosen by the owner, 25 December 2026 |
 
 ## How ORMA works
 
@@ -67,9 +80,10 @@ The pictures of the site on slides 2 to 5 come from the live pages through
 
 | Slide | Photo | Rights |
 |---|---|---|
+| Story 1 | Lago di Carezza from the meadows | ORMA-owned, `data/trail-image-overrides.json`, `osm-19974725` |
+| Story 2 | The track at Prato Piazza | ORMA-owned, `data/trail-image-overrides.json`, `prato-piazza` |
 | Welcome 2 | Tre Cime, `source/IMG_5252.jpg` | Founder's own source file; photographer not recorded, to confirm |
-| Welcome 3 | Freddy, `images/about/freddy.jpg` | On the site's About page; photographer not recorded, to confirm |
-| Welcome 6 | Lago di Carezza, `images/lago-di-carezza.webp` | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
+| Welcome 5 | Lago di Carezza, `images/lago-di-carezza.webp` | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
 | How it works 3 | Lago di Carezza from above | ORMA-owned, `data/trail-image-overrides.json`, `osm-19974724` |
 | How it works 6 | Lago di Carezza | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
 
