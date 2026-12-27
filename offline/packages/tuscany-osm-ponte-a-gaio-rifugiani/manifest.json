@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ponte-a-gaio-rifugiani",
   "name": "Ponte a Gaio to Rifugiani",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:07.125Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.656Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 249079,
@@ -233,7 +233,7 @@
       "label": "Ponte a Gaio to Rifugiani safety information",
       "url": "safety.json",
       "bytes": 1585,
-      "sha256": "045fc6a1085444fa79f6677bf47ac724f5aa4c8387eb224e1eff8f6f38f9777e"
+      "sha256": "4d92500910d76df9f1db675adb2a039adb8127e6554c1da6490cd2ba0b96a8b5"
     }
   ]
 }

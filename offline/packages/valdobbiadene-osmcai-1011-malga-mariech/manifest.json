@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "valdobbiadene-osmcai-1011-malga-mariech",
   "name": "Anello di Mariech from Malga Mariech",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:12:25.005Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.224Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 715067,
@@ -233,7 +233,7 @@
       "label": "Anello di Mariech from Malga Mariech safety information",
       "url": "safety.json",
       "bytes": 2327,
-      "sha256": "c06016e86e704699c1ae032eeb26642bf4e1eda48df05af2895e5886a869ccb0"
+      "sha256": "a4640d66f36ac9d56c919beb11d9709aafd312be2ed7dffc9c423c22017ccd85"
     }
   ]
 }

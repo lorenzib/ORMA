@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-rigaude-jas-pujade-rians",
   "name": "Rigaude, Les Jas and La Pujade loop from Rians",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:06:20.751Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.999Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 535817,
+  "packageBytes": 535818,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.5853,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rigaude, Les Jas and La Pujade loop from Rians safety information",
       "url": "safety.json",
-      "bytes": 3154,
-      "sha256": "654620f2a4b84e25a60be894ff2824617260df0913201494b4f6f20d4b2f9d9b"
+      "bytes": 3155,
+      "sha256": "3dc7ca4603ac4483b5e9b4f5e5a7dbb4e17a59cdf6da188aea73b2a36e5502e7"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "untertilliach-path-457-mitterkar-biwak",
+  "distanceKm": 12.3,
+  "ascentM": 746,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1235
+    },
+    {
+      "km": 0.9,
+      "elev": 1287
+    },
+    {
+      "km": 1.9,
+      "elev": 1384
+    },
+    {
+      "km": 2.8,
+      "elev": 1415
+    },
+    {
+      "km": 3.8,
+      "elev": 1510
+    },
+    {
+      "km": 4.7,
+      "elev": 1660
+    },
+    {
+      "km": 5.6,
+      "elev": 1829
+    },
+    {
+      "km": 6.2,
+      "elev": 1943
+    },
+    {
+      "km": 6.4,
+      "elev": 1911
+    },
+    {
+      "km": 7.3,
+      "elev": 1706
+    },
+    {
+      "km": 8.3,
+      "elev": 1543
+    },
+    {
+      "km": 9.2,
+      "elev": 1440
+    },
+    {
+      "km": 10.2,
+      "elev": 1400
+    },
+    {
+      "km": 11.2,
+      "elev": 1315
+    },
+    {
+      "km": 12,
+      "elev": 1240
+    },
+    {
+      "km": 12.3,
+      "elev": 1235
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-de-gauron-bergue",
   "name": "Tour de Gauron loop from Bergue Supérieur",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:13.974Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.317Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 453706,
@@ -233,7 +233,7 @@
       "label": "Tour de Gauron loop from Bergue Supérieur safety information",
       "url": "safety.json",
       "bytes": 3172,
-      "sha256": "08be9b408ab86dcf09cd76cc1c0e165f8d35eca27a58955d94072e4ae6c117cd"
+      "sha256": "69d735100003013f3fb1daaa74947e055f55a521fe6e60226c60641388e99f1c"
     }
   ]
 }

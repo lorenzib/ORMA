@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-stazzema-farnocchia",
   "name": "Stazzema to Farnocchia",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:48:46.476Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.524Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 557181,
@@ -233,7 +233,7 @@
       "label": "Stazzema to Farnocchia safety information",
       "url": "safety.json",
       "bytes": 2346,
-      "sha256": "425d3ab170e6423c5fa710558a31be953d67618dc7ff819463b4dcfff6d6b107"
+      "sha256": "6e5d027dc05aa552555b9d201221be862ae1bc3f0e8a1103bc74fe3d7b84417a"
     }
   ]
 }

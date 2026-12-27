@@ -31,7 +31,7 @@ const walks = [
    "switches": "CAI 730 signs from Pers; past Têse Armelin; on to Sella Foredor; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 730 and Sella Foredor from Pers, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 730 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pers and Sella Foredor; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.7 km with 692 m of climb, about 4 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 730 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pers and Sella Foredor. ORMA walks it there and back on the same path: 8.7 km with 692 m of climb, about 4 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 730 (relation 1994196), between Pers and Sella Foredor, there and back on the same path: 8.7 km with 692 m of climb in all, about 4 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -102,7 +102,7 @@ module.exports = {
     authority: 'Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)',
     tag: 'CAI/SAT waymarked paths (OSM)',
     name: 'Sentieri CAI/SAT (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the path’s waymarked line`,
     linkLabel: w => `Path ${w.code}: ${w.pageName}`,

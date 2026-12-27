@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ceppo-rosso-chiesa-di-san-miro-al-monte",
   "name": "Chiesa di San Miro al Monte from Ceppo Rosso",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:48.671Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.396Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 711270,
+  "packageBytes": 711197,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84622,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Miro al Monte from Ceppo Rosso safety information",
       "url": "safety.json",
-      "bytes": 1786,
-      "sha256": "9117ed6d3d2460dbc1b28f0234032f1de9065e46b92843898dee4bc01ad6637a"
+      "bytes": 1713,
+      "sha256": "ad72f18db32cd457272768b2502e97f7d76372d550b38eed1690088ca49ef640"
     }
   ]
 }

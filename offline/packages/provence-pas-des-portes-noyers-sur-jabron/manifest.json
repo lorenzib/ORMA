@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-pas-des-portes-noyers-sur-jabron",
   "name": "Pas des Portes from the Coulet de Louron",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:06:14.595Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.087Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 172201,
+  "packageBytes": 172200,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.12853,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pas des Portes from the Coulet de Louron safety information",
       "url": "safety.json",
-      "bytes": 2372,
-      "sha256": "af32bffceda97dff24517bfe9c8919f0e5d369e1081afd86245e6446737ed774"
+      "bytes": 2371,
+      "sha256": "2ca6c319830ead515d68fa5b8536b059346904e9d00ff6e3fd6c569370ab8ed1"
     }
   ]
 }

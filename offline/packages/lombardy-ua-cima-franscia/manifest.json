@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ua-cima-franscia",
   "name": "Cima Franscia from Ua",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:18.627Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.632Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 264812,
+  "packageBytes": 264813,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2798,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cima Franscia from Ua safety information",
       "url": "safety.json",
-      "bytes": 2006,
-      "sha256": "920fe60a33f40982db839260c709ddc516406e9497fb487e3afe843d6962d61b"
+      "bytes": 2007,
+      "sha256": "ff8a092fc88b2ce84f41adbcf3b57627d8ba07eabb70896f3eb5af5c384d7872"
     }
   ]
 }

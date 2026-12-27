@@ -1,7 +1,7 @@
 // isere-pre-des-fauges-les-bonnets in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Pré des Fauges along across open slopes and pastures to Les Bonnets, and back the same way": "il sentiero segnato da Pré des Fauges su pendii aperti e pascoli fino a Les Bonnets, e ritorno per la stessa via",
-  "The waymarked path from Pré des Fauges along across open slopes and pastures to Les Bonnets, and back the same way: 2.8 km there and back with 41 m of climb, about 0 h 50.": "Il sentiero segnato da Pré des Fauges su pendii aperti e pascoli fino a Les Bonnets, e ritorno per la stessa via: 2,8 km andata e ritorno con 41 m di dislivello, circa 0 h 50.",
+  "the waymarked path from Pré des Fauges through woods and clearings to Les Bonnets, and back the same way": "il sentiero segnato da Pré des Fauges tra boschi e radure fino a Les Bonnets, e ritorno per la stessa via",
+  "The waymarked path from Pré des Fauges through woods and clearings to Les Bonnets, and back the same way: 2.8 km there and back with 41 m of climb, about 0 h 50.": "Il sentiero segnato da Pré des Fauges tra boschi e radure fino a Les Bonnets, e ritorno per la stessa via: 2,8 km andata e ritorno con 41 m di dislivello, circa 0 h 50.",
   "Start at Pré des Fauges: 1.4 km and about 41 m up to Les Bonnets, then the same way back, about 0 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Pré des Fauges: 1,4 km e circa 41 m di salita fino a Les Bonnets, poi ritorno per la stessa via, circa 0 h 50 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

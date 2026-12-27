@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 60 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 60 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Bardonecchia, where waymarked path 730 starts": "Bardonecchia, dove parte il sentiero 730",
-  "Route map of Grange Horres from Bardonecchia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bardonecchia alle Grange Horres: il tracciato e la salita, disegnati da ORMA",
+  "A mountain town with a stone bell tower between a green field and wooded slopes": "Un paese di montagna con un campanile in pietra tra un campo verde e versanti boscosi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bardonecchia, at about 1,259 m. The red and white signs for waymarked path 730 start here.": "Parti da Bardonecchia, a circa 1.259 m. Qui partono i segnavia bianco-rossi del sentiero 730.",
   "Follow the signs for waymarked path 730 past Millaures and Grange Garnier to Grange Horres. Come back the same way.": "Segui i segnavia del sentiero 730 passando per Millaures e Grange Garnier fino alle Grange Horres. Torna per la stessa via.",
   "Waymarked path 730 signs at Bardonecchia; Millaures; Grange Garnier; Grange Horres; back the same way.": "Segnavia del sentiero 730 a Bardonecchia; Millaures; Grange Garnier; Grange Horres; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bardonecchia below its wooded mountains, near the walk": "Bardonecchia sotto le sue montagne boscose, vicino al percorso"
 });

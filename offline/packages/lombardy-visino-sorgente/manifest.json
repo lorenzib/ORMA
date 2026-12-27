@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-visino-sorgente",
   "name": "Sorgente from Visino",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:23:33.297Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.689Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 308531,
+  "packageBytes": 308458,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85868,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sorgente from Visino safety information",
       "url": "safety.json",
-      "bytes": 1621,
-      "sha256": "90379ced0b0a31e1430c41c8865f8821ab2d17db63c9c6c25837e732c4574282"
+      "bytes": 1548,
+      "sha256": "3cab223553c522158cf26dfcd0353cbb90fa6bf41e2f0cbee8f36a5a15ea8f55"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-trois-chapelles-digne-les-bains",
   "name": "Three chapels loop above Digne-les-Bains",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:54.147Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.211Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 769656,
@@ -233,7 +233,7 @@
       "label": "Three chapels loop above Digne-les-Bains safety information",
       "url": "safety.json",
       "bytes": 2318,
-      "sha256": "e754c2955b0150205ecc9d5e1d7dcf946c561f2cd46254a1319191714c312469"
+      "sha256": "f60c4d9ddcc3d9653450ad9842b3611a7a7a69287bc60111525a4e52f57f7534"
     }
   ]
 }

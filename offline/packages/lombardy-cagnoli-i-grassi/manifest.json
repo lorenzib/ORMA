@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cagnoli-i-grassi",
   "name": "I Grassi from Cagnoli",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:43:19.942Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.036Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 378303,
+  "packageBytes": 378304,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99326,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "I Grassi from Cagnoli safety information",
       "url": "safety.json",
-      "bytes": 2315,
-      "sha256": "7d364d2bb915d9e71809c4cdae01cdef0a14799881f2d5ae5d81b06a4c3f009f"
+      "bytes": 2316,
+      "sha256": "e5668c49330946a4f4a8ef948056e97a22924bdf48e8d4952fb728c3ac0cba16"
     }
   ]
 }

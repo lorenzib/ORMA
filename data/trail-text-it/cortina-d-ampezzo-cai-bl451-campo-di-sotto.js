@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Campo di Sotto, where CAI path 451 begins": "Campo di Sotto, dove inizia il sentiero CAI 451",
-  "Route map of Pocol from Campo di Sotto: its line and its climb, drawn by ORMA": "Mappa del percorso Pocol da Campo di Sotto: il tracciato e la salita, disegnati da ORMA",
+  "Long rocky ridge touched by cloud above woods, meadows and a small town": "Lunga cresta rocciosa sfiorata dalle nuvole sopra boschi, prati e un paese",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Campo di Sotto (about 1,154 m), where CAI path 451 begins by the road; park with care where parking is allowed.": "Parti da Campo di Sotto (circa 1.154 m), dove il sentiero CAI 451 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 451 towards Pocol. It reaches Pocol (about 1,527 m) after 1.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 451 in direzione Pocol. Arriva a Pocol (circa 1.527 m) dopo 1,6 km. Torna per la stessa via.",
   "CAI 451 signs from Campo di Sotto; on to Pocol; back the same way.": "Segnavia CAI 451 da Campo di Sotto; fino a Pocol; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountains above Cortina d’Ampezzo, near the walk": "Le montagne sopra Cortina d’Ampezzo, vicino al percorso"
 });

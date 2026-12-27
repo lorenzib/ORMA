@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-due-ponti-passo-della-rocca",
   "name": "Due Ponti to Passo della Rocca",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:14:48.483Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.458Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 608295,
@@ -233,7 +233,7 @@
       "label": "Due Ponti to Passo della Rocca safety information",
       "url": "safety.json",
       "bytes": 2039,
-      "sha256": "2f16948a98db61f82b3f889cfe19017d6a835de75543f1f0b6e8309285216307"
+      "sha256": "d98b8caecb71d26a1876f386aef15ac988d4080783cd2bfa015e8f2f70cbda6d"
     }
   ]
 }

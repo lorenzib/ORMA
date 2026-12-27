@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-predazzi-il-canto",
   "name": "Il Canto from Predazzi",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:01.164Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.087Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 576030,
+  "packageBytes": 575957,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70527,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Il Canto from Predazzi safety information",
       "url": "safety.json",
-      "bytes": 1704,
-      "sha256": "3ef4e9850986dd6b7fa18deebdc86e5f5e2e2b0986a52ff505ecb67fef1588bb"
+      "bytes": 1631,
+      "sha256": "952fcd2f6c142c441e070a17b55133bd1a14f205377ba26c60751c176124c2a2"
     }
   ]
 }

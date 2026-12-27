@@ -10,7 +10,7 @@
     "highestPointM": 1138,
     "expectedDuration": "2 h 45 min",
     "difficulty": "Hard",
-    "shadePercent": 17
+    "shadePercent": 42
   },
   "trailhead": {
     "lat": 42.183287,
@@ -19,9 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "From late autumn to spring the path can hold snow and ice.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
@@ -46,7 +44,6 @@
     "Forcella di Acciano from San Benedetto in Perillis on path 577": "Forcella di Acciano da San Benedetto in Perillis sul sentiero 577",
     "San Benedetto in Perillis, where CAI path 577 begins": "La San Benedetto in Perillis, dove inizia il sentiero CAI 577",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-plante-verconey-dessus",
   "name": "Verconey-Dessus from Planté",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T19:33:48.805Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.635Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 231039,
+  "packageBytes": 231040,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63169,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Verconey-Dessus from Planté safety information",
       "url": "safety.json",
-      "bytes": 2188,
-      "sha256": "3d8b0018a0b70122f5764957200525f3f914ed7e5ffbdbe409dc028e5bf95c2b"
+      "bytes": 2189,
+      "sha256": "281e3988e98579e450ae064db1233a2ae237d7ba2c2141f4795a81f0fabb7a6a"
     }
   ]
 }

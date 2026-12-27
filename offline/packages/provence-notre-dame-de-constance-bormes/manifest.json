@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-notre-dame-de-constance-bormes",
   "name": "Notre-Dame de Constance loop from Bormes-les-Mimosas village",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:25:51.336Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.263Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 535023,
+  "packageBytes": 535024,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.14639,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Notre-Dame de Constance loop from Bormes-les-Mimosas village safety information",
       "url": "safety.json",
-      "bytes": 3105,
-      "sha256": "ce192f2ca135626f5f5a0d37903a84a062b98571420d07c669dd5f4861adffe9"
+      "bytes": 3106,
+      "sha256": "d0ef817a36369c687558c4d96bf77e09a0a06540f3a2e4d5d1f4345a1275d47a"
     }
   ]
 }

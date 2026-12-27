@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-calcina-costa-campalto-251f",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 473,
+    "highestPointM": 1198,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 43.11561,
+    "lng": 13.008328,
+    "label": "Calcina, Camerino, where CAI path 251F starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Costa Campalto from Calcina": "Da Calcina alla Costa Campalto",
+    "Calcina, Camerino, where CAI path 251F starts": "Calcina, Camerino, dove parte il sentiero CAI 251F",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

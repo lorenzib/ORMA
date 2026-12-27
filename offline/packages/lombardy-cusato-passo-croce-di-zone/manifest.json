@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cusato-passo-croce-di-zone",
   "name": "Passo Croce di Zone from Cusato",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:36:46.768Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.784Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 577406,
+  "packageBytes": 577333,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75795,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Croce di Zone from Cusato safety information",
       "url": "safety.json",
-      "bytes": 1694,
-      "sha256": "afc6325f22603311d49ae1fb851783aa94303040c8f2cfee414c0b0c096589ae"
+      "bytes": 1621,
+      "sha256": "b7d40639e62a6bc93f92e16dcdbb68e6f557aa5b1422130e872718d12565215a"
     }
   ]
 }

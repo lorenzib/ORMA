@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "varco-sabino-osmcai-337-la-cimata",
+  "distanceKm": 7.6,
+  "ascentM": 381,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 825
+    },
+    {
+      "km": 0.6,
+      "elev": 936
+    },
+    {
+      "km": 1.2,
+      "elev": 1014
+    },
+    {
+      "km": 1.8,
+      "elev": 1062
+    },
+    {
+      "km": 2.3,
+      "elev": 1076
+    },
+    {
+      "km": 2.9,
+      "elev": 1121
+    },
+    {
+      "km": 3.4,
+      "elev": 1144
+    },
+    {
+      "km": 3.5,
+      "elev": 1139
+    },
+    {
+      "km": 4,
+      "elev": 1134
+    },
+    {
+      "km": 4.5,
+      "elev": 1121
+    },
+    {
+      "km": 5.1,
+      "elev": 1080
+    },
+    {
+      "km": 5.7,
+      "elev": 1067
+    },
+    {
+      "km": 6.2,
+      "elev": 1020
+    },
+    {
+      "km": 6.8,
+      "elev": 960
+    },
+    {
+      "km": 7.4,
+      "elev": 867
+    },
+    {
+      "km": 7.6,
+      "elev": 825
+    }
+  ]
+}

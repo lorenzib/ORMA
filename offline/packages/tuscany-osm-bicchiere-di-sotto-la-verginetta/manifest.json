@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-bicchiere-di-sotto-la-verginetta",
   "name": "Bicchiere di Sotto to La Verginetta",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:45:15.636Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.217Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 558961,
@@ -233,7 +233,7 @@
       "label": "Bicchiere di Sotto to La Verginetta safety information",
       "url": "safety.json",
       "bytes": 1617,
-      "sha256": "e422e555cb04f1967783e1bbcb98774b58eb0162e2bcb051517231823f3ddf74"
+      "sha256": "039e282fa01abcf66dcb8b6848c8542de98473e247ea5951b731a547345197af"
     }
   ]
 }

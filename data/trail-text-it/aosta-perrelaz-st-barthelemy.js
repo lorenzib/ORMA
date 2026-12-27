@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 30 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 30 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Perrelaz, Saint-Vincent, where waymarked path 7 starts": "Perrelaz, Saint-Vincent, dove parte il sentiero 7",
-  "Route map of St Barthelemy from Perrelaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Perrelaz a St Barthelemy: il tracciato e la salita, disegnati da ORMA",
+  "A rounded rock outcrop rises among green and red trees, with wooded mountains behind.": "Un dosso roccioso arrotondato tra alberi verdi e rossi, con montagne boscose sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Perrelaz (Saint-Vincent), at about 650 m; there is a car park. The red and white signs for waymarked path 7 start here.": "Parti da Perrelaz (Saint-Vincent), a circa 650 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 7.",
   "Follow the signs for waymarked path 7 past Valère and Lenty to St Barthelemy. Come back the same way.": "Segui i segnavia del sentiero 7 passando per Valère e Lenty fino a St Barthelemy. Torna per la stessa via.",
   "Waymarked path 7 signs at Perrelaz; Valère; Lenty; St Barthelemy; back the same way.": "Segnavia del sentiero 7 a Perrelaz; Valère; Lenty; St Barthelemy; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Tsailleun geosite in Saint-Vincent, near the walk": "Il geosito di Tsailleun a Saint-Vincent, vicino al percorso"
 });

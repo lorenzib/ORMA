@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-pietro-sovera-sora",
   "name": "Sora from San Pietro Sovera",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:45:33.280Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.758Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1738463,
+  "packageBytes": 1738464,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03685,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sora from San Pietro Sovera safety information",
       "url": "safety.json",
-      "bytes": 1728,
-      "sha256": "9fdfa3d531555c3fa222c2b79160d31906e9de287ee2c2aa8064f29dd6e3d8d8"
+      "bytes": 1729,
+      "sha256": "3d6d6ce44a625fb5a4e47669270845fabeb1d003747d4b4679900d169617b098"
     }
   ]
 }

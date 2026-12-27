@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-monti-di-breglia-rifugio-menaggio",
   "name": "Rifugio Menaggio from Monti di Breglia",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:42.252Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.214Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1260050,
+  "packageBytes": 1260051,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.05524,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Menaggio from Monti di Breglia safety information",
       "url": "safety.json",
-      "bytes": 2095,
-      "sha256": "bccaff5c6adad5a90d0137f583cd58be80a1a7d9a7aca1c420fb65b2f8e43654"
+      "bytes": 2096,
+      "sha256": "166ecbe6eba10e8604dbbe22bd736dd9c00db260f023d2ccd3ace9b73c9d7171"
     }
   ]
 }

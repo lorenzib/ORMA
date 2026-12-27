@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fraine-chiesa-di-san-michele",
   "name": "Chiesa di San Michele from Fraine",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:09:59.903Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.614Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 326397,
+  "packageBytes": 326398,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7977,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Michele from Fraine safety information",
       "url": "safety.json",
-      "bytes": 1639,
-      "sha256": "d4b38f8576c6cff08eb962964c51026f5a9836e43ab852fe51611372bc759027"
+      "bytes": 1640,
+      "sha256": "2edf4856c7d3d3e701a064dcce2861d9f1db2e19bbe362a033f592c580a6fec0"
     }
   ]
 }

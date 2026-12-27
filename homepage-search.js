@@ -67,7 +67,7 @@
   // Labels come from i18n.js (loaded before this script) with the English
   // literal as fallback; the values are the shared discovery vocabulary.
   var DURATION_SEG = [{ label: t('hp.filters.dayHikes', 'Day hikes'), v: 'day' }, { label: t('hp.filters.multiDay', 'Multi-day'), v: 'multi' }];
-  var DIST_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.under5', 'Under 5 km'), v: 'u5' }, { label: t('hp.filters.5to10', '5–10 km'), v: '5to10' }, { label: t('hp.filters.10plus', '10 km+'), v: '10p' }];
+  var DIST_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.under5', 'Under 5 km'), v: 'u5' }, { label: t('hp.filters.5to10', '5–10 km'), v: '5to10' }, { label: t('hp.filters.10plus', 'Over 10 km'), v: '10p' }];
   var DIFF_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.lowRisk', 'Low risk'), v: 'low-risk' }, { label: t('hp.filters.moderate', 'Moderate risk'), v: 'moderate' }, { label: t('hp.filters.caution', 'Higher risk'), v: 'caution' }];
   var TERRAIN_SEG = [{ label: t('hp.filters.any', 'Any'), v: 'any' }, { label: t('hp.filters.gentle', 'Easy only'), v: 'soft' }, { label: t('hp.filters.mixed', 'Up to moderate'), v: 'mixed' }, { label: t('hp.filters.rocky', 'Demanding is okay'), v: 'rocky' }];
   var MATCH_SEG = [{ label: t('hp.filters.any', 'Any'), v: 0 }, { label: '60%+', v: 60 }, { label: '75%+', v: 75 }, { label: '85%+', v: 85 }];
@@ -328,7 +328,7 @@
     if (fstate.duration === 'multi' && !(Number(t.distance) > 25)) return false;
     if (fstate.distance === 'u5' && t.distance >= 5) return false;
     if (fstate.distance === '5to10' && (t.distance < 5 || t.distance > 10)) return false;
-    if (fstate.distance === '10p' && t.distance < 10) return false;
+    if (fstate.distance === '10p' && t.distance <= 10) return false;
     if (fstate.heat === 'shade-40' && (t.shadeCoverage || 0) < 40) return false;
     if (fstate.heat === 'shade-60' && (t.shadeCoverage || 0) < 60) return false;
     if (fstate.terrain) {
@@ -703,7 +703,7 @@
     var lead = null;
     if (featuredCollection && featuredCollection.coverImage) {
       used[featuredCollection.coverImage] = true;
-      lead = { wide: true, kicker: tx('This week’s collection'), title: featuredCollection.title, image: featuredCollection.coverImage,
+      lead = { wide: true, kicker: tx('In season now'), title: featuredCollection.title, image: featuredCollection.coverImage,
         count: collectionCount(featuredCollection),
         href: 'collections.html?collection=' + encodeURIComponent(featuredCollection.id), collection: featuredCollection };
     }
@@ -1352,8 +1352,8 @@
       body = '<div class="hp-wiz-q">' + esc(dfLine('hp.df.sizeQ', 'What size is {name}?', 'What size is your dog?', name)) + '</div>' +
         '<div class="hp-wiz-opts">' + [
           { v: 'small', label: t('hp.df.small', 'Small'), sub: t('hp.df.smallSub', 'up to 10 kg') },
-          { v: 'medium', label: t('hp.df.medium', 'Medium'), sub: t('hp.df.mediumSub', '10 to 30 kg') },
-          { v: 'large', label: t('hp.df.large', 'Large'), sub: t('hp.df.largeSub', 'over 30 kg') },
+          { v: 'medium', label: t('hp.df.medium', 'Medium'), sub: t('hp.df.mediumSub', '10 to 25 kg') },
+          { v: 'large', label: t('hp.df.large', 'Large'), sub: t('hp.df.largeSub', 'over 25 kg') },
         ].map(function (o) { return subOpt(o, w.size, 'size'); }).join('') + '</div>' +
         '<div class="hp-wiz-q">' + esc(dfLine('hp.df.ageQ', 'And {name}’s age?', 'And your dog’s age?', name)) + '</div>' +
         '<div class="hp-wiz-opts">' + [

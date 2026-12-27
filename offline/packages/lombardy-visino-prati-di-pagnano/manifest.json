@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-visino-prati-di-pagnano",
   "name": "Prati di Pagnano from Visino",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:34:45.243Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.479Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 441540,
+  "packageBytes": 441541,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86463,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prati di Pagnano from Visino safety information",
       "url": "safety.json",
-      "bytes": 1661,
-      "sha256": "8180d9be8fcd5e1526174bfde6428f7c3c7258c8e7677ba2084c6dc6a5ff3e97"
+      "bytes": 1662,
+      "sha256": "27c3dd1dbd8242a9450e7f30834c612ca7a000e42693b7b8bdbe31eb5c0679f9"
     }
   ]
 }

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-marais-des-jaumes-foret-de-jay",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 275,
+    "highestPointM": 1282,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 62
+  },
+  "trailhead": {
+    "lat": 45.127599,
+    "lng": 5.578703,
+    "label": "Marais des Jaumes, Lans-en-Vercors, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forêt de Jay from Marais des Jaumes": "Da Marais des Jaumes alla Forêt de Jay",
+    "Marais des Jaumes, Lans-en-Vercors, where the waymarked path starts": "Marais des Jaumes, Lans-en-Vercors, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

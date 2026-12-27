@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-cascade-du-latay-from-signes-gr9",
   "name": "Cascade du Latay from Signes",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:49:58.951Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.567Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 613196,
@@ -233,7 +233,7 @@
       "label": "Cascade du Latay from Signes safety information",
       "url": "safety.json",
       "bytes": 3044,
-      "sha256": "a15d6cd209c765504d8d6c7f5674ee1d810dede5ed85f29b68e4c3bd4b0e8aeb"
+      "sha256": "49f06ab71fa2eedaa5881d7f0e20dc75d9239b772eeee50c3d22e426dd4aff13"
     }
   ]
 }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-longchamp-sous-rimollard",
+  "distanceKm": 3.3,
+  "ascentM": 79,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1606
+    },
+    {
+      "km": 0.3,
+      "elev": 1612
+    },
+    {
+      "km": 0.5,
+      "elev": 1648
+    },
+    {
+      "km": 0.8,
+      "elev": 1652
+    },
+    {
+      "km": 1,
+      "elev": 1661
+    },
+    {
+      "km": 1.3,
+      "elev": 1659
+    },
+    {
+      "km": 1.5,
+      "elev": 1686
+    },
+    {
+      "km": 1.8,
+      "elev": 1686
+    },
+    {
+      "km": 2,
+      "elev": 1663
+    },
+    {
+      "km": 2.3,
+      "elev": 1664
+    },
+    {
+      "km": 2.5,
+      "elev": 1652
+    },
+    {
+      "km": 2.8,
+      "elev": 1645
+    },
+    {
+      "km": 3,
+      "elev": 1615
+    },
+    {
+      "km": 3.2,
+      "elev": 1605
+    },
+    {
+      "km": 3.3,
+      "elev": 1606
+    }
+  ]
+}

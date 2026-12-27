@@ -5,10 +5,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Sant'Oreste: 1.3 km and about 12 m of climbing to Santa Romana, then the same way back, about 1 h 15 in all, measured by ORMA.": "Parti da Sant'Oreste: 1,3 km e circa 12 m di salita fino a Santa Romana, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurate da ORMA.",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Sant'Oreste": "Il parcheggio di Sant'Oreste",
-  "Route map of Santa Romana from Sant'Oreste: its line and its climb, drawn by ORMA": "Mappa del percorso Santa Romana da Sant'Oreste: il tracciato e la salita, disegnati da ORMA",
+  "A hill town stretches along a ridge above ploughed fields, trees and olive groves.": "Un paese si allunga su un crinale sopra campi arati, alberi e uliveti.",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Sant'Oreste (about 415 m), where CAI path 203 begins.": "Parti dal parcheggio di Sant'Oreste (circa 415 m), dove inizia il sentiero CAI 203.",
   "Follow the red and white signs for CAI path 203 towards Santa Romana. It reaches Santa Romana (about 269 m) after 1.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 203 in direzione Santa Romana. Arriva a Santa Romana (circa 269 m) dopo 1,3 km. Torna per la stessa via.",
   "CAI 203 signs from Sant'Oreste; on to Santa Romana; back the same way.": "Segnavia CAI 203 da Sant'Oreste; fino a Santa Romana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sant’Oreste on the slopes of Monte Soratte, near the walk": "Sant’Oreste alle pendici del Monte Soratte, vicino al percorso"
 });

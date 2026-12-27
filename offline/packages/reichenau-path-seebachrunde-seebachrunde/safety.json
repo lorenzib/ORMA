@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "reichenau-path-seebachrunde-seebachrunde",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.7,
+    "ascentM": 97,
+    "highestPointM": 1096,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Easy",
+    "shadePercent": 47
+  },
+  "trailhead": {
+    "lat": 46.848078,
+    "lng": 13.885769,
+    "label": "Waidach, where the “Seebachrunde” trail begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.",
+    "About 2.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Seebachrunde from Waidach": "Anello Seebachrunde da Waidach",
+    "Waidach, where the “Seebachrunde” trail begins": "Waidach, dove inizia il percorso “Seebachrunde”",
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
+    "About 2.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,7 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

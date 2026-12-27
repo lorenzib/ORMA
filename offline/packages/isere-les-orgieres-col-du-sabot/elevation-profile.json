@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-orgieres-col-du-sabot",
+  "distanceKm": 4.5,
+  "ascentM": 409,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1708
+    },
+    {
+      "km": 0.4,
+      "elev": 1772
+    },
+    {
+      "km": 0.7,
+      "elev": 1836
+    },
+    {
+      "km": 1,
+      "elev": 1897
+    },
+    {
+      "km": 1.4,
+      "elev": 1959
+    },
+    {
+      "km": 1.7,
+      "elev": 2043
+    },
+    {
+      "km": 2.1,
+      "elev": 2106
+    },
+    {
+      "km": 2.2,
+      "elev": 2115
+    },
+    {
+      "km": 2.4,
+      "elev": 2106
+    },
+    {
+      "km": 2.7,
+      "elev": 2050
+    },
+    {
+      "km": 3.1,
+      "elev": 1959
+    },
+    {
+      "km": 3.4,
+      "elev": 1907
+    },
+    {
+      "km": 3.8,
+      "elev": 1847
+    },
+    {
+      "km": 4.1,
+      "elev": 1772
+    },
+    {
+      "km": 4.4,
+      "elev": 1712
+    },
+    {
+      "km": 4.5,
+      "elev": 1708
+    }
+  ]
+}

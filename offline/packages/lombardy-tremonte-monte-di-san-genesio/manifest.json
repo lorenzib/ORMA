@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tremonte-monte-di-san-genesio",
   "name": "Monte di San Genesio from Tremonte",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:52:43.944Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.061Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 834925,
+  "packageBytes": 834852,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73945,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte di San Genesio from Tremonte safety information",
       "url": "safety.json",
-      "bytes": 1746,
-      "sha256": "428980a388ad3557349cd78440cea5c7a038fcd6c21d161c0b44190802952a42"
+      "bytes": 1673,
+      "sha256": "77511c7673114d5950ba86d5d61a1c89d157347d7e6abe1672b3f9169d48e286"
     }
   ]
 }

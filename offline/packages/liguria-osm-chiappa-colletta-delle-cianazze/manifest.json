@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-chiappa-colletta-delle-cianazze",
   "name": "Chiappa to Colletta delle Cianazze",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:20:00.979Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.382Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 355250,
@@ -233,7 +233,7 @@
       "label": "Chiappa to Colletta delle Cianazze safety information",
       "url": "safety.json",
       "bytes": 1758,
-      "sha256": "fe1255a539196c81d6ebb235ef844102e398e6d21d241e8bb88149160e73da98"
+      "sha256": "359f0d709b751ddf9ff6ab2da9e601b052fd49be75689bb0c1282e44eafc8bc1"
     }
   ]
 }

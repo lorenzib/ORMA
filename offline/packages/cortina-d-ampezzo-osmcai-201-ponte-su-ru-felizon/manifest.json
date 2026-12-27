@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon",
   "name": "Val Granda from Ponte Felizon",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.785Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.523Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 290110,
+  "packageBytes": 290109,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.58439,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Val Granda from Ponte Felizon safety information",
       "url": "safety.json",
-      "bytes": 2464,
-      "sha256": "165ce81d30124cfce929e5677b3d04c746c306b97014beaae3cd6b56e79588fe"
+      "bytes": 2463,
+      "sha256": "5276fd756f8024e839387f02610fa253bbf1f54073e53e31c42e0ad3d7907361"
     }
   ]
 }

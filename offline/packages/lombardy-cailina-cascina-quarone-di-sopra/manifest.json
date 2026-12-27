@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cailina-cascina-quarone-di-sopra",
   "name": "Cascina Quarone di Sopra from Cailina",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:23.435Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.182Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 601668,
+  "packageBytes": 601595,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.61341,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cascina Quarone di Sopra from Cailina safety information",
       "url": "safety.json",
-      "bytes": 1772,
-      "sha256": "672884fa34d73a52c4d076468f519416190e0d5ac2a6f68872c15dac5f74e77c"
+      "bytes": 1699,
+      "sha256": "0123d1b1b91d86a3103a7feb2173426ecd314b4b049e5e35c8bfabb7d59821ac"
     }
   ]
 }

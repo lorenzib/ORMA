@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-valle-di-malacqua-foce-di-lavaggio",
   "name": "Valle di Malacqua to Foce di Lavaggio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:57:04.071Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.526Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 383776,
@@ -233,7 +233,7 @@
       "label": "Valle di Malacqua to Foce di Lavaggio safety information",
       "url": "safety.json",
       "bytes": 1654,
-      "sha256": "49f984ec97d64b10f431e6de32491efa6e82fafff11cd3091f818962f29d31e3"
+      "sha256": "b989c8a494592b456fdab073a0d3dc997e5d17663c78111dee5a78366c89fdcf"
     }
   ]
 }

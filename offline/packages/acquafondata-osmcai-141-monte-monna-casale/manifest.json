@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "acquafondata-osmcai-141-monte-monna-casale",
   "name": "Monte Monna Casale from Fontana Vecchia",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:16:10.878Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.416Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 266269,
@@ -233,7 +233,7 @@
       "label": "Monte Monna Casale from Fontana Vecchia safety information",
       "url": "safety.json",
       "bytes": 1550,
-      "sha256": "e2db6c3ec30954f171ffe1d76f2a47276d915047a210cc01a277d4fe4e28fac2"
+      "sha256": "2d11aca8387d0d8c049328f4984f2fd6df0cb0697400ab5e6be3ec961aabaf30"
     }
   ]
 }

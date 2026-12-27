@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gotrosio-trosc",
   "name": "Trosc from Gotrosio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:44:54.670Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.672Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 298703,
+  "packageBytes": 298704,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43356,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Trosc from Gotrosio safety information",
       "url": "safety.json",
-      "bytes": 1679,
-      "sha256": "b0f460673b4e658f79d0ca30d82ca717a3a0748f5831bd2432adbd8b1b67f5ed"
+      "bytes": 1680,
+      "sha256": "171943fc3e79e6f1d24302d5bce201bed19ee2103cd9ca4af3a35a2d85aff67c"
     }
   ]
 }

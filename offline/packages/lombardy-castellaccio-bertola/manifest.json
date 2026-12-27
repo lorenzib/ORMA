@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-castellaccio-bertola",
   "name": "Bertola from Castellaccio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:25.391Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.120Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 470786,
+  "packageBytes": 470713,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19815,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bertola from Castellaccio safety information",
       "url": "safety.json",
-      "bytes": 2033,
-      "sha256": "d69440bdfffa88bb62429ff8d7fe0006488311d6fdaaa9c7a89d2180f10f9f6a"
+      "bytes": 1960,
+      "sha256": "101ed84aa53fff68ef2d4a5fc261446beade9e1c92bbbf0f643aa79389a15808"
     }
   ]
 }

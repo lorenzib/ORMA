@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-vial",
   "name": "Mont-Vial from Revest-les-Roches",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:20:34.096Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.642Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 421425,
@@ -233,7 +233,7 @@
       "label": "Mont-Vial from Revest-les-Roches safety information",
       "url": "safety.json",
       "bytes": 3126,
-      "sha256": "e3a19c7a38e0aa7d3ef7f05b733a853c242dd926a2e079f28e2628bf2cbc90fe"
+      "sha256": "0ed742855619aeccbc32dfdb1739bb677abf6b46da828314c94a8fed8b591326"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Riva, Mezzoldo, where CAI path 111 starts": "Riva, Mezzoldo, dove parte il sentiero CAI 111",
-  "Route map of Forcella Rossa from Riva: its line and its climb, drawn by ORMA": "Mappa del percorso Da Riva alla Forcella Rossa: il tracciato e la salita, disegnati da ORMA",
+  "Green mountains seen through a gap between two rocks, one with a painted trail mark": "Montagne verdi viste da un varco tra due rocce, una con un segnavia dipinto",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Riva (Mezzoldo), at about 1,319 m. The red and white signs for CAI path 111 start here.": "Parti da Riva (Mezzoldo), a circa 1.319 m. Qui partono i segnavia bianco-rossi del sentiero CAI 111.",
   "Follow the signs for CAI path 111 past Casera Siltri and Laghetto di Cavizzola to Forcella Rossa. Come back the same way.": "Segui i segnavia del sentiero CAI 111 passando per Casera Siltri e Laghetto di Cavizzola fino alla Forcella Rossa. Torna per la stessa via.",
   "CAI path 111 signs at Riva; Casera Siltri; Laghetto di Cavizzola; Forcella Rossa; back the same way.": "Segnavia del sentiero CAI 111 a Riva; Casera Siltri; Laghetto di Cavizzola; Forcella Rossa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the Forcella Rossa towards San Simone, near the walk": "La vista dalla Forcella Rossa verso San Simone, vicino al percorso"
 });

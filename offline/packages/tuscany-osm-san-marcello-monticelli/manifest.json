@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-marcello-monticelli",
   "name": "San Marcello to Monticelli",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:32.663Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.947Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 734191,
@@ -233,7 +233,7 @@
       "label": "San Marcello to Monticelli safety information",
       "url": "safety.json",
       "bytes": 1576,
-      "sha256": "f91f08ff0383565b1ebd1145ac93243fcb08533e8981d56542c1de946ed371bf"
+      "sha256": "0aa2b77a5ee45df7d155e51136b7b3a3d839d542740de7c515b639ba34378367"
     }
   ]
 }

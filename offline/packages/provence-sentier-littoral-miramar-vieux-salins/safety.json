@@ -10,7 +10,7 @@
     "highestPointM": 6,
     "expectedDuration": "2 h",
     "difficulty": "Moderate",
-    "shadePercent": 0
+    "shadePercent": 10
   },
   "trailhead": {
     "lat": 43.115793,
@@ -22,7 +22,7 @@
     "Heat risk is high on this walk: start early and carry extra water.",
     "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
     "The path skirts a protected refuge for water birds: keep your dog on a lead and out of the salt ponds and the reed beds.",
-    "There is no shade on this seaside path: in summer walk early in the morning, carry plenty of water for your dog and keep it off hot sand.",
+    "There is very little shade on this seaside path: in summer walk early in the morning, carry plenty of water for your dog and keep it off hot sand.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -47,6 +47,6 @@
     "The west end of Plage Miramar, parking Baie des Isles (La Londe-les-Maures), the published start": "L’estremità ovest della Plage Miramar, parcheggio Baie des Isles (La Londe-les-Maures), la partenza ufficiale",
     "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
     "The path skirts a protected refuge for water birds: keep your dog on a lead and out of the salt ponds and the reed beds.": "Il sentiero costeggia un rifugio protetto per gli uccelli acquatici: tieni il cane al guinzaglio e fuori dalle saline e dai canneti.",
-    "There is no shade on this seaside path: in summer walk early in the morning, carry plenty of water for your dog and keep it off hot sand.": "Su questo sentiero in riva al mare non c’è ombra: d’estate cammina la mattina presto, porta molta acqua per il cane e tienilo lontano dalla sabbia rovente."
+    "There is very little shade on this seaside path: in summer walk early in the morning, carry plenty of water for your dog and keep it off hot sand.": "Su questo sentiero in riva al mare l’ombra è pochissima: d’estate cammina la mattina presto, porta molta acqua per il cane e tienilo lontano dalla sabbia rovente."
   }
 }

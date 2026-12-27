@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-badia-a-taona-santo-stefano-a-monachino",
   "name": "Badia a Taona to Santo Stefano a Monachino",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:02:50.204Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.616Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 591911,
@@ -233,7 +233,7 @@
       "label": "Badia a Taona to Santo Stefano a Monachino safety information",
       "url": "safety.json",
       "bytes": 1795,
-      "sha256": "11b72a941272807739308f6e4c78f9354de77d8dd75a99222af4eff394e3fc73"
+      "sha256": "cf1d36257a25ea6bce1b8f444b33fe436181e724b3c01a871ae8a8f65738545a"
     }
   ]
 }

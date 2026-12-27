@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-rocco-crotto",
   "name": "Crotto from San Rocco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:27.712Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.126Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 873718,
+  "packageBytes": 873719,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21904,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crotto from San Rocco safety information",
       "url": "safety.json",
-      "bytes": 1553,
-      "sha256": "d62de634aa25d5a7858ca53daa94be7b11694942db8f6dab0f912ad8a431fd68"
+      "bytes": 1554,
+      "sha256": "af346f78481fcc9f311537196c5f870a999902d26e18ef4c7cddd1ada39c23d4"
     }
   ]
 }

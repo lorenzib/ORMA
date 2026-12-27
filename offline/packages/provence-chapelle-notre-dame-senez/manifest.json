@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-notre-dame-senez",
   "name": "Chapelle Notre-Dame from Senez",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:33:54.073Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.786Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 584002,
@@ -233,7 +233,7 @@
       "label": "Chapelle Notre-Dame from Senez safety information",
       "url": "safety.json",
       "bytes": 2479,
-      "sha256": "6666d6a953307e5109be30c4084eb37d99674989ab6521e588395281fd046694"
+      "sha256": "60f1dc4a5c9c88ae469038a84c478477f7cc7f93bf3e5105e659bf8c35b4ef89"
     }
   ]
 }

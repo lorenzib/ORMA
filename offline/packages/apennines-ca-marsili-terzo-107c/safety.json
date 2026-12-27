@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-ca-marsili-terzo-107c",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 324,
+    "highestPointM": 857,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 44.146376,
+    "lng": 10.944238,
+    "label": "Cà Marsili, Alto Reno Terme, where waymarked path 107C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Terzo from Cà Marsili": "Da Cà Marsili a Terzo",
+    "Cà Marsili, Alto Reno Terme, where waymarked path 107C starts": "Cà Marsili, Alto Reno Terme, dove parte il sentiero 107C",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

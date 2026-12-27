@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ranco-fornale",
   "name": "Fornale from Ranco",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:48:55.712Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.858Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 472644,
+  "packageBytes": 472645,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13023,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fornale from Ranco safety information",
       "url": "safety.json",
-      "bytes": 1530,
-      "sha256": "f381fc0826f36b9eeed4a59cb1e6d26276b3fcf109e7857fe9166de0b678588b"
+      "bytes": 1531,
+      "sha256": "de41e2e9bb2249ff1bc54394d19e9039bc1130cb78c626b5094a45f648417251"
     }
   ]
 }

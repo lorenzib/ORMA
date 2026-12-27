@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bardineto-bric-agnellino",
   "name": "Bardineto to Bric Agnellino",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:14:21.720Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.470Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 583023,
@@ -233,7 +233,7 @@
       "label": "Bardineto to Bric Agnellino safety information",
       "url": "safety.json",
       "bytes": 1793,
-      "sha256": "60058e04b0a16b93b65ed5534eaad0d947af7c73767427c8c42782fdaca7a606"
+      "sha256": "137783e7394f8321597e1dcd5ee0876efee5291d5fff66771f39ea3fcde19175"
     }
   ]
 }

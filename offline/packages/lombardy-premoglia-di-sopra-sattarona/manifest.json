@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-premoglia-di-sopra-sattarona",
   "name": "Sattarona from Premoglia di Sopra",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:09:37.036Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.040Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 239378,
+  "packageBytes": 239379,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44857,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sattarona from Premoglia di Sopra safety information",
       "url": "safety.json",
-      "bytes": 1761,
-      "sha256": "9ad44728f5ee5e2b4cab7d1294942dfe31fc2d66b0177ea75a24b4da1a133b78"
+      "bytes": 1762,
+      "sha256": "59c55d471126f84ed2c459d567cd68641761937d539836b09c803939bf451704"
     }
   ]
 }

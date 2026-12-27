@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-valcava-convento-del-pertus",
   "name": "Convento del Pertus from Valcava",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:20:06.922Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.045Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1373027,
+  "packageBytes": 1373028,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7846,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Convento del Pertus from Valcava safety information",
       "url": "safety.json",
-      "bytes": 2080,
-      "sha256": "20dd87b8cda67857e9b332ebbe323a3659301357d8f6c2df3f064d866e87d85e"
+      "bytes": 2081,
+      "sha256": "3ce8107206096454635688e5af5be92fe2d775ed964946f81d76dc3ef1647038"
     }
   ]
 }

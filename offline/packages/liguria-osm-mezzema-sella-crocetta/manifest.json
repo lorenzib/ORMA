@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-mezzema-sella-crocetta",
   "name": "Mezzema to Sella Crocetta",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:27:03.395Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.161Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 555136,
+  "packageBytes": 555115,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.21875,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mezzema to Sella Crocetta safety information",
       "url": "safety.json",
-      "bytes": 1572,
-      "sha256": "fdc0330324154c09308cf9f7f6f11009a74a98caa31794d18f1840ff826481af"
+      "bytes": 1551,
+      "sha256": "e90956e865bd6eb57d3f690b5b44ca549f9f2fc52bf46438fca1acfb1ea387b5"
     }
   ]
 }

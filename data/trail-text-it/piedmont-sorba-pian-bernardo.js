@@ -1,7 +1,7 @@
 // piedmont-sorba-pian-bernardo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path A34F from Sorba along through woods and clearings to Pian Bernardo, and back the same way": "il sentiero A34F da Sorba tra boschi e radure fino al Pian Bernardo, e ritorno per la stessa via",
-  "Waymarked path A34F from Sorba along through woods and clearings to Pian Bernardo, and back the same way: 5.0 km there and back with 513 m of climb, about 3 h 20.": "Il sentiero A34F da Sorba tra boschi e radure fino al Pian Bernardo, e ritorno per la stessa via: 5,0 km andata e ritorno con 513 m di dislivello, circa 3 h 20.",
+  "waymarked path A34F from Sorba through woods and clearings to Pian Bernardo, and back the same way": "il sentiero A34F da Sorba tra boschi e radure fino al Pian Bernardo, e ritorno per la stessa via",
+  "Waymarked path A34F from Sorba through woods and clearings to Pian Bernardo, and back the same way: 5.0 km there and back with 513 m of climb, about 3 h 20.": "Il sentiero A34F da Sorba tra boschi e radure fino al Pian Bernardo, e ritorno per la stessa via: 5,0 km andata e ritorno con 513 m di dislivello, circa 3 h 20.",
   "Start at Sorba: 2.5 km and about 288 m up to Pian Bernardo, then the same way back, about 3 h 20 in all, measured by ORMA. Part shaded, part open.": "Parti da Sorba: 2,5 km e circa 288 m di salita fino al Pian Bernardo, poi ritorno per la stessa via, circa 3 h 20 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-rua-bois-de-l-eyssard",
   "name": "Bois de l'Eyssard from La Rua",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:21:30.948Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.164Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 295705,
+  "packageBytes": 295706,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.72815,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bois de l'Eyssard from La Rua safety information",
       "url": "safety.json",
-      "bytes": 1734,
-      "sha256": "1580d8f6563270a7bfb5c9101d2a4ddf5268e3a7859779f98b2364820e4bd0a8"
+      "bytes": 1735,
+      "sha256": "f83a4a708ee4553b864dd7625748378816595a844fbf5e815cf08a9a309d3215"
     }
   ]
 }

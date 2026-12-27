@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Sommogroppo, where path 753 starts": "Sommogroppo, dove parte il sentiero 753",
-  "Route map of Sommogroppo to San Matteo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sommogroppo a San Matteo: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel in a grassy clearing among trees, seen from above": "Una piccola cappella in pietra in una radura erbosa tra gli alberi, vista dall’alto",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Sommogroppo. Path 753 starts here: follow its red and white waymarks.": "Parti da Sommogroppo. Il sentiero 753 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 753 to San Matteo. Come back the same way.": "Segui i segnavia del sentiero 753 fino a San Matteo. Torna per la stessa via.",
   "Path 753 waymarks from Sommogroppo; San Matteo; back the same way.": "Segnavia del sentiero 753 da Sommogroppo; San Matteo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hermitage of San Matteo in its clearing, which the walk reaches": "L’eremo di San Matteo nella sua radura, raggiunto dal percorso"
 });

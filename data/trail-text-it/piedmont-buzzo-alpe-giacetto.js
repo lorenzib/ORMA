@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Buzzo, Alagna Valsesia, where waymarked path 280 starts": "Buzzo, Alagna Valsesia, dove parte il sentiero 280",
-  "Route map of Alpe Giacetto from Buzzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Buzzo all’Alpe Giacetto: il tracciato e la salita, disegnati da ORMA",
+  "Small church with a stone roof in front of forested mountains": "Chiesetta con tetto in pietra davanti a montagne boscose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Buzzo (Alagna Valsesia), at about 1,003 m. The red and white signs for waymarked path 280 start here.": "Parti da Buzzo (Alagna Valsesia), a circa 1.003 m. Qui partono i segnavia bianco-rossi del sentiero 280.",
   "Follow the signs for waymarked path 280 past Oratorio della Santa Croce to Alpe Giacetto. Come back the same way.": "Segui i segnavia del sentiero 280 passando per Oratorio della Santa Croce fino all’Alpe Giacetto. Torna per la stessa via.",
   "Waymarked path 280 signs at Buzzo; Oratorio della Santa Croce; Alpe Giacetto; back the same way.": "Segnavia del sentiero 280 a Buzzo; Oratorio della Santa Croce; Alpe Giacetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Church of Santa Croce at Curgo, near the walk": "Chiesa di Santa Croce a Curgo, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-belvedere-marie-sumian-from-artignosc-gr99",
   "name": "Belvédère Marie Sumian from Artignosc-sur-Verdon",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:17:05.253Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.747Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 641792,
@@ -233,7 +233,7 @@
       "label": "Belvédère Marie Sumian from Artignosc-sur-Verdon safety information",
       "url": "safety.json",
       "bytes": 2711,
-      "sha256": "60736401c1d93b005800613127dd242b1355605833d053bd8858d5ec63319463"
+      "sha256": "b67f49d4cc803249012d95c807099c245c976329c01bb2ff6789e7fbc4755c3b"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-aiguilles-de-valbelle-montrieux",
   "name": "Aiguilles de Valbelle loop from Montrieux-le-Jeune",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:21:29.265Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.297Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 395148,
@@ -233,7 +233,7 @@
       "label": "Aiguilles de Valbelle loop from Montrieux-le-Jeune safety information",
       "url": "safety.json",
       "bytes": 3110,
-      "sha256": "0ae89a3638cbc3e929d7c8a4a58fe1a5baaa81a6abce8da4032eb9d113184694"
+      "sha256": "608866cddc87235a70e6dc8e75575ac8c899119c5d4f17970646a03c4f832f0c"
     }
   ]
 }

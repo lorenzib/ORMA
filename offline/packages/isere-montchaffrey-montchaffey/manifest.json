@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-montchaffrey-montchaffey",
   "name": "Chenevier from Montchaffrey",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.133Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T11:11:34.270Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 252151,
@@ -233,7 +233,7 @@
       "label": "Chenevier from Montchaffrey safety information",
       "url": "safety.json",
       "bytes": 1668,
-      "sha256": "c4fd14a406a838ca0d5370599d4ffc99d6771afe467e0756754e7cc78cdf13a9"
+      "sha256": "54cd8c3f59b04c1906d713e0ac2b0e4b88b5d5ca9c1d31d5044a202e880387ca"
     }
   ]
 }

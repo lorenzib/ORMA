@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "san-benedetto-in-perillis-osmcai-576-forcella-di-acciano",
   "name": "Forcella di Acciano from San Benedetto in Perillis",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:25:38.710Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.646Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 465281,
@@ -233,7 +233,7 @@
       "label": "Forcella di Acciano from San Benedetto in Perillis safety information",
       "url": "safety.json",
       "bytes": 1616,
-      "sha256": "8efe5f83c174e2e42afd32b66626e393a27c63d5e3af2aa69926256d0fe45313"
+      "sha256": "0a41fd909ae1f4cd5039f9f1a96634140a2fdae5cc41e679863e93e66c1dfda4"
     }
   ]
 }

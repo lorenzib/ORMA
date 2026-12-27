@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Pré-Saint-Didier, where waymarked path 5 starts": "Pré-Saint-Didier, dove parte il sentiero 5",
-  "Route map of Paramont from Pré-Saint-Didier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pré-Saint-Didier a Paramont: il tracciato e la salita, disegnati da ORMA",
+  "Rocky peaks with patches of snow close off a deep green valley with villages on its floor.": "Cime rocciose con chiazze di neve chiudono una profonda valle verde con alcuni paesi sul fondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pré-Saint-Didier, at about 1,015 m; there is a car park. The red and white signs for waymarked path 5 start here.": "Parti da Pré-Saint-Didier, a circa 1.015 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 5.",
   "Follow the signs for waymarked path 5 to Paramont. Come back the same way.": "Segui i segnavia del sentiero 5 fino a Paramont. Torna per la stessa via.",
   "Waymarked path 5 signs at Pré-Saint-Didier; Paramont; back the same way.": "Segnavia del sentiero 5 a Pré-Saint-Didier; Paramont; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Mont Blanc range above the valley, near the walk": "La catena del Monte Bianco sopra la valle, vicino al percorso"
 });

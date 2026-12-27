@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-castello-di-castelcorniglio-round-810c",
   "name": "Castello di Castelcorniglio round",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T17:59:44.256Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.082Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 564938,
@@ -233,7 +233,7 @@
       "label": "Castello di Castelcorniglio round safety information",
       "url": "safety.json",
       "bytes": 1724,
-      "sha256": "9ea3703b505662b9eb3262254285f1bf470d615f7699001ff2368b9ddff03ebc"
+      "sha256": "3cfdc4802c4d31210442148da3b99d59a5aeeb765476fe50e88a9dd5b469fe4f"
     }
   ]
 }

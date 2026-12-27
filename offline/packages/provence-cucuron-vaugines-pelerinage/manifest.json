@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-cucuron-vaugines-pelerinage",
   "name": "Cucuron–Vaugines pilgrims’ way loop from Cucuron",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:05:59.886Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.142Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 807310,
+  "packageBytes": 807311,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.76979,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cucuron–Vaugines pilgrims’ way loop from Cucuron safety information",
       "url": "safety.json",
-      "bytes": 3161,
-      "sha256": "15058beaea875a1935e46aee663ae9c9a8a577772672d92318ff3f3870f4aec2"
+      "bytes": 3162,
+      "sha256": "d5e23a5c3009f3e7c68fc436b7391e4346aca159541acceffaab5d76204fa93a"
     }
   ]
 }

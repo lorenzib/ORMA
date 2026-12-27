@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-metteglia-marsaglia-137",
   "name": "U Curs from Metteglia",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:27:06.200Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.135Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286229,
+  "packageBytes": 286230,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.68139,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "U Curs from Metteglia safety information",
       "url": "safety.json",
-      "bytes": 1596,
-      "sha256": "7ec7b3243baee987842e887fabd99aa6cd16fb067dd376f7f0ede390310ec70e"
+      "bytes": 1597,
+      "sha256": "172097eb5a017ac0a4f9173c17ccc8d7f13e2ec70a33b804fd4b8325ab34b830"
     }
   ]
 }

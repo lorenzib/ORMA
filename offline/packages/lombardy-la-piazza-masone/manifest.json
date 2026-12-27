@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-piazza-masone",
   "name": "Masone from La Piazza",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:44.660Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.139Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 544070,
+  "packageBytes": 544071,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94888,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Masone from La Piazza safety information",
       "url": "safety.json",
-      "bytes": 1627,
-      "sha256": "44d520e7ffd23ecbcf876e1bbfb6ad31867a8565bee21a9aeb03054ee384fe62"
+      "bytes": 1628,
+      "sha256": "c8b0999b8776842c379b4cc64b1ca5d72f843fb1050aaddef6eebcadf0218577"
     }
   ]
 }

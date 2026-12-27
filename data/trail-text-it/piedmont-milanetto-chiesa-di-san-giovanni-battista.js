@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 34% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Milanetto, Ameno, where waymarked path VU7A starts": "Milanetto, Ameno, dove parte il sentiero VU7A",
-  "Route map of Chiesa di San Giovanni Battista from Milanetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Milanetto alla Chiesa di San Giovanni Battista: il tracciato e la salita, disegnati da ORMA",
+  "A small open stone chapel with a brick arch in front of a bare wood": "Una piccola cappella aperta in pietra con un arco di mattoni, davanti a un bosco spoglio",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Milanetto (Ameno), at about 522 m. The red and white signs for waymarked path VU7A start here.": "Parti da Milanetto (Ameno), a circa 522 m. Qui partono i segnavia bianco-rossi del sentiero VU7A.",
   "Follow the signs for waymarked path VU7A past Mirabello and Cassano to Chiesa di San Giovanni Battista. Come back the same way.": "Segui i segnavia del sentiero VU7A passando per Mirabello e Cassano fino alla Chiesa di San Giovanni Battista. Torna per la stessa via.",
   "Waymarked path VU7A signs at Milanetto; Mirabello; Cassano; Chiesa di San Giovanni Battista; back the same way.": "Segnavia del sentiero VU7A a Milanetto; Mirabello; Cassano; Chiesa di San Giovanni Battista; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cappella degli Alpini at Ameno, near the walk": "La Cappella degli Alpini ad Ameno, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Del Bricco, Viola, where waymarked path B04 starts": "Del Bricco, Viola, dove parte il sentiero B04",
-  "Route map of Soprana from Del Bricco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Del Bricco a Soprana: il tracciato e la salita, disegnati da ORMA",
+  "A wooded mountain in autumn colours, with a village on its slopes.": "Una montagna boscosa nei colori autunnali, con un paese sulle pendici.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Del Bricco (Viola), at about 899 m. The red and white signs for waymarked path B04 start here.": "Parti da Del Bricco (Viola), a circa 899 m. Qui partono i segnavia bianco-rossi del sentiero B04.",
   "Follow the signs for waymarked path B04 past Soprana to Soprana. Come back the same way.": "Segui i segnavia del sentiero B04 passando per Soprana fino a Soprana. Torna per la stessa via.",
   "Waymarked path B04 signs at Del Bricco; Soprana; Soprana; back the same way.": "Segnavia del sentiero B04 a Del Bricco; Soprana; Soprana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bric del Monte above Viola, near the walk": "Il Bric del Monte sopra Viola, vicino al percorso"
 });

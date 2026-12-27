@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-abries-le-fusteit",
+  "distanceKm": 8.5,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1553
+    },
+    {
+      "km": 0.6,
+      "elev": 1661
+    },
+    {
+      "km": 1.3,
+      "elev": 1806
+    },
+    {
+      "km": 2,
+      "elev": 1889
+    },
+    {
+      "km": 2.6,
+      "elev": 1942
+    },
+    {
+      "km": 3.1,
+      "elev": 1993
+    },
+    {
+      "km": 3.5,
+      "elev": 2036
+    },
+    {
+      "km": 3.8,
+      "elev": 2009
+    },
+    {
+      "km": 4.4,
+      "elev": 2005
+    },
+    {
+      "km": 5.1,
+      "elev": 2034
+    },
+    {
+      "km": 5.7,
+      "elev": 1962
+    },
+    {
+      "km": 6.4,
+      "elev": 1898
+    },
+    {
+      "km": 7,
+      "elev": 1843
+    },
+    {
+      "km": 7.7,
+      "elev": 1717
+    },
+    {
+      "km": 8.3,
+      "elev": 1581
+    },
+    {
+      "km": 8.5,
+      "elev": 1553
+    }
+  ]
+}

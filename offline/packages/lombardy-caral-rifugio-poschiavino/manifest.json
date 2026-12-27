@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caral-rifugio-poschiavino",
   "name": "Rifugio Poschiavino from Caral",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:37:06.622Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.497Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 328107,
+  "packageBytes": 328108,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.29036,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Poschiavino from Caral safety information",
       "url": "safety.json",
-      "bytes": 1992,
-      "sha256": "f4e65cb323465630508ab113b05fd99d659a631a05b6c8c0216211806de27a3f"
+      "bytes": 1993,
+      "sha256": "2f880a7e74f035d8542eb863d0b04807e852fb4480ae4bffcff2fc666e154cbc"
     }
   ]
 }

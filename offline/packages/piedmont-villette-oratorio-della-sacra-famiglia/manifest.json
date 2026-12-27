@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-villette-oratorio-della-sacra-famiglia",
   "name": "Oratorio della Sacra Famiglia from Villette",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:40:09.859Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.111Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 765603,
+  "packageBytes": 765604,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12988,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oratorio della Sacra Famiglia from Villette safety information",
       "url": "safety.json",
-      "bytes": 1681,
-      "sha256": "3370666e879f46fd6a1685b1f467fa150a822fd84ab70bda53ecf8da60eae0d9"
+      "bytes": 1682,
+      "sha256": "d526e901523d7243be86a7faae95767535d543d26bfde5bc8788df57936424de"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pre-du-bois-verdaches",
   "name": "Pré du Bois loop from Verdaches",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:03:25.763Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.608Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 501594,
@@ -233,7 +233,7 @@
       "label": "Pré du Bois loop from Verdaches safety information",
       "url": "safety.json",
       "bytes": 2666,
-      "sha256": "208c8aef0034c443079dd37cdb56a9e415695624c297fdeccd17d379544a1796"
+      "sha256": "fd8bb2fefd2ae25ec38decca472d1d486652661349fedb2c08b89db73868e42c"
     }
   ]
 }

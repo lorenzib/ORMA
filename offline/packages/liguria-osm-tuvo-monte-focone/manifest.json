@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-tuvo-monte-focone",
   "name": "Tuvo to Monte Focone",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:59:15.194Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.315Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 357126,
@@ -233,7 +233,7 @@
       "label": "Tuvo to Monte Focone safety information",
       "url": "safety.json",
       "bytes": 1993,
-      "sha256": "84e47e0b9e492b514891e96ea785625ebb692e3bebe21bc500e410bea9608a1a"
+      "sha256": "795abe4ca485b3c66274bf2901659aea4be847567805046ae02bc4ee47f567d8"
     }
   ]
 }

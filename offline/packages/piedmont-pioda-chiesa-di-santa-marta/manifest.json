@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-pioda-chiesa-di-santa-marta",
   "name": "Chiesa di Santa Marta from Pioda",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:43.431Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.736Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 375726,
+  "packageBytes": 375653,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9807,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Santa Marta from Pioda safety information",
       "url": "safety.json",
-      "bytes": 1763,
-      "sha256": "a47999e4a9c1cca2481ecb5c9c6fa5aa14c4aa14429baab572fe565818271a8a"
+      "bytes": 1690,
+      "sha256": "4653ec66d5654f4577f43d898d8f8f573d4c449ebfba1a6ad0b04764968a01cd"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-dos-de-la-cesa-dosso-di-selz",
   "name": "Dosso di Selz from Dos de la Cesa",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:42:01.553Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.156Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 509539,
+  "packageBytes": 509540,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88887,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dosso di Selz from Dos de la Cesa safety information",
       "url": "safety.json",
-      "bytes": 1594,
-      "sha256": "515e302d5edf44247e8e7a173e1fc1fc7fd444a4ff694343ee8697ed81c48913"
+      "bytes": 1595,
+      "sha256": "ed5c39ae0ea391e1dbfca9898f01f55eb100179699c22ec06154b57e69fed92b"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-del-vicere-pian-della-rovere",
   "name": "Pian della Rovere from Alpe del Vicerè",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:11:25.217Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.519Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 281748,
+  "packageBytes": 281675,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82109,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pian della Rovere from Alpe del Vicerè safety information",
       "url": "safety.json",
-      "bytes": 1800,
-      "sha256": "d737ae0518ff9c1e5fb66f3d5c0f0b52e3432910ab70442d29e2d1632f9033ee"
+      "bytes": 1727,
+      "sha256": "be874ea5daf63da5fccc8ee7d63ada98b52087d04bf5684667197951039211bb"
     }
   ]
 }

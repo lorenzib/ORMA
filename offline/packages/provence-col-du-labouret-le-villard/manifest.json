@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-du-labouret-le-villard",
   "name": "Col du Labouret from Le Villard",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:03:44.030Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.257Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 243821,
@@ -233,7 +233,7 @@
       "label": "Col du Labouret from Le Villard safety information",
       "url": "safety.json",
       "bytes": 1907,
-      "sha256": "80a71465312990a7768c41d2dde2ff0f998a8a2859b0ed22bab44def6de351a4"
+      "sha256": "c467010ace1fa8632ced9fa5930c77db11b830c77f5b5f6860f5bbd62b56f9e7"
     }
   ]
 }

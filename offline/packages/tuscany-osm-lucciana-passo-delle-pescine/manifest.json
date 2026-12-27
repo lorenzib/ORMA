@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-lucciana-passo-delle-pescine",
   "name": "Lucciana to Passo delle Pescine",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:28.437Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.294Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 538962,
@@ -233,7 +233,7 @@
       "label": "Lucciana to Passo delle Pescine safety information",
       "url": "safety.json",
       "bytes": 1577,
-      "sha256": "16eba9c3a818c17765d7fd981f0816aa66b73848634bfe0f283aa887923f157a"
+      "sha256": "5765511a9c192a7da1d107bb76ada7ede19fcbba778c79db3b5ee1da9db93a34"
     }
   ]
 }

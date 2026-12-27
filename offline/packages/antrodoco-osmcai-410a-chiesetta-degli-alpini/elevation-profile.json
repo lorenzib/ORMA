@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "antrodoco-osmcai-410a-chiesetta-degli-alpini",
+  "distanceKm": 6.2,
+  "ascentM": 663,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 650
+    },
+    {
+      "km": 0.5,
+      "elev": 767
+    },
+    {
+      "km": 0.9,
+      "elev": 867
+    },
+    {
+      "km": 1.4,
+      "elev": 1008
+    },
+    {
+      "km": 1.9,
+      "elev": 1121
+    },
+    {
+      "km": 2.3,
+      "elev": 1237
+    },
+    {
+      "km": 2.8,
+      "elev": 1308
+    },
+    {
+      "km": 3,
+      "elev": 1319
+    },
+    {
+      "km": 3.2,
+      "elev": 1311
+    },
+    {
+      "km": 3.7,
+      "elev": 1264
+    },
+    {
+      "km": 4.2,
+      "elev": 1148
+    },
+    {
+      "km": 4.6,
+      "elev": 1037
+    },
+    {
+      "km": 5.1,
+      "elev": 917
+    },
+    {
+      "km": 5.6,
+      "elev": 786
+    },
+    {
+      "km": 6,
+      "elev": 662
+    },
+    {
+      "km": 6.1,
+      "elev": 646
+    },
+    {
+      "km": 6.2,
+      "elev": 650
+    }
+  ]
+}

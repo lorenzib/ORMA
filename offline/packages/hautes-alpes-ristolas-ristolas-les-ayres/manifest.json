@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-ristolas-ristolas-les-ayres",
   "name": "Les Plates from Ristolas",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.113Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T11:11:34.189Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 261194,
@@ -233,7 +233,7 @@
       "label": "Les Plates from Ristolas safety information",
       "url": "safety.json",
       "bytes": 1727,
-      "sha256": "d0ddd2c6c3dc4d2c404da2c9f5ab670d96b16a0c43840af1150a0544614fad2b"
+      "sha256": "c95df40af7e72b05fb3567ecd29237b1602f767535bc7e94bcf59322af4c85ef"
     }
   ]
 }

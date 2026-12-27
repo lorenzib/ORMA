@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Giogo di Toirano, where path 355C starts": "Giogo di Toirano, dove parte il sentiero 355C",
   "Route map of Giogo di Toirano to Bardineto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Giogo di Toirano a Bardineto: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Giogo di Toirano. Path 355C starts here: follow its red and white waymarks.": "Parti dal Giogo di Toirano. Il sentiero 355C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 355C to Bardineto. Come back the same way.": "Segui i segnavia del sentiero 355C fino a Bardineto. Torna per la stessa via.",
   "Path 355C waymarks from Giogo di Toirano; Bardineto; back the same way.": "Segnavia del sentiero 355C dal Giogo di Toirano; Bardineto; ritorno per la stessa via.",

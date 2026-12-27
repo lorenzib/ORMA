@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Tola, Valtournenche, where waymarked path 18 starts": "Tola, Valtournenche, dove parte il sentiero 18",
-  "Route map of Bec Pio Merlo from Tola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tola al Bec Pio Merlo: il tracciato e la salita, disegnati da ORMA",
+  "A small dark blue lake lies among meadows and conifers with the pointed Matterhorn behind it.": "Un piccolo lago blu scuro tra prati e conifere, con la punta del Cervino sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Tola (Valtournenche), at about 1,861 m; there is a car park. The red and white signs for waymarked path 18 start here.": "Parti da Tola (Valtournenche), a circa 1.861 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 18.",
   "Follow the signs for waymarked path 18 past Alpe Promindoz-Di-Meiten and Alpe Promindoz Tramal Dameun to Bec Pio Merlo. Come back the same way.": "Segui i segnavia del sentiero 18 passando per Alpe Promindoz-Di-Meiten e Alpe Promindoz Tramal Dameun fino al Bec Pio Merlo. Torna per la stessa via.",
   "Waymarked path 18 signs at Tola; Alpe Promindoz-Di-Meiten; Alpe Promindoz Tramal Dameun; Bec Pio Merlo; back the same way.": "Segnavia del sentiero 18 a Tola; Alpe Promindoz-Di-Meiten; Alpe Promindoz Tramal Dameun; Bec Pio Merlo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Blu and the Matterhorn, near the walk": "Il Lago Blu e il Cervino, vicino al percorso"
 });

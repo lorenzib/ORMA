@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rogorbello-piazza",
   "name": "Piazza from Rogorbello",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:44:17.807Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.730Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 592574,
+  "packageBytes": 592575,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.23067,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piazza from Rogorbello safety information",
       "url": "safety.json",
-      "bytes": 1912,
-      "sha256": "6dc1d6654b41c23ed626c8a982823f9ac0aa1143e9d4e9cf9ffe81e65fdf9006"
+      "bytes": 1913,
+      "sha256": "0f11d5de9d720d814ca3508cb18185b84259493f8420bbbf37989def4425fa9e"
     }
   ]
 }

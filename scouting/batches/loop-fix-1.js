@@ -66,7 +66,7 @@ const LITERAL = {
         sequence: `Follow the red and white signs for CAI path 491 for ${k1} km to Colle Pacilli. Come back the same way.`,
         switches: 'CAI 491 signs from Settefonti; Colle Pacilli; back the same way.' },
       routeNumbers: 'Follow the red and white signs for CAI path 491 from Settefonti to Colle Pacilli, as the CAI path network numbers it, and come back the same way.',
-      shapeNote: `Path 491 runs one way, from Settefonti to Colle Pacilli (${k1} km), and is kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA walks it there and back on the same path and measured it on its OSM line: ${figs}.`,
+      shapeNote: `Path 491 runs one way, from Settefonti to Colle Pacilli (${k1} km), and is kept by the Club Alpino Italiano (CAI). ORMA walks it there and back on the same path and measured it on its OSM line: ${figs}.`,
       elevationText: `Measured by ORMA on the OSM line of CAI path 491 (relation 12216979), there and back: ${figs.replace(' there and back', '')} (EU-DEM 25 m, DIN 33466).`,
       terrainDesc: 'A quiet CAI path in the Cicolano: from Settefonti (about 1,133 m) through woods and clearings, up to about 1,471 m and on to Colle Pacilli, then back the same way.',
       tips: `Start at Settefonti: ${k1} km to Colle Pacilli, then the same way back, about ${t} in all with ${f.up} m of climbing, measured by ORMA. It is a long day: turn round earlier if your dog tires.`,

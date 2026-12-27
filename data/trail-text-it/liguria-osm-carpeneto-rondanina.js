@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Carpeneto, where path 629 starts": "Carpeneto, dove parte il sentiero 629",
-  "Route map of Carpeneto to Rondanina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carpeneto a Rondanina: il tracciato e la salita, disegnati da ORMA",
+  "A small village with a bell tower on a wooded mountainside.": "Un piccolo paese con il campanile su un versante boscoso.",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Carpeneto. Path 629 starts here: follow its red and white waymarks.": "Parti da Carpeneto. Il sentiero 629 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 629 to Rondanina. Come back the same way.": "Segui i segnavia del sentiero 629 fino a Rondanina. Torna per la stessa via.",
   "Path 629 waymarks from Carpeneto; Rondanina; back the same way.": "Segnavia del sentiero 629 da Carpeneto; Rondanina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rondanina seen from Carpeneto, among wooded slopes, near the walk": "Rondanina vista da Carpeneto, tra pendii boscosi, vicino al percorso"
 });

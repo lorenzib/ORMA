@@ -378,9 +378,9 @@
             ${chip('data-seen', 'today', tx('Today'), '', draft.seen === 'today')}${chip('data-seen', 'yesterday', tx('Yesterday'), '', draft.seen === 'yesterday')}${chip('data-seen', 'earlier', tx('Earlier'), '', draft.seen === 'earlier')}
           </div>
           <input type="date" class="orma-pop__date" aria-labelledby="ormaHazardSeenLabel" data-hazard-date max="${isoDay(0)}" ${draft.seen === 'earlier' ? '' : 'hidden'}></div>
-        <div class="orma-pop__q"><label class="orma-pop__lab" for="ormaHazardNote">${tx('Anything else to add?')} <small>${tx('Optional')}</small></label>
+        <div class="orma-pop__q"><label class="orma-pop__lab" for="ormaHazardNote">${tx('Anything else to add?')} <small>${tx('(optional)')}</small></label>
           <textarea id="ormaHazardNote" rows="2" maxlength="400" data-hazard-text placeholder="${escapeHtml(tx('What should the next owner know?'))}"></textarea></div>
-        ${canPhoto ? `<div class="orma-pop__q"><div class="orma-pop__drop"><span class="orma-pop__ico" data-orma-icon="line:camera"></span><p>${tx('A photo helps us check it faster.')} <small>${tx('Optional')}</small></p><button type="button" class="orma-pop__btn orma-pop__btn--small" data-hazard-photo>${tx('Add a photo')}</button><input type="file" accept="image/*" multiple hidden data-hazard-photo-input></div>
+        ${canPhoto ? `<div class="orma-pop__q"><div class="orma-pop__drop"><span class="orma-pop__ico" data-orma-icon="line:camera"></span><p>${tx('A photo helps us check it faster.')} <small>${tx('(optional)')}</small></p><button type="button" class="orma-pop__btn orma-pop__btn--small" data-hazard-photo>${tx('Add a photo')}</button><input type="file" accept="image/*" multiple hidden data-hazard-photo-input></div>
           <div class="orma-pop__thumbs" data-hazard-photos></div></div>` : ''}
         <p class="orma-pop__status" data-hazard-status role="alert" hidden></p>`,
         `<button type="button" class="orma-pop__btn orma-pop__btn--primary" data-hazard-submit disabled>${tx('Submit report')}</button><button type="button" class="orma-pop__link" data-pop-close>${tx('Cancel')}</button><span class="orma-pop__why" data-hazard-why></span>`
@@ -616,7 +616,7 @@
     return `<article class="orma-reported-hazard${item.verificationState === 'reported-unverified' ? ' is-unverified' : ''}" data-hazard-item>
       <span class="orma-reported-hazard__icon" aria-hidden="true">!</span>
       <div><strong>${escapeHtml(item.title)}</strong>${spoken ? `<span class="orma-reported-hazard__where">${escapeHtml(spoken)}</span>` : ''}
-      <p>${escapeHtml(item.message)}</p><small>${escapeHtml(verification)}${item.expiresAt ? ` · ${escapeHtml(tx('expires {date}', { date:new Date(item.expiresAt).toLocaleDateString() }))}` : ''}</small></div>
+      <p>${escapeHtml(item.message)}</p><small>${escapeHtml(verification)}${item.expiresAt ? ` · ${escapeHtml(tx('expires {date}', { date:new Date(item.expiresAt).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day:'numeric', month:'short', year:'numeric' }) }))}` : ''}</small></div>
     </article>`;
   }
 

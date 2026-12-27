@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-bardi-boioni",
   "name": "Bardi to Boioni",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:45:47.642Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.034Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 329820,
@@ -233,7 +233,7 @@
       "label": "Bardi to Boioni safety information",
       "url": "safety.json",
       "bytes": 1520,
-      "sha256": "87014570d75abd7c63f337f089692e47229ffb78fedcce401811fe93bc9e79fd"
+      "sha256": "070b005bcbbd0df96433c1345549976f6a19bedefa3699d87e7af5d60f948301"
     }
   ]
 }

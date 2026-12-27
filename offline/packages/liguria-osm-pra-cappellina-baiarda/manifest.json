@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pra-cappellina-baiarda",
   "name": "Prà to Cappellina Baiarda",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:20:33.574Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.339Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 2735807,
+  "packageBytes": 2736160,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.42407,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prà to Cappellina Baiarda safety information",
       "url": "safety.json",
-      "bytes": 2010,
-      "sha256": "2dd642c2aa6ee64c7a7886469c1efc7f950ca5f2f45106369dd0c322423f525b"
+      "bytes": 2363,
+      "sha256": "a6f250cc306763c16eafebb169d1a76acc043fc65960774e6e50f059349364fa"
     }
   ]
 }

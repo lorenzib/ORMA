@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-costolo-rotari-511",
+  "distanceKm": 9.1,
+  "ascentM": 462,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 983
+    },
+    {
+      "km": 0.7,
+      "elev": 1064
+    },
+    {
+      "km": 1.4,
+      "elev": 1181
+    },
+    {
+      "km": 2.1,
+      "elev": 1236
+    },
+    {
+      "km": 2.9,
+      "elev": 1305
+    },
+    {
+      "km": 3.5,
+      "elev": 1320
+    },
+    {
+      "km": 4.2,
+      "elev": 1277
+    },
+    {
+      "km": 4.7,
+      "elev": 1316
+    },
+    {
+      "km": 5.4,
+      "elev": 1314
+    },
+    {
+      "km": 6.1,
+      "elev": 1314
+    },
+    {
+      "km": 6.8,
+      "elev": 1245
+    },
+    {
+      "km": 7.5,
+      "elev": 1203
+    },
+    {
+      "km": 8.2,
+      "elev": 1096
+    },
+    {
+      "km": 8.8,
+      "elev": 1003
+    },
+    {
+      "km": 9.1,
+      "elev": 983
+    }
+  ]
+}

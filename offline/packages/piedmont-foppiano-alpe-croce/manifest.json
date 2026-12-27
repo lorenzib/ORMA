@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-foppiano-alpe-croce",
   "name": "Alpe Croce from Foppiano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:45:24.088Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.804Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 368489,
+  "packageBytes": 368490,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.31777,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Croce from Foppiano safety information",
       "url": "safety.json",
-      "bytes": 2335,
-      "sha256": "e3572313bfed8a6b56fe4b6ace1b7dce5facc3847208826afc18c80db5005039"
+      "bytes": 2336,
+      "sha256": "0d5df66c2d31320259104840c7cd788c50e517addd106bc2d5e7f9949824705d"
     }
   ]
 }

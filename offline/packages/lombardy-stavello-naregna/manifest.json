@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-stavello-naregna",
   "name": "Naregna from Stavello",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:06:29.040Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.865Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 183027,
+  "packageBytes": 183028,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21001,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Naregna from Stavello safety information",
       "url": "safety.json",
-      "bytes": 1675,
-      "sha256": "e4e39707ff0bb8a9e9b40d525982d7cb1b3f5aa6e7607118b88fe482f33dbc0b"
+      "bytes": 1676,
+      "sha256": "336518b3042c76eac032bcbb1323bbb76bf999b1414c62a375517b815f3bf62b"
     }
   ]
 }

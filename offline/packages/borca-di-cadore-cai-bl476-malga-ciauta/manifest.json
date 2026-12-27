@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "borca-di-cadore-cai-bl476-malga-ciauta",
   "name": "Malga Ciauta from Borca - Ponte di Cancia",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:38:39.067Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.821Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 291788,
+  "packageBytes": 291787,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42033,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Ciauta from Borca - Ponte di Cancia safety information",
       "url": "safety.json",
-      "bytes": 2375,
-      "sha256": "fc4a25fb9f0a26d98664ad352d313fa70eaa3d5d79c49472593c174289f12acd"
+      "bytes": 2374,
+      "sha256": "bbb66524225924ec5b78899bac981540b490fb69d7a23ebd54b972ad72dd8557"
     }
   ]
 }

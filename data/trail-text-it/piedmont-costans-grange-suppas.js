@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Costans, Oulx, where waymarked path 736 starts": "Costans, Oulx, dove parte il sentiero 736",
-  "Route map of Grange Suppas from Costans: its line and its climb, drawn by ORMA": "Mappa del percorso Da Costans alle Grange Suppas: il tracciato e la salita, disegnati da ORMA",
+  "Ruined stone walls stand on a green mountain meadow facing a wooded range of peaks.": "Muri in pietra in rovina su un prato di montagna verde, di fronte a una catena di cime dai versanti boscosi.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Costans (Oulx), at about 1,199 m. The red and white signs for waymarked path 736 start here.": "Parti da Costans (Oulx), a circa 1.199 m. Qui partono i segnavia bianco-rossi del sentiero 736.",
   "Follow the signs for waymarked path 736 past San Bernardo and Villards to Grange Suppas. Come back the same way.": "Segui i segnavia del sentiero 736 passando per San Bernardo e Villards fino alle Grange Suppas. Torna per la stessa via.",
   "Waymarked path 736 signs at Costans; San Bernardo; Villards; Grange Suppas; back the same way.": "Segnavia del sentiero 736 a Costans; San Bernardo; Villards; Grange Suppas; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruins of the Ricovero Tre Croci, near the walk": "I ruderi del Ricovero Tre Croci, vicino al percorso"
 });

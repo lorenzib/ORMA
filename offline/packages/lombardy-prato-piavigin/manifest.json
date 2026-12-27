@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-prato-piavigin",
   "name": "Piavigin from Prato",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:35.376Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.490Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 564292,
+  "packageBytes": 564293,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86005,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piavigin from Prato safety information",
       "url": "safety.json",
-      "bytes": 1607,
-      "sha256": "f6785c0a4a8e13b16fb2c61c967044a180a37f8bf35d8b11aae51bffcfa56ff3"
+      "bytes": 1608,
+      "sha256": "4dd299179e3f342be1160f5fcbb39829eac56b0bfac3531114748bd34db3db99"
     }
   ]
 }

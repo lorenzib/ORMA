@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-romage-bois-du-fournet",
+  "distanceKm": 6.5,
+  "ascentM": 289,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 550
+    },
+    {
+      "km": 0.5,
+      "elev": 601
+    },
+    {
+      "km": 1,
+      "elev": 628
+    },
+    {
+      "km": 1.5,
+      "elev": 652
+    },
+    {
+      "km": 2,
+      "elev": 676
+    },
+    {
+      "km": 2.5,
+      "elev": 685
+    },
+    {
+      "km": 3,
+      "elev": 654
+    },
+    {
+      "km": 3.4,
+      "elev": 676
+    },
+    {
+      "km": 3.8,
+      "elev": 704
+    },
+    {
+      "km": 3.9,
+      "elev": 678
+    },
+    {
+      "km": 4.3,
+      "elev": 700
+    },
+    {
+      "km": 4.9,
+      "elev": 663
+    },
+    {
+      "km": 5.3,
+      "elev": 633
+    },
+    {
+      "km": 5.8,
+      "elev": 611
+    },
+    {
+      "km": 6.3,
+      "elev": 560
+    },
+    {
+      "km": 6.5,
+      "elev": 550
+    }
+  ]
+}

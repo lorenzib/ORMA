@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-branzi-fopa-redunda",
   "name": "Fopa Redunda from Branzi",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:10:30.932Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.053Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 425575,
+  "packageBytes": 425576,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99753,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fopa Redunda from Branzi safety information",
       "url": "safety.json",
-      "bytes": 1617,
-      "sha256": "145f95090a395a0db11c363db2226032463a3b62aeabb4abd5b555dcac6e3632"
+      "bytes": 1618,
+      "sha256": "e5d3f01638221230db7dd062d408c85ccc53d5d4aad863fe5ff1bc1d2b143f9f"
     }
   ]
 }

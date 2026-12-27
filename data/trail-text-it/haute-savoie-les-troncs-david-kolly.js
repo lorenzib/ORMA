@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Les Troncs, Le Grand-Bornand, where the waymarked path starts": "Les Troncs, Le Grand-Bornand, dove parte il sentiero segnato",
-  "Route map of David Kolly from Les Troncs: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Troncs a David Kolly: il tracciato e la salita, disegnati da ORMA",
+  "A long green valley with forested slopes runs below a mountain ridge under a blue sky.": "Una lunga valle verde dai versanti boscosi sotto una cresta montuosa e un cielo azzurro.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Troncs (Le Grand-Bornand), at about 1,293 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Les Troncs (Le Grand-Bornand), a circa 1.293 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to David Kolly. The path climbs about 250 m to David Kolly, at about 1,538 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a David Kolly. Si sale di circa 250 m fino a David Kolly, a circa 1.538 m. Torna per la stessa via.",
   "The waymarked path signs at Les Troncs; David Kolly; back the same way.": "Segnavia del sentiero segnato a Les Troncs; David Kolly; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A mountain valley at Le Grand-Bornand, near the walk": "Una valle di montagna a Le Grand-Bornand, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "vodo-di-cadore-cai-bl478-forti-di-monte-rite",
   "name": "Forti di Monte Rite from Ciandolada",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:22:45.871Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.807Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 426633,
@@ -233,7 +233,7 @@
       "label": "Forti di Monte Rite from Ciandolada safety information",
       "url": "safety.json",
       "bytes": 2319,
-      "sha256": "0d696670cb87059af853b37b1d5e3db59e198406e43ffc6eed1eb9c034d66221"
+      "sha256": "b0455a7904c6425b7b36f44debd518159d26ddb541ae2f4035e13b10f8482663"
     }
   ]
 }

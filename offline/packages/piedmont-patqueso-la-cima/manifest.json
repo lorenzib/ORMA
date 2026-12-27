@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-patqueso-la-cima",
   "name": "La Cima from Patqueso",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:45.144Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.618Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 475481,
+  "packageBytes": 475482,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10045,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Cima from Patqueso safety information",
       "url": "safety.json",
-      "bytes": 2007,
-      "sha256": "d9106f37f381375840fa5eaff1f143496cc33da0660aad2da7122912e96ba025"
+      "bytes": 2008,
+      "sha256": "22c22e58058a328c8a53c817cf7565061b4bbadd60b5528fb57bd3c39e7b2133"
     }
   ]
 }

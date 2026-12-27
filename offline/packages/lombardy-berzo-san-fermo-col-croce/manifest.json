@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-berzo-san-fermo-col-croce",
   "name": "Col Croce from Berzo San Fermo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:27:56.860Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.418Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 524111,
+  "packageBytes": 524112,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70388,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col Croce from Berzo San Fermo safety information",
       "url": "safety.json",
-      "bytes": 1693,
-      "sha256": "f8db2f51478d90f462a6b833270c9ce2ae6bbdae40ce1391fb1e220d1bd414fa"
+      "bytes": 1694,
+      "sha256": "75395736122aa07294b2a0b6c89d3bac7fbbb522094725e907992609eba87eef"
     }
   ]
 }

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Teglia, where path 306 starts": "Teglia, dove parte il sentiero 306",
   "Houses and a white church on a hillside, with autumn woods below and a forested ridge above": "Case e una chiesa bianca su un pendio, con boschi autunnali sotto e una cresta boscosa sopra",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Teglia. Path 306 starts here: follow its red and white waymarks.": "Parti da Teglia. Il sentiero 306 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 306 to Cancello dell’Avvocato. Come back the same way.": "Segui i segnavia del sentiero 306 fino a Cancello dell’Avvocato. Torna per la stessa via.",
   "Path 306 waymarks from Teglia; Cancello dell’Avvocato; back the same way.": "Segnavia del sentiero 306 da Teglia; Cancello dell’Avvocato; ritorno per la stessa via.",

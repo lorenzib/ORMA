@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-fedio-massolo-borgata-pons",
   "name": "Borgata Pons from Fedio Massolo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:43:50.049Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.886Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 286140,
@@ -233,7 +233,7 @@
       "label": "Borgata Pons from Fedio Massolo safety information",
       "url": "safety.json",
       "bytes": 1995,
-      "sha256": "f1ecddde634f8c185524da113f748dcc14811378c276332dc1a0897dc5d1fef3"
+      "sha256": "5de84a0357ddd63061d7658440a20d75433413b55b83f72b0afdcfba0f208010"
     }
   ]
 }

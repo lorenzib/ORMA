@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ronchi-vignago",
   "name": "Vignago from Ronchi",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:28.978Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.270Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 771133,
+  "packageBytes": 771060,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.05678,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vignago from Ronchi safety information",
       "url": "safety.json",
-      "bytes": 1610,
-      "sha256": "e70685667570b81ba5d4917c02d16742caea227423f154d01434b0eb2a332323"
+      "bytes": 1537,
+      "sha256": "8b75f7724eae15d264fbf5b8b63789bbcc1761322865e3a12f3b302c5e0176c2"
     }
   ]
 }

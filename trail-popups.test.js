@@ -62,7 +62,9 @@ describe('pop-ups over the trail page', () => {
     await flush();
     expect(setReview).toHaveBeenCalledWith('demo-loop', 4, 'Good route', null);
     expect(localWrite).not.toHaveBeenCalled();
-    expect(document.querySelector('.orma-pop__sent').textContent).toContain('Review sent');
+    // The panel's title says it is sent; the body thanks, without repeating it.
+    expect(document.querySelector('.orma-pop__sent').textContent).toContain('Thank you');
+    expect(document.querySelector('.orma-pop__sent').textContent).toContain('Your review appears here once we have checked it.');
     localWrite.mockRestore();
   });
 

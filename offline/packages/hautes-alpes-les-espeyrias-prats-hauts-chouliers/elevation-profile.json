@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-espeyrias-prats-hauts-chouliers",
+  "distanceKm": 3.8,
+  "ascentM": 131,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1688
+    },
+    {
+      "km": 0.3,
+      "elev": 1683
+    },
+    {
+      "km": 0.6,
+      "elev": 1690
+    },
+    {
+      "km": 0.9,
+      "elev": 1704
+    },
+    {
+      "km": 1.1,
+      "elev": 1704
+    },
+    {
+      "km": 1.4,
+      "elev": 1742
+    },
+    {
+      "km": 1.8,
+      "elev": 1758
+    },
+    {
+      "km": 1.9,
+      "elev": 1778
+    },
+    {
+      "km": 2,
+      "elev": 1759
+    },
+    {
+      "km": 2.3,
+      "elev": 1751
+    },
+    {
+      "km": 2.6,
+      "elev": 1707
+    },
+    {
+      "km": 2.9,
+      "elev": 1702
+    },
+    {
+      "km": 3.2,
+      "elev": 1694
+    },
+    {
+      "km": 3.4,
+      "elev": 1689
+    },
+    {
+      "km": 3.7,
+      "elev": 1691
+    },
+    {
+      "km": 3.8,
+      "elev": 1688
+    }
+  ]
+}

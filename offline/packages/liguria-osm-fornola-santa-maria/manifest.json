@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-fornola-santa-maria",
   "name": "Fornola to Santa Maria",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:44:13.828Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.964Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 403649,
+  "packageBytes": 404002,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.12805,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fornola to Santa Maria safety information",
       "url": "safety.json",
-      "bytes": 1857,
-      "sha256": "f86bb0b02fdad29d653d46a558ffded59a23426e88f42be8660e171d7684613e"
+      "bytes": 2210,
+      "sha256": "a0daff60456ac62db5eda08d24fe6abc979b30f93eb541238a121367f7c79dfa"
     }
   ]
 }

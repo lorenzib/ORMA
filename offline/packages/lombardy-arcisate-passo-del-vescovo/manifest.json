@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-arcisate-passo-del-vescovo",
   "name": "Passo del Vescovo from Arcisate",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:35:36.631Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.149Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 555625,
+  "packageBytes": 555552,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85779,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Vescovo from Arcisate safety information",
       "url": "safety.json",
-      "bytes": 1688,
-      "sha256": "2ce79128b0727048830777536c0f164473b480c6eb75e4069d58354fd5376ea5"
+      "bytes": 1615,
+      "sha256": "1444720195a6a832b30daa1a256487355b3fee78d760e672ada1b3db5e2555ef"
     }
   ]
 }

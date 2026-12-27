@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-navanzino-cima-rasgada",
   "name": "Cima Rasgada from Navanzino",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:32:21.140Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.452Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1282126,
+  "packageBytes": 1282053,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74083,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cima Rasgada from Navanzino safety information",
       "url": "safety.json",
-      "bytes": 1733,
-      "sha256": "1e540c44c4fb1d7ba8254895bff87d79fe6af6193d414161ae46546834b1341e"
+      "bytes": 1660,
+      "sha256": "281e959aac3a7f2bb685f30e205bcb0624b26314f63029d9a27a7a6b1724deab"
     }
   ]
 }

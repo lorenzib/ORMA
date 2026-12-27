@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-olera-monte-di-nese",
   "name": "Monte di Nese from Olera",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:53:10.904Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.947Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 606216,
+  "packageBytes": 606143,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75324,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte di Nese from Olera safety information",
       "url": "safety.json",
-      "bytes": 2042,
-      "sha256": "4b123fae8ba5359ec80363fba8bc4ae1428171b02a05cce7520cd94e5376aa30"
+      "bytes": 1969,
+      "sha256": "8e5c8e191063af996673b6815837b6a45126ba73aedbf732e89f54e4f67a35fc"
     }
   ]
 }

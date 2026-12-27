@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Valle di San Romedio": "Il parcheggio della Valle di San Romedio",
-  "Route map of Prà Grant from Valle di San Romedio: its line and its climb, drawn by ORMA": "Mappa del percorso Prà Grant da Valle di San Romedio: il tracciato e la salita, disegnati da ORMA",
+  "Steep rock faces covered with trees": "Pareti di roccia ripide coperte di alberi",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Valle di San Romedio (about 743 m), where SAT path 539 begins.": "Parti dal parcheggio della Valle di San Romedio (circa 743 m), dove inizia il sentiero SAT 539.",
   "Follow the red and white signs for SAT path 539 towards Prà Grant. It reaches Prà Grant (about 1,391 m) after 7.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 539 in direzione del Prà Grant. Arriva al Prà Grant (circa 1.391 m) dopo 7,1 km. Torna per la stessa via.",
   "SAT 539 signs from Valle di San Romedio; on to Prà Grant; back the same way.": "Segnavia SAT 539 dalla Valle di San Romedio; fino al Prà Grant; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wooded cliffs by the sanctuary of San Romedio, near the walk": "Pareti boscose presso il santuario di San Romedio, vicino al percorso"
 });

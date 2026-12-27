@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-grand-village-biorges",
   "name": "Biorges from Le Grand Village",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:09:17.847Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.847Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 462886,
+  "packageBytes": 462813,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.63703,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Biorges from Le Grand Village safety information",
       "url": "safety.json",
-      "bytes": 1911,
-      "sha256": "f82add043a8d6d4902302576b0cea118dfe9650823a75da89e768240d4726cfd"
+      "bytes": 1838,
+      "sha256": "bbdc8d14d3998c16067784bcd3725b650a6fcfa0a93f47c8ddfc2d8d655ce8c6"
     }
   ]
 }

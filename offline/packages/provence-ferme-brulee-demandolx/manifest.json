@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-ferme-brulee-demandolx",
   "name": "Ferme brûlée loop from Demandolx",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:23:27.066Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.661Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 260923,
@@ -233,7 +233,7 @@
       "label": "Ferme brûlée loop from Demandolx safety information",
       "url": "safety.json",
       "bytes": 2724,
-      "sha256": "4a39d03936aeb4ceaeee949fcd746393280ce221b2a875ad349cf6c80339b117"
+      "sha256": "29f112db48689f004a02af632bb36da8782b05d9c07c9dc16922c373ceeb8ee3"
     }
   ]
 }

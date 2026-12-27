@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chanaz, Barberaz, where the waymarked path starts": "Chanaz, Barberaz, dove parte il sentiero segnato",
-  "Route map of Col de la Coche from Chanaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chanaz al Col de la Coche: il tracciato e la salita, disegnati da ORMA",
+  "A wide meadow in evening light with houses beyond it and mountains with pale cliffs behind": "Un ampio prato nella luce della sera, con case più in là e montagne dalle pareti chiare sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Chanaz (Barberaz), at about 422 m. The yellow waymarks for the waymarked path start here.": "Parti da Chanaz (Barberaz), a circa 422 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de la Coche. The path climbs about 190 m to Col de la Coche, at about 615 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de la Coche. Si sale di circa 190 m fino al Col de la Coche, a circa 615 m. Torna per la stessa via.",
   "The waymarked path signs at Chanaz; Col de la Coche; back the same way.": "Segnavia del sentiero segnato a Chanaz; Col de la Coche; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A meadow on the heights of La Ravoire, south of Chambéry, near the walk": "Un prato sulle alture di La Ravoire, a sud di Chambéry, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponti-castignola-di-la",
   "name": "Castignola di là from Ponti",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:46:44.016Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.923Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1068737,
+  "packageBytes": 1068664,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78327,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Castignola di là from Ponti safety information",
       "url": "safety.json",
-      "bytes": 1646,
-      "sha256": "f8b3eb3203dbcf6e157eee2d5f74bcfdc8238c794074535b458bb1d5ae669a90"
+      "bytes": 1573,
+      "sha256": "e2dbecd8da67768c0f447f654bbead320ae180563e57e7978856bbb81e8693a4"
     }
   ]
 }

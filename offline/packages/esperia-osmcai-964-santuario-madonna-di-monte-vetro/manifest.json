@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "esperia-osmcai-964-santuario-madonna-di-monte-vetro",
   "name": "Santuario Madonna di Monte Vetro from Monticelli",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:15:41.585Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.408Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 180468,
+  "packageBytes": 180469,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.39354,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santuario Madonna di Monte Vetro from Monticelli safety information",
       "url": "safety.json",
-      "bytes": 1719,
-      "sha256": "52f221adfc51a5aa47f8ef2020370d782482b2c67719b4234049acbd5d30141d"
+      "bytes": 1720,
+      "sha256": "e661c7f27bc72a2f0a17077328f5355ebcc90e58c4b983d895bddadd11d74aab"
     }
   ]
 }

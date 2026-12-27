@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-pointieres-les-cruets",
   "name": "Les Cruets from Les Pointières",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:00.579Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.765Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 303073,
@@ -233,7 +233,7 @@
       "label": "Les Cruets from Les Pointières safety information",
       "url": "safety.json",
       "bytes": 1604,
-      "sha256": "dfbb429a6248479f7dd2f1a65ee6802322a882a3a822beb0adf9b5c011a3171f"
+      "sha256": "19e88192236ff4f61983b5d6891346cd243559d9cd226f18b896dfa3764b6547"
     }
   ]
 }

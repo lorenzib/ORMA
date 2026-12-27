@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zorzone-cascina-mattuida",
   "name": "Cascina Mattuida from Zorzone",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:49:46.861Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.830Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 312530,
+  "packageBytes": 312531,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90052,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cascina Mattuida from Zorzone safety information",
       "url": "safety.json",
-      "bytes": 2051,
-      "sha256": "5bbdf86d82cb3e51a478cd3ef99a2bbc8f92eb8300dd028f7b0723f376b5e6d6"
+      "bytes": 2052,
+      "sha256": "14a001363a799aae43f0c9e176884e8e0583c09c0881ea922fd5592fec63874c"
     }
   ]
 }

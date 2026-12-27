@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-margno-chiesa-della-madonna-degli-alpini",
   "name": "Chiesa della Madonna degli Alpini from Margno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:37:39.844Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 435728,
+  "packageBytes": 435729,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.02604,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa della Madonna degli Alpini from Margno safety information",
       "url": "safety.json",
-      "bytes": 2363,
-      "sha256": "c914d698c0a7458fe214809dcaf18ea6e0cf57c724ada0562e2b60b33d7d4f29"
+      "bytes": 2364,
+      "sha256": "963835f9f6981515396660b28dd90062b0a98e4e5b6e5e2f7ba73b04f94a4df5"
     }
   ]
 }

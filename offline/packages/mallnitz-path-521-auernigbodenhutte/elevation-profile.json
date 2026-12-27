@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mallnitz-path-521-auernigbodenhutte",
+  "distanceKm": 5.9,
+  "ascentM": 390,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1279
+    },
+    {
+      "km": 0.5,
+      "elev": 1326
+    },
+    {
+      "km": 0.9,
+      "elev": 1379
+    },
+    {
+      "km": 1.3,
+      "elev": 1470
+    },
+    {
+      "km": 1.8,
+      "elev": 1540
+    },
+    {
+      "km": 2.2,
+      "elev": 1528
+    },
+    {
+      "km": 2.5,
+      "elev": 1605
+    },
+    {
+      "km": 2.7,
+      "elev": 1595
+    },
+    {
+      "km": 3.1,
+      "elev": 1581
+    },
+    {
+      "km": 3.5,
+      "elev": 1582
+    },
+    {
+      "km": 3.9,
+      "elev": 1554
+    },
+    {
+      "km": 4.4,
+      "elev": 1483
+    },
+    {
+      "km": 4.8,
+      "elev": 1400
+    },
+    {
+      "km": 5.3,
+      "elev": 1347
+    },
+    {
+      "km": 5.7,
+      "elev": 1278
+    },
+    {
+      "km": 5.9,
+      "elev": 1279
+    }
+  ]
+}

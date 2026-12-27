@@ -29,7 +29,7 @@
    "track": 714,
    "lane": 398
   },
-  "shade": 86,
+  "shade": 71,
   "via": [
    "Baita Sura"
   ],
@@ -55,7 +55,8 @@
   "name": "Cornalba loop",
   "itName": "Anello di Cornalba",
   "shape": "lollipop",
-  "slug": "cornalba-loop"
+  "slug": "cornalba-loop",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-brumano-fuipiano-bocchetta-di-palio",
@@ -97,7 +98,7 @@
    "T2": 896,
    "track": 1440
   },
-  "shade": 74,
+  "shade": 64,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -121,7 +122,8 @@
   "name": "Brumano–Fuipiano road to Bocchetta di Palio",
   "itName": "Dalla strada Brumano–Fuipiano alla Bocchetta di Palio",
   "slug": "brumano-fuipiano-road-to-bocchetta-di-palio",
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-brumano-passo-del-palio",
@@ -158,7 +160,7 @@
    "T2": 835,
    "track": 1413
   },
-  "shade": 69,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -179,7 +181,8 @@
   "parkNames": [],
   "pageName": "577: Brumano – Passo del Palio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-monte-farno-tribulina-di-guazza",
@@ -210,7 +213,7 @@
    "unpaved": 331,
    "path": 1736
   },
-  "shade": 69,
+  "shade": 53,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -231,7 +234,8 @@
   "parkNames": [],
   "pageName": "549A: Monte Farno – Tribulina di Guazza",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-songavazzo-bossico-san-fermo",
@@ -264,7 +268,7 @@
    "lane": 577,
    "track": 5871
   },
-  "shade": 95,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -285,7 +289,8 @@
   "parkNames": [],
   "pageName": "556: Songavazzo – Bossico (San Fermo)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-ballabio-rifugio-rocca-locatelli",
@@ -319,7 +324,7 @@
    "T2": 1734,
    "lane": 703
   },
-  "shade": 92,
+  "shade": 77,
   "via": [
    "Corgnola",
    "Costa Adorna"
@@ -343,7 +348,8 @@
   "parkNames": [],
   "pageName": "71: Ballabio – Rifugio Rocca Locatelli",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-gaernai-val-vertova-passo-di-bliben",
@@ -375,7 +381,7 @@
    "T2": 3669,
    "track": 359
   },
-  "shade": 98,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -396,7 +402,8 @@
   "parkNames": [],
   "pageName": "529A: Gaernài (Val Vertova) – Passo di Bliben",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-cirano-gandino-campo-d-avene",
@@ -428,7 +435,7 @@
    "T2": 1721,
    "path": 1275
   },
-  "shade": 80,
+  "shade": 53,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -449,7 +456,8 @@
   "parkNames": [],
   "pageName": "548: Cirano (Gandino) – Campo d’Avene",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-la-costa-lavaggio",
@@ -478,7 +486,7 @@
   "ground": {
    "track": 967
   },
-  "shade": 8,
+  "shade": 0,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -499,7 +507,8 @@
   "parkNames": [],
   "pageName": "599H: La Costa – Lavaggio",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-campolerone-vigolo-gombo-alto",
@@ -529,7 +538,7 @@
    "lane": 196,
    "track": 3815
   },
-  "shade": 93,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -550,7 +559,8 @@
   "parkNames": [],
   "pageName": "757: Campolerone (Vigolo) – Gombo alto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-englar-croce-di-marone",
@@ -580,7 +590,7 @@
    "lane": 2211,
    "track": 3494
   },
-  "shade": 93,
+  "shade": 65,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -601,7 +611,8 @@
   "parkNames": [],
   "pageName": "226: Englar – Croce di Marone",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-valsecca-pertus",
@@ -645,7 +656,7 @@
    "track": 22,
    "T2": 1532
   },
-  "shade": 88,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -666,7 +677,8 @@
   "parkNames": [],
   "pageName": "574: Valsecca – Pertüs",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava",
@@ -699,7 +711,7 @@
    "track": 1023,
    "paved_foot": 118
   },
-  "shade": 78,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -720,7 +732,8 @@
   "parkNames": [],
   "pageName": "592E: Cadelfoglia – Bocchetta di Piazzacava",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-vertova-dasla",
@@ -752,7 +765,7 @@
    "path": 4010,
    "T2": 4010
   },
-  "shade": 91,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -774,7 +787,8 @@
   "pageName": "528: Vertova – Dasla",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "itName": "Dalla Madonnina di Filanda a Dasla"
+  "itName": "Dalla Madonnina di Filanda a Dasla",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-poscante-canto-alto",
@@ -812,7 +826,7 @@
    "T2": 2758,
    "track": 157
   },
-  "shade": 75,
+  "shade": 57,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -833,7 +847,8 @@
   "parkNames": [],
   "pageName": "504: Poscante – Canto Alto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-orino-forte-di-orino",
@@ -871,7 +886,7 @@
    "path": 1649,
    "T2": 482
   },
-  "shade": 98,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -892,7 +907,8 @@
   "parkNames": [],
   "pageName": "302: Forte di Orino – Orino",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-pianca-san-giovanni-bianco-cantiglio",
@@ -923,7 +939,7 @@
    "path": 5045,
    "T2": 5045
   },
-  "shade": 86,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -944,7 +960,8 @@
   "parkNames": [],
   "pageName": "131: Pianca (San Giovanni Bianco) – Cantiglio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-recursone-vigolo-punta-del-bert",
@@ -975,7 +992,7 @@
    "path": 3314,
    "track": 642
   },
-  "shade": 89,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -996,7 +1013,8 @@
   "parkNames": [],
   "pageName": "724: Recursone (Vigolo) – Punta del Bert",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-villa-miniere-del-paglio",
@@ -1028,7 +1046,7 @@
    "lane": 1131,
    "path": 964
   },
-  "shade": 72,
+  "shade": 29,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1049,7 +1067,8 @@
   "parkNames": [],
   "pageName": "599L: Villa – Miniere del Paglio",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-dossena-loop",
@@ -1081,7 +1100,7 @@
    "lane": 76,
    "paved_foot": 26
   },
-  "shade": 94,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1102,6 +1121,7 @@
   "parkNames": [],
   "pageName": "599P: Dossena – Dossena",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

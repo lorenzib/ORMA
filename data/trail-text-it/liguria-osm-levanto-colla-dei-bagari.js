@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.7 km of path 573 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,7 km del sentiero 573 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Levanto, where path 573 starts": "Levanto, dove parte il sentiero 573",
-  "Route map of Levanto to Colla dei Bagari: its line and its climb, drawn by ORMA": "Mappa del percorso Da Levanto alla Colla dei Bagari: il tracciato e la salita, disegnati da ORMA",
+  "A stony path beside cypresses with a town and hills beyond": "Un sentiero sassoso accanto ai cipressi con il paese e le colline sullo sfondo",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Levanto. Path 573 starts here: follow its red and white waymarks.": "Parti da Levanto. Il sentiero 573 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 573 to Colla dei Bagari. Come back the same way.": "Segui i segnavia del sentiero 573 fino alla Colla dei Bagari. Torna per la stessa via.",
   "Path 573 waymarks from Levanto; Colla dei Bagari; back the same way.": "Segnavia del sentiero 573 da Levanto; Colla dei Bagari; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A path among cypresses above Levanto, near the walk": "Un sentiero tra i cipressi sopra Levanto, vicino al percorso"
 });

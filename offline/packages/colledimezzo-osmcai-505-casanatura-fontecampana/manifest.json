@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "colledimezzo-osmcai-505-casanatura-fontecampana",
   "name": "Casanatura Fontecampana from Chiesa di Sant'Antonio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:48:31.254Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.984Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 636395,
+  "packageBytes": 636026,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.9838,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casanatura Fontecampana from Chiesa di Sant'Antonio safety information",
       "url": "safety.json",
-      "bytes": 2171,
-      "sha256": "c916eedaaa58ca2f609888eabb812b01e2b5117fed95e0055ced9e960cd42ed5"
+      "bytes": 1802,
+      "sha256": "5ed0e071724634abb7d1d9b3dbfa8cc1f3fd84bbf213048c714f6bd0731e966d"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pra-del-prevet-peledo",
   "name": "Peledo from Prà del Prevet",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:47:15.167Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.818Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1353544,
+  "packageBytes": 1353471,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16972,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Peledo from Prà del Prevet safety information",
       "url": "safety.json",
-      "bytes": 1710,
-      "sha256": "375c55ee599ea0b817cae4b8cd388039132ff814019851cc7d5150e8ab8c0a3b"
+      "bytes": 1637,
+      "sha256": "662f7724648ae613feb209adb3f4ba56ebda68719cc85f92f37203644c5a929f"
     }
   ]
 }

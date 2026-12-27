@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cagnoletti-i-pizzi",
   "name": "I Pizzi from Cagnoletti",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:19:40.036Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.027Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 734171,
+  "packageBytes": 734172,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20167,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "I Pizzi from Cagnoletti safety information",
       "url": "safety.json",
-      "bytes": 1691,
-      "sha256": "d06b3d85efa16bf793a25b745007f79e41ba48fc223ee82babe91563c9b17866"
+      "bytes": 1692,
+      "sha256": "ac8dbdf52f668b49986bbcfba82d1e9c971fa7a1ad868c217e46dc45e8cf758a"
     }
   ]
 }

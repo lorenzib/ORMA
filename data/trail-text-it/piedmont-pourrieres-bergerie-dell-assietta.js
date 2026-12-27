@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Pourrieres, Usseaux, where waymarked path 331 starts": "Pourrieres, Usseaux, dove parte il sentiero 331",
-  "Route map of Bergerie dell'Assietta from Pourrieres: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pourrieres a Bergerie dell'Assietta: il tracciato e la salita, disegnati da ORMA",
+  "A steep hill covered in larches with a higher mountain and patches of snow behind": "Un ripido colle coperto di larici con una montagna più alta e chiazze di neve dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pourrieres (Usseaux), at about 1,436 m. The red and white signs for waymarked path 331 start here.": "Parti da Pourrieres (Usseaux), a circa 1.436 m. Qui partono i segnavia bianco-rossi del sentiero 331.",
   "Follow the signs for waymarked path 331 past Cerogne to Bergerie dell'Assietta. Come back the same way.": "Segui i segnavia del sentiero 331 passando per Cerogne fino a Bergerie dell'Assietta. Torna per la stessa via.",
   "Waymarked path 331 signs at Pourrieres; Cerogne; Bergerie dell'Assietta; back the same way.": "Segnavia del sentiero 331 a Pourrieres; Cerogne; Bergerie dell'Assietta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rocca del Colle with the Gran Cerogne behind, near the walk": "La Rocca del Colle con il Gran Cerogne alle spalle, vicino al percorso"
 });

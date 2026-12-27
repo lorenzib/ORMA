@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "segni-osmcai-732-chiesa-di-san-pietro-segni",
+  "distanceKm": 8.1,
+  "ascentM": 400,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 244
+    },
+    {
+      "km": 0.6,
+      "elev": 327
+    },
+    {
+      "km": 1.2,
+      "elev": 380
+    },
+    {
+      "km": 1.9,
+      "elev": 455
+    },
+    {
+      "km": 2.5,
+      "elev": 526
+    },
+    {
+      "km": 3.1,
+      "elev": 575
+    },
+    {
+      "km": 3.7,
+      "elev": 642
+    },
+    {
+      "km": 4,
+      "elev": 649
+    },
+    {
+      "km": 4.3,
+      "elev": 643
+    },
+    {
+      "km": 4.9,
+      "elev": 571
+    },
+    {
+      "km": 5.5,
+      "elev": 539
+    },
+    {
+      "km": 6.1,
+      "elev": 462
+    },
+    {
+      "km": 6.7,
+      "elev": 393
+    },
+    {
+      "km": 7.4,
+      "elev": 327
+    },
+    {
+      "km": 8,
+      "elev": 245
+    },
+    {
+      "km": 8.1,
+      "elev": 244
+    }
+  ]
+}

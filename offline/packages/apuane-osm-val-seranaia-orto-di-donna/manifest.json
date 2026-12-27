@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-val-seranaia-orto-di-donna",
   "name": "Val Seranaia to Orto di Donna",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:36:49.158Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.976Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 315583,
@@ -233,7 +233,7 @@
       "label": "Val Seranaia to Orto di Donna safety information",
       "url": "safety.json",
       "bytes": 2043,
-      "sha256": "24f607195518b8949a7dbbafd1ea0210fa72a22da5633c491afd356b30ae4e57"
+      "sha256": "cecece41cbfa8de5d5d1ce9eed6485a84e6a983168e500a59fb0b62756a9177d"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Obre Biel, Gressoney-Saint-Jean, where waymarked path 2 starts": "Obre Biel, Gressoney-Saint-Jean, dove parte il sentiero 2",
-  "Route map of Weissmatten from Obre Biel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Obre Biel a Weissmatten: il tracciato e la salita, disegnati da ORMA",
+  "Forested slopes drop to a long green valley with villages, and snowy peaks stand at its head.": "Pendii boscosi scendono verso una lunga valle verde con villaggi, chiusa da cime innevate.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Obre Biel (Gressoney-Saint-Jean), at about 1,471 m. The red and white signs for waymarked path 2 start here.": "Parti da Obre Biel (Gressoney-Saint-Jean), a circa 1.471 m. Qui partono i segnavia bianco-rossi del sentiero 2.",
   "Follow the signs for waymarked path 2 past Cappella Cialvrina to Weissmatten. Come back the same way.": "Segui i segnavia del sentiero 2 passando per Cappella Cialvrina fino a Weissmatten. Torna per la stessa via.",
   "Waymarked path 2 signs at Obre Biel; Cappella Cialvrina; Weissmatten; back the same way.": "Segnavia del sentiero 2 a Obre Biel; Cappella Cialvrina; Weissmatten; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Gressoney valley from above, near the walk": "La valle di Gressoney dall’alto, vicino al percorso"
 });

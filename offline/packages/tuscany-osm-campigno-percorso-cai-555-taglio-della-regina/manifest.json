@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina",
   "name": "Campigno to Taglio della Regina",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:48:50.800Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.652Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 351612,
@@ -233,7 +233,7 @@
       "label": "Campigno to Taglio della Regina safety information",
       "url": "safety.json",
       "bytes": 2056,
-      "sha256": "e22bf149af636d335176ecc0e91394eca3da9e956240f3dabb19b2adfb351d94"
+      "sha256": "1e7edb777a6f8a827883f86040b040fefe682a21c84a6c4480b70126d9fd50ce"
     }
   ]
 }

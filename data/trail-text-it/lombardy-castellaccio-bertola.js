@@ -1,14 +1,14 @@
 // lombardy-castellaccio-bertola in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 415 from Castellaccio up across open slopes and pastures to Bertola, and back the same way": "il sentiero 415 da Castellaccio su pendii aperti e pascoli fino a Bertola, e ritorno per la stessa via",
-  "Waymarked path 415 from Castellaccio up across open slopes and pastures to Bertola, and back the same way: 3.2 km there and back with 300 m of climb, about 2 h.": "Il sentiero 415 da Castellaccio su pendii aperti e pascoli fino a Bertola, e ritorno per la stessa via: 3,2 km andata e ritorno con 300 m di dislivello, circa 2 h.",
-  "Start at Castellaccio: 1.6 km and about 300 m up to Bertola, then the same way back, about 2 h in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Castellaccio: 1,6 km e circa 300 m di salita fino a Bertola, poi ritorno per la stessa via, circa 2 h in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "waymarked path 415 from Castellaccio up through the woods to Bertola, and back the same way": "il sentiero 415 da Castellaccio nel bosco fino a Bertola, e ritorno per la stessa via",
+  "Waymarked path 415 from Castellaccio up through the woods to Bertola, and back the same way: 3.2 km there and back with 300 m of climb, about 2 h.": "Il sentiero 415 da Castellaccio nel bosco fino a Bertola, e ritorno per la stessa via: 3,2 km andata e ritorno con 300 m di dislivello, circa 2 h.",
+  "Start at Castellaccio: 1.6 km and about 300 m up to Bertola, then the same way back, about 2 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Castellaccio: 1,6 km e circa 300 m di salita fino a Bertola, poi ritorno per la stessa via, circa 2 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Castellaccio, Tirano, where waymarked path 415 starts": "Castellaccio, Tirano, dove parte il sentiero 415",
   "The ruined walls and square tower of a medieval castle on a lawn, with wooded slopes behind": "Le mura in rovina e la torre quadrata di un castello medievale su un prato, con versanti boscosi alle spalle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Castellaccio (Tirano), at about 466 m. The red and white signs for waymarked path 415 start here.": "Parti da Castellaccio (Tirano), a circa 466 m. Qui partono i segnavia bianco-rossi del sentiero 415.",
   "Follow the signs for waymarked path 415 to Bertola. Come back the same way.": "Segui i segnavia del sentiero 415 fino a Bertola. Torna per la stessa via.",
   "Waymarked path 415 signs at Castellaccio; Bertola; back the same way.": "Segnavia del sentiero 415 a Castellaccio; Bertola; ritorno per la stessa via.",

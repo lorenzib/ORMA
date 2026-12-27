@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track": "Strada forestale",
   "The car park at Lago de Pianozes": "Il parcheggio del Lago de Pianozes",
-  "Route map of Ra Sapada from Lago de Pianozes: its line and its climb, drawn by ORMA": "Mappa del percorso Ra Sapada dal Lago de Pianozes: il tracciato e la salita, disegnati da ORMA",
+  "Pyramid-shaped rocky mountain with a dusting of snow above conifer woods": "Montagna rocciosa a forma di piramide, spruzzata di neve, sopra boschi di conifere",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Lago de Pianozes (about 1,221 m), where CAI path 430 begins.": "Parti dal parcheggio del Lago de Pianozes (circa 1.221 m), dove inizia il sentiero CAI 430.",
   "Follow the red and white signs for CAI path 430 towards Ra Sapada. On the way the path passes Lago Pian del Conte after about 1.9 km. It reaches Ra Sapada (about 1,522 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 430 in direzione Ra Sapada. Lungo il percorso il sentiero passa per il Lago Pian del Conte dopo circa 1,9 km. Arriva a Ra Sapada (circa 1.522 m) dopo 2,7 km. Torna per la stessa via.",
   "CAI 430 signs from Lago de Pianozes; past Lago Pian del Conte; on to Ra Sapada; back the same way.": "Segnavia CAI 430 dal Lago de Pianozes; oltre il Lago Pian del Conte; fino a Ra Sapada; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Antelao seen from Vervei, Cortina d’Ampezzo, near the walk": "L’Antelao visto da Vervei, Cortina d’Ampezzo, vicino al percorso"
 });

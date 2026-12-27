@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-tifi-croce-coperta",
   "name": "Tifi to Croce Coperta",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T04:45:52.044Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.939Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 240531,
@@ -233,7 +233,7 @@
       "label": "Tifi to Croce Coperta safety information",
       "url": "safety.json",
       "bytes": 1538,
-      "sha256": "d94f2cbe6c3095bdd172ef6d2f6a7c17fa79f6e4276378479c0835c40ec2bdf0"
+      "sha256": "7401073bccb5800d078a1166ee62bb790c570cfc4eb004d1c1d3150f28cf5897"
     }
   ]
 }

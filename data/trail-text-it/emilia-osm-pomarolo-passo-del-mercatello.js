@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Pomarolo, where path 025 starts": "Pomarolo, dove parte il sentiero 025",
   "Route map of Pomarolo to Passo del Mercatello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pomarolo al Passo del Mercatello: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pomarolo. Path 025 starts here: follow its red and white waymarks.": "Parti da Pomarolo. Il sentiero 025 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 025 to Passo del Mercatello. Come back the same way.": "Segui i segnavia del sentiero 025 fino al Passo del Mercatello. Torna per la stessa via.",
   "Path 025 waymarks from Pomarolo; Passo del Mercatello; back the same way.": "Segnavia del sentiero 025 da Pomarolo; Passo del Mercatello; ritorno per la stessa via.",

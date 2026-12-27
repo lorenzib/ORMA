@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rovedolo-grassi-vandei",
   "name": "Grassi Vandei from Rovedolo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:45.514Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.288Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 617234,
+  "packageBytes": 617161,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68199,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Grassi Vandei from Rovedolo safety information",
       "url": "safety.json",
-      "bytes": 1736,
-      "sha256": "d1f10c06341731e2db44967549c6e010058401038ef37444fde6da8af0b9cdbe"
+      "bytes": 1663,
+      "sha256": "1c45b8b44bc9123b7f53f55fef3cec351039c4c555bde8a39500d9391dd468be"
     }
   ]
 }

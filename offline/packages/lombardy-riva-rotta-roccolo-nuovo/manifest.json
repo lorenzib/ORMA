@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-riva-rotta-roccolo-nuovo",
   "name": "Roccolo Nuovo from Riva Rotta",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:21:41.735Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.665Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 353500,
+  "packageBytes": 353427,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65802,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccolo Nuovo from Riva Rotta safety information",
       "url": "safety.json",
-      "bytes": 1651,
-      "sha256": "8123d6a3ff0c70d0095a9884e082ba929b12bf4bbf489d48e99aa2e9c872bf82"
+      "bytes": 1578,
+      "sha256": "6d254eed87e15325911296c83e60dacf5ab6564bf0de8e9ded56d90afe242838"
     }
   ]
 }

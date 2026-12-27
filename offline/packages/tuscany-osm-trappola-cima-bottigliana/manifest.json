@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-trappola-cima-bottigliana",
   "name": "Trappola to Cima Bottigliana",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:40.371Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.479Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 361500,
@@ -233,7 +233,7 @@
       "label": "Trappola to Cima Bottigliana safety information",
       "url": "safety.json",
       "bytes": 1746,
-      "sha256": "822f9694e84d66e9a47c27bac0b67e4974c4d0bf953b018702bfb1add2ba6852"
+      "sha256": "874a8fa3d1f925feeb95a7e2a80e237c8d7b17ff257b6d6fd108b9527ccd3304"
     }
   ]
 }

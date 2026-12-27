@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-passabocche-monte-agolo",
   "name": "Monte Agolo from Passabocche",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:11:11.269Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.706Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 489863,
+  "packageBytes": 489864,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77159,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Agolo from Passabocche safety information",
       "url": "safety.json",
-      "bytes": 2005,
-      "sha256": "387c2dec1a551669862663f4f04f079cbc135639937c58c3744fcf32aa00a743"
+      "bytes": 2006,
+      "sha256": "772d5429e6e09d6f40b7913c6ab3750cfa8e9e9468c863f4e4418842d434552d"
     }
   ]
 }

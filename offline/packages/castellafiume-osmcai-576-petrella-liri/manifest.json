@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "castellafiume-osmcai-576-petrella-liri",
   "name": "Sella Girifalco from Petrella Liri",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.541Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.917Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1003865,
+  "packageBytes": 1003496,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.99754,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sella Girifalco from Petrella Liri safety information",
       "url": "safety.json",
-      "bytes": 2395,
-      "sha256": "3bb99387727e674ee9867b5a3d97bd45458205186d8ac1961e9d61c4092d82d1"
+      "bytes": 2026,
+      "sha256": "60b466cc2fc8809ac547a140fc4c575078873c166f728ca4111419644f276cc4"
     }
   ]
 }

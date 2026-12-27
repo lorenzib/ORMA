@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-giusto-spuntone-di-santallago",
   "name": "San Giusto to Spuntone di Santallago",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:39:22.528Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.727Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 767163,
@@ -233,7 +233,7 @@
       "label": "San Giusto to Spuntone di Santallago safety information",
       "url": "safety.json",
       "bytes": 1774,
-      "sha256": "5307f36799f0208452791ca52c26887b7b170f06107f811c5032a1e881e56e52"
+      "sha256": "7b929e2957f4e95c2ce96c3e27b0622add1531ebecf2df42cdc5c6a9cc3c59ad"
     }
   ]
 }

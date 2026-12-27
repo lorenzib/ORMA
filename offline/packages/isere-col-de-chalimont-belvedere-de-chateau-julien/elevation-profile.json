@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-col-de-chalimont-belvedere-de-chateau-julien",
+  "distanceKm": 3.8,
+  "ascentM": 137,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1378
+    },
+    {
+      "km": 0.1,
+      "elev": 1372
+    },
+    {
+      "km": 0.3,
+      "elev": 1398
+    },
+    {
+      "km": 0.6,
+      "elev": 1414
+    },
+    {
+      "km": 0.8,
+      "elev": 1417
+    },
+    {
+      "km": 1.1,
+      "elev": 1450
+    },
+    {
+      "km": 1.5,
+      "elev": 1484
+    },
+    {
+      "km": 1.7,
+      "elev": 1506
+    },
+    {
+      "km": 1.8,
+      "elev": 1520
+    },
+    {
+      "km": 2,
+      "elev": 1519
+    },
+    {
+      "km": 2.3,
+      "elev": 1481
+    },
+    {
+      "km": 2.6,
+      "elev": 1451
+    },
+    {
+      "km": 2.9,
+      "elev": 1428
+    },
+    {
+      "km": 3.2,
+      "elev": 1417
+    },
+    {
+      "km": 3.5,
+      "elev": 1400
+    },
+    {
+      "km": 3.8,
+      "elev": 1373
+    }
+  ]
+}

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-vieux-bras-d-asse-bras-d-asse",
   "name": "Vieux-Bras from Bras-d’Asse",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:07:47.160Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.981Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 323904,
+  "packageBytes": 323905,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.9219,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vieux-Bras from Bras-d’Asse safety information",
       "url": "safety.json",
-      "bytes": 2671,
-      "sha256": "02448bf367c7ff2fa311185e4ad37e608761684cda660872c1f6a9a7358c113c"
+      "bytes": 2672,
+      "sha256": "8b8eb1c335d1f17f27baaf25ceb530cc8befd78f0e84299ec851e7dd264036d6"
     }
   ]
 }

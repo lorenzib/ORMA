@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Col de l'Izoard, Arvieux, where the waymarked path starts": "Col de l'Izoard, Arvieux, dove parte il sentiero segnato",
-  "Route map of Clot la Cime from Col de l'Izoard: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col de l'Izoard a Clot la Cime: il tracciato e la salita, disegnati da ORMA",
+  "A mountain pass with pale tracks below a high grey mountain covered with scree": "Un valico di montagna con sterrati chiari sotto un’alta montagna grigia coperta di ghiaioni",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Col de l'Izoard (Arvieux), at about 2,363 m. The yellow waymarks for the waymarked path start here.": "Parti dal Col de l'Izoard (Arvieux), a circa 2.363 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Clot la Cime. The path climbs about 340 m to Clot la Cime, at about 2,703 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Clot la Cime. Si sale di circa 340 m fino a Clot la Cime, a circa 2.703 m. Torna per la stessa via.",
   "The waymarked path signs at Col de l'Izoard; Clot la Cime; back the same way.": "Segnavia del sentiero segnato al Col de l'Izoard; Clot la Cime; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Col de l’Izoard, where the walk starts": "Il Col de l’Izoard, dove parte il percorso"
 });

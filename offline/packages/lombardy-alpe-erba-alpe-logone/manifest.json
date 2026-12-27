@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-erba-alpe-logone",
   "name": "Alpe Logone from Alpe Erba",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:11:07.695Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.699Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 799809,
+  "packageBytes": 799810,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.06459,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Logone from Alpe Erba safety information",
       "url": "safety.json",
-      "bytes": 1695,
-      "sha256": "f16ac962fde3190fafecee88800bafb04a1ce1a7e980a7838502ded2de179c2a"
+      "bytes": 1696,
+      "sha256": "94e383c922891dfdcf400cdfa22f3b6f540c164ae055979dd47cb8887c5d5c7f"
     }
   ]
 }

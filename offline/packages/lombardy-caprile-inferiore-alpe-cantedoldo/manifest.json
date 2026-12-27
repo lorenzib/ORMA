@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caprile-inferiore-alpe-cantedoldo",
   "name": "Alpe Cantedoldo from Caprile Inferiore",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:12.397Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.360Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 314504,
+  "packageBytes": 314505,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99758,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Cantedoldo from Caprile Inferiore safety information",
       "url": "safety.json",
-      "bytes": 2088,
-      "sha256": "24c672eab9f814be66f51f6d428e7db6538053b9a966dcf75f753a11cf25dd31"
+      "bytes": 2089,
+      "sha256": "49c0e0550dc2a50904d064b2ff394722d24a47467255a371dbb32a786ee469e9"
     }
   ]
 }

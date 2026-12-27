@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-liano-parrochiale-san-pietro",
-  "name": "Parrochiale San Pietro from Liano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:01:35.388Z",
+  "name": "Le Guine from Liano",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.939Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 727897,
+  "packageBytes": 727754,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.61778,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Parrochiale San Pietro from Liano OSM offline map",
+      "label": "Le Guine from Liano OSM offline map",
       "url": "map.svg",
-      "bytes": 430998,
-      "sha256": "74b2ab411e08f684d9a4d52237e4dbb6548be60af0c11b5367b86dde0945d7da"
+      "bytes": 430970,
+      "sha256": "149a13a9888473d5c9de90881ad281b3e2320dde568c16d150b8aaa634a3f2e4"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Parrochiale San Pietro from Liano route",
+      "label": "Le Guine from Liano route",
       "url": "route.geojson",
-      "bytes": 19959,
-      "sha256": "1fa1aa00604562705c2fefa76b8a19b5113ed286c8f61ca664d146a87d908259"
+      "bytes": 19945,
+      "sha256": "3d5eb5344d16ea6cbed377d5181f1db106dc2500fa4c5102a26f67fca6bcaba8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Parrochiale San Pietro from Liano routable footpath corridor",
+      "label": "Le Guine from Liano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 153011,
       "sha256": "b455e7d46c3af372c5d7e321244292f3554ce2e653ebc41529d5931f82e264bb"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Parrochiale San Pietro from Liano stored route elevation profile",
+      "label": "Le Guine from Liano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 980,
       "sha256": "7448a5818d6a2071f6006f9fc8555976d65ccf3abd948a39f944b27f2e390cd7"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Parrochiale San Pietro from Liano safety information",
+      "label": "Le Guine from Liano safety information",
       "url": "safety.json",
-      "bytes": 1716,
-      "sha256": "21999020ef200f9084fb0963fed29c9ba3541129f76b2097f118729d9e530f62"
+      "bytes": 1615,
+      "sha256": "47fb57585aaf22da06ee58525eb7fd41c80f3993cd13a94f3eddbbc216e1afed"
     }
   ]
 }

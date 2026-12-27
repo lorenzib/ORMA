@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Prasier, Césarches, where the waymarked path starts": "Prasier, Césarches, dove parte il sentiero segnato",
-  "Route map of Combazerou from Prasier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prasier a Combazerou: il tracciato e la salita, disegnati da ORMA",
+  "Green meadows and trees slope down to a wooded valley with mountains behind.": "Prati verdi e alberi scendono verso una valle boscosa, con montagne sullo sfondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prasier (Césarches), at about 654 m. The yellow waymarks for the waymarked path start here.": "Parti da Prasier (Césarches), a circa 654 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Combazerou. The path climbs about 160 m to Combazerou, at about 812 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Combazerou. Si sale di circa 160 m fino a Combazerou, a circa 812 m. Torna per la stessa via.",
   "The waymarked path signs at Prasier; Combazerou; back the same way.": "Segnavia del sentiero segnato a Prasier; Combazerou; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The slopes below Césarches and the Arly valley, near the walk": "I pendii sotto Césarches e la valle dell’Arly, vicino al percorso"
 });

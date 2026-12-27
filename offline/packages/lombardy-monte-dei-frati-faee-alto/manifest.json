@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-monte-dei-frati-faee-alto",
   "name": "Faée Alto from Monte dei Frati",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:54.982Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.314Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 510027,
+  "packageBytes": 509954,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8306,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Faée Alto from Monte dei Frati safety information",
       "url": "safety.json",
-      "bytes": 1771,
-      "sha256": "d11665886c899429edb79c12d86747b0b830bd16e360e8ee7836cbd1526360ff"
+      "bytes": 1698,
+      "sha256": "2f8e0d67bb52527f7747d8a67f18994018411eec1e827c536fe61c1a652953c0"
     }
   ]
 }

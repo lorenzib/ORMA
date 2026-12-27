@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-chevrio-parco-monte-san-primo",
   "name": "Parco Monte San Primo from Chevrio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:44:27.999Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.892Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 942075,
+  "packageBytes": 942076,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.91944,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Parco Monte San Primo from Chevrio safety information",
       "url": "safety.json",
-      "bytes": 1645,
-      "sha256": "2246761ebad11b748eb385877b4a1bce853cca0e9371e17e8f33bc73c0925aa8"
+      "bytes": 1646,
+      "sha256": "9759462643c0d3e7c521c2e0450e8e1442c99bac5d2e76517e5a03db2805e81e"
     }
   ]
 }

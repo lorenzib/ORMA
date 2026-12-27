@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-crivella-cappella-di-santa-caterina",
   "name": "Crivella to the path B02 junction near Rocca Gasa",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.227Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.254Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 284942,
+  "packageBytes": 284943,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.25823,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crivella to the path B02 junction near Rocca Gasa safety information",
       "url": "safety.json",
-      "bytes": 1716,
-      "sha256": "355ca586812f06214cde983361f0baf3de08089422457b8dd5c918e16072064b"
+      "bytes": 1717,
+      "sha256": "aea310d86c2dd1834040866c8960a98ddc8a1e33284a41005d7158b35e0bb2a9"
     }
   ]
 }

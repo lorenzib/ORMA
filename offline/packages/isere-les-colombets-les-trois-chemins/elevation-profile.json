@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-colombets-les-trois-chemins",
+  "distanceKm": 4.5,
+  "ascentM": 176,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1042
+    },
+    {
+      "km": 0.3,
+      "elev": 1105
+    },
+    {
+      "km": 0.7,
+      "elev": 1133
+    },
+    {
+      "km": 1.1,
+      "elev": 1153
+    },
+    {
+      "km": 1.4,
+      "elev": 1140
+    },
+    {
+      "km": 1.7,
+      "elev": 1143
+    },
+    {
+      "km": 2.1,
+      "elev": 1164
+    },
+    {
+      "km": 2.3,
+      "elev": 1191
+    },
+    {
+      "km": 2.4,
+      "elev": 1169
+    },
+    {
+      "km": 2.7,
+      "elev": 1147
+    },
+    {
+      "km": 3,
+      "elev": 1142
+    },
+    {
+      "km": 3.4,
+      "elev": 1158
+    },
+    {
+      "km": 3.8,
+      "elev": 1139
+    },
+    {
+      "km": 4.1,
+      "elev": 1125
+    },
+    {
+      "km": 4.4,
+      "elev": 1059
+    },
+    {
+      "km": 4.5,
+      "elev": 1042
+    }
+  ]
+}

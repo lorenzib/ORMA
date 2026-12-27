@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-aiguilles-de-valbelle",
   "name": "Aiguilles de Valbelle loop from the Abri de Siou Blanc",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:10:26.888Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.073Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 353531,
+  "packageBytes": 353530,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.22693,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Aiguilles de Valbelle loop from the Abri de Siou Blanc safety information",
       "url": "safety.json",
-      "bytes": 3300,
-      "sha256": "3d1b0e972cfc5e0ad2d68cd04429c766686344faa05798bbdd0fcec38161f9f5"
+      "bytes": 3299,
+      "sha256": "1a687df09bae00bac8dbb7f18b0397a4da7aaa0a312f6af389ab5ff0f920ffe8"
     }
   ]
 }

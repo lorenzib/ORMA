@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Le Baracche, Borghetto di Borbera, where waymarked path 208 starts": "Le Baracche, Borghetto di Borbera, dove parte il sentiero 208",
-  "Route map of Forcella sud monte Barilaro from Le Baracche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Baracche alla Forcella sud monte Barilaro: il tracciato e la salita, disegnati da ORMA",
+  "Bare brown hills with patches of green meadow and more ridges in the distance": "Colline brulle con macchie di prato verde e altri crinali in lontananza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Baracche (Borghetto di Borbera), at about 367 m. The red and white signs for waymarked path 208 start here.": "Parti da Le Baracche (Borghetto di Borbera), a circa 367 m. Qui partono i segnavia bianco-rossi del sentiero 208.",
   "Follow the signs for waymarked path 208 past Bivacco Alda e Carla Marchesotti, Rivarossa and Madonna di Rivarossa to Forcella sud monte Barilaro. Come back the same way.": "Segui i segnavia del sentiero 208 passando per Bivacco Alda e Carla Marchesotti, Rivarossa e Madonna di Rivarossa fino alla Forcella sud monte Barilaro. Torna per la stessa via.",
   "Waymarked path 208 signs at Le Baracche; Bivacco Alda e Carla Marchesotti; Rivarossa; Madonna di Rivarossa; Forcella sud monte Barilaro; back the same way.": "Segnavia del sentiero 208 a Le Baracche; Bivacco Alda e Carla Marchesotti; Rivarossa; Madonna di Rivarossa; Forcella sud monte Barilaro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View towards Montebore, near the walk": "Vista su Montebore, vicino al percorso"
 });

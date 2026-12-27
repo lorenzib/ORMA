@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Fonte del Baregno, where path 013 starts": "Fonte del Baregno, dove parte il sentiero 013",
   "Route map of Fonte del Baregno to L’Imposto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fonte del Baregno a L’Imposto: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Fonte del Baregno. Path 013 starts here: follow its red and white waymarks.": "Parti dalla Fonte del Baregno. Il sentiero 013 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 013 to L’Imposto. Come back the same way.": "Segui i segnavia del sentiero 013 fino a L’Imposto. Torna per la stessa via.",
   "Path 013 waymarks from Fonte del Baregno; L’Imposto; back the same way.": "Segnavia del sentiero 013 dalla Fonte del Baregno; L’Imposto; ritorno per la stessa via.",

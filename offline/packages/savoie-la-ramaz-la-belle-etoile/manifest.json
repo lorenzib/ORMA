@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-ramaz-la-belle-etoile",
   "name": "La Belle Étoile from La Ramaz",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:58:01.566Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.266Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 421303,
@@ -233,7 +233,7 @@
       "label": "La Belle Étoile from La Ramaz safety information",
       "url": "safety.json",
       "bytes": 2042,
-      "sha256": "c11272a62f2541dd3fa4e73280c08a799e1c441c0684adb7ff0917a0eed86ac4"
+      "sha256": "963659da0f0eef577983c2589bf0750af83e2abf87f4fb94e84b708bbf1ead93"
     }
   ]
 }

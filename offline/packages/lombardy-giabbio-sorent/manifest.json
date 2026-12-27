@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-giabbio-sorent",
   "name": "Sorént from Giabbio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:35.027Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.565Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 630918,
+  "packageBytes": 630844,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04357,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sorént from Giabbio safety information",
       "url": "safety.json",
-      "bytes": 1708,
-      "sha256": "df9252b44920bc0d248cf6578334b9fd219b2273958dc9debb93da7a83d4ee27"
+      "bytes": 1634,
+      "sha256": "f1527cc3961a3f59e3ca266f50728b93197e596adadec3d1b395c98da5c10c0b"
     }
   ]
 }

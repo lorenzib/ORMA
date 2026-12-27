@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-jaillets-col-du-rousset",
   "name": "Col du Rousset from Les Jaillets",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:11.027Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.433Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 585176,
+  "packageBytes": 585177,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.18429,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col du Rousset from Les Jaillets safety information",
       "url": "safety.json",
-      "bytes": 1990,
-      "sha256": "0af21baba8338a27643a4fdd0ff52a1dad57834503e9f86a9f062ec4436c209f"
+      "bytes": 1991,
+      "sha256": "75644f00ce9c4231456fa20858fc911d6cff8bbc2280bbee35e768ca4fab34d5"
     }
   ]
 }

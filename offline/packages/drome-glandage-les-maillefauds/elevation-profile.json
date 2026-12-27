@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-glandage-les-maillefauds",
+  "distanceKm": 3.5,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 865
+    },
+    {
+      "km": 0.3,
+      "elev": 895
+    },
+    {
+      "km": 0.5,
+      "elev": 929
+    },
+    {
+      "km": 0.8,
+      "elev": 938
+    },
+    {
+      "km": 1.1,
+      "elev": 954
+    },
+    {
+      "km": 1.3,
+      "elev": 984
+    },
+    {
+      "km": 1.6,
+      "elev": 1013
+    },
+    {
+      "km": 1.8,
+      "elev": 1026
+    },
+    {
+      "km": 1.9,
+      "elev": 1017
+    },
+    {
+      "km": 2.1,
+      "elev": 984
+    },
+    {
+      "km": 2.4,
+      "elev": 954
+    },
+    {
+      "km": 2.7,
+      "elev": 938
+    },
+    {
+      "km": 2.9,
+      "elev": 935
+    },
+    {
+      "km": 3.2,
+      "elev": 902
+    },
+    {
+      "km": 3.5,
+      "elev": 866
+    }
+  ]
+}

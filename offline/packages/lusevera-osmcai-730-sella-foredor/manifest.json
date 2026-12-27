@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lusevera-osmcai-730-sella-foredor",
   "name": "Sella Foredor from Pers",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:50:29.094Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.325Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 574754,
@@ -233,7 +233,7 @@
       "label": "Sella Foredor from Pers safety information",
       "url": "safety.json",
       "bytes": 2244,
-      "sha256": "b89acd946b2ca5b56d5f1ea02c363574cc4ebd537d0d1d061ac34d3e0037a2ae"
+      "sha256": "e6a0498131e817b70d62893dac225f5698e4c456064d00de432f3b2e06f6a78e"
     }
   ]
 }

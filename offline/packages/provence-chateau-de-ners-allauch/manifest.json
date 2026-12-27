@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-chateau-de-ners-allauch",
   "name": "Boucle du Château de Ners loop above Allauch",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:33.544Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.227Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 332367,
+  "packageBytes": 332445,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.35484,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Boucle du Château de Ners loop above Allauch safety information",
       "url": "safety.json",
-      "bytes": 2980,
-      "sha256": "6d8e8ecf3dbead9ed4bd1a0e25f05bf99f6b75b6b8cf754724ad41a685b53ebd"
+      "bytes": 3058,
+      "sha256": "f60a686b0ec7372141c8319c197ef3cbdd8c6c071c89e89c50fa728da53b1c6d"
     }
   ]
 }

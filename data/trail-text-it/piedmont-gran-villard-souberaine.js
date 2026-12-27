@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Gran Villard, Sauze d'Oulx, where waymarked path 733A starts": "Gran Villard, Sauze d'Oulx, dove parte il sentiero 733A",
-  "Route map of Souberaine from Gran Villard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gran Villard a Souberaine: il tracciato e la salita, disegnati da ORMA",
+  "A village among woods with a broad valley and mountains beyond": "Un paese tra i boschi con un’ampia valle e le montagne sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Gran Villard (Sauze d'Oulx), at about 1,514 m. The red and white signs for waymarked path 733A start here.": "Parti da Gran Villard (Sauze d'Oulx), a circa 1.514 m. Qui partono i segnavia bianco-rossi del sentiero 733A.",
   "Follow the signs for waymarked path 733A to Souberaine. Come back the same way.": "Segui i segnavia del sentiero 733A fino a Souberaine. Torna per la stessa via.",
   "Waymarked path 733A signs at Gran Villard; Souberaine; back the same way.": "Segnavia del sentiero 733A a Gran Villard; Souberaine; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sauze d’Oulx and the upper Val di Susa, near the walk": "Sauze d’Oulx e l’alta Val di Susa, vicino al percorso"
 });

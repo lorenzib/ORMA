@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-begna-monte-del-ross",
   "name": "Monte del Ross from Begna",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:37:15.749Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.401Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1137901,
+  "packageBytes": 1137828,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0379,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte del Ross from Begna safety information",
       "url": "safety.json",
-      "bytes": 1718,
-      "sha256": "507820449e4a9697482bef4fdecd53476fa4d68fd54b17eb2ee8486611e3d414"
+      "bytes": 1645,
+      "sha256": "932626c4bf51a4b559c185a55b3d0bd8f9e2a0c7ae16a49548b090ad10727ae9"
     }
   ]
 }

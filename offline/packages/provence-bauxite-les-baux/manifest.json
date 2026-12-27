@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-bauxite-les-baux",
   "name": "Bauxite quarries loop from the Pavillon de la Reine Jeanne",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:44:25.137Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.011Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1117869,
@@ -233,7 +233,7 @@
       "label": "Bauxite quarries loop from the Pavillon de la Reine Jeanne safety information",
       "url": "safety.json",
       "bytes": 3371,
-      "sha256": "d06f5fec29edc49c6c8259d262bfc4296a85445abb9588b893052dfcc0712eb7"
+      "sha256": "03dbf28143f59123c17a4978a81a4575a381ba706c4ee0b018daa658b34bc5c6"
     }
   ]
 }

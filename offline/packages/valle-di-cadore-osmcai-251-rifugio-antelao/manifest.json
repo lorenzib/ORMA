@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "valle-di-cadore-osmcai-251-rifugio-antelao",
   "name": "Rifugio Antelao from Rifugio Costapiana",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:32:14.709Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.287Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 291801,
@@ -233,7 +233,7 @@
       "label": "Rifugio Antelao from Rifugio Costapiana safety information",
       "url": "safety.json",
       "bytes": 2083,
-      "sha256": "30699039522d5de2cceed7d423aa15c2c939d070fec5111ec53902a543ba1718"
+      "sha256": "0851670ef59143cba687c464096c5554100d5a456dfae641d197018027098f8e"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.857042,
     "lng": 8.45537,
-    "label": "Alpe Farfossa, Armeno, where waymarked path VP5 starts"
+    "label": "Colle di Cortano, Armeno, where waymarked path VP5 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Colle di Cortano from Alpe Farfossa": "Dall’Alpe Farfossa al Colle di Cortano",
-    "Alpe Farfossa, Armeno, where waymarked path VP5 starts": "Alpe Farfossa, Armeno, dove parte il sentiero VP5",
+    "Colle di Cortano to the path VP4 junction near Alpe Montepiano": "Dal Colle di Cortano al bivio col sentiero VP4 presso Alpe Montepiano",
+    "Colle di Cortano, Armeno, where waymarked path VP5 starts": "Colle di Cortano, Armeno, dove parte il sentiero VP5",
     "About 1.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

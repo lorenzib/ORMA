@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "storo-sat-o443-fienili-di-spessa",
   "name": "Fienili di Spessa from Ponte Regà",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T19:47:24.021Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.699Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 502948,
+  "packageBytes": 502578,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82611,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fienili di Spessa from Ponte Regà safety information",
       "url": "safety.json",
-      "bytes": 2580,
-      "sha256": "2dafa031dac9fb5bf45461b8d98666db9bec524654db4cdde5672c9a89c5fa0d"
+      "bytes": 2210,
+      "sha256": "fd52f747d5912dc79a56cfc90bacd60fbb9c34cde68c59b7bf72c30c806e391a"
     }
   ]
 }

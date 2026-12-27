@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-val-de-rina-onder",
   "name": "Onder from Val de Rina",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:36:35.758Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.489Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 898127,
+  "packageBytes": 898128,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97558,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Onder from Val de Rina safety information",
       "url": "safety.json",
-      "bytes": 1684,
-      "sha256": "62e148d2124f91d867898a0eb59ec8629e7623a22509c909111ad9c9cf47801a"
+      "bytes": 1685,
+      "sha256": "818329b83e1471f1ec9604f950bf0745ab76345e5b62896b19df209dcec3a147"
     }
   ]
 }

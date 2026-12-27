@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Terza Cantoniera, Valdidentro, where waymarked path 147 starts": "Terza Cantoniera, Valdidentro, dove parte il sentiero 147",
-  "Route map of Bocchetta di Forcola from Terza Cantoniera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Terza Cantoniera alla Bocchetta di Forcola: il tracciato e la salita, disegnati da ORMA",
+  "Grassy high valley with a few buildings, a small stream and big clouds": "Alta valle erbosa con pochi edifici, un ruscello e grandi nuvole",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Terza Cantoniera (Valdidentro), at about 2,298 m. The red and white signs for waymarked path 147 start here.": "Parti da Terza Cantoniera (Valdidentro), a circa 2.298 m. Qui partono i segnavia bianco-rossi del sentiero 147.",
   "Follow the signs for waymarked path 147 to Bocchetta di Forcola. Come back the same way.": "Segui i segnavia del sentiero 147 fino alla Bocchetta di Forcola. Torna per la stessa via.",
   "Waymarked path 147 signs at Terza Cantoniera; Bocchetta di Forcola; back the same way.": "Segnavia del sentiero 147 a Terza Cantoniera; Bocchetta di Forcola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountain pastures near the Stelvio Pass, near the walk": "Pascoli di montagna presso il Passo dello Stelvio, vicino al percorso"
 });

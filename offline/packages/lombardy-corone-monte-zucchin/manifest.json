@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-corone-monte-zucchin",
   "name": "Monte Zucchin from Corone",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:39:50.578Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.525Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 782446,
+  "packageBytes": 782447,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85143,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Zucchin from Corone safety information",
       "url": "safety.json",
-      "bytes": 2014,
-      "sha256": "da307b2f779b98888bdba93e529d635589b48c83c2a547c92f2fd65d3505d7ce"
+      "bytes": 2015,
+      "sha256": "fbbe1f4a47c94a75048fccf193c00db6a704ba8bd281227c0ea1521b604eafb0"
     }
   ]
 }

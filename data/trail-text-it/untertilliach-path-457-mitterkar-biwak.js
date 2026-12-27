@@ -1,0 +1,16 @@
+// untertilliach-path-457-mitterkar-biwak in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "Alpenverein path 457 from Soldhäuser in the Tyrolean Gail valley, up through woods and open meadows, past Raabtal, to Mitterkar-Biwak, and back the same way": "il sentiero dell’Alpenverein 457 da Soldhäuser nella valle della Gail tirolese, su tra boschi e prati aperti, oltre Raabtal, fino a Mitterkar-Biwak, e ritorno per la stessa via",
+  "Alpenverein path 457 from Soldhäuser through woods and open meadows, past Raabtal, to Mitterkar-Biwak at about 1,950 m: 12.4 km there and back with 746 m of climb, about 5 h 30.": "Il sentiero dell’Alpenverein 457 da Soldhäuser tra boschi e prati aperti, oltre Raabtal, fino a Mitterkar-Biwak a circa 1.950 m: 12,4 km andata e ritorno con 746 m di dislivello, circa 5 h 30.",
+  "Start at Soldhäuser: 6.2 km and about 731 m of climbing to Mitterkar-Biwak, then the same way back, about 5 h 30 in all, measured by ORMA.": "Parti da Soldhäuser: 6,2 km e circa 731 m di salita fino a Mitterkar-Biwak, poi ritorno per la stessa via, circa 5 h 30 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Soldhäuser, where Alpenverein path 457 begins": "Soldhäuser, dove inizia il sentiero dell’Alpenverein 457",
+  "A shingled chapel turret stands against a blue sky, with snowy mountains behind": "Una torretta di cappella rivestita di scandole contro un cielo azzurro, con montagne innevate alle spalle",
+  "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+  "Start at Soldhäuser (about 1,235 m), where Alpenverein path 457 begins by the road; park with care where parking is allowed.": "Parti da Soldhäuser (circa 1.235 m), dove il sentiero dell’Alpenverein 457 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red-white-red signs for Alpenverein path 457 towards Mitterkar-Biwak. On the way the path passes Raabtal after about 2.6 km. It reaches Mitterkar-Biwak (about 1,950 m) after 6.2 km. Come back the same way.": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 457 in direzione Mitterkar-Biwak. Lungo il percorso il sentiero passa per Raabtal dopo circa 2,6 km. Arriva a Mitterkar-Biwak (circa 1.950 m) dopo 6,2 km. Torna per la stessa via.",
+  "Alpenverein 457 signs from Soldhäuser; past Raabtal; on to Mitterkar-Biwak; back the same way.": "Segnavia Alpenverein 457 da Soldhäuser; oltre Raabtal; fino a Mitterkar-Biwak; ritorno per la stessa via.",
+  "The roof of St Joseph's chapel in Untertilliach, near the start of the walk, in March": "Il tetto della cappella di San Giuseppe a Untertilliach, vicino alla partenza del percorso, a marzo"
+});

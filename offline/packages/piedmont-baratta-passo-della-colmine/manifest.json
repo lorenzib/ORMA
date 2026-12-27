@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-baratta-passo-della-colmine",
   "name": "Passo della Colmine from Baratta",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:44:03.203Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.567Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 345392,
+  "packageBytes": 345393,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2146,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo della Colmine from Baratta safety information",
       "url": "safety.json",
-      "bytes": 2345,
-      "sha256": "8621c9ce0611231ebcacfdd08a4c1e2a8736831d4baa926132138f911595355f"
+      "bytes": 2346,
+      "sha256": "babc971b1ddda9a5c3aa8991eb5841cf3b7dc7073a7121d16b2e04da86331acc"
     }
   ]
 }

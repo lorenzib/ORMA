@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 45% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Loreglia, where waymarked path Z02 starts": "Loreglia, dove parte il sentiero Z02",
-  "Route map of Colle Vallessa from Loreglia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Loreglia al Colle Vallessa: il tracciato e la salita, disegnati da ORMA",
+  "A small village on a steep wooded slope, with a line of mountains behind": "Un piccolo paese su un ripido versante boscoso, con una fila di montagne sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Loreglia, at about 718 m. The red and white signs for waymarked path Z02 start here.": "Parti da Loreglia, a circa 718 m. Qui partono i segnavia bianco-rossi del sentiero Z02.",
   "Follow the signs for waymarked path Z02 past Santuario di San Gottardo, Alpe Gerbio and Chiesa della Madonna della Neve to Colle Vallessa. Come back the same way.": "Segui i segnavia del sentiero Z02 passando per Santuario di San Gottardo, Alpe Gerbio e Chiesa della Madonna della Neve fino al Colle Vallessa. Torna per la stessa via.",
   "Waymarked path Z02 signs at Loreglia; Santuario di San Gottardo; Alpe Gerbio; Chiesa della Madonna della Neve; Colle Vallessa; back the same way.": "Segnavia del sentiero Z02 a Loreglia; Santuario di San Gottardo; Alpe Gerbio; Chiesa della Madonna della Neve; Colle Vallessa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Chesio di Loreglia, near the walk": "La frazione di Chesio di Loreglia, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-stabol-cascina-corna-blacca-alta",
   "name": "Cascina Corna Blacca Alta from Stabol",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:18:58.634Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.006Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 792451,
+  "packageBytes": 792452,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79259,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cascina Corna Blacca Alta from Stabol safety information",
       "url": "safety.json",
-      "bytes": 1710,
-      "sha256": "42b0b785fd233265b89a172eca24b0c564abff93c97f606b2295b8190f9685ca"
+      "bytes": 1711,
+      "sha256": "6cc0c49cb5198189b80e344ea3ab1af28c7b7cd4e617eedd86a0a53c90bf50d7"
     }
   ]
 }

@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Château, La Salle, where waymarked path 4A starts": "Château, La Salle, dove parte il sentiero 4A",
-  "Route map of Cappella di Santa Maria Maddalena from Château: its line and its climb, drawn by ORMA": "Mappa del percorso Da Château alla Cappella di Santa Maria Maddalena: il tracciato e la salita, disegnati da ORMA",
+  "A valley with a spread-out village and a pointed peak in the distance": "Una valle con un paese disteso e una cima appuntita in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Château (La Salle), at about 1,157 m; there is a car park. The red and white signs for waymarked path 4A start here.": "Parti da Château (La Salle), a circa 1.157 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 4A.",
   "Follow the signs for waymarked path 4A past Beauregard and Le Remondey to Cappella di Santa Maria Maddalena. Come back the same way.": "Segui i segnavia del sentiero 4A passando per Beauregard e Le Remondey fino alla Cappella di Santa Maria Maddalena. Torna per la stessa via.",
   "Waymarked path 4A signs at Château; Beauregard; Le Remondey; Cappella di Santa Maria Maddalena; back the same way.": "Segnavia del sentiero 4A a Château; Beauregard; Le Remondey; Cappella di Santa Maria Maddalena; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "La Salle and the Grivola seen from Châtelard, near the walk": "La Salle e la Grivola viste da Châtelard, vicino al percorso"
 });

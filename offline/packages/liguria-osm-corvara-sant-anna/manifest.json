@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-corvara-sant-anna",
   "name": "Corvara to Sant’Anna",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:53:29.727Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.779Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 409473,
@@ -233,7 +233,7 @@
       "label": "Corvara to Sant’Anna safety information",
       "url": "safety.json",
       "bytes": 1860,
-      "sha256": "206c0cf88ce580d3bbde853284338da79f01cfaea713d3d21d52f237ba5adee1"
+      "sha256": "7ea27a2c38a0210caa257e962d0726f08ceeb0bb0ff7376ddf14f387f5ddd13e"
     }
   ]
 }

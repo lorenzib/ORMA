@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-archero-luciano",
   "name": "Luciano from Archero",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:27:44.850Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.418Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 327851,
+  "packageBytes": 327778,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.45124,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Luciano from Archero safety information",
       "url": "safety.json",
-      "bytes": 1673,
-      "sha256": "c25c03a22c37d7bd611c9dcac308cdafb8fb247e201f9c773224cd02fe11f2d2"
+      "bytes": 1600,
+      "sha256": "bd8278c8c510b2d7b7a58fedffb8b0236c4de21a7f6a32149492dab7a04ac5d7"
     }
   ]
 }

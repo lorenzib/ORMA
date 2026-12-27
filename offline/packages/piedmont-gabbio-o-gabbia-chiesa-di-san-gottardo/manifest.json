@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-gabbio-o-gabbia-chiesa-di-san-gottardo",
   "name": "Chiesa di San Gottardo from Gabbio o Gabbia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:35:06.644Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.570Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 287193,
+  "packageBytes": 287120,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11805,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Gottardo from Gabbio o Gabbia safety information",
       "url": "safety.json",
-      "bytes": 1803,
-      "sha256": "850744bd40aaefb92b784a132578edd1cf4a98bdcd160c78ca49c34c473e1416"
+      "bytes": 1730,
+      "sha256": "333c03d5d595502b1b8f473001a45ff103ed9d8064d48856f2955df2f4bb4ee4"
     }
   ]
 }

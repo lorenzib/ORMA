@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-capannaccia-sella-delle-colline",
   "name": "Capannaccia to Sella delle Colline",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:13.741Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.761Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 571013,
@@ -233,7 +233,7 @@
       "label": "Capannaccia to Sella delle Colline safety information",
       "url": "safety.json",
       "bytes": 1778,
-      "sha256": "adfe868630e5fb9f6922830248b611d6d7b320392a5bd2acca0b3fdc7141f0df"
+      "sha256": "aaa8716ee78cb965b86c31430227770475ebddb6c8ceed00070d2d902bf4d232"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-rocco-pietre-strette",
   "name": "San Rocco to Pietre Strette",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:54:28.209Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 657593,
@@ -233,7 +233,7 @@
       "label": "San Rocco to Pietre Strette safety information",
       "url": "safety.json",
       "bytes": 1567,
-      "sha256": "e501dbaafaa28922a5a071186bb719601c70df3ceee0abab8cc4a9b8ec49b699"
+      "sha256": "67b388754eabff5aefd0c2d4e5c6206a3004850068351f5c4fd3d918022e41a4"
     }
   ]
 }

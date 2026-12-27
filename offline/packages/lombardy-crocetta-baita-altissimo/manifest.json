@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-crocetta-baita-altissimo",
   "name": "Baita Altissimo from Crocetta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:37.570Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.336Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 951433,
+  "packageBytes": 951434,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.91105,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baita Altissimo from Crocetta safety information",
       "url": "safety.json",
-      "bytes": 2005,
-      "sha256": "14463ec4fa550181e86ae5c3f3c25cddea242e7710ea616874fe93090ff67b54"
+      "bytes": 2006,
+      "sha256": "9cb3a5a85256783df29b578b312818e5fa703255911a31fe04d38740d0cbfde7"
     }
   ]
 }

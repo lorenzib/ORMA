@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-mollard-rochetiere",
   "name": "Rochetière from Le Mollard",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:22:03.087Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.178Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 254783,
@@ -233,7 +233,7 @@
       "label": "Rochetière from Le Mollard safety information",
       "url": "safety.json",
       "bytes": 1632,
-      "sha256": "3338eed68ab07c1ce39c8f7ff4f760d4ba376a2fcb44edaf77a62583b7a44edb"
+      "sha256": "97a184fdf4c22d147bae7d110fa07068bdebc6e6d1d649edc46fa58c775b3b57"
     }
   ]
 }

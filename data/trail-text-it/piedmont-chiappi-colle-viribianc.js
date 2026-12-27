@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Chiappi, Castelmagno, where waymarked path R05 starts": "Chiappi, Castelmagno, dove parte il sentiero R05",
-  "Route map of Colle Viribianc from Chiappi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chiappi al Colle Viribianc: il tracciato e la salita, disegnati da ORMA",
+  "Two clusters of stone houses on a green mountainside with meadows and scattered trees.": "Due gruppi di case in pietra su un versante verde con prati e alberi sparsi.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chiappi (Castelmagno), at about 1,633 m. The red and white signs for waymarked path R05 start here.": "Parti da Chiappi (Castelmagno), a circa 1.633 m. Qui partono i segnavia bianco-rossi del sentiero R05.",
   "Follow the signs for waymarked path R05 to Colle Viribianc. Come back the same way.": "Segui i segnavia del sentiero R05 fino al Colle Viribianc. Torna per la stessa via.",
   "Waymarked path R05 signs at Chiappi; Colle Viribianc; back the same way.": "Segnavia del sentiero R05 a Chiappi; Colle Viribianc; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chiappi in the commune of Castelmagno, near the walk": "Chiappi, nel comune di Castelmagno, vicino al percorso"
 });

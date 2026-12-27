@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-carona-lago-del-prato",
   "name": "Lago del Prato from Via Antonio Locatelli",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.838Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.326Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 388372,
+  "packageBytes": 388373,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01544,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lago del Prato from Via Antonio Locatelli safety information",
       "url": "safety.json",
-      "bytes": 1747,
-      "sha256": "6959a90170f36591bce325d970ae943c3e58cdaad43df28cb7957ae548945c68"
+      "bytes": 1748,
+      "sha256": "be38205a1766bd4860ef19ef4d9229019740063701b0c4339a1c8ab9ef5d8a2d"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chemin-d-engardin",
   "name": "Chemin d’Engardin loop from La Celle",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:24:06.657Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.424Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 467379,
@@ -233,7 +233,7 @@
       "label": "Chemin d’Engardin loop from La Celle safety information",
       "url": "safety.json",
       "bytes": 3161,
-      "sha256": "e0b3756df01d5a22a09f0ac868673835692c24ce3760517c68b76b7ded933322"
+      "sha256": "cc776acbd469a0bbb50347195bd89457004b5330b5a09a100332fcd99f3e3f85"
     }
   ]
 }

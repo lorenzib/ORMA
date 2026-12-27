@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pra-cigolosa-alpe-calchera",
   "name": "Alpe Calchèra from Pra Cigolosa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:24.159Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.477Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 471444,
+  "packageBytes": 471445,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18921,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Calchèra from Pra Cigolosa safety information",
       "url": "safety.json",
-      "bytes": 1739,
-      "sha256": "997865df87fb24bb0dba2b89e35f2b9eb5bb6a59ad3440b26e1dd552bb4bbeec"
+      "bytes": 1740,
+      "sha256": "aab482492eec2c253efa0d1dd1ebe363cbf8f350be3b803bff399ad6134e6815"
     }
   ]
 }

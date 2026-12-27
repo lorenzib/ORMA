@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "valli-del-pasubio-cai-vi401-monte-rione",
   "name": "Monte Rione from Colle Xomo",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T10:11:20.821Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.784Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 559748,
@@ -233,7 +233,7 @@
       "label": "Monte Rione from Colle Xomo safety information",
       "url": "safety.json",
       "bytes": 2776,
-      "sha256": "0c4c9346df0c27fa8fead3b1792bfe7f953c4c8aab1bd41133716c99f72ac874"
+      "sha256": "5cffa1165c1987c84acec86e3dda7fd94a297608d46445c551901af2f8219546"
     }
   ]
 }

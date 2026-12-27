@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.6 km of path 011 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,6 km del sentiero 011 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Ponte a Gaio, where path 011 starts": "Ponte a Gaio, dove parte il sentiero 011",
-  "Route map of Ponte a Gaio to Colle del Gabbro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponte a Gaio al Colle del Gabbro: il tracciato e la salita, disegnati da ORMA",
+  "A stream runs over pale stones between high, narrow rock walls.": "Un torrente scorre su pietre chiare tra pareti di roccia alte e strette.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ponte a Gaio. Path 011 starts here: follow its red and white waymarks.": "Parti dal Ponte a Gaio. Il sentiero 011 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 011 to Colle del Gabbro. Come back the same way.": "Segui i segnavia del sentiero 011 fino al Colle del Gabbro. Torna per la stessa via.",
   "Path 011 waymarks from Ponte a Gaio; Colle del Gabbro; back the same way.": "Segnavia del sentiero 011 dal Ponte a Gaio; Colle del Gabbro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Orrido di Botri gorge, near the walk": "La gola dell’Orrido di Botri, vicino al percorso"
 });

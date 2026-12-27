@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "fara-in-sabina-osmcai-351a-piazzetta-di-pomonte",
   "name": "Fontanile Quattroventi from Piazzetta di Pomonte",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T21:33:32.637Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.460Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 307653,
+  "packageBytes": 307283,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.21038,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fontanile Quattroventi from Piazzetta di Pomonte safety information",
       "url": "safety.json",
-      "bytes": 2158,
-      "sha256": "7869ea3e64909e5dd994018ecffe5cf1dd8f624f9d910dc1978a130bd59ffb73"
+      "bytes": 1788,
+      "sha256": "c1b3c640b232beb8332c63551880a1306e9a96e718fba8e8fd2256fc4786b8f4"
     }
   ]
 }

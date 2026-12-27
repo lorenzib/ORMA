@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pra-prunier-la-posette",
   "name": "La Posette from Pra Prunier",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:22:17.483Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.206Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 344817,
+  "packageBytes": 344818,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.5773,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Posette from Pra Prunier safety information",
       "url": "safety.json",
-      "bytes": 1706,
-      "sha256": "c44f296ef2099b8ae6e833918e8340f9eb94901038b2ff70cd2f276b6fd946b2"
+      "bytes": 1707,
+      "sha256": "55da777a79b7bdbecbc3cf818f09f910b8423b4b5477f33b705a502ca82b6f42"
     }
   ]
 }

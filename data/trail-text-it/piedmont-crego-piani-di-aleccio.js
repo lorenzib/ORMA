@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Crego, Premia, where waymarked path G06 starts": "Crego, Premia, dove parte il sentiero G06",
-  "Route map of Piani di Aleccio from Crego: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crego ai Piani di Aleccio: il tracciato e la salita, disegnati da ORMA",
+  "Stone building with a slab roof and an open wash-house by a wood": "Edificio di pietra con tetto in lastre e lavatoio aperto vicino al bosco",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Crego (Premia), at about 810 m. The red and white signs for waymarked path G06 start here.": "Parti da Crego (Premia), a circa 810 m. Qui partono i segnavia bianco-rossi del sentiero G06.",
   "Follow the signs for waymarked path G06 to Piani di Aleccio. Come back the same way.": "Segui i segnavia del sentiero G06 fino ai Piani di Aleccio. Torna per la stessa via.",
   "Waymarked path G06 signs at Crego; Piani di Aleccio; back the same way.": "Segnavia del sentiero G06 a Crego; Piani di Aleccio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old wash-house at Crego, near the walk": "Antico lavatoio a Crego, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "vallepietra-osmcai-685-piazzale-della-ss-trinita",
   "name": "Santuario della Santissima Trinità loop",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:17:11.634Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.424Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 566575,
@@ -233,7 +233,7 @@
       "label": "Santuario della Santissima Trinità loop safety information",
       "url": "safety.json",
       "bytes": 2424,
-      "sha256": "71f091524609246f63ec6c468572339dae248d89a805a897f845e6204299ebf8"
+      "sha256": "bccb0186ea0e8fa669a1f189761ac4b1382493f3c45f51c9c7fe031918f0f423"
     }
   ]
 }

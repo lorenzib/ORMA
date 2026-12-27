@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-galera-roccia-delle-corna",
   "name": "Roccia delle Corna from Galera",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:12:08.958Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.071Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 239000,
+  "packageBytes": 238927,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99805,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccia delle Corna from Galera safety information",
       "url": "safety.json",
-      "bytes": 1655,
-      "sha256": "282a6ec87592777af798d48aa32cbb8497409d8077102c375d874471e826ef5e"
+      "bytes": 1582,
+      "sha256": "2068a030d327ab6247c34b1a7467438adb2cc98aa0e5bd594c7264d62a26bb6e"
     }
   ]
 }

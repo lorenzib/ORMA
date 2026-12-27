@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-fournieux-planvillard",
+  "distanceKm": 3,
+  "ascentM": 251,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 381
+    },
+    {
+      "km": 0.2,
+      "elev": 422
+    },
+    {
+      "km": 0.5,
+      "elev": 500
+    },
+    {
+      "km": 0.7,
+      "elev": 521
+    },
+    {
+      "km": 0.9,
+      "elev": 560
+    },
+    {
+      "km": 1.2,
+      "elev": 584
+    },
+    {
+      "km": 1.4,
+      "elev": 607
+    },
+    {
+      "km": 1.6,
+      "elev": 604
+    },
+    {
+      "km": 1.7,
+      "elev": 614
+    },
+    {
+      "km": 1.8,
+      "elev": 588
+    },
+    {
+      "km": 2.1,
+      "elev": 566
+    },
+    {
+      "km": 2.3,
+      "elev": 523
+    },
+    {
+      "km": 2.5,
+      "elev": 507
+    },
+    {
+      "km": 2.8,
+      "elev": 426
+    },
+    {
+      "km": 3,
+      "elev": 381
+    }
+  ]
+}

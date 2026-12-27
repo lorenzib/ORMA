@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-portole-punta-dei-dossi",
   "name": "Punta dei Dossi from Portole",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:50:37.258Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.442Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 885741,
+  "packageBytes": 885668,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70613,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Punta dei Dossi from Portole safety information",
       "url": "safety.json",
-      "bytes": 1752,
-      "sha256": "6418f94385e14b9bb1652234339f8450f6f1eb98140a20d2282f8ad95506f0b6"
+      "bytes": 1679,
+      "sha256": "735ee2761860cc6f5b0fc993035cc1f2b7173b7400d10792f820facde5e4d397"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-campella-fontana-mandre",
   "name": "Fontana Mandre from Campella",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:50:47.173Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.835Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 642127,
+  "packageBytes": 642128,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8767,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fontana Mandre from Campella safety information",
       "url": "safety.json",
-      "bytes": 2328,
-      "sha256": "27c99f41cfcf9e86832b28598b52eb6adb368caf1dc88f9ca990f801b8c92b71"
+      "bytes": 2329,
+      "sha256": "fb31de716328f46065f466ef2a5ae30c22119e3a4970676a02403db70ae2cead"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-premur-cappella-di-san-rocco",
   "name": "Cappella di San Rocco from Alpe Premur",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:46.750Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.210Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 885796,
+  "packageBytes": 885723,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03975,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella di San Rocco from Alpe Premur safety information",
       "url": "safety.json",
-      "bytes": 2088,
-      "sha256": "e01e6ddb07dfba532e78d2cf518afbb622c318db38ffe13b6e4a697b0becd85b"
+      "bytes": 2015,
+      "sha256": "5118476008303cde66abb3370fc1060987c936e6f679bc09a195fabb154e69ed"
     }
   ]
 }

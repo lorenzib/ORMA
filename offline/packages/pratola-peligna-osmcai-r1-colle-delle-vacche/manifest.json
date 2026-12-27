@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pratola-peligna-osmcai-r1-colle-delle-vacche",
   "name": "Colle delle Vacche from Le Casette",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:08:45.147Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.871Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 488838,
+  "packageBytes": 489000,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.09042,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle delle Vacche from Le Casette safety information",
       "url": "safety.json",
-      "bytes": 2190,
-      "sha256": "1eda26f57af901a385bf75d998dab43eff41e8f2f7bf03cf5018a9f9dc2b30a9"
+      "bytes": 2352,
+      "sha256": "e3872450b21dcf104faf0ab57bbceec29e8c8169c53c26dfe34a194071c96a97"
     }
   ]
 }

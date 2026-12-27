@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "chies-d-alpago-osmcai-979-bivacco-toffolon",
   "name": "Bivacco Toffolon from Casera Pian Formosa",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:10:05.643Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.519Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 315359,
@@ -233,7 +233,7 @@
       "label": "Bivacco Toffolon from Casera Pian Formosa safety information",
       "url": "safety.json",
       "bytes": 2618,
-      "sha256": "4838c2969a3910541493fa43107520ab7b29c1db1cc39b29aa0371f9fa551ee4"
+      "sha256": "5ba85168e024c81b98d2c258f74003c979867af5cc89ef6b03a6c18060c0ccce"
     }
   ]
 }

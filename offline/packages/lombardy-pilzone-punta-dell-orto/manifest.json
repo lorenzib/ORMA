@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pilzone-punta-dell-orto",
   "name": "Punta dell'Orto from Pilzone",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:39.982Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.205Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 778128,
+  "packageBytes": 778055,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66087,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Punta dell'Orto from Pilzone safety information",
       "url": "safety.json",
-      "bytes": 1713,
-      "sha256": "35c753a5c3ba5455e4ffe2641e57124f9daa062b8f4ce47a1e3f60f8764d42dc"
+      "bytes": 1640,
+      "sha256": "401e85d883b322ed5ddd0d60496fdeceb3ea261d452b8e835691d7722dcd6298"
     }
   ]
 }

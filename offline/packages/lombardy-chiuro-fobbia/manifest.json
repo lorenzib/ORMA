@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-chiuro-fobbia",
   "name": "Fobbia from Chiuro",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:47:00.437Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.811Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1438031,
+  "packageBytes": 1438032,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16867,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fobbia from Chiuro safety information",
       "url": "safety.json",
-      "bytes": 1564,
-      "sha256": "a1b3437b52a6c9b0f21a2682e897480a6752c0bdb5badb9767cc0155769c4d80"
+      "bytes": 1565,
+      "sha256": "9b2462286530f71620bacb9db1155b40a8f12cca64c3cdb462681ee1dd0780b3"
     }
   ]
 }

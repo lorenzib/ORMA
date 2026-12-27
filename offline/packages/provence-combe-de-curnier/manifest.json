@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-combe-de-curnier",
   "name": "Combe de Curnier loop from Bédoin",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:06:41.215Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.496Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 448754,
@@ -233,7 +233,7 @@
       "label": "Combe de Curnier loop from Bédoin safety information",
       "url": "safety.json",
       "bytes": 2939,
-      "sha256": "7c2a274d62df644e157391896e6d8e39832518fab8b8624ee589b1107ef655e0"
+      "sha256": "610c616fb839e32be273c4b3f90d38153a6c722ec22aa909648e9e1f93cfca1b"
     }
   ]
 }

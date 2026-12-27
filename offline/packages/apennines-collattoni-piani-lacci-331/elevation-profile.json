@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-collattoni-piani-lacci-331",
+  "distanceKm": 13,
+  "ascentM": 586,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1085
+    },
+    {
+      "km": 1,
+      "elev": 1092
+    },
+    {
+      "km": 1.7,
+      "elev": 1044
+    },
+    {
+      "km": 2,
+      "elev": 1080
+    },
+    {
+      "km": 3,
+      "elev": 1133
+    },
+    {
+      "km": 4,
+      "elev": 1201
+    },
+    {
+      "km": 5,
+      "elev": 1361
+    },
+    {
+      "km": 5.9,
+      "elev": 1348
+    },
+    {
+      "km": 6.5,
+      "elev": 1436
+    },
+    {
+      "km": 6.8,
+      "elev": 1383
+    },
+    {
+      "km": 7.8,
+      "elev": 1394
+    },
+    {
+      "km": 8.8,
+      "elev": 1267
+    },
+    {
+      "km": 9.8,
+      "elev": 1127
+    },
+    {
+      "km": 10.7,
+      "elev": 1115
+    },
+    {
+      "km": 11.7,
+      "elev": 1081
+    },
+    {
+      "km": 12.7,
+      "elev": 1093
+    },
+    {
+      "km": 13,
+      "elev": 1085
+    }
+  ]
+}

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Rognettaz Désot, Valgrisenche, where waymarked path 14 starts": "Rognettaz Désot, Valgrisenche, dove parte il sentiero 14",
-  "Route map of Chapelle de Saint-Grat from Rognettaz Désot: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rognettaz Désot a Chapelle de Saint-Grat: il tracciato e la salita, disegnati da ORMA",
+  "A stream and a track run up a mountain valley between forest and grassy slopes under dark clouds": "Un torrente e una strada sterrata risalgono una valle di montagna tra bosco e pendii erbosi sotto nuvole scure",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rognettaz Désot (Valgrisenche), at about 1,950 m; there is a car park. The red and white signs for waymarked path 14 start here.": "Parti da Rognettaz Désot (Valgrisenche), a circa 1.950 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 14.",
   "Follow the signs for waymarked path 14 past Grandalpe and Revera Bassa to Chapelle de Saint-Grat. Come back the same way.": "Segui i segnavia del sentiero 14 passando per Grandalpe e Revera Bassa fino alla Cappella di Saint-Grat. Torna per la stessa via.",
   "Waymarked path 14 signs at Rognettaz Désot; Grandalpe; Revera Bassa; Chapelle de Saint-Grat; back the same way.": "Segnavia del sentiero 14 a Rognettaz Désot; Grandalpe; Revera Bassa; Cappella di Saint-Grat; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley of Valgrisenche, near the walk": "La Valgrisenche, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ghiaia-costa",
   "name": "Ghiaia to Costa",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:18:47.196Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.947Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 428830,
@@ -233,7 +233,7 @@
       "label": "Ghiaia to Costa safety information",
       "url": "safety.json",
       "bytes": 1525,
-      "sha256": "eaa7bfdf94f9260c9f9faff84620c20cbd3a0382fd5bb228a715819e3b81081a"
+      "sha256": "c645d8a1ea1a3e62ef0d94432eb71ebe2190795dc069fb6e40028633f22fd06a"
     }
   ]
 }

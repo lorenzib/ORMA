@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cusio-giro-del-pizzo-di-cusio",
   "name": "Giro del Pizzo di Cusio",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:28.371Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.382Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 393890,
+  "packageBytes": 393891,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98024,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Giro del Pizzo di Cusio safety information",
       "url": "safety.json",
-      "bytes": 1939,
-      "sha256": "e23e5fbe5c15e7c019cc76fa10418d768d5c6994849821ad2adaa4fb70355263"
+      "bytes": 1940,
+      "sha256": "4da344273e77285de932c1fcacfb34abdbb9d70cc9b1c00562193a6413c5ec8f"
     }
   ]
 }

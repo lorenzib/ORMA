@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-chasse-panoramique-de-chasse",
   "name": "Panoramique de Chasse",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:09:18.281Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:48.801Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 284118,
@@ -233,7 +233,7 @@
       "label": "Panoramique de Chasse safety information",
       "url": "safety.json",
       "bytes": 1671,
-      "sha256": "02c9d146589e9526bbaec5eb333505d3e04c2222563d7b1f720f652cd5bec7f7"
+      "sha256": "1b54cb63e696d8315ee89359b4f7737330d243740429672f7b889920df91ecc3"
     }
   ]
 }

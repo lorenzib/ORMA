@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-thoranne-les-granges-col-de-papavet",
   "name": "Col de Papavet from Thoranne les Granges",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:24:25.263Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.238Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 315958,
@@ -233,7 +233,7 @@
       "label": "Col de Papavet from Thoranne les Granges safety information",
       "url": "safety.json",
       "bytes": 1782,
-      "sha256": "0891da6c1ef1e815dbe51ee44aae555cdaa05a56d911e5ac7216371d5bb8b4cf"
+      "sha256": "8a704e91dca96e0f389ac7334f1ce362188508183604c4776cb6aab564a0d0e6"
     }
   ]
 }

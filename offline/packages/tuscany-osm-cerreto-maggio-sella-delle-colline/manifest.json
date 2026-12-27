@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cerreto-maggio-sella-delle-colline",
   "name": "Cerreto Maggio to Sella delle Colline",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:37:02.799Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.316Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 827463,
@@ -233,7 +233,7 @@
       "label": "Cerreto Maggio to Sella delle Colline safety information",
       "url": "safety.json",
       "bytes": 1630,
-      "sha256": "3c306461a3839c1016fbe1e264e8ce365e1b3703637cbf3f8cb947b34b8755ac"
+      "sha256": "81b21bfa8480346d4331d183a98a01541cd1c6d2d67461f1baf70e22f9bfe937"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cortivazzo-gatera",
   "name": "Gatéra from Cortivazzo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:25:02.766Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.746Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 621860,
+  "packageBytes": 621787,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65238,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Gatéra from Cortivazzo safety information",
       "url": "safety.json",
-      "bytes": 1647,
-      "sha256": "fa9e2aa50324f670a24d4768d2ed8d14e41145129d0e43c68f9aaa689aaf52a6"
+      "bytes": 1574,
+      "sha256": "278a773575433ccd8a0889b080a5de86aebe8cca38fef6afe95d6e7766235855"
     }
   ]
 }

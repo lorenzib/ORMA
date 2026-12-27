@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "carsoli-osmcai-516a-marsia",
   "name": "Cippo Giovanni Nazzaro from Marsia",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.647Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.921Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 254766,
@@ -233,7 +233,7 @@
       "label": "Cippo Giovanni Nazzaro from Marsia safety information",
       "url": "safety.json",
       "bytes": 1791,
-      "sha256": "583a05f90ac3e0c9a7071737850e994101e70bdbcfcb011b2888b5524a151d90"
+      "sha256": "1fa91ce14f5623bdae333eb6da721014d8387562fb0f7983ce7481bdddd27e4f"
     }
   ]
 }

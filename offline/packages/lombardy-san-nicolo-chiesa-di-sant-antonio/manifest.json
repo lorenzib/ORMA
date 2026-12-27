@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-nicolo-chiesa-di-sant-antonio",
   "name": "Chiesa di Sant'Antonio from San Nicolò",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:39.505Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.135Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 345480,
+  "packageBytes": 345481,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.45111,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Antonio from San Nicolò safety information",
       "url": "safety.json",
-      "bytes": 1744,
-      "sha256": "29f1ed649c30d39294780722f40a2e7157fb3a66f98777962597f126fccd5a74"
+      "bytes": 1745,
+      "sha256": "1a4c7307f9483989cb5a39a4ecc2c5df19db3703ae2c7d78d4b99d3775aa37dc"
     }
   ]
 }

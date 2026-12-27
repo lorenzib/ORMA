@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Dolcina Alta, where path 113 starts": "Dolcina Alta, dove parte il sentiero 113",
   "Route map of Dolcina Alta to Costa Secca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dolcina Alta alla Costa Secca: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Dolcina Alta. Path 113 starts here: follow its red and white waymarks.": "Parti da Dolcina Alta. Il sentiero 113 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 113 to Costa Secca. Come back the same way.": "Segui i segnavia del sentiero 113 fino alla Costa Secca. Torna per la stessa via.",
   "Path 113 waymarks from Dolcina Alta; Costa Secca; back the same way.": "Segnavia del sentiero 113 da Dolcina Alta; Costa Secca; ritorno per la stessa via.",

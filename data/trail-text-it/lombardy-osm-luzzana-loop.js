@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Luzzana, where path 611 starts": "Luzzana, dove parte il sentiero 611",
   "Route map of Luzzana loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Luzzana: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Luzzana. Path 611 starts here: follow its red and white waymarks.": "Parti da Luzzana. Il sentiero 611 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 611 round the loop and back to Luzzana.": "Segui i segnavia del sentiero 611 lungo tutto l’anello fino a tornare a Luzzana.",
   "Path 611 waymarks from Luzzana; back to Luzzana.": "Segnavia del sentiero 611 da Luzzana; ritorno a Luzzana.",

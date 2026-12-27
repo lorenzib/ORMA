@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-63-halsalm",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 430,
+    "highestPointM": 1228,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 47.601042,
+    "lng": 12.845735,
+    "label": "The car park at Gasthof Auzinger"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 809 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Halsalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Halsalm loop from Gasthof Auzinger": "Anello Halsalm da Gasthof Auzinger",
+    "The car park at Gasthof Auzinger": "Il parcheggio di Gasthof Auzinger",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 809 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 809 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze around Halsalm in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno a Halsalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

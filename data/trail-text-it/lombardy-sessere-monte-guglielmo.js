@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Sessere, Marone, where CAI path 393 starts": "Sessere, Marone, dove parte il sentiero CAI 393",
-  "Route map of Monte Guglielmo from Sessere: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sessere al Monte Guglielmo: il tracciato e la salita, disegnati da ORMA",
+  "A pointed stone monument tops a green grassy hill with rocky cliffs on one side": "Un monumento a punta in cima a un’altura erbosa con rocce ripide su un lato",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sessere (Marone), at about 1,170 m. The red and white signs for CAI path 393 start here.": "Parti da Sessere (Marone), a circa 1.170 m. Qui partono i segnavia bianco-rossi del sentiero CAI 393.",
   "Follow the signs for CAI path 393 past Croce di Marone, Baita Pernice, Malga Guglielmo di Sopra and Chiesetta Almici to Monte Guglielmo. Come back the same way.": "Segui i segnavia del sentiero CAI 393 passando per Croce di Marone, Baita Pernice, Malga Guglielmo di Sopra e Chiesetta Almici fino al Monte Guglielmo. Torna per la stessa via.",
   "CAI path 393 signs at Sessere; Croce di Marone; Baita Pernice; Malga Guglielmo di Sopra; Chiesetta Almici; Monte Guglielmo; back the same way.": "Segnavia del sentiero CAI 393 a Sessere; Croce di Marone; Baita Pernice; Malga Guglielmo di Sopra; Chiesetta Almici; Monte Guglielmo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Redentore monument on Monte Guglielmo, near the walk": "Il monumento al Redentore sul Monte Guglielmo, vicino al percorso"
 });

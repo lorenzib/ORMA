@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Baite dei Forni, Valfurva, where waymarked path 555 starts": "Baite dei Forni, Valfurva, dove parte il sentiero 555",
-  "Route map of Rifugio Pizzini-Frattola from Baite dei Forni: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Baite dei Forni al Rifugio Pizzini-Frattola: il tracciato e la salita, disegnati da ORMA",
+  "A pale brown cow grazes on a green slope with snowy peaks and glaciers behind": "Una mucca marrone chiaro pascola su un pendio verde con cime innevate e ghiacciai sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Baite dei Forni (Valfurva), at about 2,218 m. The red and white signs for waymarked path 555 start here.": "Parti dalle Baite dei Forni (Valfurva), a circa 2.218 m. Qui partono i segnavia bianco-rossi del sentiero 555.",
   "Follow the signs for waymarked path 555 past Battaglione Mondovì \"Agosto 1918\" to Rifugio Pizzini-Frattola. Come back the same way.": "Segui i segnavia del sentiero 555 passando per Battaglione Mondovì \"Agosto 1918\" fino al Rifugio Pizzini-Frattola. Torna per la stessa via.",
   "Waymarked path 555 signs at Baite dei Forni; Battaglione Mondovì \"Agosto 1918\"; Rifugio Pizzini-Frattola; back the same way.": "Segnavia del sentiero 555 alle Baite dei Forni; Battaglione Mondovì \"Agosto 1918\"; Rifugio Pizzini-Frattola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A cow on the pastures of Valfurva below the glaciers, near the walk": "Una mucca sui pascoli della Valfurva sotto i ghiacciai, vicino al percorso"
 });

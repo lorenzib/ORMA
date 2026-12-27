@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-di-san-prospero-round-sp14",
+  "generatedAt": "2026-12-25T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 14,
+    "ascentM": 525,
+    "highestPointM": 1242,
+    "expectedDuration": "4 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 44.347496,
+    "lng": 10.491974,
+    "label": "Chiesa di San Prospero, Villa Minozzo, where waymarked path SP14 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 100 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-25",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di San Prospero round": "Anello dalla Chiesa di San Prospero",
+    "Chiesa di San Prospero, Villa Minozzo, where waymarked path SP14 starts": "Chiesa di San Prospero, Villa Minozzo, dove parte il sentiero SP14",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 100 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

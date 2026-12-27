@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "poggio-bustone-osmcai-441-monte-ceresa",
   "name": "Monte Ceresa from Poggio Bustone",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:21:01.848Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.457Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 748822,
@@ -233,7 +233,7 @@
       "label": "Monte Ceresa from Poggio Bustone safety information",
       "url": "safety.json",
       "bytes": 1939,
-      "sha256": "eca160029b4c7160f700d21c95938da407dadf8243efd927cceae6d755358318"
+      "sha256": "b46cc63c94b03328ccf273b586097dbca48c46c2ba32e8d9e9b75789ed5607cc"
     }
   ]
 }

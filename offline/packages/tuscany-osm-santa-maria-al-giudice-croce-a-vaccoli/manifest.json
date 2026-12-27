@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli",
   "name": "Santa Maria al Giudice to Croce a Vaccoli",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T04:46:26.996Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.558Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 537973,
@@ -233,7 +233,7 @@
       "label": "Santa Maria al Giudice to Croce a Vaccoli safety information",
       "url": "safety.json",
       "bytes": 2109,
-      "sha256": "fe81cd27d4b5fcb88dcf066ecd4148d3ba120b8a43bf7b91787b26afe1e53040"
+      "sha256": "f033f901b19e0476cb949789531dc371de04685976fc219f7df6caf9ff14c127"
     }
   ]
 }

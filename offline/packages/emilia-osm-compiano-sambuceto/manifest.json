@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-compiano-sambuceto",
   "name": "Compiano to Sambuceto",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:48:11.271Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.249Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 562315,
@@ -233,7 +233,7 @@
       "label": "Compiano to Sambuceto safety information",
       "url": "safety.json",
       "bytes": 1858,
-      "sha256": "ee138655e2a550eb013d5bbc74a44a416a74fd77d0ff7977ffbf97fff6a0cd3c"
+      "sha256": "deb9906745c952adcda5e9b95b45a5e1ceb99e2e215229c658024f1f2821cad5"
     }
   ]
 }

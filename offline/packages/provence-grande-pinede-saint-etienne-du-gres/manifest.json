@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-grande-pinede-saint-etienne-du-gres",
   "name": "Grande pinède and Notre-Dame du Château loop from the Mas de Pommet",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:44:48.434Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.454Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 650342,
@@ -233,7 +233,7 @@
       "label": "Grande pinède and Notre-Dame du Château loop from the Mas de Pommet safety information",
       "url": "safety.json",
       "bytes": 3213,
-      "sha256": "7e06f13569680c678246423fc9681d86c325d800d971bd6db42df7a872914a29"
+      "sha256": "27481c2b16a173c4660d1f72d1903c35511a3568a571deb6ce641a182b32e79f"
     }
   ]
 }

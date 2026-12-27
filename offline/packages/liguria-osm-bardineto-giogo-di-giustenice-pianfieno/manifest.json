@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bardineto-giogo-di-giustenice-pianfieno",
   "name": "Bardineto to Giogo di Giustenice via Pianfieno",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:26:40.168Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.794Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 525052,
@@ -233,7 +233,7 @@
       "label": "Bardineto to Giogo di Giustenice via Pianfieno safety information",
       "url": "safety.json",
       "bytes": 2089,
-      "sha256": "a01d812c65591f020fdeedd4bbfca9eaf02cbe71e5bb6a1858e9bc7ae7cdd007"
+      "sha256": "c22550f016db64655d7273eb9a9e2514318bbf926377192143deba554f82baad"
     }
   ]
 }

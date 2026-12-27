@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "comelico-superiore-cai-bl151-col-dei-bagni",
   "name": "Col dei Bagni from Padola - Lago di Campo",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:00:41.564Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.850Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 245707,
@@ -233,7 +233,7 @@
       "label": "Col dei Bagni from Padola - Lago di Campo safety information",
       "url": "safety.json",
       "bytes": 1810,
-      "sha256": "ec6f16b1e2dd0eb69dc7edd2b3635e2cc11677aa1027dc7aee4eb02ea04655ee"
+      "sha256": "3c79627240221e2d28d08581b222483b2a9f713ac1bed7e484f8b74ef87b9f83"
     }
   ]
 }

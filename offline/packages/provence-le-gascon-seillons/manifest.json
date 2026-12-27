@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-le-gascon-seillons",
   "name": "Le Gascon and Vallon du Boucher loop from Seillons-Source-d’Argens",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:06:31.917Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.102Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 504680,
+  "packageBytes": 504603,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.49465,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Gascon and Vallon du Boucher loop from Seillons-Source-d’Argens safety information",
       "url": "safety.json",
-      "bytes": 3170,
-      "sha256": "35c0710a7ec83c49a2ffb9cef875ea6036edb0008718a5c307dcd21daf0e0693"
+      "bytes": 3093,
+      "sha256": "d3b9ce921fcc0cb0aaa7910c80773a28dc1b3a3aa4c856091561de2eac1a22a9"
     }
   ]
 }

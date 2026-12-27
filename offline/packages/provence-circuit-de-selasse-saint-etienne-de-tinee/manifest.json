@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-de-selasse-saint-etienne-de-tinee",
   "name": "Croix de Sélasse and Fournels loop from Saint-Étienne-de-Tinée",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T19:47:32.305Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.976Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 418175,
+  "packageBytes": 418176,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.25085,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Croix de Sélasse and Fournels loop from Saint-Étienne-de-Tinée safety information",
       "url": "safety.json",
-      "bytes": 3053,
-      "sha256": "929144074fa76b5b1a2c038f48de0c0028f055dfbb0f39ffa1eb093e0adda3ef"
+      "bytes": 3054,
+      "sha256": "fd4c1ae223a1ecfaae9812cd6c2b48a8f6b4c5e77d00ae940ac3ce069931f63a"
     }
   ]
 }

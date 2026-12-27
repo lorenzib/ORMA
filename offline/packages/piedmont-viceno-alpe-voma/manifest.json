@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-viceno-alpe-voma",
   "name": "Alpe Voma from Viceno",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:44:49.286Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.905Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 565251,
@@ -233,7 +233,7 @@
       "label": "Alpe Voma from Viceno safety information",
       "url": "safety.json",
       "bytes": 1972,
-      "sha256": "6d37b8c302243e61778b2fa556cb3e63463c031a260189cbe099ae890c0551cd"
+      "sha256": "0ababc729c07d07e3f00ed48ec19cb3d3c76eb6a1ff2910b82d0cc5051228c9d"
     }
   ]
 }

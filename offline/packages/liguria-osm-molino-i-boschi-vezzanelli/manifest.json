@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-molino-i-boschi-vezzanelli",
   "name": "Molino i Boschi to Vezzanelli",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:41:18.788Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.255Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 713582,
@@ -233,7 +233,7 @@
       "label": "Molino i Boschi to Vezzanelli safety information",
       "url": "safety.json",
       "bytes": 1592,
-      "sha256": "c5e05abbbcb0901d8162eb76a5fde7ed58bf4f7cb0d05beb81b7aa4ccf408a76"
+      "sha256": "6fff44001fde074fae0f0968fae2d747c6c6a995350fb95931db503b8d320ad3"
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-teppes-rouges-le-fay",
+  "distanceKm": 4.1,
+  "ascentM": 144,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1322
+    },
+    {
+      "km": 0.1,
+      "elev": 1319
+    },
+    {
+      "km": 0.3,
+      "elev": 1351
+    },
+    {
+      "km": 0.6,
+      "elev": 1400
+    },
+    {
+      "km": 1,
+      "elev": 1431
+    },
+    {
+      "km": 1.2,
+      "elev": 1433
+    },
+    {
+      "km": 1.6,
+      "elev": 1438
+    },
+    {
+      "km": 1.9,
+      "elev": 1462
+    },
+    {
+      "km": 2,
+      "elev": 1474
+    },
+    {
+      "km": 2.2,
+      "elev": 1462
+    },
+    {
+      "km": 2.4,
+      "elev": 1443
+    },
+    {
+      "km": 2.7,
+      "elev": 1434
+    },
+    {
+      "km": 3.1,
+      "elev": 1428
+    },
+    {
+      "km": 3.4,
+      "elev": 1416
+    },
+    {
+      "km": 3.7,
+      "elev": 1354
+    },
+    {
+      "km": 4,
+      "elev": 1323
+    },
+    {
+      "km": 4.1,
+      "elev": 1322
+    }
+  ]
+}

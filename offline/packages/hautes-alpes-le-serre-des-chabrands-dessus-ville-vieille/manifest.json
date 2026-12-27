@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-serre-des-chabrands-dessus-ville-vieille",
   "name": "Dessus Ville-Vieille from Le Serre des Chabrands",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:34.633Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.761Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 299498,
+  "packageBytes": 299499,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.73628,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dessus Ville-Vieille from Le Serre des Chabrands safety information",
       "url": "safety.json",
-      "bytes": 1855,
-      "sha256": "cc443d3918ca28de767f6921ed31967e4579885c6ea5cf5f80bc02c5159f5e81"
+      "bytes": 1856,
+      "sha256": "c9b34d75286c07c938384d184898a87ec71240806b17c2591bcd7e0fa4da6e96"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-recursone-vigolo-punta-del-bert",
   "name": "Recursone (Vigolo) to Punta del Bert",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:16:28.439Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.964Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 456800,
@@ -233,7 +233,7 @@
       "label": "Recursone (Vigolo) to Punta del Bert safety information",
       "url": "safety.json",
       "bytes": 1639,
-      "sha256": "e595f4ff9e783ebc80deb932c05b77c27ebc61cfaaf391a5e7e09fbab1514bfe"
+      "sha256": "7d788e69e2eaf9d0c29dd6f815dc2115e6f86b61e17effb3dd55f3f9764185b1"
     }
   ]
 }

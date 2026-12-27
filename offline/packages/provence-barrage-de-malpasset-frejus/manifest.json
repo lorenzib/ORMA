@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-barrage-de-malpasset-frejus",
   "name": "Barrage de Malpasset loop from the A8 car park, Fréjus",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T22:06:20.719Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.069Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 273909,
+  "packageBytes": 273910,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.50068,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Barrage de Malpasset loop from the A8 car park, Fréjus safety information",
       "url": "safety.json",
-      "bytes": 3004,
-      "sha256": "2992bbf5020d53e1c1121173bf6ab69ba619c97d0e5c8dbe4978ea3d2ffee762"
+      "bytes": 3005,
+      "sha256": "37671e35fc25ec6516632797c37ea224647c9edf5c85f071b1de75b82fc38336"
     }
   ]
 }

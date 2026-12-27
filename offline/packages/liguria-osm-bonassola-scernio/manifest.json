@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bonassola-scernio",
   "name": "Bonassola to Scernio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:37:12.816Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.144Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 607753,
@@ -233,7 +233,7 @@
       "label": "Bonassola to Scernio safety information",
       "url": "safety.json",
       "bytes": 1550,
-      "sha256": "974e8c7e2e30829b33aa56bcbca8cd1652893995f7315af07743721a4e8ebca9"
+      "sha256": "8f4dd672b26dd29ff2a4d553756e1d4845c2a549db8a4ba547a380ba334a6a4a"
     }
   ]
 }

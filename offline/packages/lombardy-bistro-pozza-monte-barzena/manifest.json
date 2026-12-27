@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bistro-pozza-monte-barzena",
   "name": "Pozza Monte Barzena from Bistro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:18.482Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.180Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 422393,
+  "packageBytes": 422394,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80559,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pozza Monte Barzena from Bistro safety information",
       "url": "safety.json",
-      "bytes": 1709,
-      "sha256": "0551b30c9265fc513f387ca16297fe42c5595397639219719d1e75c5787a1faa"
+      "bytes": 1710,
+      "sha256": "16b897e7c690b6fed1ac0f7f3feee80e7287910502c7afa785e0c8d53d1d2521"
     }
   ]
 }

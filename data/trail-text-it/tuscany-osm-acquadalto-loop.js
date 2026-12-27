@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.6 km of the loop is on quiet lanes: keep your dog close where cars may pass": "Circa 3,6 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Acquadalto, where path 40 starts": "Acquadalto, dove parte il sentiero 40",
-  "Route map of Acquadalto loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Acquadalto: il tracciato e la salita, disegnati da ORMA",
+  "An old stone house stands on a grassy slope beside a footpath, with bare trees and mountains behind": "Una vecchia casa in pietra su un pendio erboso accanto a un sentiero, con alberi spogli e monti sullo sfondo",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Acquadalto. Path 40 starts here: follow its red and white waymarks.": "Parti da Acquadalto. Il sentiero 40 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 40 round the loop and back to Acquadalto.": "Segui i segnavia del sentiero 40 lungo tutto l’anello fino a tornare ad Acquadalto.",
   "Path 40 waymarks from Acquadalto; back to Acquadalto.": "Segnavia del sentiero 40 da Acquadalto; ritorno ad Acquadalto.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An old stone house on the hillside at Palazzuolo sul Senio, near the walk": "Una vecchia casa in pietra sul pendio a Palazzuolo sul Senio, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-carvanno-passo-del-cul-loop",
   "name": "Passo del Cul loop from Carvanno",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:50:14.129Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.906Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 577198,
+  "packageBytes": 577124,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.67131,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Cul loop from Carvanno safety information",
       "url": "safety.json",
-      "bytes": 1750,
-      "sha256": "4c497a3f2b64e26bd11aeb08096d0d06b0b288ca7b6b7ee0ad194b3050ae89c8"
+      "bytes": 1676,
+      "sha256": "90c1f4a7eaf1da4f7fc350a03fb5bf7d8f693c1e9866171b04cd2b2b05b2c304"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pettorano-sul-gizio-osmcai-t5-fonte-pacile",
   "name": "Fonte Pacile from Stazione di Pettorano sul Gizio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:47:28.488Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.965Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 826762,
+  "packageBytes": 826393,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.97096,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fonte Pacile from Stazione di Pettorano sul Gizio safety information",
       "url": "safety.json",
-      "bytes": 2392,
-      "sha256": "118153759ad8f44aedb9e30fab99b0b5d8f68139ebf18009a155755a4784e036"
+      "bytes": 2023,
+      "sha256": "1015d3e280c7d4342542011aa6394bce7287f45511d15474641dfa59fefaa13b"
     }
   ]
 }

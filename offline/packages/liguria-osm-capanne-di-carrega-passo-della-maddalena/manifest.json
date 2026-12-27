@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-capanne-di-carrega-passo-della-maddalena",
   "name": "Capanne di Carrega to Passo della Maddalena",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:03:49.580Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.563Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 404139,
@@ -233,7 +233,7 @@
       "label": "Capanne di Carrega to Passo della Maddalena safety information",
       "url": "safety.json",
       "bytes": 1659,
-      "sha256": "55f8c1482c30d93db66ff8928b5045eaffec47065f68c21d8703745b709f0eaf"
+      "sha256": "a20afcbc3021cc0ab9a8107ad6b526b89fc90785f8cfcdfbf7bf4cd49a62e876"
     }
   ]
 }

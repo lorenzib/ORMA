@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-glenats-les-ailes",
   "name": "Les Ailes from Les Glénats",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:03:18.376Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.326Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 243494,
@@ -233,7 +233,7 @@
       "label": "Les Ailes from Les Glénats safety information",
       "url": "safety.json",
       "bytes": 1643,
-      "sha256": "3b059c7380a62230eadf6132e76cc45fbf88a106c023f161fda4184d7a171bdd"
+      "sha256": "c6e2aee9cdfee4d95a4393bf87660c68dfabf767754f4c9b2ce1384315cae4ad"
     }
   ]
 }

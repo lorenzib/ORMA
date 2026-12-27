@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-col-de-la-madeleine-sommet-madeleine",
+  "distanceKm": 3.3,
+  "ascentM": 177,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1987
+    },
+    {
+      "km": 0.3,
+      "elev": 2013
+    },
+    {
+      "km": 0.5,
+      "elev": 2057
+    },
+    {
+      "km": 0.8,
+      "elev": 2077
+    },
+    {
+      "km": 1,
+      "elev": 2079
+    },
+    {
+      "km": 1.2,
+      "elev": 2106
+    },
+    {
+      "km": 1.5,
+      "elev": 2148
+    },
+    {
+      "km": 1.6,
+      "elev": 2167
+    },
+    {
+      "km": 1.7,
+      "elev": 2154
+    },
+    {
+      "km": 2,
+      "elev": 2106
+    },
+    {
+      "km": 2.2,
+      "elev": 2081
+    },
+    {
+      "km": 2.5,
+      "elev": 2077
+    },
+    {
+      "km": 2.7,
+      "elev": 2060
+    },
+    {
+      "km": 3,
+      "elev": 2018
+    },
+    {
+      "km": 3.2,
+      "elev": 1988
+    },
+    {
+      "km": 3.3,
+      "elev": 1987
+    }
+  ]
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Stabioli, Macugnaga, where waymarked path B30 starts": "Stabioli, Macugnaga, dove parte il sentiero B30",
-  "Route map of Chiesa della Beata Vergine della Neve from Stabioli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stabioli alla Chiesa della Beata Vergine della Neve: il tracciato e la salita, disegnati da ORMA",
+  "Old stone houses with slab roofs stand on a grassy slope above a mountain valley.": "Vecchie case in pietra con tetti in piode su un pendio erboso sopra una valle alpina.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Stabioli (Macugnaga), at about 1,001 m. The red and white signs for waymarked path B30 start here.": "Parti da Stabioli (Macugnaga), a circa 1.001 m. Qui partono i segnavia bianco-rossi del sentiero B30.",
   "Follow the signs for waymarked path B30 past Oratorio di San Bartolomeo - Stabioli to Chiesa della Beata Vergine della Neve. Come back the same way.": "Segui i segnavia del sentiero B30 passando per Oratorio di San Bartolomeo - Stabioli fino alla Chiesa della Beata Vergine della Neve. Torna per la stessa via.",
   "Waymarked path B30 signs at Stabioli; Oratorio di San Bartolomeo - Stabioli; Chiesa della Beata Vergine della Neve; back the same way.": "Segnavia del sentiero B30 a Stabioli; Oratorio di San Bartolomeo - Stabioli; Chiesa della Beata Vergine della Neve; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Stabioli, where the walk starts": "La frazione di Stabioli, dove parte il percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bavastrelli-monte-antola",
   "name": "Bavastrelli to Monte Antola",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:10:14.381Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.943Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 523413,
@@ -233,7 +233,7 @@
       "label": "Bavastrelli to Monte Antola safety information",
       "url": "safety.json",
       "bytes": 2036,
-      "sha256": "6d87e254f34a46c70a7bf8c1c8e2c8d8a2a319d7d037609d731b4afc535ca02a"
+      "sha256": "7db9aee21b7236af8c8eb80efaf7c1d7d3b98a42808ab23e1884e5825a3f0422"
     }
   ]
 }

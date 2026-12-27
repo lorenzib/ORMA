@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 8.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 8,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Cimate di Rave, Frontone, where CAI path VP starts": "Cimate di Rave, Frontone, dove parte il sentiero CAI VP",
-  "Route map of Serra Sant'Abbondio from Cimate di Rave: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cimate di Rave a Serra Sant'Abbondio: il tracciato e la salita, disegnati da ORMA",
+  "Green wooded mountains rise beyond a bend in a quiet lane under a blue sky with clouds.": "Montagne verdi e boscose oltre la curva di una stradina tranquilla, sotto un cielo azzurro con nuvole.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Cimate di Rave (Frontone), at about 810 m. The red and white signs for CAI path VP start here.": "Parti da Cimate di Rave (Frontone), a circa 810 m. Qui partono i segnavia bianco-rossi del sentiero CAI VP.",
   "Follow the signs for CAI path VP past Rifugio della Gingualdese and Monte Mura to Serra Sant'Abbondio. Come back the same way.": "Segui i segnavia del sentiero CAI VP passando per Rifugio della Gingualdese e Monte Mura fino a Serra Sant'Abbondio. Torna per la stessa via.",
   "CAI path VP signs at Cimate di Rave; Rifugio della Gingualdese; Monte Mura; Serra Sant'Abbondio; back the same way.": "Segnavia del sentiero CAI VP a Cimate di Rave; Rifugio della Gingualdese; Monte Mura; Serra Sant'Abbondio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lower slopes of Monte Strega, near the walk": "Le propaggini del Monte Strega, vicino al percorso"
 });

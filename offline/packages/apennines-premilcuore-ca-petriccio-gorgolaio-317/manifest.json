@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-premilcuore-ca-petriccio-gorgolaio-317",
   "name": "Ca' Petriccio - Gorgolaio from Premilcuore",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T14:44:26.551Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.963Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 655588,
+  "packageBytes": 655514,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.94789,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ca' Petriccio - Gorgolaio from Premilcuore safety information",
       "url": "safety.json",
-      "bytes": 1730,
-      "sha256": "1111c9fab8687d110ec2edf12ddddaa334b415b026a919b569b84839e1400a03"
+      "bytes": 1656,
+      "sha256": "c0ec314061785a1c89e2cbeaa684a067fd0f5776b4416d17afe4706bb50ccca1"
     }
   ]
 }

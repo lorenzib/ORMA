@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-luzzana-loop",
   "name": "Luzzana loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:57:47.212Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.887Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 626037,
@@ -233,7 +233,7 @@
       "label": "Luzzana loop safety information",
       "url": "safety.json",
       "bytes": 2301,
-      "sha256": "d3b3ad4188ed7995e463cf48b8e446bcf212571d939662f5309b8621367241c8"
+      "sha256": "e42b13c7b9ad2a2cfa8bc52b026dfc2dc94671c1ff751160a8bfd4212ce06c73"
     }
   ]
 }

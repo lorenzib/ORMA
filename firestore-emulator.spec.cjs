@@ -932,4 +932,29 @@ describe('moderation queue and audit trail', () => {
     await assertFails(getDoc(doc(moderatorDb("moderator-1"), "productEvents/event-1")));
     await assertFails(deleteDoc(doc(moderatorDb("moderator-1"), "productEvents/event-1")));
   });
+
+  test('photo requests are written by moderators only, and a ready photo needs its terms', async () => {
+    const at = id => `backofficePhotoRequests/${id}`;
+    const request = (uid, overrides = {}) => ({
+      contractVersion: '1.0.0', type: 'photo-request', trailId: 'lago-carezza', trailName: 'Lago di Carezza',
+      status: 'claimed', licence: '', photoUrl: '', credit: '', note: '',
+      updatedAt: serverTimestamp(), updatedBy: uid, publicMutationAllowed: false, ...overrides,
+    });
+    const moderator = moderatorDb('moderator-1');
+    const ref = doc(moderator, at('lago-carezza'));
+    await assertSucceeds(setDoc(ref, request('moderator-1')));
+    await assertSucceeds(setDoc(doc(moderatorDb('moderator-2'), at('lago-carezza')), request('moderator-2', {
+      status: 'photo-ready', licence: 'cc-by', photoUrl: 'https://example.org/a.jpg', credit: 'A. Walker' })));
+    await assertSucceeds(getDocs(collection(moderator, 'backofficePhotoRequests')));
+    for(const overrides of [
+      { status: 'photo-ready' },
+      { status: 'photo-ready', licence: 'cc-by', photoUrl: 'https://example.org/a.jpg' },
+      { photoUrl: 'javascript:alert(1)' }, { status: 'published' }, { licence: 'all-rights-reserved' },
+      { trailId: 'another-walk' }, { updatedBy: 'someone-else' }, { publicMutationAllowed: true }, { extra: 1 },
+    ]) await assertFails(setDoc(ref, request('moderator-1', overrides)));
+    await assertFails(deleteDoc(ref));
+    const visitor = contributorDb('visitor-1');
+    await assertFails(getDoc(doc(visitor, at('lago-carezza'))));
+    await assertFails(setDoc(doc(visitor, at('lago-carezza')), request('visitor-1')));
+  });
 });

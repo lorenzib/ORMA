@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-certosa-di-calci-prato-a-giovo",
   "name": "Certosa di Calci to Prato a Giovo",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:28:48.770Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.429Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 635178,
+  "packageBytes": 635531,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.71467,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Certosa di Calci to Prato a Giovo safety information",
       "url": "safety.json",
-      "bytes": 1607,
-      "sha256": "7574041635c3ed950a2f106ac6ec32011ef836990e3779230da9e9e5f52ab0cc"
+      "bytes": 1960,
+      "sha256": "4aff27a9f4d39a67201c67d366b1a74faf95af703d4941bcc2dd77916ebd22c7"
     }
   ]
 }

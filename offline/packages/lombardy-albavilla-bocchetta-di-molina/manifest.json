@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-albavilla-bocchetta-di-molina",
   "name": "Bocchetta di Molina from Albavilla",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:20:51.787Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.657Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 961777,
+  "packageBytes": 961778,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79991,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Molina from Albavilla safety information",
       "url": "safety.json",
-      "bytes": 1622,
-      "sha256": "fa12746c859b2f8aad6b63a13fe3b6ba72578d927e789907ee0d2aca736f9e06"
+      "bytes": 1623,
+      "sha256": "4355fa260a5e94bd8465b508937019d13ab4c7097ea3aca79482e55e0be08dec"
     }
   ]
 }

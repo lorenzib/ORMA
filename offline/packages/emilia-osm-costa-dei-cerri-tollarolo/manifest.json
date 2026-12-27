@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-costa-dei-cerri-tollarolo",
   "name": "Costa dei Cerri to Tollarolo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:38.158Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.413Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 222513,
@@ -233,7 +233,7 @@
       "label": "Costa dei Cerri to Tollarolo safety information",
       "url": "safety.json",
       "bytes": 1585,
-      "sha256": "244cacc0a2e14de25906c5372f74fee24f7a49b99d21e90ecf892e178c9702ea"
+      "sha256": "2e7bb4d039146f28c435cba2303f68f3e5b7dde1c4d009f682a71a3d65b39bb3"
     }
   ]
 }

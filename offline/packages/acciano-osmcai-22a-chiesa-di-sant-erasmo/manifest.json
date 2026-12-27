@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "acciano-osmcai-22a-chiesa-di-sant-erasmo",
   "name": "Chiesa di Sant'Erasmo from Roccapreturo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:24:21.712Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.497Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 440199,
+  "packageBytes": 440200,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.19279,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Erasmo from Roccapreturo safety information",
       "url": "safety.json",
-      "bytes": 2440,
-      "sha256": "c592a77ac2e411786586e094f4181203e204dec4b40df80fda5efa6a8af03744"
+      "bytes": 2441,
+      "sha256": "6625c00d3ce7b1aad6980edc7d034301d185c690b455ee3cb73251c8d0a03303"
     }
   ]
 }

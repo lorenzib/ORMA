@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "norma-osmcai-701-monte-lupone",
   "name": "Monte Lupone from Selva di Cori",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:10:20.671Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.236Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 394382,
@@ -233,7 +233,7 @@
       "label": "Monte Lupone from Selva di Cori safety information",
       "url": "safety.json",
       "bytes": 1693,
-      "sha256": "f063652618094781e2af5e11bce4ef302a1b1a94b9eba59fe87a527bc4a75257"
+      "sha256": "25412311dec56e44c783e9ddd1d835e0184cb8061604a90d48fccf801a657d70"
     }
   ]
 }

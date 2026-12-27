@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-baisse-de-patronel-piste-de-tardei",
   "name": "Baisse de Patronel from the Piste de Tardei",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:43:10.220Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.193Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 295108,
@@ -233,7 +233,7 @@
       "label": "Baisse de Patronel from the Piste de Tardei safety information",
       "url": "safety.json",
       "bytes": 2604,
-      "sha256": "e24b7fbc0a7da877bcc4bcbbb88d5971853253384df0a6199e8dd0719bbd7037"
+      "sha256": "25f461dbc0ef0b34c3ec66a82e0a33803b45a62dff8ffa319041eb2d2501425a"
     }
   ]
 }

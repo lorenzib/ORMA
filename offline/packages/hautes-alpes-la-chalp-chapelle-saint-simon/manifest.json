@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-chalp-chapelle-saint-simon",
   "name": "Chapelle Saint-Simon from La Chalp",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:00:18.242Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.289Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 387288,
+  "packageBytes": 387289,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.70755,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chapelle Saint-Simon from La Chalp safety information",
       "url": "safety.json",
-      "bytes": 1739,
-      "sha256": "be5ad1864c65a578028022ffe859fcec7047ae357193e3ac6eed71edb66672a7"
+      "bytes": 1740,
+      "sha256": "fd131276b258582644185354d3a39e7206d6e137d1ac8d972f9ccc2569763670"
     }
   ]
 }

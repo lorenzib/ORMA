@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "san-giovanni-di-fassa-sen-jan-sat-e548-rifugio-roda-di-vael",
   "name": "Rifugio Roda di Vael from Parcheggio Valate",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:08:54.761Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.762Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 407449,
@@ -233,7 +233,7 @@
       "label": "Rifugio Roda di Vael from Parcheggio Valate safety information",
       "url": "safety.json",
       "bytes": 2594,
-      "sha256": "27fe3b7fb00cc60c9b67f4057c66b62eb81560ffcdaa116cdc01e3ec88823397"
+      "sha256": "466429fe5d2cb7a3caa3b9cb69751882908c1c6bd73b52c93161e84aa51db150"
     }
   ]
 }

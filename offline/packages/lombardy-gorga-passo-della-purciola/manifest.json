@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gorga-passo-della-purciola",
   "name": "Passo della Purciola from Gorga",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:45:40.657Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.563Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 361777,
+  "packageBytes": 361704,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7044,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo della Purciola from Gorga safety information",
       "url": "safety.json",
-      "bytes": 1762,
-      "sha256": "52fa9722d2390ca7036027103875bf554cb81ba92aaa5cb32d67ca50bbbdf7e5"
+      "bytes": 1689,
+      "sha256": "a78c34978ccc578251556463f930a758b131730544274478f23dfa9e8b1b4ca8"
     }
   ]
 }

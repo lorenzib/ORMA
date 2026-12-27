@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-avale-agro-dentro",
   "name": "Agro dentro from Avale",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:46.994Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.622Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 274144,
+  "packageBytes": 274145,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21188,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Agro dentro from Avale safety information",
       "url": "safety.json",
-      "bytes": 2014,
-      "sha256": "0be9d16783dbd9532b4857ff21c935f33c59166f352760b37dfc1d23896074e6"
+      "bytes": 2015,
+      "sha256": "3555f71b9bdfb42c871c6042079dadd94114278f4eed255fa5f53e0be14a4759"
     }
   ]
 }

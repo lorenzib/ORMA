@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-meire-di-fiour-meira-grangia-garnieri",
-  "name": "Meira Grangia Garnieri from Meire di Fiour",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:01.832Z",
+  "name": "Rifugio Meira Garneri to the path U42 junction",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.791Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 237238,
+  "packageBytes": 237284,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.55257,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Meira Grangia Garnieri from Meire di Fiour OSM offline map",
+      "label": "Rifugio Meira Garneri to the path U42 junction OSM offline map",
       "url": "map.svg",
-      "bytes": 80576,
-      "sha256": "141202ae66071d7770fd9e716e605494b92b93d89352f503ea63864fa26ceb74"
+      "bytes": 80584,
+      "sha256": "7de5aae80fd3affac734d643db742e410d4e230e2b4603114a45a8e2107ce66a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Meira Grangia Garnieri from Meire di Fiour route",
+      "label": "Rifugio Meira Garneri to the path U42 junction route",
       "url": "route.geojson",
-      "bytes": 12605,
-      "sha256": "f2636e71a4f55a3ad575993b67a77b91047140a77b54bb49ecb4c7abe0d6e512"
+      "bytes": 12609,
+      "sha256": "5b8bb11a05955dfe85687a66fab1c70a48973243e8b463facb91c2e46d5c7e6b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Meira Grangia Garnieri from Meire di Fiour routable footpath corridor",
+      "label": "Rifugio Meira Garneri to the path U42 junction routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 19810,
       "sha256": "a69b4a96d392601893fc52bf136085448da388f309917b85aaac930739de5e03"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Meira Grangia Garnieri from Meire di Fiour stored route elevation profile",
+      "label": "Rifugio Meira Garneri to the path U42 junction stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 910,
       "sha256": "427e817a81a51e9a92dbd1073ccbab983ec7dc87223dd68d6628bc76c61056fb"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Meira Grangia Garnieri from Meire di Fiour safety information",
+      "label": "Rifugio Meira Garneri to the path U42 junction safety information",
       "url": "safety.json",
-      "bytes": 2104,
-      "sha256": "c201a465af6ebc99e8d53af1147ce2f2ed8532d82aeea584a4b5f973cd1a3e4b"
+      "bytes": 2138,
+      "sha256": "a090308bace1c740db285d5a2f22c1b51982f7940b45dd6426d12f7a23db73eb"
     }
   ]
 }

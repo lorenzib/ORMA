@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-les-combes-plan-bry",
   "name": "Plan Bry from Les Combes",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:54:42.669Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.920Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 820702,
+  "packageBytes": 820703,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66436,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Plan Bry from Les Combes safety information",
       "url": "safety.json",
-      "bytes": 2176,
-      "sha256": "f12675e1ea16eefd62f64fc7d2135a9ab231f2cca5d4d7be0b368f3fb1807f61"
+      "bytes": 2177,
+      "sha256": "6723399245b528da6dedc87af78c8b11dfa753ede63f8d1f3a5dc88b92293c05"
     }
   ]
 }

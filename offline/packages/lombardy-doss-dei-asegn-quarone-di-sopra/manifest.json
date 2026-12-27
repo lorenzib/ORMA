@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-doss-dei-asegn-quarone-di-sopra",
   "name": "Quarone di Sopra from Doss dei Asegn",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:28.207Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.192Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 557501,
+  "packageBytes": 557428,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6126,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Quarone di Sopra from Doss dei Asegn safety information",
       "url": "safety.json",
-      "bytes": 1784,
-      "sha256": "7d0369b219368bdff983b2db67bb740073ca4f0a6cb61ed1e9a54fb670d22cfa"
+      "bytes": 1711,
+      "sha256": "9cd09d7280cf70cfa4cbf1b61acad5e1b3b7cfa359f65cbd55abfb5f82ae90db"
     }
   ]
 }

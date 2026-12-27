@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-deviscio-chiesa-di-san-giovanni-battista",
   "name": "Chiesa di San Giovanni Battista from Deviscio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:54.787Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.509Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 525266,
+  "packageBytes": 525193,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84678,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Giovanni Battista from Deviscio safety information",
       "url": "safety.json",
-      "bytes": 1748,
-      "sha256": "16214042598780f1b9a3a405ae6ecf572590a3f4a608b79b2e3b0f33ddbc8644"
+      "bytes": 1675,
+      "sha256": "f98c439cbab453ab48f8e738ab092173cf0801938909484a0a382fc8abac9930"
     }
   ]
 }

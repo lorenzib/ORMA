@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "claut-cai-901-ricovero-casera-feron",
   "name": "Ricovero Casera Feron from Ponte Feron",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:33:46.411Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.575Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 390438,
@@ -233,7 +233,7 @@
       "label": "Ricovero Casera Feron from Ponte Feron safety information",
       "url": "safety.json",
       "bytes": 2527,
-      "sha256": "3be84e3eea54cda42a22da1e73ab40d7b88be17db3ebad115d264c7add43f561"
+      "sha256": "9f018edc97c1249eb6c6cf1a4dec7ec8c506eadf5ed126fba502ed3cd5e76fcd"
     }
   ]
 }

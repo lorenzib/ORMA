@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-orellette-dessus-le-bannier",
   "name": "Le Bannier from Orellette-Dessus",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:30.637Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.792Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 367244,
+  "packageBytes": 367243,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.20995,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Bannier from Orellette-Dessus safety information",
       "url": "safety.json",
-      "bytes": 2276,
-      "sha256": "242fc59c488078236e719ac53aa8b5c5bd1775eb6fdaf6ad502b0a4c49640eb8"
+      "bytes": 2275,
+      "sha256": "476fa4c7ab9dc14ab51fcff6d8619c6410783d302d97d90acf0d363a7d41071e"
     }
   ]
 }

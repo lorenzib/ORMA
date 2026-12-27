@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ceppo-rosso-alpe-di-carella",
   "name": "Alpe di Carella from Ceppo Rosso",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:57.716Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 662881,
+  "packageBytes": 662808,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82383,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe di Carella from Ceppo Rosso safety information",
       "url": "safety.json",
-      "bytes": 1751,
-      "sha256": "a441d9cb0deaaf9b310c8e7706af99a69b8d2a0bef7182cd08378b18face0b35"
+      "bytes": 1678,
+      "sha256": "13a0e1050701785b4a70daf747c9ab22b1de32b61e9c39c4aa97dcab1df8a661"
     }
   ]
 }

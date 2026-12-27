@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-garde-from-la-douay",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 149,
+    "highestPointM": 912,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 46.052832,
+    "lng": 7.149976,
+    "label": "La Douay, Orsières, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Garde from La Douay": "Da La Douay a La Garde",
+    "La Douay, Orsières, where the waymarked path starts": "La Douay, Orsières, dove parte il sentiero segnato",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

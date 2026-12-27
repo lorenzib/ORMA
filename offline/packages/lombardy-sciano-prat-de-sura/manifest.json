@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sciano-prat-de-sura",
   "name": "Prat de Sura from Sciano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:29:08.063Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.431Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 370553,
+  "packageBytes": 370480,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88735,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prat de Sura from Sciano safety information",
       "url": "safety.json",
-      "bytes": 1662,
-      "sha256": "0465b324e11fe70ba78b9d250fc1cdc5dbf9c3f9fba3edab681a85cab8847e93"
+      "bytes": 1589,
+      "sha256": "865db1d3ce335a2c8e1542220d9cd9759cc10ea874db4a27f28b43a32063b6e7"
     }
   ]
 }

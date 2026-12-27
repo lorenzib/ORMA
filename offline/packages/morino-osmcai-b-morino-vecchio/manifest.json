@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "morino-osmcai-b-morino-vecchio",
   "name": "Morino Vecchio from Pian Sacramento",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:44:58.278Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.932Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 440997,
@@ -233,7 +233,7 @@
       "label": "Morino Vecchio from Pian Sacramento safety information",
       "url": "safety.json",
       "bytes": 2032,
-      "sha256": "cfb4beda8dec02df2a1becf29707ab3f300899863448d1cd56df084979e09996"
+      "sha256": "39785af300d5c4e0146ddd031ba9c71e1ecb02ec64f48275229d9304916a5097"
     }
   ]
 }

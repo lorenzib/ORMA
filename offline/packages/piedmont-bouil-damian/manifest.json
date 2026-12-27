@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-bouil-damian",
-  "name": "Damian from Bouil",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:36:40.342Z",
+  "name": "Ruhà from Bouil",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.779Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 454728,
+  "packageBytes": 454724,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.37341,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Damian from Bouil OSM offline map",
+      "label": "Ruhà from Bouil OSM offline map",
       "url": "map.svg",
-      "bytes": 154124,
-      "sha256": "8873ab1e13ba4f171505eea472605646c8d413ec94668682116b0b8adaf35d20"
+      "bytes": 154122,
+      "sha256": "339039ddd698e3e90d6df8cf85fd6c65113e3e8c210a173e4a612319a38b1b76"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Damian from Bouil route",
+      "label": "Ruhà from Bouil route",
       "url": "route.geojson",
-      "bytes": 94550,
-      "sha256": "2427b3f03e40f8d95645559e395bbb0120e52944977978d4ded6602cc95c8817"
+      "bytes": 94549,
+      "sha256": "2e81232d63a018bf8ba4e2123e7aa5cd66e1ad9472600bf123470b3ebc368a57"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Damian from Bouil routable footpath corridor",
+      "label": "Ruhà from Bouil routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 82226,
       "sha256": "a75c19a6778b7afb337319d6531440df94c3942896b05b9a904e730b9e1306e6"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Damian from Bouil stored route elevation profile",
+      "label": "Ruhà from Bouil stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 983,
       "sha256": "0cf27907c210128a0f04c84471c3fbc9e324f6dcfa071930a1be4c4b69cdc803"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Damian from Bouil safety information",
+      "label": "Ruhà from Bouil safety information",
       "url": "safety.json",
-      "bytes": 1612,
-      "sha256": "ed9d6e682f1fc65ee1097741cdb94a9db9333f572166b8719f04e1be472bec22"
+      "bytes": 1611,
+      "sha256": "a38cdce5c8b34555b611e6aad440477c440e92c2ef514d4137b72afaa3d87d85"
     }
   ]
 }

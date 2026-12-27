@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Campigno, where path 523 starts": "Campigno, dove parte il sentiero 523",
-  "Route map of Campigno to Taglio della Regina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campigno a Taglio della Regina: il tracciato e la salita, disegnati da ORMA",
+  "Bare, layered slopes and rounded ridges stand under a clear blue sky.": "Pendii spogli a strati e crinali arrotondati sotto un cielo azzurro e limpido.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Campigno. Path 523 starts here: follow its red and white waymarks.": "Parti da Campigno. Il sentiero 523 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 523 to Taglio della Regina. Come back the same way.": "Segui i segnavia del sentiero 523 fino a Taglio della Regina. Torna per la stessa via.",
   "Path 523 waymarks from Campigno; Taglio della Regina; back the same way.": "Segnavia del sentiero 523 da Campigno; Taglio della Regina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Scalelle ridges, near the walk": "I crinali delle Scalelle, vicino al percorso"
 });

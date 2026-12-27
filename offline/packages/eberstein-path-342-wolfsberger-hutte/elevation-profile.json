@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eberstein-path-342-wolfsberger-hutte",
+  "distanceKm": 7.1,
+  "ascentM": 439,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1488
+    },
+    {
+      "km": 0.6,
+      "elev": 1548
+    },
+    {
+      "km": 1.1,
+      "elev": 1570
+    },
+    {
+      "km": 1.6,
+      "elev": 1659
+    },
+    {
+      "km": 2.2,
+      "elev": 1781
+    },
+    {
+      "km": 2.7,
+      "elev": 1873
+    },
+    {
+      "km": 2.9,
+      "elev": 1878
+    },
+    {
+      "km": 3.3,
+      "elev": 1853
+    },
+    {
+      "km": 3.7,
+      "elev": 1841
+    },
+    {
+      "km": 4.2,
+      "elev": 1878
+    },
+    {
+      "km": 4.8,
+      "elev": 1795
+    },
+    {
+      "km": 5.3,
+      "elev": 1684
+    },
+    {
+      "km": 5.8,
+      "elev": 1580
+    },
+    {
+      "km": 6.4,
+      "elev": 1550
+    },
+    {
+      "km": 6.9,
+      "elev": 1505
+    },
+    {
+      "km": 7.1,
+      "elev": 1488
+    }
+  ]
+}

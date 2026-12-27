@@ -10,7 +10,7 @@
     "highestPointM": 1667,
     "expectedDuration": "4 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 40
   },
   "trailhead": {
     "lat": 44.133553,
@@ -20,6 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 1.5 km of path 288 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +43,7 @@
   "textIt": {
     "Il Melo (Località Casetta) to Monte Lancino": "Dal Melo (Località Casetta) al Monte Lancino",
     "Il Melo (Località Casetta), where path 288 starts": "Il Melo (Località Casetta), dove parte il sentiero 288",
-    "About 1.5 km of path 288 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,5 km del sentiero 288 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+    "About 1.5 km of path 288 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,5 km del sentiero 288 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

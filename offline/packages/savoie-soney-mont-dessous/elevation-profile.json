@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-soney-mont-dessous",
+  "distanceKm": 3.5,
+  "ascentM": 201,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 432
+    },
+    {
+      "km": 0.3,
+      "elev": 455
+    },
+    {
+      "km": 0.6,
+      "elev": 482
+    },
+    {
+      "km": 0.8,
+      "elev": 515
+    },
+    {
+      "km": 1.1,
+      "elev": 560
+    },
+    {
+      "km": 1.4,
+      "elev": 577
+    },
+    {
+      "km": 1.6,
+      "elev": 620
+    },
+    {
+      "km": 1.8,
+      "elev": 641
+    },
+    {
+      "km": 2.1,
+      "elev": 584
+    },
+    {
+      "km": 2.4,
+      "elev": 565
+    },
+    {
+      "km": 2.6,
+      "elev": 526
+    },
+    {
+      "km": 2.9,
+      "elev": 489
+    },
+    {
+      "km": 3.2,
+      "elev": 456
+    },
+    {
+      "km": 3.5,
+      "elev": 436
+    }
+  ]
+}

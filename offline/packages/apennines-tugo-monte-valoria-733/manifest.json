@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-tugo-monte-valoria-733",
   "name": "Monte Valoria from Tugo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T17:26:04.357Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.074Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 412447,
@@ -233,7 +233,7 @@
       "label": "Monte Valoria from Tugo safety information",
       "url": "safety.json",
       "bytes": 1607,
-      "sha256": "9bd5e440629bf3de5f8684b95545e3aaafa5457cd04efebc1caf3bdc2c09d137"
+      "sha256": "d29bf32c583c638b317e816b8788188532ad3dbcbd5674f8778f63e743aa4935"
     }
   ]
 }

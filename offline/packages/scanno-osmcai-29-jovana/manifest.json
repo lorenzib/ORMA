@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "scanno-osmcai-29-jovana",
   "name": "Jovana from Scanno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:47:09.895Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.960Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1026104,
+  "packageBytes": 1025734,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.87441,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Jovana from Scanno safety information",
       "url": "safety.json",
-      "bytes": 2234,
-      "sha256": "3ffc470a72b2e87032fce80c818f9442d7570cd97f7c4df2fcd7cfd3f8b7123b"
+      "bytes": 1864,
+      "sha256": "fe325371f68533ffd13ff7bfa89fe62b0aa946b0adef9681a07e193f10cce0e2"
     }
   ]
 }

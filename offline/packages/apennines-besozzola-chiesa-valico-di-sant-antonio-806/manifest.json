@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-besozzola-chiesa-valico-di-sant-antonio-806",
   "name": "Valico di Sant'Antonio from Besozzola Chiesa",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T18:02:03.740Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.086Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 418466,
@@ -233,7 +233,7 @@
       "label": "Valico di Sant'Antonio from Besozzola Chiesa safety information",
       "url": "safety.json",
       "bytes": 1731,
-      "sha256": "ddb16d92f23dd89065ccf0441f0a21d281688ae39f817aaf62e37141bded4769"
+      "sha256": "fbce9ed078ae67880d1248eddbccffbf95f275796c548870ca41dfd27d951805"
     }
   ]
 }

@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Salzgabe, Macugnaga, where waymarked path B45 starts": "Salzgabe, Macugnaga, dove parte il sentiero B45",
-  "Route map of Rifugio Rodolfo Zamboni e Mario Zappa from Salzgabe: its line and its climb, drawn by ORMA": "Mappa del percorso Da Salzgabe al Rifugio Rodolfo Zamboni e Mario Zappa: il tracciato e la salita, disegnati da ORMA",
+  "A small stream runs between boulders and green pasture below high mountains with glaciers.": "Un piccolo ruscello scorre tra massi e pascoli verdi ai piedi di alte montagne con ghiacciai.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Salzgabe (Macugnaga), at about 1,369 m. The red and white signs for waymarked path B45 start here.": "Parti da Salzgabe (Macugnaga), a circa 1.369 m. Qui partono i segnavia bianco-rossi del sentiero B45.",
   "Follow the signs for waymarked path B45 past Alpe Burki, Rifugio CAI di Saronno, Belvedere and Alpe Pedriola to Rifugio Rodolfo Zamboni e Mario Zappa. Come back the same way.": "Segui i segnavia del sentiero B45 passando per Alpe Burki, Rifugio CAI di Saronno, Belvedere e Alpe Pedriola fino al Rifugio Rodolfo Zamboni e Mario Zappa. Torna per la stessa via.",
   "Waymarked path B45 signs at Salzgabe; Alpe Burki; Rifugio CAI di Saronno; Belvedere; Alpe Pedriola; Rifugio Rodolfo Zamboni e Mario Zappa; back the same way.": "Segnavia del sentiero B45 a Salzgabe; Alpe Burki; Rifugio CAI di Saronno; Belvedere; Alpe Pedriola; Rifugio Rodolfo Zamboni e Mario Zappa; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The mountain basin around Rifugio Zamboni Zappa, near the walk": "La conca del Rifugio Zamboni Zappa, vicino al percorso"
 });

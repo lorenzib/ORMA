@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-nespello-rifugio-g-a-m-al-monte-suchello",
   "name": "Rifugio G.A.M. al monte Suchello from Nespello",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:45.671Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.672Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 415271,
+  "packageBytes": 415272,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82233,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio G.A.M. al monte Suchello from Nespello safety information",
       "url": "safety.json",
-      "bytes": 2099,
-      "sha256": "1f93c8515c2596c45cbac85e8171ba3e28bff8f719e1d9b98194dbf42004ae95"
+      "bytes": 2100,
+      "sha256": "ef860c1b87e206f1900a301ed9d6ca757d82fee1f1c4a7ca5734f1c9296797a8"
     }
   ]
 }

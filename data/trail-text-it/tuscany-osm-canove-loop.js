@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Canove, where path 555A starts": "Canove, dove parte il sentiero 555A",
   "Route map of Canove to Solami: its line and its climb, drawn by ORMA": "Mappa del percorso Da Canove a Solami: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Canove. Path 555A starts here: follow its red and white waymarks.": "Parti da Canove. Il sentiero 555A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 555A to Solami. Come back the same way.": "Segui i segnavia del sentiero 555A fino a Solami. Torna per la stessa via.",
   "Path 555A waymarks from Canove; Solami; back the same way.": "Segnavia del sentiero 555A da Canove; Solami; ritorno per la stessa via.",

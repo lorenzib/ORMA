@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ruca-pizzo-mosca",
   "name": "Pizzo Mosca from Ruca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:06:57.263Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.299Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 377098,
+  "packageBytes": 377025,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69957,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pizzo Mosca from Ruca safety information",
       "url": "safety.json",
-      "bytes": 1719,
-      "sha256": "ddaa060a4520622a07639d689374837b209c079b5d2521e29d3a6f530df28232"
+      "bytes": 1646,
+      "sha256": "e9a71faa39b742390a7313d1731f460d47ca694885a5c69dda4ba852d80c6aad"
     }
   ]
 }

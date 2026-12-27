@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-sinibalda-osmcai-373a-forcella-di-posta",
+  "distanceKm": 2.2,
+  "ascentM": 152,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 559
+    },
+    {
+      "km": 0.2,
+      "elev": 592
+    },
+    {
+      "km": 0.3,
+      "elev": 606
+    },
+    {
+      "km": 0.5,
+      "elev": 627
+    },
+    {
+      "km": 0.7,
+      "elev": 656
+    },
+    {
+      "km": 0.8,
+      "elev": 682
+    },
+    {
+      "km": 1,
+      "elev": 713
+    },
+    {
+      "km": 1.1,
+      "elev": 718
+    },
+    {
+      "km": 1.2,
+      "elev": 716
+    },
+    {
+      "km": 1.3,
+      "elev": 687
+    },
+    {
+      "km": 1.5,
+      "elev": 664
+    },
+    {
+      "km": 1.7,
+      "elev": 637
+    },
+    {
+      "km": 1.8,
+      "elev": 614
+    },
+    {
+      "km": 2,
+      "elev": 593
+    },
+    {
+      "km": 2.2,
+      "elev": 567
+    }
+  ]
+}

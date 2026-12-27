@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-pioi-oratorio-di-san-rocco",
   "name": "Alpe Baulina from Pioi",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.233Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.259Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 275179,
+  "packageBytes": 275106,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10485,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Baulina from Pioi safety information",
       "url": "safety.json",
-      "bytes": 1718,
-      "sha256": "e6b9025379599583b93ed00b7298146d23aed45723ed564d291cc45a49c43d42"
+      "bytes": 1645,
+      "sha256": "518de978226a31c6a3f4040d6f12ac92eeb2037edea4f0b420739a78af5a06e5"
     }
   ]
 }

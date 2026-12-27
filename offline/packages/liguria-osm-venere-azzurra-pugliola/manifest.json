@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-venere-azzurra-pugliola",
   "name": "Venere Azzurra to Pugliola",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:38:18.137Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.373Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 457775,
@@ -233,7 +233,7 @@
       "label": "Venere Azzurra to Pugliola safety information",
       "url": "safety.json",
       "bytes": 1752,
-      "sha256": "a23fe5effae18ec0ab23d3b0c917f00f1334aeed6c7c6c7aceec5dc2a11d7d7a"
+      "sha256": "6f9ac3e2340f038faf40727265dc1fe002b7485deec89776ea6b59e25f95d854"
     }
   ]
 }

@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Corgnolaz, Chamois, where waymarked path 4 starts": "Corgnolaz, Chamois, dove parte il sentiero 4",
-  "Route map of Alpe Cleva Bella from Corgnolaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Corgnolaz all’Alpe Cleva Bella: il tracciato e la salita, disegnati da ORMA",
+  "A small dark lake in wide green pastures below rocky peaks and clouds": "Un laghetto scuro tra ampi pascoli verdi, sotto cime rocciose e nuvole",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Corgnolaz (Chamois), at about 1,816 m. The red and white signs for waymarked path 4 start here.": "Parti da Corgnolaz (Chamois), a circa 1.816 m. Qui partono i segnavia bianco-rossi del sentiero 4.",
   "Follow the signs for waymarked path 4 past Chamois and Crépin to Alpe Cleva Bella. Come back the same way.": "Segui i segnavia del sentiero 4 passando per Chamois e Crépin fino all’Alpe Cleva Bella. Torna per la stessa via.",
   "Waymarked path 4 signs at Corgnolaz; Chamois; Crépin; Alpe Cleva Bella; back the same way.": "Segnavia del sentiero 4 a Corgnolaz; Chamois; Crépin; Alpe Cleva Bella; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago Falinère, near the walk": "Il Lago Falinère, vicino al percorso"
 });

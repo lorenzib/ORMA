@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bracca-fenii",
   "name": "Fenii from Bracca",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:25.655Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.261Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 514650,
+  "packageBytes": 514577,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82097,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fenii from Bracca safety information",
       "url": "safety.json",
-      "bytes": 1653,
-      "sha256": "ea58e7f17f4fc6152c10a99355c6673053acea3f5df6a42e9135a5c74d7225db"
+      "bytes": 1580,
+      "sha256": "312469c686471f65ad82533b23af7121459a5dcfcd91804c6fc69b49e17d3fd6"
     }
   ]
 }

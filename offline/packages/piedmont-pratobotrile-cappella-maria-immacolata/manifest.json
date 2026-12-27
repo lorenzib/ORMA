@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-pratobotrile-cappella-maria-immacolata",
   "name": "Pratobotrile to the path 569 junction near Le Muande",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.235Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.246Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 293165,
+  "packageBytes": 293166,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.14356,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pratobotrile to the path 569 junction near Le Muande safety information",
       "url": "safety.json",
-      "bytes": 1735,
-      "sha256": "45ba375536517c905110f5c545bc98f065328dbf3767df67c5272d3210d61013"
+      "bytes": 1736,
+      "sha256": "04f294501404f68a1be770b70f1cc2527f32ee2bba6d7f328ada1b5f7382be30"
     }
   ]
 }

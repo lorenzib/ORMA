@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fael-ceppo-della-forcola",
   "name": "Ceppo della Forcola from Fael",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:05:06.149Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.822Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 440544,
+  "packageBytes": 440471,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82875,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ceppo della Forcola from Fael safety information",
       "url": "safety.json",
-      "bytes": 2024,
-      "sha256": "a4eadf3801d46624022f04d88a519b8b0ef288c316edc25e743beeb3c647bdf1"
+      "bytes": 1951,
+      "sha256": "58860407931c777201d8cd4b4b10db2a13be1584a79a2bbf8b28d9a4688c3606"
     }
   ]
 }

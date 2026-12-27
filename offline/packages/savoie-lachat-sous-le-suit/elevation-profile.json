@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-lachat-sous-le-suit",
+  "distanceKm": 4.8,
+  "ascentM": 444,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1400
+    },
+    {
+      "km": 0.1,
+      "elev": 1412
+    },
+    {
+      "km": 0.4,
+      "elev": 1371
+    },
+    {
+      "km": 0.7,
+      "elev": 1304
+    },
+    {
+      "km": 1.1,
+      "elev": 1227
+    },
+    {
+      "km": 1.5,
+      "elev": 1115
+    },
+    {
+      "km": 1.8,
+      "elev": 1050
+    },
+    {
+      "km": 2.2,
+      "elev": 988
+    },
+    {
+      "km": 2.4,
+      "elev": 956
+    },
+    {
+      "km": 2.5,
+      "elev": 968
+    },
+    {
+      "km": 2.9,
+      "elev": 1042
+    },
+    {
+      "km": 3.2,
+      "elev": 1090
+    },
+    {
+      "km": 3.6,
+      "elev": 1201
+    },
+    {
+      "km": 4,
+      "elev": 1288
+    },
+    {
+      "km": 4.3,
+      "elev": 1342
+    },
+    {
+      "km": 4.7,
+      "elev": 1409
+    },
+    {
+      "km": 4.8,
+      "elev": 1400
+    }
+  ]
+}

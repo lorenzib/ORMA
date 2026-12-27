@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "santopadre-osmcai-sb8-le-iannole",
   "name": "Le Iannole from Ponte della Valle",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:42:37.913Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.901Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 249572,
@@ -233,7 +233,7 @@
       "label": "Le Iannole from Ponte della Valle safety information",
       "url": "safety.json",
       "bytes": 1325,
-      "sha256": "40f7610d023081cb54a803022eaaaffedef61e55db3b5999f1da5ca061f1baf8"
+      "sha256": "eb34b2f8d78a0faec6ac54484fae59dd05147b16b1fc48299bdddc7cbbc6bf4d"
     }
   ]
 }

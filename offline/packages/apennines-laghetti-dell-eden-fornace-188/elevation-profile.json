@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-laghetti-dell-eden-fornace-188",
+  "distanceKm": 8.5,
+  "ascentM": 384,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 785
+    },
+    {
+      "km": 0.7,
+      "elev": 791
+    },
+    {
+      "km": 1.3,
+      "elev": 862
+    },
+    {
+      "km": 1.9,
+      "elev": 864
+    },
+    {
+      "km": 2.6,
+      "elev": 847
+    },
+    {
+      "km": 3.2,
+      "elev": 834
+    },
+    {
+      "km": 3.9,
+      "elev": 807
+    },
+    {
+      "km": 4.4,
+      "elev": 831
+    },
+    {
+      "km": 5.1,
+      "elev": 811
+    },
+    {
+      "km": 5.7,
+      "elev": 840
+    },
+    {
+      "km": 6.3,
+      "elev": 817
+    },
+    {
+      "km": 6.7,
+      "elev": 885
+    },
+    {
+      "km": 7,
+      "elev": 869
+    },
+    {
+      "km": 7.6,
+      "elev": 805
+    },
+    {
+      "km": 8.2,
+      "elev": 761
+    },
+    {
+      "km": 8.3,
+      "elev": 769
+    },
+    {
+      "km": 8.5,
+      "elev": 785
+    }
+  ]
+}

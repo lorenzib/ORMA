@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-martinico-la-corna",
   "name": "La Corna from Martinico",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:44:53.956Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.741Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1269808,
+  "packageBytes": 1269735,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11745,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Corna from Martinico safety information",
       "url": "safety.json",
-      "bytes": 2025,
-      "sha256": "5096496eb58f62c900192ddec2edd8df7e01ef90344e8d2ff65752d61f3b5a5c"
+      "bytes": 1952,
+      "sha256": "51b99b40b5f7d0f04398d4656db7250311e1d086cb2fe1a05b52847349b921fd"
     }
   ]
 }

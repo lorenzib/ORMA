@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Chiesa dell'Angelo, where CAI path 460 begins": "La Chiesa dell'Angelo, dove inizia il sentiero CAI 460",
-  "Route map of Santuario Madonna from Chiesa dell'Angelo: its line and its climb, drawn by ORMA": "Mappa del percorso Santuario Madonna da Chiesa dell'Angelo: il tracciato e la salita, disegnati da ORMA",
+  "Steps with a wooden handrail climb through green woodland beside an ivy-covered rock": "Gradini con un corrimano di legno salgono nel bosco verde accanto a una roccia coperta di edera",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Chiesa dell'Angelo (about 563 m), where CAI path 460 begins by the road; park with care where parking is allowed.": "Parti dalla Chiesa dell'Angelo (circa 563 m), dove il sentiero CAI 460 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 460 towards Santuario Madonna. It reaches Santuario Madonna (about 1,192 m) after 4.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 460 in direzione del Santuario Madonna. Arriva al Santuario Madonna (circa 1.192 m) dopo 4,4 km. Torna per la stessa via.",
   "CAI 460 signs from Chiesa dell'Angelo; on to Santuario Madonna; back the same way.": "Segnavia CAI 460 dalla Chiesa dell'Angelo; fino al Santuario Madonna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Steps on the Sentiero dei Girolimini, near the walk": "Gradini sul Sentiero dei Girolimini, vicino al percorso"
 });

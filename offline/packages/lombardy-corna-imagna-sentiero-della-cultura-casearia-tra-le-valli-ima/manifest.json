@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima",
   "name": "Sentiero della Cultura Casearia - tra le valli Imagna e Brembilla",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:09:46.416Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.603Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1666566,
+  "packageBytes": 1666567,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81239,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero della Cultura Casearia - tra le valli Imagna e Brembilla safety information",
       "url": "safety.json",
-      "bytes": 1618,
-      "sha256": "689e3c375bbadd8d494a973a59d56a7086d4906fde1efc9198b6bbb305ffd1a5"
+      "bytes": 1619,
+      "sha256": "64f2c015adefce58ff8c4cb8d3efac052f9a7d646e4de1fca458cc306a122c91"
     }
   ]
 }

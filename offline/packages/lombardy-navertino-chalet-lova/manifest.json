@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-navertino-chalet-lova",
   "name": "Chalet Lova from Navertino",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:03.737Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.618Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 588556,
+  "packageBytes": 588557,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.95298,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chalet Lova from Navertino safety information",
       "url": "safety.json",
-      "bytes": 1686,
-      "sha256": "eeea01fc8b306ee1a5a5b783e381b6cf49b6bafb946dfb583dd0954e841eeb5d"
+      "bytes": 1687,
+      "sha256": "9d99a7c7db8e1f3f53ac922d4dba3446445d395a3159e97528b0f306046a1424"
     }
   ]
 }

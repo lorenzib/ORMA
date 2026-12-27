@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Morasco, Formazza, where waymarked path G95 starts": "Morasco, Formazza, dove parte il sentiero G95",
-  "Route map of Alpe Nefelgiu from Morasco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Morasco all’Alpe Nefelgiu: il tracciato e la salita, disegnati da ORMA",
+  "A long curved dam holds back a bright turquoise lake, with green slopes below.": "Una lunga diga curva trattiene un lago turchese, con pendii verdi ai suoi piedi.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Morasco (Formazza), at about 1,835 m. The red and white signs for waymarked path G95 start here.": "Parti da Morasco (Formazza), a circa 1.835 m. Qui partono i segnavia bianco-rossi del sentiero G95.",
   "Follow the signs for waymarked path G95 past Alpe Nefelgiù to Alpe Nefelgiu. Come back the same way.": "Segui i segnavia del sentiero G95 passando per Alpe Nefelgiù fino all’Alpe Nefelgiu. Torna per la stessa via.",
   "Waymarked path G95 signs at Morasco; Alpe Nefelgiù; Alpe Nefelgiu; back the same way.": "Segnavia del sentiero G95 a Morasco; Alpe Nefelgiù; Alpe Nefelgiu; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Morasco and its dam, where the walk starts": "Il Lago di Morasco e la sua diga, dove parte il percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-saint-amas-viens",
   "name": "Saint-Amas and the Dalle à empreintes loop from Viens",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:19.591Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.737Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 714378,
@@ -233,7 +233,7 @@
       "label": "Saint-Amas and the Dalle à empreintes loop from Viens safety information",
       "url": "safety.json",
       "bytes": 3124,
-      "sha256": "65ef78fb74b8bba8d6503e5c2044740f7fb1fe6f2af39f805ae8bfc8707f75c1"
+      "sha256": "01d6a78570876cd69839fee68e0e88419b84db1aa49441e3e1d0df255ae50c18"
     }
   ]
 }

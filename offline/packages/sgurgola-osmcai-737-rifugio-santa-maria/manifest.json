@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "sgurgola-osmcai-737-rifugio-santa-maria",
   "name": "Rifugio Santa Maria from Chiesa Madonna de Viano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:13:08.668Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.273Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 315407,
@@ -233,7 +233,7 @@
       "label": "Rifugio Santa Maria from Chiesa Madonna de Viano safety information",
       "url": "safety.json",
       "bytes": 1875,
-      "sha256": "f64e5d40726e024ff101b18911aad6175b6f718c9702e815ed67ce2fe77b400a"
+      "sha256": "68e2355603681fce701a3f92a9f1dfa2c67570f4179875aac79adb711893eab0"
     }
   ]
 }

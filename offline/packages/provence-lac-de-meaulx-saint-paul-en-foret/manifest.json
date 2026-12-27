@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-lac-de-meaulx-saint-paul-en-foret",
   "name": "Lac de Méaulx loop from the D55 near Saint-Paul-en-Forêt",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:37:38.103Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.062Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 310709,
+  "packageBytes": 310710,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.55816,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lac de Méaulx loop from the D55 near Saint-Paul-en-Forêt safety information",
       "url": "safety.json",
-      "bytes": 3038,
-      "sha256": "a8be9c1e393b3092cf23d4e6874f1b46a3e6681c55639e4f4faa027380f9805d"
+      "bytes": 3039,
+      "sha256": "394ba10d68cd4561cc05b19dd49acc675ba7ae7f1744b8880a411d885dcfdf33"
     }
   ]
 }

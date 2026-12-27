@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bastremoli-sella-del-monte-croce",
   "name": "Bastremoli to Sella del Monte Croce",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:36:57.518Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.301Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 652718,
@@ -233,7 +233,7 @@
       "label": "Bastremoli to Sella del Monte Croce safety information",
       "url": "safety.json",
       "bytes": 1909,
-      "sha256": "587f6d46c064e1398a58d18ef321aec1e5557addd422f373d8fedb32198bc5ce"
+      "sha256": "c9b4f99891d27a4bc42bac6f09d099d5ec86835ce972d53dccfcc8e4f7384b29"
     }
   ]
 }

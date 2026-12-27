@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad",
   "name": "Castello di Duino / Devinski Grad from San Giovanni di Duino / Štivan",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:26:24.386Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.555Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 716412,
+  "packageBytes": 716042,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77009,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Castello di Duino / Devinski Grad from San Giovanni di Duino / Štivan safety information",
       "url": "safety.json",
-      "bytes": 2748,
-      "sha256": "762589beeb2d7699893b4fb1ffb6f2fd92539ee034b978f9c7626efa5af88c27"
+      "bytes": 2378,
+      "sha256": "830d6f6f3e15becc72f43ddfdd71acb94255d9a475ace7c3b17ad7d1e56f53e7"
     }
   ]
 }

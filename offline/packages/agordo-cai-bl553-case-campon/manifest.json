@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "agordo-cai-bl553-case-campon",
   "name": "Case Campon from Taibon - San Cipriano",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:19:40.669Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.803Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 374695,
@@ -233,7 +233,7 @@
       "label": "Case Campon from Taibon - San Cipriano safety information",
       "url": "safety.json",
       "bytes": 1549,
-      "sha256": "dc37098b36e60b51e3908b011745d5349829f6415e5f018810ef867eb9c1029f"
+      "sha256": "34b87818d109ee45009b527e760f19c5196ee9ea2e74720cd0485389ce74bf37"
     }
   ]
 }

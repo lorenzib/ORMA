@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bassura-di-celle-chiotto",
   "name": "Chiotto from Bassura di Celle",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:19:37.148Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.023Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 296781,
+  "packageBytes": 296782,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.46932,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiotto from Bassura di Celle safety information",
       "url": "safety.json",
-      "bytes": 2383,
-      "sha256": "2f338bc9fa146435c56cb0226197ccfceceb8f34b0d0dec69006f32c82a4cc51"
+      "bytes": 2384,
+      "sha256": "9e1e8cbba55f8639fd1f26a1e9ea2abee73733fb602828e83fc57fd1dd5b7cd1"
     }
   ]
 }

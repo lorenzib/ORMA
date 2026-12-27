@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-lorsica-passo-ventarola-nord",
   "name": "Lorsica to Passo Ventarola Nord",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:34:31.690Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.811Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 454188,
@@ -233,7 +233,7 @@
       "label": "Lorsica to Passo Ventarola Nord safety information",
       "url": "safety.json",
       "bytes": 2040,
-      "sha256": "d11a7e02b3a23c80c78f6ec795af083399635637eb33e22e3354afd5ff212c3c"
+      "sha256": "5a492d94713de7dd10547bb3db83c1be418f84a1085acfbda1a56b067d642ce8"
     }
   ]
 }

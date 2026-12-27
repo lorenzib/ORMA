@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-orino-forte-di-orino",
   "name": "Orino to Forte di Orino",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:33:54.283Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.785Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 405526,
@@ -233,7 +233,7 @@
       "label": "Orino to Forte di Orino safety information",
       "url": "safety.json",
       "bytes": 1721,
-      "sha256": "8c43e9400a605439ca853f4f6cb2bb627253be2ac1564fd7530c91e5176813cf"
+      "sha256": "4514db3b33f5b02ab18cad49806833aacf5bd00dbe0779e4bc9b07b3e83183d6"
     }
   ]
 }

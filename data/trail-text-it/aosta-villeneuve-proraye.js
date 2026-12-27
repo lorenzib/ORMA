@@ -9,12 +9,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 30 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 30 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Villeneuve, where waymarked path 1 starts": "Villeneuve, dove parte il sentiero 1",
-  "Route map of Prorayé from Villeneuve: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villeneuve a Prorayé: il tracciato e la salita, disegnati da ORMA",
+  "A small chapel and ruined walls stand on a grassy rise above a valley ringed by mountains.": "Una piccola cappella e mura in rovina su un’altura erbosa, sopra una valle circondata da montagne.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Villeneuve, at about 660 m; there is a car park. The red and white signs for waymarked path 1 start here.": "Parti da Villeneuve, a circa 660 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Chiesa dell'Assunta, Champlong-Martignon, Bertolaz and Champleval Dessus to Prorayé. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Chiesa dell'Assunta, Champlong-Martignon, Bertolaz e Champleval Dessus fino a Prorayé. Torna per la stessa via.",
   "Waymarked path 1 signs at Villeneuve; Chiesa dell'Assunta; Champlong-Martignon; Bertolaz; Champleval Dessus; Prorayé; back the same way.": "Segnavia del sentiero 1 a Villeneuve; Chiesa dell'Assunta; Champlong-Martignon; Bertolaz; Champleval Dessus; Prorayé; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
   "Fontanile fluviale": "Fontanile fluviale",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Châtel-Argent in autumn, near the walk": "Châtel-Argent in autunno, vicino al percorso"
 });

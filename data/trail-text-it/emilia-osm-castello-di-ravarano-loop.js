@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Castello di Ravarano, where path 770 starts": "Castello di Ravarano, dove parte il sentiero 770",
-  "Route map of Castello di Ravarano loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Castello di Ravarano: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses with red roofs sit among trees at the foot of a wooded hill.": "Case in pietra dai tetti rossi tra gli alberi, ai piedi di una collina boscosa.",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Castello di Ravarano. Path 770 starts here: follow its red and white waymarks.": "Parti dal Castello di Ravarano. Il sentiero 770 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 770 round the loop and back to Castello di Ravarano.": "Segui i segnavia del sentiero 770 lungo tutto l’anello fino a tornare al Castello di Ravarano.",
   "Path 770 waymarks from Castello di Ravarano; back to Castello di Ravarano.": "Segnavia del sentiero 770 dal Castello di Ravarano; ritorno al Castello di Ravarano.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Castello di Ravarano below its wooded hill, near the walk": "La località Castello di Ravarano ai piedi della sua collina boscosa, vicino al percorso"
 });

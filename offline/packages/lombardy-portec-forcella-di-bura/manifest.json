@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-portec-forcella-di-bura",
   "name": "Portec to the path 592C junction near the Chignolo dam",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.170Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:48.238Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 819458,
+  "packageBytes": 819385,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83644,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Portec to the path 592C junction near the Chignolo dam safety information",
       "url": "safety.json",
-      "bytes": 1807,
-      "sha256": "ac1bb5e757a031eb23776aabd56acb4a77d2dcd4b6ca689542ce6faee57192a9"
+      "bytes": 1734,
+      "sha256": "f3f6efc394c7dea7f9acefef447ce72ca59323f1753b70cc38b463ea5b698e90"
     }
   ]
 }

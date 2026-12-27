@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Vendersi, Cantalupo Ligure, where waymarked path 210 starts": "Vendersi, Cantalupo Ligure, dove parte il sentiero 210",
-  "Route map of Monte Giarolo from Vendersi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vendersi al Monte Giarolo: il tracciato e la salita, disegnati da ORMA",
+  "Dry grass and bare woods on a hillside, with a long line of ridges under a deep blue sky": "Erba secca e boschi spogli su un pendio, con una lunga fila di crinali sotto un cielo blu intenso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vendersi (Cantalupo Ligure), at about 733 m. The red and white signs for waymarked path 210 start here.": "Parti da Vendersi (Cantalupo Ligure), a circa 733 m. Qui partono i segnavia bianco-rossi del sentiero 210.",
   "Follow the signs for waymarked path 210 to Monte Giarolo. Come back the same way.": "Segui i segnavia del sentiero 210 fino al Monte Giarolo. Torna per la stessa via.",
   "Waymarked path 210 signs at Vendersi; Monte Giarolo; back the same way.": "Segnavia del sentiero 210 a Vendersi; Monte Giarolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View west from the slopes of Monte Giarolo, near the walk": "Vista verso ovest dalle pendici del Monte Giarolo, vicino al percorso"
 });

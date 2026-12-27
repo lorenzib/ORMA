@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-monte-marone-chiesa-di-sant-antonio",
   "name": "Chiesa di Sant'Antonio from Monte Marone",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:52:01.436Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.511Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 690788,
+  "packageBytes": 690715,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74023,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Antonio from Monte Marone safety information",
       "url": "safety.json",
-      "bytes": 2084,
-      "sha256": "3683bf0e6baf318e1b1fd0b2259fb234cd6c3983eb3d20194eda012bd7c03d97"
+      "bytes": 2011,
+      "sha256": "4d2d41cc2045ea237c9bd59f348eec428ca6eefbac0e2deec47f3a71bac6fc9a"
     }
   ]
 }

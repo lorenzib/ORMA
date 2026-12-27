@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-malatrait-pied-de-l-arete",
+  "distanceKm": 3.6,
+  "ascentM": 256,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1406
+    },
+    {
+      "km": 0.3,
+      "elev": 1459
+    },
+    {
+      "km": 0.6,
+      "elev": 1505
+    },
+    {
+      "km": 0.8,
+      "elev": 1543
+    },
+    {
+      "km": 1.1,
+      "elev": 1595
+    },
+    {
+      "km": 1.4,
+      "elev": 1614
+    },
+    {
+      "km": 1.7,
+      "elev": 1654
+    },
+    {
+      "km": 1.8,
+      "elev": 1661
+    },
+    {
+      "km": 2,
+      "elev": 1652
+    },
+    {
+      "km": 2.2,
+      "elev": 1621
+    },
+    {
+      "km": 2.5,
+      "elev": 1595
+    },
+    {
+      "km": 2.7,
+      "elev": 1549
+    },
+    {
+      "km": 3,
+      "elev": 1507
+    },
+    {
+      "km": 3.3,
+      "elev": 1462
+    },
+    {
+      "km": 3.6,
+      "elev": 1409
+    }
+  ]
+}

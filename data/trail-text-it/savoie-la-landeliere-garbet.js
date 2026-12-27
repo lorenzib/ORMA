@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "La Landelière, Saint-Nicolas-la-Chapelle, where the waymarked path starts": "La Landelière, Saint-Nicolas-la-Chapelle, dove parte il sentiero segnato",
-  "Route map of Garbet from La Landelière: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Landelière a Garbet: il tracciato e la salita, disegnati da ORMA",
+  "A calm green lake with a grassy shore and a few chalets below wooded hills.": "Un lago verde e calmo con una riva erbosa e alcuni chalet sotto colline boscose.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Landelière (Saint-Nicolas-la-Chapelle), at about 893 m. The yellow waymarks for the waymarked path start here.": "Parti da La Landelière (Saint-Nicolas-la-Chapelle), a circa 893 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Garbet. The path climbs about 320 m to Garbet, at about 1,208 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Garbet. Si sale di circa 320 m fino a Garbet, a circa 1.208 m. Torna per la stessa via.",
   "The waymarked path signs at La Landelière; Garbet; back the same way.": "Segnavia del sentiero segnato a La Landelière; Garbet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lake of Flumet in the Val d’Arly, near the walk": "Il lago di Flumet in Val d’Arly, vicino al percorso"
 });

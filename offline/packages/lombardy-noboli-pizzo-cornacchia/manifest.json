@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-noboli-pizzo-cornacchia",
   "name": "Pizzo Cornacchia from Noboli",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:31:26.539Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.764Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 496711,
+  "packageBytes": 496638,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6517,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pizzo Cornacchia from Noboli safety information",
       "url": "safety.json",
-      "bytes": 1728,
-      "sha256": "0531496dbe2f9e6b1a5b3eee760a405736164f49458e674526a8e4a00901b6dd"
+      "bytes": 1655,
+      "sha256": "a7d538d401f64204055fa7062d86083e07eb1841910303bf029b89b616ee3e97"
     }
   ]
 }

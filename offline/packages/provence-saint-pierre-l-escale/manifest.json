@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-saint-pierre-l-escale",
   "name": "Saint-Pierre loop from L’Escale",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:03:53.475Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.551Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 716005,
@@ -233,7 +233,7 @@
       "label": "Saint-Pierre loop from L’Escale safety information",
       "url": "safety.json",
       "bytes": 2373,
-      "sha256": "328def81f6e34602e640b50b0caf778d91faeefe179ec82f201dcb0f86713f9a"
+      "sha256": "f296ac7db184d2dc5fb785236e9a947ec1f554beaf61d4a062c604e026b29a3d"
     }
   ]
 }

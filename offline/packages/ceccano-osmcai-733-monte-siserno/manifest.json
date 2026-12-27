@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "ceccano-osmcai-733-monte-siserno",
   "name": "Monte Siserno from Fontana del Gatto",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:13:22.316Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.278Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 221377,
@@ -233,7 +233,7 @@
       "label": "Monte Siserno from Fontana del Gatto safety information",
       "url": "safety.json",
       "bytes": 1732,
-      "sha256": "e1f1584a678b62754f5d8188aeda51012d02f7b4cf511ae441a9b907f7837dc7"
+      "sha256": "1f3eb71280d041083edff6725390de24e9f07b82f077edafab119faa73a3db6a"
     }
   ]
 }

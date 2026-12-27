@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Colle della Tecchia, where path 188 starts": "Colle della Tecchia, dove parte il sentiero 188",
   "Route map of Colle della Tecchia to Passo della Greppia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Colle della Tecchia al Passo della Greppia: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Colle della Tecchia. Path 188 starts here: follow its red and white waymarks.": "Parti dal Colle della Tecchia. Il sentiero 188 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 188 to Passo della Greppia. Come back the same way.": "Segui i segnavia del sentiero 188 fino al Passo della Greppia. Torna per la stessa via.",
   "Path 188 waymarks from Colle della Tecchia; Passo della Greppia; back the same way.": "Segnavia del sentiero 188 dal Colle della Tecchia; Passo della Greppia; ritorno per la stessa via.",

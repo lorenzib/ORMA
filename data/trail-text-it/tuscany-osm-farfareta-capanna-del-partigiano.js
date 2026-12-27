@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Farfareta, where path 533A starts": "Farfareta, dove parte il sentiero 533A",
-  "Route map of Farfareta to Capanna del Partigiano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Farfareta alla Capanna del Partigiano: il tracciato e la salita, disegnati da ORMA",
+  "Bare brown wooded ridges seen from a grassy hilltop.": "Creste boscose ancora spoglie viste da una sommità erbosa.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Farfareta. Path 533A starts here: follow its red and white waymarks.": "Parti da Farfareta. Il sentiero 533A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 533A to Capanna del Partigiano. Come back the same way.": "Segui i segnavia del sentiero 533A fino alla Capanna del Partigiano. Torna per la stessa via.",
   "Path 533A waymarks from Farfareta; Capanna del Partigiano; back the same way.": "Segnavia del sentiero 533A da Farfareta; Capanna del Partigiano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Apennine ridges between Marradi and Dicomano, near the walk": "Le creste appenniniche tra Marradi e Dicomano, vicino al percorso"
 });

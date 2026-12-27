@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "comelico-superiore-cai-bl171-forcella-pian-della-biscia",
   "name": "Forcella Pian della Biscia from Bagni di Valgrande",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:58:01.385Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.847Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317931,
@@ -233,7 +233,7 @@
       "label": "Forcella Pian della Biscia from Bagni di Valgrande safety information",
       "url": "safety.json",
       "bytes": 2868,
-      "sha256": "1cd0059037462135bc7bec89524521d0ff5ffd7d6e45fa99495dcbd6442999b7"
+      "sha256": "681feb08ca3a214d9ab87e3811ab4104ba0123a0b44221333f584b9daab46f9c"
     }
   ]
 }

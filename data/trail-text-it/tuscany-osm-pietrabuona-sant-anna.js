@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Pietrabuona, where path 255 starts": "Pietrabuona, dove parte il sentiero 255",
-  "Route map of Pietrabuona to Sant’Anna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pietrabuona a Sant’Anna: il tracciato e la salita, disegnati da ORMA",
+  "A row of stone houses lines a hilltop above woods and olive trees.": "Una fila di case in pietra in cima a una collina, sopra boschi e ulivi.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pietrabuona. Path 255 starts here: follow its red and white waymarks.": "Parti da Pietrabuona. Il sentiero 255 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 255 to Sant’Anna. Come back the same way.": "Segui i segnavia del sentiero 255 fino a Sant’Anna. Torna per la stessa via.",
   "Path 255 waymarks from Pietrabuona; Sant’Anna; back the same way.": "Segnavia del sentiero 255 da Pietrabuona; Sant’Anna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hill village of Medicina, near the walk": "Il borgo collinare di Medicina, vicino al percorso"
 });

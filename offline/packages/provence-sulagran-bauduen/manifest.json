@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sulagran-bauduen",
   "name": "Sulagran loop by Lac de Sainte-Croix from Bauduen",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:45:47.568Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.039Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 232715,
+  "packageBytes": 232716,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.73093,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sulagran loop by Lac de Sainte-Croix from Bauduen safety information",
       "url": "safety.json",
-      "bytes": 2785,
-      "sha256": "459430723603fdb4a91bd6fc1a07691cc053c14f7d455a70dc800a7ece6cd7e9"
+      "bytes": 2786,
+      "sha256": "c5ef2fbacd2cb4a2da6acf278e840303ff9add8cda393da6a870371fedcf81ac"
     }
   ]
 }

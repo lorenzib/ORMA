@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-levata-damian",
   "name": "Damian from Levata",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:42:51.853Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.023Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 609023,
+  "packageBytes": 609024,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.38253,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Damian from Levata safety information",
       "url": "safety.json",
-      "bytes": 1564,
-      "sha256": "077926e5f21e9a0fe279ab14c66706c943ed2744046dcf52b13ddc28268cd792"
+      "bytes": 1565,
+      "sha256": "58deffa7035d0790cc5516927bf2ab1134747e168e1777d88a2301dec9e9eb48"
     }
   ]
 }

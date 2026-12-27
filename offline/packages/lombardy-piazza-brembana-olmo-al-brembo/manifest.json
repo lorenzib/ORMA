@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazza-brembana-olmo-al-brembo",
   "name": "Olmo al Brembo from Piazza Brembana",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:24.237Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.273Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 831503,
+  "packageBytes": 831429,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94512,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Olmo al Brembo from Piazza Brembana safety information",
       "url": "safety.json",
-      "bytes": 1749,
-      "sha256": "3258e2c63bf86ac36edee65d136359fdfeca70c8c3474144d705d56cb8c2ea1a"
+      "bytes": 1675,
+      "sha256": "4164b7e62231da7d8dcea43ae85e64fb8bec792e0a4f1f575cead8ae6fccff1a"
     }
   ]
 }

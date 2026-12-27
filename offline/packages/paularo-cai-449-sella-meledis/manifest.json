@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "paularo-cai-449-sella-meledis",
   "name": "Sella Meledis from Casera Valbertad Bassa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:55:15.712Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.616Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349680,
@@ -233,7 +233,7 @@
       "label": "Sella Meledis from Casera Valbertad Bassa safety information",
       "url": "safety.json",
       "bytes": 1729,
-      "sha256": "1768faf437fe375b4cbfbc69537b5b41cf5d5de53570c9b36028914b949cbcd0"
+      "sha256": "553c0a2d9fd87fa0727e13053be12422dd609ba7b40c99d811205c5b2bd489e5"
     }
   ]
 }

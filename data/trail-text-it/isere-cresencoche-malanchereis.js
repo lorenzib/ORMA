@@ -1,7 +1,7 @@
 // isere-cresencoche-malanchereis in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Guichards along through the woods to Malanchereis, and back the same way": "il sentiero segnato da Les Guichards nel bosco fino a Malanchereis, e ritorno per la stessa via",
-  "The waymarked path from Les Guichards along through the woods to Malanchereis, and back the same way: 3.6 km there and back with 312 m of climb, about 2 h 05.": "Il sentiero segnato da Les Guichards nel bosco fino a Malanchereis, e ritorno per la stessa via: 3,6 km andata e ritorno con 312 m di dislivello, circa 2 h 05.",
+  "the waymarked path from Les Guichards through the woods to Malanchereis, and back the same way": "il sentiero segnato da Les Guichards nel bosco fino a Malanchereis, e ritorno per la stessa via",
+  "The waymarked path from Les Guichards through the woods to Malanchereis, and back the same way: 3.6 km there and back with 312 m of climb, about 2 h 05.": "Il sentiero segnato da Les Guichards nel bosco fino a Malanchereis, e ritorno per la stessa via: 3,6 km andata e ritorno con 312 m di dislivello, circa 2 h 05.",
   "Start at Les Guichards: 1.8 km and about 110 m up to Malanchereis, then the same way back, about 2 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Guichards: 1,8 km e circa 110 m di salita fino a Malanchereis, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

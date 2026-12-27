@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 32% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 32% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tetto Sales, Roccavione, where waymarked path L32B starts": "Tetto Sales, Roccavione, dove parte il sentiero L32B",
-  "Route map of Pilone Arnostia from Tetto Sales: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto Sales al Pilone Arnostia: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and a green valley with a town, under a blue sky": "Colline boscose e una valle verde con una cittadina, sotto un cielo azzurro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Tetto Sales (Roccavione), at about 650 m. The red and white signs for waymarked path L32B start here.": "Parti dal Tetto Sales (Roccavione), a circa 650 m. Qui partono i segnavia bianco-rossi del sentiero L32B.",
   "Follow the signs for waymarked path L32B past Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano and Tetto Patacina to Pilone Arnostia. Come back the same way.": "Segui i segnavia del sentiero L32B passando per Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano e Tetto Patacina fino al Pilone Arnostia. Torna per la stessa via.",
   "Waymarked path L32B signs at Tetto Sales; Tetto Codinet; Tetto Ghigo; Tetto Giulia Soprano; Tetto Patacina; Pilone Arnostia; back the same way.": "Segnavia del sentiero L32B al Tetto Sales; Tetto Codinet; Tetto Ghigo; Tetto Giulia Soprano; Tetto Patacina; Pilone Arnostia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cuneo plain seen from the Pilone Arnostia, near the walk": "La pianura cuneese vista dal Pilone Arnostia, vicino al percorso"
 });

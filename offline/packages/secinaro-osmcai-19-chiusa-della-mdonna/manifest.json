@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "secinaro-osmcai-19-chiusa-della-mdonna",
   "name": "Chiusa della Madonna from Secinaro",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:58.412Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.014Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 573692,
@@ -233,7 +233,7 @@
       "label": "Chiusa della Madonna from Secinaro safety information",
       "url": "safety.json",
       "bytes": 2254,
-      "sha256": "4c7dfa3f4c1e6804e8064274fa9d5f2fdf23eeaca80ac40bc04312f413fceb8c"
+      "sha256": "abd2f3049eba921d424657e0a52c9f651d516376a99127163a614d11271b82bf"
     }
   ]
 }

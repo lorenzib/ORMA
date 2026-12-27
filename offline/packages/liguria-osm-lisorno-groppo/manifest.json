@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-lisorno-groppo",
   "name": "Lisorno to Ruschia",
-  "version": "2026.12.24-beta.3",
-  "generatedAt": "2026-12-24T18:45:00.949Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T13:25:11.098Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 313430,
@@ -233,7 +233,7 @@
       "label": "Lisorno to Ruschia safety information",
       "url": "safety.json",
       "bytes": 1554,
-      "sha256": "4c5db059c4f550fb5cf3c60eb48c70f710723007fa2709d16cce673f07b261e8"
+      "sha256": "a7b71af9c4ab3df868b55347b0aced1c52c1869f01a50e183cb2c2f0bab4645c"
     }
   ]
 }

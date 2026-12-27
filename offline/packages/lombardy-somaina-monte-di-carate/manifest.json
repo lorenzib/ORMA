@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-somaina-monte-di-carate",
   "name": "Monte di Carate from Somaina",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:45:27.474Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.215Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 522886,
+  "packageBytes": 522813,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86805,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte di Carate from Somaina safety information",
       "url": "safety.json",
-      "bytes": 1643,
-      "sha256": "485d17a5be83b231b9ae634dd72689659cf4179b578599e67b4863d9aaf49d73"
+      "bytes": 1570,
+      "sha256": "85fcc68776be98134133e52f6b1b6907dfcb4c995a590fb868fcfe11648f4923"
     }
   ]
 }

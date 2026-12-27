@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "verona-osmcai-268-contrada-maso",
   "name": "Contrada Maso from Quinzano",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:33:18.898Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.191Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1581916,
@@ -233,7 +233,7 @@
       "label": "Contrada Maso from Quinzano safety information",
       "url": "safety.json",
       "bytes": 2397,
-      "sha256": "d07f751dd7bc4e355b2f3f503959805135ebc988473d18955128c67fad07def3"
+      "sha256": "62162c846d71694e3a7595f25f1b6f8ebd4c038f370a3a5a0361f9e895406783"
     }
   ]
 }

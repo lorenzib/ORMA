@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-plagne-1800-plagne-bellecote",
   "name": "Plagne Bellecôte from Plagne 1800",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:08.514Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.772Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 444901,
@@ -233,7 +233,7 @@
       "label": "Plagne Bellecôte from Plagne 1800 safety information",
       "url": "safety.json",
       "bytes": 1764,
-      "sha256": "eb2aa444d842cadf26eca8f98681b06c2a392b5815ac3f94fede342819d7d932"
+      "sha256": "48bd62ac3c7273933db7a9a9b669992b3ce47e6b6a7dcb08fdda4f7f1e1b1b43"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-grange-vieille-lac-de-saint-cassien",
   "name": "La Grange Vieille and the Lac de Saint-Cassien dam view from Belluny, Tanneron",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T19:47:11.657Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.056Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318257,
+  "packageBytes": 318258,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.59472,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Grange Vieille and the Lac de Saint-Cassien dam view from Belluny, Tanneron safety information",
       "url": "safety.json",
-      "bytes": 3116,
-      "sha256": "86e58a195424b180552af76239c9e3604fc7edb3507b9c563198644336b89b0d"
+      "bytes": 3117,
+      "sha256": "755be4a3f95b332527111f43c2a40973e8f7381f6b12aed5a4ae6e6bf4ed44d4"
     }
   ]
 }

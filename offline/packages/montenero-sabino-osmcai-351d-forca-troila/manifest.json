@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "montenero-sabino-osmcai-351d-forca-troila",
   "name": "Forca Troila from Cima San Paolo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:48:44.474Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.988Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 411914,
@@ -233,7 +233,7 @@
       "label": "Forca Troila from Cima San Paolo safety information",
       "url": "safety.json",
       "bytes": 1737,
-      "sha256": "46838f2c3da2d77cb15eb2754a656e1e084cb1bd0bee15a123e0a16c258fe6d7"
+      "sha256": "690c3e561094a70c5befef4d8b2e707f44d7059522a3d5072045cefd43108318"
     }
   ]
 }

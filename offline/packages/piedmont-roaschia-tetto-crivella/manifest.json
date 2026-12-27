@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-roaschia-tetto-crivella",
   "name": "Tetto Crivella from Roaschia",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:13:34.463Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.092Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 337033,
@@ -233,7 +233,7 @@
       "label": "Tetto Crivella from Roaschia safety information",
       "url": "safety.json",
       "bytes": 1550,
-      "sha256": "5cb15da6420cf04dd323d6a6c4d8c360fb883809a59b5fe25b1100b332e3520d"
+      "sha256": "bffb8e7bd38a33f164992daa7c9202a11d33853491d64ad9958237805bebdedf"
     }
   ]
 }

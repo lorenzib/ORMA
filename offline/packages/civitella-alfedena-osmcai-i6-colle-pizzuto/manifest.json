@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "civitella-alfedena-osmcai-i6-colle-pizzuto",
   "name": "Colle Pizzuto from Civitella Alfedena",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:20:24.319Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.451Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 292890,
+  "packageBytes": 292729,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.7566,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle Pizzuto from Civitella Alfedena safety information",
       "url": "safety.json",
-      "bytes": 2454,
-      "sha256": "7d8f6768050a67c169883806182659315404e595e652470773176412f2ad8965"
+      "bytes": 2293,
+      "sha256": "8d0ea8813b5254b2fc8366c99fff8d468ece563ae306d07eb96b7e5e00b078a7"
     }
   ]
 }

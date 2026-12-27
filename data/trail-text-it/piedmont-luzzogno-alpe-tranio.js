@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Luzzogno, Valstrona, where waymarked path Z06 starts": "Luzzogno, Valstrona, dove parte il sentiero Z06",
-  "Route map of Alpe Tranio from Luzzogno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Luzzogno all’Alpe Tranio: il tracciato e la salita, disegnati da ORMA",
+  "A village with red roofs below green wooded mountains": "Un paese dai tetti rossi sotto verdi montagne boscose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Luzzogno (Valstrona), at about 748 m; there is a car park. The red and white signs for waymarked path Z06 start here.": "Parti da Luzzogno (Valstrona), a circa 748 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero Z06.",
   "Follow the signs for waymarked path Z06 past Santa Maria degli Alpini, Alpe Canova, Alpe Casalaro and Alpe Cason Manghin to Alpe Tranio. Come back the same way.": "Segui i segnavia del sentiero Z06 passando per Santa Maria degli Alpini, Alpe Canova, Alpe Casalaro e Alpe Cason Manghin fino all’Alpe Tranio. Torna per la stessa via.",
   "Waymarked path Z06 signs at Luzzogno; Santa Maria degli Alpini; Alpe Canova; Alpe Casalaro; Alpe Cason Manghin; Alpe Tranio; back the same way.": "Segnavia del sentiero Z06 a Luzzogno; Santa Maria degli Alpini; Alpe Canova; Alpe Casalaro; Alpe Cason Manghin; Alpe Tranio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Luzzogno in the Valle Strona, near the walk": "Luzzogno in Valle Strona, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Cimallegra, Antrona Schieranco, where waymarked path C00C starts": "Cimallegra, Antrona Schieranco, dove parte il sentiero C00C",
-  "Route map of Alpe Loro Superiore from Cimallegra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cimallegra all’Alpe Loro Superiore: il tracciato e la salita, disegnati da ORMA",
+  "A calm lake reflecting wooded mountains, a pointed peak and white clouds.": "Un lago calmo in cui si riflettono montagne boscose, una cima appuntita e nuvole bianche.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cimallegra (Antrona Schieranco), at about 1,046 m. The red and white signs for waymarked path C00C start here.": "Parti da Cimallegra (Antrona Schieranco), a circa 1.046 m. Qui partono i segnavia bianco-rossi del sentiero C00C.",
   "Follow the signs for waymarked path C00C to Alpe Loro Superiore. Come back the same way.": "Segui i segnavia del sentiero C00C fino all’Alpe Loro Superiore. Torna per la stessa via.",
   "Waymarked path C00C signs at Cimallegra; Alpe Loro Superiore; back the same way.": "Segnavia del sentiero C00C a Cimallegra; Alpe Loro Superiore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Antrona, near the walk": "Il Lago di Antrona, vicino al percorso"
 });

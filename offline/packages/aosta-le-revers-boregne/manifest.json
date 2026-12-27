@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-le-revers-boregne",
   "name": "Borègne from Le Revers",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:00:11.639Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.934Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 429036,
+  "packageBytes": 429037,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65445,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Borègne from Le Revers safety information",
       "url": "safety.json",
-      "bytes": 2169,
-      "sha256": "79454cde74d104252f154d2c3b0009d91464e8ffe29a773b972dce81722281db"
+      "bytes": 2170,
+      "sha256": "c06d7168df73861ea245c7710fb415aa5f0aba388ac4e7f3c25e2f08264e7316"
     }
   ]
 }

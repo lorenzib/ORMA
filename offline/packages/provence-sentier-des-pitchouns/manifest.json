@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-des-pitchouns",
   "name": "Sentier des Pitchouns loop from the Jas des Melettes",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:26:27.047Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.375Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 253980,
@@ -233,7 +233,7 @@
       "label": "Sentier des Pitchouns loop from the Jas des Melettes safety information",
       "url": "safety.json",
       "bytes": 2964,
-      "sha256": "d8564b5bf0ec79a4a97ac5efda007ae85cf9bef99942db409ad6550a926e9ee1"
+      "sha256": "ddcffcd007efd62deb628defd61789dee21f30fec80ff33690af97a44bb080a8"
     }
   ]
 }

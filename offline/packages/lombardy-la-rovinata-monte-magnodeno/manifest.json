@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-rovinata-monte-magnodeno",
   "name": "Monte Magnodeno from La Rovinata",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:58.789Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.369Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 465023,
+  "packageBytes": 465024,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83799,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Magnodeno from La Rovinata safety information",
       "url": "safety.json",
-      "bytes": 1681,
-      "sha256": "2ba12e25459fbc51bf22d44f9fd2b504452b643fa88053e81ee93584508971bb"
+      "bytes": 1682,
+      "sha256": "d44e46e4922e53a40febf263a7a502134856ae83d5941fd8d26eac9ff28d4056"
     }
   ]
 }

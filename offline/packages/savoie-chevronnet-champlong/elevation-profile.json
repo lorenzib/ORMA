@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-chevronnet-champlong",
+  "distanceKm": 2.4,
+  "ascentM": 142,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 600
+    },
+    {
+      "km": 0.2,
+      "elev": 627
+    },
+    {
+      "km": 0.4,
+      "elev": 657
+    },
+    {
+      "km": 0.6,
+      "elev": 682
+    },
+    {
+      "km": 0.7,
+      "elev": 689
+    },
+    {
+      "km": 0.9,
+      "elev": 712
+    },
+    {
+      "km": 1.1,
+      "elev": 732
+    },
+    {
+      "km": 1.2,
+      "elev": 745
+    },
+    {
+      "km": 1.3,
+      "elev": 737
+    },
+    {
+      "km": 1.5,
+      "elev": 719
+    },
+    {
+      "km": 1.6,
+      "elev": 698
+    },
+    {
+      "km": 1.8,
+      "elev": 682
+    },
+    {
+      "km": 2,
+      "elev": 660
+    },
+    {
+      "km": 2.2,
+      "elev": 634
+    },
+    {
+      "km": 2.4,
+      "elev": 606
+    }
+  ]
+}

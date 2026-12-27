@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.0 km of path 529 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 3,0 km del sentiero 529 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Forest track": "Strada forestale",
   "Casetto di Lozzole, where path 529 starts": "Casetto di Lozzole, dove parte il sentiero 529",
-  "Route map of Casetto di Lozzole to Lozzole: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casetto di Lozzole a Lozzole: il tracciato e la salita, disegnati da ORMA",
+  "A stone building stands alone on a grassy ridge among wooded hills in autumn colours": "Un edificio in pietra isolato su un crinale erboso, tra colline boscose dai colori autunnali",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Casetto di Lozzole. Path 529 starts here: follow its red and white waymarks.": "Parti da Casetto di Lozzole. Il sentiero 529 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 529 to Lozzole. Come back the same way.": "Segui i segnavia del sentiero 529 fino a Lozzole. Torna per la stessa via.",
   "Path 529 waymarks from Casetto di Lozzole; Lozzole; back the same way.": "Segnavia del sentiero 529 da Casetto di Lozzole; Lozzole; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stone buildings of Lozzole on their ridge, near the walk": "Gli edifici in pietra di Lozzole sul crinale, vicino al percorso"
 });

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Faggiotto, where path 737 starts": "Faggiotto, dove parte il sentiero 737",
   "Route map of Faggiotto to Sasso di Castro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Faggiotto al Sasso di Castro: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Faggiotto. Path 737 starts here: follow its red and white waymarks.": "Parti da Faggiotto. Il sentiero 737 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 737 to Sasso di Castro. Come back the same way.": "Segui i segnavia del sentiero 737 fino al Sasso di Castro. Torna per la stessa via.",
   "Path 737 waymarks from Faggiotto; Sasso di Castro; back the same way.": "Segnavia del sentiero 737 da Faggiotto; Sasso di Castro; ritorno per la stessa via.",

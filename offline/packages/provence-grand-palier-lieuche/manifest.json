@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-grand-palier-lieuche",
   "name": "Baisse du Grand Palier loop from Lieuche",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:36:56.231Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.956Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 311397,
@@ -233,7 +233,7 @@
       "label": "Baisse du Grand Palier loop from Lieuche safety information",
       "url": "safety.json",
       "bytes": 2534,
-      "sha256": "2a2b5de16067ffe640ce9f65f4837ac237afb07b7a07618615ead381d6e2ee5a"
+      "sha256": "e12b163531e02ad02b058c305070f3234c40f844dff1ac5258a7fbf7f480c51a"
     }
   ]
 }

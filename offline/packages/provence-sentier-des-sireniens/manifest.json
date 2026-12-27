@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-des-sireniens",
   "name": "Sentier des Siréniens from the Col des Lèques",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:33:13.906Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.121Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 233394,
+  "packageBytes": 233395,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.86187,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentier des Siréniens from the Col des Lèques safety information",
       "url": "safety.json",
-      "bytes": 2791,
-      "sha256": "6e7fd607a8f938d956610064d203a74ed3a327ab17545807d7511ec72e839b66"
+      "bytes": 2792,
+      "sha256": "d638d1c0cefc1489067360e1bb34d0ddcdee2b80dd69cc31ed15357a1e3eebea"
     }
   ]
 }

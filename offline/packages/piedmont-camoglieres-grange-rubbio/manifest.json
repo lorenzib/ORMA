@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-camoglieres-grange-rubbio",
   "name": "Grange Rubbio from Camoglieres",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:39:23.198Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.975Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 488673,
+  "packageBytes": 488674,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.49191,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Grange Rubbio from Camoglieres safety information",
       "url": "safety.json",
-      "bytes": 2363,
-      "sha256": "42af65d2733570193d182c0902e8d41e517e599b5f0c629d7670163bb62bba57"
+      "bytes": 2364,
+      "sha256": "650790a34ce730b1137f34144af1fa1bc2656216619757f3b14935cd66310250"
     }
   ]
 }

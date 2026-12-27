@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-barre-de-cuers",
   "name": "Barre de Cuers from Belgentier",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:04:22.465Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.226Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 530100,
+  "packageBytes": 530101,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.24087,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Barre de Cuers from Belgentier safety information",
       "url": "safety.json",
-      "bytes": 3117,
-      "sha256": "bb3b2f3776475c62500fe6fd587db60c93b91a7275ea59d9d59ff8e4d48b4388"
+      "bytes": 3118,
+      "sha256": "0c29335c6742b7d645db5dfda847e3f01122b4f98f5f58a17b426e5e8cafe846"
     }
   ]
 }

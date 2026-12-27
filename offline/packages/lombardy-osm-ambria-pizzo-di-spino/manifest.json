@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-ambria-pizzo-di-spino",
   "name": "Ambria to Pizzo di Spino",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:48:10.298Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.210Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 831610,
@@ -233,7 +233,7 @@
       "label": "Ambria to Pizzo di Spino safety information",
       "url": "safety.json",
       "bytes": 2018,
-      "sha256": "f8cb592ee849d418f708fe86cebb6cd3815981e922571998f7846089952e0d5e"
+      "sha256": "737f2a65eec887185f1343b8572692b70b2ad5dc7c4cde3e997f43a91c159612"
     }
   ]
 }

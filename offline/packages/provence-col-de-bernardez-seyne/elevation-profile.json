@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-bernardez-seyne",
+  "distanceKm": 9.6,
+  "ascentM": 726,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1602
+    },
+    {
+      "km": 0.7,
+      "elev": 1683
+    },
+    {
+      "km": 1.5,
+      "elev": 1774
+    },
+    {
+      "km": 2.2,
+      "elev": 1870
+    },
+    {
+      "km": 2.9,
+      "elev": 1980
+    },
+    {
+      "km": 3.7,
+      "elev": 2129
+    },
+    {
+      "km": 4.4,
+      "elev": 2250
+    },
+    {
+      "km": 5,
+      "elev": 2293
+    },
+    {
+      "km": 5.7,
+      "elev": 2193
+    },
+    {
+      "km": 6.4,
+      "elev": 2017
+    },
+    {
+      "km": 7.2,
+      "elev": 1906
+    },
+    {
+      "km": 7.9,
+      "elev": 1817
+    },
+    {
+      "km": 8.6,
+      "elev": 1718
+    },
+    {
+      "km": 9.4,
+      "elev": 1632
+    },
+    {
+      "km": 9.6,
+      "elev": 1602
+    }
+  ]
+}

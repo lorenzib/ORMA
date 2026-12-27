@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-mairola-rigaud",
   "name": "Col de Mairola from Rigaud",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:21:53.147Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.318Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 371560,
@@ -233,7 +233,7 @@
       "label": "Col de Mairola from Rigaud safety information",
       "url": "safety.json",
       "bytes": 2666,
-      "sha256": "488ecb3db2d9877428fc02f4e8bca3a52244c500feed22d4ecd06d1f35f4f756"
+      "sha256": "a4b7778bd19877c5341109d565e4c754f7531c9d33153979495f4505d0e4e4ee"
     }
   ]
 }

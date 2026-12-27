@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tete-de-bassera-saint-antoine",
   "name": "Tête de Bassèra from Saint Antoine",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:43:47.351Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.675Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 376124,
@@ -233,7 +233,7 @@
       "label": "Tête de Bassèra from Saint Antoine safety information",
       "url": "safety.json",
       "bytes": 2706,
-      "sha256": "ed6a2af82b84e22f7a7eb1b03c742af75ee5c023d7511e97b1f83986ce1ee109"
+      "sha256": "2b188e5fad50abb2e42df367e6ebff3a2260f7f85e7eabefb28623c75d1f5d94"
     }
   ]
 }

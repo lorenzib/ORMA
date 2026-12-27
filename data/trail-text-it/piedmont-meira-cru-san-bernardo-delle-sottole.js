@@ -1,7 +1,7 @@
 // piedmont-meira-cru-san-bernardo-delle-sottole in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path U77 from Meira Cru along through the woods to San Bernardo delle Sottole, and back the same way": "il sentiero U77 da Meira Cru nel bosco fino a San Bernardo delle Sottole, e ritorno per la stessa via",
-  "Waymarked path U77 from Meira Cru along through the woods to San Bernardo delle Sottole, and back the same way: 3.0 km there and back with 97 m of climb, about 1 h.": "Il sentiero U77 da Meira Cru nel bosco fino a San Bernardo delle Sottole, e ritorno per la stessa via: 3,0 km andata e ritorno con 97 m di dislivello, circa 1 h.",
+  "waymarked path U77 from Meira Cru through the woods to San Bernardo delle Sottole, and back the same way": "il sentiero U77 da Meira Cru nel bosco fino a San Bernardo delle Sottole, e ritorno per la stessa via",
+  "Waymarked path U77 from Meira Cru through the woods to San Bernardo delle Sottole, and back the same way: 3.0 km there and back with 97 m of climb, about 1 h.": "Il sentiero U77 da Meira Cru nel bosco fino a San Bernardo delle Sottole, e ritorno per la stessa via: 3,0 km andata e ritorno con 97 m di dislivello, circa 1 h.",
   "Start at Meira Cru: 1.5 km and about 65 m up to San Bernardo delle Sottole, then the same way back, about 1 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Meira Cru: 1,5 km e circa 65 m di salita fino a San Bernardo delle Sottole, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

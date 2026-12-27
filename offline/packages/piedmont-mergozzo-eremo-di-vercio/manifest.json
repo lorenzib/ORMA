@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-mergozzo-eremo-di-vercio",
   "name": "Eremo di Vercio from Mergozzo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:51:55.955Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.308Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 689904,
+  "packageBytes": 689831,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9578,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Eremo di Vercio from Mergozzo safety information",
       "url": "safety.json",
-      "bytes": 1671,
-      "sha256": "cf95fb4f2e0d238831f95547e234471afafbde36d14abe411392ae153f15f477"
+      "bytes": 1598,
+      "sha256": "097cf10c290b1e5bba706f9f4e7a97236c4f39e625b1ad032e45fabfdcecc403"
     }
   ]
 }

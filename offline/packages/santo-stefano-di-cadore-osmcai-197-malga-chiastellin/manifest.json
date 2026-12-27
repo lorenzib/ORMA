@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "santo-stefano-di-cadore-osmcai-197-malga-chiastellin",
   "name": "Malga Chiastellin from Pra del Belf",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:47:13.996Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.315Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 259188,
@@ -233,7 +233,7 @@
       "label": "Malga Chiastellin from Pra del Belf safety information",
       "url": "safety.json",
       "bytes": 2277,
-      "sha256": "27609b47bce1d94a79cd0149a734bc9b268862e85232b1d180e556e61754dee7"
+      "sha256": "d1818b77bfd5c5ce41c5dfc76bc189d92a0e42324073112e813966b340f8d7e2"
     }
   ]
 }

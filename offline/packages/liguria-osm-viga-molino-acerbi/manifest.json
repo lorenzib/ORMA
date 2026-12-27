@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-viga-molino-acerbi",
   "name": "Vigà to Molino Acerbi",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:42:50.826Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.072Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 248319,
@@ -233,7 +233,7 @@
       "label": "Vigà to Molino Acerbi safety information",
       "url": "safety.json",
       "bytes": 1717,
-      "sha256": "a65dc10d440a44a569941d2a6e6f5d3d77420336362a7da0ff25eb86198d2c7b"
+      "sha256": "636e485370d09c2ac120330b2d432b4ffad62e15c1ec3b972246f211cdd75589"
     }
   ]
 }

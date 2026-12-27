@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-carenno-pertus",
   "name": "Pertüs from Carenno",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:12.907Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.629Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 944683,
+  "packageBytes": 944684,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78969,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pertüs from Carenno safety information",
       "url": "safety.json",
-      "bytes": 1573,
-      "sha256": "d4fcf0ec4c3d3c38b24248f83ee52c63c9f9beb1406973d6f5567d4ddcef2e81"
+      "bytes": 1574,
+      "sha256": "49de5751d359d46a1c0b089c1a78041ee003f9592260b9772f7fd7bcb9ea56f0"
     }
   ]
 }

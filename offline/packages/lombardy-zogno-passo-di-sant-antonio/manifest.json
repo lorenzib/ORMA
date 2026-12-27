@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zogno-passo-di-sant-antonio",
   "name": "Passo di Sant'Antonio from Zogno",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:33.806Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.280Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 867099,
+  "packageBytes": 867026,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79021,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di Sant'Antonio from Zogno safety information",
       "url": "safety.json",
-      "bytes": 1672,
-      "sha256": "98b96653a55e0117ff36d982dceddb59870fffb83313634c2b606f06ce683330"
+      "bytes": 1599,
+      "sha256": "2a3f10cefc6e132b8561e479b71dcc03950b5aa3734b6584f0a2b1b97ea651da"
     }
   ]
 }

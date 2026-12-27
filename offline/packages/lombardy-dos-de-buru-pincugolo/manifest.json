@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-dos-de-buru-pincugolo",
   "name": "Pincugolo from Dos de Burù",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:09:56.945Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.044Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 463043,
+  "packageBytes": 462970,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76157,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pincugolo from Dos de Burù safety information",
       "url": "safety.json",
-      "bytes": 1644,
-      "sha256": "04ad7cf339b283fdc929667acd60a69527d5382993387b261da8e92d6d8abda3"
+      "bytes": 1571,
+      "sha256": "c4a7ddf02c946d257334ac1ff4b68604f9d21cc896ac9f37d8c3d664ba078262"
     }
   ]
 }

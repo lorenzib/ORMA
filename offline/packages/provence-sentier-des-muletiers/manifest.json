@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-des-muletiers",
   "name": "Sentier des Muletiers loop from Sainte-Croix-du-Verdon",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:18:58.973Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.875Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 373126,
+  "packageBytes": 373127,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.75644,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentier des Muletiers loop from Sainte-Croix-du-Verdon safety information",
       "url": "safety.json",
-      "bytes": 2877,
-      "sha256": "1f8db44444c3aa91741761ad9391f974adc7fe94df276c98f2face3b7703fbb8"
+      "bytes": 2878,
+      "sha256": "7a632dc20103c5b35ccb1dc34873f1ef3afbd44674a7cc5279a3de5c74f162fa"
     }
   ]
 }

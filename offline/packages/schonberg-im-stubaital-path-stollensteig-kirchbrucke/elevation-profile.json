@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "schonberg-im-stubaital-path-stollensteig-kirchbrucke",
+  "distanceKm": 11.9,
+  "ascentM": 411,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 892
+    },
+    {
+      "km": 0.9,
+      "elev": 878
+    },
+    {
+      "km": 1.8,
+      "elev": 878
+    },
+    {
+      "km": 2.3,
+      "elev": 862
+    },
+    {
+      "km": 2.7,
+      "elev": 892
+    },
+    {
+      "km": 3.6,
+      "elev": 883
+    },
+    {
+      "km": 4.5,
+      "elev": 880
+    },
+    {
+      "km": 5.4,
+      "elev": 869
+    },
+    {
+      "km": 6.2,
+      "elev": 874
+    },
+    {
+      "km": 7.1,
+      "elev": 882
+    },
+    {
+      "km": 8,
+      "elev": 884
+    },
+    {
+      "km": 8.9,
+      "elev": 883
+    },
+    {
+      "km": 9.8,
+      "elev": 899
+    },
+    {
+      "km": 10.5,
+      "elev": 909
+    },
+    {
+      "km": 10.7,
+      "elev": 903
+    },
+    {
+      "km": 11.6,
+      "elev": 889
+    },
+    {
+      "km": 11.9,
+      "elev": 892
+    }
+  ]
+}

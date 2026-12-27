@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-rifugio-prato-bovi-casa-valdanda-433",
   "name": "Casa Valdanda from Rifugio Prato Bovi",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:37:28.045Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.056Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 377229,
+  "packageBytes": 377155,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.99058,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casa Valdanda from Rifugio Prato Bovi safety information",
       "url": "safety.json",
-      "bytes": 1775,
-      "sha256": "2998ca089b2052611b0ba619d1a3bf54e226eab680f7fecc3d5043a5f89f2079"
+      "bytes": 1701,
+      "sha256": "d313337e3735fbcaa2f6e22a50822a52ff078620d0125860c60f8b819da2e8aa"
     }
   ]
 }

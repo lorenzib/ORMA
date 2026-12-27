@@ -1,6 +1,6 @@
 // sulmona-osmcai-357b-colle-savente in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 357B from Impianti sportivi di Sulmona on the Morrone, in the Majella, along through the woods to Colle Savente, and back the same way": "il sentiero CAI 357B dagli Impianti sportivi di Sulmona sul Morrone, nella Majella, nel bosco fino al Colle Savente, e ritorno per la stessa via",
+  "CAI path 357B from Impianti sportivi di Sulmona on the Morrone, in the Majella, through the woods to Colle Savente, and back the same way": "il sentiero CAI 357B dagli Impianti sportivi di Sulmona sul Morrone, nella Majella, nel bosco fino al Colle Savente, e ritorno per la stessa via",
   "CAI path 357B from Impianti sportivi di Sulmona through the woods to Colle Savente at about 502 m: 1.8 km there and back with 52 m of climb, about 0 h 35.": "Il sentiero CAI 357B dagli Impianti sportivi di Sulmona nel bosco fino al Colle Savente a circa 502 m: 1,8 km andata e ritorno con 52 m di dislivello, circa 0 h 35.",
   "Start at Impianti sportivi di Sulmona: 0.9 km and about 52 m of climbing to Colle Savente, then the same way back, about 0 h 35 in all, measured by ORMA.": "Parti dagli Impianti sportivi di Sulmona: 0,9 km e circa 52 m di salita fino al Colle Savente, poi ritorno per la stessa via, circa 0 h 35 in tutto, misurate da ORMA.",
   "Woodland path": "Sentiero nel bosco",

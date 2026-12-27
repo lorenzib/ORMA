@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baite-barresi-passo-del-gandazzo",
   "name": "Passo del Gandazzo from Baite Barresi",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:09:08.753Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.418Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 693725,
@@ -233,7 +233,7 @@
       "label": "Passo del Gandazzo from Baite Barresi safety information",
       "url": "safety.json",
       "bytes": 2086,
-      "sha256": "340de82b8e87cbea515c5fdd1e78421082c4a0a6c2ef199f795d626a9ea2585e"
+      "sha256": "c59bc2625c5073450dc441e04a20aebc0c14a9729f7d55613d7eb8992f998847"
     }
   ]
 }

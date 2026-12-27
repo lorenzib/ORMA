@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tresenda-vespi",
   "name": "Vespi from Tresenda",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:47:20.650Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.940Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 509447,
+  "packageBytes": 509448,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14029,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vespi from Tresenda safety information",
       "url": "safety.json",
-      "bytes": 1599,
-      "sha256": "3eac86df9c27d7074ef419d0f385f0a2bbe95e212dcb6520470231b4d5ace3ba"
+      "bytes": 1600,
+      "sha256": "9cfe6c49fce389d79838c11ed57286fe7d7100d6270234ad5e743fddf3bda956"
     }
   ]
 }

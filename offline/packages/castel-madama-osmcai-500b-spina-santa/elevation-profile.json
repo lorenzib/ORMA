@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castel-madama-osmcai-500b-spina-santa",
+  "distanceKm": 10.6,
+  "ascentM": 661,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 371
+    },
+    {
+      "km": 0.4,
+      "elev": 363
+    },
+    {
+      "km": 0.8,
+      "elev": 381
+    },
+    {
+      "km": 1.6,
+      "elev": 491
+    },
+    {
+      "km": 2.4,
+      "elev": 599
+    },
+    {
+      "km": 3.2,
+      "elev": 719
+    },
+    {
+      "km": 4.1,
+      "elev": 875
+    },
+    {
+      "km": 4.9,
+      "elev": 990
+    },
+    {
+      "km": 5.3,
+      "elev": 1042
+    },
+    {
+      "km": 5.5,
+      "elev": 1012
+    },
+    {
+      "km": 6.3,
+      "elev": 926
+    },
+    {
+      "km": 7.1,
+      "elev": 769
+    },
+    {
+      "km": 8,
+      "elev": 665
+    },
+    {
+      "km": 8.8,
+      "elev": 554
+    },
+    {
+      "km": 9.6,
+      "elev": 398
+    },
+    {
+      "km": 10.4,
+      "elev": 369
+    },
+    {
+      "km": 10.6,
+      "elev": 371
+    }
+  ]
+}

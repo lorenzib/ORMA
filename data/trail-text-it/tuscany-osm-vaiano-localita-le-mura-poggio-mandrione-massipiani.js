@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Vaiano (località Le Mura), where path 446B starts": "Vaiano (località Le Mura), dove parte il sentiero 446B",
-  "Route map of Vaiano (località Le Mura) to Poggio Mandrione/Massipiani: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vaiano (località Le Mura) al Poggio Mandrione/Massipiani: il tracciato e la salita, disegnati da ORMA",
+  "Low hills with woods and clearings under a clear blue sky": "Colline con boschi e radure sotto un cielo azzurro e limpido",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vaiano (località Le Mura). Path 446B starts here: follow its red and white waymarks.": "Parti da Vaiano (località Le Mura). Il sentiero 446B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 446B to Poggio Mandrione/Massipiani. Come back the same way.": "Segui i segnavia del sentiero 446B fino al Poggio Mandrione/Massipiani. Torna per la stessa via.",
   "Path 446B waymarks from Vaiano (località Le Mura); Poggio Mandrione/Massipiani; back the same way.": "Segnavia del sentiero 446B da Vaiano (località Le Mura); Poggio Mandrione/Massipiani; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Calvana hills seen from Vaiano, near the walk": "I monti della Calvana visti da Vaiano, vicino al percorso"
 });

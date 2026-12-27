@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-brinzio-monte-martica",
   "name": "Brinzio to Monte Martica",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:39:48.866Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.261Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 609830,
@@ -233,7 +233,7 @@
       "label": "Brinzio to Monte Martica safety information",
       "url": "safety.json",
       "bytes": 1736,
-      "sha256": "5f37ba4b1dcd8b547b77254047c2b15881fbe6bc9a2a173ab7d0262a320721f5"
+      "sha256": "5f1c1d957f757d2f7b8cc28cf0a3425b6289fe8a0fa040ab726878b402a27277"
     }
   ]
 }

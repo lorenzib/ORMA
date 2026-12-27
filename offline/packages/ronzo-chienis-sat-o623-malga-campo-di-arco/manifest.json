@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "ronzo-chienis-sat-o623-malga-campo-di-arco",
   "name": "Malga Campo di Arco from Passo Bordala",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:07:07.219Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.709Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 923607,
@@ -233,7 +233,7 @@
       "label": "Malga Campo di Arco from Passo Bordala safety information",
       "url": "safety.json",
       "bytes": 2291,
-      "sha256": "3911a2076e1b7f275d7c0a0573687c1fa6cd0e19396e82fb831a83a53ce281c4"
+      "sha256": "74690e46ecf0c99ebf9e26263fd1c62cc200be6939ab95c60cbccfe8203a6c69"
     }
   ]
 }

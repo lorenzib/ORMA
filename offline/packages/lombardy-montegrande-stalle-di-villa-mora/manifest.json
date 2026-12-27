@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-montegrande-stalle-di-villa-mora",
   "name": "Stalle di Villa Mora from Montegrande",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:03:07.367Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.944Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 468522,
+  "packageBytes": 468449,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92737,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Stalle di Villa Mora from Montegrande safety information",
       "url": "safety.json",
-      "bytes": 1740,
-      "sha256": "a51aec02f55118876f803632d5b8253191958054fdb5d95e01292be8591271c5"
+      "bytes": 1667,
+      "sha256": "0ae90c308865052a0cc5422b30f88c6ee6084ed970975acaf675ffdc76a21a38"
     }
   ]
 }

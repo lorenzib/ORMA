@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fresach-path-1781-palnock",
+  "distanceKm": 4.4,
+  "ascentM": 582,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1296
+    },
+    {
+      "km": 0.3,
+      "elev": 1365
+    },
+    {
+      "km": 0.7,
+      "elev": 1482
+    },
+    {
+      "km": 1,
+      "elev": 1590
+    },
+    {
+      "km": 1.4,
+      "elev": 1694
+    },
+    {
+      "km": 1.7,
+      "elev": 1757
+    },
+    {
+      "km": 2,
+      "elev": 1847
+    },
+    {
+      "km": 2.2,
+      "elev": 1879
+    },
+    {
+      "km": 2.3,
+      "elev": 1847
+    },
+    {
+      "km": 2.7,
+      "elev": 1757
+    },
+    {
+      "km": 3,
+      "elev": 1694
+    },
+    {
+      "km": 3.3,
+      "elev": 1598
+    },
+    {
+      "km": 3.7,
+      "elev": 1490
+    },
+    {
+      "km": 4,
+      "elev": 1369
+    },
+    {
+      "km": 4.3,
+      "elev": 1302
+    },
+    {
+      "km": 4.4,
+      "elev": 1296
+    }
+  ]
+}

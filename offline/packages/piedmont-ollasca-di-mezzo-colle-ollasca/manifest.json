@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ollasca-di-mezzo-colle-ollasca",
   "name": "Colle Ollasca from Ollasca di Mezzo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:18:55.382Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.999Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 185818,
+  "packageBytes": 185819,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.41753,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle Ollasca from Ollasca di Mezzo safety information",
       "url": "safety.json",
-      "bytes": 1769,
-      "sha256": "40ad6fc18a7ffb5fbeba7fcd66675428d5db758eca34811d9a39352dbb2abcc1"
+      "bytes": 1770,
+      "sha256": "db99dcb962e71b954bcc54877f3523877a4918cd468396d872fb5918b50e48e8"
     }
   ]
 }

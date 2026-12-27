@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-grumello-de-zanchi-la-passata",
   "name": "La Passata from Grumello de' Zanchi",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:40:00.839Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.107Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1407808,
+  "packageBytes": 1407809,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78465,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Passata from Grumello de' Zanchi safety information",
       "url": "safety.json",
-      "bytes": 2079,
-      "sha256": "6ba099c19f3c6720a315b2db34c9683b0e664c8a4bf158388a1b9e318e57686a"
+      "bytes": 2080,
+      "sha256": "c1cd85a1e10528c786ac86ed5e335c5cd7ddeca2fdee87082ee7714b03463812"
     }
   ]
 }

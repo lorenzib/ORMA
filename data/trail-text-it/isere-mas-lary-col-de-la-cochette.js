@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Mas Lary, La Combe-de-Lancey, where the waymarked path starts": "Mas Lary, La Combe-de-Lancey, dove parte il sentiero segnato",
-  "Route map of Col de la Cochette from Mas Lary: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mas Lary al Col de la Cochette: il tracciato e la salita, disegnati da ORMA",
+  "A round green tree stands in a meadow, with wooded slopes and a snowy peak behind": "Un albero verde e tondeggiante in un prato, con versanti boscosi e una cima innevata sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Mas Lary (La Combe-de-Lancey), at about 738 m. The yellow waymarks for the waymarked path start here.": "Parti da Mas Lary (La Combe-de-Lancey), a circa 738 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de la Cochette. The path climbs about 320 m to Col de la Cochette, at about 1,058 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de la Cochette. Si sale di circa 320 m fino al Col de la Cochette, a circa 1.058 m. Torna per la stessa via.",
   "The waymarked path signs at Mas Lary; Col de la Cochette; back the same way.": "Segnavia del sentiero segnato a Mas Lary; Col de la Cochette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A spring meadow below the mountains, near the walk": "Un prato in primavera ai piedi delle montagne, vicino al percorso"
 });

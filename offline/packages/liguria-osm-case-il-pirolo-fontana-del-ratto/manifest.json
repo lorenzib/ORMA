@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-case-il-pirolo-fontana-del-ratto",
   "name": "Case il Pirolo to Fontana del Ratto",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:06:45.412Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.104Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 632361,
+  "packageBytes": 632360,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.25847,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Case il Pirolo to Fontana del Ratto safety information",
       "url": "safety.json",
-      "bytes": 1634,
-      "sha256": "d75e0c1b992c2f607f08d3617023697ffca4ba954f03ec111861e1f8ca129b5f"
+      "bytes": 1633,
+      "sha256": "5e560a0c38ed9374730fbf412e85ae129034039ac16892f91cf26b5eaec1a1ed"
     }
   ]
 }

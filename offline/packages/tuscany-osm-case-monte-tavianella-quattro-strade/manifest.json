@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-case-monte-tavianella-quattro-strade",
   "name": "Case Monte Tavianella to Quattro Strade",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:00:15.855Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.660Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 476307,
@@ -233,7 +233,7 @@
       "label": "Case Monte Tavianella to Quattro Strade safety information",
       "url": "safety.json",
       "bytes": 1659,
-      "sha256": "376b074d07c53b7811e534dd10d7552feeded4e836f970a86c37ae219eecc59a"
+      "sha256": "9e2184a2ab086302d9d16d777563f967e2f4e60a3da800c6017e56e02bc0037d"
     }
   ]
 }

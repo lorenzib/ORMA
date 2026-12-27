@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Lucciana, where path 452 starts": "Lucciana, dove parte il sentiero 452",
-  "Route map of Lucciana to Passo delle Pescine: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lucciana al Passo delle Pescine: il tracciato e la salita, disegnati da ORMA",
+  "A small stone hamlet sits among fields and wooded hills under a cloudy sky.": "Un piccolo borgo in pietra tra campi e colline boscose, sotto un cielo nuvoloso.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Lucciana. Path 452 starts here: follow its red and white waymarks.": "Parti da Lucciana. Il sentiero 452 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 452 to Passo delle Pescine. Come back the same way.": "Segui i segnavia del sentiero 452 fino al Passo delle Pescine. Torna per la stessa via.",
   "Path 452 waymarks from Lucciana; Passo delle Pescine; back the same way.": "Segnavia del sentiero 452 da Lucciana; Passo delle Pescine; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Castello in Cantagallo, near the walk": "La frazione di Castello a Cantagallo, vicino al percorso"
 });

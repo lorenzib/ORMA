@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-fornovolasco-foce-di-valli",
   "name": "Fornovolasco to Foce di Valli",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:38:49.966Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.914Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 526188,
@@ -233,7 +233,7 @@
       "label": "Fornovolasco to Foce di Valli safety information",
       "url": "safety.json",
       "bytes": 2068,
-      "sha256": "b290a5d3e408712ff76153a4925b91370ac7e9d193c922d25d0f7a30d9cb9b03"
+      "sha256": "f96142ed8146a0838a2c25a39d3687aa55925198c15cba7e0e51bb83807e9900"
     }
   ]
 }

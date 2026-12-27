@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Grange della Mussa, Balme, where CAI path 218A starts": "Grange della Mussa, Balme, dove parte il sentiero CAI 218A",
-  "Route map of Pian Saulera from Grange della Mussa: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grange della Mussa al Pian Saulera: il tracciato e la salita, disegnati da ORMA",
+  "A rocky summit rising above larch woods under a partly cloudy sky": "Una cima rocciosa sopra un bosco di larici sotto un cielo con nuvole",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Grange della Mussa (Balme), at about 1,796 m. The red and white signs for CAI path 218A start here.": "Parti dalle Grange della Mussa (Balme), a circa 1.796 m. Qui partono i segnavia bianco-rossi del sentiero CAI 218A.",
   "Follow the signs for CAI path 218A to Pian Saulera. Come back the same way.": "Segui i segnavia del sentiero CAI 218A fino al Pian Saulera. Torna per la stessa via.",
   "CAI path 218A signs at Grange della Mussa; Pian Saulera; back the same way.": "Segnavia del sentiero CAI 218A alle Grange della Mussa; Pian Saulera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rocca Tovo seen on the way up to Pian Saulera, near the walk": "La Rocca Tovo salendo al Pian Saulera, vicino al percorso"
 });

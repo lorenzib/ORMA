@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-grand-villard-eglise-saint-antoine",
   "name": "Église Saint-Antoine from Le Grand Villard",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:19:10.976Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.132Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 431232,
+  "packageBytes": 431160,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70288,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Église Saint-Antoine from Le Grand Villard safety information",
       "url": "safety.json",
-      "bytes": 1868,
-      "sha256": "4a9a8420264b353b15945ef08d898ac46fbfb5210919b2da41b7ba64964275c1"
+      "bytes": 1796,
+      "sha256": "a6d6a6cdbe94748d8d2630dfc2ef274d1d1f52840637df3ea89eee64c0d053f4"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vione-bar-di-bo",
   "name": "Bar di bo from Vione",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:44.640Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.360Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 433007,
+  "packageBytes": 433008,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.24505,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bar di bo from Vione safety information",
       "url": "safety.json",
-      "bytes": 1892,
-      "sha256": "e5490c580b8ddcb6b947a10ce4f1e23e7df08df29cad255fb31c111b17ef2d80"
+      "bytes": 1893,
+      "sha256": "dfbbf41330058fb6edf2524fdecbc0d478b7a43a72bad10de38161470a9b227e"
     }
   ]
 }

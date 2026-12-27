@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-lamettes-la-grande-montagne",
+  "distanceKm": 3.7,
+  "ascentM": 281,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 458
+    },
+    {
+      "km": 0.4,
+      "elev": 499
+    },
+    {
+      "km": 0.6,
+      "elev": 523
+    },
+    {
+      "km": 0.9,
+      "elev": 579
+    },
+    {
+      "km": 1.1,
+      "elev": 635
+    },
+    {
+      "km": 1.4,
+      "elev": 675
+    },
+    {
+      "km": 1.7,
+      "elev": 720
+    },
+    {
+      "km": 1.8,
+      "elev": 742
+    },
+    {
+      "km": 2,
+      "elev": 721
+    },
+    {
+      "km": 2.2,
+      "elev": 684
+    },
+    {
+      "km": 2.5,
+      "elev": 634
+    },
+    {
+      "km": 2.9,
+      "elev": 561
+    },
+    {
+      "km": 3.1,
+      "elev": 530
+    },
+    {
+      "km": 3.4,
+      "elev": 481
+    },
+    {
+      "km": 3.6,
+      "elev": 458
+    },
+    {
+      "km": 3.7,
+      "elev": 458
+    }
+  ]
+}

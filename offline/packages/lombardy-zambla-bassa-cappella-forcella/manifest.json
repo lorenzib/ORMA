@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zambla-bassa-cappella-forcella",
   "name": "Cappella Forcella from Zambla Bassa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:51.744Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.148Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 364443,
+  "packageBytes": 364444,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89193,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella Forcella from Zambla Bassa safety information",
       "url": "safety.json",
-      "bytes": 1720,
-      "sha256": "f39b19e7db1579107e583f258f852e2f5235e306b96f154701b9c4badecfea6d"
+      "bytes": 1721,
+      "sha256": "bcd9fa5f78171e9c51d08db7cad8a946463080fac42a1c691c2d6ff69781101c"
     }
   ]
 }

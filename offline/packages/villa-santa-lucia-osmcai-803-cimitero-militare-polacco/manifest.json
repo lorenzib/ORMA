@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "villa-santa-lucia-osmcai-803-cimitero-militare-polacco",
   "name": "Cimitero Militare Polacco from Santa Scolastica",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T19:05:26.617Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.044Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 301515,
+  "packageBytes": 301145,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.48325,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cimitero Militare Polacco from Santa Scolastica safety information",
       "url": "safety.json",
-      "bytes": 2684,
-      "sha256": "c4732433b37df2c61ef99c925645abb0a83b82f51a4777d6ce800c12ad223f9e"
+      "bytes": 2314,
+      "sha256": "0611dbc8c40c8089e1f85f9d5523e150e7b2cd9df2fb3ae3c76ee63bdc2cb387"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-neguggio-chiesa-di-san-giovanni-battista",
   "name": "Chiesa di San Giovanni Battista from Neguggio",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:11.969Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.247Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 582499,
+  "packageBytes": 582426,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84031,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Giovanni Battista from Neguggio safety information",
       "url": "safety.json",
-      "bytes": 1747,
-      "sha256": "14b7a582b2fedb8e3c8648c391bcf7aecb48998f6c593673ba345b65f968fa17"
+      "bytes": 1674,
+      "sha256": "8feb83573326a13ddc0f5c9385e8d8fffd9bb6fd61ab7f42a997b691f3ea68d5"
     }
   ]
 }

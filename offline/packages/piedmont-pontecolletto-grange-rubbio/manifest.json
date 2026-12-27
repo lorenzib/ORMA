@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-pontecolletto-grange-rubbio",
   "name": "Grange Rubbio from Pontecolletto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:36:27.011Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.769Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 304379,
@@ -233,7 +233,7 @@
       "label": "Grange Rubbio from Pontecolletto safety information",
       "url": "safety.json",
       "bytes": 1689,
-      "sha256": "c8d8c049f6c68352caf3e08e3fb38088686421acecb066ac7fcc5d3dd5b8f36e"
+      "sha256": "fcf55d2664e7dc7e2c00b6d6fc6ec87d575dbd4f3c64e6e2bff656e6dbc5c4d3"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 38% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 38% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Verampio, Baceno, where waymarked path G34 starts": "Verampio, Baceno, dove parte il sentiero G34",
-  "Route map of Sasso di Premia from Verampio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Verampio al Sasso di Premia: il tracciato e la salita, disegnati da ORMA",
+  "A tall dark rock wall and a wooded slope frame a narrow gap with a valley beyond": "Un’alta parete di roccia scura e un versante boscoso incorniciano un varco stretto con una valle oltre",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Verampio (Baceno), at about 529 m; there is a car park. The red and white signs for waymarked path G34 start here.": "Parti da Verampio (Baceno), a circa 529 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero G34.",
   "Follow the signs for waymarked path G34 past Marmitte dei Giganti and Oratorio di Santa Lucia to Sasso di Premia. Come back the same way.": "Segui i segnavia del sentiero G34 passando per Marmitte dei Giganti e Oratorio di Santa Lucia fino al Sasso di Premia. Torna per la stessa via.",
   "Waymarked path G34 signs at Verampio; Marmitte dei Giganti; Oratorio di Santa Lucia; Sasso di Premia; back the same way.": "Segnavia del sentiero G34 a Verampio; Marmitte dei Giganti; Oratorio di Santa Lucia; Sasso di Premia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The rock walls of Balmafredda by the Orridi di Uriezzo, near the walk": "Le pareti di Balmafredda presso gli Orridi di Uriezzo, vicino al percorso"
 });

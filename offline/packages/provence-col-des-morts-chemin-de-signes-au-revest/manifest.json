@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-des-morts-chemin-de-signes-au-revest",
   "name": "Col des Morts from the Chemin de Signes au Revest car park",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:51:34.925Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.825Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 617239,
@@ -233,7 +233,7 @@
       "label": "Col des Morts from the Chemin de Signes au Revest car park safety information",
       "url": "safety.json",
       "bytes": 3119,
-      "sha256": "be99e76030aebc39ffa34462a4889e57a89057d6fa8f66b130045ab6dd3ba26e"
+      "sha256": "1edf7a3fd90edca46893ec8156d51d2eaed279afcc13bd751d1a94513e81e53d"
     }
   ]
 }

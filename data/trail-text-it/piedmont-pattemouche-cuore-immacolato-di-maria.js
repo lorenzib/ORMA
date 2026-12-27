@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 170 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 170 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Pattemouche, Pragelato, where waymarked path 379A starts": "Pattemouche, Pragelato, dove parte il sentiero 379A",
-  "Route map of Cuore Immacolato di Maria from Pattemouche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pattemouche al Cuore Immacolato di Maria: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise reservoir with a stony shore below green mountains": "Un bacino color turchese con sponde di pietre sotto montagne verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pattemouche (Pragelato), at about 1,578 m. The red and white signs for waymarked path 379A start here.": "Parti da Pattemouche (Pragelato), a circa 1.578 m. Qui partono i segnavia bianco-rossi del sentiero 379A.",
   "Follow the signs for waymarked path 379A past Duc a Valle, Duc a Monte and Chezal to Cuore Immacolato di Maria. Come back the same way.": "Segui i segnavia del sentiero 379A passando per Duc a Valle, Duc a Monte e Chezal fino al Cuore Immacolato di Maria. Torna per la stessa via.",
   "Waymarked path 379A signs at Pattemouche; Duc a Valle; Duc a Monte; Chezal; Cuore Immacolato di Maria; back the same way.": "Segnavia del sentiero 379A a Pattemouche; Duc a Valle; Duc a Monte; Chezal; Cuore Immacolato di Maria; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The reservoir at Pattemouche, near the walk": "Il bacino di Pattemouche, vicino al percorso"
 });

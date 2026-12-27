@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-tour-du-treuil-les-masures",
   "name": "Les Masures from La Tour du Treuil",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:16:48.240Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.106Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 503460,
+  "packageBytes": 503386,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.40012,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Masures from La Tour du Treuil safety information",
       "url": "safety.json",
-      "bytes": 1750,
-      "sha256": "d1035dcde27ccb5ff02b7b53f35ade4eabb8d00ce97c51c415959686a6bcc564"
+      "bytes": 1676,
+      "sha256": "8ebbb2db7ce5b96d3911248492667785badb6c8e4d6c30844b0b4d7c454b71c0"
     }
   ]
 }

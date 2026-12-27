@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-bastide-neuve-montjustin",
   "name": "Bastide Neuve loop from Montjustin",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:03:42.335Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.780Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 295426,
@@ -233,7 +233,7 @@
       "label": "Bastide Neuve loop from Montjustin safety information",
       "url": "safety.json",
       "bytes": 2445,
-      "sha256": "7853b07d8dc77b36754e1fb144348ecfd23ae83e31a81ae3705fbedf41c5d01c"
+      "sha256": "21f54f4b5e9acb1884e6a092e244bfa7d051265be13afa31dc49d420e78b375b"
     }
   ]
 }

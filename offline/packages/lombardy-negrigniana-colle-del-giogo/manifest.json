@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-negrigniana-colle-del-giogo",
   "name": "Colle del Giogo from Negrigniana",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:44:48.342Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.668Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 309946,
+  "packageBytes": 309873,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69508,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle del Giogo from Negrigniana safety information",
       "url": "safety.json",
-      "bytes": 1715,
-      "sha256": "9b4434c17471cc312cbfe8a1556d3e35eefff4db06758352b40346e5b77f7c5e"
+      "bytes": 1642,
+      "sha256": "09105947e323f0d5ce8af471048e355b056a368b07870ff3b841297b38e42187"
     }
   ]
 }

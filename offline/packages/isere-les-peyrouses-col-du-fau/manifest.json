@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-peyrouses-col-du-fau",
   "name": "Col du Fau from Les Peyrouses",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:21:37.787Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.202Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 401133,
+  "packageBytes": 401059,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.88359,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col du Fau from Les Peyrouses safety information",
       "url": "safety.json",
-      "bytes": 1665,
-      "sha256": "7d9c34dce4825a46a9cf54818b10560c6bc4f711b7f2e8cf94ef49869a5d9f5c"
+      "bytes": 1591,
+      "sha256": "38e08d5a76b587c86042107513910e79f0faa7938196c1033172257306c2d7f1"
     }
   ]
 }

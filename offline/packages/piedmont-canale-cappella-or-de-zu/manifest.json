@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-canale-cappella-or-de-zu",
   "name": "Cappella Ör de Zu from Canale",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:35:03.524Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.375Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 535726,
+  "packageBytes": 535727,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.08167,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella Ör de Zu from Canale safety information",
       "url": "safety.json",
-      "bytes": 2006,
-      "sha256": "8055ea9ccf069c3cd89438f8af7c3739b88b06d373e1d736bface53087755930"
+      "bytes": 2007,
+      "sha256": "b592cb314b510a9366bb194d330402afa201a30d50526c1b953d8785572f81da"
     }
   ]
 }

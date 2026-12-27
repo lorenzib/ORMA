@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-grato-chiesa-di-san-bernardo",
   "name": "Chiesa di San Bernardo from San Grato",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:13:19.984Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.587Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 676354,
@@ -233,7 +233,7 @@
       "label": "Chiesa di San Bernardo from San Grato safety information",
       "url": "safety.json",
       "bytes": 1662,
-      "sha256": "b49c42375b8e89b5a5a738e503b6521422c7454336f0e5c7335f64908ea8c91a"
+      "sha256": "68410a23d2309f6df66111d66804090f221af4250f9656bdc7e31ec49bb36317"
     }
   ]
 }

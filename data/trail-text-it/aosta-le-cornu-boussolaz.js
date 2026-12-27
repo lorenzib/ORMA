@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Le Cornu, Ayas, where waymarked path 16 starts": "Le Cornu, Ayas, dove parte il sentiero 16",
-  "Route map of Boussolaz from Le Cornu: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Cornu a Boussolaz: il tracciato e la salita, disegnati da ORMA",
+  "A flat green meadow with chalets and mountains behind": "Un prato pianeggiante con chalet e montagne dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Cornu (Ayas), at about 1,499 m; there is a car park. The red and white signs for waymarked path 16 start here.": "Parti da Le Cornu (Ayas), a circa 1.499 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 16.",
   "Follow the signs for waymarked path 16 to Boussolaz. Come back the same way.": "Segui i segnavia del sentiero 16 fino a Boussolaz. Torna per la stessa via.",
   "Waymarked path 16 signs at Le Cornu; Boussolaz; back the same way.": "Segnavia del sentiero 16 a Le Cornu; Boussolaz; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadow at Meytéres in the Val d’Ayas, near the walk": "Prato a Meytéres in Val d’Ayas, vicino al percorso"
 });

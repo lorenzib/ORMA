@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pezzazole-ponticolo",
   "name": "Ponticolo from Pezzazole",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:42:36.293Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.535Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 776621,
+  "packageBytes": 776622,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77039,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ponticolo from Pezzazole safety information",
       "url": "safety.json",
-      "bytes": 1566,
-      "sha256": "4a2e36001daaa36fc2f426e995f86e171e957e53ba90685f2ed892c366de41b8"
+      "bytes": 1567,
+      "sha256": "b2fadf71b68e22c40e1441104c2aeae3ad09cf32eaf87d2cb2f8027cfefa9728"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-foppelle-passo-grialeggio",
   "name": "Passo Grialeggio from Foppelle",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:49:52.626Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.422Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 647923,
+  "packageBytes": 647924,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90714,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Grialeggio from Foppelle safety information",
       "url": "safety.json",
-      "bytes": 2064,
-      "sha256": "c0722dcdf633c56c48d66437d5fcac3a44a2f8cf3b87cbbf33c840f4e765315e"
+      "bytes": 2065,
+      "sha256": "fd2a70dfedcecf12ccfdabe85e1fdfe70a35088cb096c8843c8717e67f9a1c41"
     }
   ]
 }

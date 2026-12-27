@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-l-archaz-plan-de-la-villette",
+  "distanceKm": 2.5,
+  "ascentM": 139,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1540
+    },
+    {
+      "km": 0.2,
+      "elev": 1556
+    },
+    {
+      "km": 0.4,
+      "elev": 1589
+    },
+    {
+      "km": 0.6,
+      "elev": 1609
+    },
+    {
+      "km": 0.8,
+      "elev": 1626
+    },
+    {
+      "km": 1,
+      "elev": 1648
+    },
+    {
+      "km": 1.1,
+      "elev": 1673
+    },
+    {
+      "km": 1.2,
+      "elev": 1680
+    },
+    {
+      "km": 1.3,
+      "elev": 1675
+    },
+    {
+      "km": 1.5,
+      "elev": 1647
+    },
+    {
+      "km": 1.7,
+      "elev": 1626
+    },
+    {
+      "km": 1.9,
+      "elev": 1609
+    },
+    {
+      "km": 2.1,
+      "elev": 1587
+    },
+    {
+      "km": 2.2,
+      "elev": 1562
+    },
+    {
+      "km": 2.4,
+      "elev": 1545
+    },
+    {
+      "km": 2.5,
+      "elev": 1540
+    }
+  ]
+}

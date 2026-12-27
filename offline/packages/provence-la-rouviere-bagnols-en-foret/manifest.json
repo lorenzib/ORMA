@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-la-rouviere-bagnols-en-foret",
   "name": "La Rouvière woodland loop from the Plan Pinet road, Bagnols-en-Forêt",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T19:18:39.734Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.174Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 307193,
+  "packageBytes": 307194,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.53305,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Rouvière woodland loop from the Plan Pinet road, Bagnols-en-Forêt safety information",
       "url": "safety.json",
-      "bytes": 3225,
-      "sha256": "3b896db1d9b4737a6a2152c169f18548064c4d5525541027103396424a15c5f9"
+      "bytes": 3226,
+      "sha256": "56e26c53956e019a19159302d1041341a2286c3c88fde8b78bc69c89e716195b"
     }
   ]
 }

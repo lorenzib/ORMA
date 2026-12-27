@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "san-dorligo-della-valle-dolina-cai-28-na-ozeji",
   "name": "Na Ožeji from Pesek",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:29:14.916Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.561Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 649470,
@@ -233,7 +233,7 @@
       "label": "Na Ožeji from Pesek safety information",
       "url": "safety.json",
       "bytes": 2011,
-      "sha256": "ca8a27cb8c3e8cf91ec85e7acfc975e6bd84030a04647ff78976b241eb592b74"
+      "sha256": "d5424a5bb8b3c3902428761f150bd8d384c59f79e35c3297ff7c35c65ade1eab"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-santa-margherita-alpe-paglio",
   "name": "Alpe Paglio from Santa Margherita",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:08:17.794Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.389Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 437060,
+  "packageBytes": 437061,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03958,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Paglio from Santa Margherita safety information",
       "url": "safety.json",
-      "bytes": 1742,
-      "sha256": "dea6455cf728af4d223fdc8bbe318690b8ca20664840d0fa88bbc9b0ab2ea3f4"
+      "bytes": 1743,
+      "sha256": "1795410aabb5a7fb826047c3697592c4b855be90c1ac06ae8c92a9da5c44f914"
     }
   ]
 }

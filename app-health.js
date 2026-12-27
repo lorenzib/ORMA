@@ -86,7 +86,7 @@
         return {
           id: String(w.id),
           start: w.start,
-          date: new Date(w.start).toLocaleDateString(lang, { weekday: 'short', day: 'numeric', month: 'short' }),
+          date: new Date(w.start).toLocaleDateString(lang === 'it' ? 'it-IT' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'short' }),
           kind: w.kind === 'hiking' ? label('journal.health.hike', 'Hike') : label('journal.health.walk', 'Walk'),
           km: km === null ? '' : km.toLocaleString(lang) + ' km',
           time: duration((w.end - w.start) / 60000),

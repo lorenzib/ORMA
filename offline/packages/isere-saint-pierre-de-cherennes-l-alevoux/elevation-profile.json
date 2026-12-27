@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-saint-pierre-de-cherennes-l-alevoux",
+  "distanceKm": 5.3,
+  "ascentM": 479,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 382
+    },
+    {
+      "km": 0.4,
+      "elev": 432
+    },
+    {
+      "km": 0.8,
+      "elev": 481
+    },
+    {
+      "km": 1.2,
+      "elev": 637
+    },
+    {
+      "km": 1.6,
+      "elev": 727
+    },
+    {
+      "km": 2,
+      "elev": 753
+    },
+    {
+      "km": 2.4,
+      "elev": 809
+    },
+    {
+      "km": 2.6,
+      "elev": 849
+    },
+    {
+      "km": 2.8,
+      "elev": 817
+    },
+    {
+      "km": 3.2,
+      "elev": 766
+    },
+    {
+      "km": 3.6,
+      "elev": 731
+    },
+    {
+      "km": 4,
+      "elev": 643
+    },
+    {
+      "km": 4.4,
+      "elev": 503
+    },
+    {
+      "km": 4.8,
+      "elev": 430
+    },
+    {
+      "km": 5.3,
+      "elev": 382
+    }
+  ]
+}

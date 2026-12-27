@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Promèz, Toceno, where waymarked path M25 starts": "Promèz, Toceno, dove parte il sentiero M25",
-  "Route map of La Colma di Fuori from Promèz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Promèz a La Colma di Fuori: il tracciato e la salita, disegnati da ORMA",
+  "A white stone hut with a slab roof stands on a grassy slope under a blue sky.": "Una baita in pietra chiara con il tetto in piode su un pendio erboso, sotto un cielo azzurro.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Promèz (Toceno), at about 1,027 m. The red and white signs for waymarked path M25 start here.": "Parti da Promèz (Toceno), a circa 1.027 m. Qui partono i segnavia bianco-rossi del sentiero M25.",
   "Follow the signs for waymarked path M25 to La Colma di Fuori. Come back the same way.": "Segui i segnavia del sentiero M25 fino a La Colma di Fuori. Torna per la stessa via.",
   "Waymarked path M25 signs at Promèz; La Colma di Fuori; back the same way.": "Segnavia del sentiero M25 a Promèz; La Colma di Fuori; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A stone hut on the Colma di Toceno pasture, which the walk reaches": "Una baita in pietra all’alpeggio della Colma di Toceno, meta del percorso"
 });

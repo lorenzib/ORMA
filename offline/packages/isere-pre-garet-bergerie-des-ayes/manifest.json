@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-pre-garet-bergerie-des-ayes",
   "name": "Bergerie des Ayes from Pré Garet",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:23:45.843Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.227Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 220344,
+  "packageBytes": 220345,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.79303,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bergerie des Ayes from Pré Garet safety information",
       "url": "safety.json",
-      "bytes": 1616,
-      "sha256": "9817d16db5c5bf7ca3f64f8d31d501e569a6868e21d859c2d3b642c219253075"
+      "bytes": 1617,
+      "sha256": "8793319829701d201e2741ec914923740bdd05eefef98cb5e0e835ac1b5704ac"
     }
   ]
 }

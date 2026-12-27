@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Théus, where the waymarked path starts": "Théus, dove parte il sentiero segnato",
-  "Route map of Demoiselles coiffées de Vallauria: its line and its climb, drawn by ORMA": "Mappa del percorso Demoiselles coiffées de Vallauria: il tracciato e la salita, disegnati da ORMA",
+  "Grey eroded ridges and pillars of earth among pines below a wooded mountain": "Creste e pilastri di terra grigia erosa tra i pini, sotto una montagna boscosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Théus, at about 849 m. The yellow waymarks for the waymarked path start here.": "Parti da Théus, a circa 849 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through the woods and round back to Théus.": "Segui i segnavia del sentiero segnato nel bosco e torna a Théus.",
   "The waymarked path signs at Théus; back to Théus.": "Segnavia del sentiero segnato a Théus; ritorno a Théus.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The demoiselles coiffées of Théus and Mont Colombis, near the walk": "Le demoiselles coiffées di Théus e il Mont Colombis, vicino al percorso"
 });

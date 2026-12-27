@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "sella-giudicarie-sat-o264a-ponte-pianone",
   "name": "Malga Coel from Ponte Pianone",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.394Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.703Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 352106,
@@ -233,7 +233,7 @@
       "label": "Malga Coel from Ponte Pianone safety information",
       "url": "safety.json",
       "bytes": 2414,
-      "sha256": "8de42283dde8a647bd1d4a57ffa2f81d2526af997938adde6ade67d2ca09bd9b"
+      "sha256": "aca1b20d896a49ab981a199b62a40da53b91b2e2c2b6d3f8a3a0b48b96731e9c"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-pietro-berbenno-le-piane",
   "name": "Le Piane from San Pietro Berbenno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:56.212Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.087Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 444704,
+  "packageBytes": 444705,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13874,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Piane from San Pietro Berbenno safety information",
       "url": "safety.json",
-      "bytes": 1745,
-      "sha256": "e2374b1344aa91d9ec061ce1cb2fbe0dc72b192a3c9896d7b375d7b83165ebf0"
+      "bytes": 1746,
+      "sha256": "9ee69035d9e85c434dbf41ff7e90e6502d01c8f95b7ef3d9f228811c027139f4"
     }
   ]
 }

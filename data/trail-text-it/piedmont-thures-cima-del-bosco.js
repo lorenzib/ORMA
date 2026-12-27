@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Thures, Cesana Torinese, where waymarked path 621 starts": "Thures, Cesana Torinese, dove parte il sentiero 621",
-  "Route map of Cima del Bosco from Thures: its line and its climb, drawn by ORMA": "Mappa del percorso Da Thures alla Cima del Bosco: il tracciato e la salita, disegnati da ORMA",
+  "A green wooded valley with a pale rocky mountain rising behind it under a blue sky": "Una valle verde e boscosa con una montagna di roccia chiara sullo sfondo e il cielo azzurro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Thures (Cesana Torinese), at about 1,709 m. The red and white signs for waymarked path 621 start here.": "Parti da Thures (Cesana Torinese), a circa 1.709 m. Qui partono i segnavia bianco-rossi del sentiero 621.",
   "Follow the signs for waymarked path 621 past Croce Chalvet and Bivacco Mario Perona to Cima del Bosco. Come back the same way.": "Segui i segnavia del sentiero 621 passando per Croce Chalvet e Bivacco Mario Perona fino alla Cima del Bosco. Torna per la stessa via.",
   "Waymarked path 621 signs at Thures; Croce Chalvet; Bivacco Mario Perona; Cima del Bosco; back the same way.": "Segnavia del sentiero 621 a Thures; Croce Chalvet; Bivacco Mario Perona; Cima del Bosco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Val Thuras and Mont Chaberton seen from Thures, near the walk": "La Val Thuras e lo Chaberton visti da Thures, vicino al percorso"
 });

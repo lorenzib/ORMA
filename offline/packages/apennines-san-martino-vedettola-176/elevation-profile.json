@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-martino-vedettola-176",
+  "distanceKm": 8.8,
+  "ascentM": 487,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 647
+    },
+    {
+      "km": 0.7,
+      "elev": 684
+    },
+    {
+      "km": 1.4,
+      "elev": 626
+    },
+    {
+      "km": 2,
+      "elev": 557
+    },
+    {
+      "km": 2.7,
+      "elev": 570
+    },
+    {
+      "km": 3.4,
+      "elev": 669
+    },
+    {
+      "km": 4,
+      "elev": 777
+    },
+    {
+      "km": 4.4,
+      "elev": 806
+    },
+    {
+      "km": 4.7,
+      "elev": 793
+    },
+    {
+      "km": 5.4,
+      "elev": 677
+    },
+    {
+      "km": 6,
+      "elev": 589
+    },
+    {
+      "km": 6.6,
+      "elev": 534
+    },
+    {
+      "km": 6.7,
+      "elev": 545
+    },
+    {
+      "km": 7.4,
+      "elev": 617
+    },
+    {
+      "km": 8.1,
+      "elev": 704
+    },
+    {
+      "km": 8.7,
+      "elev": 653
+    },
+    {
+      "km": 8.8,
+      "elev": 647
+    }
+  ]
+}

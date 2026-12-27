@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-polcanto-monte-rotondo",
   "name": "Polcanto to Monte Rotondo",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:51:07.223Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.993Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 643913,
@@ -233,7 +233,7 @@
       "label": "Polcanto to Monte Rotondo safety information",
       "url": "safety.json",
       "bytes": 1561,
-      "sha256": "918e4c0eec6ca19bf3a75ef59453e0649e2bf21e35f737ff47093f9bf537811c"
+      "sha256": "66968a876da5d3871021233302aab1bddf1957031943a2839c2df2648136d12d"
     }
   ]
 }

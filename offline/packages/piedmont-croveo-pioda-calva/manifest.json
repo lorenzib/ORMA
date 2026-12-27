@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-croveo-pioda-calva",
   "name": "Pioda Calva from Croveo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:50:27.292Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.278Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 400048,
+  "packageBytes": 400049,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26712,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pioda Calva from Croveo safety information",
       "url": "safety.json",
-      "bytes": 1942,
-      "sha256": "aafbc659b71bdbc89443402624dc87fed506b4323379a1d7cd567c1af337db8d"
+      "bytes": 1943,
+      "sha256": "c04b6c168c52c8cdf1c08d2126e42de3f212cfd2f2544583500e1376c966b902"
     }
   ]
 }

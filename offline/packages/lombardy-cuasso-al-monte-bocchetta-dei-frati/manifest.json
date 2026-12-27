@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cuasso-al-monte-bocchetta-dei-frati",
   "name": "Bocchetta dei Frati from Cuasso al Monte",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:47:48.687Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.250Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 294707,
+  "packageBytes": 294634,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.91078,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta dei Frati from Cuasso al Monte safety information",
       "url": "safety.json",
-      "bytes": 1768,
-      "sha256": "6e8af8181c4cf00a3288e5f8f8867db9606863b8a798692ca51c437ac68683ff"
+      "bytes": 1695,
+      "sha256": "1d22088607694ed74489f2c4e4b48eb718a6f8c8d791066970a73b573f7bda07"
     }
   ]
 }

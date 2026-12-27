@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-pas-d-ouillier-from-mauregard-gr51",
   "name": "Pas d’Ouillier from Mauregard",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:08:02.014Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.163Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1171221,
+  "packageBytes": 1171222,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.22138,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pas d’Ouillier from Mauregard safety information",
       "url": "safety.json",
-      "bytes": 2732,
-      "sha256": "9fb4bf645e3ecc9f9c6666033bd11fab222c167d7d4ad23261a6204fec7844ba"
+      "bytes": 2733,
+      "sha256": "b1c9083029770ba1b286e76a0d13821ef1effe7784ecfa3fb0a3944e54f6b20a"
     }
   ]
 }

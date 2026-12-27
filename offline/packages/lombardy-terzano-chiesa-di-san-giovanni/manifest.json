@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-terzano-chiesa-di-san-giovanni",
   "name": "Chiesa di San Giovanni from Terzano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:44:42.232Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.800Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 648240,
+  "packageBytes": 648241,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88859,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Giovanni from Terzano safety information",
       "url": "safety.json",
-      "bytes": 1607,
-      "sha256": "33d37130c6bda48f1d6324a488dc8baaafe1ffc1a0ba72773a4efd258fa94879"
+      "bytes": 1608,
+      "sha256": "4d8eac88f0c60c3594cc6747c3b6a769d29ba33717335955e139fcea7c0b23b6"
     }
   ]
 }

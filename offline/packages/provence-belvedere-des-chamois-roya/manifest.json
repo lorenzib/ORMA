@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-belvedere-des-chamois-roya",
   "name": "Belvédère des Chamois from Roya",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:24:35.643Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.368Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 347280,
@@ -233,7 +233,7 @@
       "label": "Belvédère des Chamois from Roya safety information",
       "url": "safety.json",
       "bytes": 2625,
-      "sha256": "b32475744a804f50a7c13fba11b54c71964749712ffbaddba2e3631ab52c1880"
+      "sha256": "df870e0dedc3f8a17d91bb92db5e168b835b8850e8663aadb53ad19a7524217d"
     }
   ]
 }

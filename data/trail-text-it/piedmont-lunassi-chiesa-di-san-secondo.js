@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Lunassi, Fabbrica Curone, where waymarked path 109 starts": "Lunassi, Fabbrica Curone, dove parte il sentiero 109",
-  "Route map of Lunassi to the path 111 junction near Rio Stassone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lunassi al bivio col sentiero 111 presso il Rio Stassone: il tracciato e la salita, disegnati da ORMA",
+  "A wide waterfall spills over mossy rock steps into a shallow stream with fallen branches.": "Un’ampia cascata scende su gradini di roccia muschiosa in un torrente basso con rami caduti.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lunassi (Fabbrica Curone), at about 772 m. The red and white signs for waymarked path 109 start here.": "Parti da Lunassi (Fabbrica Curone), a circa 772 m. Qui partono i segnavia bianco-rossi del sentiero 109.",
   "Follow the signs for waymarked path 109 past Chiesa di San Secondo to the path 111 junction near Rio Stassone. Come back the same way.": "Segui i segnavia del sentiero 109 passando per Chiesa di San Secondo fino al bivio col sentiero 111 presso il Rio Stassone. Torna per la stessa via.",
   "Waymarked path 109 signs at Lunassi; Chiesa di San Secondo; the path 111 junction near Rio Stassone; back the same way.": "Segnavia del sentiero 109 a Lunassi; Chiesa di San Secondo; bivio col sentiero 111 presso il Rio Stassone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The waterfalls of the Rio dell’Olmo, near the walk": "Le cascate del Rio dell’Olmo, vicino al percorso"
 });

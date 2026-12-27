@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-arsenale-pozza-di-paer",
   "name": "Pozza di Paer from Arsenale",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:17.916Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.439Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 646975,
+  "packageBytes": 646976,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.67854,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pozza di Paer from Arsenale safety information",
       "url": "safety.json",
-      "bytes": 1687,
-      "sha256": "7cd85986a0e85e303b6a61334ff6f5be47dec617d318e84f5d9ca7dd7ca66893"
+      "bytes": 1688,
+      "sha256": "cfa87e27cbddbe2fbe1ba1d46f477cd4381a078641559adef5b7ce2b7d2dfe5f"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-foret-du-pelenc",
   "name": "Forêt du Pélenc loop from Régusse",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:35:17.019Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.545Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 631707,
@@ -233,7 +233,7 @@
       "label": "Forêt du Pélenc loop from Régusse safety information",
       "url": "safety.json",
       "bytes": 3226,
-      "sha256": "c532825e99ecbb6125626c5003ca2f67d3f2725276d04c773307d6f278b23824"
+      "sha256": "c1dc3e1d5d68efb50265bad3ccdebe8fbfa4467aba0fa7df6bdf311ea982b9eb"
     }
   ]
 }

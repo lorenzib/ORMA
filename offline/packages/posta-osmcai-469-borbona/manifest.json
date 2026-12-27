@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "posta-osmcai-469-borbona",
   "name": "Borbona from Posta",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:51:41.757Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.028Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408057,
+  "packageBytes": 407983,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.51189,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Borbona from Posta safety information",
       "url": "safety.json",
-      "bytes": 2344,
-      "sha256": "dabe55930fe5d170971c5fd6331cb6d3bee801dc7684b7c1228c299a45b5d567"
+      "bytes": 2270,
+      "sha256": "de503b4b5773c39a13e95b9fc540dbddacd0ccdd1729fc4b97f6409b66146fef"
     }
   ]
 }

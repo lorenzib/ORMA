@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-torpiana-foce-di-cavagina",
   "name": "Torpiana to Foce di Cavagina",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:49:11.828Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.309Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 499018,
@@ -233,7 +233,7 @@
       "label": "Torpiana to Foce di Cavagina safety information",
       "url": "safety.json",
       "bytes": 2032,
-      "sha256": "6ef79bedbf109a69927959799d24f6226dcc08a453d976825f1dabf887e86f39"
+      "sha256": "0c7bfbdc11bf91229b1b288cb7eaa0880aa52959e1d73bfbfd83a3d1f85bb346"
     }
   ]
 }

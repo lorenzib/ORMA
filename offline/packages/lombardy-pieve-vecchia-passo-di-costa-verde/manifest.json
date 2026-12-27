@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pieve-vecchia-passo-di-costa-verde",
   "name": "Passo di Costa Verde from Pieve Vecchia",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:22:22.423Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.677Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1030089,
+  "packageBytes": 1030016,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73087,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di Costa Verde from Pieve Vecchia safety information",
       "url": "safety.json",
-      "bytes": 1773,
-      "sha256": "e10fd7853904d673014ca1fc7cc94b97d724496c62dd0ce3e79a94913450b4f1"
+      "bytes": 1700,
+      "sha256": "6824beea71690326929e108320763cbc655435120c6c0c58d71da07673762dc5"
     }
   ]
 }

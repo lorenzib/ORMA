@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Pont Premier, Ceillac, where the waymarked path starts": "Pont Premier, Ceillac, dove parte il sentiero segnato",
-  "Route map of Chapelle Sainte-Barbe from Pont Premier: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pont Premier alla Chapelle Sainte-Barbe: il tracciato e la salita, disegnati da ORMA",
+  "A path crosses a dry slope above a village and green fields ringed by mountains.": "Un sentiero attraversa un pendio secco sopra un paese e campi verdi circondati da montagne.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pont Premier (Ceillac), at about 1,709 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pont Premier (Ceillac), a circa 1.709 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Martins and Le Villard to Chapelle Sainte-Barbe. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Martins e Le Villard fino alla Chapelle Sainte-Barbe. Torna per la stessa via.",
   "The waymarked path signs at Pont Premier; Les Martins; Le Villard; Chapelle Sainte-Barbe; back the same way.": "Segnavia del sentiero segnato al Pont Premier; Les Martins; Le Villard; Chapelle Sainte-Barbe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Ceillac valley from the Sentier des Balcons, near the walk": "La valle di Ceillac dal Sentier des Balcons, vicino al percorso"
 });

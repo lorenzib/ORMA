@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-cresencoche-malanchereis",
   "name": "Malanchereis from Les Guichards",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.139Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T11:11:34.119Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349819,
@@ -233,7 +233,7 @@
       "label": "Malanchereis from Les Guichards safety information",
       "url": "safety.json",
       "bytes": 1681,
-      "sha256": "35baf05c305595e4da1378d154505249b3b6e72f2cd595f7b06cf046e3a75a70"
+      "sha256": "95ef9e5a918a3191008f645c5dfcc4f8e8ddd0a53b762de35c41a13881acb7dd"
     }
   ]
 }

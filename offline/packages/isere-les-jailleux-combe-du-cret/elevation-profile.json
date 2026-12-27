@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-jailleux-combe-du-cret",
+  "distanceKm": 2.6,
+  "ascentM": 199,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1087
+    },
+    {
+      "km": 0.2,
+      "elev": 1138
+    },
+    {
+      "km": 0.4,
+      "elev": 1179
+    },
+    {
+      "km": 0.6,
+      "elev": 1234
+    },
+    {
+      "km": 0.8,
+      "elev": 1272
+    },
+    {
+      "km": 0.9,
+      "elev": 1277
+    },
+    {
+      "km": 1,
+      "elev": 1260
+    },
+    {
+      "km": 1.2,
+      "elev": 1243
+    },
+    {
+      "km": 1.4,
+      "elev": 1243
+    },
+    {
+      "km": 1.6,
+      "elev": 1260
+    },
+    {
+      "km": 1.8,
+      "elev": 1267
+    },
+    {
+      "km": 2,
+      "elev": 1242
+    },
+    {
+      "km": 2.2,
+      "elev": 1188
+    },
+    {
+      "km": 2.4,
+      "elev": 1147
+    },
+    {
+      "km": 2.6,
+      "elev": 1087
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-clot-bernard-le-fugeret",
   "name": "Col d’Argenton and Clot Bernard loop from Le Fugeret",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:30:56.598Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.386Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 430984,
@@ -233,7 +233,7 @@
       "label": "Col d’Argenton and Clot Bernard loop from Le Fugeret safety information",
       "url": "safety.json",
       "bytes": 2245,
-      "sha256": "6e530ef6701652c21c45486ef1ceb8cc576cab8ecb40c1fdf0f0d19527cdbf94"
+      "sha256": "db1b432f48bd7834e7223ca0f34f92ff1d9767d77b354d2698cdf1cf824421ef"
     }
   ]
 }

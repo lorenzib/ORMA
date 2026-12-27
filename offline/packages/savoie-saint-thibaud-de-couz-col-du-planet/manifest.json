@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-saint-thibaud-de-couz-col-du-planet",
   "name": "Col du Planet from Saint-Thibaud-de-Couz",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:16:40.702Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.102Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 447309,
@@ -233,7 +233,7 @@
       "label": "Col du Planet from Saint-Thibaud-de-Couz safety information",
       "url": "safety.json",
       "bytes": 1625,
-      "sha256": "0c5da3968f5b61e9a151c63b15a956cc2baa09d72f93b4e2e550f4c97ddcde1a"
+      "sha256": "ee99ceff4fb660341189999dd54f2315a6f9d592bf70c40f5bb7024f556e6ba5"
     }
   ]
 }

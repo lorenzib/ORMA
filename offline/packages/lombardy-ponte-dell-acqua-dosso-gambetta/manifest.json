@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-dell-acqua-dosso-gambetta",
   "name": "Dosso Gambetta from Ponte dell'Acqua",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:19:01.927Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.010Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 415131,
+  "packageBytes": 415132,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01857,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dosso Gambetta from Ponte dell'Acqua safety information",
       "url": "safety.json",
-      "bytes": 2080,
-      "sha256": "ab9fecc74252667c38c7a65387ac57476dc62eba0072d6c50b1bfe91e9e5ad09"
+      "bytes": 2081,
+      "sha256": "221658d55ae3afef8e77fe33287f67188812f349679e72b1051f9ecd13728994"
     }
   ]
 }

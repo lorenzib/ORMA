@@ -10,7 +10,7 @@
     "highestPointM": 436,
     "expectedDuration": "3 h 5 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 29
   },
   "trailhead": {
     "lat": 43.689974,
@@ -19,7 +19,8 @@
   },
   "waypoints": [],
   "cautions": [
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +43,6 @@
   "textIt": {
     "Noce to Prato a Ceccottino": "Da Noce al Prato a Ceccottino",
     "Noce, where path 145 starts": "Noce, dove parte il sentiero 145",
-    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

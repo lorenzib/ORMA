@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tete-de-cade",
   "name": "Tête de Cade loop from the Maison de la Nature des Quatre Frères",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:53.563Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:51.091Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 419117,
+  "packageBytes": 419118,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.22337,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tête de Cade loop from the Maison de la Nature des Quatre Frères safety information",
       "url": "safety.json",
-      "bytes": 3192,
-      "sha256": "8ba20d6f1120741082325132552f5aa80325155fea612793ffd2ee7ef6486dfd"
+      "bytes": 3193,
+      "sha256": "6caf93e59d361d57d31fea8fc777a14f1967f526f4779918a54825a22579b8e7"
     }
   ]
 }

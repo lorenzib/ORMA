@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 35% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 35% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Cascina Fornace, Villar San Costanzo, where waymarked path T38 starts": "Cascina Fornace, Villar San Costanzo, dove parte il sentiero T38",
-  "Route map of Rifugio privato from Cascina Fornace: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cascina Fornace al Rifugio privato: il tracciato e la salita, disegnati da ORMA",
+  "An old stone church stands on a green lawn at the edge of a wood.": "Un’antica chiesa in pietra su un prato verde al margine di un bosco.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cascina Fornace (Villar San Costanzo), at about 646 m. The red and white signs for waymarked path T38 start here.": "Parti dalla Cascina Fornace (Villar San Costanzo), a circa 646 m. Qui partono i segnavia bianco-rossi del sentiero T38.",
   "Follow the signs for waymarked path T38 past Foresti, Santuario di San Costanzo al Monte, Cascina Barbero (inf) and Borgata Orcino to Rifugio privato. Come back the same way.": "Segui i segnavia del sentiero T38 passando per Foresti, Santuario di San Costanzo al Monte, Cascina Barbero (inf) e Borgata Orcino fino al Rifugio privato. Torna per la stessa via.",
   "Waymarked path T38 signs at Cascina Fornace; Foresti; Santuario di San Costanzo al Monte; Cascina Barbero (inf); Borgata Orcino; Rifugio privato; back the same way.": "Segnavia del sentiero T38 alla Cascina Fornace; Foresti; Santuario di San Costanzo al Monte; Cascina Barbero (inf); Borgata Orcino; Rifugio privato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Costanzo al Monte, near the walk": "La chiesa di San Costanzo al Monte, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpetto-buco-della-pecora",
   "name": "Buco della Pecora from Alpetto",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:35:14.837Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.574Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 436384,
+  "packageBytes": 436311,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.91611,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Buco della Pecora from Alpetto safety information",
       "url": "safety.json",
-      "bytes": 1716,
-      "sha256": "1e1eea917537a78c1886fba2dc1793de0e0127ba999962363e560b52de5773c7"
+      "bytes": 1643,
+      "sha256": "1f796786671a5ba36c6c37293925e9a489d87820ef5515678c7f96eb47cb92ad"
     }
   ]
 }

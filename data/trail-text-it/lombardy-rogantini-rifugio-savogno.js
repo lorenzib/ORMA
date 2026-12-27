@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Rogantini, Piuro, where CAI path N561 starts": "Rogantini, Piuro, dove parte il sentiero CAI N561",
-  "Route map of Rifugio Savogno from Rogantini: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rogantini al Rifugio Savogno: il tracciato e la salita, disegnati da ORMA",
+  "Water falls down a dark cliff beside orange foliage, with a small rainbow in the spray.": "L’acqua scende lungo una parete scura accanto a foglie arancioni, con un piccolo arcobaleno tra gli spruzzi.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Rogantini (Piuro), at about 460 m. The red and white signs for CAI path N561 start here.": "Parti da Rogantini (Piuro), a circa 460 m. Qui partono i segnavia bianco-rossi del sentiero CAI N561.",
   "Follow the signs for CAI path N561 past Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino and Savogno to Rifugio Savogno. Come back the same way.": "Segui i segnavia del sentiero CAI N561 passando per Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino e Savogno fino al Rifugio Savogno. Torna per la stessa via.",
   "CAI path N561 signs at Rogantini; Stalle dei Ronchi; Chiesa dei Santi Antonio e Bernardino; Savogno; Rifugio Savogno; back the same way.": "Segnavia del sentiero CAI N561 a Rogantini; Stalle dei Ronchi; Chiesa dei Santi Antonio e Bernardino; Savogno; Rifugio Savogno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Acquafraggia waterfalls in autumn, near the walk": "Le cascate dell’Acquafraggia in autunno, vicino al percorso"
 });

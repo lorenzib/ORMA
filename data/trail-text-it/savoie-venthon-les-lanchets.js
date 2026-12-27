@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Venthon, where the waymarked path starts": "Venthon, dove parte il sentiero segnato",
-  "Route map of Les Lanchets from Venthon: its line and its climb, drawn by ORMA": "Mappa del percorso Da Venthon a Les Lanchets: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow edged by autumn trees, with wooded hills and mountains behind.": "Un prato verde bordato da alberi autunnali, con colline boscose e montagne sullo sfondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Venthon, at about 516 m. The yellow waymarks for the waymarked path start here.": "Parti da Venthon, a circa 516 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Église Saint-Donat to Les Lanchets. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Église Saint-Donat fino a Les Lanchets. Torna per la stessa via.",
   "The waymarked path signs at Venthon; Église Saint-Donat; Les Lanchets; back the same way.": "Segnavia del sentiero segnato a Venthon; Église Saint-Donat; Les Lanchets; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The countryside around Venthon, looking towards the Bauges, near the walk": "La campagna intorno a Venthon, verso il massiccio dei Bauges, vicino al percorso"
 });

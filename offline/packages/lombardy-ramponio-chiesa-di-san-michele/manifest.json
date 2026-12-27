@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ramponio-chiesa-di-san-michele",
   "name": "Chiesa di San Michele from Ramponio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:42:27.915Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.883Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1161812,
+  "packageBytes": 1161739,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97725,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Michele from Ramponio safety information",
       "url": "safety.json",
-      "bytes": 2013,
-      "sha256": "b1be2d12f4a1e8dca7117d8796c0a1c7bd087dbb20164bf683a8de5e19576c8a"
+      "bytes": 1940,
+      "sha256": "c300641f88a82986084f2b821fe6fa93047428fe54572529f16aee47c7a01ba2"
     }
   ]
 }

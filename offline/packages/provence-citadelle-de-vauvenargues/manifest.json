@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-citadelle-de-vauvenargues",
   "name": "La Citadelle from the Parking du Puits d’Auzon, Vauvenargues",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:12:41.977Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.301Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 357750,
@@ -233,7 +233,7 @@
       "label": "La Citadelle from the Parking du Puits d’Auzon, Vauvenargues safety information",
       "url": "safety.json",
       "bytes": 3141,
-      "sha256": "9c2fd243ae2d1d54a74e57112605582fa18c9859cad0e7d450176c4dde9503f3"
+      "sha256": "c9fd517502a1c3a0e07023594ea2626602134597d7225e4fac08a671d9d8ce95"
     }
   ]
 }

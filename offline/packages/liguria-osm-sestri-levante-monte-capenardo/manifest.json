@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-sestri-levante-monte-capenardo",
   "name": "Sestri Levante to Monte Capenardo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:34:23.621Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.787Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1190352,
@@ -233,7 +233,7 @@
       "label": "Sestri Levante to Monte Capenardo safety information",
       "url": "safety.json",
       "bytes": 2063,
-      "sha256": "e0a6dbf1fb1beb583b84ead12af4aceaf95c5b6cc48fd32985fcf2b91a61c093"
+      "sha256": "dd2d74fdbd4659a614b8d81ccf03c62bb570574158980b56e5dbd92aa82ab019"
     }
   ]
 }

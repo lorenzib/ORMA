@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piani-d-erna-capanna-alpinisti-monzesi",
   "name": "Capanna Alpinisti Monzesi from Piani d'Erna",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:47.462Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.676Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 554906,
+  "packageBytes": 554907,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84558,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Capanna Alpinisti Monzesi from Piani d'Erna safety information",
       "url": "safety.json",
-      "bytes": 2057,
-      "sha256": "382641ad9ead5467fc76a72dd92e1dd67d9f43914b729f0438ae52e43f28720f"
+      "bytes": 2058,
+      "sha256": "c291bfb30924ba013f98b69c77be3e4ea711342c358087de3ca27863017a21f9"
     }
   ]
 }

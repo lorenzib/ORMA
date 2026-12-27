@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Ex fucina, Armeno, where waymarked path VR3 starts": "Ex fucina, Armeno, dove parte il sentiero VR3",
-  "Route map of Alpe Visin from Ex fucina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ex fucina all’Alpe Visin: il tracciato e la salita, disegnati da ORMA",
+  "Birch trees with golden leaves stand on a brown hillside under a blue sky.": "Betulle dalle foglie dorate su un pendio bruno sotto un cielo azzurro.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ex fucina (Armeno), at about 582 m; there is a car park. The red and white signs for waymarked path VR3 start here.": "Parti da Ex fucina (Armeno), a circa 582 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero VR3.",
   "Follow the signs for waymarked path VR3 past Alpe Dal Grop and Alpe Gattogno to Alpe Visin. Come back the same way.": "Segui i segnavia del sentiero VR3 passando per Alpe Dal Grop e Alpe Gattogno fino all’Alpe Visin. Torna per la stessa via.",
   "Waymarked path VR3 signs at Ex fucina; Alpe Dal Grop; Alpe Gattogno; Alpe Visin; back the same way.": "Segnavia del sentiero VR3 a Ex fucina; Alpe Dal Grop; Alpe Gattogno; Alpe Visin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Birch trees on Monte Falò in autumn, near the walk": "Betulle in autunno sul Monte Falò, vicino al percorso"
 });

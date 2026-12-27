@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Molino i Boschi, where path 137 starts": "Molino i Boschi, dove parte il sentiero 137",
   "A plain pink church standing on a grassy meadow, with a bare tree beside it": "Una semplice chiesa rosa su un prato erboso, con un albero spoglio accanto",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Molino i Boschi. Path 137 starts here: follow its red and white waymarks.": "Parti da Molino i Boschi. Il sentiero 137 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 137 to Vezzanelli. Come back the same way.": "Segui i segnavia del sentiero 137 fino a Vezzanelli. Torna per la stessa via.",
   "Path 137 waymarks from Molino i Boschi; Vezzanelli; back the same way.": "Segnavia del sentiero 137 da Molino i Boschi; Vezzanelli; ritorno per la stessa via.",

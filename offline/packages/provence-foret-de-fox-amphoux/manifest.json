@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-foret-de-fox-amphoux",
   "name": "Forêt de Fox-Amphoux loop from the Ancien Chemin de Rognette",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:05:46.580Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.140Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 211833,
+  "packageBytes": 211834,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.56547,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forêt de Fox-Amphoux loop from the Ancien Chemin de Rognette safety information",
       "url": "safety.json",
-      "bytes": 3047,
-      "sha256": "8f5ed29f5850759001f93ccc6bb9b59c96181687c88ff03a92fd096a5b954f15"
+      "bytes": 3048,
+      "sha256": "8fd284d49877cb63f0e21a675a96b815776d41a2407d51ee876f0dd3168aedab"
     }
   ]
 }

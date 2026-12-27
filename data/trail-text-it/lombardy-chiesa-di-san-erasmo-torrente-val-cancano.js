@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chiesa di San Erasmo, Valdidentro, where waymarked path 145A starts": "Chiesa di San Erasmo, Valdidentro, dove parte il sentiero 145A",
-  "Route map of Torrente Val Cancano from Chiesa di San Erasmo: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di San Erasmo al Torrente Val Cancano: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise reservoir with part of its dam, below grey rocky mountains with a little snow on top.": "Un lago artificiale turchese con parte della diga, sotto montagne di roccia grigia con poca neve in cima.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chiesa di San Erasmo (Valdidentro), at about 1,948 m. The red and white signs for waymarked path 145A start here.": "Parti dalla Chiesa di San Erasmo (Valdidentro), a circa 1.948 m. Qui partono i segnavia bianco-rossi del sentiero 145A.",
   "Follow the signs for waymarked path 145A past Chiesa di San Erasmo to Torrente Val Cancano. Come back the same way.": "Segui i segnavia del sentiero 145A passando per Chiesa di San Erasmo fino al Torrente Val Cancano. Torna per la stessa via.",
   "Waymarked path 145A signs at Chiesa di San Erasmo; Chiesa di San Erasmo; Torrente Val Cancano; back the same way.": "Segnavia del sentiero 145A alla Chiesa di San Erasmo; Chiesa di San Erasmo; Torrente Val Cancano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cancano lakes, near the walk": "I laghi di Cancano, vicino al percorso"
 });

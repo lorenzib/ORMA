@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-giurino-ca-canzo-valpiana",
   "name": "Cà Canzo - Valpiana from Ponte Giurino",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:37.543Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.668Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1123800,
+  "packageBytes": 1123801,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78713,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cà Canzo - Valpiana from Ponte Giurino safety information",
       "url": "safety.json",
-      "bytes": 2007,
-      "sha256": "d1dad56e520166c0ef280c405a38ca5c6a2609bb54651d8de750323eb094f0b1"
+      "bytes": 2008,
+      "sha256": "e706de50342842a6ba1a717e59713f038535ba08f630cc57662ca54da7ab92ce"
     }
   ]
 }

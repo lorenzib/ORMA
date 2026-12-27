@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Giancan, Saint-Vincent, where waymarked path 2 starts": "Giancan, Saint-Vincent, dove parte il sentiero 2",
-  "Route map of Joux from Giancan: its line and its climb, drawn by ORMA": "Mappa del percorso Da Giancan a Joux: il tracciato e la salita, disegnati da ORMA",
+  "Yellow flowers fill a green meadow edged by conifers under a bright, cloudy sky.": "Fiori gialli riempiono un prato verde bordato di conifere sotto un cielo luminoso con nuvole.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Giancan (Saint-Vincent), at about 888 m. The red and white signs for waymarked path 2 start here.": "Parti da Giancan (Saint-Vincent), a circa 888 m. Qui partono i segnavia bianco-rossi del sentiero 2.",
   "Follow the signs for waymarked path 2 past Planet and San Grato to Joux. Come back the same way.": "Segui i segnavia del sentiero 2 passando per Planet e San Grato fino a Joux. Torna per la stessa via.",
   "Waymarked path 2 signs at Giancan; Planet; San Grato; Joux; back the same way.": "Segnavia del sentiero 2 a Giancan; Planet; San Grato; Joux; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A flowering meadow at the Col de Joux, near the walk": "Un prato fiorito al Col de Joux, vicino al percorso"
 });

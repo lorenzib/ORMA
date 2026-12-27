@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fugazzi-canto-basso",
   "name": "Canto Basso from Fugazzi",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:07.230Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.232Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 473588,
+  "packageBytes": 473515,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76035,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Canto Basso from Fugazzi safety information",
       "url": "safety.json",
-      "bytes": 1662,
-      "sha256": "fe6f559097a497c071fcc5e9f8198986444e3aa0b6436b5756d568a640c2efb3"
+      "bytes": 1589,
+      "sha256": "fa4588b3881b2d90c98ef4701f67fbd62d55a931b84d840242346e0dc4ef2265"
     }
   ]
 }

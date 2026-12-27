@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-ravin-de-la-piche-faucon-du-caire",
   "name": "Ravin de la Piche loop from Faucon-du-Caire",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:18:43.460Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.347Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 275200,
@@ -233,7 +233,7 @@
       "label": "Ravin de la Piche loop from Faucon-du-Caire safety information",
       "url": "safety.json",
       "bytes": 2490,
-      "sha256": "a965b245606bdcf91caf1fdfae63f0970eda3c41974acc4db2f35eb5501edf75"
+      "sha256": "17babf536c5b43db7e16a2d3a3bea069e3c501d92ef94f538a081fb131740a54"
     }
   ]
 }

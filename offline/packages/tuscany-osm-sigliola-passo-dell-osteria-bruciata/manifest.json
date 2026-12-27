@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-sigliola-passo-dell-osteria-bruciata",
   "name": "Sigliola to Passo dell’Osteria Bruciata",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:54.290Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.878Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 687388,
@@ -233,7 +233,7 @@
       "label": "Sigliola to Passo dell’Osteria Bruciata safety information",
       "url": "safety.json",
       "bytes": 2068,
-      "sha256": "7885c52dffb133cb60f32d9e8382cd721bb4e88ae81eafa195a31553c5e879ba"
+      "sha256": "662dadf303acdb70570076a419f723f83a6bbb569f9c4a649e2634554d9ae795"
     }
   ]
 }

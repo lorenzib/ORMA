@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "campodimele-osmcai-905-sella-di-monte-faggeto-cai907",
   "name": "Sella di Monte Faggeto from Portelle",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:12:40.360Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.265Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 258888,
@@ -233,7 +233,7 @@
       "label": "Sella di Monte Faggeto from Portelle safety information",
       "url": "safety.json",
       "bytes": 2066,
-      "sha256": "89fdd8c6160a32670a3650c443b4c6f10411aa5044be1f3496d9d95d0d5e5406"
+      "sha256": "c17404de27a1689c6cf7050f71cffc8f758f697137f1c5f2e246c89a05c0d3f0"
     }
   ]
 }

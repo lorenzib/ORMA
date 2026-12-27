@@ -10,7 +10,7 @@
     "highestPointM": 978,
     "expectedDuration": "55 min",
     "difficulty": "Moderate",
-    "shadePercent": 17
+    "shadePercent": 46
   },
   "trailhead": {
     "lat": 42.638351,
@@ -19,9 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "About 386 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,7 +42,6 @@
   "textIt": {
     "Santa Giusta from Conche": "Santa Giusta da Conche",
     "The car park at Conche": "Il parcheggio di Conche",
-    "About 386 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 386 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+    "About 386 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 386 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
   }
 }

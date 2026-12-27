@@ -82,8 +82,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
            dog on the Trails page. homepage-dog-first.js runs it. -->
       <div class="hp-dogfirst" id="hpDogFirst" hidden>
         <form class="hp-df-step" id="hpDfNameStep" novalidate>
-          <h1 class="hp-df-title" data-i18n="hp.df.title">Who's coming on the walk today?</h1>
-          <p class="hp-df-sub" data-i18n="hp.df.sub">Tell us your dog's name and we'll show you their best walks.</p>
+          <h1 class="hp-df-title" data-i18n="hp.df.title">Who’s coming on the walk today?</h1>
+          <p class="hp-df-sub" data-i18n="hp.df.sub">Tell us your dog’s name and we’ll show you their best walks.</p>
           <div class="hp-df-namerow">
             <input id="hpDfName" class="hp-df-input" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="go" placeholder="e.g. Luna" data-i18n-ph="hp.df.namePh" aria-label="Your dog's name" data-i18n-aria-label="hp.df.nameAria">
             <button type="submit" class="hp-df-go" data-i18n="hp.df.go">Show me walks</button>
@@ -91,13 +91,13 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <a class="hp-df-look" href="./?view=explore" data-i18n="hp.df.look">Look around first</a>
         </form>
         <form class="hp-df-step" id="hpDfAboutStep" hidden novalidate>
-          <h1 class="hp-df-title" id="hpDfHello" tabindex="-1">Great, let's go!</h1>
+          <h1 class="hp-df-title" id="hpDfHello" tabindex="-1">Great, let’s go!</h1>
           <fieldset class="hp-df-q">
             <legend id="hpDfSizeQ">What size is your dog?</legend>
             <div class="hp-df-opts">
               <label><input type="radio" name="hpDfSize" value="small"><span><b data-i18n="hp.df.small">Small</b><small data-i18n="hp.df.smallSub">up to 10 kg</small></span></label>
-              <label><input type="radio" name="hpDfSize" value="medium"><span><b data-i18n="hp.df.medium">Medium</b><small data-i18n="hp.df.mediumSub">10 to 30 kg</small></span></label>
-              <label><input type="radio" name="hpDfSize" value="large"><span><b data-i18n="hp.df.large">Large</b><small data-i18n="hp.df.largeSub">over 30 kg</small></span></label>
+              <label><input type="radio" name="hpDfSize" value="medium"><span><b data-i18n="hp.df.medium">Medium</b><small data-i18n="hp.df.mediumSub">10 to 25 kg</small></span></label>
+              <label><input type="radio" name="hpDfSize" value="large"><span><b data-i18n="hp.df.large">Large</b><small data-i18n="hp.df.largeSub">over 25 kg</small></span></label>
             </div>
           </fieldset>
           <fieldset class="hp-df-q">
@@ -136,7 +136,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         var ask=p.get('dog')==='1'||(!hasDog&&!member);
         if(ask){document.getElementById('newCustomerHomepage').classList.add('hp--dogfirst');document.getElementById('hpDogFirst').hidden=false;}
       })();}catch(e){}</script>
-      <h1 id="hpHeroTitle" data-i18n="hp.df.title">Who's coming on the walk today?</h1>
+      <h1 id="hpHeroTitle" data-i18n="hp.df.title">Who’s coming on the walk today?</h1>
       <p class="hp-hero-sub" id="hpHeroSub" data-i18n="hero.sub">Walks are scored for a medium dog until you add yours.</p>
       <a class="hp-hero-cta" id="hpHeroBest" href="browse-trails.html" hidden></a>
 
@@ -340,7 +340,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         </button>
         <div class="li-menu li-new-menu" id="liNewMenu" hidden>
           <div class="li-menu-kick" data-i18n="page.index.create">Create</div>
-          <a class="li-menu-item li-plan-route" href="route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Draw your own route <span class="li-menu-badge">New</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Loop, one-way or out and back · experimental</small></a>
+          <a class="li-menu-item li-plan-route" href="route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Draw your own route <span class="li-menu-badge">New</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Loop, one-way or out and back · beta</small></a>
         </div>
       </div>
       <!-- Opened from the place in the headline ("in the Dolomites"): the
@@ -372,7 +372,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
          session once dismissed; Near me in the headline still works either way. -->
     <div class="li-location-nudge" id="liLocationNudge" hidden>
       <span class="li-location-nudge-pin" aria-hidden="true">⌖</span>
-      <span class="li-location-nudge-copy"><strong id="liLocationNudgeTitle" data-i18n="page.index.seeTrailsNearYou">See trails near you</strong><small id="liLocationNudgeDetail" data-i18n="page.index.yourPositionStaysInThis">Your position stays in this browser session and is not added to your profile.</small></span>
+      <span class="li-location-nudge-copy"><strong id="liLocationNudgeTitle" data-i18n="page.index.seeTrailsNearYou">See trails near you</strong><small id="liLocationNudgeDetail" data-i18n="page.index.yourPositionStaysInThis">Your position stays on this device for this visit and is not added to your profile.</small></span>
       <button type="button" class="li-location-nudge-action" id="liLocationNudgeBtn" data-i18n="page.index.turnOnLocation">Turn on location</button>
       <button type="button" class="li-location-nudge-dismiss" id="liLocationNudgeDismiss" aria-label="Dismiss" data-i18n-aria-label="page.index.dismiss">×</button>
     </div>

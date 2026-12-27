@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-batie-le-roc-du-petit-essart",
+  "distanceKm": 2.7,
+  "ascentM": 135,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 493
+    },
+    {
+      "km": 0.2,
+      "elev": 538
+    },
+    {
+      "km": 0.4,
+      "elev": 591
+    },
+    {
+      "km": 0.6,
+      "elev": 630
+    },
+    {
+      "km": 0.8,
+      "elev": 631
+    },
+    {
+      "km": 1,
+      "elev": 628
+    },
+    {
+      "km": 1.2,
+      "elev": 626
+    },
+    {
+      "km": 1.4,
+      "elev": 629
+    },
+    {
+      "km": 1.6,
+      "elev": 625
+    },
+    {
+      "km": 1.8,
+      "elev": 630
+    },
+    {
+      "km": 2,
+      "elev": 639
+    },
+    {
+      "km": 2.2,
+      "elev": 607
+    },
+    {
+      "km": 2.4,
+      "elev": 550
+    },
+    {
+      "km": 2.6,
+      "elev": 508
+    },
+    {
+      "km": 2.7,
+      "elev": 493
+    }
+  ]
+}

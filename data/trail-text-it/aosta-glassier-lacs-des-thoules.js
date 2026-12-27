@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Glassier, Ollomont, where waymarked path 5 starts": "Glassier, Ollomont, dove parte il sentiero 5",
-  "Route map of Lacs des Thoules from Glassier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Glassier a Lacs des Thoules: il tracciato e la salita, disegnati da ORMA",
+  "Green pastures and wooded slopes below a jagged rocky ridge, with sun and cloud shadows": "Pascoli verdi e versanti boscosi sotto una cresta rocciosa frastagliata, tra sole e ombre di nuvole",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Glassier (Ollomont), at about 1,567 m; there is a car park. The red and white signs for waymarked path 5 start here.": "Parti da Glassier (Ollomont), a circa 1.567 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 5.",
   "Follow the signs for waymarked path 5 past Crottes, Les Balmes and Lombardin to Lacs des Thoules. Come back the same way.": "Segui i segnavia del sentiero 5 passando per Crottes, Les Balmes e Lombardin fino a Lacs des Thoules. Torna per la stessa via.",
   "Waymarked path 5 signs at Glassier; Crottes; Les Balmes; Lombardin; Lacs des Thoules; back the same way.": "Segnavia del sentiero 5 a Glassier; Crottes; Les Balmes; Lombardin; Lacs des Thoules; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The mountains above Ollomont, near the walk": "Le montagne sopra Ollomont, vicino al percorso"
 });

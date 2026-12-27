@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-figline-bagnolo-di-sopra",
   "name": "Figline to Bagnolo di Sopra",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:12.120Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.270Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 473279,
@@ -233,7 +233,7 @@
       "label": "Figline to Bagnolo di Sopra safety information",
       "url": "safety.json",
       "bytes": 1572,
-      "sha256": "7878555194b1703620c781ea78903bac1657a5a43cbc801000187b21d3aa635b"
+      "sha256": "1ca142991b7111261f59c7fdd51a0b0cebcb27804d468d7b9a4350a6aa87e846"
     }
   ]
 }

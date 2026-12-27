@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ronco-sant-anna-chiesetta-dell-alpe-di-duno",
   "name": "Chiesetta dell'alpe di Duno from Ronco Sant'Anna",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:44:20.546Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.550Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 937700,
+  "packageBytes": 937627,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90416,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesetta dell'alpe di Duno from Ronco Sant'Anna safety information",
       "url": "safety.json",
-      "bytes": 2396,
-      "sha256": "55a3aeeb19c3d1273c01d2c97fd3604a146054e0bc2a59bda5bc573f7a8268ac"
+      "bytes": 2323,
+      "sha256": "0d61b94d78628decd0050a97449d192960850e0618f656e3d2f898725f664e2f"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caversano-pertus",
   "name": "Pertüs from Caversano",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:06.381Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.429Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 538810,
+  "packageBytes": 538811,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80337,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pertüs from Caversano safety information",
       "url": "safety.json",
-      "bytes": 1642,
-      "sha256": "0caee3a7e005366345266d29a4bdf12b976b401e7026ecb4f3b381ab59757c23"
+      "bytes": 1643,
+      "sha256": "5a7a42eed63ea4b24f4ba7c84eb1f58d0bb0c6198713d59d6bad87980f1a0094"
     }
   ]
 }

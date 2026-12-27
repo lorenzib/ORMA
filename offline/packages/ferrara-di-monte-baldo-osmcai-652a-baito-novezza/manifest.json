@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ferrara-di-monte-baldo-osmcai-652a-baito-novezza",
   "name": "Baito Novezza from Novezza",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:30:38.854Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.177Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 334640,
+  "packageBytes": 334802,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70625,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baito Novezza from Novezza safety information",
       "url": "safety.json",
-      "bytes": 2409,
-      "sha256": "d8f391c8038a68bdf9bb0d93795447650d0ac55f608a767c63af74a0747ba673"
+      "bytes": 2571,
+      "sha256": "f6c653530654be56d6c3f984dcd064a9fbc59dc309ff3a38b81a44cfb4f5c5fa"
     }
   ]
 }

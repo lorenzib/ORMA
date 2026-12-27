@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Pecetto di Sotto, Macugnaga, where the waymarked path starts": "Pecetto di Sotto, Macugnaga, dove parte il sentiero segnato",
-  "Route map of Alpe Bill from Pecetto di Sotto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pecetto di Sotto all’Alpe Bill: il tracciato e la salita, disegnati da ORMA",
+  "Waterfalls drop between rocks and woodland under a cloudy sky": "Cascate che scendono tra rocce e bosco sotto un cielo nuvoloso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pecetto di Sotto (Macugnaga), at about 1,396 m. The red and white signs for the waymarked path start here.": "Parti da Pecetto di Sotto (Macugnaga), a circa 1.396 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path to Alpe Bill. Come back the same way.": "Segui i segnavia del sentiero segnato fino all’Alpe Bill. Torna per la stessa via.",
   "The waymarked path signs at Pecetto di Sotto; Alpe Bill; back the same way.": "Segnavia del sentiero segnato a Pecetto di Sotto; Alpe Bill; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Tambac waterfalls at Macugnaga, near the walk": "Le Cascate del Tambac a Macugnaga, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-grand-defens-dramont-saint-raphael",
   "name": "Grand Défens and the Dramont belvedere loop from Saint-Raphaël",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T22:10:26.548Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.074Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 802625,
+  "packageBytes": 802626,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.41916,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Grand Défens and the Dramont belvedere loop from Saint-Raphaël safety information",
       "url": "safety.json",
-      "bytes": 3359,
-      "sha256": "8444b500090831f51d445a9b2bfa355d1f5eb7ae6da2bc369649356cdabd971d"
+      "bytes": 3360,
+      "sha256": "0f8a00558c1ae29680dec1cea5328bf52f866f62c482824244dc0c019dbc926d"
     }
   ]
 }

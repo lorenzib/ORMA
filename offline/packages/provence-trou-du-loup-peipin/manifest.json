@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-trou-du-loup-peipin",
   "name": "Trou du Loup loop from Peipin",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:20:47.246Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.790Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 548045,
@@ -233,7 +233,7 @@
       "label": "Trou du Loup loop from Peipin safety information",
       "url": "safety.json",
       "bytes": 2842,
-      "sha256": "6d3bb0636617fff6c1338829c0228cf9282da8e6b2b0c88fe248e525fc9bc8f5"
+      "sha256": "d0a94ce357ff92ca99b758822298bde63f38d923cb7689348288929a5f636a21"
     }
   ]
 }

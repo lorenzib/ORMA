@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-costalottiere-capanna-bivacco-monte-magnodeno",
   "name": "Capanna Bivacco Monte Magnodeno from Costalottiere",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:19:54.020Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.032Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 449504,
+  "packageBytes": 449505,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8162,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Capanna Bivacco Monte Magnodeno from Costalottiere safety information",
       "url": "safety.json",
-      "bytes": 1734,
-      "sha256": "21b4a4422d373b46d2d5b391c4a926c0730122db970ccd8973b90746baa82834"
+      "bytes": 1735,
+      "sha256": "7624a411c437dbcfde9f05f937365c66548f14125456a1976025ebea9a34572b"
     }
   ]
 }

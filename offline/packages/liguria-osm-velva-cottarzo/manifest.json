@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-velva-cottarzo",
   "name": "Velva to Cottarzo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:03:38.503Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.917Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 372149,
@@ -233,7 +233,7 @@
       "label": "Velva to Cottarzo safety information",
       "url": "safety.json",
       "bytes": 1995,
-      "sha256": "15edf43329d0d251c4f07b6d1bc8e4c799592a969b168c90435586298bb56427"
+      "sha256": "97bf62ac6251c0d5108b4935faee05a312686609ba6bcd324d5fbd5e2cbd0225"
     }
   ]
 }

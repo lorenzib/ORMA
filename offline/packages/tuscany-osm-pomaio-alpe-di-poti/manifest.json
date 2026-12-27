@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pomaio-alpe-di-poti",
   "name": "Pomaio to Alpe di Poti",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:38:03.659Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.423Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 484546,
+  "packageBytes": 484825,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.46518,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pomaio to Alpe di Poti safety information",
       "url": "safety.json",
-      "bytes": 1548,
-      "sha256": "fb4fc035de1645bf0a59c74d3b90848fc4c0aeaf7542c9441610fcab2fdd6311"
+      "bytes": 1827,
+      "sha256": "1c861fae714eb9cb0dc6a1db62fc07f038b8402d5445a75f4b0baa4b3294ae3a"
     }
   ]
 }

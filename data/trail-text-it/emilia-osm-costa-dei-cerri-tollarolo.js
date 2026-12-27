@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Costa dei Cerri, where path 825E starts": "Costa dei Cerri, dove parte il sentiero 825E",
   "Route map of Costa dei Cerri to Tollarolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Costa dei Cerri a Tollarolo: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Costa dei Cerri. Path 825E starts here: follow its red and white waymarks.": "Parti dalla Costa dei Cerri. Il sentiero 825E parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 825E to Tollarolo. Come back the same way.": "Segui i segnavia del sentiero 825E fino a Tollarolo. Torna per la stessa via.",
   "Path 825E waymarks from Costa dei Cerri; Tollarolo; back the same way.": "Segnavia del sentiero 825E dalla Costa dei Cerri; Tollarolo; ritorno per la stessa via.",

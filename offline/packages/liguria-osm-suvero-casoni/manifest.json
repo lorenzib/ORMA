@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-suvero-casoni",
   "name": "Suvero to Casoni",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:08:46.820Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.337Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 546656,
@@ -233,7 +233,7 @@
       "label": "Suvero to Casoni safety information",
       "url": "safety.json",
       "bytes": 1836,
-      "sha256": "0ed10c7c8dbc2680a299290845f3ea2e8f66cb3c811ab30af1aadc3429eeec8c"
+      "sha256": "c310b36bf797ef9f014ee06cc8d40c1cc6c35380e3e0c94878ec685c0d5b9764"
     }
   ]
 }

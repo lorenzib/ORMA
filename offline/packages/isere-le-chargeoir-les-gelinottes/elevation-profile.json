@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-chargeoir-les-gelinottes",
+  "distanceKm": 3.3,
+  "ascentM": 270,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1071
+    },
+    {
+      "km": 0.1,
+      "elev": 1080
+    },
+    {
+      "km": 0.4,
+      "elev": 1132
+    },
+    {
+      "km": 0.6,
+      "elev": 1155
+    },
+    {
+      "km": 0.9,
+      "elev": 1212
+    },
+    {
+      "km": 1.2,
+      "elev": 1295
+    },
+    {
+      "km": 1.5,
+      "elev": 1333
+    },
+    {
+      "km": 1.6,
+      "elev": 1350
+    },
+    {
+      "km": 1.8,
+      "elev": 1333
+    },
+    {
+      "km": 2.1,
+      "elev": 1295
+    },
+    {
+      "km": 2.4,
+      "elev": 1212
+    },
+    {
+      "km": 2.7,
+      "elev": 1155
+    },
+    {
+      "km": 2.8,
+      "elev": 1132
+    },
+    {
+      "km": 3.2,
+      "elev": 1080
+    },
+    {
+      "km": 3.3,
+      "elev": 1071
+    }
+  ]
+}

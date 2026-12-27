@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cervasca, where CAI path R43 starts": "Cervasca, dove parte il sentiero CAI R43",
-  "Route map of San Pietro from Cervasca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cervasca a San Pietro: il tracciato e la salita, disegnati da ORMA",
+  "A high view of a village among woods and fields stretching to the horizon": "Una vista dall’alto di un paese tra boschi e campi fino all’orizzonte",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cervasca, at about 574 m. The red and white signs for CAI path R43 start here.": "Parti da Cervasca, a circa 574 m. Qui partono i segnavia bianco-rossi del sentiero CAI R43.",
   "Follow the signs for CAI path R43 past Bonaria and Aranzone to San Pietro. Come back the same way.": "Segui i segnavia del sentiero CAI R43 passando per Bonaria e Aranzone fino a San Pietro. Torna per la stessa via.",
   "CAI path R43 signs at Cervasca; Bonaria; Aranzone; San Pietro; back the same way.": "Segnavia del sentiero CAI R43 a Cervasca; Bonaria; Aranzone; San Pietro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cervasca and the surrounding Cuneo plain, where the walk starts": "Cervasca e la pianura cuneese, dove parte il percorso"
 });

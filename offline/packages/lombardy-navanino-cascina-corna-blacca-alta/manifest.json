@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-navanino-cascina-corna-blacca-alta",
   "name": "Cascina Corna Blacca Alta from Navanino",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:47:33.765Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.053Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 312165,
+  "packageBytes": 312166,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79229,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cascina Corna Blacca Alta from Navanino safety information",
       "url": "safety.json",
-      "bytes": 2061,
-      "sha256": "89113e43a6d9b4a12d1c8716d96ad5554be08afba5d135ab6329cb5d8dfa6ed8"
+      "bytes": 2062,
+      "sha256": "ce62f79af9f05c8e2819c3c21ac24a813a7c6ae18f5ebac74bc4c73be18712c5"
     }
   ]
 }

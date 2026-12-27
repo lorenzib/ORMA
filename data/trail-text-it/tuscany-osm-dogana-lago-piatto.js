@@ -6,12 +6,13 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km of path 505 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,4 km del sentiero 505 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "The path crosses or briefly follows a road (about 280 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 280 m): lì tieni il cane al guinzaglio corto",
+  "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia",
   "Path and forest track": "Sentiero e strada forestale",
   "Dogana, where path 505 starts": "Dogana, dove parte il sentiero 505",
-  "Route map of Dogana to Lago Piatto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dogana al Lago Piatto: il tracciato e la salita, disegnati da ORMA",
+  "A large stone mountain hut beside a ski lift, below green slopes and scree.": "Un grande rifugio in pietra accanto a un impianto di risalita, sotto pendii verdi e ghiaioni.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Dogana. Path 505 starts here: follow its red and white waymarks.": "Parti da Dogana. Il sentiero 505 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 505 to Lago Piatto. Come back the same way.": "Segui i segnavia del sentiero 505 fino al Lago Piatto. Torna per la stessa via.",
   "Path 505 waymarks from Dogana; Lago Piatto; back the same way.": "Segnavia del sentiero 505 da Dogana; Lago Piatto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Le Terrazze, near the walk": "Il Rifugio Le Terrazze, vicino al percorso"
 });

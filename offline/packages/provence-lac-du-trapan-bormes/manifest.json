@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-lac-du-trapan-bormes",
   "name": "Lac du Trapan loop from the dam car park, Bormes-les-Mimosas",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:26:36.151Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.195Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 346085,
@@ -233,7 +233,7 @@
       "label": "Lac du Trapan loop from the dam car park, Bormes-les-Mimosas safety information",
       "url": "safety.json",
       "bytes": 3075,
-      "sha256": "64e1ae7455d5a18ab252604ed56227024fa97dadebdd2390dc6d109ae9a713de"
+      "sha256": "92782c0a6f57a76dc5fb191d32cd48669724574f0ed77dae70b014c0f44bf5fc"
     }
   ]
 }

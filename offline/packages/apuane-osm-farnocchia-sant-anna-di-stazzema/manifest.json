@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-farnocchia-sant-anna-di-stazzema",
   "name": "Farnocchia to Sant’Anna di Stazzema",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:44:36.876Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.834Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 321997,
@@ -233,7 +233,7 @@
       "label": "Farnocchia to Sant’Anna di Stazzema safety information",
       "url": "safety.json",
       "bytes": 1609,
-      "sha256": "30b38657907d70c03a55e71ab6f528027cacbeb33f751f43e07499e721c2c4bc"
+      "sha256": "00b8a809f46419995c7ad3fdaf462dcf3ed2509ffe410fd797aabaa8f9e72e4b"
     }
   ]
 }

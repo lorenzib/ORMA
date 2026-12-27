@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.8 km of path 687 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,8 km del sentiero 687 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Badia di Susinana, where path 687 starts": "Badia di Susinana, dove parte il sentiero 687",
-  "Route map of Badia di Susinana to Bacero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Badia di Susinana a Bacero: il tracciato e la salita, disegnati da ORMA",
+  "A wide white waterfall spreads over layered brown rock into a small pool": "Un’ampia cascata bianca scende su rocce brune a strati in una piccola pozza",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Badia di Susinana. Path 687 starts here: follow its red and white waymarks.": "Parti dalla Badia di Susinana. Il sentiero 687 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 687 to Bacero. Come back the same way.": "Segui i segnavia del sentiero 687 fino a Bacero. Torna per la stessa via.",
   "Path 687 waymarks from Badia di Susinana; Bacero; back the same way.": "Segnavia del sentiero 687 dalla Badia di Susinana; Bacero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The waterfall on the Rio Cesare, near the walk": "La cascata sul Rio Cesare, vicino al percorso"
 });

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "klagenfurt-am-worthersee-path-44-predigtstuhl",
+  "distanceKm": 12.5,
+  "ascentM": 334,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 439
+    },
+    {
+      "km": 0.7,
+      "elev": 437
+    },
+    {
+      "km": 1,
+      "elev": 461
+    },
+    {
+      "km": 1.9,
+      "elev": 554
+    },
+    {
+      "km": 2.9,
+      "elev": 666
+    },
+    {
+      "km": 3.9,
+      "elev": 659
+    },
+    {
+      "km": 4.8,
+      "elev": 650
+    },
+    {
+      "km": 5.7,
+      "elev": 653
+    },
+    {
+      "km": 6,
+      "elev": 678
+    },
+    {
+      "km": 6.5,
+      "elev": 677
+    },
+    {
+      "km": 7.5,
+      "elev": 636
+    },
+    {
+      "km": 8.5,
+      "elev": 661
+    },
+    {
+      "km": 9.4,
+      "elev": 667
+    },
+    {
+      "km": 10.3,
+      "elev": 589
+    },
+    {
+      "km": 11.3,
+      "elev": 518
+    },
+    {
+      "km": 12.3,
+      "elev": 442
+    },
+    {
+      "km": 12.5,
+      "elev": 439
+    }
+  ]
+}

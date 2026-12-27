@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-quirico-di-vernio-poggio-di-mezzana",
   "name": "San Quirico di Vernio to Poggio di Mezzana",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:10.035Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.485Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 532372,
@@ -233,7 +233,7 @@
       "label": "San Quirico di Vernio to Poggio di Mezzana safety information",
       "url": "safety.json",
       "bytes": 1960,
-      "sha256": "f7f175da9138644f38a2521ec310a7a58ee0f1febc1c779f4ee2ccd532d3f985"
+      "sha256": "930cc5482b199f79775246852433b753e9a566a50b864899fb2913b08db8fc5e"
     }
   ]
 }

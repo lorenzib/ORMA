@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-saint-vincent-lange",
   "name": "Col de Saint-Vincent from Lange",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:36:50.196Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.479Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 334912,
@@ -233,7 +233,7 @@
       "label": "Col de Saint-Vincent from Lange safety information",
       "url": "safety.json",
       "bytes": 1950,
-      "sha256": "62983b6ce277323c3f75d4f26a527d2f7923aa4e48c2b903dd9e3b38bfb22278"
+      "sha256": "11d35b05dd846eeb0559f05d9d8a9c02edcabba89ab386627b6745d7d2b3fdce"
     }
   ]
 }

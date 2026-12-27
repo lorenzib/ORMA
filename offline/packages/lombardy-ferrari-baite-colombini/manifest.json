@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ferrari-baite-colombini",
   "name": "Baite Colombini from Ferrari",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:35:50.229Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 366367,
+  "packageBytes": 366368,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1171,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baite Colombini from Ferrari safety information",
       "url": "safety.json",
-      "bytes": 1610,
-      "sha256": "4c492e95d66ba9a9e15e584f9f478892304688aec1c687baef881614fcbe273d"
+      "bytes": 1611,
+      "sha256": "92cbabf370951f10362ad8a9352d021dfba7f3ca854b2be4e135450e24f13eb0"
     }
   ]
 }

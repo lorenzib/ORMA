@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bolla-bocchetta-d-orimento",
   "name": "Bocchetta d'Orimento from Bolla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:21.631Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.434Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1079135,
+  "packageBytes": 1079136,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9415,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta d'Orimento from Bolla safety information",
       "url": "safety.json",
-      "bytes": 1618,
-      "sha256": "77d576dd08b96d2eeec56aac8b495aaf01f06fd3410c412655f289eda3d6bfbf"
+      "bytes": 1619,
+      "sha256": "594fc0bea53a95481db03684ab856ca741ece65957ebcae74f6d3e3bfb0c9872"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-duno-cuveglio",
   "name": "Vallalta from Duno",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.652Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.933Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 541137,
+  "packageBytes": 541064,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9094,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vallalta from Duno safety information",
       "url": "safety.json",
-      "bytes": 2212,
-      "sha256": "ece8e16fe4fd986a431eb9e90eb07376efcd7ea8f5625e273bd4317cb0ddf133"
+      "bytes": 2139,
+      "sha256": "f4c6fbb3e0da9babb81732afce3887f28c61123ce6dd2cdb9e01caf6bf6587ed"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Fondi, Schilpario, where CAI path 428 starts": "Fondi, Schilpario, dove parte il sentiero CAI 428",
-  "Route map of Passo del Giovetto from Fondi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fondi al Passo del Giovetto: il tracciato e la salita, disegnati da ORMA",
+  "A broad meadow leads to green slopes with scattered trees and a rounded double summit.": "Un ampio prato sale verso pendii verdi con alberi sparsi e una doppia cima arrotondata.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fondi (Schilpario), at about 1,376 m. The red and white signs for CAI path 428 start here.": "Parti da Fondi (Schilpario), a circa 1.376 m. Qui partono i segnavia bianco-rossi del sentiero CAI 428.",
   "Follow the signs for CAI path 428 past Piani di Rena to Passo del Giovetto. Come back the same way.": "Segui i segnavia del sentiero CAI 428 passando per Piani di Rena fino al Passo del Giovetto. Torna per la stessa via.",
   "CAI path 428 signs at Fondi; Piani di Rena; Passo del Giovetto; back the same way.": "Segnavia del sentiero CAI 428 a Fondi; Piani di Rena; Passo del Giovetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Campione and Campioncino above the pastures, near the walk": "Monte Campione e Campioncino sopra i pascoli, vicino al percorso"
 });

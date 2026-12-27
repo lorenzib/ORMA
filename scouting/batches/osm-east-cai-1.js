@@ -31,7 +31,7 @@ const walks = [
    "switches": "CAI 652A signs from Novezza; on to Baito Novezza; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 652A and Baito Novezza from Novezza, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 652A is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Verona), between Novezza and Baito Novezza; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.0 km with 244 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 652A is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Verona), between Novezza and Baito Novezza. ORMA walks it there and back on the same path: 2.0 km with 244 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 652A (relation 7837924), between Novezza and Baito Novezza, there and back on the same path: 2.0 km with 244 m of climb in all, about 1 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -115,7 +115,7 @@ const walks = [
    "switches": "CAI 631 signs from Pedescala; past Buso Banchette; on to Castelletto di Rotzo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 631 and Castelletto di Rotzo from Pedescala, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 631 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pedescala and Castelletto di Rotzo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.6 km with 511 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 631 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pedescala and Castelletto di Rotzo. ORMA walks it there and back on the same path: 6.6 km with 511 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 631 (relation 2769133), between Pedescala and Castelletto di Rotzo, there and back on the same path: 6.6 km with 511 m of climb in all, about 3 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -197,7 +197,7 @@ const walks = [
    "switches": "CAI 457A signs from Cava di Pietra; on to Prà Minore; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 457A and Prà Minore from Cava di Pietra, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 457A is a waymarked path kept by the Club Alpino Italiano (CAI), between Cava di Pietra and Prà Minore; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 477 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 457A is a waymarked path kept by the Club Alpino Italiano (CAI), between Cava di Pietra and Prà Minore. ORMA walks it there and back on the same path: 4.4 km with 477 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 457A (relation 7721596), between Cava di Pietra and Prà Minore, there and back on the same path: 4.4 km with 477 m of climb in all, about 3 h 05 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -274,7 +274,7 @@ const walks = [
    "switches": "CAI 461A signs from Meda di Sopra; on to Bocca del Lovo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 461A and Bocca del Lovo from Meda di Sopra, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 461A is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano sezione di Malo), between Meda di Sopra and Bocca del Lovo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.1 km with 455 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 461A is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano sezione di Malo), between Meda di Sopra and Bocca del Lovo. ORMA walks it there and back on the same path: 4.1 km with 455 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 461A (relation 7721741), between Meda di Sopra and Bocca del Lovo, there and back on the same path: 4.1 km with 455 m of climb in all, about 2 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -361,7 +361,7 @@ const walks = [
    "switches": "CAI 268 signs from Quinzano; past Casetta Maso; on to Contrada Maso; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 268 and Contrada Maso from Quinzano, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 268 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Verona), between Quinzano and Contrada Maso; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.8 km with 344 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 268 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Verona), between Quinzano and Contrada Maso. ORMA walks it there and back on the same path: 11.8 km with 344 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 268 (relation 10666457), between Quinzano and Contrada Maso, there and back on the same path: 11.8 km with 344 m of climb in all, about 3 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -447,7 +447,7 @@ const walks = [
    "switches": "CAI 273 signs from Croce di Romagnano; on to Tenda di Azzago; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 273 and Tenda di Azzago from Croce di Romagnano, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 273 is a waymarked path kept by the Club Alpino Italiano (CAI), between Croce di Romagnano and Tenda di Azzago; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.8 km with 386 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 273 is a waymarked path kept by the Club Alpino Italiano (CAI), between Croce di Romagnano and Tenda di Azzago. ORMA walks it there and back on the same path: 11.8 km with 386 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 273 (relation 13468098), between Croce di Romagnano and Tenda di Azzago, there and back on the same path: 11.8 km with 386 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -526,7 +526,7 @@ const walks = [
    "switches": "CAI 126 signs from Staro Mille; past Madonna delle Grazie; past Raute; on to Rifugio la Guardia; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 126 and Rifugio la Guardia from Staro Mille, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 126 is a waymarked path kept by the Club Alpino Italiano (CAI), between Staro Mille and Rifugio la Guardia; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.2 km with 421 m of climb, about 3 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 126 is a waymarked path kept by the Club Alpino Italiano (CAI), between Staro Mille and Rifugio la Guardia. ORMA walks it there and back on the same path: 6.2 km with 421 m of climb, about 3 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 126 (relation 16124442), between Staro Mille and Rifugio la Guardia, there and back on the same path: 6.2 km with 421 m of climb in all, about 3 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -615,7 +615,7 @@ const walks = [
    "switches": "CAI 195 signs from Tempio di Possagno; past Cristo del Buon Ladrone; on to Castel Cesil; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 195 and Castel Cesil from Tempio di Possagno, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 195 is a waymarked path kept by the Club Alpino Italiano (CAI Pedemontana del Grappa), between Tempio di Possagno and Castel Cesil; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.0 km with 748 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 195 is a waymarked path kept by the Club Alpino Italiano (CAI Pedemontana del Grappa), between Tempio di Possagno and Castel Cesil. ORMA walks it there and back on the same path: 8.0 km with 748 m of climb, about 5 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 195 (relation 13946210), between Tempio di Possagno and Castel Cesil, there and back on the same path: 8.0 km with 748 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -710,7 +710,7 @@ const walks = [
    "switches": "SAT 307B signs from Prà Rodont; on to Malga Bandalors; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for SAT path 307B and Malga Bandalors from Prà Rodont, as the SAT path network numbers it, and come back the same way.",
-  "shapeNote": "Path 307B is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Prà Rodont and Malga Bandalors; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.7 km with 213 m of climb, about 1 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 307B is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Prà Rodont and Malga Bandalors. ORMA walks it there and back on the same path: 4.7 km with 213 m of climb, about 1 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of SAT path 307B (relation 6432067), between Prà Rodont and Malga Bandalors, there and back on the same path: 4.7 km with 213 m of climb in all, about 1 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -798,7 +798,7 @@ const walks = [
    "switches": "SAT 402 signs from Cognola; past Pez; past Carbonaia; past Stoi Belvedere; on to Monte Calisio; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for SAT path 402 and Monte Calisio from Cognola, as the SAT path network numbers it, and come back the same way.",
-  "shapeNote": "Path 402 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Cognola and Monte Calisio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.6 km with 686 m of climb, about 4 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 402 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Cognola and Monte Calisio. ORMA walks it there and back on the same path: 8.6 km with 686 m of climb, about 4 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of SAT path 402 (relation 129334), between Cognola and Monte Calisio, there and back on the same path: 8.6 km with 686 m of climb in all, about 4 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -879,7 +879,7 @@ const walks = [
    "switches": "SAT 419 signs from Oltrecastello; past Le fontane; past Cima Celva; past Celva Basso; past Batteria Roncogno; on to Passo del Cimirlo; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for SAT path 419 and Passo del Cimirlo from Oltrecastello, as the SAT path network numbers it, and come back the same way.",
-  "shapeNote": "Path 419 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Oltrecastello and Passo del Cimirlo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.1 km with 747 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 419 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Oltrecastello and Passo del Cimirlo. ORMA walks it there and back on the same path: 8.1 km with 747 m of climb, about 5 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of SAT path 419 (relation 228016), between Oltrecastello and Passo del Cimirlo, there and back on the same path: 8.1 km with 747 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -956,7 +956,7 @@ const walks = [
    "switches": "SAT 401 signs from Martignano; past Predamala; past Quattro Strade; past Crosara del Colet; on to Monte Calisio; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for SAT path 401 and Monte Calisio from Martignano, as the SAT path network numbers it, and come back the same way.",
-  "shapeNote": "Path 401 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Martignano and Monte Calisio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.9 km with 666 m of climb, about 4 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 401 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Martignano and Monte Calisio. ORMA walks it there and back on the same path: 5.9 km with 666 m of climb, about 4 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of SAT path 401 (relation 7009824), between Martignano and Monte Calisio, there and back on the same path: 5.9 km with 666 m of climb in all, about 4 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1035,7 +1035,7 @@ const walks = [
    "switches": "CAI 830 signs from Malga Galmarara; past Baito Busa del Molton; past Monumenti; past Campo Gallina; past Chiesetta di Campogallina; round to Malga Galmarara."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 830 from Malga Galmarara, round the loop past Baito Busa del Molton and back to Malga Galmarara, as the CAI path network numbers it.",
-  "shapeNote": "Path 830 is a waymarked loop from Malga Galmarara kept by the Club Alpino Italiano (CAI Asiago); no length, climb or time is published for it. ORMA measured them on its OSM line: 14.2 km with 509 m of climb, about 4 h 55.",
+  "shapeNote": "Path 830 is a waymarked loop from Malga Galmarara kept by the Club Alpino Italiano (CAI Asiago). ORMA measured them on its OSM line: 14.2 km with 509 m of climb, about 4 h 55.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 830 (relation 2757209): 14.2 km with 509 m of climb, about 4 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1123,7 +1123,7 @@ const walks = [
    "switches": "CAI 860 signs from Località Cruni di Foza; past Malga Meletta di Foza; past Malga Lora; past Val Vecchia - loc. Kemple; past Pian della Futa; round to Località Cruni di Foza."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 860 from Località Cruni di Foza, round the loop past Malga Meletta di Foza and back to Località Cruni di Foza, as the CAI path network numbers it.",
-  "shapeNote": "Path 860 is a waymarked loop from Località Cruni di Foza kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 9.3 km with 710 m of climb, about 4 h 50.",
+  "shapeNote": "Path 860 is a waymarked loop from Località Cruni di Foza kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 9.3 km with 710 m of climb, about 4 h 50.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 860 (relation 6027019): 9.3 km with 710 m of climb, about 4 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1204,7 +1204,7 @@ const walks = [
    "switches": "CAI 839 signs from Schievenin; on to Forcella d'Avien; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 839 and Forcella d'Avien from Schievenin, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 839 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Montebelluna), between Schievenin and Forcella d'Avien; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.4 km with 802 m of climb, about 5 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 839 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Montebelluna), between Schievenin and Forcella d'Avien. ORMA walks it there and back on the same path: 6.4 km with 802 m of climb, about 5 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 839 (relation 8064312), between Schievenin and Forcella d'Avien, there and back on the same path: 6.4 km with 802 m of climb in all, about 5 h 05 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1293,7 +1293,7 @@ const walks = [
    "switches": "CAI 842 signs from Palestra di roccia di Schievenin; on to Malga Sassumà; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 842 and Malga Sassumà from Palestra di roccia di Schievenin, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 842 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Montebelluna), between Palestra di roccia di Schievenin and Malga Sassumà; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.5 km with 591 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 842 is a waymarked path kept by the Club Alpino Italiano (Club Alpino Italiano Sezione di Montebelluna), between Palestra di roccia di Schievenin and Malga Sassumà. ORMA walks it there and back on the same path: 6.5 km with 591 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 842 (relation 13797370), between Palestra di roccia di Schievenin and Malga Sassumà, there and back on the same path: 6.5 km with 591 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1379,7 +1379,7 @@ const walks = [
    "switches": "CAI 982B signs from Valsalega; on to Pian della Loc; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 982B and Pian della Loc from Valsalega, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 982B is a waymarked path kept by the Club Alpino Italiano (CAI), between Valsalega and Pian della Loc; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.5 km with 336 m of climb, about 2 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 982B is a waymarked path kept by the Club Alpino Italiano (CAI), between Valsalega and Pian della Loc. ORMA walks it there and back on the same path: 3.5 km with 336 m of climb, about 2 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 982B (relation 5878951), between Valsalega and Pian della Loc, there and back on the same path: 3.5 km with 336 m of climb in all, about 2 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1469,7 +1469,7 @@ const walks = [
    "switches": "CAI 982A signs from Villa Natalia; past Grotta del Gatto Selvatico; on to Passo Crosetta; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 982A and Passo Crosetta from Villa Natalia, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 982A is a waymarked path kept by the Club Alpino Italiano (CAI), between Villa Natalia and Passo Crosetta; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.6 km with 229 m of climb, about 1 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 982A is a waymarked path kept by the Club Alpino Italiano (CAI), between Villa Natalia and Passo Crosetta. ORMA walks it there and back on the same path: 4.6 km with 229 m of climb, about 1 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 982A (relation 6780717), between Villa Natalia and Passo Crosetta, there and back on the same path: 4.6 km with 229 m of climb in all, about 1 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1550,7 +1550,7 @@ const walks = [
    "switches": "CAI 1011 signs from Malga Mariech; round to Malga Mariech."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 1011 from Malga Mariech, round the loop and back to Malga Mariech, as the CAI path network numbers it.",
-  "shapeNote": "Path 1011 is a waymarked loop from Malga Mariech kept by the Club Alpino Italiano (CAI Feltre); no length, climb or time is published for it. ORMA measured them on its OSM line: 9.1 km with 397 m of climb, about 3 h 20.",
+  "shapeNote": "Path 1011 is a waymarked loop from Malga Mariech kept by the Club Alpino Italiano (CAI Feltre). ORMA measured them on its OSM line: 9.1 km with 397 m of climb, about 3 h 20.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 1011 (relation 6877874): 9.1 km with 397 m of climb, about 3 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1634,7 +1634,7 @@ const walks = [
    "switches": "CAI 980 signs from Palazzo del Prescudin; on to Bivacco Val di Zea; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 980 and Bivacco Val di Zea from Palazzo del Prescudin, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 980 is a waymarked path kept by the Club Alpino Italiano (CAI), between Palazzo del Prescudin and Bivacco Val di Zea; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.5 km with 630 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 980 is a waymarked path kept by the Club Alpino Italiano (CAI), between Palazzo del Prescudin and Bivacco Val di Zea. ORMA walks it there and back on the same path: 9.5 km with 630 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 980 (relation 140150), between Palazzo del Prescudin and Bivacco Val di Zea, there and back on the same path: 9.5 km with 630 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1714,7 +1714,7 @@ const walks = [
    "switches": "CAI 934 signs from Casera Crosetta; on to Dente di Venal; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 934 and Dente di Venal from Casera Crosetta, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 934 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Crosetta and Dente di Venal; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.8 km with 699 m of climb, about 4 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 934 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Crosetta and Dente di Venal. ORMA walks it there and back on the same path: 6.8 km with 699 m of climb, about 4 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 934 (relation 5684603), between Casera Crosetta and Dente di Venal, there and back on the same path: 6.8 km with 699 m of climb in all, about 4 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1793,7 +1793,7 @@ const walks = [
    "switches": "CAI 984 signs from Canaie; past Nostra Signora del Cansiglio; past Pian delle Seraie; past Grotta del Confine; on to Pozzetto presso la Grotta delle Trine; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 984 and Pozzetto presso la Grotta delle Trine from Canaie, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 984 is a waymarked path kept by the Club Alpino Italiano (CAI), between Canaie and Pozzetto presso la Grotta delle Trine; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.8 km with 569 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 984 is a waymarked path kept by the Club Alpino Italiano (CAI), between Canaie and Pozzetto presso la Grotta delle Trine. ORMA walks it there and back on the same path: 8.8 km with 569 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 984 (relation 13314379), between Canaie and Pozzetto presso la Grotta delle Trine, there and back on the same path: 8.8 km with 569 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1887,7 +1887,7 @@ const walks = [
    "switches": "SAT 627 signs from Passo Pordoi; past Rifugio Forcella Pordoi; on to Rifugio Boè; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for SAT path 627 and Rifugio Boè from Passo Pordoi, as the SAT path network numbers it, and come back the same way.",
-  "shapeNote": "Path 627 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Passo Pordoi and Rifugio Boè; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.2 km with 686 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 627 is a waymarked path kept by the Società degli Alpinisti Tridentini (SAT), between Passo Pordoi and Rifugio Boè. ORMA walks it there and back on the same path: 9.2 km with 686 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of SAT path 627 (relation 7302480), between Passo Pordoi and Rifugio Boè, there and back on the same path: 9.2 km with 686 m of climb in all, about 4 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1968,7 +1968,7 @@ const walks = [
    "switches": "CAI 045 signs from Varda; on to Sotto Rifugio Cherz; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 045 and Sotto Rifugio Cherz from Varda, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 045 is a waymarked path kept by the Club Alpino Italiano (CAI), between Varda and Sotto Rifugio Cherz; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.7 km with 507 m of climb, about 4 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 045 is a waymarked path kept by the Club Alpino Italiano (CAI), between Varda and Sotto Rifugio Cherz. ORMA walks it there and back on the same path: 11.7 km with 507 m of climb, about 4 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 045 (relation 19267819), between Varda and Sotto Rifugio Cherz, there and back on the same path: 11.7 km with 507 m of climb in all, about 4 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2043,7 +2043,7 @@ const walks = [
    "switches": "CAI 251 signs from Rifugio Costapiana; past In Col; past San Dionisio; on to Rifugio Antelao; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 251 and Rifugio Antelao from Rifugio Costapiana, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 251 is a waymarked path kept by the Club Alpino Italiano (CAI), between Rifugio Costapiana and Rifugio Antelao; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.0 km with 592 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 251 is a waymarked path kept by the Club Alpino Italiano (CAI), between Rifugio Costapiana and Rifugio Antelao. ORMA walks it there and back on the same path: 7.0 km with 592 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 251 (relation 7508470), between Rifugio Costapiana and Rifugio Antelao, there and back on the same path: 7.0 km with 592 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2103,7 +2103,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/19286726",
   "name": "Agai from Castello di Andraz",
   "slug": "agai-castello-di-andraz",
-  "gloss": "CAI path 37 from Castello di Andraz in the Fodom (Livinallongo), along through woods and clearings to Agai, and back the same way",
+  "gloss": "CAI path 37 from Castello di Andraz in the Fodom (Livinallongo), through woods and clearings to Agai, and back the same way",
   "pageName": "Castello di Andraz – Agai",
   "loop": false,
   "quote": "Club Alpino Italiano · sentiero 37 · Castello di Andraz – Agai",
@@ -2121,7 +2121,7 @@ const walks = [
    "switches": "CAI 37 signs from Castello di Andraz; on to Agai; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 37 and Agai from Castello di Andraz, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 37 is a waymarked path kept by the Club Alpino Italiano (CAI), between Castello di Andraz and Agai; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.8 km with 401 m of climb, about 3 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 37 is a waymarked path kept by the Club Alpino Italiano (CAI), between Castello di Andraz and Agai. ORMA walks it there and back on the same path: 6.8 km with 401 m of climb, about 3 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 37 (relation 19286726), between Castello di Andraz and Agai, there and back on the same path: 6.8 km with 401 m of climb in all, about 3 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2203,7 +2203,7 @@ const walks = [
    "switches": "CAI 144 signs from Rifugio Tolazzi; past Pecol di Sopra; past Rifugio Lambertenghi Romanin; on to Passo Volaia; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 144 and Passo Volaia from Rifugio Tolazzi, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 144 is a waymarked path kept by the Club Alpino Italiano (CAI), between Rifugio Tolazzi and Passo Volaia; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.3 km with 597 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 144 is a waymarked path kept by the Club Alpino Italiano (CAI), between Rifugio Tolazzi and Passo Volaia. ORMA walks it there and back on the same path: 6.3 km with 597 m of climb, about 4 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 144 (relation 140628), between Rifugio Tolazzi and Passo Volaia, there and back on the same path: 6.3 km with 597 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2290,7 +2290,7 @@ const walks = [
    "switches": "CAI 168a signs from Pierabech; past Busa del leone; on to Giogo del Chiadin; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 168a and Giogo del Chiadin from Pierabech, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 168a is a waymarked path kept by the Club Alpino Italiano (CAI), between Pierabech and Giogo del Chiadin; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.1 km with 651 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 168a is a waymarked path kept by the Club Alpino Italiano (CAI), between Pierabech and Giogo del Chiadin. ORMA walks it there and back on the same path: 7.1 km with 651 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 168a (relation 140712), between Pierabech and Giogo del Chiadin, there and back on the same path: 7.1 km with 651 m of climb in all, about 4 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2374,7 +2374,7 @@ const walks = [
    "switches": "CAI 150 signs from Località Edelweiss; past San Leonardo; past Casera Plumbs; on to Forcella Plumbs; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 150 and Forcella Plumbs from Località Edelweiss, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 150 is a waymarked path kept by the Club Alpino Italiano (CAI), between Località Edelweiss and Forcella Plumbs; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.7 km with 701 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 150 is a waymarked path kept by the Club Alpino Italiano (CAI), between Località Edelweiss and Forcella Plumbs. ORMA walks it there and back on the same path: 8.7 km with 701 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 150 (relation 140737), between Località Edelweiss and Forcella Plumbs, there and back on the same path: 8.7 km with 701 m of climb in all, about 4 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2466,7 +2466,7 @@ const walks = [
    "switches": "CAI 325 signs from Passo Mauria; on to Ricovero Miaron; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 325 and Ricovero Miaron from Passo Mauria, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 325 is a waymarked path kept by the Club Alpino Italiano (CAI), between Passo Mauria and Ricovero Miaron; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.2 km with 382 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 325 is a waymarked path kept by the Club Alpino Italiano (CAI), between Passo Mauria and Ricovero Miaron. ORMA walks it there and back on the same path: 6.2 km with 382 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 325 (relation 8446889), between Passo Mauria and Ricovero Miaron, there and back on the same path: 6.2 km with 382 m of climb in all, about 2 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2548,7 +2548,7 @@ const walks = [
    "switches": "CAI 154 signs from Forcella Zovo; on to Sella dei Pradetti; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 154 and Sella dei Pradetti from Forcella Zovo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 154 is a waymarked path kept by the Club Alpino Italiano (CAI), between Forcella Zovo and Sella dei Pradetti; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.4 km with 200 m of climb, about 1 h 50, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 154 is a waymarked path kept by the Club Alpino Italiano (CAI), between Forcella Zovo and Sella dei Pradetti. ORMA walks it there and back on the same path: 5.4 km with 200 m of climb, about 1 h 50, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 154 (relation 8483140), between Forcella Zovo and Sella dei Pradetti, there and back on the same path: 5.4 km with 200 m of climb in all, about 1 h 50 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2632,7 +2632,7 @@ const walks = [
    "switches": "CAI 197 signs from Pra del Belf; on to Malga Chiastellin; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 197 and Malga Chiastellin from Pra del Belf, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 197 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pra del Belf and Malga Chiastellin; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.4 km with 639 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 197 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pra del Belf and Malga Chiastellin. ORMA walks it there and back on the same path: 10.4 km with 639 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 197 (relation 15581317), between Pra del Belf and Malga Chiastellin, there and back on the same path: 10.4 km with 639 m of climb in all, about 4 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2714,7 +2714,7 @@ const walks = [
    "switches": "CAI 454 signs from Casera Ramaz; past Rifugio Pietro Fabiani; on to Passo Pecol di Chiaula; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 454 and Passo Pecol di Chiaula from Casera Ramaz, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 454 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Ramaz and Passo Pecol di Chiaula; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.8 km with 796 m of climb, about 5 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 454 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Ramaz and Passo Pecol di Chiaula. ORMA walks it there and back on the same path: 11.8 km with 796 m of climb, about 5 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 454 (relation 1968858), between Casera Ramaz and Passo Pecol di Chiaula, there and back on the same path: 11.8 km with 796 m of climb in all, about 5 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2799,7 +2799,7 @@ const walks = [
    "switches": "CAI 738 signs from Località Ponte sul Torrente Resia; past Slatina inferiore; past Slatina superiore; on to Forcella Praduline; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 738 and Forcella Praduline from Località Ponte sul Torrente Resia, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 738 is a waymarked path kept by the Club Alpino Italiano (CAI), between Località Ponte sul Torrente Resia and Forcella Praduline; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.8 km with 754 m of climb, about 4 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 738 is a waymarked path kept by the Club Alpino Italiano (CAI), between Località Ponte sul Torrente Resia and Forcella Praduline. ORMA walks it there and back on the same path: 4.8 km with 754 m of climb, about 4 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 738 (relation 8489165), between Località Ponte sul Torrente Resia and Forcella Praduline, there and back on the same path: 4.8 km with 754 m of climb in all, about 4 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2888,7 +2888,7 @@ const walks = [
    "switches": "CAI 739a signs from Casere Taptomalicucon; past Casera Polose; on to Ricovero Casera Nischiuarch; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 739a and Ricovero Casera Nischiuarch from Casere Taptomalicucon, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 739a is a waymarked path kept by the Club Alpino Italiano (CAI), between Casere Taptomalicucon and Ricovero Casera Nischiuarch; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.9 km with 688 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 739a is a waymarked path kept by the Club Alpino Italiano (CAI), between Casere Taptomalicucon and Ricovero Casera Nischiuarch. ORMA walks it there and back on the same path: 12.9 km with 688 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 739a (relation 8624845), between Casere Taptomalicucon and Ricovero Casera Nischiuarch, there and back on the same path: 12.9 km with 688 m of climb in all, about 5 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -2966,7 +2966,7 @@ module.exports = {
     authority: 'Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)',
     tag: 'CAI/SAT waymarked paths (OSM)',
     name: 'Sentieri CAI/SAT (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the path’s waymarked line`,
     linkLabel: w => `Path ${w.code}: ${w.pageName}`,

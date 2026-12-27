@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-chateau-de-tourris",
   "name": "Château de Tourris loop from Le Revest-les-Eaux",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:57.448Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:51.212Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 688913,
+  "packageBytes": 688914,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.16389,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Château de Tourris loop from Le Revest-les-Eaux safety information",
       "url": "safety.json",
-      "bytes": 3311,
-      "sha256": "2a0df9656252caa0698121f2fae349d0b35f9cbef5a467ab4a3954b7d39a0b63"
+      "bytes": 3312,
+      "sha256": "43a911b2aded9f98b4eb57f4f5648f1448e2a0de39be935642aee5b39e5e4790"
     }
   ]
 }

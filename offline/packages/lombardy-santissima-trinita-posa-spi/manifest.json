@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-santissima-trinita-posa-spi",
   "name": "Posa Spì from Santissima Trinità",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T04:55:50.925Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.268Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 839265,
@@ -233,7 +233,7 @@
       "label": "Posa Spì from Santissima Trinità safety information",
       "url": "safety.json",
       "bytes": 2002,
-      "sha256": "c80c1a1bd488a695ae6f4aca344bc5b7cfefb26919ce3e87535c9660354181c7"
+      "sha256": "0855cc33ae58a80d740e43e0eb184a48325b6edc343e45810770afd5b0ad76c5"
     }
   ]
 }

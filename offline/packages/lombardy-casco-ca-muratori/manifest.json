@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-casco-ca-muratori",
   "name": "Cà Muratori from Casco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:42.435Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.359Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 737659,
+  "packageBytes": 737585,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70803,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cà Muratori from Casco safety information",
       "url": "safety.json",
-      "bytes": 2020,
-      "sha256": "c19e6640fa77262ac104bc05b7c25e1a27418d67cf9784b2ca358de2acbfa9d0"
+      "bytes": 1946,
+      "sha256": "bce7b856226fb30bf5d6de3833fa09e8aa0d96eaf2933ba9ee8f9f001f155c8c"
     }
   ]
 }

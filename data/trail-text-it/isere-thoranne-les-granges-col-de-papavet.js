@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Thoranne les Granges, Saint-Michel-les-Portes, where the waymarked path starts": "Thoranne les Granges, Saint-Michel-les-Portes, dove parte il sentiero segnato",
-  "Route map of Col de Papavet from Thoranne les Granges: its line and its climb, drawn by ORMA": "Mappa del percorso Da Thoranne les Granges al Col de Papavet: il tracciato e la salita, disegnati da ORMA",
+  "Distant mountains seen between dark conifers and overhanging branches": "Montagne lontane viste tra conifere scure e rami sporgenti",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Thoranne les Granges (Saint-Michel-les-Portes), at about 815 m. The yellow waymarks for the waymarked path start here.": "Parti da Thoranne les Granges (Saint-Michel-les-Portes), a circa 815 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de Papavet. The path climbs about 420 m to Col de Papavet, at about 1,233 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de Papavet. Si sale di circa 420 m fino al Col de Papavet, a circa 1.233 m. Torna per la stessa via.",
   "The waymarked path signs at Thoranne les Granges; Col de Papavet; back the same way.": "Segnavia del sentiero segnato a Thoranne les Granges; Col de Papavet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view east towards the Écrins between the Col de Papavet and the Col des Pellas, near the walk": "La vista verso est sugli Écrins tra il Col de Papavet e il Col des Pellas, vicino al percorso"
 });

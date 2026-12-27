@@ -18,8 +18,8 @@
   // As homepage-dog-first.js: the weight band and age band each answer is scored as.
   const SIZES = [
     { v:'small', key:'hp.df.small', text:'Small', subKey:'hp.df.smallSub', sub:'up to 10 kg', band:'5-10' },
-    { v:'medium', key:'hp.df.medium', text:'Medium', subKey:'hp.df.mediumSub', sub:'10 to 30 kg', band:'15-20' },
-    { v:'large', key:'hp.df.large', text:'Large', subKey:'hp.df.largeSub', sub:'over 30 kg', band:'30-40' },
+    { v:'medium', key:'hp.df.medium', text:'Medium', subKey:'hp.df.mediumSub', sub:'10 to 25 kg', band:'15-20' },
+    { v:'large', key:'hp.df.large', text:'Large', subKey:'hp.df.largeSub', sub:'over 25 kg', band:'30-40' },
   ];
   const AGES = [
     { v:'puppy', key:'hp.df.puppy', text:'Puppy', subKey:'hp.df.puppySub', sub:'under 1', band:'u1' },

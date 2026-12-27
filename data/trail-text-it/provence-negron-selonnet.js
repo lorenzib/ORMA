@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain track": "Pista di montagna",
   "The Station de Chabanon above Selonnet (Selonnet), the published start": "La Station de Chabanon sopra Selonnet (Selonnet), la partenza ufficiale",
   "Route map of Négron from the Station de Chabanon: its line and its climb, drawn by ORMA": "Mappa del percorso Négron dalla Station de Chabanon: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: about two thirds of the track runs through woodland.": "In parte all’ombra: circa due terzi della pista passano nel bosco.",
+  "Partly shaded (about 40%): the track runs through woodland, but it is wide and open to the sun in many places.": "In parte all’ombra (circa il 40%): la pista passa nel bosco, ma è larga e in molti punti è al sole.",
   "Start at the Station de Chabanon, the small resort above the village of Selonnet, the board’s start.": "Parti dalla Station de Chabanon, la piccola stazione sopra il paese di Selonnet, la partenza indicata dal Département.",
   "From the Station de Chabanon follow the track that gains height above the resort towards Négron (km 3.6, the turning point). There are many views of the Monges massif and the Blanche range along the way. Come back the same way.": "Dalla Station de Chabanon segui la pista che prende quota sopra la stazione verso Négron (km 3,6, il punto di ritorno). Lungo la strada si aprono molte viste sul massiccio delle Monges e sulla catena della Blanche. Torna per la stessa via.",
   "Track up above the Station de Chabanon towards Négron, with views of the Monges and the Blanche; back the same way.": "Pista su sopra la Station de Chabanon verso Négron, con vista sulle Monges e sulla Blanche; ritorno per la stessa via.",

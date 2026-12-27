@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-finero-cappella-del-group",
   "name": "Cappella del Group from Finero",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:22.932Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.080Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 490716,
+  "packageBytes": 490717,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0987,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella del Group from Finero safety information",
       "url": "safety.json",
-      "bytes": 1699,
-      "sha256": "1c846bc92c7532f14243c8bd623a7d8ebacce6d9920d0adea3ac52b8147c27d0"
+      "bytes": 1700,
+      "sha256": "db343676a570abe5d864eaf86e7a0fa4c0bccd8c8bca571786c76c2f11847b50"
     }
   ]
 }

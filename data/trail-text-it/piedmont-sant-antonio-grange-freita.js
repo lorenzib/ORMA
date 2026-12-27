@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Sant'Antonio, Novalesa, where waymarked path 592 starts": "Sant'Antonio, Novalesa, dove parte il sentiero 592",
-  "Route map of Grange Freita from Sant'Antonio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sant'Antonio alle Grange Freita: il tracciato e la salita, disegnati da ORMA",
+  "A fast stream runs over a wide bed of grey stones below wooded slopes and a rocky mountain": "Un torrente impetuoso scorre in un ampio letto di pietre grigie sotto versanti boscosi e una montagna rocciosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Sant'Antonio (Novalesa), at about 862 m. The red and white signs for waymarked path 592 start here.": "Parti da Sant'Antonio (Novalesa), a circa 862 m. Qui partono i segnavia bianco-rossi del sentiero 592.",
   "Follow the signs for waymarked path 592 past Santa Maria to Grange Freita. Come back the same way.": "Segui i segnavia del sentiero 592 passando per Santa Maria fino alle Grange Freita. Torna per la stessa via.",
   "Waymarked path 592 signs at Sant'Antonio; Santa Maria; Grange Freita; back the same way.": "Segnavia del sentiero 592 a Sant'Antonio; Santa Maria; Grange Freita; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cenischia river at Novalesa, near the walk": "Il torrente Cenischia a Novalesa, vicino al percorso"
 });

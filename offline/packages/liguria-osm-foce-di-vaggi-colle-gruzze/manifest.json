@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-foce-di-vaggi-colle-gruzze",
   "name": "Foce di Vaggi to Colle Gruzze",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:52:49.637Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.478Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 530826,
@@ -233,7 +233,7 @@
       "label": "Foce di Vaggi to Colle Gruzze safety information",
       "url": "safety.json",
       "bytes": 1895,
-      "sha256": "2cc4d27d56d0175fd56ccbd04a967536705b7eb737dc2290c26575fe8c93c74f"
+      "sha256": "aa4858e15c682ea1a82876a41989e38701d2f058dab06c538a8ae4b8624f8616"
     }
   ]
 }

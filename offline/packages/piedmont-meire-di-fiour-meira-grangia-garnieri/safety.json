@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.557395,
     "lng": 7.1555,
-    "label": "Meire di Fiour, Sampeyre, where waymarked path U42A starts"
+    "label": "Rifugio Meira Garneri, Sampeyre, where waymarked path U42A starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Meira Grangia Garnieri from Meire di Fiour": "Da Meire di Fiour a Meira Grangia Garnieri",
-    "Meire di Fiour, Sampeyre, where waymarked path U42A starts": "Meire di Fiour, Sampeyre, dove parte il sentiero U42A",
+    "Rifugio Meira Garneri to the path U42 junction": "Dal Rifugio Meira Garneri al bivio col sentiero U42",
+    "Rifugio Meira Garneri, Sampeyre, where waymarked path U42A starts": "Rifugio Meira Garneri, Sampeyre, dove parte il sentiero U42A",
     "About 3.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

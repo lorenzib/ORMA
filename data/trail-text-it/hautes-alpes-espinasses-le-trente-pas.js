@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 260 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 260 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Espinasses, where the waymarked path starts": "Espinasses, dove parte il sentiero segnato",
-  "Route map of Le Trente Pas: its line and its climb, drawn by ORMA": "Mappa del percorso Le Trente Pas: il tracciato e la salita, disegnati da ORMA",
+  "A lake between steep slopes with snow-topped mountains in the distance.": "Un lago tra ripidi pendii, con montagne innevate in lontananza.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Espinasses, at about 670 m. The yellow waymarks for the waymarked path start here.": "Parti da Espinasses, a circa 670 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through woods and clearings and round back to Espinasses.": "Segui i segnavia del sentiero segnato tra boschi e radure e torna a Espinasses.",
   "The waymarked path signs at Espinasses; back to Espinasses.": "Segnavia del sentiero segnato a Espinasses; ritorno a Espinasses.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Serre-Ponçon compensation basin with the Parpaillon massif, near the walk": "Il bacino di compensazione di Serre-Ponçon con il massiccio del Parpaillon, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-roti-poggio-cattarelle",
   "name": "Rotì to Poggio Cattarelle",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:34.738Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.940Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 227666,
@@ -233,7 +233,7 @@
       "label": "Rotì to Poggio Cattarelle safety information",
       "url": "safety.json",
       "bytes": 1571,
-      "sha256": "eceb0bf5618369e1649ec18e7c0be2e15b0555e62216a58fe36cee5c0fa898d7"
+      "sha256": "12a57f3bfb24482ddda82378d264e22443a54f882af963d4d4760002892726e5"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cappelletta-vars-bocchetta-di-moregge",
   "name": "Bocchetta di Moregge from Cappelletta VARS",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:57:02.145Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.862Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 454194,
+  "packageBytes": 454195,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84877,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Moregge from Cappelletta VARS safety information",
       "url": "safety.json",
-      "bytes": 1734,
-      "sha256": "35bfd7fd2b1b065ed80326ba74bd9d42132dbfa39424591415c59b526bb40011"
+      "bytes": 1735,
+      "sha256": "26054626d77daed8655c99ad5c8bb22b39e8b5746563ffb78e8ac27c6ef00d2b"
     }
   ]
 }

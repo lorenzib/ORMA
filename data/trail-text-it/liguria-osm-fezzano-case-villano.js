@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Quiet lanes and stone steps": "Stradine tranquille e scalinate in pietra",
   "Fezzano, where path 512 starts": "Fezzano, dove parte il sentiero 512",
-  "Route map of Fezzano to Case Villano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fezzano a Case Villano: il tracciato e la salita, disegnati da ORMA",
+  "A village of coloured houses along the sea at the foot of wooded hills": "Un borgo di case colorate lungo il mare ai piedi di colline boscose",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Fezzano. Path 512 starts here: follow its red and white waymarks.": "Parti da Fezzano. Il sentiero 512 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 512 to Case Villano. Come back the same way.": "Segui i segnavia del sentiero 512 fino a Case Villano. Torna per la stessa via.",
   "Path 512 waymarks from Fezzano; Case Villano; back the same way.": "Segnavia del sentiero 512 da Fezzano; Case Villano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Fezzano seen from the Gulf of La Spezia, where the walk starts": "Fezzano visto dal Golfo della Spezia, dove parte il percorso"
 });

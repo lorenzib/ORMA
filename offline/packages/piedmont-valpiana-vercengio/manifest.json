@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-valpiana-vercengio",
   "name": "Vercengio from Valpiana",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:46:26.718Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.247Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 468238,
+  "packageBytes": 468239,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12152,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vercengio from Valpiana safety information",
       "url": "safety.json",
-      "bytes": 2330,
-      "sha256": "d48baf2182975d1126482f63954d559dfc7f96f4b7535719b5b4e3d88afd3e39"
+      "bytes": 2331,
+      "sha256": "c636bdf7838a77a119036d2f86135c6d7a24c003c1e4352466790eef80f51890"
     }
   ]
 }

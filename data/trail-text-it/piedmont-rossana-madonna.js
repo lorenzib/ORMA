@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Rossana, where waymarked path U82B starts": "Rossana, dove parte il sentiero U82B",
-  "Route map of Madonna from Rossana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rossana alla Madonna: il tracciato e la salita, disegnati da ORMA",
+  "A large tree with brown autumn leaves stands on a grassy hill with other trees behind it.": "Un grande albero dalle foglie brune autunnali su una collina erbosa, con altri alberi alle spalle.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Rossana, at about 536 m. The red and white signs for waymarked path U82B start here.": "Parti da Rossana, a circa 536 m. Qui partono i segnavia bianco-rossi del sentiero U82B.",
   "Follow the signs for waymarked path U82B past Confraternita del Gonfalone and Termu to Madonna. Come back the same way.": "Segui i segnavia del sentiero U82B passando per Confraternita del Gonfalone e Termu fino alla Madonna. Torna per la stessa via.",
   "Waymarked path U82B signs at Rossana; Confraternita del Gonfalone; Termu; Madonna; back the same way.": "Segnavia del sentiero U82B a Rossana; Confraternita del Gonfalone; Termu; Madonna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn trees on a grassy hill, near the walk": "Alberi in autunno su una collina erbosa, vicino al percorso"
 });

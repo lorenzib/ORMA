@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Tornetti, Viù, where CAI path 130 starts": "Tornetti, Viù, dove parte il sentiero CAI 130",
-  "Route map of Lago Rocca dell'Alpe from Tornetti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tornetti al Lago Rocca dell'Alpe: il tracciato e la salita, disegnati da ORMA",
+  "A small village with a white church among woods below bare mountains": "Un piccolo paese con una chiesa bianca tra i boschi sotto montagne spoglie",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Tornetti (Viù), at about 1,153 m. The red and white signs for CAI path 130 start here.": "Parti da Tornetti (Viù), a circa 1.153 m. Qui partono i segnavia bianco-rossi del sentiero CAI 130.",
   "Follow the signs for CAI path 130 past Alpe Bianca - Alpe Saulera to Lago Rocca dell'Alpe. Come back the same way.": "Segui i segnavia del sentiero CAI 130 passando per Alpe Bianca - Alpe Saulera fino al Lago Rocca dell'Alpe. Torna per la stessa via.",
   "CAI path 130 signs at Tornetti; Alpe Bianca - Alpe Saulera; Lago Rocca dell'Alpe; back the same way.": "Segnavia del sentiero CAI 130 a Tornetti; Alpe Bianca - Alpe Saulera; Lago Rocca dell'Alpe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tornetti on its slope above Viù, near the walk": "Tornetti sul suo versante sopra Viù, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-410-baita-pie-tofana",
   "name": "Baita Piè Tofana from Ciadin de Sora",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:14:39.727Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.531Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 502133,
@@ -233,7 +233,7 @@
       "label": "Baita Piè Tofana from Ciadin de Sora safety information",
       "url": "safety.json",
       "bytes": 2855,
-      "sha256": "9eb60a1ce3a3a07d182e6a8cb4e46d26d5cbc9070fee0233f023bc58650fd77a"
+      "sha256": "b19ba56453a4eb90a6962173c6c24960b27beb47b78f5ac05bebfd87737886f8"
     }
   ]
 }

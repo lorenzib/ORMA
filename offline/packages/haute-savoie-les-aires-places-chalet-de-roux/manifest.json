@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-les-aires-places-chalet-de-roux",
   "name": "Chalet de Roux from Les Aires Places",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:05.219Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.859Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 420777,
@@ -233,7 +233,7 @@
       "label": "Chalet de Roux from Les Aires Places safety information",
       "url": "safety.json",
       "bytes": 2254,
-      "sha256": "81a90deeb3ec04d8ed49311406aaaea894f18821cece7004e5db713abf7934d6"
+      "sha256": "6abf31a1a7c9c67adf0a6156ac14faa331c121a460ca1e00f0f03e2465b2b6f7"
     }
   ]
 }

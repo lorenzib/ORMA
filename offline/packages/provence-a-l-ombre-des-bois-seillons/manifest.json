@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-a-l-ombre-des-bois-seillons",
   "name": "Suei Rouvelong and Stèle de la Résistance woodland loop from Seillons-Source-d’Argens",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:06:26.415Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.185Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 313591,
+  "packageBytes": 313592,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.50004,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Suei Rouvelong and Stèle de la Résistance woodland loop from Seillons-Source-d’Argens safety information",
       "url": "safety.json",
-      "bytes": 2702,
-      "sha256": "de1faafb161c3c47860dc5fefaf852ae1203be1d945d987a5da4073398d56d54"
+      "bytes": 2703,
+      "sha256": "c96839f3efc901b6c3373c6e76ba0b946610e0c89cd555dbdb933600a066b123"
     }
   ]
 }

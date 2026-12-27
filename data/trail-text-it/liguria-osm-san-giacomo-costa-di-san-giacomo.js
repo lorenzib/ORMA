@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "San Giacomo, where path 428 starts": "San Giacomo, dove parte il sentiero 428",
   "A small white chapel with an arched open front on a lawn under a clear blue sky": "Una piccola cappella bianca con un’apertura ad arco su un prato sotto un cielo azzurro limpido",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Giacomo. Path 428 starts here: follow its red and white waymarks.": "Parti da San Giacomo. Il sentiero 428 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 428 to Costa di San Giacomo. Come back the same way.": "Segui i segnavia del sentiero 428 fino alla Costa di San Giacomo. Torna per la stessa via.",
   "Path 428 waymarks from San Giacomo; Costa di San Giacomo; back the same way.": "Segnavia del sentiero 428 da San Giacomo; Costa di San Giacomo; ritorno per la stessa via.",

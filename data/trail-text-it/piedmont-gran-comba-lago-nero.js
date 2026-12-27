@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Gran Comba, Sauze d'Oulx, where waymarked path 714 starts": "Gran Comba, Sauze d'Oulx, dove parte il sentiero 714",
-  "Route map of Lago Nero from Gran Comba: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gran Comba al Lago Nero: il tracciato e la salita, disegnati da ORMA",
+  "A still mountain lake reflecting a grassy slope with scattered conifers and white clouds.": "Un lago di montagna immobile in cui si riflettono un pendio erboso con conifere sparse e nuvole bianche.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Gran Comba (Sauze d'Oulx), at about 1,600 m. The red and white signs for waymarked path 714 start here.": "Parti da Gran Comba (Sauze d'Oulx), a circa 1.600 m. Qui partono i segnavia bianco-rossi del sentiero 714.",
   "Follow the signs for waymarked path 714 past Clotes, Rifugio Ciao Pais and Santa Maria della Neve to Lago Nero. Come back the same way.": "Segui i segnavia del sentiero 714 passando per Clotes, Rifugio Ciao Pais e Santa Maria della Neve fino al Lago Nero. Torna per la stessa via.",
   "Waymarked path 714 signs at Gran Comba; Clotes; Rifugio Ciao Pais; Santa Maria della Neve; Lago Nero; back the same way.": "Segnavia del sentiero 714 a Gran Comba; Clotes; Rifugio Ciao Pais; Santa Maria della Neve; Lago Nero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Nero, the lake the walk reaches": "Il Lago Nero, il lago a cui arriva il percorso"
 });

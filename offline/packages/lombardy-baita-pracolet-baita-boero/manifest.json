@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baita-pracolet-baita-boero",
   "name": "Baita Boero from Baita Pracolet",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:44:01.624Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.185Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 561875,
+  "packageBytes": 561876,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41885,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baita Boero from Baita Pracolet safety information",
       "url": "safety.json",
-      "bytes": 2046,
-      "sha256": "ee418855defe49b1cbfbfab4884585fc162435e7ef11c4c585ddd8e1a74e3443"
+      "bytes": 2047,
+      "sha256": "d46211480a0ec469b57a5a124ef6a6675be87da39fe97c3284959e96bf36854b"
     }
   ]
 }

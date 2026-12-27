@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-de-la-colle-sisteron",
   "name": "Crête du Molard loop from Sisteron",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:26.377Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.591Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1329248,
@@ -233,7 +233,7 @@
       "label": "Crête du Molard loop from Sisteron safety information",
       "url": "safety.json",
       "bytes": 2992,
-      "sha256": "00bab75b853ad6e2aa8fb51a38e88fc5ed8312ee8d10f5c26e2a2e9b36c1c519"
+      "sha256": "aab63eb4270f095cdee79e9b6910497654577ed47886c016924675d7773e9da0"
     }
   ]
 }

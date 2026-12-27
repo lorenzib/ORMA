@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-molinaccio-cascata-del-rovigo",
   "name": "Molinaccio to Cascata del Rovigo",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:47.543Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.423Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 289259,
@@ -233,7 +233,7 @@
       "label": "Molinaccio to Cascata del Rovigo safety information",
       "url": "safety.json",
       "bytes": 1767,
-      "sha256": "9894d7eccacb97bbbe849e7962591e55979d448d23082360f1a6b9053a335b5b"
+      "sha256": "11da5a64a0036a0cf5e9b648c452d1405f6d664e771b4b1117a658c76b7d14dd"
     }
   ]
 }

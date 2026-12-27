@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-terrizzo-forte-cavour",
   "name": "Terrizzo to Forte Cavour",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:43:00.904Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.020Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 201492,
@@ -233,7 +233,7 @@
       "label": "Terrizzo to Forte Cavour safety information",
       "url": "safety.json",
       "bytes": 1735,
-      "sha256": "4139b895cd147d139218568464f22437c0df920e4988c67455869b172c596956"
+      "sha256": "dfec61ee71fe12271136767d5a58cd3a1374ebf1b955e150aa1beb0e759da52f"
     }
   ]
 }

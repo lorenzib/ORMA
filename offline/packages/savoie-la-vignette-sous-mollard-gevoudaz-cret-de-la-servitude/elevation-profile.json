@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-vignette-sous-mollard-gevoudaz-cret-de-la-servitude",
+  "distanceKm": 3.3,
+  "ascentM": 358,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 851
+    },
+    {
+      "km": 0.3,
+      "elev": 843
+    },
+    {
+      "km": 0.5,
+      "elev": 911
+    },
+    {
+      "km": 0.8,
+      "elev": 955
+    },
+    {
+      "km": 1,
+      "elev": 1003
+    },
+    {
+      "km": 1.3,
+      "elev": 1090
+    },
+    {
+      "km": 1.5,
+      "elev": 1101
+    },
+    {
+      "km": 1.6,
+      "elev": 1106
+    },
+    {
+      "km": 1.8,
+      "elev": 1104
+    },
+    {
+      "km": 2.1,
+      "elev": 1090
+    },
+    {
+      "km": 2.3,
+      "elev": 1003
+    },
+    {
+      "km": 2.6,
+      "elev": 954
+    },
+    {
+      "km": 2.8,
+      "elev": 917
+    },
+    {
+      "km": 3.1,
+      "elev": 852
+    },
+    {
+      "km": 3.2,
+      "elev": 836
+    },
+    {
+      "km": 3.3,
+      "elev": 860
+    }
+  ]
+}

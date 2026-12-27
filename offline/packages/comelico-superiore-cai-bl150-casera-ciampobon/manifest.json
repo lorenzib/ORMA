@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "comelico-superiore-cai-bl150-casera-ciampobon",
   "name": "Casera Ciampobon from Dosoledo - Nellere",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:08:13.376Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.857Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 591642,
@@ -233,7 +233,7 @@
       "label": "Casera Ciampobon from Dosoledo - Nellere safety information",
       "url": "safety.json",
       "bytes": 3607,
-      "sha256": "5342fcdca492bdb935cfcea35d69655b9356debf2e5e04d4a897853c30049dde"
+      "sha256": "e0ec0922edae445a63e63955f98955fca6c4e5adc040057d176ee8ca79e834ec"
     }
   ]
 }

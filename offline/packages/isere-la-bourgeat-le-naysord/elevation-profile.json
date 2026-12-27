@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-bourgeat-le-naysord",
+  "distanceKm": 3.7,
+  "ascentM": 150,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 614
+    },
+    {
+      "km": 0.3,
+      "elev": 639
+    },
+    {
+      "km": 0.6,
+      "elev": 655
+    },
+    {
+      "km": 0.9,
+      "elev": 694
+    },
+    {
+      "km": 1.1,
+      "elev": 692
+    },
+    {
+      "km": 1.4,
+      "elev": 687
+    },
+    {
+      "km": 1.7,
+      "elev": 692
+    },
+    {
+      "km": 2,
+      "elev": 686
+    },
+    {
+      "km": 2.2,
+      "elev": 703
+    },
+    {
+      "km": 2.5,
+      "elev": 688
+    },
+    {
+      "km": 2.8,
+      "elev": 700
+    },
+    {
+      "km": 3.1,
+      "elev": 657
+    },
+    {
+      "km": 3.4,
+      "elev": 641
+    },
+    {
+      "km": 3.7,
+      "elev": 615
+    }
+  ]
+}

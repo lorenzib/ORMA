@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Fontanigorda, where path 203 starts": "Fontanigorda, dove parte il sentiero 203",
-  "Route map of Fontanigorda to Monte Roccabruna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fontanigorda al Monte Roccabruna: il tracciato e la salita, disegnati da ORMA",
+  "A village in a fold of wooded hills with golden trees in the foreground": "Un paese tra colline boscose con alberi dorati in primo piano",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Fontanigorda. Path 203 starts here: follow its red and white waymarks.": "Parti da Fontanigorda. Il sentiero 203 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 203 to Monte Roccabruna. Come back the same way.": "Segui i segnavia del sentiero 203 fino al Monte Roccabruna. Torna per la stessa via.",
   "Path 203 waymarks from Fontanigorda; Monte Roccabruna; back the same way.": "Segnavia del sentiero 203 da Fontanigorda; Monte Roccabruna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Fontanigorda among its autumn woods, near the walk": "Fontanigorda tra i boschi d’autunno, vicino al percorso"
 });

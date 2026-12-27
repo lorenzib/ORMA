@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Fontane - Ponte sul Torrente Lavazzè, where SAT path 148 begins": "Fontane - Ponte sul Torrente Lavazzè, dove inizia il sentiero SAT 148",
-  "Route map of Malga Stablei from Fontane - Ponte sul Torrente Lavazzè: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Stablei da Fontane - Ponte sul Torrente Lavazzè: il tracciato e la salita, disegnati da ORMA",
+  "A small stream runs over stones between bushes and tall conifers": "Un piccolo torrente scorre tra i sassi, fra cespugli e alte conifere",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Fontane - Ponte sul Torrente Lavazzè (about 1,124 m), where SAT path 148 begins by the road; park with care where parking is allowed.": "Parti da Fontane - Ponte sul Torrente Lavazzè (circa 1.124 m), dove il sentiero SAT 148 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 148 towards Malga Stablei. It reaches Malga Stablei (about 1,753 m) after 2.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 148 in direzione della Malga Stablei. Arriva alla Malga Stablei (circa 1.753 m) dopo 2,8 km. Torna per la stessa via.",
   "SAT 148 signs from Fontane - Ponte sul Torrente Lavazzè; on to Malga Stablei; back the same way.": "Segnavia SAT 148 da Fontane - Ponte sul Torrente Lavazzè; fino alla Malga Stablei; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Torrente Lavazzè, where the walk starts": "Il Torrente Lavazzè, dove parte il percorso"
 });

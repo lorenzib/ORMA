@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "San Martino, Venaus, where waymarked path 589 starts": "San Martino, Venaus, dove parte il sentiero 589",
-  "Route map of Grange Natale from San Martino: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Martino alle Grange Natale: il tracciato e la salita, disegnati da ORMA",
+  "Old stone houses on a green slope among trees, with snowy mountains far behind": "Vecchie case in pietra su un pendio verde tra gli alberi, con montagne innevate sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at San Martino (Venaus), at about 1,112 m. The red and white signs for waymarked path 589 start here.": "Parti da San Martino (Venaus), a circa 1.112 m. Qui partono i segnavia bianco-rossi del sentiero 589.",
   "Follow the signs for waymarked path 589 past Molar del Danno, Campo Bertrando, Case Cruelli and Alpe Pravareno to Grange Natale. Come back the same way.": "Segui i segnavia del sentiero 589 passando per Molar del Danno, Campo Bertrando, Case Cruelli e Alpe Pravareno fino alle Grange Natale. Torna per la stessa via.",
   "Waymarked path 589 signs at San Martino; Molar del Danno; Campo Bertrando; Case Cruelli; Alpe Pravareno; Grange Natale; back the same way.": "Segnavia del sentiero 589 a San Martino; Molar del Danno; Campo Bertrando; Case Cruelli; Alpe Pravareno; Grange Natale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Stone houses at Arcangel, above Venaus, which the walk reaches": "Case in pietra ad Arcangel, sopra Venaus, raggiunte dal percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-madonna-di-reggio-san-bernardino",
   "name": "Madonna di Reggio to San Bernardino",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:52:52.781Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.255Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 534245,
@@ -233,7 +233,7 @@
       "label": "Madonna di Reggio to San Bernardino safety information",
       "url": "safety.json",
       "bytes": 1927,
-      "sha256": "9e235397730a4be78616552e920d9ab75bea6248f7aeca53a52c5c3b61a8eac1"
+      "sha256": "8a6f439dec25f75d08b065f2ffada404a6b4f4608925a72a165017d1a3e487aa"
     }
   ]
 }

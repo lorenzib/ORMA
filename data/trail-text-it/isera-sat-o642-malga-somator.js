@@ -10,11 +10,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Patone": "Il parcheggio di Patone",
-  "Route map of Malga Somator from Patone: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Somator da Patone: il tracciato e la salita, disegnati da ORMA",
+  "A hillside village with a white bell tower below wooded cliffs": "Un paese sul pendio con un campanile bianco sotto pareti boscose",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Patone (about 627 m), where SAT path 642 begins.": "Parti dal parcheggio di Patone (circa 627 m), dove inizia il sentiero SAT 642.",
   "Follow the red and white signs for SAT path 642 towards Malga Somator. On the way the path passes Poia after about 0.7 km, Nandrom (1,118 m) after about 1.8 km and Bivio dei Laresi (1,277 m) after about 3.0 km. It reaches Malga Somator (about 1,330 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 642 in direzione della Malga Somator. Lungo il percorso il sentiero passa per Poia dopo circa 0,7 km, per Nandrom (1.118 m) dopo circa 1,8 km e per Bivio dei Laresi (1.277 m) dopo circa 3,0 km. Arriva alla Malga Somator (circa 1.330 m) dopo 3,6 km. Torna per la stessa via.",
   "SAT 642 signs from Patone; past Poia; past Nandrom; past Bivio dei Laresi; on to Malga Somator; back the same way.": "Segnavia SAT 642 da Patone; oltre Poia; oltre Nandrom; oltre Bivio dei Laresi; fino alla Malga Somator; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Patone among vineyards and woods, near the walk": "Il paese di Patone tra vigneti e boschi, vicino al percorso"
 });

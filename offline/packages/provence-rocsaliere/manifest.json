@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-rocsaliere",
   "name": "Rocsalière loop from the Aire de Barbe Blanche",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:09.210Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.777Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 271381,
@@ -233,7 +233,7 @@
       "label": "Rocsalière loop from the Aire de Barbe Blanche safety information",
       "url": "safety.json",
       "bytes": 3507,
-      "sha256": "4abea4c58dff4122ef8c19f1b78e1e984ee42804b6a153ad40483521d9e6a494"
+      "sha256": "1d8f33f3c86a2d45278bc7a2bb8d111933350b61b1305cd484c320e44a26ca13"
     }
   ]
 }

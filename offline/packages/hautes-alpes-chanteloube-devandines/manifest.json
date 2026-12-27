@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-chanteloube-devandines",
   "name": "Devandines from Chanteloube",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:19:39.017Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.149Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 413144,
+  "packageBytes": 413070,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.51216,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Devandines from Chanteloube safety information",
       "url": "safety.json",
-      "bytes": 1653,
-      "sha256": "41225ede937599bb33e39a522ec9088c2c5f882ccb91e661bf4a43a870c46490"
+      "bytes": 1579,
+      "sha256": "6e6ce8f33db1ad4bcbefd36b6fa52862c9dfb4a9aa230cb2507ba6b417c6e872"
     }
   ]
 }

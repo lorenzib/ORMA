@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-ugine-la-combaz",
+  "distanceKm": 5.3,
+  "ascentM": 383,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 410
+    },
+    {
+      "km": 0.4,
+      "elev": 515
+    },
+    {
+      "km": 0.8,
+      "elev": 591
+    },
+    {
+      "km": 1.2,
+      "elev": 684
+    },
+    {
+      "km": 1.6,
+      "elev": 706
+    },
+    {
+      "km": 2.1,
+      "elev": 772
+    },
+    {
+      "km": 2.4,
+      "elev": 767
+    },
+    {
+      "km": 2.8,
+      "elev": 762
+    },
+    {
+      "km": 3.2,
+      "elev": 772
+    },
+    {
+      "km": 3.6,
+      "elev": 717
+    },
+    {
+      "km": 4,
+      "elev": 691
+    },
+    {
+      "km": 4.4,
+      "elev": 638
+    },
+    {
+      "km": 4.8,
+      "elev": 531
+    },
+    {
+      "km": 5.2,
+      "elev": 421
+    },
+    {
+      "km": 5.3,
+      "elev": 410
+    }
+  ]
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.7 km of path 529A is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 3,7 km del sentiero 529A sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Gaernài (Val Vertova), where path 529A starts": "Gaernài (Val Vertova), dove parte il sentiero 529A",
-  "Route map of Gaernài (Val Vertova) to Passo di Bliben: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gaernài (Val Vertova) al Passo di Bliben: il tracciato e la salita, disegnati da ORMA",
+  "A clear green pool lies between boulders below a large overhanging rock.": "Una pozza verde e limpida tra i massi sotto una grande roccia sporgente.",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Gaernài (Val Vertova). Path 529A starts here: follow its red and white waymarks.": "Parti da Gaernài (Val Vertova). Il sentiero 529A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 529A to Passo di Bliben. Come back the same way.": "Segui i segnavia del sentiero 529A fino al Passo di Bliben. Torna per la stessa via.",
   "Path 529A waymarks from Gaernài (Val Vertova); Passo di Bliben; back the same way.": "Segnavia del sentiero 529A da Gaernài (Val Vertova); Passo di Bliben; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Vertova stream in Val Vertova, near the walk": "Il torrente Vertova in Val Vertova, vicino al percorso"
 });

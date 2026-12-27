@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpe Cheggio, Antrona Schieranco, where waymarked path SI starts": "Alpe Cheggio, Antrona Schieranco, dove parte il sentiero SI",
-  "Route map of Alpi di Teste from Alpe Cheggio: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Cheggio alle Alpi di Teste: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise mountain lake between rocky and wooded slopes under white clouds.": "Un lago di montagna turchese tra versanti rocciosi e boscosi, sotto nuvole bianche.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Cheggio (Antrona Schieranco), at about 1,459 m. The red and white signs for waymarked path SI start here.": "Parti dall’Alpe Cheggio (Antrona Schieranco), a circa 1.459 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Rifugio Città di Novara, Oratorio di San Bernardo, Alpe Curzel and Alpe di Teste inferiore to Alpi di Teste. Come back the same way.": "Segui i segnavia del sentiero SI passando per Rifugio Città di Novara, Oratorio di San Bernardo, Alpe Curzel e Alpe di Teste inferiore fino alle Alpi di Teste. Torna per la stessa via.",
   "Waymarked path SI signs at Alpe Cheggio; Rifugio Città di Novara; Oratorio di San Bernardo; Alpe Curzel; Alpe di Teste inferiore; Alpi di Teste; back the same way.": "Segnavia del sentiero SI all’Alpe Cheggio; Rifugio Città di Novara; Oratorio di San Bernardo; Alpe Curzel; Alpe di Teste inferiore; Alpi di Teste; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Alpe dei Cavalli in Valle Antrona, near the walk": "Il Lago Alpe dei Cavalli in Valle Antrona, vicino al percorso"
 });

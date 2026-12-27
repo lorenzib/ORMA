@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-foret-de-rivel-la-bergerie",
+  "distanceKm": 4.8,
+  "ascentM": 284,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1024
+    },
+    {
+      "km": 0.4,
+      "elev": 1111
+    },
+    {
+      "km": 0.8,
+      "elev": 1163
+    },
+    {
+      "km": 1.1,
+      "elev": 1178
+    },
+    {
+      "km": 1.5,
+      "elev": 1206
+    },
+    {
+      "km": 1.8,
+      "elev": 1221
+    },
+    {
+      "km": 2.2,
+      "elev": 1269
+    },
+    {
+      "km": 2.4,
+      "elev": 1307
+    },
+    {
+      "km": 2.5,
+      "elev": 1287
+    },
+    {
+      "km": 2.8,
+      "elev": 1238
+    },
+    {
+      "km": 3.2,
+      "elev": 1205
+    },
+    {
+      "km": 3.6,
+      "elev": 1196
+    },
+    {
+      "km": 3.9,
+      "elev": 1165
+    },
+    {
+      "km": 4.3,
+      "elev": 1117
+    },
+    {
+      "km": 4.6,
+      "elev": 1048
+    },
+    {
+      "km": 4.8,
+      "elev": 1024
+    }
+  ]
+}

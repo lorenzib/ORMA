@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Strada Comunale di Vorno, where path 124 starts": "Strada Comunale di Vorno, dove parte il sentiero 124",
   "Route map of Strada Comunale di Vorno to Campo di Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Strada Comunale di Vorno al Campo di Croce: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Strada Comunale di Vorno. Path 124 starts here: follow its red and white waymarks.": "Parti da Strada Comunale di Vorno. Il sentiero 124 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 124 to Campo di Croce. Come back the same way.": "Segui i segnavia del sentiero 124 fino al Campo di Croce. Torna per la stessa via.",
   "Path 124 waymarks from Strada Comunale di Vorno; Campo di Croce; back the same way.": "Segnavia del sentiero 124 da Strada Comunale di Vorno; Campo di Croce; ritorno per la stessa via.",

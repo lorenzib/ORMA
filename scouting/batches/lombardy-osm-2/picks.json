@@ -33,7 +33,7 @@
    "path": 1896,
    "T2": 634
   },
-  "shade": 72,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -54,7 +54,8 @@
   "parkNames": [],
   "pageName": "155: Sottochiesa – Fraggio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-casere-piana-sasso-del-ferro",
@@ -86,7 +87,7 @@
    "path": 1978,
    "T2": 961
   },
-  "shade": 100,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -107,7 +108,8 @@
   "parkNames": [],
   "pageName": "222B: Casere – Piana-Sasso del Ferro",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-bregazzana-monte-martica",
@@ -147,7 +149,7 @@
    "track": 5755,
    "path": 921
   },
-  "shade": 97,
+  "shade": 63,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -170,7 +172,8 @@
   ],
   "pageName": "314: Bregazzana – Monte Martica",
   "more": [],
-  "keeperBy": "dal Parco Regionale Campo dei Fiori"
+  "keeperBy": "dal Parco Regionale Campo dei Fiori",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-bedero-valcuvia-monte-martica",
@@ -219,7 +222,7 @@
    "path": 1234,
    "T2": 442
   },
-  "shade": 91,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -242,7 +245,8 @@
   ],
   "pageName": "316: Bedero Valcuvia (via Ganna) – Monte Martica",
   "more": [],
-  "keeperBy": "dal Parco Regionale Campo dei Fiori"
+  "keeperBy": "dal Parco Regionale Campo dei Fiori",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-brinzio-monte-martica",
@@ -281,7 +285,7 @@
    "path": 1289,
    "T2": 1289
   },
-  "shade": 94,
+  "shade": 92,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -304,7 +308,8 @@
   ],
   "pageName": "314B: Brinzio – Monte Martica",
   "more": [],
-  "keeperBy": "dal Parco regionale Campo dei Fiori"
+  "keeperBy": "dal Parco regionale Campo dei Fiori",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-vigolo-colle-cargadura",
@@ -335,7 +340,7 @@
    "lane": 22,
    "path": 2086
   },
-  "shade": 93,
+  "shade": 78,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -356,7 +361,8 @@
   "parkNames": [],
   "pageName": "704: Vigolo – Colle Cargadura",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-frerola-algua-bracca",
@@ -388,7 +394,7 @@
    "T2": 3319,
    "track": 243
   },
-  "shade": 99,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -409,7 +415,8 @@
   "parkNames": [],
   "pageName": "597: Frerola (Algua) – Bracca",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-selvino-trevasco-nembro",
@@ -443,7 +450,7 @@
    "path": 3387,
    "T2": 2795
   },
-  "shade": 82,
+  "shade": 67,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -464,7 +471,8 @@
   "parkNames": [],
   "pageName": "536: Selvino – Trevasco (Nembro)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-besano-monte-pravello",
@@ -496,7 +504,7 @@
    "T2": 5057,
    "track": 1932
   },
-  "shade": 100,
+  "shade": 98,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -517,7 +525,8 @@
   "parkNames": [],
   "pageName": "461: Besano – Monte Pravello",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-ambria-pizzo-di-spino",
@@ -550,7 +559,7 @@
    "steps": 104,
    "T2": 862
   },
-  "shade": 80,
+  "shade": 50,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -571,7 +580,8 @@
   "parkNames": [],
   "pageName": "594A: Ambria – Pizzo di Spino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-vall-alta-albino-loop",
@@ -605,7 +615,7 @@
    "footway": 42,
    "steps": 44
   },
-  "shade": 92,
+  "shade": 59,
   "via": [
    "Santuario di Altino"
   ],
@@ -630,7 +640,8 @@
   "keeperBy": "dal Club Alpino Italiano (CAI)",
   "name": "Vall’Alta (Albino) loop",
   "itName": "Anello di Vall’Alta (Albino)",
-  "slug": "vall-alta-albino-loop"
+  "slug": "vall-alta-albino-loop",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-corna-imagna-loop",
@@ -670,7 +681,7 @@
    "paved_foot": 21,
    "track": 697
   },
-  "shade": 72,
+  "shade": 42,
   "via": [
    "Regorda",
    "Cà Berizzi",
@@ -698,7 +709,8 @@
   "parkNames": [],
   "pageName": "Corna Imagna – Corna Imagna",
   "more": [],
-  "keeperBy": "dal Comune di Corna Imagna"
+  "keeperBy": "dal Comune di Corna Imagna",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-rasa-di-varese-santa-maria-del-monte",
@@ -729,7 +741,7 @@
    "path": 1170,
    "T2": 1177
   },
-  "shade": 98,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -750,7 +762,8 @@
   "parkNames": [],
   "pageName": "306: Rasa di Varese – Santa Maria del Monte",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-luzzana-loop",
@@ -791,7 +804,7 @@
    "T2": 1245,
    "unpaved": 500
   },
-  "shade": 91,
+  "shade": 50,
   "via": [
    "Pizzo Casgnola",
    "S. Antonio"
@@ -815,7 +828,8 @@
   "parkNames": [],
   "pageName": "611: Luzzana – Luzzana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-bedero-valcuvia-monte-scerre",
@@ -847,7 +861,7 @@
    "track": 1557,
    "path": 227
   },
-  "shade": 88,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -868,7 +882,8 @@
   "parkNames": [],
   "pageName": "380: Bedero Valcuvia – Monte Scerre’",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-catene-sorisole-forcella-del-sorriso",
@@ -904,7 +919,7 @@
    "path": 1117,
    "T2": 1117
   },
-  "shade": 98,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -925,7 +940,8 @@
   "parkNames": [],
   "pageName": "229: Catene (Sorisole) – Forcella del Sorriso",
   "more": [],
-  "keeperBy": "dal Parco dei Colli di Bergamo"
+  "keeperBy": "dal Parco dei Colli di Bergamo",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-trescore-balneario-pizzo-casgnola",
@@ -964,7 +980,7 @@
    "track": 1754,
    "path": 1527
   },
-  "shade": 87,
+  "shade": 55,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -985,6 +1001,7 @@
   "parkNames": [],
   "pageName": "610: Trescore Balneario – Pizzo Casgnola",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

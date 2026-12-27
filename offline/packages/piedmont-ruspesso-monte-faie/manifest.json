@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ruspesso-monte-faie",
   "name": "Monte Faiè from Ruspesso",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:44:34.280Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.577Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 328888,
+  "packageBytes": 328889,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97523,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Faiè from Ruspesso safety information",
       "url": "safety.json",
-      "bytes": 2073,
-      "sha256": "341e0449a0ba099288592440abdcc0148ede7f14fd395ec2b3b9bfa525a6be83"
+      "bytes": 2074,
+      "sha256": "5b2bfc4c35164514ebbdff6cbd5f22c56796deabf55cb7665c54255c08e00994"
     }
   ]
 }

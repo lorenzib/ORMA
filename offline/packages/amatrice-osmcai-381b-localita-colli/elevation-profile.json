@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "amatrice-osmcai-381b-localita-colli",
+  "distanceKm": 7.2,
+  "ascentM": 130,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 900
+    },
+    {
+      "km": 0.6,
+      "elev": 881
+    },
+    {
+      "km": 1.1,
+      "elev": 867
+    },
+    {
+      "km": 1.7,
+      "elev": 868
+    },
+    {
+      "km": 2.2,
+      "elev": 868
+    },
+    {
+      "km": 2.8,
+      "elev": 872
+    },
+    {
+      "km": 3.3,
+      "elev": 883
+    },
+    {
+      "km": 3.8,
+      "elev": 885
+    },
+    {
+      "km": 4.3,
+      "elev": 885
+    },
+    {
+      "km": 4.6,
+      "elev": 859
+    },
+    {
+      "km": 4.9,
+      "elev": 871
+    },
+    {
+      "km": 5.4,
+      "elev": 871
+    },
+    {
+      "km": 6,
+      "elev": 881
+    },
+    {
+      "km": 6.5,
+      "elev": 871
+    },
+    {
+      "km": 7.1,
+      "elev": 869
+    },
+    {
+      "km": 7.2,
+      "elev": 900
+    }
+  ]
+}

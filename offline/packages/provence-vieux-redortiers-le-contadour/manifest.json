@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-vieux-redortiers-le-contadour",
   "name": "Le Vieux Redortiers from Le Contadour",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:42:04.663Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.841Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 337029,
@@ -233,7 +233,7 @@
       "label": "Le Vieux Redortiers from Le Contadour safety information",
       "url": "safety.json",
       "bytes": 1899,
-      "sha256": "3bf119dcb04f10fda3a47e62d728163a6eb829692962239f0c511b61f0f37cfe"
+      "sha256": "f3e7176a517176f302cf6352a8b2d78fe4a33aa5d2c13745605ac815e204ef85"
     }
   ]
 }

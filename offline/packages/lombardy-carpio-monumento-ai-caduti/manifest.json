@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-carpio-monumento-ai-caduti",
   "name": "Monumento ai Caduti from Carpio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:35:01.527Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.135Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 731913,
+  "packageBytes": 731840,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9088,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monumento ai Caduti from Carpio safety information",
       "url": "safety.json",
-      "bytes": 1689,
-      "sha256": "de196dcde78794095deefb6931dec74ab2c365bff168031d36d48b1d992f3c2c"
+      "bytes": 1616,
+      "sha256": "010bde8952b04d9f48d330c53c9bb038ba1532b71ffacadfaf9bae90e7511c70"
     }
   ]
 }

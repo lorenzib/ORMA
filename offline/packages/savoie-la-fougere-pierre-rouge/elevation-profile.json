@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-fougere-pierre-rouge",
+  "distanceKm": 2.9,
+  "ascentM": 31,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 597
+    },
+    {
+      "km": 0.2,
+      "elev": 601
+    },
+    {
+      "km": 0.5,
+      "elev": 604
+    },
+    {
+      "km": 0.7,
+      "elev": 603
+    },
+    {
+      "km": 0.8,
+      "elev": 595
+    },
+    {
+      "km": 0.9,
+      "elev": 598
+    },
+    {
+      "km": 1.1,
+      "elev": 607
+    },
+    {
+      "km": 1.3,
+      "elev": 625
+    },
+    {
+      "km": 1.4,
+      "elev": 632
+    },
+    {
+      "km": 1.5,
+      "elev": 627
+    },
+    {
+      "km": 1.7,
+      "elev": 612
+    },
+    {
+      "km": 1.9,
+      "elev": 602
+    },
+    {
+      "km": 2.2,
+      "elev": 600
+    },
+    {
+      "km": 2.4,
+      "elev": 607
+    },
+    {
+      "km": 2.7,
+      "elev": 602
+    },
+    {
+      "km": 2.9,
+      "elev": 597
+    }
+  ]
+}

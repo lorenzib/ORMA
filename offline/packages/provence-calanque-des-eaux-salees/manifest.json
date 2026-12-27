@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-calanque-des-eaux-salees",
   "name": "Calanque des Eaux Salées from Carry-le-Rouet",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:36.126Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.289Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 266821,
+  "packageBytes": 266898,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.32923,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Calanque des Eaux Salées from Carry-le-Rouet safety information",
       "url": "safety.json",
-      "bytes": 2614,
-      "sha256": "50b236f289458a4111bd034daf4f0eca6e00c279a6d3c62f282ca0acbddb4bb7"
+      "bytes": 2691,
+      "sha256": "80d345cf33b82dedf1574b1dd12adaaffcf91b319a25cf1e053b5f60bed439b2"
     }
   ]
 }

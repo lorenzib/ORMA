@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 190 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 190 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path": "Sentiero nel bosco",
   "Stazione di Acciano, where CAI path LA2 begins": "La Stazione di Acciano, dove inizia il sentiero CAI LA2",
-  "Route map of Rovine del Castello di Beffi from Stazione di Acciano: its line and its climb, drawn by ORMA": "Mappa del percorso Rovine del Castello di Beffi da Stazione di Acciano: il tracciato e la salita, disegnati da ORMA",
+  "A square stone tower and ruined walls above trees, with wooded hills behind": "Una torre quadrata in pietra e mura in rovina sopra gli alberi, con colline boscose sullo sfondo",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Stazione di Acciano (about 473 m), where CAI path LA2 begins by the road; park with care where parking is allowed.": "Parti dalla Stazione di Acciano (circa 473 m), dove il sentiero CAI LA2 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path LA2 towards Rovine del Castello di Beffi. On the way the path passes Chiesa di Santa Maria Silvana al Fiume after about 3.5 km. It reaches Rovine del Castello di Beffi (about 618 m) after 4.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI LA2 in direzione Rovine del Castello di Beffi. Lungo il percorso il sentiero passa per la Chiesa di Santa Maria Silvana al Fiume dopo circa 3,5 km. Arriva a Rovine del Castello di Beffi (circa 618 m) dopo 4,2 km. Torna per la stessa via.",
   "CAI LA2 signs from Stazione di Acciano; past Chiesa di Santa Maria Silvana al Fiume; on to Rovine del Castello di Beffi; back the same way.": "Segnavia CAI LA2 dalla Stazione di Acciano; oltre la Chiesa di Santa Maria Silvana al Fiume; fino a Rovine del Castello di Beffi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruined castle of Beffi above the trees, near the walk": "Il castello in rovina di Beffi sopra gli alberi, vicino al percorso"
 });

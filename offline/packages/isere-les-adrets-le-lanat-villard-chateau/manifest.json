@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-adrets-le-lanat-villard-chateau",
   "name": "Le Lanat - Villard Château from Les Adrets",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:01:07.000Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.303Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 387519,
@@ -233,7 +233,7 @@
       "label": "Le Lanat - Villard Château from Les Adrets safety information",
       "url": "safety.json",
       "bytes": 1601,
-      "sha256": "ff29042473bf7ce933445fd86c454959ff77bc14ee15b875293b301fa547d738"
+      "sha256": "2bad81057236c7440d427a0791e1ce53147b4dfd5bb8dbf79902b01ac9a23983"
     }
   ]
 }

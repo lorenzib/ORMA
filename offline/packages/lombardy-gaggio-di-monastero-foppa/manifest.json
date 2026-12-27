@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gaggio-di-monastero-foppa",
   "name": "Foppa from Gaggio di Monastero",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:09:54.408Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.606Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 296474,
+  "packageBytes": 296475,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Foppa from Gaggio di Monastero safety information",
       "url": "safety.json",
-      "bytes": 1664,
-      "sha256": "08bb306090604e605a104ab406e9154be487334333b2dd428f0247eb4e40564e"
+      "bytes": 1665,
+      "sha256": "6faf91a6e986398b01a9e4ea3acf1d7d409e5452eb107855196dd1b79468b63b"
     }
   ]
 }

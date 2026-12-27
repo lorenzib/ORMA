@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-casanova-di-rovegno-monte-montarlone",
   "name": "Casanova di Rovegno to Monte Montarlone",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:11:30.259Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.689Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 574094,
@@ -233,7 +233,7 @@
       "label": "Casanova di Rovegno to Monte Montarlone safety information",
       "url": "safety.json",
       "bytes": 2123,
-      "sha256": "52f905252262a0b75aa2a08f60165888d02b5ee0b945fe0a95658db6aae30f90"
+      "sha256": "1c833a56449b5e9967f96339d4dedf8cc0c359e2e61aee7da91a0ec9064cdcbc"
     }
   ]
 }

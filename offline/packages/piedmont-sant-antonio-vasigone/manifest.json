@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-sant-antonio-vasigone",
   "name": "Vasigone from Sant'Antonio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:48:42.125Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.853Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 486186,
+  "packageBytes": 486113,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12397,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vasigone from Sant'Antonio safety information",
       "url": "safety.json",
-      "bytes": 1649,
-      "sha256": "53ecb1776bc06f252f267eed4696586ea00aa7886688896f1d5afea36c7b0b1d"
+      "bytes": 1576,
+      "sha256": "7dd487ac7eba8187ff3d24015c7de18f2fd46e12693a896ba06ee19fe6709876"
     }
   ]
 }

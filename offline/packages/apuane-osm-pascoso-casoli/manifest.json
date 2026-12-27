@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-pascoso-casoli",
   "name": "Pascoso to Foce del Termine",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.961Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.053Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 405185,
@@ -233,7 +233,7 @@
       "label": "Pascoso to Foce del Termine safety information",
       "url": "safety.json",
       "bytes": 1548,
-      "sha256": "56a9034462b193245bfea66552bd5d40917936bdbade6eafa0ea0fef9e3c00fb"
+      "sha256": "5ab998b5be5b1a08965f51d9122242dcd40aa1a003f2033db7bb073b4ac456d7"
     }
   ]
 }

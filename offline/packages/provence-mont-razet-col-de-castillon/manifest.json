@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-razet-col-de-castillon",
   "name": "Mont Razet loop from the Col de Castillon",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:39.979Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.466Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 327317,
@@ -233,7 +233,7 @@
       "label": "Mont Razet loop from the Col de Castillon safety information",
       "url": "safety.json",
       "bytes": 3360,
-      "sha256": "d49b5c9609c6bd5979642f3157a7e43fecc2ce6592f453ac3c4611228f183449"
+      "sha256": "47b0c832378e1ccd0f7f34125be92b03a72c2afca7de114478ff4ba7b624d1aa"
     }
   ]
 }

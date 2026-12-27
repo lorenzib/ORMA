@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-giutte-loop",
   "name": "Giutte loop",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:14:53.912Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.538Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 548547,
@@ -233,7 +233,7 @@
       "label": "Giutte loop safety information",
       "url": "safety.json",
       "bytes": 1985,
-      "sha256": "9561b333ef2cb5b09fd6804502c420187b1468b7e21cb0cf7f2f7120c04d0050"
+      "sha256": "72a004a322719a12a30d95375f6f1382a9e2a1887d570863c3ab7b00f5c10ced"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-catene-sorisole-forcella-del-sorriso",
   "name": "Catene (Sorisole) to Forcella del Sorriso",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:58:48.024Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.321Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 513220,
@@ -233,7 +233,7 @@
       "label": "Catene (Sorisole) to Forcella del Sorriso safety information",
       "url": "safety.json",
       "bytes": 1808,
-      "sha256": "a7ddb850645765623f32e8897f7f0b1de91a70fffe910355223a51f50b9dddf6"
+      "sha256": "a43c544dd7e9510048f2007963ff645913f309123f5a78154fe3d256879b7154"
     }
   ]
 }

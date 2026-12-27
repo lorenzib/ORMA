@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-lago-di-giacopiane-loop",
   "name": "Lago di Giacopiane loop",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:15:28.248Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.754Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 377046,
+  "packageBytes": 377353,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.45683,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lago di Giacopiane loop safety information",
       "url": "safety.json",
-      "bytes": 1593,
-      "sha256": "e2e1779dee1efcc74b4247b496adf858a61d97a466ffef24b24a408cde1800fd"
+      "bytes": 1900,
+      "sha256": "e2258cbb97081690d69bd6591066e093b6daec95de4a1efd096bc9ec2e875ce3"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-il-piano-case-villano",
   "name": "Il Piano to Case Villano",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:32:33.000Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.239Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 469161,
@@ -233,7 +233,7 @@
       "label": "Il Piano to Case Villano safety information",
       "url": "safety.json",
       "bytes": 1567,
-      "sha256": "6b92c246670e84f2830615c1ac2c0d9a5765acddd3cc5d8a13d21a544eb4ac6f"
+      "sha256": "181701c2defdda57188b4eb71933961c7550bbb5fe81ecda75581626eedef896"
     }
   ]
 }

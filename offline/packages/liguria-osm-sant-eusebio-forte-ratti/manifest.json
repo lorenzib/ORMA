@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-sant-eusebio-forte-ratti",
   "name": "Sant’Eusebio to Forte Ratti",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:45:47.416Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.866Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 694353,
@@ -233,7 +233,7 @@
       "label": "Sant’Eusebio to Forte Ratti safety information",
       "url": "safety.json",
       "bytes": 1588,
-      "sha256": "7e80f59db75059a2b07ec4b0c0e125c35c1d24590fad13eab436ecf901ffe9dd"
+      "sha256": "c9085dc341f5ffc255799f752ba6fbe6936429d80fe4355ce9666d5501a71702"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-theoule-from-col-notre-dame-esterel",
   "name": "Col de Théoule from the Col Notre-Dame",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:51:52.818Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.501Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 482149,
@@ -233,7 +233,7 @@
       "label": "Col de Théoule from the Col Notre-Dame safety information",
       "url": "safety.json",
       "bytes": 3416,
-      "sha256": "747cdf15c76b5531b6fe0bfb3fac56247543ad06a3104b2c288f4464d1844e3a"
+      "sha256": "c2ce31e30a2ec42429a8bcf6d707bb1211cb94d40c4aa9869d58f1886be2e420"
     }
   ]
 }

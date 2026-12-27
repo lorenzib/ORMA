@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fulminato-passo-del-cammello",
   "name": "Passo del Cammello from Fulminato",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:40:27.305Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.115Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 436695,
+  "packageBytes": 436622,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86306,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Cammello from Fulminato safety information",
       "url": "safety.json",
-      "bytes": 2051,
-      "sha256": "6e5b3707ceb8a99b99f8e6d3191cf32bf53e6c65cb6fae15aa68370b44e6d5dd"
+      "bytes": 1978,
+      "sha256": "06ea0d0eee0791f2b36aaa2e94630378c5fa40307e5e16b9c34a4ca2da9ede25"
     }
   ]
 }

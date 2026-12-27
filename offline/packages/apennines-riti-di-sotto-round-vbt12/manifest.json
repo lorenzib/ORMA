@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-riti-di-sotto-round-vbt12",
   "name": "Riti di Sotto round",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:55:54.799Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.069Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 626128,
+  "packageBytes": 626127,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.80257,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Riti di Sotto round safety information",
       "url": "safety.json",
-      "bytes": 1963,
-      "sha256": "c2fffc033821227256cd4f680a1897f64822ea115ac61580f03e9ad08fb027c8"
+      "bytes": 1962,
+      "sha256": "7c0479bb6464ea46adb700de5d85c25f065b3b1f35b41eb45eeb594789c855cf"
     }
   ]
 }

@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Kiriaz, Morgex, where waymarked path 14A starts": "Kiriaz, Morgex, dove parte il sentiero 14A",
-  "Route map of Arpy from Kiriaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Kiriaz ad Arpy: il tracciato e la salita, disegnati da ORMA",
+  "A still lake edged with rocks and conifers, with snowy peaks in the distance": "Un lago calmo bordato di rocce e conifere, con cime innevate in lontananza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Kiriaz (Morgex), at about 1,433 m. The red and white signs for waymarked path 14A start here.": "Parti da Kiriaz (Morgex), a circa 1.433 m. Qui partono i segnavia bianco-rossi del sentiero 14A.",
   "Follow the signs for waymarked path 14A to Arpy. Come back the same way.": "Segui i segnavia del sentiero 14A fino ad Arpy. Torna per la stessa via.",
   "Waymarked path 14A signs at Kiriaz; Arpy; back the same way.": "Segnavia del sentiero 14A a Kiriaz; Arpy; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A mountain lake above Morgex with the Mont Blanc massif behind, near the walk": "Un lago di montagna sopra Morgex con il massiccio del Monte Bianco sullo sfondo, vicino al percorso"
 });

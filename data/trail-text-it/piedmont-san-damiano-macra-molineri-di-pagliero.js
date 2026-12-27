@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Damiano Macra, where waymarked path T44 starts": "San Damiano Macra, dove parte il sentiero T44",
-  "Route map of Molineri di Pagliero from San Damiano Macra: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Damiano Macra a Molineri di Pagliero: il tracciato e la salita, disegnati da ORMA",
+  "A village in a deep wooded valley, with hazy mountains behind": "Un paese in una profonda valle boscosa, con montagne velate dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at San Damiano Macra, at about 740 m. The red and white signs for waymarked path T44 start here.": "Parti da San Damiano Macra, a circa 740 m. Qui partono i segnavia bianco-rossi del sentiero T44.",
   "Follow the signs for waymarked path T44 past Podio and Torchietto to Molineri di Pagliero. Come back the same way.": "Segui i segnavia del sentiero T44 passando per Podio e Torchietto fino a Molineri di Pagliero. Torna per la stessa via.",
   "Waymarked path T44 signs at San Damiano Macra; Podio; Torchietto; Molineri di Pagliero; back the same way.": "Segnavia del sentiero T44 a San Damiano Macra; Podio; Torchietto; Molineri di Pagliero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Damiano Macra in its valley, near the walk": "San Damiano Macra nella sua valle, vicino al percorso"
 });

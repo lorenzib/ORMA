@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-morinaire-col-du-soliet",
   "name": "Col du Soliet from Morinaire",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:22:17.969Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.185Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 242921,
@@ -233,7 +233,7 @@
       "label": "Col du Soliet from Morinaire safety information",
       "url": "safety.json",
       "bytes": 1606,
-      "sha256": "cc694189b08d0954e42ae0cdd1cfa677cc604a0423b81ac58f6b70b35a728d8b"
+      "sha256": "fb258031dcef6143da218adccc4c33419b6385ad6cbefcc3f7deafa657dc31e5"
     }
   ]
 }

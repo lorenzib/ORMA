@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-berola-san-bernardo",
   "name": "San Bernardo from Berola",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:20.690Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.185Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 705378,
+  "packageBytes": 705379,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17508,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Bernardo from Berola safety information",
       "url": "safety.json",
-      "bytes": 1594,
-      "sha256": "11aeb4ffb529ce7d0a93d926fc4ad9e2e7467c76a135448d0babcb3116ae4466"
+      "bytes": 1595,
+      "sha256": "25e609eb43cac3b43441022d68ef9a8cbb8d8f908394c55ebb003df742b0e9dc"
     }
   ]
 }

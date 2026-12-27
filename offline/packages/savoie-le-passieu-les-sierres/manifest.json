@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-passieu-les-sierres",
   "name": "Les Sierres from Le Passieu",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:22.482Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.862Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 220648,
+  "packageBytes": 220649,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79871,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Sierres from Le Passieu safety information",
       "url": "safety.json",
-      "bytes": 2029,
-      "sha256": "1ce2d13c337c55cd9d8ef64d939a8a617b3fd27f7e94c82b30ab7877534a979e"
+      "bytes": 2030,
+      "sha256": "96162321f89a76ff64cd3de166ac5235e4d93412fa73f25609c56da6c9798a1e"
     }
   ]
 }
