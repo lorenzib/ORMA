@@ -1,0 +1,22 @@
+// lead.js: lead code or proposed new line per Swiss walk (coordinator, 27 Dec). A code is only as wide as the rule; LINE = no code fits.
+'use strict';
+const T = 'On a lead', I = 'Al guinzaglio', L = (text, it) => ({ leadLine: { title: T, text, it: { title: I, text: it } } }), C = c => ({ leadRule: c });
+const GL = C('woods-along-their-edge-all-year-glarus-law'), LU = C('along-forest-from-1-april-31-july-lucerne-law'), LAW = C('cantonal-law'), NONE = C('none');
+const GLRES = L('In the woods, along their edge and in the federal reserve, all year: Glarus and federal law.', 'Nei boschi, lungo i loro margini e nella bandita federale, tutto l’anno: legge del Canton Glarona e legge federale.');
+const DAVOS = L('In the woods, all year: commune rule.', 'Nei boschi, tutto l’anno: regola del comune.');
+const by = (o, v, ids) => ids.forEach(i => { o[i] = v; }), R = {};
+by(R, GL, [8300061, 8300067, 8611377, 8611438, 8646879, 8646885, 11347294, 12360191, 12462101]);
+by(R, LU, [3589323, 3808649, 6662205, 7326144, 8601165]);
+by(R, LAW, [7749519, 7750813]);
+by(R, GLRES, [9765379, 12427602, 12345287, 12345289]);
+by(R, NONE, [8335331, 8336590, 11696942]);
+by(R, DAVOS, [9594181, 9594579]);
+R[943054] = L('In the Glarus woods and along their edge, all year: Glarus law. In the Mürtschen rest zone from 21 December to 30 April.', 'Nei boschi glaronesi e lungo i loro margini, tutto l’anno: legge del Canton Glarona. Nella zona di tranquillità Mürtschen dal 21 dicembre al 30 aprile.');
+R[11347309] = L('In the woods and along their edge, all year: Glarus law. In the Mittler Nüen rest zone from 21 December to 30 June.', 'Nei boschi e lungo i loro margini, tutto l’anno: legge del Canton Glarona. Nella zona di tranquillità Mittler Nüen dal 21 dicembre al 30 giugno.');
+R[8682698] = L('In the Glarus woods and along their edge, all year; on the Uri side, in the woods and within 50 m of them from 1 April to 31 July: cantonal law.', 'Nei boschi glaronesi e lungo i loro margini, tutto l’anno; sul lato urano, nei boschi ed entro 50 m da essi dal 1° aprile al 31 luglio: legge cantonale.');
+R[4835842] = L('On the Schwyz side, all year; on the Zug side, in the woods and along their edge from 1 April to 31 July: cantonal law.', 'Sul lato svittese, tutto l’anno; sul lato zughese, nei boschi e lungo i loro margini dal 1° aprile al 31 luglio: legge cantonale.');
+R[3914238] = L('In the protected moors, all year: Nidwalden law.', 'Nelle paludi protette, tutto l’anno: legge del Canton Nidvaldo.');
+R[8335237] = L('In the Got Davains wildlife rest zone: commune rule.', 'Nella zona di tranquillità per la fauna Got Davains: regola del comune.');
+R[17744576] = L('In the woods on the Trin side, and around the Crestasee baths: commune and site rules.', 'Nei boschi sul lato di Trin e intorno ai bagni del Crestasee: regole del comune e del luogo.');
+R[19714646] = L('In the woods and along their edge, in wildlife rest zones and on grazed land, all year: commune rule.', 'Nei boschi e lungo i loro margini, nelle zone di tranquillità per la fauna e sui terreni pascolati, tutto l’anno: regola del comune.');
+module.exports = R;

@@ -1,0 +1,2452 @@
+[
+ {
+  "id": "swiss-ober-murtschen-from-merlen",
+  "slug": "ober-murtschen-from-merlen",
+  "rel": "943054",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Merlen",
+  "to": "Ober Mürtschen",
+  "loop": false,
+  "km1": 5.62,
+  "km": 11.24,
+  "up1": 591,
+  "up": 603,
+  "e0": 1141,
+  "e1": 1722,
+  "emin": 1126,
+  "emax": 1722,
+  "timeMin": 277,
+  "lanePct": 0,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 5650,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Quarten",
+   "Glarus Nord"
+  ],
+  "cantons": [
+   "GL",
+   "SG"
+  ],
+  "start": {
+   "name": "Merlen",
+   "parking": true
+  },
+  "dest": {
+   "name": "Ober Mürtschen"
+  },
+  "valley": "Murgtal",
+  "valleyIt": "Murgtal",
+  "via": [
+   {
+    "name": "Gsponbachfall"
+   },
+   {
+    "name": "Mürtschenalp"
+   }
+  ],
+  "water": [],
+  "area": "Murgtal",
+  "overlap": 0,
+  "shade": 36,
+  "region": "CH-SG",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Blick auf den Mürtschenstock GL.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_Mürtschenstock_GL.jpg",
+   "creator": "PantaRhei",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-06-20 17:38:21",
+   "distance": 325,
+   "credit": "The Mürtschenstock above the pastures of Mürtschenalp",
+   "creditIt": "Il Mürtschenstock sopra i pascoli di Mürtschenalp",
+   "alt": "A steep grey rock mountain under clouds, with a stream, boulders and green alpine slopes in front",
+   "altIt": "Una ripida montagna di roccia grigia sotto le nuvole, con un ruscello, massi e verdi pendii alpini davanti"
+  },
+  "zones": [
+   [
+    "Mürtschen (Nr. 10.00)",
+    "21.12. - 30.04.",
+    "Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht"
+   ],
+   [
+    "Murgtal (Nr. 15.0)",
+    "15.12. bis Ende Skisaison.",
+    "Zutrittsverbot"
+   ]
+  ],
+  "seasonMonths": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "zone"
+ },
+ {
+  "id": "swiss-anzegg-from-luthern-bad",
+  "slug": "anzegg-from-luthern-bad",
+  "rel": "3589323",
+  "ref": null,
+  "osmName": "Luthernbad - Änzegg",
+  "op": "Luzerner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.52,
+  "km": 5.04,
+  "up1": 156,
+  "up": 166,
+  "e0": 876,
+  "e1": 1022,
+  "emin": 872,
+  "emax": 1023,
+  "timeMin": 102,
+  "lanePct": 2,
+  "trackPct": 98,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Luthern"
+  ],
+  "cantons": [
+   "LU"
+  ],
+  "start": {
+   "name": "Luthern Bad",
+   "parking": true,
+   "stopEn": "The bus stop “Luthern Bad, Dreilindenplatz” is here.",
+   "stopIt": "La fermata dell’autobus “Luthern Bad, Dreilindenplatz” è qui."
+  },
+  "dest": {
+   "name": "Änzegg"
+  },
+  "valley": "Luthern valley",
+  "valleyIt": "valle della Luthern",
+  "via": [
+   {
+    "name": "Ober-Niespel"
+   }
+  ],
+  "water": [],
+  "area": "Napf – Luthern",
+  "overlap": 0,
+  "shade": 42,
+  "region": "CH-LU",
+  "startWhy": "Start checked on the official map: official stop Luthern Bad, Dreilindenplatz, 18 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Badneuhaus-Steg über die Luthere, Luthern Bad LU 20230902-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Badneuhaus-Steg_über_die_Luthere,_Luthern_Bad_LU_20230902-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2023-09-02 15:57:27",
+   "distance": 412,
+   "credit": "The wooden footbridge over the Luthern at Badneuhaus, near the start",
+   "creditIt": "La passerella di legno sulla Luthern a Badneuhaus, vicino alla partenza",
+   "alt": "A narrow wooden footbridge with log railings leading through green bushes",
+   "altIt": "Una stretta passerella di legno con parapetti di tronchi tra cespugli verdi"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-gmeinalp-from-holl",
+  "slug": "gmeinalp-from-holl",
+  "rel": "3808649",
+  "ref": null,
+  "osmName": "Hapfig - Paradisli",
+  "op": "Luzerner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.79,
+  "km": 5.58,
+  "up1": 233,
+  "up": 233,
+  "e0": 775,
+  "e1": 1010,
+  "emin": 775,
+  "emax": 1010,
+  "timeMin": 121,
+  "lanePct": 7,
+  "trackPct": 89,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Hergiswil bei Willisau"
+  ],
+  "cantons": [
+   "LU"
+  ],
+  "start": {
+   "name": "Höll",
+   "parking": true
+  },
+  "dest": {
+   "name": "Gmeinalp"
+  },
+  "valley": "Enziwigger valley",
+  "valleyIt": "valle dell’Enziwigger",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Napf – Hergiswil",
+  "overlap": 0,
+  "shade": 61,
+  "region": "CH-LU",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Waldegg-Brücke über die Enziwigger, Hergiswil bei Willisau LU 20210811-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Waldegg-Brücke_über_die_Enziwigger,_Hergiswil_bei_Willisau_LU_20210811-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-08-11 11:21:30",
+   "distance": 12,
+   "credit": "The Enziwigger stream under the Waldegg bridge, near the start",
+   "creditIt": "Il torrente Enziwigger sotto il ponte Waldegg, vicino alla partenza",
+   "alt": "A clear shallow stream running under a low stone bridge at the edge of a wood",
+   "altIt": "Un torrente limpido e basso che scorre sotto un ponte di pietra ai margini di un bosco"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-alphutte-tritt-from-grund",
+  "slug": "alphutte-tritt-from-grund",
+  "rel": "3914238",
+  "ref": null,
+  "osmName": "Tritthütte - Cholstrasse",
+  "op": "Schwyzer Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 4.34,
+  "km": 8.68,
+  "up1": 585,
+  "up": 596,
+  "e0": 995,
+  "e1": 1571,
+  "emin": 995,
+  "emax": 1571,
+  "timeMin": 256,
+  "lanePct": 2,
+  "trackPct": 89,
+  "mainm": 0,
+  "t2m": 616,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Emmetten"
+  ],
+  "cantons": [
+   "NW"
+  ],
+  "start": {
+   "name": "Grund",
+   "parking": true
+  },
+  "dest": {
+   "name": "Alphütte Tritt"
+  },
+  "valley": "Choltal",
+  "valleyIt": "Choltal",
+  "via": [
+   {
+    "name": "Unterst Hütte"
+   }
+  ],
+  "water": [],
+  "area": "Emmetten – Niederbauen",
+  "overlap": 0,
+  "shade": 38,
+  "region": "CH-NW",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Niederbauen – Seeliboden – Schwalmis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niederbauen_–_Seeliboden_–_Schwalmis.jpg",
+   "creator": "Arkelin",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "2024-08-11",
+   "distance": 2,
+   "credit": "Pastures and rock ridges on the Niederbauen side of the Choltal",
+   "creditIt": "Pascoli e creste rocciose sul lato del Niederbauen nella Choltal",
+   "alt": "Green pastures with a farm track and huts, dark conifers and a long grey rock ridge behind",
+   "altIt": "Pascoli verdi con una strada agricola e baite, abeti scuri e una lunga cresta di roccia grigia sullo sfondo"
+  },
+  "zones": [
+   [
+    "Scheidegg (Nr. 3.0)",
+    "15.12. - 15.06.",
+    "Zutrittsverbot"
+   ]
+  ],
+  "seasonMonths": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "zone"
+ },
+ {
+  "id": "swiss-wildspitz-from-halsegg",
+  "slug": "wildspitz-from-halsegg",
+  "rel": "4835842",
+  "ref": null,
+  "osmName": "Halsegg - Wildspitz",
+  "op": "Zuger Wanderwege",
+  "from": "Halsegg",
+  "to": "Wildspitz",
+  "loop": false,
+  "km1": 2.44,
+  "km": 4.88,
+  "up1": 284,
+  "up": 327,
+  "e0": 1321,
+  "e1": 1564,
+  "emin": 1321,
+  "emax": 1569,
+  "timeMin": 141,
+  "lanePct": 12,
+  "trackPct": 5,
+  "mainm": 0,
+  "t2m": 1411,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Sattel",
+   "Steinerberg",
+   "Unterägeri"
+  ],
+  "cantons": [
+   "SZ",
+   "ZG"
+  ],
+  "start": {
+   "name": "Halsegg",
+   "parking": true
+  },
+  "dest": {
+   "name": "Wildspitz"
+  },
+  "valley": "Rossberg",
+  "valleyIt": "Rossberg",
+  "via": [
+   {
+    "name": "Langmatt"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Rossberg – Wildspitz",
+  "overlap": 0,
+  "shade": 32,
+  "region": "CH-SZ",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Panoramic view from the Wildspitz - panoramio (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_from_the_Wildspitz_-_panoramio_(3).jpg",
+   "creator": "Björn S.",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "Taken on 18 May 2014",
+   "distance": 3,
+   "credit": "The view south from the slopes of the Wildspitz (part of a wider panorama)",
+   "creditIt": "La vista verso sud dai pendii del Wildspitz (parte di un panorama più ampio)",
+   "alt": "A wide view over green meadows and a wooded valley to a lake and a long line of snowy mountains",
+   "altIt": "Un’ampia vista su prati verdi e una valle boscosa fino a un lago e a una lunga fila di montagne innevate",
+   "crop": "centre"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-chanzelsagen-from-hubeli",
+  "slug": "chanzelsagen-from-hubeli",
+  "rel": "6662205",
+  "ref": null,
+  "osmName": "Chanzelsagen - Hübeli",
+  "op": "Luzerner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 4.08,
+  "km": 8.16,
+  "up1": 202,
+  "up": 402,
+  "e0": 704,
+  "e1": 708,
+  "emin": 704,
+  "emax": 911,
+  "timeMin": 190,
+  "lanePct": 16,
+  "trackPct": 71,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Hergiswil bei Willisau"
+  ],
+  "cantons": [
+   "LU"
+  ],
+  "start": {
+   "name": "Hübeli",
+   "parking": false,
+   "stopEn": "The bus stop “Hübeli LU, Hintersagi” is here.",
+   "stopIt": "La fermata dell’autobus “Hübeli LU, Hintersagi” è qui."
+  },
+  "dest": {
+   "name": "Chanzelsagen"
+  },
+  "valley": "Enziwigger valley",
+  "valleyIt": "valle dell’Enziwigger",
+  "via": [
+   {
+    "name": "Opfersei"
+   },
+   {
+    "name": "Seeblenschür"
+   },
+   {
+    "name": "Ober-Fluh"
+   }
+  ],
+  "water": [],
+  "area": "Napf – Hergiswil",
+  "overlap": 0,
+  "shade": 23,
+  "region": "CH-LU",
+  "startWhy": "Start checked on the official map: official stop Hübeli LU, Hintersagi, 3 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Sagiacher-Brücke über die Enziwigger, Hergiswil bei Willisau LU 20210811-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sagiacher-Brücke_über_die_Enziwigger,_Hergiswil_bei_Willisau_LU_20210811-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-08-11 12:11:17",
+   "distance": 9,
+   "credit": "The Sagiacher bridge over the Enziwigger at Hübeli, by the start",
+   "creditIt": "Il ponte Sagiacher sull’Enziwigger a Hübeli, alla partenza",
+   "alt": "An arched stone bridge over a small stream, with bushes and conifers behind",
+   "altIt": "Un ponte di pietra ad arco su un piccolo torrente, con cespugli e abeti sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-menzberg-from-gutenegg",
+  "slug": "menzberg-from-gutenegg",
+  "rel": "7326144",
+  "ref": null,
+  "osmName": "Menzberg - Gutenegg",
+  "op": "Luzerner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 2.3,
+  "km": 4.6,
+  "up1": 126,
+  "up": 197,
+  "e0": 971,
+  "e1": 1023,
+  "emin": 897,
+  "emax": 1023,
+  "timeMin": 101,
+  "lanePct": 18,
+  "trackPct": 51,
+  "mainm": 150,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Menznau"
+  ],
+  "cantons": [
+   "LU"
+  ],
+  "start": {
+   "name": "Gutenegg",
+   "parking": false,
+   "stopEn": "The bus stop “Menzberg, Gutenegg” is about 150 m away.",
+   "stopIt": "La fermata dell’autobus “Menzberg, Gutenegg” è a circa 150 m."
+  },
+  "dest": {
+   "name": "Menzberg"
+  },
+  "valley": "Napf hills",
+  "valleyIt": "colline del Napf",
+  "via": [
+   {
+    "name": "Chorb"
+   },
+   {
+    "name": "Ankeschwändi"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Napf – Menzberg",
+  "overlap": 0,
+  "shade": 22,
+  "region": "CH-LU",
+  "startWhy": "Start checked on the official map: official stop Menzberg, Gutenegg, 150 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Nebelmeer (91450691).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nebelmeer_(91450691).jpeg",
+   "creator": "Dario Stalder",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "30 November 2014, 16:20:48",
+   "distance": 0,
+   "credit": "A sea of fog below Menzberg, with the Alps on the horizon",
+   "creditIt": "Un mare di nebbia sotto Menzberg, con le Alpi all’orizzonte",
+   "alt": "A sea of fog at dusk with one dark hilltop and a few trees showing, and mountains far behind",
+   "altIt": "Un mare di nebbia al crepuscolo da cui spuntano la cima scura di una collina e qualche albero, con le montagne in lontananza"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-schwandi-from-rigi-staffel",
+  "slug": "schwandi-from-rigi-staffel",
+  "rel": "7749519",
+  "ref": null,
+  "osmName": "Schwändi-Rigi Staffel",
+  "op": "Schwyzer Wanderwege",
+  "from": "Schwändi",
+  "to": "Rigi Staffel",
+  "loop": false,
+  "km1": 2.35,
+  "km": 4.7,
+  "up1": 78,
+  "up": 281,
+  "e0": 1605,
+  "e1": 1479,
+  "emin": 1479,
+  "emax": 1653,
+  "timeMin": 125,
+  "lanePct": 2,
+  "trackPct": 71,
+  "mainm": 0,
+  "t2m": 934,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Arth"
+  ],
+  "cantons": [
+   "SZ"
+  ],
+  "start": {
+   "name": "Rigi Staffel",
+   "parking": false,
+   "stopEn": "Rigi Staffel is car-free: come up on the Rigi railway, which stops here.",
+   "stopIt": "Rigi Staffel è senza auto: si sale con la ferrovia del Rigi, che ferma qui."
+  },
+  "dest": {
+   "name": "Schwändi"
+  },
+  "valley": "Rigi",
+  "valleyIt": "Rigi",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Rigi",
+  "overlap": 0,
+  "shade": 21,
+  "region": "CH-SZ",
+  "startWhy": "Start reached by the Rigi railway (car-free resort).",
+  "photo": {
+   "platform": "commons",
+   "file": "Aussicht vom Staffel - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aussicht_vom_Staffel_-_panoramio.jpg",
+   "creator": "pyraniton",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "Taken on 12 December 2004",
+   "distance": 67,
+   "credit": "The view from Rigi Staffel towards the snowy Alps",
+   "creditIt": "La vista da Rigi Staffel verso le Alpi innevate",
+   "alt": "Brown autumn slopes with conifers in front of a long chain of snowy mountains",
+   "altIt": "Pendii autunnali bruni con abeti davanti a una lunga catena di montagne innevate"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-dachli-from-krabel",
+  "slug": "dachli-from-krabel",
+  "rel": "7750813",
+  "ref": null,
+  "osmName": "Dächli-Kräbel",
+  "op": "Schwyzer Wanderwege",
+  "from": "Dächli",
+  "to": "Kräbel",
+  "loop": false,
+  "km1": 1.8,
+  "km": 3.6,
+  "up1": 180,
+  "up": 198,
+  "e0": 764,
+  "e1": 929,
+  "emin": 764,
+  "emax": 929,
+  "timeMin": 90,
+  "lanePct": 0,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 1809,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Arth"
+  ],
+  "cantons": [
+   "SZ"
+  ],
+  "start": {
+   "name": "Kräbel",
+   "parking": true,
+   "stopEn": "The train stop “Kräbel” is here.",
+   "stopIt": "La fermata del treno “Kräbel” è qui."
+  },
+  "dest": {
+   "name": "Dächli"
+  },
+  "valley": "Rigi",
+  "valleyIt": "Rigi",
+  "via": [],
+  "water": [],
+  "area": "Rigi – Goldau",
+  "overlap": 0,
+  "shade": 80,
+  "region": "CH-SZ",
+  "startWhy": "Start checked on the official map: official stop Kräbel, 8 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "20240906.Arth-Rigi-Bahn.-026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20240906.Arth-Rigi-Bahn.-026.jpg",
+   "creator": "Bybbisch94",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "2024-09-06 10:20:17",
+   "distance": 65,
+   "credit": "Sheep on a meadow at the edge of the woods near Kräbel",
+   "creditIt": "Pecore su un prato ai margini del bosco vicino a Kräbel",
+   "alt": "A few white sheep grazing on a green slope below a dense broadleaf wood",
+   "altIt": "Alcune pecore bianche al pascolo su un pendio verde sotto un fitto bosco di latifoglie"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-turliboden-from-moos",
+  "slug": "turliboden-from-moos",
+  "rel": "8300061",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Moos",
+  "to": "Türliboden",
+  "loop": false,
+  "km1": 3.59,
+  "km": 7.18,
+  "up1": 466,
+  "up": 466,
+  "e0": 1088,
+  "e1": 1554,
+  "emin": 1088,
+  "emax": 1554,
+  "timeMin": 203,
+  "lanePct": 0,
+  "trackPct": 95,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Glarus"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Moos",
+   "parking": true,
+   "stopEn": "The bus stop “Klöntal, Schwändeli” is about 250 m away.",
+   "stopIt": "La fermata dell’autobus “Klöntal, Schwändeli” è a circa 250 m."
+  },
+  "dest": {
+   "name": "Türliboden"
+  },
+  "valley": "Klöntal",
+  "valleyIt": "Klöntal",
+  "via": [
+   {
+    "name": "Ratlis"
+   },
+   {
+    "name": "Chängel"
+   }
+  ],
+  "water": [],
+  "area": "Klöntal",
+  "overlap": 0,
+  "shade": 21,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Klöntal, Schwändeli, 260 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Klöntalersee im Winter - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Klöntalersee_im_Winter_-_panoramio.jpg",
+   "creator": "pyraniton",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "Taken on 20 December 2003",
+   "distance": 165,
+   "credit": "The Klöntalersee in winter, seen from the road just below the start",
+   "creditIt": "Il Klöntalersee in inverno, visto dalla strada poco sotto la partenza",
+   "alt": "A dark mountain lake between snowy slopes, below a high striped rock face",
+   "altIt": "Un lago di montagna scuro tra pendii innevati, sotto un’alta parete di roccia a strati"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-hinter-saggberg-from-weiden",
+  "slug": "hinter-saggberg-from-weiden",
+  "rel": "8300067",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Weiden",
+  "to": "Hinter Saggberg",
+  "loop": false,
+  "km1": 1.76,
+  "km": 3.52,
+  "up1": 199,
+  "up": 199,
+  "e0": 853,
+  "e1": 1052,
+  "emin": 853,
+  "emax": 1053,
+  "timeMin": 90,
+  "lanePct": 32,
+  "trackPct": 7,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Glarus"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Weiden",
+   "parking": true,
+   "stopEn": "The bus stop “Klöntal, Rhodannenberg” is about 250 m away.",
+   "stopIt": "La fermata dell’autobus “Klöntal, Rhodannenberg” è a circa 250 m."
+  },
+  "dest": {
+   "name": "Hinter Saggberg"
+  },
+  "valley": "Klöntal",
+  "valleyIt": "Klöntal",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Klöntal",
+  "overlap": 0,
+  "shade": 71,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Klöntal, Rhodannenberg, 247 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Klöntaler See - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Klöntaler_See_-_panoramio.jpg",
+   "creator": "Josef Künzli",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "Taken on 24 June 2006",
+   "distance": 16,
+   "credit": "The Klöntalersee through the trees, on the way up from Weiden",
+   "creditIt": "Il Klöntalersee tra gli alberi, salendo da Weiden",
+   "alt": "A turquoise lake behind green trees, with a steep wooded mountain on the far shore",
+   "altIt": "Un lago turchese dietro alberi verdi, con una ripida montagna boscosa sulla riva opposta"
+  },
+  "zones": [],
+  "seasonMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "closure"
+ },
+ {
+  "id": "swiss-plaun-sulla-sesa-from-alvaneu-dorf",
+  "slug": "plaun-sulla-sesa-from-alvaneu-dorf",
+  "rel": "8335237",
+  "ref": null,
+  "osmName": null,
+  "op": "BAW Bündner Wanderwege",
+  "from": "Alvaneu",
+  "to": "Plaun sulla Sesa",
+  "loop": false,
+  "km1": 2.19,
+  "km": 4.38,
+  "up1": 329,
+  "up": 329,
+  "e0": 1181,
+  "e1": 1514,
+  "emin": 1181,
+  "emax": 1514,
+  "timeMin": 138,
+  "lanePct": 23,
+  "trackPct": 15,
+  "mainm": 0,
+  "t2m": 1141,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Albula/Alvra"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Alvaneu Dorf",
+   "parking": true,
+   "stopEn": "The bus stop “Alvaneu Dorf, Dorfplatz” is about 50 m away.",
+   "stopIt": "La fermata dell’autobus “Alvaneu Dorf, Dorfplatz” è a circa 50 m."
+  },
+  "dest": {
+   "name": "Plaun sulla Sesa"
+  },
+  "valley": "Albula valley",
+  "valleyIt": "valle dell’Albula",
+  "via": [],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Albula – Alvaneu",
+  "overlap": 0,
+  "shade": 44,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Alvaneu Dorf, Dorfplatz, 56 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Alvaneu-Dorf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alvaneu-Dorf.jpg",
+   "creator": "Debianux",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008-07-23",
+   "distance": 42,
+   "credit": "Alvaneu Dorf and its church, seen from the slope above",
+   "creditIt": "Alvaneu Dorf e la sua chiesa, visti dal pendio sopra il paese",
+   "alt": "A village of white houses around a church with a pointed spire, with steep wooded mountains behind",
+   "altIt": "Un paese di case bianche attorno a una chiesa con il campanile a punta, con ripide montagne boscose sullo sfondo"
+  },
+  "zones": [
+   [
+    "Got Davains (Nr. 6.0)",
+    "20.12. - 30.04.",
+    "Zutrittsverbot, durchqueren auf eingezeichnetem Weg gestattet"
+   ]
+  ],
+  "seasonMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "zone"
+ },
+ {
+  "id": "swiss-landwasserviadukt-from-alvaneu-bad",
+  "slug": "landwasserviadukt-from-alvaneu-bad",
+  "rel": "8335331",
+  "ref": null,
+  "osmName": null,
+  "op": "BAW Bündner Wanderwege",
+  "from": "Alvaneu Bad",
+  "to": "Landwasserviadukt",
+  "loop": false,
+  "km1": 3.13,
+  "km": 6.26,
+  "up1": 86,
+  "up": 139,
+  "e0": 957,
+  "e1": 990,
+  "emin": 957,
+  "emax": 1016,
+  "timeMin": 116,
+  "lanePct": 10,
+  "trackPct": 56,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Albula/Alvra",
+   "Schmitten (GR)",
+   "Bergün Filisur"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Alvaneu Bad",
+   "parking": true,
+   "stopEn": "The bus stop “Alvaneu Bad, Dorfplatz” is here.",
+   "stopIt": "La fermata dell’autobus “Alvaneu Bad, Dorfplatz” è qui."
+  },
+  "dest": {
+   "name": "Landwasserviadukt"
+  },
+  "valley": "Albula valley",
+  "valleyIt": "valle dell’Albula",
+  "via": [],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Albula – Landwasser",
+  "overlap": 0,
+  "shade": 19,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Alvaneu Bad, Dorfplatz, 6 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Landwasserviadukt über das Landwasser, Filisur GR – Schmitten GR 20230819-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Landwasserviadukt_über_das_Landwasser,_Filisur_GR_–_Schmitten_GR_20230819-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2023-08-19 14:00:28",
+   "distance": 3,
+   "credit": "The Landwasser Viaduct from below, at the turning point",
+   "creditIt": "Il viadotto Landwasser visto dal basso, al punto in cui si torna indietro",
+   "alt": "A red train crossing a tall curved stone viaduct that runs into a rock wall",
+   "altIt": "Un treno rosso attraversa un alto viadotto curvo di pietra che entra in una parete di roccia"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-zinols-from-surava",
+  "slug": "zinols-from-surava",
+  "rel": "8336590",
+  "ref": null,
+  "osmName": null,
+  "op": "BAW Bündner Wanderwege",
+  "from": "Surava",
+  "to": "Zinols",
+  "loop": false,
+  "km1": 4.7,
+  "km": 9.4,
+  "up1": 59,
+  "up": 64,
+  "e0": 908,
+  "e1": 958,
+  "emin": 896,
+  "emax": 958,
+  "timeMin": 151,
+  "lanePct": 9,
+  "trackPct": 76,
+  "mainm": 45,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Albula/Alvra",
+   "Bergün Filisur"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Surava",
+   "parking": true,
+   "stopEn": "The bus stop “Surava, Dorf” is here.",
+   "stopIt": "La fermata dell’autobus “Surava, Dorf” è qui."
+  },
+  "dest": {
+   "name": "Zinols"
+  },
+  "valley": "Albula valley",
+  "valleyIt": "valle dell’Albula",
+  "via": [
+   {
+    "name": "Plan la Rezgia"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Albula – Surava",
+  "overlap": 0,
+  "shade": 49,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Surava, Dorf, 12 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Niebel Brücke über die Albula, Surava GR 20190817-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niebel_Brücke_über_die_Albula,_Surava_GR_20190817-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2019-08-17 16:19:07",
+   "distance": 4,
+   "credit": "The Niebel bridge over the Albula at Surava",
+   "creditIt": "Il ponte Niebel sull’Albula a Surava",
+   "alt": "A wooden bridge over a fast blue-green river, with yellow flowers on the bank",
+   "altIt": "Un ponte di legno su un fiume veloce verde-azzurro, con fiori gialli sulla riva"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-chraje-from-eigenthal",
+  "slug": "chraje-from-eigenthal",
+  "rel": "8601165",
+  "ref": null,
+  "osmName": "Eigenthal - Chräje",
+  "op": "Luzerner Wanderwege",
+  "from": null,
+  "to": null,
+  "loop": false,
+  "km1": 1.85,
+  "km": 3.7,
+  "up1": 0,
+  "up": 147,
+  "e0": 1016,
+  "e1": 866,
+  "emin": 866,
+  "emax": 1016,
+  "timeMin": 79,
+  "lanePct": 0,
+  "trackPct": 100,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Schwarzenberg"
+  ],
+  "cantons": [
+   "LU"
+  ],
+  "start": {
+   "name": "Eigenthal",
+   "parking": true,
+   "stopEn": "The bus stop “Eigenthal, Eigenthalerhof” is here.",
+   "stopIt": "La fermata dell’autobus “Eigenthal, Eigenthalerhof” è qui."
+  },
+  "dest": {
+   "name": "Chräje"
+  },
+  "valley": "Eigenthal",
+  "valleyIt": "Eigenthal",
+  "via": [
+   {
+    "name": "Guberwald"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Pilatus – Eigenthal",
+  "overlap": 0,
+  "shade": 55,
+  "region": "CH-LU",
+  "startWhy": "Start checked on the official map: official stop Eigenthal, Eigenthalerhof, 3 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Threshold In Stream (254914669).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Threshold_In_Stream_(254914669).jpeg",
+   "creator": "David Lienhard",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "11 April 2018, 17:37:48 (UTC)",
+   "distance": 40,
+   "credit": "A small waterfall in the woods near Eigenthal",
+   "creditIt": "Una piccola cascata nel bosco vicino a Eigenthal",
+   "alt": "A small stream falling between mossy rocks and fallen leaves into a pool",
+   "altIt": "Un ruscello che cade tra rocce muschiose e foglie secche in una pozza"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-chlustalden-from-steppelbrucke",
+  "slug": "chlustalden-from-steppelbrucke",
+  "rel": "8611377",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Steppelbrücke",
+  "to": "Chlüstalden",
+  "loop": false,
+  "km1": 2.4,
+  "km": 4.8,
+  "up1": 207,
+  "up": 207,
+  "e0": 855,
+  "e1": 1062,
+  "emin": 855,
+  "emax": 1062,
+  "timeMin": 105,
+  "lanePct": 48,
+  "trackPct": 52,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Glarus"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Steppelbrücke",
+   "parking": true,
+   "stopEn": "The bus stop “Klöntal, Plätz” is about 150 m away.",
+   "stopIt": "La fermata dell’autobus “Klöntal, Plätz” è a circa 150 m."
+  },
+  "dest": {
+   "name": "Chlüstalden"
+  },
+  "valley": "Klöntal",
+  "valleyIt": "Klöntal",
+  "via": [
+   {
+    "name": "Chlüstaldenstutz"
+   }
+  ],
+  "water": [],
+  "area": "Klöntal",
+  "overlap": 0,
+  "shade": 59,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Klöntal, Plätz, 145 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Klöntalersee - panoramio (91).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Klöntalersee_-_panoramio_(91).jpg",
+   "creator": "Patrick Nouhailler's…",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "Taken on 20 August 2013",
+   "distance": 41,
+   "credit": "Meadows and huts at the head of the Klöntal, near the Steppelbrücke",
+   "creditIt": "Prati e baite in fondo alla Klöntal, vicino alla Steppelbrücke",
+   "alt": "A gravel lane across a meadow to wooden huts and conifers, with sunlit rock walls above",
+   "altIt": "Una stradina sterrata tra i prati verso baite di legno e abeti, con pareti di roccia al sole in alto"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-chlustalden-from-richisau",
+  "slug": "chlustalden-from-richisau",
+  "rel": "8611438",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Richisau",
+  "to": "Chlüstalden",
+  "loop": false,
+  "km1": 2.25,
+  "km": 4.5,
+  "up1": 92,
+  "up": 227,
+  "e0": 1101,
+  "e1": 1063,
+  "emin": 1050,
+  "emax": 1148,
+  "timeMin": 106,
+  "lanePct": 0,
+  "trackPct": 16,
+  "mainm": 0,
+  "t2m": 1907,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Richisau",
+   "parking": true,
+   "stopEn": "The bus stop “Klöntal, Richisau” is here.",
+   "stopIt": "La fermata dell’autobus “Klöntal, Richisau” è qui."
+  },
+  "dest": {
+   "name": "Chlüstalden"
+  },
+  "valley": "Klöntal",
+  "valleyIt": "Klöntal",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Klöntal",
+  "overlap": 0,
+  "shade": 57,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Klöntal, Richisau, 3 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "From Klöntal to Schwyz via Muotathal - panoramio (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:From_Klöntal_to_Schwyz_via_Muotathal_-_panoramio_(2).jpg",
+   "creator": "Patrick Nouhailler's…",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "Taken on 19 August 2013",
+   "distance": 172,
+   "credit": "The open meadows of Richisau, near the start",
+   "creditIt": "I prati aperti di Richisau, vicino alla partenza",
+   "alt": "A wide flat green meadow between steep wooded slopes, with low clouds over the mountains",
+   "altIt": "Un ampio prato verde e pianeggiante tra ripidi pendii boscosi, con nuvole basse sulle montagne"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-chreuelberg-from-mattlaui",
+  "slug": "chreuelberg-from-mattlaui",
+  "rel": "8646879",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Mattlaui",
+  "to": "Chreuelberg",
+  "loop": false,
+  "km1": 2.72,
+  "km": 5.44,
+  "up1": 534,
+  "up": 552,
+  "e0": 802,
+  "e1": 1320,
+  "emin": 802,
+  "emax": 1334,
+  "timeMin": 217,
+  "lanePct": 0,
+  "trackPct": 15,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus Süd"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Mattlaui",
+   "parking": true,
+   "stopEn": "The bus stop “Engi, Landesplattenberg” is about 100 m away.",
+   "stopIt": "La fermata dell’autobus “Engi, Landesplattenberg” è a circa 100 m."
+  },
+  "dest": {
+   "name": "Chreuelberg"
+  },
+  "valley": "Sernftal",
+  "valleyIt": "Sernftal",
+  "via": [
+   {
+    "name": "Alten Ächer"
+   }
+  ],
+  "water": [],
+  "area": "Sernftal – Engi",
+  "overlap": 0,
+  "shade": 63,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Engi, Landesplattenberg, 96 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Mattlaui-Brücke über den Sernf, Engi GL 20230911-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mattlaui-Brücke_über_den_Sernf,_Engi_GL_20230911-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2023-09-11 13:02:08",
+   "distance": 29,
+   "credit": "The Mattlaui bridge over the Sernf, at the start",
+   "creditIt": "Il ponte Mattlaui sul Sernf, alla partenza",
+   "alt": "A gravel lane over a small bridge with metal railings, leading into green woods",
+   "altIt": "Una stradina sterrata su un piccolo ponte con ringhiere di metallo, verso un bosco verde"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-schwandi-from-matt",
+  "slug": "schwandi-from-matt",
+  "rel": "8646885",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Matt Station",
+  "to": "Schwändi",
+  "loop": false,
+  "km1": 3.37,
+  "km": 6.74,
+  "up1": 93,
+  "up": 93,
+  "e0": 846,
+  "e1": 936,
+  "emin": 842,
+  "emax": 940,
+  "timeMin": 116,
+  "lanePct": 21,
+  "trackPct": 45,
+  "mainm": 75,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Glarus Süd"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Matt",
+   "parking": true,
+   "stopEn": "The bus stop “Matt, Station” is here.",
+   "stopIt": "La fermata dell’autobus “Matt, Station” è qui."
+  },
+  "dest": {
+   "name": "Schwändi"
+  },
+  "valley": "Sernftal",
+  "valleyIt": "Sernftal",
+  "via": [
+   {
+    "name": "Brittern"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Sernftal – Matt",
+  "overlap": 0,
+  "shade": 6,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Matt, Station, 5 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Fussgänger-Brücke über den Sernf, Matt GL 20230911-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fussgänger-Brücke_über_den_Sernf,_Matt_GL_20230911-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2023-09-11 11:42:02",
+   "distance": 2,
+   "credit": "A footbridge over the Sernf on the way from Matt to Schwändi",
+   "creditIt": "Una passerella sul Sernf tra Matt e Schwändi",
+   "alt": "A narrow hanging footbridge with a wooden gate and frame over a stony river",
+   "altIt": "Una stretta passerella sospesa con cancello e telaio di legno su un fiume sassoso"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-gubel-from-brulaui",
+  "slug": "gubel-from-brulaui",
+  "rel": "8682698",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Gubel",
+  "to": "Brulaui",
+  "loop": false,
+  "km1": 1.72,
+  "km": 3.44,
+  "up1": 85,
+  "up": 114,
+  "e0": 1261,
+  "e1": 1315,
+  "emin": 1258,
+  "emax": 1340,
+  "timeMin": 70,
+  "lanePct": 5,
+  "trackPct": 0,
+  "mainm": 30,
+  "t2m": 1547,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus Süd",
+   "Spiringen"
+  ],
+  "cantons": [
+   "GL",
+   "UR"
+  ],
+  "start": {
+   "name": "Brulaui",
+   "parking": true,
+   "stopEn": "The bus stop “Linthal, Frittern” is about 100 m away.",
+   "stopIt": "La fermata dell’autobus “Linthal, Frittern” è a circa 100 m."
+  },
+  "dest": {
+   "name": "Gubel"
+  },
+  "valley": "Urnerboden road",
+  "valleyIt": "strada dell’Urnerboden",
+  "via": [
+   {
+    "name": "Rietboden"
+   }
+  ],
+  "water": [],
+  "area": "Linthal – Urnerboden",
+  "overlap": 0,
+  "shade": 66,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Linthal, Frittern, 108 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Bächi Kamm2006.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bächi_Kamm2006.JPG",
+   "creator": "böhringer friedrich",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "date": "2008-07-15",
+   "distance": 8,
+   "credit": "The Bächi ridge near Linthal, seen from the walk",
+   "creditIt": "La cresta del Bächi presso Linthal, vista dal percorso",
+   "alt": "A jagged mountain ridge covered in snow above dark green slopes, under a deep blue sky",
+   "altIt": "Una cresta frastagliata coperta di neve sopra pendii verde scuro, sotto un cielo blu intenso"
+  },
+  "zones": [],
+  "seasonMonths": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "closure"
+ },
+ {
+  "id": "swiss-schonboden-from-davos-wiesen",
+  "slug": "schonboden-from-davos-wiesen",
+  "rel": "9594181",
+  "ref": null,
+  "osmName": null,
+  "op": "BAW Bündner Wanderwege",
+  "from": "Station Wiesen",
+  "to": "Schönboden",
+  "loop": false,
+  "km1": 3.37,
+  "km": 6.74,
+  "up1": 156,
+  "up": 303,
+  "e0": 1197,
+  "e1": 1204,
+  "emin": 1129,
+  "emax": 1249,
+  "timeMin": 150,
+  "lanePct": 3,
+  "trackPct": 6,
+  "mainm": 0,
+  "t2m": 15,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Davos",
+   "Bergün Filisur"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Davos Wiesen",
+   "parking": true,
+   "stopEn": "The train stop “Davos Wiesen” is here.",
+   "stopIt": "La fermata del treno “Davos Wiesen” è qui."
+  },
+  "dest": {
+   "name": "Schönboden"
+  },
+  "valley": "Landwasser valley",
+  "valleyIt": "valle del Landwasser",
+  "via": [
+   {
+    "name": "Wiesner Viadukt"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Davos – Wiesen",
+  "overlap": 0,
+  "shade": 73,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Davos Wiesen, 33 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Wiesener Viadukt nordost.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wiesener_Viadukt_nordost.jpg",
+   "creator": "Ikiwaner",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-07-30",
+   "distance": 18,
+   "credit": "The stone arches of the Wiesen Viaduct, beside the path",
+   "creditIt": "Gli archi di pietra del viadotto di Wiesen, accanto al sentiero",
+   "alt": "A long stone railway viaduct with tall arches, seen from below among trees",
+   "altIt": "Un lungo viadotto ferroviario di pietra con alti archi, visto dal basso tra gli alberi"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-leidboden-from-davos-wiesen",
+  "slug": "leidboden-from-davos-wiesen",
+  "rel": "9594579",
+  "ref": null,
+  "osmName": null,
+  "op": "BAW Bündner Wanderwege",
+  "from": "Station Wiesen",
+  "to": "Leidboden",
+  "loop": false,
+  "km1": 1.76,
+  "km": 3.52,
+  "up1": 13,
+  "up": 123,
+  "e0": 1197,
+  "e1": 1102,
+  "emin": 1085,
+  "emax": 1197,
+  "timeMin": 72,
+  "lanePct": 4,
+  "trackPct": 60,
+  "mainm": 0,
+  "t2m": 1657,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Davos"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Davos Wiesen",
+   "parking": true,
+   "stopEn": "The train stop “Davos Wiesen” is here.",
+   "stopIt": "La fermata del treno “Davos Wiesen” è qui."
+  },
+  "dest": {
+   "name": "Leidboden"
+  },
+  "valley": "Landwasser valley",
+  "valleyIt": "valle del Landwasser",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Davos – Wiesen",
+  "overlap": 0,
+  "shade": 75,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Davos Wiesen, 33 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Wiesener Viadukt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wiesener_Viadukt.jpg",
+   "creator": "Ikiwaner",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-07-30",
+   "distance": 30,
+   "credit": "The Wiesen Viaduct from the north side, near the path",
+   "creditIt": "Il viadotto di Wiesen dal lato nord, vicino al sentiero",
+   "alt": "A stone railway viaduct with one very wide arch over a deep wooded gorge",
+   "altIt": "Un viadotto ferroviario di pietra con un arco molto ampio sopra una profonda gola boscosa"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-obersee-and-nafels-berg-loop",
+  "slug": "obersee-and-nafels-berg-loop",
+  "rel": "9765379",
+  "ref": null,
+  "osmName": "Ahornen-Rundweg",
+  "op": "Wanderland Schweiz",
+  "from": "Obersee",
+  "to": "Obersee",
+  "loop": true,
+  "km1": 10.56,
+  "km": 10.56,
+  "up1": 552,
+  "up": 552,
+  "e0": 992,
+  "e1": 992,
+  "emin": 984,
+  "emax": 1469,
+  "timeMin": 256,
+  "lanePct": 12,
+  "trackPct": 16,
+  "mainm": 60,
+  "t2m": 4605,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus Nord"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Obersee",
+   "parking": true
+  },
+  "dest": null,
+  "valley": "Oberseetal",
+  "valleyIt": "Oberseetal",
+  "via": [
+   {
+    "name": "Näfels Berg"
+   },
+   {
+    "name": "Vorderahornen"
+   },
+   {
+    "name": "Ällenboden"
+   },
+   {
+    "name": "Stafelbrücke"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Näfels – Obersee",
+  "overlap": 0,
+  "shade": 51,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Obersee. 2020-10-19 12-41-55.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obersee._2020-10-19_12-41-55.jpg",
+   "creator": "Shesmax",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-10-19 12:41:55",
+   "distance": 75,
+   "credit": "The Obersee in autumn, with the Brünnelistock behind",
+   "creditIt": "L’Obersee in autunno, con il Brünnelistock sullo sfondo",
+   "alt": "A still green lake between autumn woods, with a pointed rocky peak behind",
+   "altIt": "Un lago verde e calmo tra boschi autunnali, con una cima rocciosa appuntita sullo sfondo"
+  },
+  "zones": [],
+  "loopName": "Obersee and Näfels Berg loop",
+  "nameIt": "Anello dell’Obersee e di Näfels Berg"
+ },
+ {
+  "id": "swiss-obstock-from-facht",
+  "slug": "obstock-from-facht",
+  "rel": "11347294",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Facht",
+  "to": "Obstock",
+  "loop": false,
+  "km1": 1.82,
+  "km": 3.64,
+  "up1": 351,
+  "up": 351,
+  "e0": 562,
+  "e1": 916,
+  "emin": 562,
+  "emax": 916,
+  "timeMin": 140,
+  "lanePct": 21,
+  "trackPct": 1,
+  "mainm": 0,
+  "t2m": 1193,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus Nord"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Facht",
+   "parking": true
+  },
+  "dest": {
+   "name": "Obstock"
+  },
+  "valley": "Linth plain",
+  "valleyIt": "piana della Linth",
+  "via": [
+   {
+    "name": "Wändenwald"
+   }
+  ],
+  "water": [],
+  "area": "Mollis – Näfels",
+  "overlap": 0,
+  "shade": 57,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Näfels Oktober 2021.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Näfels_Oktober_2021.JPG",
+   "creator": "Adrian Michael",
+   "licence": "CC BY-SA 1.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+   "date": "2021-10-11",
+   "distance": 469,
+   "credit": "Näfels and its mountains, seen from the Mollis side near the walk",
+   "creditIt": "Näfels e le sue montagne, visti dal lato di Mollis vicino al percorso",
+   "alt": "A small town on a flat valley floor below steep wooded mountains, under a blue sky",
+   "altIt": "Una cittadina sul fondo piatto della valle sotto ripide montagne boscose, con il cielo azzurro"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-habergschwand-from-fronalp",
+  "slug": "habergschwand-from-fronalp",
+  "rel": "11347309",
+  "ref": null,
+  "osmName": "Schabziger Höhenweg",
+  "op": "Wanderland Schweiz",
+  "from": "Filzbach, Habergschwänd",
+  "to": "Mollig, Oberruestel",
+  "loop": false,
+  "km1": 7.19,
+  "km": 14.38,
+  "up1": 300,
+  "up": 708,
+  "e0": 1388,
+  "e1": 1278,
+  "emin": 1161,
+  "emax": 1435,
+  "timeMin": 334,
+  "lanePct": 22,
+  "trackPct": 19,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Glarus Nord"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Fronalp",
+   "parking": true
+  },
+  "dest": {
+   "name": "Habergschwänd"
+  },
+  "valley": "Kerenzerberg",
+  "valleyIt": "Kerenzerberg",
+  "via": [
+   {
+    "name": "Mullern"
+   },
+   {
+    "name": "Sattelboden"
+   },
+   {
+    "name": "Mittlere Nüenalp"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Kerenzerberg – Fronalp",
+  "overlap": 0,
+  "shade": 42,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "CH Crepuscular rays Oberseetal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CH_Crepuscular_rays_Oberseetal.jpg",
+   "creator": "Daniel Schwen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2007-07-28",
+   "distance": 4,
+   "credit": "Sun rays over the Oberseetal, seen from the path near Mullern",
+   "creditIt": "Raggi di sole sull’Oberseetal, visti dal sentiero vicino a Mullern",
+   "alt": "Rays of sunlight falling into a dark wooded valley with pointed mountains behind",
+   "altIt": "Raggi di sole che scendono in una valle scura e boscosa con montagne appuntite sullo sfondo"
+  },
+  "zones": [
+   [
+    "Mittler Nüen (Nr. 19.00)",
+    "21.12. - 30.06.",
+    "Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht"
+   ]
+  ],
+  "seasonMonths": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "zone"
+ },
+ {
+  "id": "swiss-riom-from-lai-barnagn",
+  "slug": "riom-from-lai-barnagn",
+  "rel": "11696942",
+  "ref": null,
+  "osmName": "Savognin Lai Barnagn - Riom",
+  "op": "BAW",
+  "from": "Savognin Lai Barnagn",
+  "to": "Riom",
+  "loop": false,
+  "km1": 1.7,
+  "km": 3.4,
+  "up1": 106,
+  "up": 117,
+  "e0": 1162,
+  "e1": 1258,
+  "emin": 1150,
+  "emax": 1258,
+  "timeMin": 70,
+  "lanePct": 12,
+  "trackPct": 65,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Surses"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Lai Barnagn",
+   "parking": true,
+   "stopEn": "The bus stop “Savognin (Talstation)” is about 200 m away.",
+   "stopIt": "La fermata dell’autobus “Savognin (Talstation)” è a circa 200 m."
+  },
+  "dest": {
+   "name": "Riom"
+  },
+  "valley": "Val Surses",
+  "valleyIt": "Val Surses",
+  "via": [
+   {
+    "name": "Crap Barnagn"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Val Surses – Savognin",
+  "overlap": 0,
+  "shade": 8,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Savognin (Talstation), 196 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Riom Brücke über die Julia, Savognin GR 20190828-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riom_Brücke_über_die_Julia,_Savognin_GR_20190828-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2019-08-28 17:45:41",
+   "distance": 10,
+   "credit": "The wooden Riom bridge over the Gelgia, on the walk",
+   "creditIt": "Il ponte di legno di Riom sulla Gelgia, lungo il percorso",
+   "alt": "A wooden bridge over a clear turquoise river, with wild flowers on the bank",
+   "altIt": "Un ponte di legno su un fiume turchese e limpido, con fiori selvatici sulla riva"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-bergli-unter-stafel-from-chnu",
+  "slug": "bergli-unter-stafel-from-chnu",
+  "rel": "12345287",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Chnü",
+  "to": "Bergli Unter Stafel",
+  "loop": false,
+  "km1": 1.48,
+  "km": 2.96,
+  "up1": 451,
+  "up": 451,
+  "e0": 904,
+  "e1": 1356,
+  "emin": 904,
+  "emax": 1356,
+  "timeMin": 167,
+  "lanePct": 0,
+  "trackPct": 44,
+  "mainm": 0,
+  "t2m": 825,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus Süd"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Chnü",
+   "parking": false,
+   "stopEn": "The bus stop “Matt, Brummbach” is about 350 m away.",
+   "stopIt": "La fermata dell’autobus “Matt, Brummbach” è a circa 350 m."
+  },
+  "dest": {
+   "name": "Bergli Unter Stafel"
+  },
+  "valley": "Sernftal",
+  "valleyIt": "Sernftal",
+  "via": [
+   {
+    "name": "Stutz"
+   }
+  ],
+  "water": [],
+  "area": "Sernftal – Matt",
+  "overlap": 0,
+  "shade": 44,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Matt, Brummbach, 337 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Mündung des Berglibachs in den Sernf, Matt GL 20230911-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mündung_des_Berglibachs_in_den_Sernf,_Matt_GL_20230911-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2023-09-11 12:22:27",
+   "distance": 296,
+   "credit": "The Berglibach where it meets the Sernf, below the start",
+   "creditIt": "Il Berglibach dove si getta nel Sernf, sotto la partenza",
+   "alt": "A stream tumbling over grey boulders into a fast river, beside a wood",
+   "altIt": "Un torrente che scende tra massi grigi in un fiume veloce, accanto a un bosco"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-euschblanggen-from-chnu",
+  "slug": "euschblanggen-from-chnu",
+  "rel": "12345289",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Chnü",
+  "to": "Loch",
+  "loop": false,
+  "km1": 2.28,
+  "km": 4.56,
+  "up1": 461,
+  "up": 461,
+  "e0": 904,
+  "e1": 1369,
+  "emin": 904,
+  "emax": 1369,
+  "timeMin": 182,
+  "lanePct": 0,
+  "trackPct": 6,
+  "mainm": 0,
+  "t2m": 2144,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus Süd"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Chnü",
+   "parking": false,
+   "stopEn": "The bus stop “Matt, Brummbach” is about 350 m away.",
+   "stopIt": "La fermata dell’autobus “Matt, Brummbach” è a circa 350 m."
+  },
+  "dest": {
+   "name": "Euschblanggen"
+  },
+  "valley": "Sernftal",
+  "valleyIt": "Sernftal",
+  "via": [],
+  "water": [],
+  "area": "Sernftal – Matt",
+  "overlap": 0,
+  "shade": 85,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Matt, Brummbach, 337 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Obere Allmeind-Brücke über den Sernf, Matt GL 20230911-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obere_Allmeind-Brücke_über_den_Sernf,_Matt_GL_20230911-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2023-09-11 12:18:11",
+   "distance": 245,
+   "credit": "The Obere Allmeind bridge over the Sernf at Matt, near the start",
+   "creditIt": "Il ponte Obere Allmeind sul Sernf a Matt, vicino alla partenza",
+   "alt": "A green metal footbridge with yellow hiking signs beside it and houses behind",
+   "altIt": "Un ponte pedonale di metallo verde con cartelli escursionistici gialli e case sullo sfondo"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-altstafelruns-from-grund",
+  "slug": "altstafelruns-from-grund",
+  "rel": "12360191",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Grund",
+  "to": "Altstafelrus",
+  "loop": false,
+  "km1": 1.54,
+  "km": 3.08,
+  "up1": 436,
+  "up": 436,
+  "e0": 819,
+  "e1": 1255,
+  "emin": 819,
+  "emax": 1255,
+  "timeMin": 163,
+  "lanePct": 4,
+  "trackPct": 17,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Glarus Süd"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Grund",
+   "parking": false,
+   "stopEn": "The bus stop “Engi, Dorf” is about 250 m away.",
+   "stopIt": "La fermata dell’autobus “Engi, Dorf” è a circa 250 m."
+  },
+  "dest": {
+   "name": "Altstafelruns"
+  },
+  "valley": "Sernftal",
+  "valleyIt": "Sernftal",
+  "via": [
+   {
+    "name": "Fittereneggli"
+   }
+  ],
+  "water": [],
+  "area": "Sernftal – Engi",
+  "overlap": 0,
+  "shade": 44,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Engi, Dorf, 259 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Eggenblanggen-Steg über den Sernf, Engi GL 20230911-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eggenblanggen-Steg_über_den_Sernf,_Engi_GL_20230911-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2023-09-11 13:09:40",
+   "distance": 287,
+   "credit": "The Eggenblanggen footbridge over the Sernf at Engi, near the start",
+   "creditIt": "La passerella Eggenblanggen sul Sernf a Engi, vicino alla partenza",
+   "alt": "A narrow wooden footbridge over a river towards green meadows and farmhouses",
+   "altIt": "Una stretta passerella di legno su un fiume verso prati verdi e fattorie"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-grappli-from-obersee",
+  "slug": "grappli-from-obersee",
+  "rel": "12427602",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Obersee",
+  "to": "Grapplialp",
+  "loop": false,
+  "km1": 2.43,
+  "km": 4.86,
+  "up1": 369,
+  "up": 374,
+  "e0": 992,
+  "e1": 1358,
+  "emin": 987,
+  "emax": 1358,
+  "timeMin": 156,
+  "lanePct": 0,
+  "trackPct": 88,
+  "mainm": 15,
+  "t2m": 272,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Glarus Nord"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Obersee",
+   "parking": true
+  },
+  "dest": {
+   "name": "Grappli"
+  },
+  "valley": "Oberseetal",
+  "valleyIt": "Oberseetal",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Näfels – Obersee",
+  "overlap": 0,
+  "shade": 59,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Frozen Obersee Glarus Brünnelistock 20210225.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frozen_Obersee_Glarus_Brünnelistock_20210225.jpg",
+   "creator": "Daniel Kraft",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "Taken on 25 February 2021, 12:59:40",
+   "distance": 54,
+   "credit": "The frozen Obersee in February, with the Brünnelistock behind",
+   "creditIt": "L’Obersee ghiacciato a febbraio, con il Brünnelistock sullo sfondo",
+   "alt": "A frozen lake covered in snow, with conifers on the shore and a snowy pointed mountain",
+   "altIt": "Un lago ghiacciato coperto di neve, con abeti sulla riva e una montagna appuntita innevata"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-huttenberge-from-walenguflen",
+  "slug": "huttenberge-from-walenguflen",
+  "rel": "12462101",
+  "ref": null,
+  "osmName": null,
+  "op": "Verein Glarner Wanderwege",
+  "from": "Walenguflen",
+  "to": "Hüttenberge",
+  "loop": false,
+  "km1": 2.06,
+  "km": 4.12,
+  "up1": 346,
+  "up": 346,
+  "e0": 682,
+  "e1": 1031,
+  "emin": 682,
+  "emax": 1034,
+  "timeMin": 142,
+  "lanePct": 9,
+  "trackPct": 68,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": false,
+  "communes": [
+   "Glarus Nord"
+  ],
+  "cantons": [
+   "GL"
+  ],
+  "start": {
+   "name": "Walenguflen",
+   "parking": true,
+   "stopEn": "The bus stop “Obstalden, Bödeli” is about 350 m away.",
+   "stopIt": "La fermata dell’autobus “Obstalden, Bödeli” è a circa 350 m."
+  },
+  "dest": {
+   "name": "Hüttenberge"
+  },
+  "valley": "Kerenzerberg",
+  "valleyIt": "Kerenzerberg",
+  "via": [
+   {
+    "name": "Hüttlachen"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Kerenzerberg – Obstalden",
+  "overlap": 0,
+  "shade": 15,
+  "region": "CH-GL",
+  "startWhy": "Start checked on the official map: official stop Obstalden, Bödeli, 335 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Швейцария - panoramio (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Швейцария_-_panoramio_(1).jpg",
+   "creator": "tiger rus",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "Taken on 19 September 2013",
+   "distance": 339,
+   "credit": "Farmhouses and meadows above the Walensee, near the walk",
+   "creditIt": "Fattorie e prati sopra il Walensee, vicino al percorso",
+   "alt": "Green meadows and scattered houses above a wide grey-blue lake, with clouds on the mountains",
+   "altIt": "Prati verdi e case sparse sopra un ampio lago grigio-azzurro, con nuvole sulle montagne"
+  },
+  "zones": []
+ },
+ {
+  "id": "swiss-crestasee-conn-and-caumasee-loop",
+  "slug": "crestasee-conn-and-caumasee-loop",
+  "rel": "17744576",
+  "ref": null,
+  "osmName": "Senda quatter lags da Flem",
+  "op": "Wanderland Schweiz",
+  "from": "Flims",
+  "to": "Flims",
+  "loop": true,
+  "km1": 15.0,
+  "km": 15.0,
+  "up1": 470,
+  "up": 470,
+  "e0": 1112,
+  "e1": 1112,
+  "emin": 846,
+  "emax": 1256,
+  "timeMin": 300,
+  "lanePct": 18,
+  "trackPct": 58,
+  "mainm": 45,
+  "t2m": 1455,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Flims",
+   "Trin"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Flims Waldhaus",
+   "parking": true,
+   "stopEn": "The bus stop “Flims Waldhaus, Camping” is here.",
+   "stopIt": "La fermata dell’autobus “Flims Waldhaus, Camping” è qui."
+  },
+  "dest": null,
+  "valley": "Flims forest",
+  "valleyIt": "bosco di Flims",
+  "via": [
+   {
+    "name": "Lag Prau Pulté"
+   },
+   {
+    "name": "Crestasee"
+   },
+   {
+    "name": "Conn"
+   },
+   {
+    "name": "Caumasee"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Flims – Rhine Gorge",
+  "overlap": 0,
+  "shade": 57,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Flims Waldhaus, Camping, 13 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Flims Conn 20210614.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flims_Conn_20210614.jpg",
+   "creator": "Daniel Kraft",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2021-06-14 12:07:07",
+   "distance": 3,
+   "credit": "The meadows at Conn, with the Flimserstein behind",
+   "creditIt": "I prati di Conn, con il Flimserstein sullo sfondo",
+   "alt": "A green meadow with conifers, and a long flat-topped rock mountain under a deep blue sky",
+   "altIt": "Un prato verde con abeti e una lunga montagna rocciosa dalla cima piatta sotto un cielo blu intenso"
+  },
+  "zones": [],
+  "loopName": "Crestasee, Conn and Caumasee loop",
+  "nameIt": "Anello di Crestasee, Conn e Caumasee"
+ },
+ {
+  "id": "swiss-arosa-and-ochsenalp-loop",
+  "slug": "arosa-and-ochsenalp-loop",
+  "rel": "19714646",
+  "ref": null,
+  "osmName": "Arosa-Ochsenalp Rundtour",
+  "op": "Wanderland Schweiz",
+  "from": "Arosa, Bahnhof",
+  "to": "Arosa, Bahnhof",
+  "loop": true,
+  "km1": 14.53,
+  "km": 14.53,
+  "up1": 522,
+  "up": 522,
+  "e0": 1738,
+  "e1": 1738,
+  "emin": 1738,
+  "emax": 2142,
+  "timeMin": 301,
+  "lanePct": 5,
+  "trackPct": 48,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "mountain": true,
+  "communes": [
+   "Arosa"
+  ],
+  "cantons": [
+   "GR"
+  ],
+  "start": {
+   "name": "Arosa",
+   "parking": true,
+   "stopEn": "The train stop “Arosa” is about 100 m away.",
+   "stopIt": "La fermata del treno “Arosa” è a circa 100 m."
+  },
+  "dest": null,
+  "valley": "Schanfigg",
+  "valleyIt": "Schanfigg",
+  "via": [
+   {
+    "name": "Maran"
+   },
+   {
+    "name": "Prätschalp"
+   },
+   {
+    "name": "Rot Tritt"
+   },
+   {
+    "name": "Ochsenalp"
+   },
+   {
+    "name": "Scheidegg"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Arosa",
+  "overlap": 0,
+  "shade": 23,
+  "region": "CH-GR",
+  "startWhy": "Start checked on the official map: official stop Arosa, 77 m; mapped car park within 350 m.",
+  "photo": {
+   "platform": "commons",
+   "file": "Arosa - view 5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arosa_-_view_5.jpg",
+   "creator": "Tiia Monto",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2020-08-25 13:13",
+   "distance": 1,
+   "credit": "Open pastures above Arosa, on the way round",
+   "creditIt": "I pascoli aperti sopra Arosa, lungo il percorso",
+   "alt": "Green alpine pastures and a few conifers, with a row of grey rocky mountains behind",
+   "altIt": "Verdi pascoli alpini e qualche abete, con una fila di montagne rocciose grigie sullo sfondo"
+  },
+  "zones": [
+   [
+    "Arlenwald (Nr. 281.0)",
+    "20.12. - 15.04.",
+    "Zutrittsverbot (zu Fuss und Wintersportarten)"
+   ],
+   [
+    "Enthalbwald (Nr. 290.0)",
+    "20.12. - 15.04.",
+    "Zutrittsverbot, durchqueren auf eingezeichnetem Weg gestattet"
+   ]
+  ],
+  "loopName": "Arosa and Ochsenalp loop",
+  "nameIt": "Anello di Arosa e dell’Ochsenalp",
+  "seasonMonths": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "seasonWhy": "zone"
+ }
+]
