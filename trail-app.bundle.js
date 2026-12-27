@@ -12575,6 +12575,8 @@ function effectiveOverrides(profile, adjustOverride){
     terrain: String(terrain),
     distance: String(distance),
     heatSensitive,
+    // What the owner told us; the engine adds size, coat and age itself.
+    coldSensitive: conds.includes('underweight'),
     hazardMult: fragile ? 1.5 : 1,
     exposureExtra: (fragile || conds.includes('vision')) ? 10 : 0,
     _profile: profile,

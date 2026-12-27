@@ -127,8 +127,22 @@ describe('every health answer moves the score', () => {
 
   test.each(CODES)('%s changes at least one limit', code => {
     const withIt = limits({ ...dog, conditions:[code] });
-    const same = ['distance', 'terrain', 'heatSensitive', 'hazardMult', 'exposureExtra'].every(key => withIt[key] === healthy[key]);
+    const same = ['distance', 'terrain', 'heatSensitive', 'coldSensitive', 'hazardMult', 'exposureExtra'].every(key => withIt[key] === healthy[key]);
     expect(same).toBe(false);
+  });
+
+  test('underweight and breathing reach the score through the page\'s own route', () => {
+    const verdict = (code, day) => {
+      context.__p = { ...dog, conditions:code ? [code] : [] };
+      context.__day = { status:'known', ...day };
+      return vm.runInContext("recommendTrail({ id:'x', distance:4, elevation:100 }, effectiveOverrides(__p, null), __day).category", context);
+    };
+    const bitter = { feelsLikeMinC:-15, dayMaxC:-8 };
+    const hot = { walkMaxC:29, dayMaxC:29 };
+    expect(verdict('underweight', bitter)).toBe('not-recommended-today');
+    expect(verdict('', bitter)).not.toBe('not-recommended-today');
+    expect(verdict('breathing', hot)).toBe('not-recommended-today');
+    expect(verdict('', hot)).not.toBe('not-recommended-today');
   });
 
   test('recovering from injury shortens the day like joints do', () => {
