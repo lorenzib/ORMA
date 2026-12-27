@@ -4,7 +4,7 @@
   "name": "Breggia gorge from Castel San Pietro to Morbio Inferiore",
   "version": "2026.12.09-beta.3",
   "generatedAt": "2026-12-09T04:49:41.876Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 919726,
   "packageBudgetBytes": 5242880,
