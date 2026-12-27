@@ -86,6 +86,8 @@ module.exports = {
     sideTrips?: [{ km, note }], walkedTwice?: [{ from, to, note }],
     line: { km, ascent, time: 'h:mm', gpx? | guide? | guidefile?, thereAndBack? },
     season?: { months: [5, 6, 7, 8, 9, 10], source: { label, url, accessedAt } },
+    leadRule?: 'commune', // the lead or muzzle line on the page: a code from data/trail-lead-lines.json, or 'none' when
+    // dogNotes is only advice for a stretch. The plain national rule is found by itself. dogNotes is never shown.
     itName: 'Da Vara Inferiore al Monte Argentea',
     it: { gloss, desc, tips, terrainType, shadeDesc, terrainDesc, waterDesc, dogNotes, startLabel,
           alt, credit, start, sequence, switches | steps, hazards: [...], more? },
