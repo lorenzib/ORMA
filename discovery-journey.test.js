@@ -25,7 +25,7 @@ describe('UX-01 canonical discovery integration', () => {
     const [file, query = ''] = href.split('?');
     expect(file).toBe('browse-trails.html');
 
-    const forwarding = (source('browse-trails.html').match(/<script>([\s\S]*?)<\/script>/) || [])[1];
+    const forwarding = (source('browse-trails.html').match(/<script\b[^>]*>([\s\S]*?)<\/script[^>]*>/i) || [])[1];
     let target = null;
     const window = { location:{ pathname:'/' + file, search:query ? '?' + query : '', replace:url => { target = url; } } };
     vm.runInNewContext(forwarding, { window, URLSearchParams });
