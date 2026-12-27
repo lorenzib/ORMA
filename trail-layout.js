@@ -225,9 +225,28 @@
     panels[tab[0]] = p;
   });
 
+  // "About this walk" names the summary that opens Overview (owner, 27 Dec
+  // 2026). Route details keeps the walk's other notes under "Good to know";
+  // trail-blueprint.js leaves that box out when there are none.
+  var summary = $('td2OverviewSummary');
+  if (summary) {
+    var aboutHead = document.createElement('h2');
+    aboutHead.className = 'tl-about-head';
+    aboutHead.setAttribute('data-i18n', 'trail.aboutWalk');
+    aboutHead.textContent = tr('trail.aboutWalk', 'About this walk');
+    summary.parentNode.insertBefore(aboutHead, summary);
+    var syncAbout = function () { aboutHead.hidden = summary.hidden; };
+    new MutationObserver(syncAbout).observe(summary, { attributes: true, attributeFilter: ['hidden'] });
+    syncAbout();
+    var notesHead = $('tpAbout');
+    if (notesHead) {
+      notesHead.setAttribute('data-i18n', 'trail.insightsTitle');
+      notesHead.textContent = tr('trail.insightsTitle', 'Good to know');
+    }
+  }
+
   // "Important for your dog": each point shows its title and a short lead;
-  // the rest and the guide link open with a tap. A short point with no
-  // guide stays as it is.
+  // a long one opens the rest with a tap.
   var LEAD = 100;
   function sentences(text) {
     return text.replace(/([.!?])\s+(?=[A-ZÀ-ÖØ-Ý0-9])/g, '$1\u0001').split('\u0001');
@@ -242,15 +261,14 @@
     var i = 1;
     while (i < parts.length && (lead + ' ' + parts[i]).length <= LEAD) lead += ' ' + parts[i++];
     var rest = parts.slice(i).join(' ');
-    var guide = copy.querySelector('.safety-row-guide');
-    if (!rest && !guide && lead.length <= LEAD + 10) return;
+    // An arrow only where there is more to read (owner, 27 Dec 2026). A short
+    // point shows whole, with its guide link beside it.
+    if (!rest) return;
     small.textContent = lead;
-    if (rest) {
-      var r = document.createElement('span');
-      r.className = 'tl-rest';
-      r.textContent = ' ' + rest;
-      small.appendChild(r);
-    }
+    var r = document.createElement('span');
+    r.className = 'tl-rest';
+    r.textContent = ' ' + rest;
+    small.appendChild(r);
     row.classList.add('tl-fold');
     var b = document.createElement('button');
     b.type = 'button';

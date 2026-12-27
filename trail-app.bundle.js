@@ -21528,7 +21528,9 @@ function initTrailReports(map, trail){
       const photo = photos[currentIndex];
       image.src = photo.image;
       image.alt = photoAlt(photo);
-      caption.innerHTML = photoCaptionHtml(photo);
+      // The main picture's caption is written by trail.js, links included.
+      if (photo.captionNode) caption.replaceChildren(...photo.captionNode.cloneNode(true).childNodes);
+      else caption.innerHTML = photoCaptionHtml(photo);
       count.textContent = tx('{current} of {total}', { current:currentIndex + 1, total:photos.length });
       previous.hidden = photos.length < 2;
       next.hidden = photos.length < 2;
@@ -21626,6 +21628,40 @@ function initTrailReports(map, trail){
     tile.after(button);
   }
 
+  // The main picture first, then every other photo of the walk: two small ones
+  // beside it on a wide screen, a count on it on a phone. Any of them opens
+  // the viewer on that photo.
+  function paintGallery(others){
+    const tile = document.querySelector('.tl-phototile');
+    const hero = document.getElementById('tdHeroPhoto');
+    const provenance = window.DoloPawsPhotoProvenance;
+    const old = document.querySelector('.tl-thumbs');
+    if (old) old.remove();
+    window.ORMATrailGallery = null;
+    if (!tile || !hero || !hero.getAttribute('src') || !provenance || provenance.needsPhoto(trail)) return false;
+    const credit = document.getElementById('tdHeroCreditText');
+    const main = { image:hero.getAttribute('src'), alt:trail.imageAlt, status:'approved', captionNode:credit };
+    const all = [main].concat(others);
+    window.ORMATrailGallery = { open(index, opener){
+      if (all.length < 2) return false;
+      openPhotoCarousel(all, index, opener);
+      return true;
+    } };
+    if (!others.length) return true;
+    const thumbs = document.createElement('div');
+    thumbs.className = 'tl-thumbs';
+    thumbs.innerHTML = others.slice(0, 2).map((photo, index) => {
+      const more = index === 1 && others.length > 2 ? `<span class="tl-thumb-more" aria-hidden="true">+${others.length - 2}</span>` : '';
+      return `<button type="button" class="tl-thumb" data-photo-index="${index + 1}" aria-label="${tx('Open photo {current} of {total}: {caption}', { current:index + 2, total:all.length, caption:trEsc(photoCaption(photo)) })}"><img src="${trEsc(photo.image)}" alt="" loading="lazy" decoding="async">${more}</button>`;
+    }).join('') + `<span class="tl-thumb-count" aria-hidden="true">+${others.length}</span>`;
+    thumbs.querySelectorAll('[data-photo-index]').forEach(button => {
+      button.addEventListener('click', () => openPhotoCarousel(all, Number(button.dataset.photoIndex), button));
+    });
+    const after = tile.parentNode.querySelector('.tl-photo-credit') || tile;
+    after.after(thumbs);
+    return true;
+  }
+
   function renderPhotos(photos){
     if (!photosListEl) return;
     const visible = editorialPhotos.concat(licensedPhotos, photos.filter(photo =>
@@ -21641,25 +21677,30 @@ function initTrailReports(map, trail){
         const aDate = reviewDate(a), bDate = reviewDate(b);
         return (bDate ? bDate.getTime() : 0) - (aDate ? aDate.getTime() : 0);
       });
-    updatePhotoStripControls(visible.length);
+    // The photos ORMA shows sit with the main picture on the map (owner,
+    // 27 Dec 2026); Reviews keeps the ones walkers shared. Without the picture
+    // tile (the app) they stay here.
+    const onCard = paintGallery(visible);
+    const shared = onCard ? visible.filter(photo => !photo.isEditorial && !photo.isLicensed) : visible;
+    updatePhotoStripControls(shared.length);
     paintFirstPhoto(visible.length === 0);
-    if (!visible.length){
+    if (!shared.length){
       // Photos and reviews share one card (owner, 10 Dec): with no photos the
       // strip is simply left out; "Add a photo" sits in the card's header.
       photosListEl.innerHTML = '';
       return;
     }
-    photosListEl.innerHTML = visible.map((photo, index) => {
+    photosListEl.innerHTML = shared.map((photo, index) => {
       const caption = trEsc(photoCaption(photo));
       return `<figure class="community-photo">
-        <button type="button" class="community-photo__open" data-photo-index="${index}" aria-label="${tx('Open photo {current} of {total}: {caption}', { current:index + 1, total:visible.length, caption })}">
+        <button type="button" class="community-photo__open" data-photo-index="${index}" aria-label="${tx('Open photo {current} of {total}: {caption}', { current:index + 1, total:shared.length, caption })}">
           <img src="${trEsc(photo.image)}" alt="${trEsc(photoAlt(photo))}" loading="lazy" decoding="async">
         </button>${photo.isLicensed ? `
         <figcaption class="community-photo__credit">${trEsc(`${photo.creator} · ${photo.licence}`)}</figcaption>` : ''}
       </figure>`;
     }).join('');
     photosListEl.querySelectorAll('[data-photo-index]').forEach(button => {
-      button.addEventListener('click', () => openPhotoCarousel(visible, Number(button.dataset.photoIndex), button));
+      button.addEventListener('click', () => openPhotoCarousel(shared, Number(button.dataset.photoIndex), button));
     });
   }
 
@@ -24409,6 +24450,8 @@ document.addEventListener('click', event => {
   // Before the tile's own handler, which opened the photo in a new tab.
   event.stopPropagation();
   event.preventDefault();
+  // With more photos the page's viewer opens on this one (trail-reports.js).
+  if(window.ORMATrailGallery && window.ORMATrailGallery.open(0, target)) return;
   const credit = document.getElementById('tdHeroCreditText');
   openPhotoPopup(src, photo.alt, credit && credit.textContent.trim() ? credit : null);
 }, true);
@@ -24492,7 +24535,7 @@ function addAlongTheWayMarks(map, t, beforeId){
       const frame = rectOf(box);
       if(!frame.width || !frame.height) return;
       const inside = { left:frame.left + GAP, top:frame.top + GAP, right:frame.right - GAP, bottom:frame.bottom - GAP };
-      const taken = Array.from(box.querySelectorAll('.tl-back, .tl-phototile, .tl-photo-credit, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
+      const taken = Array.from(box.querySelectorAll('.tl-thumbs, .tl-back, .tl-phototile, .tl-photo-credit, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
         .map(rectOf).filter(r => r.width && r.height);
       // Where each dot is drawn, read from the dot itself: the map's own
       // arithmetic can differ from where the marker sits by tens of pixels.
@@ -25477,7 +25520,8 @@ function renderTrail(t){
         }else if(credit.url){
           creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
         }else creditText.appendChild(document.createTextNode(credit.label));
-        if(t.imageLicence && !credit.notAPhoto){
+        // "Photo: ORMA" is enough for ORMA's own photos: there is no licence to name.
+        if(t.imageLicence && t.imageLicence !== 'ORMA-owned' && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
             const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');
@@ -27745,6 +27789,15 @@ if(document.querySelector('.td2')){
         tipsEl.hidden = false;
       }
     }
+    // Most walks with a written summary have nothing else to put here: leave
+    // the heading and its box out rather than draw an empty one.
+    const notes = [$('matchDescription'), aboutRows, tipsEl];
+    const notesBox = tipsEl && tipsEl.parentNode;
+    if (notesBox && $('td2OverviewSummary')) {
+      const empty = notes.every(el => !el || el.hidden || !el.textContent.trim());
+      notesBox.hidden = empty;
+      if ($('tpAbout')) $('tpAbout').hidden = empty;
+    }
     const whenCard = $('td2WhenCard');
     const whenHtml = whenToGoHtml(t) + whenExtraHtml(t);
     if (whenCard && whenHtml) {
@@ -29532,60 +29585,34 @@ if(document.querySelector('.td2')){
       const mark = tone === 'stop' ? 'stop' : (tone === 'cost' ? 'care' : null);
       return icons.print(hit ? hit[0] : 'paws', mark ? { mark } : {});
     }
-    // The score as one sum (owner, 14 Dec 2026): every walk starts at 100,
-    // one line per factor that costs points with its own reason and the
-    // points, one line naming the factors that cost nothing, and the total,
-    // which is the score on the card. The engine records every point it
-    // takes (and what its floor gives back), so the lines always add up.
-    // Cautions that cost nothing sit apart under "Good to know".
+    // Owner, 27 Dec 2026: the score, then what lowers it, in words. No points,
+    // no "starts at 100", no list of what costs nothing. Cautions that do not
+    // change the score sit apart under "Good to know".
     const rows = view.factorRows || [];
     if(!view.breakdown.length && !rows.length) return '';
     const hasScore = Number.isFinite(view.score);
-    const title = !hasScore
-      ? tr('recommendation.breakdown.titleNoScore', 'Why this score for {name}', { name:view.breakdownFor })
-      : tr('recommendation.breakdown.title', 'Why {score}% for {name}', { score:view.score, name:view.breakdownFor });
     // A reason that names several things ("icy patches; a road stretch") is
     // one line each.
     const linesOf = text => String(text || '').split(/;\s+/)
       .map(line => line.trim()).filter(Boolean)
       .map(line => line.charAt(0).toUpperCase() + line.slice(1));
-    const minus = points => `−${Math.abs(points)}`;
-    const sumRow = (cls, name, detail, points) =>
-      `<li class="${cls}"><span class="recommendation-sum-name"><b>${name}</b>${detail}</span>` +
-        `<span class="recommendation-sum-points">${points}</span></li>`;
+    const sumRow = (cls, name, detail) =>
+      `<li class="${cls}"><span class="recommendation-sum-name"><b>${name}</b>${detail}</span></li>`;
     const counted = rows.filter(row => row.tone === 'cost' || row.tone === 'stop');
-    const free = rows.filter(row => row.tone === 'ok');
     const notes = rows.filter(row => row.tone === 'note');
     const costRows = counted.map(row => {
       const lines = linesOf(row.detail);
       const reason = lines.length > 1
         ? `<ul>${lines.map(line => `<li>${esc(line)}</li>`).join('')}</ul>`
         : (lines.length ? `<small>${esc(lines[0])}</small>` : '');
-      // Several recorded cautions are one factor: 4 points each, 10 at most,
-      // so no single one of them "is" the deduction.
-      const together = row.count > 1 && lines.length > 1
-        ? `<small class="recommendation-sum-together">${esc(tr('recommendation.breakdown.together', 'These {count} count together.', { count:row.count }))}</small>`
-        : '';
-      const points = row.tone === 'stop' && !(row.impact < 0)
-        ? esc(tr('recommendation.breakdown.stop', 'Stop'))
-        : esc(minus(row.impact));
-      return sumRow(`is-${esc(row.tone)}`, esc(row.topic), reason + together, points);
+      return sumRow(`is-${esc(row.tone)}`, esc(row.topic), reason);
     }).join('');
-    const freeTopics = free.map(row => row.topic).filter((topic, index, all) => topic && all.indexOf(topic) === index);
-    const freeRow = freeTopics.length
-      ? sumRow('is-free', esc(tr('recommendation.breakdown.free', 'No points lost')), `<small>${esc(freeTopics.join(' · '))}</small>`, '0')
-      : '';
-    const floorRow = view.floorPoints > 0
-      ? sumRow('is-floor', esc(tr('recommendation.breakdown.floor', 'Lowest score a walk can get')),
-        view.breakdownNote ? `<small>${esc(view.breakdownNote)}</small>` : '', `+${esc(view.floorPoints)}`)
-      : '';
-    const sum = hasScore
-      ? `<ol class="recommendation-sum">` +
-          sumRow('is-start', esc(tr('recommendation.breakdown.start', 'Every walk starts at 100')), '', '100') +
-          costRows + freeRow + floorRow +
-          sumRow('is-total', esc(tr('recommendation.breakdown.total', 'Score for {name}', { name:view.breakdownFor })), '', `${esc(view.score)}%`) +
-        `</ol>`
-      : (costRows || freeRow ? `<ol class="recommendation-sum">${costRows}${freeRow}</ol>` : '');
+    const sum = costRows
+      ? `<ol class="recommendation-sum">${costRows}</ol>`
+      : (hasScore ? `<p class="recommendation-breakdown-note">${esc(tr('recommendation.breakdown.nothing', 'Nothing on this walk lowers the score.'))}</p>` : '');
+    const title = !hasScore
+      ? tr('recommendation.breakdown.titleNoScore', 'Why this score for {name}', { name:view.breakdownFor })
+      : (costRows ? tr('recommendation.breakdown.lowers', 'What lowers the score') : '');
     const noteLines = notes.flatMap(row => linesOf(row.detail));
     const know = noteLines.length
       ? `<div class="recommendation-know"><h4>${esc(tr('recommendation.breakdown.know', 'Good to know'))} ` +
@@ -29595,12 +29622,12 @@ if(document.querySelector('.td2')){
             return `<li class="is-note${icon ? ' has-icon' : ''}">${icon}<span>${esc(line)}</span></li>`;
           }).join('')}</ul></div>`
       : '';
-    const note = view.breakdownNote && !floorRow
+    const note = view.breakdownNote
       ? `<p class="recommendation-breakdown-note">${esc(view.breakdownNote)}</p>`
       : '';
     const howLink = `<a class="recommendation-how" href="${esc(tr('recommendation.breakdown.howHref', 'how-scoring-works.html#steepness'))}">${esc(tr('recommendation.breakdown.how', 'How ORMA scores a walk'))}</a>`;
     return `<section class="recommendation-breakdown">` +
-      `<h3>${esc(title)}</h3>` + sum + note + know + howLink + `</section>`;
+      (title ? `<h3>${esc(title)}</h3>` : '') + sum + note + know + howLink + `</section>`;
   }
 
   function sections(entries){
