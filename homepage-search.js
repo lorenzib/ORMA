@@ -1303,7 +1303,7 @@
   // form and Account (one list, owner 17 Dec 2026).
   var WIZ_CONDITIONS = [
     ['joints', 'Joints or hips'], ['back', 'Back or discs'], ['recovering', 'Recovering from injury or surgery'], ['cardiac', 'Heart condition'],
-    ['overweight', 'Overweight'], ['heat', 'Struggles in heat, flat-nosed'], ['vision', 'Poor sight or hearing'],
+    ['breathing', 'Breathing condition'], ['overweight', 'Overweight'], ['underweight', 'Underweight'], ['heat', 'Struggles in heat, flat-nosed'], ['vision', 'Poor sight or hearing'],
   ];
   function wizConditions(w) {
     if (Array.isArray(w.conditions)) return w.conditions;
@@ -1315,7 +1315,7 @@
     var out = [];
     if (has('joints') || has('back') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
     else if (has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heart', 'Shorter walks with less climb.'));
-    if (has('heat') || has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
+    if (has('heat') || has('cardiac') || has('overweight') || has('breathing')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
     if (has('vision')) out.push(t('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
     return out;
   }

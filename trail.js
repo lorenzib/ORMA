@@ -473,7 +473,7 @@ function nearbyWalkMatch(trail){
       window.ORMAScoringConditions && window.ORMAScoringConditions.forTrail(trail));
     if(!rec || !Number.isFinite(rec.score)) return null;
     const verdict = window.OrmaMatchVerdict
-      ? window.OrmaMatchVerdict.verdictFor({ score: rec.score, category: rec.category })
+      ? window.OrmaMatchVerdict.verdictFor({ score: rec.score, category: rec.category, todayStop: rec.todayStop })
       : { label: '' };
     return {
       score: rec.score,

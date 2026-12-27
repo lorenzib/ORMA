@@ -54,6 +54,7 @@
       giant: !!derived.giant,
       backRisk: !!derived.backRisk,
       thinCoat: !!derived.thinCoat,
+      thickCoat: !!derived.thickCoat,
     };
   }
 

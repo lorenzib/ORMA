@@ -904,6 +904,8 @@ window.ORMA_PHRASES_IT = {
   "Over 55 kg": "Oltre 55 kg",
   "Over 60%": "Oltre il 60%",
   "Overweight": "Sovrappeso",
+  "Breathing condition": "Problemi respiratori",
+  "Underweight": "Sottopeso",
   "Package revision unavailable": "Revisione del pacchetto non disponibile",
   "Package {version}": "Pacchetto {version}",
   "Paid access": "Accesso a pagamento",

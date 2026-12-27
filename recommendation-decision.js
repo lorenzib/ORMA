@@ -387,6 +387,9 @@
       label:'Recommendation unavailable',
       tone:'unknown',
     };
+    // A day stop names the day in place of "Low match" (scoring 1.11.0).
+    const categoryKey = recommendation.todayStop ? 'not-recommended-today' : (recommendation.category || 'unavailable');
+    const categoryWords = recommendation.todayStop ? 'Not recommended today' : category.label;
     const translate = context.translate;
     const tr = (key, fallback, vars) => {
       if(typeof translate === 'function'){
@@ -589,7 +592,7 @@
       confidenceLabel:confidenceWords(recommendation.confidence, translate) || null,
       dogGapFields,
       trailUnknownCount:rawUnknowns.length - dogGapFields.length,
-      conclusion:tr(`recommendation.category.${recommendation.category || 'unavailable'}`, category.label),
+      conclusion:tr(`recommendation.category.${categoryKey}`, categoryWords),
       tone:category.tone,
       score:Number.isFinite(recommendation.score) ? recommendation.score : null,
       confidence:recommendation.confidence || 'unknown',
@@ -622,11 +625,11 @@
       additionalUnknowns:Math.max(0, unknowns.length - 5),
       heroSummary:dogName
         ? tr('recommendation.hero.dog', '{conclusion} for {name}.', {
-          conclusion:tr(`recommendation.category.${recommendation.category || 'unavailable'}`, category.label),
+          conclusion:tr(`recommendation.category.${categoryKey}`, categoryWords),
           name:dogName,
         })
         : tr('recommendation.hero.guest', '{conclusion} for a typical dog. Add your dog for a personal match.', {
-          conclusion:tr(`recommendation.category.${recommendation.category || 'unavailable'}`, category.label),
+          conclusion:tr(`recommendation.category.${categoryKey}`, categoryWords),
         }),
     };
   }

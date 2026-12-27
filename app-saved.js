@@ -91,7 +91,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
         : { score:0, category:'not-recommended', cautions:[], unknowns:[] };
       const declared = rec.category === 'recommended' ? 'strong-option' : rec.category;
       // verdictFor already says it in the reader's language.
-      const verdict = verdicts ? verdicts.verdictFor({ score:rec.score, category:declared }) : { category:declared, label:'', color:'inherit' };
+      const verdict = verdicts ? verdicts.verdictFor({ score:rec.score, category:declared, todayStop:rec.todayStop }) : { category:declared, label:'', color:'inherit' };
       const row = { trail, score:rec.score };
       if(words && trail.season && words.outOfSeason(trail.season, month)){
         const best = words.bestTime(trail.season);

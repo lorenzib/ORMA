@@ -337,8 +337,19 @@ const THIN_COAT_BREEDS = [
   'Weimaraner', 'Dalmatian', 'Boxer',
 ];
 
+// Breeds that vet records show at higher odds of heat illness than a Labrador
+// without a flat face or a heavy coat to explain it (Hall, Carter and O'Neill
+// 2020, RVC VetCompass: Greyhound 4.3 times, English Springer Spaniel 2.7,
+// Golden Retriever 2.7; Staffordshire Bull Terrier 1.6 for heat illness
+// brought on by exercise). The other breeds those studies name are already in
+// the two lists above.
+const HEAT_RISK_BREEDS = [
+  'Greyhound', 'English Springer Spaniel', 'Golden Retriever',
+  'Staffordshire Bull Terrier',
+];
+
 // Kept for backwards compatibility with older scripts that import this name.
-const HEAT_SENSITIVE_BREEDS = BRACHY_BREEDS.concat(THICK_COAT_BREEDS);
+const HEAT_SENSITIVE_BREEDS = BRACHY_BREEDS.concat(THICK_COAT_BREEDS, HEAT_RISK_BREEDS);
 
 /**
  * breedTraits(name) → { brachy, thickCoat, thinCoat, giant, shortLegged,
@@ -358,7 +369,8 @@ function breedTraits(name){
     giant: has(GIANT_BREEDS),
     shortLegged: has(SHORT_LEGGED_BREEDS),
     backRisk: has(BACK_RISK_BREEDS),
-    heatSensitive: brachy || thickCoat,
+    heatRisk: has(HEAT_RISK_BREEDS),
+    heatSensitive: brachy || thickCoat || has(HEAT_RISK_BREEDS),
   };
 }
 

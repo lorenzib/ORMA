@@ -14,7 +14,7 @@
     return vars ? String(text).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m)) : text;
   }
 
-  const VERSION = '1.10.0';
+  const VERSION = '1.11.0';
   const FITNESS = {
     low: { terrain: 0, distanceKm: 5, ascentM: 250 },
     moderate: { terrain: 1, distanceKm: 10, ascentM: 600 },
@@ -166,6 +166,51 @@
     return max !== null && max <= COLD_DAY_MAX_C;
   }
 
+  // The day's weather (v1.11.0). Heat follows the Vets Now dog-walking bands;
+  // cold follows the RSPCA (freezing) and Tufts (about -9 °C) lines, with
+  // ORMA's own last step. Sources and reasons: SCORE-04.
+  const HEAT_BANDS_C = Object.freeze({ warm:20, caution:24, danger:28, extreme:32 });
+  const COLD_BANDS_C = Object.freeze({ freezing:0, hard:-10, severe:-15 });
+  const WALK_DAY_START_MINUTE = 8 * 60;
+  const WALK_DEFAULT_MINUTES = 180;
+  const STORM_MARGIN_MINUTES = 60;
+
+  // What the forecast says about the hours of this walk. The walk starts now,
+  // or at 08:00 when the day has not begun, and lasts as long as the trail
+  // says. A storm counts for one more hour: thunder is not safe until well
+  // after it stops, and mountain storms run early or late.
+  function walkWeather(conditions, durationMinutes){
+    const finite = value => typeof value === 'number' && Number.isFinite(value);
+    const hours = (Array.isArray(conditions.hours) ? conditions.hours : [])
+      .filter(hour => hour && finite(hour.m) && finite(hour.t));
+    const storms = (Array.isArray(conditions.stormHours) ? conditions.stormHours : [])
+      .filter(hour => hour && finite(hour.m));
+    const label = hour => typeof hour.label === 'string' && hour.label ? hour.label
+      : `${String(Math.floor(hour.m / 60)).padStart(2, '0')}:${String(hour.m % 60).padStart(2, '0')}`;
+    if(!finite(conditions.nowMinute) || !hours.length){
+      const max = dayMaxOf(conditions);
+      return {
+        maxC: max !== null ? max : finite(conditions.temperatureC) ? conditions.temperatureC : null,
+        feelsC: finite(conditions.feelsLikeC) ? Math.round(conditions.feelsLikeC) : null,
+        stormDuring: storms.length ? label(storms[0]) : null,
+        stormLater: null,
+      };
+    }
+    const start = Math.max(conditions.nowMinute, WALK_DAY_START_MINUTE);
+    const end = start + (finite(durationMinutes) && durationMinutes > 0 ? durationMinutes : WALK_DEFAULT_MINUTES);
+    const during = hours.filter(hour => hour.m + 60 > start && hour.m < end);
+    const walked = during.length ? during : hours.slice(0, 1);
+    const feels = walked.map(hour => finite(hour.f) ? hour.f : hour.t);
+    const stormDuring = storms.find(hour => hour.m + 60 > start && hour.m < end + STORM_MARGIN_MINUTES);
+    const stormLater = stormDuring ? null : storms.find(hour => hour.m >= end + STORM_MARGIN_MINUTES);
+    return {
+      maxC: Math.round(Math.max(...walked.map(hour => hour.t))),
+      feelsC: Math.round(Math.min(...feels)),
+      stormDuring: stormDuring ? label(stormDuring) : null,
+      stormLater: stormLater ? label(stormLater) : null,
+    };
+  }
+
   // A recorded caution that is only about heat: "Hot tarmac (about 80%
   // paved)", "Little shade on hot days". One that also names rain, snow or
   // storms stays, because that half of it is still true on a cool day.
@@ -253,9 +298,18 @@
     // A declared low heat tolerance adds sensitivity. A declared robust
     // tolerance deliberately removes nothing: heat injury is fast and
     // irreversible, so an owner's confidence never lowers a safety guard.
+    // v1.11.0 adds what vets name beside breed: a breathing condition, a
+    // very heavy dog (50 kg or more), a puppy and a dog of 12 or more (RVC
+    // VetCompass 2020, Vets Now, Cornell, Dogs Trust).
     const heatSensitive = traits.heatSensitive === true || conditions.has('heat')
       || conditions.has('cardiac') || conditions.has('overweight')
+      || conditions.has('breathing')
+      || (weight !== null && weight >= 50) || puppy || (age !== null && age >= 12)
       || behaviour.heatTolerance === 2;
+    // Cold (v1.11.0): the dogs vets say feel it first, and the ones built for it.
+    const coldSensitive = toy || traits.thinCoat === true || puppy || verySenior
+      || conditions.has('underweight');
+    const coldHardy = traits.thickCoat === true && !coldSensitive;
     const fragile = orthopedic || senior;
     // Declared and small enough to hold: the only dog an open chairlift is
     // not a hard stop for. Undeclared, "never", or too heavy all read as unsafe.
@@ -320,6 +374,9 @@
       distanceKm: Math.max(2, Math.round(distanceKm * 10) / 10),
       ascentM: Math.max(100, Math.round(ascentM)),
       heatSensitive,
+      coldSensitive,
+      coldHardy,
+      orthopedic,
       fragile,
       giant,
       chairliftDeclared,
@@ -399,8 +456,11 @@
     if(Number.isFinite(limitOverride.ascentM)){
       dog.ascentM = Math.max(100, Math.min(1200, limitOverride.ascentM));
     }
-    if(typeof limitOverride.heatSensitive === 'boolean'){
-      dog.heatSensitive = limitOverride.heatSensitive;
+    // A page's own reading can add heat sensitivity ("Adjust for today") but
+    // never remove what the engine found from age, weight, breed or health
+    // (v1.11.0): the older page code does not know those rules.
+    if(limitOverride.heatSensitive === true){
+      dog.heatSensitive = true;
     }
     const parts = trailParts(input.trail);
     const metrics = parts.metrics;
@@ -409,6 +469,17 @@
     const categories = parts.verification.categories || {};
     const conditions = input.currentConditions || { status: 'not-provided' };
     let score = 100;
+    // A day stop (v1.11.0) rules the walk out for today only: a storm, or heat
+    // or cold past what vets call safe. It works like a prohibition, a ceiling
+    // rather than a deduction, and the result says it is about the day.
+    let todayStop = null;
+    let noStrongToday = null;
+    function dayStop(entry){
+      entry.impact = Math.min(0, 5 - score);
+      hardStops.push(entry);
+      score = Math.min(score, 5);
+      if(!todayStop) todayStop = entry.code;
+    }
 
     // Every deduction is recorded on the entry that caused it. P0-1 ranks the
     // breakdown by these numbers, so a penalty applied without one would show
@@ -861,39 +932,119 @@
     }
 
     if(conditions.status === 'known'){
-      if(conditions.heatRisk === 'high'){
-        penalise(dog.heatSensitive ? 25 : 10, item('conditions.heat.high', dog.heatSensitive
+      const walk = walkWeather(conditions, metrics.durationMinutes);
+
+      // Thunderstorms (v1.11.0). Nowhere outdoors is safe in one, so a storm
+      // forecast for the walk, or for the hour after it, rules the day out for
+      // every dog. A storm later that day is a deadline, not a stop.
+      if(walk.stormDuring){
+        dayStop(item('conditions.storm.stop',
+          `Thunderstorms are forecast around ${walk.stormDuring}. Choose another day.`,
+          { time:walk.stormDuring }));
+      }else if(walk.stormLater){
+        const later = item('conditions.storm.later',
+          `Thunderstorms are forecast from ${walk.stormLater}. Be back well before then.`,
+          { time:walk.stormLater });
+        cautions.push(later);
+        noStrongToday = noStrongToday || later;
+      }
+
+      // Heat (v1.11.0) follows the Vets Now walking bands, read at the hottest
+      // hour of the walk: 20-23, 24-27, 28-31 and 32 °C or more. A
+      // heat-sensitive dog sits one band higher. With no temperature in the
+      // snapshot the older three-word reading stands in for the band.
+      const peak = walk.maxC !== null ? walk.maxC
+        : conditions.heatRisk === 'high' ? HEAT_BANDS_C.danger
+        : conditions.heatRisk === 'moderate' ? HEAT_BANDS_C.caution : null;
+      const band = peak === null ? -1
+        : peak >= HEAT_BANDS_C.extreme ? 4 : peak >= HEAT_BANDS_C.danger ? 3
+        : peak >= HEAT_BANDS_C.caution ? 2 : peak >= HEAT_BANDS_C.warm ? 1 : 0;
+      const heatStep = band < 0 ? -1 : band === 0 ? 0 : Math.min(4, band + (dog.heatSensitive ? 1 : 0));
+      if(heatStep === 4){
+        dayStop(item('conditions.heat.stop', dog.heatSensitive
+          ? `It reaches about ${peak} °C on this walk today. That is dangerous for a heat-sensitive dog. Choose a cooler day.`
+          : `It reaches about ${peak} °C on this walk today. Heatstroke is a major risk for every dog. Choose a cooler day.`,
+        { max:peak }, dog.heatSensitive ? 'conditions.heat.stop.sensitive' : 'conditions.heat.stop'));
+      }else if(heatStep === 3){
+        const hot = item('conditions.heat.high', dog.heatSensitive
           ? 'Current heat conditions are high-risk for this heat-sensitive dog.'
           : 'Current heat conditions add material risk.', null,
-        dog.heatSensitive ? 'conditions.heat.high.sensitive' : 'conditions.heat.high'));
-      }else if(conditions.heatRisk === 'moderate'){
-        // "Moderate" on its own tells an owner nothing they can act on. When
-        // the forecast says when it turns hot, the hour is the advice.
+        dog.heatSensitive ? 'conditions.heat.high.sensitive' : 'conditions.heat.high');
+        penalise(25, hot);
+        noStrongToday = noStrongToday || hot;
+      }else if(heatStep === 2 || (heatStep === 1 && dog.heatSensitive)){
+        // "It gets hot later" is only said when the forecast reaches the heat
+        // threshold. A fixed "after midday" would be a made-up hour.
         const hotFrom = typeof conditions.hotFromLabel === 'string' && conditions.hotFromLabel
           ? conditions.hotFromLabel
           : null;
-        penalise(dog.heatSensitive ? 10 : 4, item('conditions.heat.moderate',
+        penalise(10, item('conditions.heat.moderate',
           hotFrom
             ? `Current conditions add moderate heat load, and it turns hot from ${hotFrom}.`
             : 'Current conditions add moderate heat load.',
-          hotFrom ? { hotFrom } : null,
+          hotFrom ? { time:hotFrom } : null,
           hotFrom ? 'conditions.heat.moderate.from' : 'conditions.heat.moderate'));
-      }else if(conditions.heatRisk === 'low'){
+      }else if(heatStep >= 0){
         if(heatWasAQuestion(conditions)){
           positives.push(item('conditions.heat.low', 'Current heat conditions are low-risk.'));
         }
       }else{
         unknowns.push(item('conditions.heat.unknown', 'Current heat conditions are unavailable.'));
       }
-      // A note, never a penalty: a coat solves it. Small dogs by weight,
-      // thin-coated ones (sighthounds, hairless breeds) by breed.
-      if(isColdDay(conditions) && dog.thinCoat){
+
+      // Cold (v1.11.0), on how the walk feels with the wind. Vets give two
+      // lines, freezing (RSPCA) and about -9 °C (Tufts), and say a few hours
+      // of cold are less dangerous than the same time in heat, so the steps
+      // are milder. The -15 °C line and the points are ORMA's own judgement.
+      // A cold-sensitive dog sits one step colder, a heavy-coated one a step
+      // warmer.
+      const feels = walk.feelsC;
+      const coldBand = feels === null ? 0
+        : feels <= COLD_BANDS_C.severe ? 3 : feels <= COLD_BANDS_C.hard ? 2
+        : feels <= COLD_BANDS_C.freezing ? 1 : 0;
+      const coldStep = coldBand === 0 ? 0
+        : Math.max(0, coldBand + (dog.coldSensitive ? 1 : dog.coldHardy ? -1 : 0));
+      const coatWords = dog.thinCoat ? 'A thin-coated dog' : dog.small ? 'A small dog'
+        : 'A dog that feels the cold';
+      if(coldStep >= 4){
+        dayStop(item('conditions.cold.stop',
+          `It feels like ${feels} °C on this walk today. That is too cold for a dog that feels the cold. Choose a milder day.`,
+          { feels }));
+      }else if(coldStep === 3){
+        const bitter = item('conditions.cold.severe',
+          `It feels like ${feels} °C on this walk today. Keep it short, keep moving and check paws and ears.`,
+          { feels });
+        penalise(25, bitter);
+        noStrongToday = noStrongToday || bitter;
+      }else if(coldStep === 2){
+        penalise(10, item('conditions.cold.hard', dog.coldSensitive
+          ? `It feels like ${feels} °C on this walk today. ${coatWords} chills fast at rests, so bring a coat and keep rests short.`
+          : `It feels like ${feels} °C on this walk today. Keep rests short and check paws.`,
+        { feels }, dog.coldSensitive ? 'conditions.cold.hard.sensitive' : 'conditions.cold.hard'));
+      }else if(coldStep === 1){
+        cautions.push(item('conditions.cold.freezing',
+          `It feels like ${feels} °C on this walk today. Keep rests short and check paws.`,
+          { feels }));
+      }
+      // Ice is the trouble for sore joints, not the cold itself.
+      if(coldBand >= 1 && dog.orthopedic){
+        cautions.push(item('conditions.cold.joints',
+          'Frozen ground is slippery. Take icy stretches slowly with sore joints.'));
+      }
+      // Above freezing a coat solves it, so it stays a note. Small dogs by
+      // weight, thin-coated ones (sighthounds, hairless breeds) by breed, and
+      // puppies, old or underweight dogs by what the owner told us.
+      if(coldStep < 2 && isColdDay(conditions) && dog.thinCoat){
         cautions.push(item('conditions.cold.thin-coat',
           `The forecast stays cold (up to ${conditions.dayMaxC} °C). A thin-coated dog chills fast at rests, so bring a coat.`,
           { max:conditions.dayMaxC }));
-      }else if(isColdDay(conditions) && dog.small){
+      }else if(coldStep < 2 && isColdDay(conditions) && dog.small){
         cautions.push(item('conditions.cold.small',
           `The forecast stays cold (up to ${conditions.dayMaxC} °C). A small dog chills fast at rests, so bring a coat.`,
+          { max:conditions.dayMaxC }));
+      }else if(coldStep < 2 && isColdDay(conditions) && dog.coldSensitive){
+        cautions.push(item('conditions.cold.sensitive',
+          `The forecast stays cold (up to ${conditions.dayMaxC} °C). A dog that feels the cold chills fast at rests, so bring a coat.`,
           { max:conditions.dayMaxC }));
       }
     }else{
@@ -912,6 +1063,14 @@
       if(!event) return;
       const severity = String(warning.severity || '').trim();
       const key = String(warning.id || index).replace(/[^A-Za-z0-9_-]+/g, '-');
+      // An orange or red thunderstorm warning is the one alert ORMA acts on:
+      // the advice for a storm is the same on every route, stay off the hill.
+      if(/thunder|gewitter|temporal|orage/i.test(event) && /^(severe|extreme|orange|red)$/i.test(severity) && !todayStop){
+        dayStop(item('conditions.storm.warning',
+          `An official thunderstorm warning is in force for this area (${severity}). Choose another day.`,
+          { event, severity }));
+        return;
+      }
       cautions.push(item(`conditions.warning.${key}`,
         `${event} in force for this area${severity ? ` (${severity})` : ''}. Check the weather card before setting out.`,
         { event, severity }, 'conditions.warning'));
@@ -949,6 +1108,12 @@
     // The breakdown's numbers must add up to the number on the card. When the
     // demands exceed everything the dog has, the floor is what the reader sees,
     // so the floor is recorded rather than left as an unexplained gap.
+    // A storm later in the day, or heat and cold one step short of a stop,
+    // keep the walk below a strong option, and the number below 85 with it.
+    if(noStrongToday && score > 84){
+      noStrongToday.impact += 84 - score;
+      score = 84;
+    }
     const rawScore = Math.round(score);
     score = Math.max(5, Math.min(100, rawScore));
     if(rawScore < 5){
@@ -972,6 +1137,20 @@
     // A route that rides an open chairlift is never a strong option, however
     // well the dog is declared to cope: the lift is the thing to think about.
     if(chairliftCaution && category === 'strong-option') category = 'possible-with-cautions';
+    if(noStrongToday && category === 'strong-option') category = 'possible-with-cautions';
+    // What the match is on a day without the stop, so a page can say the walk
+    // is fine another day. Asked once, and never from inside itself.
+    let usualScore = null;
+    if(todayStop && !input.withoutDay){
+      usualScore = calculateRecommendation({ ...input, currentConditions:{ status:'not-provided' }, withoutDay:true }).score;
+      // The stop's own sentence carries it, so every surface that shows the
+      // reason also says the walk is fine another day.
+      const stopEntry = hardStops.find(entry => entry.code === todayStop);
+      if(stopEntry){
+        stopEntry.vars = { ...(stopEntry.vars || {}), usual:usualScore };
+        stopEntry.message = `${stopEntry.message} Without it, this walk’s match is ${usualScore}%.`;
+      }
+    }
 
     return {
       scoringVersion: VERSION,
@@ -989,11 +1168,13 @@
       cautions: unique(cautions),
       unknowns: unique(unknowns),
       hardStops: unique(hardStops),
+      todayStop: todayStop ? { code:todayStop, usualScore } : null,
       effectiveDogLimits: {
         terrainRank: dog.terrain,
         distanceKm: dog.distanceKm,
         ascentM: dog.ascentM,
         heatSensitive: dog.heatSensitive,
+        coldSensitive: dog.coldSensitive,
         chairliftSafe: dog.chairliftSafe,
       },
       // Ordered by start distance so navigation can consume them directly
@@ -1009,6 +1190,9 @@
     COOL_DAY_MAX_C,
     SPRING_HEAT_FROM_C,
     COLD_DAY_MAX_C,
+    HEAT_BANDS_C,
+    COLD_BANDS_C,
+    walkWeather,
     isCoolDay,
     heatWasAQuestion,
     isColdDay,

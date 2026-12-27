@@ -165,7 +165,9 @@
     ['back', tx('Back or discs')],
     ['recovering', tx('Recovering from injury or surgery')],
     ['cardiac', tx('Heart condition')],
+    ['breathing', tx('Breathing condition')],
     ['overweight', tx('Overweight')],
+    ['underweight', tx('Underweight')],
     ['heat', tx('Struggles in heat, flat-nosed')],
     ['vision', tx('Poor sight or hearing')],
   ];
@@ -173,7 +175,7 @@
     joints: tx('Joints or hips'), back: tx('Back or discs'),
     heat: tx('Struggles in heat, flat-nosed'), cardiac: tx('Heart condition'),
     recovering: tx('Recovering from injury or surgery'), vision: tx('Poor sight or hearing'),
-    overweight: tx('Overweight'),
+    overweight: tx('Overweight'), breathing: tx('Breathing condition'), underweight: tx('Underweight'),
   };
 
   function esc(str) {

@@ -77,6 +77,14 @@
       : (Number.isFinite(Number(input))?Number(input):null);
     const declared=recommendation&&VERDICTS[recommendation.category]?recommendation.category:null;
     const verdict=VERDICTS[declared||categoryForScore(score)];
+    // A day stop (a storm, or heat or cold past what vets call safe) is about
+    // today, not the trail, and says so in place of "Low match".
+    if(recommendation&&recommendation.todayStop){
+      const t=dictionary(translate);
+      const key='recommendation.category.not-recommended-today';
+      const said=t?t(key):null;
+      return {...verdict,label:said&&said!==key?said:'Not recommended today',today:true,score:Number.isFinite(score)?score:null};
+    }
     return {...verdict,label:categoryLabel(verdict.category,translate),score:Number.isFinite(score)?score:null};
   }
 

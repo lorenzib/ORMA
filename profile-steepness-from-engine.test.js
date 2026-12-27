@@ -37,7 +37,7 @@ describe('a real dog\'s steepness limit comes from the engine, not the old fitne
     expect(tolerance(effectiveOverrides(healthy, null))).toBe(2);
   });
 
-  test('one limit leaves moderately steep, as the engine says (1.10.0)', () => {
+  test('one limit leaves moderately steep, as the engine says (1.10.0, unchanged in 1.11.0)', () => {
     expect(tolerance(effectiveOverrides({ ...healthy, ageBand:'9-10' }, null))).toBe(1);
     expect(tolerance(effectiveOverrides({ ...healthy, conditions:['joints'] }, null))).toBe(1);
   });

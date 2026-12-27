@@ -24,7 +24,7 @@
   let ownerSteepness=null; // the homepage wizard's steepnessLimit, kept as saved
   const CONDITION_CODES={
     'Joint or hip issues':'joints','Back / disc history':'back','Heart condition':'cardiac',
-    'Overweight':'overweight','Recovering from injury':'recovering','Impaired vision':'vision',
+    'Overweight':'overweight','Breathing condition':'breathing','Underweight':'underweight','Recovering from injury':'recovering','Impaired vision':'vision',
     'Heat sensitivity':'heat'
   };
   function canonicalBreeds(){return typeof DOG_BREEDS!=='undefined'?DOG_BREEDS:[];}
@@ -179,7 +179,7 @@
       ? t('account.impact.distanceWhy','{fitness} fitness ({base} km), shorter for: {why}.',{fitness:fitnessLabel,base:range.base,why:range.why.join(', ')})
       : t('account.impact.distance','{fitness} fitness{distance}.',{fitness:fitnessLabel,distance:' ('+range.base+' km)'});
     const heatDeclared=conds.includes('heat');
-    const heat=heatDeclared||conds.includes('cardiac')||conds.includes('overweight')||!!traits.heatSensitive;
+    const heat=heatDeclared||conds.includes('cardiac')||conds.includes('overweight')||conds.includes('breathing')||!!traits.heatSensitive;
     const steep=steepnessLimit();
     const ownerSet=ownerSteepness!==null&&steep<steepnessLimit(true);
     document.getElementById('profileTerrain').textContent=steep>=2

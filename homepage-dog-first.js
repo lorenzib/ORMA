@@ -64,7 +64,7 @@
     var out = [];
     if (has('joints') || has('back') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
     else if (has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heart', 'Shorter walks with less climb.'));
-    if (has('heat') || has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
+    if (has('heat') || has('cardiac') || has('overweight') || has('breathing')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
     if (has('vision')) out.push(t('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
     return out;
   }

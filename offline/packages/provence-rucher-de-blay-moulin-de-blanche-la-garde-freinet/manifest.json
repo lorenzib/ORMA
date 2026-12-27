@@ -4,7 +4,7 @@
   "name": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet",
   "version": "2026.12.26-beta.3",
   "generatedAt": "2026-12-26T00:04:50.115Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 427128,
   "packageBudgetBytes": 5242880,

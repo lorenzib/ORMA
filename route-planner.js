@@ -1267,7 +1267,7 @@
     const rec = recommendTrail(record, subject, conditions);
     const declared = rec.category === 'recommended' ? 'strong-option' : rec.category;
     const verdict = window.OrmaMatchVerdict
-      ? window.OrmaMatchVerdict.verdictFor({ score:rec.score, category:declared })
+      ? window.OrmaMatchVerdict.verdictFor({ score:rec.score, category:declared, todayStop:rec.todayStop })
       : { label:'', color:'inherit' };
     const guest = typeof window.t === 'function' ? window.t('recommendation.subject.guest') : '';
     const name = (dogProfile && String(dogProfile.name || '').trim())

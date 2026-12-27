@@ -14,6 +14,21 @@ and reviewed examples are documented in
 
 ## Current version
 
+Version `1.11.0` lets the day's weather rule a walk out (owner, 27 Dec 2026).
+A thunderstorm forecast for the walk, or an orange or red official thunderstorm
+warning, makes it "Not recommended today" for every dog; a storm later that day
+is a caution and never a strong option; rain alone changes nothing. Heat follows
+the Vets Now walking bands at the hottest hour of the walk (20, 24, 28 and
+32 °C): 32 °C rules the day out for every dog, 28 °C for a heat-sensitive one.
+Cold counts on "feels like" (0, -10 and -15 °C), milder than heat, and rules the
+day out only for a cold-sensitive dog at -15 °C. Heat-sensitive now includes
+Greyhound, English Springer Spaniel, Golden Retriever, Staffordshire Bull
+Terrier, 50 kg or more, puppies, dogs of 12 or more and a breathing condition;
+cold-sensitive is under 5 kg, a thin coat, a puppy, 11 or more, or underweight.
+The result carries `todayStop` with the match on a day without the stop. One
+reviewed fixture changes: `heat-sensitive-dog-hot-day` is now not recommended
+today. Rules, numbers and sources: `docs/architecture/SCORE-04-weather-day-rules.md`.
+
 Version `1.10.0` gives dogs with a limit fairer steepness. A trail's terrain
 rank is its steepest grade anywhere, so one short steep step marked a whole
 walk steep: 263 of 368 Dolomites walks are rank 2. The score now reads the

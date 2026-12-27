@@ -155,7 +155,7 @@ function profileInsights(profile){
     out.push({ icon:'paw', title:tx('Go easy on the joints'),
       sub:tx('A declared joint, back or recovering condition means technical, uneven ground costs more, favour smoother, gentler trails.') });
   }
-  if((conds.includes('heat') || conds.includes('cardiac') || conds.includes('overweight')) && !tr.heatSensitive){
+  if((conds.includes('heat') || conds.includes('cardiac') || conds.includes('overweight') || conds.includes('breathing')) && !tr.heatSensitive){
     out.push({ icon:'heat', title:tx('Extra care in the heat'),
       sub:tx('A declared heart, weight or heat-related condition means hot, exposed routes cost more, start early and prioritise shade.') });
   }
@@ -217,10 +217,13 @@ function effectiveOverrides(profile, adjustOverride){
   // reads it, and this override used to switch it back off.
   const lowHeatTolerance = !!(profile.behaviour && profile.behaviour.heatTolerance === 'low');
   const heatSensitive = !!(traits.heatSensitive || conds.includes('heat')
-    || conds.includes('cardiac') || conds.includes('overweight') || lowHeatTolerance);
+    || conds.includes('cardiac') || conds.includes('overweight') || conds.includes('breathing') || lowHeatTolerance);
   const fragile = orthopedic || senior;
 
   return {
+    // Cold (scoring 1.11.0): what the owner told us. The engine adds size,
+    // coat and age itself.
+    coldSensitive: conds.includes('underweight'),
     terrain: String(terrain),
     distance: String(distance),
     heatSensitive,

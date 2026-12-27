@@ -225,6 +225,70 @@
     return Math.round(max);
   }
 
+  const DAY_START_MINUTE=8*60;
+  const DAY_END_MINUTE=19*60;
+  const THUNDER_CODES=[95,96,99];
+  const FREEZING_CODES=[56,57,66,67];
+
+  // Rain, snow, storms and wind over the hours people walk (08:00 to 19:00),
+  // from now on when the day has started. Only what the forecast carries is
+  // returned: an absent field stays absent, and the engine assumes nothing.
+  function dayWeather(input){
+    const hourly=input&&input.hourly;
+    const times=hourly&&Array.isArray(hourly.time)?hourly.time:[];
+    const today=dayKey(input&&input.currentTime);
+    const nowMinute=minuteOfDay(input&&input.currentTime);
+    if(!today||nowMinute===null||!times.length)return {};
+    const left=times.map((time,index)=>({index,day:dayKey(time),minute:minuteOfDay(time)}))
+      .filter(hour=>hour.day===today&&hour.minute!==null&&hour.minute+60>nowMinute);
+    const walking=left.filter(hour=>hour.minute>=DAY_START_MINUTE&&hour.minute<DAY_END_MINUTE);
+    const hours=walking.length?walking:left;
+    const read=key=>Array.isArray(hourly[key])&&hourly[key].length===times.length
+      ?hours.map(hour=>hourly[key][hour.index]).filter(value=>value!==null&&Number.isFinite(Number(value))).map(Number):[];
+    const sum=values=>Math.round(values.reduce((total,value)=>total+value,0)*10)/10;
+    const out={};
+    const codes=read('weather_code');
+    if(codes.length){
+      out.storm=codes.some(code=>THUNDER_CODES.includes(code));
+      out.freezingRain=codes.some(code=>FREEZING_CODES.includes(code));
+    }
+    const rain=read('precipitation');
+    const fresh=read('snowfall');
+    // Precipitation counts melted snow too. Open-Meteo: 7 cm of snowfall is
+    // 10 mm of water, so what is left is the rain.
+    if(rain.length)out.rainMm=Math.max(0,Math.round((sum(rain)-sum(fresh)/0.7)*10)/10);
+    if(fresh.length)out.snowfallCm=sum(fresh);
+    const depth=read('snow_depth');
+    if(depth.length&&input.snowIsLocal!==false)out.snowDepthCm=Math.round(Math.max(...depth)*1000)/10;
+    const gusts=read('wind_gusts_10m');
+    if(gusts.length)out.gustKmh=Math.round(Math.max(...gusts));
+    // Hour by hour for the rest of the day (scoring 1.11.0): the engine
+    // reads the hours of one walk from these, so a cool morning walk is not
+    // judged by the afternoon. Temperatures are the altitude-corrected ones;
+    // "feels like" is corrected by the same amount.
+    const temps=Array.isArray(input.hourlyTemps)?input.hourlyTemps:[];
+    const tempTimes=Array.isArray(input.hourlyTimes)?input.hourlyTimes:[];
+    const tempAt=new Map();
+    tempTimes.forEach((time,index)=>{const value=Number(temps[index]);if(Number.isFinite(value))tempAt.set(String(time),value);});
+    const feelsList=Array.isArray(hourly.apparent_temperature)&&hourly.apparent_temperature.length===times.length?hourly.apparent_temperature:null;
+    const codeList=Array.isArray(hourly.weather_code)&&hourly.weather_code.length===times.length?hourly.weather_code:null;
+    const shift=Number.isFinite(Number(input.altitudeDeltaC))?Number(input.altitudeDeltaC):0;
+    out.nowMinute=nowMinute;
+    out.hours=left.filter(hour=>tempAt.has(String(times[hour.index]))).map(hour=>{
+      const feels=feelsList&&feelsList[hour.index]!==null?Number(feelsList[hour.index]):NaN;
+      const entry={m:hour.minute,t:Math.round(tempAt.get(String(times[hour.index]))*10)/10};
+      if(Number.isFinite(feels))entry.f=Math.round((feels-shift)*10)/10;
+      return entry;
+    });
+    if(codeList){
+      out.stormHours=left.filter(hour=>THUNDER_CODES.includes(Number(codeList[hour.index])))
+        .map(hour=>({m:hour.minute,label:formatTime(hour.minute)}));
+    }
+    const elevation=input.elevationM;
+    if(elevation!==null&&elevation!==undefined&&Number.isFinite(Number(elevation)))out.elevationM=Number(elevation);
+    return out;
+  }
+
   // Today's heat, in the vocabulary the recommendation engine reads.
   function currentConditions(input){
     const temp=Number(input&&input.temperatureC);
@@ -243,6 +307,7 @@
       // Only present when the forecast actually crosses the threshold later
       // today. Absent means the engine says nothing about an hour.
       hotFromLabel:onset&&heatRisk!=='high'?onset.label:null,
+      ...dayWeather(input),
       // SCORE-01 requires a conditions snapshot to carry its observation time
       // and to stop being described as live once stale. Stamping it here means
       // a caller cannot forget it; isFresh() below is the shared expiry rule.
@@ -269,5 +334,5 @@
     return isFresh(conditions,now)?conditions:{status:'not-provided'};
   }
 
-  return {DAYLIGHT_BUFFER_MINUTES,PLANNING_BUFFER_MINUTES,PREFERRED_START_MINUTES,WARM_C,HOT_C,CONDITIONS_MAX_AGE_MS,minuteOfDay,formatTime,dayLabel,parseDurationHours,recommendation,markup,heatOnset,currentConditions,isFresh,scoringConditions};
+  return {dayWeather,DAYLIGHT_BUFFER_MINUTES,PLANNING_BUFFER_MINUTES,PREFERRED_START_MINUTES,WARM_C,HOT_C,CONDITIONS_MAX_AGE_MS,minuteOfDay,formatTime,dayLabel,parseDurationHours,recommendation,markup,heatOnset,currentConditions,isFresh,scoringConditions};
 });

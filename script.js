@@ -3645,7 +3645,7 @@ function liRecommendationPresentation(trail, profile){
   // 'recommended' is the engine's older name for the same verdict.
   const declared = recommendation.category === 'recommended' ? 'strong-option' : recommendation.category;
   const category = verdict
-    ? verdict.verdictFor({ score, category: declared })
+    ? verdict.verdictFor({ score, category: declared, todayStop: recommendation.todayStop })
     : { label:'', color:'inherit' };
   // The level, not words for it: match-verdict.js owns both the wording and
   // the rule about when it is worth saying. This file used to hold a third

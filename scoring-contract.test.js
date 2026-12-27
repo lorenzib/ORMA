@@ -11,7 +11,7 @@ function run(fixture){
 
 describe('SCORE-01 canonical recommendation contract', () => {
   test('the fixture set and calculator use the same immutable version', () => {
-    expect(scoring.VERSION).toBe('1.10.0');
+    expect(scoring.VERSION).toBe('1.11.0');
     expect(fixtures.scoringVersion).toBe(scoring.VERSION);
   });
 
@@ -92,7 +92,9 @@ describe('SCORE-01 canonical recommendation contract', () => {
     const coolResult = run(cool);
     const hotResult = run(hot);
     expect(coolResult.positiveReasons.map(entry => entry.code)).toContain('trail.heat.low');
-    expect(hotResult.cautions.map(entry => entry.code)).toContain('conditions.heat.high');
+    // v1.11.0: 28 °C or more rules the day out for a heat-sensitive dog.
+    expect(hotResult.hardStops.map(entry => entry.code)).toContain('conditions.heat.stop');
+    expect(hotResult.todayStop.code).toBe('conditions.heat.stop');
   });
 
   // v1.8.0. Rundweg St. Magdalena, 3.2 km and 134 m, was "Good with care" at
@@ -368,7 +370,7 @@ describe('SCORE-01 canonical recommendation contract', () => {
     expect(result.factors.every(factor => Number.isFinite(factor.impact))).toBe(true);
   });
 
-  test('an official area warning is a note in the breakdown, never a cost', () => {
+  test('an official area warning other than a severe thunderstorm is a note, never a cost', () => {
     const input = {
       dog:steadyDog,
       trail:idealPhysicalRoute,
@@ -378,7 +380,7 @@ describe('SCORE-01 canonical recommendation contract', () => {
     const warned = scoring.calculateRecommendation({
       ...input,
       currentConditions:{ ...input.currentConditions, warnings:[
-        { id:'meteoalarm-1', event:'Orange Thunderstorm Warning', severity:'severe' },
+        { id:'meteoalarm-1', event:'Yellow Thunderstorm Warning', severity:'moderate' },
         { id:'meteoalarm-2', event:'Orange Rain Warning', severity:'severe' },
         { id:'bad', event:'' },
       ] },
@@ -391,8 +393,8 @@ describe('SCORE-01 canonical recommendation contract', () => {
     const notes = warned.factors.filter(factor => factor.messageKey === 'conditions.warning');
     expect(notes).toHaveLength(2);
     expect(notes.every(factor => factor.impact === 0)).toBe(true);
-    expect(notes[0].message).toBe('Orange Thunderstorm Warning in force for this area (severe). Check the weather card before setting out.');
-    expect(notes[0].vars).toEqual({ event:'Orange Thunderstorm Warning', severity:'severe' });
+    expect(notes[0].message).toBe('Yellow Thunderstorm Warning in force for this area (moderate). Check the weather card before setting out.');
+    expect(notes[0].vars).toEqual({ event:'Yellow Thunderstorm Warning', severity:'moderate' });
     expect(warned.cautions.map(entry => entry.code)).toEqual(
       expect.arrayContaining(['conditions.warning.meteoalarm-1', 'conditions.warning.meteoalarm-2']));
     // Warnings without a forecast still reach the reader.

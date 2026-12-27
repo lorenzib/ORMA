@@ -11,7 +11,7 @@ const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 const html = read('index.html');
 const DOG_KEY = 'dolopaws-pending-dog-profile';
 // Seven since 17 Dec 2026: joints and back each have their own box.
-const CODES = ['joints', 'back', 'recovering', 'cardiac', 'overweight', 'heat', 'vision'];
+const CODES = ['joints', 'back', 'recovering', 'cardiac', 'breathing', 'overweight', 'underweight', 'heat', 'vision'];
 
 function setup(existing){
   window.localStorage.clear();
@@ -35,7 +35,7 @@ function tick(code){
 }
 
 describe('the quick form\'s health line', () => {
-  test('is optional, closed, and holds the seven boxes the score reads', () => {
+  test('is optional, closed, and holds the nine boxes the score reads', () => {
     setup();
     const line = document.getElementById('hpDfHealth');
     expect(line.open).toBe(false);
@@ -69,7 +69,7 @@ describe('the quick form\'s health line', () => {
     expect(read('styles.css')).toMatch(/\.hp-wiz-conds span\{[^}]*min-height:38px/);
   });
 
-  test('the app\'s first launch and the floating card ask the same seven', () => {
+  test('the app\'s first launch and the floating card ask the same nine', () => {
     const app = read('app-welcome.js');
     const card = read('homepage-search.js');
     CODES.forEach(code => {
@@ -81,7 +81,7 @@ describe('the quick form\'s health line', () => {
   });
 
   // Owner, 17 Dec 2026: one list of words in the quick form, the full form and Account.
-  test('the quick form, the full form and Account name the seven the same way', () => {
+  test('the quick form, the full form and Account name the nine the same way', () => {
     const WORDS = ['Joints or hips', 'Back or discs', 'Recovering from injury or surgery', 'Heart condition', 'Overweight', 'Struggles in heat, flat-nosed', 'Poor sight or hearing'];
     const home = read('index.html'), full = read('dog-wizard.js'), account = read('account.html'), app = read('app-welcome.js'), it = read('i18n-phrases-it.js');
     WORDS.forEach(word => {
@@ -126,7 +126,7 @@ describe('every health answer moves the score', () => {
 
   test.each(CODES)('%s changes at least one limit', code => {
     const withIt = limits({ ...dog, conditions:[code] });
-    const same = ['distance', 'terrain', 'heatSensitive', 'hazardMult', 'exposureExtra'].every(key => withIt[key] === healthy[key]);
+    const same = ['distance', 'terrain', 'heatSensitive', 'coldSensitive', 'hazardMult', 'exposureExtra'].every(key => withIt[key] === healthy[key]);
     expect(same).toBe(false);
   });
 

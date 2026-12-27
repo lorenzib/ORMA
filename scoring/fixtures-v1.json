@@ -1,5 +1,5 @@
 {
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "trailFixtures": {
     "easy-reviewed": {
       "metrics": {
@@ -343,7 +343,7 @@
     },
     {
       "id": "heat-sensitive-dog-hot-day",
-      "decision": "A normally easy route drops to caution when current heat is high for a heat-sensitive dog.",
+      "decision": "A normally easy route is ruled out for the day when the walk reaches 28 °C or more for a heat-sensitive dog (owner, 27 Dec 2026, after the Vets Now bands: dangerous for all, life-threatening for flat-faced and obese dogs).",
       "dog": {
         "ageYears": 4,
         "weightKg": 22,
@@ -356,11 +356,12 @@
       "trail": "easy-reviewed",
       "currentConditions": {
         "status": "known",
-        "heatRisk": "high"
+        "heatRisk": "high",
+        "temperatureC": 29
       },
       "expected": {
-        "score": 75,
-        "category": "possible-with-cautions",
+        "score": 5,
+        "category": "not-recommended",
         "confidence": "high"
       }
     },
