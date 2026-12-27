@@ -118,6 +118,15 @@ describe('heat, by the hottest hour of the walk', () => {
   });
 });
 
+test('a page can add heat sensitivity to a dog, never switch it off', () => {
+  const at29 = (ageYears, heatSensitive) => engine.calculateRecommendation({
+    trail: { metrics: { distanceKm: 4 } }, dog: { ...ORDINARY, ageYears }, effectiveLimits: { heatSensitive },
+    currentConditions: { status: 'known', walkMaxC: 29, dayMaxC: 29 } }).category === TODAY;
+  expect(at29(13, false)).toBe(true);
+  expect(at29(4, false)).toBe(false);
+  expect(at29(4, true)).toBe(true);
+});
+
 describe('cold, by how cold the walk feels', () => {
   const HARDY = { ...ORDINARY, traits: { coldHardy: true } };
   const THIN = { ...ORDINARY, traits: { thinCoat: true } };

@@ -540,8 +540,10 @@
     if(Number.isFinite(limitOverride.ascentM)){
       dog.ascentM = Math.max(100, Math.min(1200, limitOverride.ascentM));
     }
-    if(typeof limitOverride.heatSensitive === 'boolean'){
-      dog.heatSensitive = limitOverride.heatSensitive;
+    // A page can add heat sensitivity, never take away what the dog's own age,
+    // weight, breed or health says.
+    if(limitOverride.heatSensitive === true){
+      dog.heatSensitive = true;
     }
     const parts = trailParts(input.trail);
     const metrics = parts.metrics;
