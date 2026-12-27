@@ -73,7 +73,7 @@ def card_six() -> Image.Image:
     # The count is in ../SOURCES.md: 4,659 verified walks on 25 December 2026.
     write(
         image, TOP + 100,
-        "More than 4,600 verified dog walks in Italy, France, Switzerland, Austria and Germany.",
+        "More than 5,000 verified dog walks in Italy, France, Switzerland, Austria and Germany.",
         body(39), 54, width=460,
     )
     y = write(

@@ -1,6 +1,6 @@
 # Instagram carousels: where each claim comes from
 
-Checked on 25 December 2026. Read this before changing or posting a slide, and
+Checked on 27 December 2026. Read this before changing or posting a slide, and
 recheck the numbers on the day of posting.
 
 The slides to post are in `welcome-to-orma/final-six-card/export/`,
@@ -23,7 +23,7 @@ The logo and colours come from `images/brand/` and `styles.css` through
 | 2 | Born in the Dolomites; the Tre Cime in the logo | `about.html`, Our story |
 | 4 | Plan the walk around the dog; age changes what suits them | `about.html`, Our story; `how-scoring-works.html`, rules on drops, steepness and descents |
 | 5 | Orma means footprint | `about.html`, definition |
-| 6 | More than 4,600 verified dog walks | 4,659 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (4,696 walks in all) |
+| 6 | More than 5,000 verified dog walks | 5,183 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (5,220 walks in all) |
 | 6 | Italy, France, Switzerland, Austria and Germany | The same files: verified walks in each country |
 | 6 | Find walks that fit your dog, not just your destination | Lead line chosen by the owner, 25 December 2026 |
 
@@ -57,7 +57,7 @@ Verified does **not** mean walked. No walk in the data is recorded as walked by
 ORMA, so no slide may say so.
 
 Slide 6 says "recorded sources", not "official sources" as
-`how-scoring-works.html` does: at least 122 of the 4,659 verified walks link to
+`how-scoring-works.html` does: at least 242 of the 5,183 verified walks link to
 nothing beyond OpenStreetMap.
 
 The pictures of the site on slides 2 to 5 come from the live pages through
