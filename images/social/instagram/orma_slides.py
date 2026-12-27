@@ -109,17 +109,18 @@ def write(image: Image.Image, y: int, text: str, selected: ImageFont.FreeTypeFon
 def write_line(image: Image.Image, y: int, text: str, selected: ImageFont.FreeTypeFont, leading: int,
                fill: str, x: int, width: int) -> int:
     draw = ImageDraw.Draw(image)
-    line = ""
+    lines: list[list[str]] = [[]]
     for word in text.split():
-        candidate = f"{line} {word}".strip()
-        if line and draw.textlength(candidate, font=selected) > width:
-            draw.text((x, y), line, font=selected, fill=fill)
-            y += leading
-            line = word
-        else:
-            line = candidate
-    draw.text((x, y), line, font=selected, fill=fill)
-    return y + leading
+        if lines[-1] and draw.textlength(" ".join(lines[-1] + [word]), font=selected) > width:
+            lines.append([])
+        lines[-1].append(word)
+    # No word is left alone on the last line.
+    if len(lines) > 1 and len(lines[-1]) == 1 and len(lines[-2]) > 2:
+        lines[-1].insert(0, lines[-2].pop())
+    for line in lines:
+        draw.text((x, y), " ".join(line), font=selected, fill=fill)
+        y += leading
+    return y
 
 
 def write_right(image: Image.Image, y: int, text: str, size: int = 32, fill: str = ACCENT) -> None:

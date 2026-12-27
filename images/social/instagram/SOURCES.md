@@ -18,24 +18,25 @@ The logo and colours come from `images/brand/` and `styles.css` through
 
 | Slide | Claim | Source |
 |---|---|---|
-| 1, 3 | Freddy, a terrier cross, set the pace; from whirlwind to careful old dog | `about.html`, Our story ("Learning to match my stride to his") |
+| 1 | Walks matched to fitness, age, health and build | `how-scoring-works.html`, Step 2 |
+| 3 | Freddy, a terrier cross, from whirlwind puppy to careful old dog | `about.html`, Our story ("Learning to match my stride to his") |
 | 2 | Born in the Dolomites; the Tre Cime in the logo | `about.html`, Our story |
-| 4 | The route adapts to the dog, the ground matters more with age | `about.html`, Our story; `how-scoring-works.html`, rules on drops, steepness and descents |
-| 5 | Orma means a footprint, a trace | `about.html`, definition |
+| 4 | Plan the walk around the dog; age changes what suits them | `about.html`, Our story; `how-scoring-works.html`, rules on drops, steepness and descents |
+| 5 | Orma means footprint | `about.html`, definition |
 | 6 | More than 4,600 verified dog walks | 4,659 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (4,696 walks in all) |
-| 6 | Across the Alps and beyond | The same files: Italy, France, Switzerland, Austria and Germany, with Liguria, Provence and the Apennines |
+| 6 | Italy, France, Switzerland, Austria and Germany | The same files: verified walks in each country |
 | 6 | Find walks that fit your dog, not just your destination | Lead line chosen by the owner, 25 December 2026 |
 
 ## How ORMA works
 
 | Slide | Claim | Source |
 |---|---|---|
-| 1 | Same trail, two dogs, two different days | `how-scoring-works.html`, Step 3 ("Same trail, two dogs, two scores") |
+| 1 | Three steps from profile to trail | `how-scoring-works.html` |
 | 2 | Fitness, age, health and build go into every match | `how-scoring-works.html`, Step 2; `dog-wizard.js` |
-| 3 | Steep ground, drops and scree set the level, the same for every dog | `trail-level.js`; `how-scoring-works.html`, Step 1 |
+| 3 | The ground sets the level, the same for every dog | `trail-level.js`; `how-scoring-works.html`, Step 1 |
 | 3 | Trail level: Moderate, on the photo | Mittlerer Rundweg am Karer See (`osm-19974724`), Moderate in `trail-level.js` |
-| 4 | A match percentage and the cautions behind it | `how-scoring-works.html`, Step 3 and "Every rule and what it costs" |
-| 5 | A route not fully checked is held back | Held at 80 in `scoring/recommendation-v1.js` |
+| 4 | A match percentage, its cautions and what lowered it; 85% or more is a strong option | `how-scoring-works.html`, Step 3 and "Every rule and what it costs" |
+| 5 | A route missing a key check stays at 80% or below | Held at 80 in `scoring/recommendation-v1.js` |
 | 5 | A blank answer never counts for or against a trail | `how-scoring-works.html`, Step 2 |
 | 5 | A guide, not a guarantee; choose the gentler trail | `how-scoring-works.html` |
 | 6 | Compare distance, climb, shade, water and match | `compare-page.js` |
@@ -47,7 +48,7 @@ The logo and colours come from `images/brand/` and `styles.css` through
 |---|---|---|
 | 1, 2 | What we record: surface, drops, hazards, shade, water, heat, dog rules | `how-scoring-works.html`, Step 1 |
 | 3 | Easy, Moderate or Demanding, set by the ground alone | `trail-level.js`; `how-scoring-works.html`, Step 1 |
-| 4 | Age, joints and a thick coat change the score; what each demand takes off | `how-scoring-works.html`, Step 2 and "Every rule and what it costs" |
+| 4 | 18 km and 1,200 m for high fitness, 5 km and 250 m for low; age, health and build can lower them | `how-scoring-works.html`, Step 2 |
 | 5 | No match above 80% until path, drops, ground and dog rules are checked | `CRITICAL_CATEGORIES` in `scoring/recommendation-v1.js` |
 | 6 | Verified means checked against recorded sources, not walked | `VERIFICATION.md`, Trail tiers; `verified.sources` on each walk |
 | 6 | Reviewed, Imported; a guide, not a guarantee | `how-scoring-works.html`, How well we know the trail |

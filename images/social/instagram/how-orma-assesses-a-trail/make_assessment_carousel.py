@@ -55,7 +55,7 @@ def card_six() -> Image.Image:
     eyebrow(image, 180, "WHAT WE KNOW, WE LABEL")
     y = write(
         image, draw_labels_panel(image) + 48,
-        "Verified means checked against recorded sources, such as a tourist board, a park or a waymarked route. It doesn’t mean we have walked it.",
+        "Verified means we’ve checked the walk against recorded sources, such as a tourist board, a park or a waymarked route. It doesn’t mean we’ve walked it.",
         body(38), 51,
     )
     y = write(image, y + 34, "The score is a guide, not a guarantee. When in doubt, choose the gentler trail.", heading(54), 61)
@@ -67,31 +67,31 @@ def main() -> None:
     slides = [
         cover_slide(
             "HOW ORMA ASSESSES A TRAIL",
-            "What does this trail ask of your dog?",
-            "It is the question we put to every mountain before it gets a score.",
+            "How we score a trail for your dog",
+            "The ground, the conditions and your dog. Here’s what counts.",
         ),
         picture_slide(
             2, "STEP ONE · THE MOUNTAIN", lambda image: paste_capture(image, "trail-facts.png"),
-            "First, we read the ground",
-            "Distance and climb are only the start. We look at the surface, the drops and the hazards on record.",
-            "Then what a dog feels first: shade, water and heat. And whether dogs are welcome at all.",
+            "We start with the trail",
+            "Distance, climb and descent. Surface, drops and recorded hazards. The facts you’d want before any mountain walk.",
+            "Then the facts your dog needs: shade, water, heat and local dog rules.",
         ),
         picture_slide(
             3, "TWO SCORES ON EVERY TRAIL", lambda image: paste_capture(image, "two-scores.png"),
-            "The mountain doesn’t play favourites",
-            "Easy, Moderate or Demanding: the ground alone sets the level, and it is the same for a Chihuahua and a husky.",
-            "What changes is the match.",
+            "Easy, Moderate or Demanding",
+            "The trail level comes from the ground: how steep it is, how rough it is, and whether there are drops beside the path.",
+            "It’s the same for every dog. The match is personal.",
         ),
         picture_slide(
             4, "STEP TWO · THE MATCH", lambda image: paste_capture(image, "dog-limits.png"),
-            "Then we meet your dog",
-            "Young legs, old hips, a thick coat in July. Fitness, age, health and build all change what a climb costs.",
-            "You see what each demand takes off the score, and why.",
+            "Then we add your dog",
+            "In our scoring, high fitness means up to 18 km and 1,200 m of climb. Low fitness means 5 km and 250 m.",
+            "Age, health and build can lower those limits.",
         ),
         picture_slide(
             5, "STEP THREE · OUR CONFIDENCE", lambda image: paste_capture(image, "held-at-80.png"),
-            "In the mountains, honesty comes first",
-            "Until we have checked the path, drops, ground and dog rules, no match goes above 80%, however good it looks.",
+            "Missing a check? We cap the score.",
+            "If we haven’t checked the path, drops, ground or dog rules, the match stays at 80% or below.",
             "The missing points are our homework, not your dog’s.",
         ),
         card_six(),
