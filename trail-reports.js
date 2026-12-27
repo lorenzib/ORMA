@@ -603,7 +603,10 @@ function initTrailReports(map, trail){
   if (ratePrompt){
     const paint = n => {
       Array.from(ratePrompt.children).forEach((button, index) => { button.innerHTML = starSvgIcon(index < n, 30); });
-      if (rateWord) rateWord.textContent = tx(ORMA_RATING_WORDS[n]);
+      // The paws are the one way into a review (27 Dec 2026): say so.
+      const mouse = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      if (rateWord) rateWord.textContent = n ? tx(ORMA_RATING_WORDS[n])
+        : tx(mouse ? 'Click a paw to rate and review' : 'Tap a paw to rate and review');
     };
     ratePrompt.innerHTML = [1, 2, 3, 4, 5].map(value =>
       `<button type="button" data-rate="${value}" aria-label="${tx('{rating} out of 5', { rating:value })}"></button>`).join('');

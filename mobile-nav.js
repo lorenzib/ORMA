@@ -421,7 +421,6 @@
         el.textContent = copy('footer.offlineMaps', 'Offline maps');
       });
     });
-    document.querySelectorAll('.site-tabbar .site-tab--saved').forEach(el => show(el, member));
   }
   syncMemberLinks(memberLinksState);
 
@@ -698,6 +697,9 @@
       if(f === 'dog.html' || f === 'journal.html') return 'dog';
       // Collections are part of Explore now; the top bar still marks them.
       if(f === 'collections.html' || f === 'collection.html') return tabbarMode ? 'trails' : 'collections';
+      // Drawing a route and the "recording is in the app" page are reached
+      // from Explore and lead back to it (27 Dec 2026).
+      if(f === 'route-planner.html' || f === 'walk.html') return 'trails';
       if(f === 'safety-guide.html') return 'safety';
       if(f === 'settings.html') return 'settings';
       if(f === 'about.html') return 'about';
@@ -1234,7 +1236,14 @@
       tabbarMode = true;
       const file = pageFile.toLowerCase();
       if(inApp && file === 'walk.html') return;
-      const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'
+      // Every screen lights the place it belongs to (owner, 27 Dec 2026):
+      // Draw a route keeps its routes in Saved, Account sits under Journal
+      // and Dog safety and its guides are part of Explore.
+      const guide = !!prefix && pagePath.startsWith('guides/');
+      const current = file === 'walk.html' ? 'record'
+        : file === 'route-planner.html' ? 'saved'
+        : (file === 'account.html' || file === 'profile.html') ? 'dog'
+        : (file === 'safety-guide.html' || guide) ? 'trails'
         : inApp && file === 'index.html' ? 'trails' : (activeKey() || (exploreHere(!!authSummary()) ? 'trails' : ''));
       tabbarMode = false;
       const bar = document.createElement('nav');
