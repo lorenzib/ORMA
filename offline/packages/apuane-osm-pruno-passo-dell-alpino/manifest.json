@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-pruno-passo-dell-alpino",
   "name": "Pruno to Passo dell’Alpino",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:41:31.342Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.041Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 579628,
@@ -233,7 +233,7 @@
       "label": "Pruno to Passo dell’Alpino safety information",
       "url": "safety.json",
       "bytes": 2019,
-      "sha256": "8c70ef78a58acd0d74499d8a0244529cceb938545905a6215065ff9709bb2df3"
+      "sha256": "4456c91b74373553ae8f6aa1ce537cd2e9262daec30e7e4fcbf39d315ebf7298"
     }
   ]
 }

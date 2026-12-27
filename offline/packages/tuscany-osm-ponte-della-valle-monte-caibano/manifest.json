@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ponte-della-valle-monte-caibano",
   "name": "Ponte della Valle to Monte Caibano",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:12.253Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.115Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 497704,
@@ -233,7 +233,7 @@
       "label": "Ponte della Valle to Monte Caibano safety information",
       "url": "safety.json",
       "bytes": 1789,
-      "sha256": "06b394d6b896fe271a98a2a2a0652aca3aeedd9e2b3ab932b2a8f64ce2917457"
+      "sha256": "a4fa3798fce482d300a2b78689fa4e5c3dd8feb873e4839a27e153bfd6b64d4d"
     }
   ]
 }

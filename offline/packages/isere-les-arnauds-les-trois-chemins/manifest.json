@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-arnauds-les-trois-chemins",
   "name": "Les Trois Chemins from Les Arnauds",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:11:33.351Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.800Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 548798,
@@ -233,7 +233,7 @@
       "label": "Les Trois Chemins from Les Arnauds safety information",
       "url": "safety.json",
       "bytes": 1659,
-      "sha256": "3cd7736456c8118344dd990d8fcabdd5ebae0a5907e66c0cff509b40018a68b0"
+      "sha256": "0c97dcbc3109c690baa607a90e8e8c6e6f06d6d863697e36a32e02d2814945ac"
     }
   ]
 }

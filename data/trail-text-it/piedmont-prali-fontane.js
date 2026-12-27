@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 130 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 130 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Prali, where waymarked path 224 starts": "Prali, dove parte il sentiero 224",
-  "A mountain stream and village below larch woods and snowy summits": "Un torrente di montagna e un paese sotto boschi di larici e cime innevate",
+  "Route map of Fontane from Prali: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prali a Fontane: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prali, at about 1,449 m. The red and white signs for waymarked path 224 start here.": "Parti da Prali, a circa 1.449 m. Qui partono i segnavia bianco-rossi del sentiero 224.",
   "Follow the signs for waymarked path 224 past San Giovanni Battista, Prali Villa / la Vielo and Fontane to Fontane. Come back the same way.": "Segui i segnavia del sentiero 224 passando per San Giovanni Battista, Prali Villa e Fontane fino a Fontane. Torna per la stessa via.",
   "Waymarked path 224 signs at Prali; San Giovanni Battista; Prali Villa / la Vielo; Fontane; Fontane; back the same way.": "Segnavia del sentiero 224 a Prali; San Giovanni Battista; Prali Villa; Fontane; Fontane; ritorno per la stessa via.",
-  "The Germanasca stream at Prali below snowy peaks, near the walk": "Il torrente Germanasca a Prali sotto le cime innevate, vicino al percorso"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

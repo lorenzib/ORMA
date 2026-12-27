@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Eperouses, Autrans-Méaudre en Vercors, where the waymarked path starts": "Les Eperouses, Autrans-Méaudre en Vercors, dove parte il sentiero segnato",
   "Route map of La Combe des Mortes from Les Eperouses: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Eperouses a La Combe des Mortes: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Les Eperouses (Autrans-Méaudre en Vercors), at about 1,090 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Eperouses (Autrans-Méaudre en Vercors), a circa 1.090 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Combe des Mortes. The path climbs about 120 m to La Combe des Mortes, at about 1,209 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Combe des Mortes. Si sale di circa 120 m fino a La Combe des Mortes, a circa 1.209 m. Torna per la stessa via.",
   "The waymarked path signs at Les Eperouses; La Combe des Mortes; back the same way.": "Segnavia del sentiero segnato a Les Eperouses; La Combe des Mortes; ritorno per la stessa via.",

@@ -10,7 +10,7 @@
     "highestPointM": 150,
     "expectedDuration": "1 h 5 min",
     "difficulty": "Moderate",
-    "shadePercent": 50
+    "shadePercent": 29
   },
   "trailhead": {
     "lat": 44.131916,
@@ -19,7 +19,9 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +44,7 @@
   "textIt": {
     "Carozzo to La Pieve": "Da Carozzo a La Pieve",
     "Carozzo, where path 233 starts": "Carozzo, dove parte il sentiero 233",
-    "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-du-pre-de-thorame-ondres",
   "name": "Col du Pré de Thorame from Ondres",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:21:08.268Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.696Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 341633,
@@ -233,7 +233,7 @@
       "label": "Col du Pré de Thorame from Ondres safety information",
       "url": "safety.json",
       "bytes": 2450,
-      "sha256": "e6a051efdbb8094eb3e92b059c313e04ed7363729d385b8d5f7f45e5d812b7c1"
+      "sha256": "2a576fcb4f6a6944543f53a2a1cc8fe62bffecf6215f51a16010a8bdf4e1440a"
     }
   ]
 }

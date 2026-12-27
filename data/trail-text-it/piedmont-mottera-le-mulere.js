@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Mottera, Chialamberto, where CAI path 304 starts": "Mottera, Chialamberto, dove parte il sentiero CAI 304",
-  "Route map of Le Mulere from Mottera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mottera a Le Mulere: il tracciato e la salita, disegnati da ORMA",
+  "Slate-roofed houses and a green field behind thin autumn trees": "Case dai tetti in pietra e un campo verde dietro alberi autunnali radi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mottera (Chialamberto), at about 925 m; there is a car park. The red and white signs for CAI path 304 start here.": "Parti da Mottera (Chialamberto), a circa 925 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 304.",
   "Follow the signs for CAI path 304 past San Bartolomeo, Il Crest, Cappella della Consolata and Missirola to Le Mulere. Come back the same way.": "Segui i segnavia del sentiero CAI 304 passando per San Bartolomeo, Il Crest, Cappella della Consolata e Missirola fino a Le Mulere. Torna per la stessa via.",
   "CAI path 304 signs at Mottera; San Bartolomeo; Il Crest; Cappella della Consolata; Missirola; Le Mulere; back the same way.": "Segnavia del sentiero CAI 304 a Mottera; San Bartolomeo; Il Crest; Cappella della Consolata; Missirola; Le Mulere; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Breno in Chialamberto seen from above, near the walk": "Breno di Chialamberto vista dall’alto, vicino al percorso"
 });

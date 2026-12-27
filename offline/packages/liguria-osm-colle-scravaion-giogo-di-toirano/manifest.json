@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-colle-scravaion-giogo-di-toirano",
   "name": "Colle Scravaion to Giogo di Toirano",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:00:43.425Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.218Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 491651,
@@ -233,7 +233,7 @@
       "label": "Colle Scravaion to Giogo di Toirano safety information",
       "url": "safety.json",
       "bytes": 2104,
-      "sha256": "7aeedff9f74f5f5e3f79328322d63273d099f837ddfa54c1e9ee54eb91cf8cdb"
+      "sha256": "f13634b3241745c0bbe77bf8769536f85baf9e84bd0b05489a309f7820c38188"
     }
   ]
 }

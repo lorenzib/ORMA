@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sankt-paul-im-lavanttal-path-336-sternitzkreuz",
+  "distanceKm": 7.6,
+  "ascentM": 365,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 410
+    },
+    {
+      "km": 0.6,
+      "elev": 438
+    },
+    {
+      "km": 1.2,
+      "elev": 510
+    },
+    {
+      "km": 1.7,
+      "elev": 598
+    },
+    {
+      "km": 2.3,
+      "elev": 677
+    },
+    {
+      "km": 2.9,
+      "elev": 712
+    },
+    {
+      "km": 3.5,
+      "elev": 743
+    },
+    {
+      "km": 3.9,
+      "elev": 725
+    },
+    {
+      "km": 4.5,
+      "elev": 731
+    },
+    {
+      "km": 5.1,
+      "elev": 681
+    },
+    {
+      "km": 5.7,
+      "elev": 628
+    },
+    {
+      "km": 6.2,
+      "elev": 545
+    },
+    {
+      "km": 6.8,
+      "elev": 457
+    },
+    {
+      "km": 7.4,
+      "elev": 408
+    },
+    {
+      "km": 7.5,
+      "elev": 404
+    },
+    {
+      "km": 7.6,
+      "elev": 410
+    }
+  ]
+}

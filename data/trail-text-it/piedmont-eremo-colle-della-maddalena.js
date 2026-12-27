@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 160 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 160 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Eremo, Pecetto Torinese, where waymarked path GTC starts": "Eremo, Pecetto Torinese, dove parte il sentiero GTC",
-  "Route map of Colle della Maddalena from Eremo: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Eremo al Colle della Maddalena: il tracciato e la salita, disegnati da ORMA",
+  "A wooded hill with masts on top and a village on its lower slope": "Una collina boscosa con antenne in cima e un paese sul versante",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Eremo (Pecetto Torinese), at about 593 m. The red and white signs for waymarked path GTC start here.": "Parti dall’Eremo (Pecetto Torinese), a circa 593 m. Qui partono i segnavia bianco-rossi del sentiero GTC.",
   "Follow the signs for waymarked path GTC to Colle della Maddalena. Come back the same way.": "Segui i segnavia del sentiero GTC fino al Colle della Maddalena. Torna per la stessa via.",
   "Waymarked path GTC signs at Eremo; Colle della Maddalena; back the same way.": "Segnavia del sentiero GTC all’Eremo; Colle della Maddalena; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bric della Croce and the Turin hills above Pecetto, near the walk": "Il Bric della Croce e la collina torinese sopra Pecetto, vicino al percorso"
 });

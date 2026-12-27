@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-bedero-valcuvia-monte-scerre",
   "name": "Bedero Valcuvia to Monte Scerre",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:58:24.509Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.054Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 361611,
@@ -233,7 +233,7 @@
       "label": "Bedero Valcuvia to Monte Scerre safety information",
       "url": "safety.json",
       "bytes": 1598,
-      "sha256": "6212f7a419f67b6bc8967bbd3f6b0c364e48001830fe7647ceb99e2d19041397"
+      "sha256": "2c683d6d2bbadd1f8618da62278b0d174db07f57b7a9db5eb8809695bba2abd5"
     }
   ]
 }

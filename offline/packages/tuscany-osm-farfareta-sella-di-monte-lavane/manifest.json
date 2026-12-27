@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-farfareta-sella-di-monte-lavane",
   "name": "Farfareta to Sella di Monte Lavane",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:00.350Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.357Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 441372,
+  "packageBytes": 441379,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.9958,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Farfareta to Sella di Monte Lavane safety information",
       "url": "safety.json",
-      "bytes": 1605,
-      "sha256": "9993107894b14be136d7fa225361c6e504b0c4cba56a48fdd72cf97b62e43451"
+      "bytes": 1612,
+      "sha256": "861a9a46cd4f3fcbc4d096f259f335b581f6885f5743b8131ee7de5a6d7038f4"
     }
   ]
 }

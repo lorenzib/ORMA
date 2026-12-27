@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-prato-piccolo-pietre-scagliose",
   "name": "Prato Piccolo to Pietre Scagliose",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:52:13.547Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.781Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 239428,
@@ -233,7 +233,7 @@
       "label": "Prato Piccolo to Pietre Scagliose safety information",
       "url": "safety.json",
       "bytes": 1771,
-      "sha256": "1a0af53c3bf95c38540b9c21ea7044d6be10115f4c7a30f9eaeeadbb82c4e7bf"
+      "sha256": "a2f2a36c6c015bd834f4cd7671ed62e6b5be74e856ad72ff2b3774235b934eb2"
     }
   ]
 }

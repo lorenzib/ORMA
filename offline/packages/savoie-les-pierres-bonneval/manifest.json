@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-pierres-bonneval",
   "name": "Bonneval from Les Pierres",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:48.698Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.447Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 707798,
@@ -233,7 +233,7 @@
       "label": "Bonneval from Les Pierres safety information",
       "url": "safety.json",
       "bytes": 2015,
-      "sha256": "9d59cd02cc52a860b1e1ce11e71c396ec3df90d9b819be719457c9e2eef5d1f4"
+      "sha256": "1963814edb44faae264f3d934ac18ec7b31b4ada5bab00e00692432cbcb9ec81"
     }
   ]
 }

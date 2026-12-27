@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-il-melo-localita-casetta-monte-lancino",
   "name": "Il Melo (Località Casetta) to Monte Lancino",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:32:53.961Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.174Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 598286,
+  "packageBytes": 598593,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.12996,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Il Melo (Località Casetta) to Monte Lancino safety information",
       "url": "safety.json",
-      "bytes": 1842,
-      "sha256": "b70985b6bf7a18c766bdd60d6f5cb8b88029af9904014bade7b579868231b6b1"
+      "bytes": 2149,
+      "sha256": "9f757d09de556ed219401b3ce677e30a726a8c5453d6d227f014766691a5b723"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-l-archaz-plan-de-la-villette",
   "name": "Plan de la Villette from L'Archaz",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:00.131Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.817Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 343672,
+  "packageBytes": 343673,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.15866,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Plan de la Villette from L'Archaz safety information",
       "url": "safety.json",
-      "bytes": 2181,
-      "sha256": "707df581c2604252f235281733c59e7942a558ce64b77871e6595530d52d3b37"
+      "bytes": 2182,
+      "sha256": "03d5a1e20c942ca1c203504aee4b2261b15e852a509323f4e3b4deda3b35b187"
     }
   ]
 }

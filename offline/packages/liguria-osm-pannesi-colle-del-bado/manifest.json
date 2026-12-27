@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pannesi-colle-del-bado",
   "name": "Pannesi to Colle del Bado",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:07:19.674Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.553Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 366373,
@@ -233,7 +233,7 @@
       "label": "Pannesi to Colle del Bado safety information",
       "url": "safety.json",
       "bytes": 1732,
-      "sha256": "5ca9cdb84d6ce6c9eab082bddd98d208406519b26b036f1a0c86efa19a686ad0"
+      "sha256": "2e27b0dea01f412da6a3c167bd5a5cd542ed4fecd3bcfa4e2641402e9e28e489"
     }
   ]
 }

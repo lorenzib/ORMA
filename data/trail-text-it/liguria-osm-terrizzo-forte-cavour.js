@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Terrizzo, where path 511 starts": "Terrizzo, dove parte il sentiero 511",
   "Route map of Terrizzo to Forte Cavour: its line and its climb, drawn by ORMA": "Mappa del percorso Da Terrizzo al Forte Cavour: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Terrizzo. Path 511 starts here: follow its red and white waymarks.": "Parti da Terrizzo. Il sentiero 511 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 511 to Forte Cavour. Come back the same way.": "Segui i segnavia del sentiero 511 fino al Forte Cavour. Torna per la stessa via.",
   "Path 511 waymarks from Terrizzo; Forte Cavour; back the same way.": "Segnavia del sentiero 511 da Terrizzo; Forte Cavour; ritorno per la stessa via.",

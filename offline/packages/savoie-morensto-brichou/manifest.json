@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-morensto-brichou",
   "name": "Brichou from Morensto",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:09:10.063Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.556Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 339467,
@@ -233,7 +233,7 @@
       "label": "Brichou from Morensto safety information",
       "url": "safety.json",
       "bytes": 2023,
-      "sha256": "7a3719ab1817a94486fe218bcdcb224df49eae6593e9e0bf715758739fa788f8"
+      "sha256": "999abadc32175bd67452e1169f85fe696408af285590f45daee3b079945e98e1"
     }
   ]
 }

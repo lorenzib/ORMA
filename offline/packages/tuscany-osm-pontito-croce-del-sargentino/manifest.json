@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pontito-croce-del-sargentino",
   "name": "Pontito to Croce del Sargentino",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:22.328Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.986Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 471813,
@@ -233,7 +233,7 @@
       "label": "Pontito to Croce del Sargentino safety information",
       "url": "safety.json",
       "bytes": 2061,
-      "sha256": "26658c30128f0d59a0d80250cd22959572e59bbf37ed91ffdd1944134cd75599"
+      "sha256": "e2127e31d7dc1db9c319ce1234345254dfe26ab244dfa13fd9ccada6f886b4dc"
     }
   ]
 }

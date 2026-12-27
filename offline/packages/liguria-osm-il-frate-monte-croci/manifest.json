@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-il-frate-monte-croci",
   "name": "Il Frate to Monte Croci",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:13:01.755Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.468Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 319883,
@@ -233,7 +233,7 @@
       "label": "Il Frate to Monte Croci safety information",
       "url": "safety.json",
       "bytes": 1735,
-      "sha256": "f5d1c6f14f65c31d10e981f1c7e52c3bd7b31b022dc2c942f0b8aa018ac345f3"
+      "sha256": "dac8301b407c6af01aec17046a64309bce1d67f327474a6f5528adda72b149a0"
     }
   ]
 }

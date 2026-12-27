@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-lechere-plan-violet",
   "name": "Plan Violet from La Léchère",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:08:59.430Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.721Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 338279,
@@ -233,7 +233,7 @@
       "label": "Plan Violet from La Léchère safety information",
       "url": "safety.json",
       "bytes": 1805,
-      "sha256": "030bdb57a93056d93ddaf44a36da8c0c0408cd9aafe2a909db09f30e4adead9f"
+      "sha256": "3e5c22d3ae92cf35f5e60064bdd525308c959b576ac9f0eac322db367f4c46be"
     }
   ]
 }

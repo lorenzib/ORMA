@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "drome-les-martins-col-de-marignac",
   "name": "Col de Marignac from Les Martins",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:46:24.001Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.469Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 265423,
+  "packageBytes": 265350,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.80024,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de Marignac from Les Martins safety information",
       "url": "safety.json",
-      "bytes": 1699,
-      "sha256": "a77ecdca9d19495859a5b1ae37c7a69149757c5cac4bf3cedd3fbafd406f089f"
+      "bytes": 1626,
+      "sha256": "020dace10aaaf2b75c8a76014a0d8b9dea27df5390a80b1e7ceddcb67cbd0340"
     }
   ]
 }

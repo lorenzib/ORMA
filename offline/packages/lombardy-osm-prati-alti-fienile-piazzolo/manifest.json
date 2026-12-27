@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-prati-alti-fienile-piazzolo",
   "name": "Prati Alti to Fienile Piazzolo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:19:55.339Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.647Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 298203,
@@ -233,7 +233,7 @@
       "label": "Prati Alti to Fienile Piazzolo safety information",
       "url": "safety.json",
       "bytes": 1597,
-      "sha256": "78de6d33c87aeec048c6cfe491f631e669ef349beca572914332479575130ff9"
+      "sha256": "6f4c5d6f6d4f527a6344a1cca6b34bba739423121dd6eefb826ec013b3a446ae"
     }
   ]
 }

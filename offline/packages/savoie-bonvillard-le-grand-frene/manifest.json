@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-bonvillard-le-grand-frene",
   "name": "Le Grand Frêne from Bonvillard",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:11:16.721Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.589Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 278112,
@@ -233,7 +233,7 @@
       "label": "Le Grand Frêne from Bonvillard safety information",
       "url": "safety.json",
       "bytes": 1726,
-      "sha256": "b66449ee0f52ea9b1c1d2147b9545cf7bed19abfa4d9dc6d9484d28ccbbd1d7e"
+      "sha256": "636a5d3b3db779c738ac649e44c08c3d9d503497fbcaae8661660bade14abe6e"
     }
   ]
 }

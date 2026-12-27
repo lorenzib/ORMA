@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-magnasco-passo-pre-de-lame",
+  "distanceKm": 9.5,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 819
+    },
+    {
+      "km": 0.8,
+      "elev": 918
+    },
+    {
+      "km": 1.4,
+      "elev": 1037
+    },
+    {
+      "km": 2.2,
+      "elev": 1102
+    },
+    {
+      "km": 2.9,
+      "elev": 1245
+    },
+    {
+      "km": 3.6,
+      "elev": 1313
+    },
+    {
+      "km": 4.3,
+      "elev": 1435
+    },
+    {
+      "km": 4.7,
+      "elev": 1532
+    },
+    {
+      "km": 4.9,
+      "elev": 1476
+    },
+    {
+      "km": 5.7,
+      "elev": 1357
+    },
+    {
+      "km": 6.4,
+      "elev": 1280
+    },
+    {
+      "km": 7.1,
+      "elev": 1160
+    },
+    {
+      "km": 7.8,
+      "elev": 1048
+    },
+    {
+      "km": 8.5,
+      "elev": 975
+    },
+    {
+      "km": 9.3,
+      "elev": 848
+    },
+    {
+      "km": 9.5,
+      "elev": 819
+    }
+  ]
+}

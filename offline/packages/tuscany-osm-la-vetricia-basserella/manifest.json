@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-la-vetricia-basserella",
   "name": "La Vetricia to Basserella",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:33.591Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.559Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 421030,
@@ -233,7 +233,7 @@
       "label": "La Vetricia to Basserella safety information",
       "url": "safety.json",
       "bytes": 1750,
-      "sha256": "08e694dbc3df2606eb772daa27696e0a93c37f820776ab57eb24a781473526e9"
+      "sha256": "0d88c7332daa6c5e4a467910941e7d7555243ab9ac137387ce3d5c395df97563"
     }
   ]
 }

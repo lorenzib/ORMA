@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-chantemerle-les-chosalets",
   "name": "Les Chosalets from Chantemerle",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:11:30.023Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.592Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 401164,
@@ -233,7 +233,7 @@
       "label": "Les Chosalets from Chantemerle safety information",
       "url": "safety.json",
       "bytes": 1604,
-      "sha256": "20be695605e840301e64a1d20a15b98004f0424f284db6f9d4ffcf01f37fd9b8"
+      "sha256": "eba3546b9220404951e6d973c47b725666b4a7e7fd006e9305957186270559c9"
     }
   ]
 }

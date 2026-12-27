@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-teruzzi-colle-il-castellaccio",
   "name": "Teruzzi to Colle il Castellaccio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:34:34.491Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.568Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 376137,
@@ -233,7 +233,7 @@
       "label": "Teruzzi to Colle il Castellaccio safety information",
       "url": "safety.json",
       "bytes": 1752,
-      "sha256": "7fced9e39126d90b71fe1399a90032f7376205d5567c1439ca02cb7ec5835949"
+      "sha256": "2c68b92b0d6721bc8eac0cab6e8b95f67d7a4f148c647c263451aaeee7e809cf"
     }
   ]
 }

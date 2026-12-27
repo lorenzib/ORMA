@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ponterosso-torre",
   "name": "Ponterosso to Torre",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:11:03.870Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.146Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 542219,
@@ -233,7 +233,7 @@
       "label": "Ponterosso to Torre safety information",
       "url": "safety.json",
       "bytes": 2020,
-      "sha256": "53d9aae1111704e21b0bf2140c88c3c597d1038d2a0c40c394394ab85b03e930"
+      "sha256": "15da3a9478bb809c2db61fddf1b3c129c0ddb115353d281a132a782a5c8ec717"
     }
   ]
 }

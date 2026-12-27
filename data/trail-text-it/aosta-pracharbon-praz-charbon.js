@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Pracharbon, Ayas, where waymarked path 1A starts": "Pracharbon, Ayas, dove parte il sentiero 1A",
-  "Route map of Lignod from Pracharbon: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pracharbon a Lignod: il tracciato e la salita, disegnati da ORMA",
+  "Snowy peaks between two dark wooded slopes": "Cime innevate tra due versanti boscosi scuri",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pracharbon (Ayas), at about 1,524 m; there is a car park. The red and white signs for waymarked path 1A start here.": "Parti da Pracharbon (Ayas), a circa 1.524 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 1A.",
   "Follow the signs for waymarked path 1A to Lignod. Come back the same way.": "Segui i segnavia del sentiero 1A fino a Lignod. Torna per la stessa via.",
   "Waymarked path 1A signs at Pracharbon; Lignod; back the same way.": "Segnavia del sentiero 1A a Pracharbon; Lignod; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Rosa seen from Lignod, near the walk": "Il Monte Rosa visto da Lignod, vicino al percorso"
 });

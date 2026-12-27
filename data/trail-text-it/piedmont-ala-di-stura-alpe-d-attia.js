@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Ala di Stura, where CAI path 238 starts": "Ala di Stura, dove parte il sentiero CAI 238",
-  "Route map of Alpe d'Attia from Ala di Stura: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ala di Stura all’Alpe d'Attia: il tracciato e la salita, disegnati da ORMA",
+  "Villages and a stony river on a green valley floor between woods": "Borgate e un torrente sassoso in un fondovalle verde tra i boschi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Ala di Stura, at about 1,075 m. The red and white signs for CAI path 238 start here.": "Parti da Ala di Stura, a circa 1.075 m. Qui partono i segnavia bianco-rossi del sentiero CAI 238.",
   "Follow the signs for CAI path 238 past Chiesa di San Nicola Vescovo, Lombarda, Chiottero and Pian d'Attia to Alpe d'Attia. Come back the same way.": "Segui i segnavia del sentiero CAI 238 passando per Chiesa di San Nicola Vescovo, Lombarda, Chiottero e Pian d'Attia fino all’Alpe d'Attia. Torna per la stessa via.",
   "CAI path 238 signs at Ala di Stura; Chiesa di San Nicola Vescovo; Lombarda; Chiottero; Pian d'Attia; Alpe d'Attia; back the same way.": "Segnavia del sentiero CAI 238 ad Ala di Stura; Chiesa di San Nicola Vescovo; Lombarda; Chiottero; Pian d'Attia; Alpe d'Attia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ala di Stura along its valley, near the walk": "Ala di Stura lungo la sua valle, vicino al percorso"
 });

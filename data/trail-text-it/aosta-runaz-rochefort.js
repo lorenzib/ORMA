@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Runaz, Avise, where waymarked path 20 starts": "Runaz, Avise, dove parte il sentiero 20",
-  "Route map of Rochefort from Runaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Runaz a Rochefort: il tracciato e la salita, disegnati da ORMA",
+  "A village with a tower and a church above a green meadow, a bridge behind": "Un paese con una torre e una chiesa sopra un prato verde, un ponte dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Runaz (Avise), at about 842 m. The red and white signs for waymarked path 20 start here.": "Parti da Runaz (Avise), a circa 842 m. Qui partono i segnavia bianco-rossi del sentiero 20.",
   "Follow the signs for waymarked path 20 to Rochefort. Come back the same way.": "Segui i segnavia del sentiero 20 fino a Rochefort. Torna per la stessa via.",
   "Waymarked path 20 signs at Runaz; Rochefort; back the same way.": "Segnavia del sentiero 20 a Runaz; Rochefort; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Avise, with Runaz across the river, near the walk": "Avise, con Runaz oltre il fiume, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-caneso-monte-orocco",
   "name": "Caneso to Monte Orocco",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:38:22.998Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.149Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 366327,
@@ -233,7 +233,7 @@
       "label": "Caneso to Monte Orocco safety information",
       "url": "safety.json",
       "bytes": 1561,
-      "sha256": "35684c9745a0323228ed30c7f7492a0bf3def35a3f75a4ef0fb36f68b8ade982"
+      "sha256": "febfe2683c8a210fec41aac1bf69f8183ef9bd9657eef803467cd54c806c9f90"
     }
   ]
 }

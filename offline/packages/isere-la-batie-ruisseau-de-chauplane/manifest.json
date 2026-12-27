@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-batie-ruisseau-de-chauplane",
   "name": "Ruisseau de Chauplane from La Bâtie",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:20:46.116Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.063Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 248663,
@@ -233,7 +233,7 @@
       "label": "Ruisseau de Chauplane from La Bâtie safety information",
       "url": "safety.json",
       "bytes": 1626,
-      "sha256": "aab91bf33a4a50b3bc11723c0b3ebe09fcec22913b6ea13868d36c2b499cabfd"
+      "sha256": "840ae371289c7b3dd304f5f7add9cbd274ad60f698beebb7721a7538c6a01eb1"
     }
   ]
 }

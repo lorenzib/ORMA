@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Lexert, Bionaz, where waymarked path 16 starts": "Lexert, Bionaz, dove parte il sentiero 16",
-  "Route map of Les Moulins from Lexert: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lexert a Les Moulins: il tracciato e la salita, disegnati da ORMA",
+  "A green lake edged by conifers, with snowy peaks behind": "Un lago verde bordato di conifere, con cime innevate dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Lexert (Bionaz), at about 1,570 m. The red and white signs for waymarked path 16 start here.": "Parti da Lexert (Bionaz), a circa 1.570 m. Qui partono i segnavia bianco-rossi del sentiero 16.",
   "Follow the signs for waymarked path 16 past Lago Di Lexert and La Besazze to Les Moulins. Come back the same way.": "Segui i segnavia del sentiero 16 passando per Lago Di Lexert e La Besazze fino a Les Moulins. Torna per la stessa via.",
   "Waymarked path 16 signs at Lexert; Lago Di Lexert; La Besazze; Les Moulins; back the same way.": "Segnavia del sentiero 16 a Lexert; Lago Di Lexert; La Besazze; Les Moulins; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Lexert at Bionaz, near the walk": "Il lago Lexert a Bionaz, vicino al percorso"
 });

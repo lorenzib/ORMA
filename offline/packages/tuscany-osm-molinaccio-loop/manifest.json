@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-molinaccio-loop",
   "name": "Molinaccio loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:42.427Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.445Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 586821,
@@ -233,7 +233,7 @@
       "label": "Molinaccio loop safety information",
       "url": "safety.json",
       "bytes": 2008,
-      "sha256": "f2496f2c5b8799fa088586ae5a7f4b715e3be96af77f6466abbc2d1d3dccc4fe"
+      "sha256": "5ae40ec1db8fd75eff2e1fb87c06ccb3315e0f52168b6d629ebc39aa3327ad82"
     }
   ]
 }

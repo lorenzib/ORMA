@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-noce-prato-a-ceccottino",
   "name": "Noce to Prato a Ceccottino",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:29:08.500Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.003Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 439533,
+  "packageBytes": 439586,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.68638,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Noce to Prato a Ceccottino safety information",
       "url": "safety.json",
-      "bytes": 1564,
-      "sha256": "c60740c1f0a49556295d870a755d549461b7a3c8fbab8565b99159f11469fc9c"
+      "bytes": 1617,
+      "sha256": "fb5f0870ad8267eba79ce8f002de91993df9997cd679a497acf3a708e2598a8f"
     }
   ]
 }

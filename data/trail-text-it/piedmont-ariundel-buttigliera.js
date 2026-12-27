@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Ariundel, Giaglione, where waymarked path 820B starts": "Ariundel, Giaglione, dove parte il sentiero 820B",
-  "Route map of Buttigliera from Ariundel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ariundel a Buttigliera: il tracciato e la salita, disegnati da ORMA",
+  "A ruined stone hut in a green wood beside a tree with a red and white trail mark": "Una baita in pietra in rovina in un bosco verde, accanto a un albero con un segnavia bianco e rosso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ariundel (Giaglione), at about 985 m. The red and white signs for waymarked path 820B start here.": "Parti da Ariundel (Giaglione), a circa 985 m. Qui partono i segnavia bianco-rossi del sentiero 820B.",
   "Follow the signs for waymarked path 820B past Pian delle Rovine, Barieřeus, Lou Tsafo’ and Case Bocedrino to Buttigliera. Come back the same way.": "Segui i segnavia del sentiero 820B passando per Pian delle Rovine, Barieřeus, Lou Tsafo’e Case Bocedrino fino a Buttigliera. Torna per la stessa via.",
   "Waymarked path 820B signs at Ariundel; Pian delle Rovine; Barieřeus; Lou Tsafo’; Case Bocedrino; Buttigliera; back the same way.": "Segnavia del sentiero 820B ad Ariundel; Pian delle Rovine; Barieřeus; Lou Tsafo’; Case Bocedrino; Buttigliera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruins of Case Planot above Giaglione, near the walk": "I ruderi di Case Planot sopra Giaglione, vicino al percorso"
 });

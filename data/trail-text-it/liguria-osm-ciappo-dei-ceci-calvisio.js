@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Calvisio, where path 419 starts": "Calvisio, dove parte il sentiero 419",
   "A long limestone cliff crowns a hill covered in dense green woodland under a grey sky.": "Una lunga parete di calcare corona una collina coperta da un fitto bosco verde sotto un cielo grigio.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Calvisio. Path 419 starts here: follow its red and white waymarks.": "Parti da Calvisio. Il sentiero 419 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 419 to Ciappo dei Ceci. Come back the same way.": "Segui i segnavia del sentiero 419 fino a Ciappo dei Ceci. Torna per la stessa via.",
   "Path 419 waymarks from Calvisio; Ciappo dei Ceci; back the same way.": "Segnavia del sentiero 419 da Calvisio; Ciappo dei Ceci; ritorno per la stessa via.",

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-carlo-di-cese-monte-penello",
   "name": "San Carlo di Cese to Monte Penello",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:05:34.890Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.572Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 645189,
+  "packageBytes": 645468,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.4681,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Carlo di Cese to Monte Penello safety information",
       "url": "safety.json",
-      "bytes": 2099,
-      "sha256": "59dfef9ba341bc40c09bb985159bd361f6b992491338842ad012a9c8613511c2"
+      "bytes": 2378,
+      "sha256": "81d27dfdd7cb6801966da6b7f693f0604ead018d642ca6c478bde3f4f9dad9f3"
     }
   ]
 }

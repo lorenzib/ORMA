@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-teppe-verte-dessus-le-col-du-coin",
   "name": "Dessus le Col du Coin from Teppe Verte",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:10:20.011Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.767Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 297222,
+  "packageBytes": 297221,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.45575,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dessus le Col du Coin from Teppe Verte safety information",
       "url": "safety.json",
-      "bytes": 2100,
-      "sha256": "ecca853a596a1cc6a3b2cca946e3d45f315e0137b8fe269ef8b754dec69263a9"
+      "bytes": 2099,
+      "sha256": "8cff7463318d13baf9762a8fadf8283b1a0c313fd657c0c3b3a53b8f436805c0"
     }
   ]
 }

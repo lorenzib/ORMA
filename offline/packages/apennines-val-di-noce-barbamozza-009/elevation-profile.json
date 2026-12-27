@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-val-di-noce-barbamozza-009",
+  "distanceKm": 8.1,
+  "ascentM": 435,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 867
+    },
+    {
+      "km": 0.6,
+      "elev": 943
+    },
+    {
+      "km": 1.2,
+      "elev": 964
+    },
+    {
+      "km": 1.9,
+      "elev": 1039
+    },
+    {
+      "km": 2.5,
+      "elev": 1093
+    },
+    {
+      "km": 2.9,
+      "elev": 1099
+    },
+    {
+      "km": 3.1,
+      "elev": 1075
+    },
+    {
+      "km": 3.7,
+      "elev": 954
+    },
+    {
+      "km": 4.2,
+      "elev": 898
+    },
+    {
+      "km": 4.8,
+      "elev": 1057
+    },
+    {
+      "km": 5.5,
+      "elev": 1089
+    },
+    {
+      "km": 6.1,
+      "elev": 1043
+    },
+    {
+      "km": 6.7,
+      "elev": 984
+    },
+    {
+      "km": 7.3,
+      "elev": 929
+    },
+    {
+      "km": 7.9,
+      "elev": 885
+    },
+    {
+      "km": 8.1,
+      "elev": 867
+    }
+  ]
+}

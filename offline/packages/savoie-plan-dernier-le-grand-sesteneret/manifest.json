@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-plan-dernier-le-grand-sesteneret",
   "name": "Le Grand Sesteneret from Plan Dernier",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:18:20.933Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.620Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 235393,
@@ -233,7 +233,7 @@
       "label": "Le Grand Sesteneret from Plan Dernier safety information",
       "url": "safety.json",
       "bytes": 1791,
-      "sha256": "d5e33099a224232e4d40e4f804ebd2218ba00ef3f240d10bd2ca08318bf32346"
+      "sha256": "6769209be8b64713c8ee67423e554a2cad7e23962b635f3e53c54c44458340b0"
     }
   ]
 }

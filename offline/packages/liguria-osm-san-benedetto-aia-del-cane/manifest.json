@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-benedetto-aia-del-cane",
   "name": "San Benedetto to Aia del Cane",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:34:47.193Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.325Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 653740,
@@ -233,7 +233,7 @@
       "label": "San Benedetto to Aia del Cane safety information",
       "url": "safety.json",
       "bytes": 2070,
-      "sha256": "96bc672599183b3c3f07248288facad733d32717d1e1fbd79a5a67538ddb103c"
+      "sha256": "6353308e45dc405dc358931079ca8cd78a4fbb2e964fd17b6f69601ada668c29"
     }
   ]
 }

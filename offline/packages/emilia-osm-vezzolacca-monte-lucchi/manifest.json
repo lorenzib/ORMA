@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-vezzolacca-monte-lucchi",
   "name": "Vezzolacca to Monte Lucchi",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:34:54.914Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.510Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 269377,
@@ -233,7 +233,7 @@
       "label": "Vezzolacca to Monte Lucchi safety information",
       "url": "safety.json",
       "bytes": 1567,
-      "sha256": "5c13b20defc8714da72dd23913611366f2197bef6363fd3d809b2449814d2d5f"
+      "sha256": "d36f423f2b6d6dc6c1b21b57303a57208abbe440b75959102dec44cd63f2151d"
     }
   ]
 }

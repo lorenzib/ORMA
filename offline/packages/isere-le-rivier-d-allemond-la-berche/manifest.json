@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-rivier-d-allemond-la-berche",
   "name": "La Berche from Le Rivier d'Allemond",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:19:26.828Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.651Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 375846,
@@ -233,7 +233,7 @@
       "label": "La Berche from Le Rivier d'Allemond safety information",
       "url": "safety.json",
       "bytes": 2097,
-      "sha256": "9bb5fae29c3dd0a50bf082cd6ec2eeff8e167c1bf12890e98d57dee6efc0b292"
+      "sha256": "28ea146f4dfb7a3ed7a47521c4f05e1e9a054d5736a55cf29e36910ab5b8a2a1"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-teppes-rouges-le-fay",
   "name": "Le Fay from Teppes Rouges",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:14:55.177Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.526Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 277601,
+  "packageBytes": 277600,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.30242,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Fay from Teppes Rouges safety information",
       "url": "safety.json",
-      "bytes": 1755,
-      "sha256": "6af1dbfdc6346cf7ca458be560cf8a017500862654005b2d5eb5bd2a6fb89282"
+      "bytes": 1754,
+      "sha256": "24288ee5da90e075d8fbcfa6420c1286890bf4c5f68a9429e4776010562fb44e"
     }
   ]
 }

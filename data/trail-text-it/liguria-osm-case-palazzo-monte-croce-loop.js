@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Case Palazzo, where path 241 starts": "Case Palazzo, dove parte il sentiero 241",
   "Route map of Case Palazzo to Monte Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Da Case Palazzo al Monte Croce: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Case Palazzo. Path 241 starts here: follow its red and white waymarks.": "Parti da Case Palazzo. Il sentiero 241 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 241 to Monte Croce. Come back the same way.": "Segui i segnavia del sentiero 241 fino al Monte Croce. Torna per la stessa via.",
   "Path 241 waymarks from Case Palazzo; Monte Croce; back the same way.": "Segnavia del sentiero 241 da Case Palazzo; Monte Croce; ritorno per la stessa via.",

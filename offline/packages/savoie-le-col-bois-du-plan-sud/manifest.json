@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-col-bois-du-plan-sud",
   "name": "Bois du Plan - sud from Le Col",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:24.173Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.964Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 447876,
@@ -233,7 +233,7 @@
       "label": "Bois du Plan - sud from Le Col safety information",
       "url": "safety.json",
       "bytes": 1700,
-      "sha256": "5acf7f17d5363abd773d67dce010a6a532b806530b431aa4bf641078c49567ee"
+      "sha256": "a3088c3c3dd2fffb2884f71af9b43c02aeccf1fcf2de91bb7e5dde25c4c1c999"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pietraporzio, where waymarked path P66A starts": "Pietraporzio, dove parte il sentiero P66A",
-  "Route map of Borgata Pontebernardo from Pietraporzio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pietraporzio a Borgata Pontebernardo: il tracciato e la salita, disegnati da ORMA",
+  "A village beside turquoise water, below wooded slopes": "Un paese accanto ad acque turchesi, sotto versanti boscosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pietraporzio, at about 1,253 m. The red and white signs for waymarked path P66A start here.": "Parti da Pietraporzio, a circa 1.253 m. Qui partono i segnavia bianco-rossi del sentiero P66A.",
   "Follow the signs for waymarked path P66A to Borgata Pontebernardo. Come back the same way.": "Segui i segnavia del sentiero P66A fino a Borgata Pontebernardo. Torna per la stessa via.",
   "Waymarked path P66A signs at Pietraporzio; Borgata Pontebernardo; back the same way.": "Segnavia del sentiero P66A a Pietraporzio; Borgata Pontebernardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pietraporzio and its lake, near the walk": "Pietraporzio e il suo lago, vicino al percorso"
 });

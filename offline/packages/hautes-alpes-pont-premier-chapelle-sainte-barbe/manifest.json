@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pont-premier-chapelle-sainte-barbe",
   "name": "Chapelle Sainte-Barbe from Pont Premier",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:18:38.114Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.345Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 311919,
+  "packageBytes": 311920,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.66777,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chapelle Sainte-Barbe from Pont Premier safety information",
       "url": "safety.json",
-      "bytes": 2094,
-      "sha256": "7c9010dcc91209ad9ef4ea7d209de6182a31c2ba3f8dc451286084be77fce0bc"
+      "bytes": 2095,
+      "sha256": "bbd6ae55fdab9779894a2ae0db664cc1cd0dc9b86f5c67b8e81a6895af8a8dc3"
     }
   ]
 }

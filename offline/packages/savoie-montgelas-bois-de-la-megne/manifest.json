@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-montgelas-bois-de-la-megne",
   "name": "Bois de la Mègne from Montgelas",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:12:41.352Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.474Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 513222,
+  "packageBytes": 513223,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.52543,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bois de la Mègne from Montgelas safety information",
       "url": "safety.json",
-      "bytes": 1591,
-      "sha256": "51a8a617beb169a4a6954a815fff92e7152a4458ee11677be49a17de02c647b4"
+      "bytes": 1592,
+      "sha256": "1c502357fa1fac248a8f00c984decefc22c5e6aed3c244b890802eb02d868a89"
     }
   ]
 }

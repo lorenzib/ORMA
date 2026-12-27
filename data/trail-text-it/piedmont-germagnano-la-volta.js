@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Germagnano, where CAI path 351 starts": "Germagnano, dove parte il sentiero CAI 351",
-  "Route map of La Volta from Germagnano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Germagnano a La Volta: il tracciato e la salita, disegnati da ORMA",
+  "A village and a river in a wide valley between wooded hills, in haze": "Un paese e un fiume in un’ampia valle tra colline boscose, nella foschia",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Germagnano, at about 488 m; there is a car park. The red and white signs for CAI path 351 start here.": "Parti da Germagnano, a circa 488 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 351.",
   "Follow the signs for CAI path 351 past Santi Grato e Rocco and Colle Momello to La Volta. Come back the same way.": "Segui i segnavia del sentiero CAI 351 passando per Santi Grato e Rocco e Colle Momello fino a La Volta. Torna per la stessa via.",
   "CAI path 351 signs at Germagnano; Santi Grato e Rocco; Colle Momello; La Volta; back the same way.": "Segnavia del sentiero CAI 351 a Germagnano; Santi Grato e Rocco; Colle Momello; La Volta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Germagnano seen from the road up to Monte Turu, near the walk": "Germagnano visto dalla stradina che sale al Monte Turu, vicino al percorso"
 });

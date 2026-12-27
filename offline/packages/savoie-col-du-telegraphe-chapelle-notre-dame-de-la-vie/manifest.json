@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-col-du-telegraphe-chapelle-notre-dame-de-la-vie",
   "name": "Chapelle Notre Dame de la Vie from Col du Télégraphe",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:13:17.528Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.491Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 334585,
@@ -233,7 +233,7 @@
       "label": "Chapelle Notre Dame de la Vie from Col du Télégraphe safety information",
       "url": "safety.json",
       "bytes": 1968,
-      "sha256": "1731116061182f726aa87578567cdba44ebf67fddcefd1b78e9f41a8d053010c"
+      "sha256": "1e057cbcc099220fd75a3aeac6d1c58a7ce1ee550c190fb7fd10546c5a773fef"
     }
   ]
 }

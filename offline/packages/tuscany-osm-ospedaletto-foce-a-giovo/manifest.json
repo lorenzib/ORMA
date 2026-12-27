@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ospedaletto-foce-a-giovo",
   "name": "Ospedaletto to Foce a Giovo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:57:39.861Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.600Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 406052,
@@ -233,7 +233,7 @@
       "label": "Ospedaletto to Foce a Giovo safety information",
       "url": "safety.json",
       "bytes": 1589,
-      "sha256": "1f56ff32a9065e5df7334a961da7e81d9ce1f7c277a4f1fb1be7ecace1ad9c67"
+      "sha256": "b60abca8feb28620fad4baa0a1d544dd47b49f5fa65e8ad563c7e6786a9da14f"
     }
   ]
 }

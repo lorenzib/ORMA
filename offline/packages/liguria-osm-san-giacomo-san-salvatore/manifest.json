@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-giacomo-san-salvatore",
   "name": "San Salvatore to San Giacomo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.631Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.981Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 539037,
@@ -233,7 +233,7 @@
       "label": "San Salvatore to San Giacomo safety information",
       "url": "safety.json",
       "bytes": 2066,
-      "sha256": "5003dd990dbad504a77c685aa8d468277b0dc79c6425511cac8cf4abf401b199"
+      "sha256": "7807fa27668f043e5ff26ceab1eb9145390ee05b041fcd44395359539c468c22"
     }
   ]
 }

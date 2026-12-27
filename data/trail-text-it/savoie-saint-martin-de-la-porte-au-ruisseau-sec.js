@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Saint-Martin-de-la-Porte, where the waymarked path starts": "Saint-Martin-de-la-Porte, dove parte il sentiero segnato",
   "Route map of Au Ruisseau Sec from Saint-Martin-de-la-Porte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saint-Martin-de-la-Porte ad Au Ruisseau Sec: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Saint-Martin-de-la-Porte, at about 754 m. The yellow waymarks for the waymarked path start here.": "Parti da Saint-Martin-de-la-Porte, a circa 754 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Au Ruisseau Sec. The path keeps roughly level to Au Ruisseau Sec, at about 738 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino ad Au Ruisseau Sec. Il percorso resta più o meno in quota fino ad Au Ruisseau Sec, a circa 738 m. Torna per la stessa via.",
   "The waymarked path signs at Saint-Martin-de-la-Porte; Au Ruisseau Sec; back the same way.": "Segnavia del sentiero segnato a Saint-Martin-de-la-Porte; Au Ruisseau Sec; ritorno per la stessa via.",

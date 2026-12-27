@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-cartherin-les-piffets",
   "name": "Les Piffets from Le Cartherin",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:19:50.416Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.350Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 565640,
+  "packageBytes": 565566,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66096,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Piffets from Le Cartherin safety information",
       "url": "safety.json",
-      "bytes": 1656,
-      "sha256": "12406893076e135d35db0cbaa57f98d1b647130e4fbb58dbc292e43f9ff7f652"
+      "bytes": 1582,
+      "sha256": "6cc8a04909341810677fbf255d1b08cff7dc963e3624bee042fc105b2803d228"
     }
   ]
 }

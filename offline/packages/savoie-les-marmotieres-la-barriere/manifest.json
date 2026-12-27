@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-marmotieres-la-barriere",
   "name": "La Barrière from Les Marmotières",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:13:00.424Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.848Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 465686,
+  "packageBytes": 465687,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.19608,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Barrière from Les Marmotières safety information",
       "url": "safety.json",
-      "bytes": 1931,
-      "sha256": "f23b8558b137ad72b9763449cd2c19fd4e03542bea9ce1acce01e27d69406b03"
+      "bytes": 1932,
+      "sha256": "6313f1a193d4498a6554d71d37f2e7a6d72cc3214e0fa6e89450e4b49ef4ec8f"
     }
   ]
 }

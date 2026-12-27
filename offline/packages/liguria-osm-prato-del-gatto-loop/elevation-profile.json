@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-prato-del-gatto-loop",
+  "distanceKm": 12.6,
+  "ascentM": 460,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 821
+    },
+    {
+      "km": 1,
+      "elev": 807
+    },
+    {
+      "km": 1.9,
+      "elev": 786
+    },
+    {
+      "km": 2.9,
+      "elev": 806
+    },
+    {
+      "km": 3.9,
+      "elev": 891
+    },
+    {
+      "km": 4,
+      "elev": 906
+    },
+    {
+      "km": 4.8,
+      "elev": 890
+    },
+    {
+      "km": 5.6,
+      "elev": 763
+    },
+    {
+      "km": 6.6,
+      "elev": 722
+    },
+    {
+      "km": 7.1,
+      "elev": 648
+    },
+    {
+      "km": 7.5,
+      "elev": 726
+    },
+    {
+      "km": 8.5,
+      "elev": 699
+    },
+    {
+      "km": 9.4,
+      "elev": 706
+    },
+    {
+      "km": 10.4,
+      "elev": 740
+    },
+    {
+      "km": 11.4,
+      "elev": 768
+    },
+    {
+      "km": 12.3,
+      "elev": 803
+    },
+    {
+      "km": 12.6,
+      "elev": 821
+    }
+  ]
+}

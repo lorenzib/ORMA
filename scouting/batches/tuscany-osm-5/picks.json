@@ -35,7 +35,7 @@
    "path": 1757,
    "track": 2747
   },
-  "shade": 50,
+  "shade": 49,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -56,7 +56,8 @@
   "parkNames": [],
   "pageName": "131: Calci – Campo di Croce",
   "more": [],
-  "keeperBy": "dal Comune di Calci / San Giuliano Terme / ST Montepisano"
+  "keeperBy": "dal Comune di Calci / San Giuliano Terme / ST Montepisano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-castelmaggiore-monte-cascetto",
@@ -90,7 +91,7 @@
    "track": 296,
    "T2": 1805
   },
-  "shade": 50,
+  "shade": 73,
   "via": [
    "Tre Colli",
    "Bisantola"
@@ -114,7 +115,8 @@
   "parkNames": [],
   "pageName": "135: Castelmaggiore – Monte Cascetto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-macchino-vellano",
@@ -148,7 +150,7 @@
    "lane": 250,
    "footway": 60
   },
-  "shade": 50,
+  "shade": 65,
   "via": [
    "Cava Regoleta"
   ],
@@ -171,7 +173,8 @@
   "pageName": "257A: Macchino – Vellano",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "macchino-to-vellano"
+  "slug": "macchino-to-vellano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-certosa-di-calci-prato-a-giovo",
@@ -208,7 +211,7 @@
    "tunnel": 9,
    "steps": 6
   },
-  "shade": 50,
+  "shade": 20,
   "via": [
    "Montemagno"
   ],
@@ -231,7 +234,8 @@
   "parkNames": [],
   "pageName": "141: Certosa di Calci – Prato a Giovo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-noce-prato-a-ceccottino",
@@ -264,7 +268,7 @@
    "track": 635,
    "path": 2653
   },
-  "shade": 50,
+  "shade": 29,
   "via": [
    "Col Focetta"
   ],
@@ -287,7 +291,8 @@
   "parkNames": [],
   "pageName": "145: Noce – Prato a Ceccottino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-buti-prato-a-giovo",
@@ -323,7 +328,7 @@
    "track": 3865,
    "path": 984
   },
-  "shade": 50,
+  "shade": 44,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -344,7 +349,8 @@
   "parkNames": [],
   "pageName": "146: Buti – Prato a Giovo",
   "more": [],
-  "keeperBy": "dal Comune di Buti"
+  "keeperBy": "dal Comune di Buti",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-panicale-col-di-cincia",
@@ -380,7 +386,7 @@
    "path": 1762,
    "track": 1168
   },
-  "shade": 50,
+  "shade": 65,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -401,7 +407,8 @@
   "parkNames": [],
   "pageName": "148A: Panicale – Col di Cincia",
   "more": [],
-  "keeperBy": "dal Comune di Buti"
+  "keeperBy": "dal Comune di Buti",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-castelmaggiore-campo-di-croce-cai-133",
@@ -433,7 +440,7 @@
    "track": 1856,
    "path": 1561
   },
-  "shade": 50,
+  "shade": 48,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -454,7 +461,8 @@
   "parkNames": [],
   "pageName": "133: Castelmaggiore – Campo di Croce",
   "more": [],
-  "keeperBy": "dal Comune di Calci / ST Montepisano"
+  "keeperBy": "dal Comune di Calci / ST Montepisano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-ripafratta-sacrario-della-romagna",
@@ -486,7 +494,7 @@
    "T2": 223,
    "track": 760
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -507,7 +515,8 @@
   "parkNames": [],
   "pageName": "105: Ripafratta – Sacrario della Romagna",
   "more": [],
-  "keeperBy": "dal Comune di San Giuliano Terme"
+  "keeperBy": "dal Comune di San Giuliano Terme",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-meati-sacrario-della-romagna",
@@ -539,7 +548,7 @@
    "track": 664,
    "path": 2830
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -560,7 +569,8 @@
   "parkNames": [],
   "pageName": "106: Meati – Sacrario della Romagna",
   "more": [],
-  "keeperBy": "dal Comune di Lucca"
+  "keeperBy": "dal Comune di Lucca",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pugnano-lecciaia",
@@ -592,7 +602,7 @@
    "track": 663,
    "path": 492
   },
-  "shade": 50,
+  "shade": 68,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -613,7 +623,8 @@
   "parkNames": [],
   "pageName": "107: Pugnano – Lecciaia",
   "more": [],
-  "keeperBy": "dal Comune di San Giuliano Terme"
+  "keeperBy": "dal Comune di San Giuliano Terme",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna",
@@ -646,7 +657,7 @@
    "track": 2606,
    "path": 681
   },
-  "shade": 50,
+  "shade": 79,
   "via": [
    "Casa Martello"
   ],
@@ -669,7 +680,8 @@
   "parkNames": [],
   "pageName": "108: Gattaiola – Quattro Venti",
   "more": [],
-  "keeperBy": "dal Comune di Lucca"
+  "keeperBy": "dal Comune di Lucca",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-massa-pisana-pozzuolo",
@@ -701,7 +713,7 @@
    "track": 3584,
    "path": 1787
   },
-  "shade": 50,
+  "shade": 64,
   "via": [
    "San Cerbone"
   ],
@@ -724,7 +736,8 @@
   "parkNames": [],
   "pageName": "112: Massa Pisana – Pozzuolo",
   "more": [],
-  "keeperBy": "dal Comune di Lucca"
+  "keeperBy": "dal Comune di Lucca",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-asciano-scarpa-d-orlando",
@@ -756,7 +769,7 @@
    "path": 809,
    "T2": 661
   },
-  "shade": 50,
+  "shade": 52,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -777,7 +790,8 @@
   "parkNames": [],
   "pageName": "119: Asciano – Scarpa d’Orlando",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-agnano-foce-di-calci",
@@ -810,7 +824,7 @@
    "lane": 546,
    "track": 3247
   },
-  "shade": 50,
+  "shade": 63,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -831,7 +845,8 @@
   "parkNames": [],
   "pageName": "125: Agnano – Foce di Calci",
   "more": [],
-  "keeperBy": "dal Comune di San Giuliano Terme"
+  "keeperBy": "dal Comune di San Giuliano Terme",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-giusto-spuntone-di-santallago",
@@ -864,7 +879,7 @@
    "track": 2160,
    "T2": 3630
   },
-  "shade": 50,
+  "shade": 73,
   "via": [
    "Santallago"
   ],
@@ -887,7 +902,8 @@
   "parkNames": [],
   "pageName": "130: San Giusto – Santallago - Spuntone di Santallago",
   "more": [],
-  "keeperBy": "dal Comune di Capannori"
+  "keeperBy": "dal Comune di Capannori",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-vorno-monte-zano",
@@ -918,7 +934,7 @@
    "path": 2356,
    "T2": 1836
   },
-  "shade": 50,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -939,7 +955,8 @@
   "parkNames": [],
   "pageName": "126: Vorno – Monte Zano",
   "more": [],
-  "keeperBy": "dal Comune di Capannori"
+  "keeperBy": "dal Comune di Capannori",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli",
@@ -972,7 +989,7 @@
    "T2": 1651,
    "track": 318
   },
-  "shade": 50,
+  "shade": 45,
   "via": [
    "Moriglion di Penna"
   ],
@@ -995,7 +1012,8 @@
   "parkNames": [],
   "pageName": "116: Santa Maria al Giudice – Croce a Vaccoli",
   "more": [],
-  "keeperBy": "dal Comune di Lucca"
+  "keeperBy": "dal Comune di Lucca",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-matraia-marlia",
@@ -1029,7 +1047,7 @@
    "path": 593,
    "steps": 9
   },
-  "shade": 50,
+  "shade": 29,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1050,7 +1068,8 @@
   "parkNames": [],
   "pageName": "11: Matraia – Marlia",
   "more": [],
-  "keeperBy": "dal Comune di Capannori"
+  "keeperBy": "dal Comune di Capannori",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-cerasomma-torre-niccolai",
@@ -1083,7 +1102,7 @@
    "track": 503,
    "path": 1238
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1104,7 +1123,8 @@
   "parkNames": [],
   "pageName": "104: Cerasomma – Percorso 100 (Torre Niccolai)",
   "more": [],
-  "keeperBy": "dal Comune di Lucca / San Giuliano Terme"
+  "keeperBy": "dal Comune di Lucca / San Giuliano Terme",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-buti-piavola",
@@ -1135,7 +1155,7 @@
    "path": 2041,
    "track": 561
   },
-  "shade": 50,
+  "shade": 65,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1156,7 +1176,8 @@
   "parkNames": [],
   "pageName": "144: Buti – Piavola",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-vorno-campo-di-croce",
@@ -1188,7 +1209,7 @@
    "T2": 2396,
    "track": 83
   },
-  "shade": 50,
+  "shade": 74,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1210,7 +1231,8 @@
   "pageName": "124: Vorno – Campo di Croce",
   "more": [],
   "keeperBy": "dal Comune di Capannori",
-  "itName": "Dalla Strada Comunale di Vorno al Campo di Croce"
+  "itName": "Dalla Strada Comunale di Vorno al Campo di Croce",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-sant-andrea-di-compito-castagnone",
@@ -1246,7 +1268,7 @@
     "Via del Cantiere"
    ]
   },
-  "shade": 50,
+  "shade": 64,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1267,7 +1289,8 @@
   "parkNames": [],
   "pageName": "132: Sant’Andrea di Compito – Castagnone",
   "more": [],
-  "keeperBy": "dal Comune di Capannori"
+  "keeperBy": "dal Comune di Capannori",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-sorana-ponte-alla-torbola",
@@ -1300,7 +1323,7 @@
    "path": 3594,
    "T2": 888
   },
-  "shade": 50,
+  "shade": 69,
   "via": [
    "Montaione - Lignana - Monte Perdoni"
   ],
@@ -1323,7 +1346,8 @@
   "parkNames": [],
   "pageName": "254A: Sorana – Ponte alla Torbola",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-san-quirico-mulino-del-monti",
@@ -1358,7 +1382,7 @@
    ],
    "lane": 33
   },
-  "shade": 50,
+  "shade": 59,
   "via": [
    "Pontaccio"
   ],
@@ -1381,7 +1405,8 @@
   "parkNames": [],
   "pageName": "263: San Quirico – Mulino del Monti",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-cucigliana-campo-dei-lupi",
@@ -1432,6 +1457,7 @@
   "parkNames": [],
   "pageName": "147A: Cucigliana – Campo dei Lupi",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

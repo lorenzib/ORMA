@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-lorenzo-cambia",
   "name": "Cambia to San Lorenzo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.511Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.699Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 458676,
@@ -233,7 +233,7 @@
       "label": "Cambia to San Lorenzo safety information",
       "url": "safety.json",
       "bytes": 1558,
-      "sha256": "962b22429fc65ecb16eaaae102aae013ec3f134b21fb0b087477fcb5ef52045e"
+      "sha256": "76bd458d7113540ef63b89a83748d36bc7515e667947a5096a4bfbf3787278ee"
     }
   ]
 }

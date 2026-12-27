@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-ferriere-lago-bino",
   "name": "Ferriere to Lago Bino",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:38:56.227Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.738Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 541554,
@@ -233,7 +233,7 @@
       "label": "Ferriere to Lago Bino safety information",
       "url": "safety.json",
       "bytes": 2007,
-      "sha256": "e5e57f088b9b675bcd557f491d5ce7df0fec28c8b017cb048f68ef002fa25de8"
+      "sha256": "6ca040917a6bd34ee1cbe0c2490df3ead9ec329cee81dbfefd65a3c0c4759261"
     }
   ]
 }

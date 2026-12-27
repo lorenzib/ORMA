@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-croix-blanche-les-panissieres",
   "name": "Les Panissières from La Croix Blanche",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:17:27.853Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.593Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 361332,
@@ -233,7 +233,7 @@
       "label": "Les Panissières from La Croix Blanche safety information",
       "url": "safety.json",
       "bytes": 1643,
-      "sha256": "9139884835ffb34c00dd6d8a3273dace2673412620dd5c189c5c95aad8b12588"
+      "sha256": "6ac55b9fc478343a7546d2df047458c25952d865bc15aa2350720c5f13f2a678"
     }
   ]
 }

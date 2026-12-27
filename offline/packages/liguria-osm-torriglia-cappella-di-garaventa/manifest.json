@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-torriglia-cappella-di-garaventa",
   "name": "Torriglia to Cappella di Garaventa",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:32:21.845Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.981Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 603482,
@@ -233,7 +233,7 @@
       "label": "Torriglia to Cappella di Garaventa safety information",
       "url": "safety.json",
       "bytes": 1766,
-      "sha256": "ef8d3b23cf0eaa71069a6d9bfd6accdb9bc3904b34b1d60228eb2415e61c2064"
+      "sha256": "2033b2774e3b34cd817fb4dffd63f0bca67d754b116d9215da908463ac2c64a2"
     }
   ]
 }

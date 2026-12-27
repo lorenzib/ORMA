@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-campori-monte-bregaceto",
   "name": "Campori to Monte Bregaceto",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:28:06.413Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.838Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 540083,
+  "packageBytes": 540390,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.44787,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Campori to Monte Bregaceto safety information",
       "url": "safety.json",
-      "bytes": 2020,
-      "sha256": "916ac63ddabf7b21a5032fdae5108d7feb3dfe5d526ef648dd9e1f95cc57dd49"
+      "bytes": 2327,
+      "sha256": "de5a97f88ef12e718e850589bd4eca4a0e29147c82c8a8a06e15de08796aff85"
     }
   ]
 }

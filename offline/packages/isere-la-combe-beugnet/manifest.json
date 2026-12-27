@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-combe-beugnet",
   "name": "Beugnet from La Combe",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:18:05.561Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.613Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 242330,
@@ -233,7 +233,7 @@
       "label": "Beugnet from La Combe safety information",
       "url": "safety.json",
       "bytes": 1552,
-      "sha256": "e58a4451553a0697a86a89b0fb2518bdf266f55038e52ee4477c2a1136950038"
+      "sha256": "e381bb653c79e1bab6e069ecaa2cff87ab84139827a50c27d27d841e878ab9a6"
     }
   ]
 }

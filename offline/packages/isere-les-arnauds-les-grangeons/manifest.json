@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-arnauds-les-grangeons",
   "name": "Les Grangeons from Les Arnauds",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:46.932Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.840Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 381455,
@@ -233,7 +233,7 @@
       "label": "Les Grangeons from Les Arnauds safety information",
       "url": "safety.json",
       "bytes": 1654,
-      "sha256": "6967c668437f57c0469d9991ff19669cd667248dcf5ce0ad06751edf8526870b"
+      "sha256": "a4faa5eefafe2e182c8f10702e7b50ec656ab92e5327972c79fe4240e72f9987"
     }
   ]
 }

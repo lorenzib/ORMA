@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-buti-prato-a-giovo",
   "name": "Buti to Prato a Giovo",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:29:41.577Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.265Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 583972,
@@ -233,7 +233,7 @@
       "label": "Buti to Prato a Giovo safety information",
       "url": "safety.json",
       "bytes": 1536,
-      "sha256": "d2219224803669d218b1d6e77e04c813c5e5125c035ea379aefb9a7c34ceb7c5"
+      "sha256": "cf47cb3f1f243f4c135870257478709946957d0426baf5242d3036c14d8c70e7"
     }
   ]
 }

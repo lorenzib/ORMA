@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-brion-le-tiroulet",
   "name": "Le Tiroulet from Brion",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:17:51.787Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.604Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 302194,
+  "packageBytes": 302121,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.8654,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Tiroulet from Brion safety information",
       "url": "safety.json",
-      "bytes": 1637,
-      "sha256": "a68948f030a31f26609c7b76a812e8d82f01272933021c2735637ee59616bd30"
+      "bytes": 1564,
+      "sha256": "15e2ffdfb259f6378b5f850002eae528942cade0e9d7d8cac6e606ecdee39564"
     }
   ]
 }

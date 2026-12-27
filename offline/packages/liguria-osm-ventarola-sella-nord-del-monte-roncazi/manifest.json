@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ventarola-sella-nord-del-monte-roncazi",
   "name": "Ventarola to Sella nord del Monte Roncazi",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:49:27.421Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.089Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 306448,
@@ -233,7 +233,7 @@
       "label": "Ventarola to Sella nord del Monte Roncazi safety information",
       "url": "safety.json",
       "bytes": 1784,
-      "sha256": "472a24c1026ff292139cb3cebc54836dcdf3a88d4e337b43b1c4259a59b497c9"
+      "sha256": "0a5587a2afa3ad6e96dd1f10a0401c49a1eaeb7de4ee551b68d090ce526b3afa"
     }
   ]
 }

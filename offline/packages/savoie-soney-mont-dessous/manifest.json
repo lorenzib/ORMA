@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-soney-mont-dessous",
   "name": "Mont Dessous from Soney",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:53.916Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.910Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 447530,
+  "packageBytes": 447457,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75664,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont Dessous from Soney safety information",
       "url": "safety.json",
-      "bytes": 2016,
-      "sha256": "cd8372e6ceb378ff837a37a173baf5c2faf71e9a179aa5df2158293a64790933"
+      "bytes": 1943,
+      "sha256": "02b427f8f88b6ea016eeb15f9493b3efb74323cc02b3f3be0dcf85c3a1c724cf"
     }
   ]
 }

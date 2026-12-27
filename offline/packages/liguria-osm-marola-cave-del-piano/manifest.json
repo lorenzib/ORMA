@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-marola-cave-del-piano",
   "name": "Marola to Cave del Piano",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:00:25.077Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.909Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 687840,
@@ -233,7 +233,7 @@
       "label": "Marola to Cave del Piano safety information",
       "url": "safety.json",
       "bytes": 1562,
-      "sha256": "e5566c4db0080035df9b62499969085df9410006d16d187ba55ae9a5bbc64237"
+      "sha256": "e9e3734857443e2074aee1cdccfa11d27d870fa995c248edaffcb02478102ab8"
     }
   ]
 }

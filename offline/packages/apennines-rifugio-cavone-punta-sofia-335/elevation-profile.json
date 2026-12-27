@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rifugio-cavone-punta-sofia-335",
+  "distanceKm": 4.5,
+  "ascentM": 501,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1422
+    },
+    {
+      "km": 0.3,
+      "elev": 1482
+    },
+    {
+      "km": 0.7,
+      "elev": 1557
+    },
+    {
+      "km": 1,
+      "elev": 1619
+    },
+    {
+      "km": 1.4,
+      "elev": 1674
+    },
+    {
+      "km": 1.7,
+      "elev": 1743
+    },
+    {
+      "km": 2.1,
+      "elev": 1846
+    },
+    {
+      "km": 2.2,
+      "elev": 1881
+    },
+    {
+      "km": 2.4,
+      "elev": 1880
+    },
+    {
+      "km": 2.7,
+      "elev": 1776
+    },
+    {
+      "km": 3.1,
+      "elev": 1688
+    },
+    {
+      "km": 3.4,
+      "elev": 1642
+    },
+    {
+      "km": 3.7,
+      "elev": 1563
+    },
+    {
+      "km": 4.1,
+      "elev": 1512
+    },
+    {
+      "km": 4.4,
+      "elev": 1433
+    },
+    {
+      "km": 4.5,
+      "elev": 1422
+    }
+  ]
+}

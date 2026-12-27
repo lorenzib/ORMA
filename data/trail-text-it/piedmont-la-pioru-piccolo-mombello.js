@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "La Pioru, Mattie, where waymarked path 527 starts": "La Pioru, Mattie, dove parte il sentiero 527",
-  "Route map of Piccolo Mombello from La Pioru: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Pioru a Piccolo Mombello: il tracciato e la salita, disegnati da ORMA",
+  "Groups of houses among dense green woods, seen from above": "Gruppi di case tra fitti boschi verdi, visti dall’alto",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Pioru (Mattie), at about 881 m. The red and white signs for waymarked path 527 start here.": "Parti da La Pioru (Mattie), a circa 881 m. Qui partono i segnavia bianco-rossi del sentiero 527.",
   "Follow the signs for waymarked path 527 past Menolzio and Cianonia (Canonica) to Piccolo Mombello. Come back the same way.": "Segui i segnavia del sentiero 527 passando per Menolzio e Cianonia (Canonica) fino a Piccolo Mombello. Torna per la stessa via.",
   "Waymarked path 527 signs at La Pioru; Menolzio; Cianonia (Canonica); Piccolo Mombello; back the same way.": "Segnavia del sentiero 527 a La Pioru; Menolzio; Cianonia (Canonica); Piccolo Mombello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meana di Susa seen from Monte Fassolino, near the walk": "Meana di Susa vista dal Monte Fassolino, vicino al percorso"
 });

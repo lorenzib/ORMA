@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-rozet-col-de-la-madeleine",
   "name": "Col de la Madeleine from Le Rozet",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:26.925Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.833Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 348288,
+  "packageBytes": 348289,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.43185,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col de la Madeleine from Le Rozet safety information",
       "url": "safety.json",
-      "bytes": 2068,
-      "sha256": "70ad2f1266d677e14cbac35987e3d69d3c54f529af2ab68c7cc8b83e920d2cd3"
+      "bytes": 2069,
+      "sha256": "9766f1640f6a84bbdad9b88b993b2f707570254c5ee0c0ffc76bfba0f75240f2"
     }
   ]
 }

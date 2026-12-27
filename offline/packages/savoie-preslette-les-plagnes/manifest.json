@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-preslette-les-plagnes",
   "name": "Les Plagnes from Preslette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:12:11.213Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.460Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 297378,
@@ -233,7 +233,7 @@
       "label": "Les Plagnes from Preslette safety information",
       "url": "safety.json",
       "bytes": 1778,
-      "sha256": "4f9c3b0a1e978b339729a3324790ff40f19471f42655496548a7dedfdd0e835f"
+      "sha256": "50943eecf55904a9e47404d61a85085d947fe6a8586c5c6855e275556bb425b2"
     }
   ]
 }

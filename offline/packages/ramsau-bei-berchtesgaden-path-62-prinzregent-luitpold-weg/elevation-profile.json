@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg",
+  "distanceKm": 2.6,
+  "ascentM": 10,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 795
+    },
+    {
+      "km": 0.2,
+      "elev": 790
+    },
+    {
+      "km": 0.5,
+      "elev": 799
+    },
+    {
+      "km": 0.6,
+      "elev": 801
+    },
+    {
+      "km": 0.8,
+      "elev": 790
+    },
+    {
+      "km": 1,
+      "elev": 799
+    },
+    {
+      "km": 1.2,
+      "elev": 804
+    },
+    {
+      "km": 1.4,
+      "elev": 809
+    },
+    {
+      "km": 1.6,
+      "elev": 792
+    },
+    {
+      "km": 1.8,
+      "elev": 794
+    },
+    {
+      "km": 2,
+      "elev": 790
+    },
+    {
+      "km": 2.2,
+      "elev": 790
+    },
+    {
+      "km": 2.4,
+      "elev": 791
+    },
+    {
+      "km": 2.6,
+      "elev": 793
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-morello-poggio-all-aia",
   "name": "Morello to Poggio all’Aia",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:20.722Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.028Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 594208,
@@ -233,7 +233,7 @@
       "label": "Morello to Poggio all’Aia safety information",
       "url": "safety.json",
       "bytes": 1736,
-      "sha256": "50f8d2281b2c319673651328d39ca6849359275382ce8b0f00eca769c97c6fd0"
+      "sha256": "2f0ea80b6bf8662fbed7089c434b7c7dd5a3d282ddda48582c79d795969d9d0b"
     }
   ]
 }

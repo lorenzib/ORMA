@@ -27,7 +27,7 @@
    "track": 2784,
    "path": 813
   },
-  "shade": 50,
+  "shade": 52,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -48,7 +48,8 @@
   "parkNames": [],
   "pageName": "101: Abbadia a Isola – Il Mandorlo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-podere-morra-podere-ripostena",
@@ -86,7 +87,7 @@
    "T2": 69,
    "unpaved": 54
   },
-  "shade": 50,
+  "shade": 57,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -107,7 +108,8 @@
   "parkNames": [],
   "pageName": "110: Podere Morra – Podere Ripostena",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-rosia-tonni",
@@ -138,7 +140,7 @@
    "path": 254,
    "lane": 366
   },
-  "shade": 50,
+  "shade": 68,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -159,7 +161,8 @@
   "parkNames": [],
   "pageName": "114: Rosia – Tonni",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-valli-piazza-ai-lecci",
@@ -195,7 +198,7 @@
    "track": 1021,
    "unpaved": 655
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -216,7 +219,8 @@
   "parkNames": [],
   "pageName": "118: Valli – Piazza ai Lecci (sent. 117)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pieve-di-molli-sovicille",
@@ -260,7 +264,7 @@
    ],
    "lane": 277
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -281,7 +285,8 @@
   "parkNames": [],
   "pageName": "112: Sovicille – Pieve di Molli",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-scorgiano-casa-giubileo",
@@ -318,7 +323,7 @@
    "unpaved": 141,
    "track": 1267
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -339,6 +344,7 @@
   "parkNames": [],
   "pageName": "103: Casa Giubileo – Scorgiano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

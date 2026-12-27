@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Roviasca, where path 461C starts": "Roviasca, dove parte il sentiero 461C",
   "Route map of Roviasca to Colle del Termine: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roviasca al Colle del Termine: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Roviasca. Path 461C starts here: follow its red and white waymarks.": "Parti da Roviasca. Il sentiero 461C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 461C past Colla del Termine to Colle del Termine. Come back the same way.": "Segui i segnavia del sentiero 461C, passando Colla del Termine, fino al Colle del Termine. Torna per la stessa via.",
   "Path 461C waymarks from Roviasca; Colla del Termine; Colle del Termine; back the same way.": "Segnavia del sentiero 461C da Roviasca; Colla del Termine; Colle del Termine; ritorno per la stessa via.",

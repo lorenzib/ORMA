@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-airole-fanghetto",
   "name": "Airole to Fanghetto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:24:07.689Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.922Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 477407,
@@ -233,7 +233,7 @@
       "label": "Airole to Fanghetto safety information",
       "url": "safety.json",
       "bytes": 1999,
-      "sha256": "96de755c6bc0bcf9360185458a2772024df97b88683dc5ab2749f8515a7335eb"
+      "sha256": "21ce343ba3394e29d8f350562296914c75c72b9493f8f9752f408ef365a58710"
     }
   ]
 }

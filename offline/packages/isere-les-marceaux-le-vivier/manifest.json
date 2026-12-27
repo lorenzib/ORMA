@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-marceaux-le-vivier",
   "name": "Le Vivier from Les Marceaux",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:21:34.096Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.093Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 310543,
@@ -233,7 +233,7 @@
       "label": "Le Vivier from Les Marceaux safety information",
       "url": "safety.json",
       "bytes": 1589,
-      "sha256": "4cdc13c56f5519ac9de30a4854b46d7715b79b674a031f43f008d43854cd00af"
+      "sha256": "70e207290763f70049d8024805b031af4bd3d7879007b573505ccd22fe046ccc"
     }
   ]
 }

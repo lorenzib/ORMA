@@ -10,7 +10,7 @@
     "highestPointM": 1222,
     "expectedDuration": "3 h",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 48
   },
   "trailhead": {
     "lat": 44.137798,
@@ -20,6 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 1.1 km of path 735 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +43,7 @@
   "textIt": {
     "Covigliaio to Monte Beni": "Da Covigliaio al Monte Beni",
     "Covigliaio, where path 735 starts": "Covigliaio, dove parte il sentiero 735",
-    "About 1.1 km of path 735 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,1 km del sentiero 735 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+    "About 1.1 km of path 735 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,1 km del sentiero 735 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

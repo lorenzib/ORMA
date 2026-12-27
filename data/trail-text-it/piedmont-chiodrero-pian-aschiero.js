@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 43% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chiodrero, Valgioie, where waymarked path 438 starts": "Chiodrero, Valgioie, dove parte il sentiero 438",
-  "Route map of Pian Aschiero from Chiodrero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chiodrero al Pian Aschiero: il tracciato e la salita, disegnati da ORMA",
+  "Villages in a line along a wooded mountain slope in winter light": "Borgate in fila su un versante boscoso nella luce invernale",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Chiodrero (Valgioie), at about 866 m. The red and white signs for waymarked path 438 start here.": "Parti da Chiodrero (Valgioie), a circa 866 m. Qui partono i segnavia bianco-rossi del sentiero 438.",
   "Follow the signs for waymarked path 438 past Valgioie, Chiesa di San Giovanni Battista, Borgata Tortorello and Case Bagagera to Pian Aschiero. Come back the same way.": "Segui i segnavia del sentiero 438 passando per Valgioie, Chiesa di San Giovanni Battista, Borgata Tortorello e Case Bagagera fino al Pian Aschiero. Torna per la stessa via.",
   "Waymarked path 438 signs at Chiodrero; Valgioie; Chiesa di San Giovanni Battista; Borgata Tortorello; Case Bagagera; Pian Aschiero; back the same way.": "Segnavia del sentiero 438 a Chiodrero; Valgioie; Chiesa di San Giovanni Battista; Borgata Tortorello; Case Bagagera; Pian Aschiero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Valgioie seen from Monte Brunello, near the walk": "Valgioie vista dal Monte Brunello, vicino al percorso"
 });

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Batardière, Engins, where the waymarked path starts": "Batardière, Engins, dove parte il sentiero segnato",
   "Green water reflecting trees below steep forested slopes": "Acqua verde che riflette gli alberi sotto ripidi pendii boscosi",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Batardière (Engins), at about 857 m. The yellow waymarks for the waymarked path start here.": "Parti da Batardière (Engins), a circa 857 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Lavaresse. The path climbs about 60 m to Lavaresse, at about 919 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Lavaresse. Si sale di circa 60 m fino a Lavaresse, a circa 919 m. Torna per la stessa via.",
   "The waymarked path signs at Batardière; Lavaresse; back the same way.": "Segnavia del sentiero segnato a Batardière; Lavaresse; ritorno per la stessa via.",

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Vernosse, Oyace, where waymarked path 4 starts": "Vernosse, Oyace, dove parte il sentiero 4",
-  "Route map of Brouille from Vernosse: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vernosse a Brouille: il tracciato e la salita, disegnati da ORMA",
+  "Houses and a rocky hill in a green wooded valley": "Case e un’altura rocciosa in una verde valle boscosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vernosse (Oyace), at about 1,289 m. The red and white signs for waymarked path 4 start here.": "Parti da Vernosse (Oyace), a circa 1.289 m. Qui partono i segnavia bianco-rossi del sentiero 4.",
   "Follow the signs for waymarked path 4 to Brouille. Come back the same way.": "Segui i segnavia del sentiero 4 fino a Brouille. Torna per la stessa via.",
   "Waymarked path 4 signs at Vernosse; Brouille; back the same way.": "Segnavia del sentiero 4 a Vernosse; Brouille; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Oyace on its rocky saddle, seen from the Valpelline": "Oyace sulla sua sella rocciosa, vista dalla Valpelline"
 });

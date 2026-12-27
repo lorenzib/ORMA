@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-gragnola-equi-terme",
   "name": "Gragnola to Equi Terme",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:30:11.792Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1019069,
@@ -233,7 +233,7 @@
       "label": "Gragnola to Equi Terme safety information",
       "url": "safety.json",
       "bytes": 1574,
-      "sha256": "4248e7d55520039c87740ae9123b08456dcd961280ba5dca80b8f71e272f352b"
+      "sha256": "ce4190bfbb36c838ebed73ea324368537b60eec67a04e32974c210d27624c936"
     }
   ]
 }

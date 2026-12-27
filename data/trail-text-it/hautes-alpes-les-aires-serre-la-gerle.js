@@ -1,7 +1,7 @@
 // hautes-alpes-les-aires-serre-la-gerle in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Aires up through the woods to Serre la Gerle, and back the same way": "il sentiero segnato da Les Aires nel bosco fino a Serre la Gerle, e ritorno per la stessa via",
-  "The waymarked path from Les Aires up through the woods to Serre la Gerle, and back the same way: 2.4 km there and back with 130 m of climb, about 1 h.": "Il sentiero segnato da Les Aires nel bosco fino a Serre la Gerle, e ritorno per la stessa via: 2,4 km andata e ritorno con 130 m di dislivello, circa 1 h.",
+  "the waymarked path from Les Aires up through woods and clearings to Serre la Gerle, and back the same way": "il sentiero segnato da Les Aires tra boschi e radure fino a Serre la Gerle, e ritorno per la stessa via",
+  "The waymarked path from Les Aires up through woods and clearings to Serre la Gerle, and back the same way: 2.4 km there and back with 130 m of climb, about 1 h.": "Il sentiero segnato da Les Aires tra boschi e radure fino a Serre la Gerle, e ritorno per la stessa via: 2,4 km andata e ritorno con 130 m di dislivello, circa 1 h.",
   "Start at Les Aires: 1.2 km and about 130 m up to Serre la Gerle, then the same way back, about 1 h in all, measured by ORMA. Part shaded, part open.": "Parti da Les Aires: 1,2 km e circa 130 m di salita fino a Serre la Gerle, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

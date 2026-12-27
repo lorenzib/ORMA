@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-clements-bois-sigu",
   "name": "Bois Sigü from Les Cléments",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:20.214Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.895Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 414532,
@@ -233,7 +233,7 @@
       "label": "Bois Sigü from Les Cléments safety information",
       "url": "safety.json",
       "bytes": 1608,
-      "sha256": "847cd940acf48f1c2ad5a77f3ddacecb6921b2daafea7a2708fe197208920c86"
+      "sha256": "82f4032128af5bff9a6ae84c212f10e55125b6d96213a55d21b4d0c85c5a5a6d"
     }
   ]
 }

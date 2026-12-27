@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-mont-plan-de-lay",
   "name": "Plan de Lay from Le Mont",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:07:12.130Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.673Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 238409,
@@ -233,7 +233,7 @@
       "label": "Plan de Lay from Le Mont safety information",
       "url": "safety.json",
       "bytes": 1704,
-      "sha256": "a33a39c1abf13127de714c6c65f779eba170c985adb35f6f3d0ad37f331890c4"
+      "sha256": "92c72fd217627e08aa01b57f69709e65abf59ad891b3caccafb40566821e83f8"
     }
   ]
 }

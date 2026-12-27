@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-col-de-l-allimas-serre-girardet",
   "name": "Serre Girardet from Col de l'Allimas",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:13.584Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.891Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 264432,
@@ -233,7 +233,7 @@
       "label": "Serre Girardet from Col de l'Allimas safety information",
       "url": "safety.json",
       "bytes": 2118,
-      "sha256": "c1355bfc540df97b59c7e9c39d9051b3f3d03c314861296f7c0dbcbee5a0ba0d"
+      "sha256": "3f8b3225b094f035ea36651c1773afa5c3b0f4560f5ee6c344aa0668241d2453"
     }
   ]
 }

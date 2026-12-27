@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pornassio-forte-bellarasco",
   "name": "Pornassio to Forte Bellarasco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:06:23.260Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.228Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 347282,
@@ -233,7 +233,7 @@
       "label": "Pornassio to Forte Bellarasco safety information",
       "url": "safety.json",
       "bytes": 1591,
-      "sha256": "2b686068332233e551ff9a331e4cec659fed7acaa8cef736827ae23d99c84d55"
+      "sha256": "6cabc418750f386046aedd532f1b65028a509e857ba8fdb7023ff06b6389b6d0"
     }
   ]
 }

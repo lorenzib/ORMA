@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-rocco-passo-del-barbiere",
   "name": "San Rocco to Passo del Barbiere",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:41:41.350Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.563Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 325029,
@@ -233,7 +233,7 @@
       "label": "San Rocco to Passo del Barbiere safety information",
       "url": "safety.json",
       "bytes": 1755,
-      "sha256": "a545ae2e9e01b2243148e35faad71b25f249f9bded8e7ff58c345ed58e90d7dd"
+      "sha256": "bfab571be060568f5eab3ec7f79653ac6ed97e5cd72562a5382d302b3424c7d1"
     }
   ]
 }

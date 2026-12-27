@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-valgiuncata-monte-stronzo",
   "name": "Valgiuncata to Monte Stronzo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:06:04.917Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.727Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 522312,
@@ -233,7 +233,7 @@
       "label": "Valgiuncata to Monte Stronzo safety information",
       "url": "safety.json",
       "bytes": 2064,
-      "sha256": "11677c30ba10f6f0fd6e4ebfeba11217d0d295de0d699d23c9b3dacac65e2b09"
+      "sha256": "f6051f0fc3392a8a618470ef406a632bcd083cd2c031a455c82f2b91fcbb5ab9"
     }
   ]
 }

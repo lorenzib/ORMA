@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 33% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Borgone Susa, where waymarked path 566 starts": "Borgone Susa, dove parte il sentiero 566",
-  "Route map of Parrocchia Santo Stefano from Borgone Susa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgone Susa a Parrocchia Santo Stefano: il tracciato e la salita, disegnati da ORMA",
+  "A white church and a row of houses above bare winter woods": "Una chiesa bianca e una fila di case sopra boschi spogli in inverno",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Borgone Susa, at about 398 m. The red and white signs for waymarked path 566 start here.": "Parti da Borgone Susa, a circa 398 m. Qui partono i segnavia bianco-rossi del sentiero 566.",
   "Follow the signs for waymarked path 566 past Chiesa Parrocchiale di San Nicola, Località Quattro Strade, Colombatti and Vair to Parrocchia Santo Stefano. Come back the same way.": "Segui i segnavia del sentiero 566 passando per Chiesa Parrocchiale di San Nicola, Località Quattro Strade, Colombatti e Vair fino a Parrocchia Santo Stefano. Torna per la stessa via.",
   "Waymarked path 566 signs at Borgone Susa; Chiesa Parrocchiale di San Nicola; Località Quattro Strade; Colombatti; Vair; Parrocchia Santo Stefano; back the same way.": "Segnavia del sentiero 566 a Borgone Susa; Chiesa Parrocchiale di San Nicola; Località Quattro Strade; Colombatti; Vair; Parrocchia Santo Stefano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Frassinere on its wooded slope, near the walk": "Frassinere sul suo versante boscoso, vicino al percorso"
 });

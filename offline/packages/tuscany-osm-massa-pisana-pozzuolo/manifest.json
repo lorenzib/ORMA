@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-massa-pisana-pozzuolo",
   "name": "Massa Pisana to Meati",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.973Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.865Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 752519,
@@ -233,7 +233,7 @@
       "label": "Massa Pisana to Meati safety information",
       "url": "safety.json",
       "bytes": 1563,
-      "sha256": "7539e1757f61a7f82f62c0381fbdb56f4745a66e8bfb551030f5d7dbf0d05657"
+      "sha256": "c5227322ccdf2391cf9b91bab7937d206d67e1036201a95790be96ea212bb884"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 12,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Dubbione, Pinasca, where CAI path 347 starts": "Dubbione, Pinasca, dove parte il sentiero CAI 347",
-  "Route map of Cordola from Dubbione: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dubbione a Cordola: il tracciato e la salita, disegnati da ORMA",
+  "A village with a white bell tower and an old arched bridge over a stream": "Un paese con un campanile bianco e un vecchio ponte ad arco su un torrente",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Dubbione (Pinasca), at about 557 m. The red and white signs for CAI path 347 start here.": "Parti da Dubbione (Pinasca), a circa 557 m. Qui partono i segnavia bianco-rossi del sentiero CAI 347.",
   "Follow the signs for CAI path 347 to Cordola. Come back the same way.": "Segui i segnavia del sentiero CAI 347 fino a Cordola. Torna per la stessa via.",
   "CAI path 347 signs at Dubbione; Cordola; back the same way.": "Segnavia del sentiero CAI 347 a Dubbione; Cordola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Dubbione and the Ponte di Annibale, near the walk": "Dubbione e il Ponte di Annibale, vicino al percorso"
 });

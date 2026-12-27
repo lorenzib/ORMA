@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-col-de-chalimont-belvedere-de-chateau-julien",
   "name": "Belvédère de Château Julien from Col de Chalimont",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:00.179Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.883Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 235553,
@@ -233,7 +233,7 @@
       "label": "Belvédère de Château Julien from Col de Chalimont safety information",
       "url": "safety.json",
       "bytes": 1817,
-      "sha256": "8ed16b093a0672d23543e77348be868de86b214e01bffd02c6023be7a4aadcba"
+      "sha256": "aaf39fce7952089541adbf07cd64add2607e7e9953b118ea8aae5c4cc7a6c1ad"
     }
   ]
 }

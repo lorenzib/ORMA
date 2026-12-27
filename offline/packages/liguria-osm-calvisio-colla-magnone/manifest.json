@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-calvisio-colla-magnone",
   "name": "Calvisio to Colla Magnone",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:14:27.336Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.552Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1236561,
@@ -233,7 +233,7 @@
       "label": "Calvisio to Colla Magnone safety information",
       "url": "safety.json",
       "bytes": 1874,
-      "sha256": "ae7b751afc3f2294520b9b82774f4e4642ecd970f9ddacf2e3bb51e8356ffb6d"
+      "sha256": "5c00f109b4db47f96a287df5a941e6ad10ce2bbf1d79b3484b9b68a573ade2be"
     }
   ]
 }

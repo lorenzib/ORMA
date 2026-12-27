@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-trevi-lago-delle-vecchie-375",
+  "distanceKm": 10.7,
+  "ascentM": 792,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 413
+    },
+    {
+      "km": 0.8,
+      "elev": 522
+    },
+    {
+      "km": 1.7,
+      "elev": 620
+    },
+    {
+      "km": 2.4,
+      "elev": 735
+    },
+    {
+      "km": 3.3,
+      "elev": 864
+    },
+    {
+      "km": 4.1,
+      "elev": 981
+    },
+    {
+      "km": 4.9,
+      "elev": 1059
+    },
+    {
+      "km": 5.3,
+      "elev": 1141
+    },
+    {
+      "km": 5.6,
+      "elev": 1114
+    },
+    {
+      "km": 6.4,
+      "elev": 1033
+    },
+    {
+      "km": 7.2,
+      "elev": 901
+    },
+    {
+      "km": 8,
+      "elev": 769
+    },
+    {
+      "km": 8.8,
+      "elev": 643
+    },
+    {
+      "km": 9.6,
+      "elev": 556
+    },
+    {
+      "km": 10.4,
+      "elev": 430
+    },
+    {
+      "km": 10.7,
+      "elev": 413
+    }
+  ]
+}

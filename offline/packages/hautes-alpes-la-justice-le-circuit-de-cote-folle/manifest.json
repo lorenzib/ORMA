@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-justice-le-circuit-de-cote-folle",
   "name": "Le Circuit de Côte-Folle",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:00:50.155Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.295Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 848655,
+  "packageBytes": 848656,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.54162,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Circuit de Côte-Folle safety information",
       "url": "safety.json",
-      "bytes": 1917,
-      "sha256": "9c642ad941e5d5fdcaffdf319e9d1dab7a77f4c9e5ebde7f8a8bf50df66a5997"
+      "bytes": 1918,
+      "sha256": "2119a8dfb8626fd8cae1ca097187afef3bfc473391730dbd07abe32c55cebf45"
     }
   ]
 }

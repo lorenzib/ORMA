@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-casale-di-tornolo-casoni",
   "name": "Casale di Tornolo to Casoni",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:49:00.287Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.047Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 300624,
@@ -233,7 +233,7 @@
       "label": "Casale di Tornolo to Casoni safety information",
       "url": "safety.json",
       "bytes": 1594,
-      "sha256": "3f1f5f6d5905f8caaf479619478db6ce0cd60911d4e230249b6dd436c18a2cb9"
+      "sha256": "d50e5fb25719642075462f80f69ec2b8129839270fb3a1a074ae790df519d419"
     }
   ]
 }

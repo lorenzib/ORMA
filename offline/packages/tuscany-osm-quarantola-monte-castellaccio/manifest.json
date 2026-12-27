@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-quarantola-monte-castellaccio",
   "name": "Quarantola to Monte Castellaccio",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:37:18.435Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.780Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 312431,
+  "packageBytes": 312484,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.48006,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Quarantola to Monte Castellaccio safety information",
       "url": "safety.json",
-      "bytes": 1602,
-      "sha256": "e8b258a9f6c11ba0b4a546ec28c72915330644c80e8beaadb273877b6fc56821"
+      "bytes": 1655,
+      "sha256": "480c2dfae2004356520ed501a886f63a5882588e60a05bb9c568b1ea97a25d02"
     }
   ]
 }

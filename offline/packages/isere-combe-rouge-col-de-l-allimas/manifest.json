@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-combe-rouge-col-de-l-allimas",
   "name": "Col de l'Allimas from Combe Rouge",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:50.561Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.382Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 236948,
@@ -233,7 +233,7 @@
       "label": "Col de l'Allimas from Combe Rouge safety information",
       "url": "safety.json",
       "bytes": 1755,
-      "sha256": "1c8b1abe58aae76d92441196c014684c4d2c4706b058993890023481100a6f0d"
+      "sha256": "90d0447b86665c6ceee7fbe15ec13a6be709bc19fa77b8cdf8a2c9ff4dd67b05"
     }
   ]
 }

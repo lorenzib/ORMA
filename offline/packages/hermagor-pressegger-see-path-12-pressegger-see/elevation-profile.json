@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hermagor-pressegger-see-path-12-pressegger-see",
+  "distanceKm": 13.1,
+  "ascentM": 295,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 652
+    },
+    {
+      "km": 1,
+      "elev": 709
+    },
+    {
+      "km": 2,
+      "elev": 662
+    },
+    {
+      "km": 3,
+      "elev": 657
+    },
+    {
+      "km": 4,
+      "elev": 623
+    },
+    {
+      "km": 5,
+      "elev": 609
+    },
+    {
+      "km": 6,
+      "elev": 604
+    },
+    {
+      "km": 6.5,
+      "elev": 581
+    },
+    {
+      "km": 6.8,
+      "elev": 605
+    },
+    {
+      "km": 7.8,
+      "elev": 596
+    },
+    {
+      "km": 8.8,
+      "elev": 630
+    },
+    {
+      "km": 9.8,
+      "elev": 655
+    },
+    {
+      "km": 10.8,
+      "elev": 650
+    },
+    {
+      "km": 11.8,
+      "elev": 715
+    },
+    {
+      "km": 12.2,
+      "elev": 720
+    },
+    {
+      "km": 12.8,
+      "elev": 678
+    },
+    {
+      "km": 13.1,
+      "elev": 652
+    }
+  ]
+}

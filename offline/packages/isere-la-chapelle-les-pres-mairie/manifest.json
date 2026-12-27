@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-chapelle-les-pres-mairie",
   "name": "Les Près-Mairie from La Chapelle",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:20:39.379Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.354Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 254880,
@@ -233,7 +233,7 @@
       "label": "Les Près-Mairie from La Chapelle safety information",
       "url": "safety.json",
       "bytes": 1631,
-      "sha256": "b4a2005f5137323b76f19b7e62776cc2a87a080c37cfe73ebbb2e53d2f524689"
+      "sha256": "ed77856215d1a0902edae74cd7811f343e744b0a981a00a197d60edca203133a"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-acqua-zolfina-balze",
   "name": "Acqua Zolfina loop",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:05:54.077Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.642Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 507272,
@@ -233,7 +233,7 @@
       "label": "Acqua Zolfina loop safety information",
       "url": "safety.json",
       "bytes": 1880,
-      "sha256": "dc68b2addc17d346ed1f1129252617ffbfb1db96817fcb0e6c7031d9df2bea48"
+      "sha256": "261bd928f9325d1c66995eefbd72fd2420c1ea0b47b444337602935964b15ad9"
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-pettino-casette-brunette-372",
+  "distanceKm": 9.5,
+  "ascentM": 383,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1133
+    },
+    {
+      "km": 0.4,
+      "elev": 1107
+    },
+    {
+      "km": 0.7,
+      "elev": 1154
+    },
+    {
+      "km": 1.5,
+      "elev": 1134
+    },
+    {
+      "km": 2.2,
+      "elev": 1165
+    },
+    {
+      "km": 2.9,
+      "elev": 1264
+    },
+    {
+      "km": 3.6,
+      "elev": 1347
+    },
+    {
+      "km": 4.3,
+      "elev": 1314
+    },
+    {
+      "km": 4.9,
+      "elev": 1285
+    },
+    {
+      "km": 5.7,
+      "elev": 1361
+    },
+    {
+      "km": 5.9,
+      "elev": 1366
+    },
+    {
+      "km": 6.4,
+      "elev": 1336
+    },
+    {
+      "km": 7.1,
+      "elev": 1205
+    },
+    {
+      "km": 7.8,
+      "elev": 1170
+    },
+    {
+      "km": 8.6,
+      "elev": 1129
+    },
+    {
+      "km": 9.3,
+      "elev": 1156
+    },
+    {
+      "km": 9.5,
+      "elev": 1133
+    }
+  ]
+}

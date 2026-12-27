@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Mollieres, Cesana Torinese, where waymarked path 603C starts": "Mollieres, Cesana Torinese, dove parte il sentiero 603C",
-  "Route map of Solomiac from Mollieres: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mollieres a Solomiac: il tracciato e la salita, disegnati da ORMA",
+  "A tall mountain in haze, framed by green trees": "Un’alta montagna nella foschia, incorniciata da alberi verdi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Mollieres (Cesana Torinese), at about 1,311 m. The red and white signs for waymarked path 603C start here.": "Parti da Mollieres (Cesana Torinese), a circa 1.311 m. Qui partono i segnavia bianco-rossi del sentiero 603C.",
   "Follow the signs for waymarked path 603C to Solomiac. Come back the same way.": "Segui i segnavia del sentiero 603C fino a Solomiac. Torna per la stessa via.",
   "Waymarked path 603C signs at Mollieres; Solomiac; back the same way.": "Segnavia del sentiero 603C a Mollieres; Solomiac; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Chaberton seen from the path between Mollières and Solomiac": "Il Monte Chaberton visto dal sentiero tra Mollières e Solomiac"
 });

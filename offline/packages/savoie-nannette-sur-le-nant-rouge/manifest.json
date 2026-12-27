@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-nannette-sur-le-nant-rouge",
   "name": "Sur le Nant Rouge from Nannette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:19:19.018Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.646Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 343383,
@@ -233,7 +233,7 @@
       "label": "Sur le Nant Rouge from Nannette safety information",
       "url": "safety.json",
       "bytes": 1595,
-      "sha256": "927355f349f2585aab7000c056999a5e1e228b89e6de79a72b4f756d8d10dbb7"
+      "sha256": "667b21b47f0cc5bdc5a62d5a721576c1c03f28554387b4cf4df50120a6ebb0e4"
     }
   ]
 }

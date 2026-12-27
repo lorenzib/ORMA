@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-connio-delle-cascine-monte-oramara",
   "name": "Connio delle Cascine to Monte Oramara",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:17:37.517Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.431Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317128,
@@ -233,7 +233,7 @@
       "label": "Connio delle Cascine to Monte Oramara safety information",
       "url": "safety.json",
       "bytes": 1806,
-      "sha256": "ca663223a5efa56cf16069932a8731cdb82b0a4907c8d3bb699bfb4955245815"
+      "sha256": "5633da6314a62e182ee987daa6078412321081ab160183da92c37cd4cd12a91a"
     }
   ]
 }

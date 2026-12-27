@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Fattoria, where path 321A starts": "Fattoria, dove parte il sentiero 321A",
   "Route map of Fattoria to Il Giogo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fattoria a Il Giogo: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Fattoria. Path 321A starts here: follow its red and white waymarks.": "Parti da Fattoria. Il sentiero 321A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 321A to Il Giogo. Come back the same way.": "Segui i segnavia del sentiero 321A fino a Il Giogo. Torna per la stessa via.",
   "Path 321A waymarks from Fattoria; Il Giogo; back the same way.": "Segnavia del sentiero 321A da Fattoria; Il Giogo; ritorno per la stessa via.",

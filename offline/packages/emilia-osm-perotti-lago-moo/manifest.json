@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-perotti-lago-moo",
   "name": "Perotti to Lago Moo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:32:36.506Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.382Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 353843,
@@ -233,7 +233,7 @@
       "label": "Perotti to Lago Moo safety information",
       "url": "safety.json",
       "bytes": 1539,
-      "sha256": "28bdc2204576c5e35de2106b81dc3dfe3184e8c26bf348c468dcf60383ae1420"
+      "sha256": "d6996292810ee105e4c4dc3858d958594417acd3431e32cabf1a7127e1a676cd"
     }
   ]
 }

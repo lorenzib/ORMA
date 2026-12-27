@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Madonna del Sasso, where path 201 starts": "Madonna del Sasso, dove parte il sentiero 201",
   "Route map of Madonna del Sasso to Pratellino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Madonna del Sasso a Pratellino: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Madonna del Sasso. Path 201 starts here: follow its red and white waymarks.": "Parti dalla Madonna del Sasso. Il sentiero 201 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 201 to Pratellino. Come back the same way.": "Segui i segnavia del sentiero 201 fino a Pratellino. Torna per la stessa via.",
   "Path 201 waymarks from Madonna del Sasso; Pratellino; back the same way.": "Segnavia del sentiero 201 dalla Madonna del Sasso; Pratellino; ritorno per la stessa via.",

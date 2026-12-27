@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-lolette-bec-de-l-aigle",
   "name": "Bec de l'Aigle from Lolette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:46.501Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.943Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 352380,
@@ -233,7 +233,7 @@
       "label": "Bec de l'Aigle from Lolette safety information",
       "url": "safety.json",
       "bytes": 1592,
-      "sha256": "5bb779e029ae4659c2e42c80e93d7655fcca09816c01e926b652b50b8f5e193e"
+      "sha256": "e2fcc8c840fb5254d054afc5b792870c94dda6dca53342a6fdc5fc2bafc28c13"
     }
   ]
 }

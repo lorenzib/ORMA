@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Le Créton, Étroubles, where waymarked path 19A starts": "Le Créton, Étroubles, dove parte il sentiero 19A",
-  "Route map of Nostra Signora d'Oropa from Le Créton: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Créton a Nostra Signora d'Oropa: il tracciato e la salita, disegnati da ORMA",
+  "Stone-roofed village houses and a bell tower below a hillside": "Case con tetti in pietra e un campanile sotto un versante",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Créton (Étroubles), at about 1,336 m. The red and white signs for waymarked path 19A start here.": "Parti da Le Créton (Étroubles), a circa 1.336 m. Qui partono i segnavia bianco-rossi del sentiero 19A.",
   "Follow the signs for waymarked path 19A past Pallais-Dessous and Prailles-Dessus to Nostra Signora d'Oropa. Come back the same way.": "Segui i segnavia del sentiero 19A passando per Pallais-Dessous e Prailles-Dessus fino a Nostra Signora d'Oropa. Torna per la stessa via.",
   "Waymarked path 19A signs at Le Créton; Pallais-Dessous; Prailles-Dessus; Nostra Signora d'Oropa; back the same way.": "Segnavia del sentiero 19A a Le Créton; Pallais-Dessous; Prailles-Dessus; Nostra Signora d'Oropa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Étroubles and its bell tower, near the walk": "Étroubles e il suo campanile, vicino al percorso"
 });

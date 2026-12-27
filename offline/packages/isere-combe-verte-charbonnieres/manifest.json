@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-combe-verte-charbonnieres",
   "name": "Charbonnières from Combe Verte",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:20:22.220Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.048Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 240162,
+  "packageBytes": 240161,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.03514,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Charbonnières from Combe Verte safety information",
       "url": "safety.json",
-      "bytes": 2097,
-      "sha256": "953b4d2077245e3aca4851a3119379260d4b62e492333f480a76c69b6278b3fa"
+      "bytes": 2096,
+      "sha256": "6634927a280da781e48e5c00387e8e80422540737f73c7325b69cd30d172afad"
     }
   ]
 }

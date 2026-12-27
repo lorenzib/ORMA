@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponet-et-Saint-Auban, where the waymarked path starts": "Ponet-et-Saint-Auban, dove parte il sentiero segnato",
   "Route map of Col de Ponet et Marignac from Ponet-et-Saint-Auban: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponet-et-Saint-Auban al Col de Ponet et Marignac: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Ponet-et-Saint-Auban, at about 470 m. The yellow and green waymarks for the waymarked path start here.": "Parti da Ponet-et-Saint-Auban, a circa 470 m. Qui partono i segnavia giallo-verdi del sentiero segnato.",
   "Follow the signs for the waymarked path past Temple and Église Sainte-Catherine to Col de Ponet et Marignac. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Temple e Église Sainte-Catherine fino al Col de Ponet et Marignac. Torna per la stessa via.",
   "The waymarked path signs at Ponet-et-Saint-Auban; Temple; Église Sainte-Catherine; Col de Ponet et Marignac; back the same way.": "Segnavia del sentiero segnato a Ponet-et-Saint-Auban; Temple; Église Sainte-Catherine; Col de Ponet et Marignac; ritorno per la stessa via.",

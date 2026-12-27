@@ -5,6 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Dolceacqua: 6.1 km and about 730 m up to Cima Tramontina, then the same way back, about 5 h 40 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.": "Parti da Dolceacqua: 6,1 km e circa 730 m di salita fino alla Cima Tramontina, poi ritorno per la stessa via, circa 5 h 40 in tutto, misurate da ORMA. Abbastanza bassa da percorrere tutto l’anno; nelle giornate calde d’estate parti presto.",
   "About 3.0 km of path 103 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 3,0 km del sentiero 103 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane",
   "Path and forest track": "Sentiero e strada forestale",
   "Dolceacqua, where path 103 starts": "Dolceacqua, dove parte il sentiero 103",
   "A single high stone arch over a river below old stone houses": "Un unico alto arco di pietra sul fiume sotto vecchie case di pietra",

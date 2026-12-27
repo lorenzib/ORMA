@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-turlago-fivizzano",
   "name": "Turlago to Fivizzano",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:45:56.683Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.700Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 318073,
@@ -233,7 +233,7 @@
       "label": "Turlago to Fivizzano safety information",
       "url": "safety.json",
       "bytes": 1566,
-      "sha256": "1241b2484b750f4f2500cea3969eac3e3b1f770bb4c6599319e217263308ad19"
+      "sha256": "142700e0bfda16faf35ec75ac06dd0814475a8d3e4424a84d35e39d6ce29bf99"
     }
   ]
 }

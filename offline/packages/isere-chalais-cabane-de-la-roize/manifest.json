@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-chalais-cabane-de-la-roize",
   "name": "Cabane de la Roize from Chalais",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:05:33.542Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.338Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 266033,
+  "packageBytes": 266032,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2873,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cabane de la Roize from Chalais safety information",
       "url": "safety.json",
-      "bytes": 1588,
-      "sha256": "78bc9d7f62b360d2a6e102f6a27c214de6efee4fb195668e31a4ca8d26720457"
+      "bytes": 1587,
+      "sha256": "592df2a72ab39e7329bd4875c1ecc1ee84fc11fe61ab883418fd9dc6608f2407"
     }
   ]
 }

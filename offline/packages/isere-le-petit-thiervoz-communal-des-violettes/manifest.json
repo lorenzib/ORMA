@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-petit-thiervoz-communal-des-violettes",
   "name": "Communal des Violettes from Le Petit Thiervoz",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:16:57.333Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 482039,
@@ -233,7 +233,7 @@
       "label": "Communal des Violettes from Le Petit Thiervoz safety information",
       "url": "safety.json",
       "bytes": 2443,
-      "sha256": "574481b9aac16daeb0f7463e33cc8d10115d72919f84540cce0e89f3f30914ac"
+      "sha256": "f88f899efb0ede3ca7df92a28fafd5555a8dc332e48eea83587e55f9fc56f0bf"
     }
   ]
 }

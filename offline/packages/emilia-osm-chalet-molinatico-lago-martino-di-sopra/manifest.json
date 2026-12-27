@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-chalet-molinatico-lago-martino-di-sopra",
   "name": "Chalet Molinatico to Lago Martino di Sopra",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:35.457Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.057Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 280738,
@@ -233,7 +233,7 @@
       "label": "Chalet Molinatico to Lago Martino di Sopra safety information",
       "url": "safety.json",
       "bytes": 1640,
-      "sha256": "a1745e51436a5737a825b0cb459bbddad858f725117bbc31169f76b8386a7da5"
+      "sha256": "0e80d98fe28efe7939bf31a93598be4287b44b409d6fb66c72cb27923ab0fed9"
     }
   ]
 }

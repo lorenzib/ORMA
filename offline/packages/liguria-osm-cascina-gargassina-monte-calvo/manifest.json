@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-cascina-gargassina-monte-calvo",
   "name": "Cascina Gargassina to Monte Calvo",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:21:41.773Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.488Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 892174,
@@ -233,7 +233,7 @@
       "label": "Cascina Gargassina to Monte Calvo safety information",
       "url": "safety.json",
       "bytes": 1789,
-      "sha256": "acb51c79cbfa768c203016c8feb5c37ccbf392a72ac0c9c898581d20479cff03"
+      "sha256": "a50ba2c96cc3b8a43183706094152949f4e1bd777c2153d9364a8490706919f7"
     }
   ]
 }

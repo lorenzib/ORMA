@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-chevronnet-champlong",
   "name": "Champlong from Chevronnet",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:06:34.361Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.498Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 350546,
@@ -233,7 +233,7 @@
       "label": "Champlong from Chevronnet safety information",
       "url": "safety.json",
       "bytes": 1629,
-      "sha256": "e77bfa74cc41258c403e86b588579c3f7cc868cda5043b3725cfd5d94c188c53"
+      "sha256": "272087ecefb1d75ecd53b47b55b67154e57c7c7968e90efbd50d05f17c993117"
     }
   ]
 }

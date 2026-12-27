@@ -10,7 +10,7 @@
     "highestPointM": 812,
     "expectedDuration": "5 h 5 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 27
   },
   "trailhead": {
     "lat": 44.388634,
@@ -19,8 +19,10 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "About 3.4 km of path 405 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +46,7 @@
     "Quinto to Monte Fasce": "Da Quinto al Monte Fasce",
     "Quinto, where path 405 starts": "Quinto, dove parte il sentiero 405",
     "About 3.4 km of path 405 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,4 km del sentiero 405 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

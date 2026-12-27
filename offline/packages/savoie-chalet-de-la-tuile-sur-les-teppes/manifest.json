@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-chalet-de-la-tuile-sur-les-teppes",
   "name": "Sur les Teppes from Chalet de la Tuile",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:10:07.850Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.578Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 284484,
@@ -233,7 +233,7 @@
       "label": "Sur les Teppes from Chalet de la Tuile safety information",
       "url": "safety.json",
       "bytes": 2493,
-      "sha256": "5996758ee10e2e9d7a50066d2b4a870043505392904e51fb4d35c33eec75e3c7"
+      "sha256": "260f710ce90e1de290f4bbadffa113b655a955166d75809073bbd496ea4b59d5"
     }
   ]
 }

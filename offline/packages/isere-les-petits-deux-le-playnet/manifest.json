@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-petits-deux-le-playnet",
   "name": "Le Playnet from Les Petits Deux",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:17:05.063Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.584Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 243812,
@@ -233,7 +233,7 @@
       "label": "Le Playnet from Les Petits Deux safety information",
       "url": "safety.json",
       "bytes": 1751,
-      "sha256": "68d297b8fac4c81e287888c0f3a21f6442b27d37d0f045367c6e1f457418093c"
+      "sha256": "ee9765c9b39794fe21d90880da8d74ea5c2e15dca770dcf5b411066641772098"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-termine-di-roverano-carrodano-inferiore",
   "name": "Carrodano Inferiore to Termine di Roverano",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.720Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.220Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 374176,
@@ -233,7 +233,7 @@
       "label": "Carrodano Inferiore to Termine di Roverano safety information",
       "url": "safety.json",
       "bytes": 1664,
-      "sha256": "9d24d2acd98b1911176ad787ed28a903eb3363e5c0a88364bd1a313a9034dd14"
+      "sha256": "a290b04e67d71e300f81036a4aee9e781b8c4096fab9e62545053a7725b059ef"
     }
   ]
 }

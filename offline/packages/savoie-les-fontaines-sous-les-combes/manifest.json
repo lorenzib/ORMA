@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-fontaines-sous-les-combes",
   "name": "Sous les Combes from Les Fontaines",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:13:07.096Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.853Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 436476,
@@ -233,7 +233,7 @@
       "label": "Sous les Combes from Les Fontaines safety information",
       "url": "safety.json",
       "bytes": 1817,
-      "sha256": "3e9d0b39b86be0947b834bf82bc3e3bb34518b9acb4153a57a1b50fef7b0c6bc"
+      "sha256": "e8e4d6e8ba818e4f39b2e35e8c1ce900af185bf487a12b1a532d1043cfafbf3e"
     }
   ]
 }

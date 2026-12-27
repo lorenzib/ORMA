@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-besano-monte-pravello",
   "name": "Besano to Monte Pravello",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:47:21.867Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.315Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 771876,
+  "packageBytes": 771875,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87981,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Besano to Monte Pravello safety information",
       "url": "safety.json",
-      "bytes": 1728,
-      "sha256": "531e66570902ab926e0097cd2d346a4a5e56d0f1f06bcaa5c936c9f54f5651cc"
+      "bytes": 1727,
+      "sha256": "39289e45c52209508445948421da892b10a27c7c6724b69eed2ff242f81a1c0d"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Città d'Umbria, Varsi, where CAI path 813 starts": "Città d'Umbria, Varsi, dove parte il sentiero CAI 813",
-  "A steep rocky wooded hill rising above fields and a few houses.": "Un ripido colle roccioso e boscoso sopra campi e poche case.",
+  "Route map of Tosca from Città d'Umbria: its line and its climb, drawn by ORMA": "Mappa del percorso Da Città d'Umbria a Tosca: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Città d'Umbria (Varsi), at about 951 m. The red and white signs for CAI path 813 start here.": "Parti da Città d'Umbria (Varsi), a circa 951 m. Qui partono i segnavia bianco-rossi del sentiero CAI 813.",
   "Follow the signs for CAI path 813 to Tosca. Come back the same way.": "Segui i segnavia del sentiero CAI 813 fino a Tosca. Torna per la stessa via.",
   "CAI path 813 signs at Città d'Umbria; Tosca; back the same way.": "Segnavia del sentiero CAI 813 a Città d'Umbria; Tosca; ritorno per la stessa via.",
-  "The Groppo della Rocca at Varsi, near the walk": "Il Groppo della Rocca a Varsi, vicino al percorso"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

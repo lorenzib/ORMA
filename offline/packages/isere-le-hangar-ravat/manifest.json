@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-hangar-ravat",
   "name": "Ravat from Le Hangar",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:11:36.887Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.595Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 410225,
+  "packageBytes": 410226,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.11456,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ravat from Le Hangar safety information",
       "url": "safety.json",
-      "bytes": 1607,
-      "sha256": "1b3924e2716b2c9cde590ca7e153d9682dd4aecca1544cc243f88b544d66f1cd"
+      "bytes": 1608,
+      "sha256": "eac692fa13b56c38d054e2a7c6272c9661979567ed7e9900266133630b59eb4d"
     }
   ]
 }

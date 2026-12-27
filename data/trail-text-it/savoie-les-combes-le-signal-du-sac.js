@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Les Combes, Flumet, where the waymarked path starts": "Les Combes, Flumet, dove parte il sentiero segnato",
   "Route map of Le Signal du Sac from Les Combes: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Combes a Le Signal du Sac: il tracciato e la salita, disegnati da ORMA",
-  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Combes (Flumet), at about 1,602 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Combes (Flumet), a circa 1.602 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Signal du Sac. The path climbs about 50 m to Le Signal du Sac, at about 1,648 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Signal du Sac. Si sale di circa 50 m fino a Le Signal du Sac, a circa 1.648 m. Torna per la stessa via.",
   "The waymarked path signs at Les Combes; Le Signal du Sac; back the same way.": "Segnavia del sentiero segnato a Les Combes; Le Signal du Sac; ritorno per la stessa via.",

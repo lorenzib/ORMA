@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-grebau-foret-du-haut-du-pre",
   "name": "Forêt du Haut du Pré from Le Grébau",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:13:27.159Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.863Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 337804,
+  "packageBytes": 337805,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6772,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forêt du Haut du Pré from Le Grébau safety information",
       "url": "safety.json",
-      "bytes": 1734,
-      "sha256": "c0549204a8e749aa56d40dff30e96f5fb52213f24ea51125b55e26bad4107bae"
+      "bytes": 1735,
+      "sha256": "b12ca52f013a136cb48272ac3fa55d55ab15e9fa2dad112a42f84c479c9b44cd"
     }
   ]
 }

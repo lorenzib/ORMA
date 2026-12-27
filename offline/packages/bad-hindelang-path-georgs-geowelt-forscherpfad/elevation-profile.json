@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bad-hindelang-path-georgs-geowelt-forscherpfad",
+  "distanceKm": 4.7,
+  "ascentM": 304,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 850
+    },
+    {
+      "km": 0.4,
+      "elev": 917
+    },
+    {
+      "km": 0.7,
+      "elev": 957
+    },
+    {
+      "km": 1.1,
+      "elev": 978
+    },
+    {
+      "km": 1.4,
+      "elev": 1047
+    },
+    {
+      "km": 1.8,
+      "elev": 1127
+    },
+    {
+      "km": 2,
+      "elev": 1139
+    },
+    {
+      "km": 2.2,
+      "elev": 1128
+    },
+    {
+      "km": 2.5,
+      "elev": 1106
+    },
+    {
+      "km": 2.8,
+      "elev": 1037
+    },
+    {
+      "km": 3.2,
+      "elev": 1009
+    },
+    {
+      "km": 3.5,
+      "elev": 978
+    },
+    {
+      "km": 3.9,
+      "elev": 965
+    },
+    {
+      "km": 4.3,
+      "elev": 918
+    },
+    {
+      "km": 4.6,
+      "elev": 860
+    },
+    {
+      "km": 4.7,
+      "elev": 850
+    }
+  ]
+}

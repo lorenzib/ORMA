@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-gibergy-cret-de-la-mousse",
   "name": "Crêt de la Mousse from Le Gibergy",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:08:19.104Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.706Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 242562,
+  "packageBytes": 242563,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.3097,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crêt de la Mousse from Le Gibergy safety information",
       "url": "safety.json",
-      "bytes": 1626,
-      "sha256": "00f21cd3dbb3c64d7096761506583c61706d37e0ac280559c095d0d83c5b12a2"
+      "bytes": 1627,
+      "sha256": "b6f39bf749c7c3a2b059f1c6175569be3bd651247d5a3861744d210b40f968a7"
     }
   ]
 }

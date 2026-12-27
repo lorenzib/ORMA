@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-champ-du-puit-eglise-saint-andre",
   "name": "Église Saint-André from Le Champ du Puit",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:13:43.183Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.502Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 335018,
+  "packageBytes": 334944,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.49678,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Église Saint-André from Le Champ du Puit safety information",
       "url": "safety.json",
-      "bytes": 1749,
-      "sha256": "4939696b566966942972d44de8107cfd6af2d28b3ba49dfadfd7f518a10b7ac2"
+      "bytes": 1675,
+      "sha256": "fadd9b14f83bcd162413a9b5d81486bad7003eee3a36f9d5f27155d5ca87b763"
     }
   ]
 }

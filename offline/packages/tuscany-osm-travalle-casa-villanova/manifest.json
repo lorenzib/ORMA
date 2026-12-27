@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-travalle-casa-villanova",
   "name": "Travalle to Casa Villanova",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:08.103Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.533Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 254702,
@@ -233,7 +233,7 @@
       "label": "Travalle to Casa Villanova safety information",
       "url": "safety.json",
       "bytes": 1582,
-      "sha256": "f5ce598a3c6eb5cdb0c065edefa176c76451acabcd0c94546ae72f998c6f2c67"
+      "sha256": "e716459cabe2e20c1ee59edf56f70c62f0ae0d97c9bc1c366e38132529ccb28f"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-prato-localita-cappuccini-poggio-castiglione",
   "name": "Prato (località Cappuccini) to poggio Castiglione",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:46:47.208Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.368Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 785319,
@@ -233,7 +233,7 @@
       "label": "Prato (località Cappuccini) to poggio Castiglione safety information",
       "url": "safety.json",
       "bytes": 1690,
-      "sha256": "ea23904d9915ec8296888ec5bac4201fea73766317826b389a970ab7bf41e368"
+      "sha256": "37def7890805f54b5ff37ee12e27afe151b73929f7dca55b0dce24fca8a21531"
     }
   ]
 }

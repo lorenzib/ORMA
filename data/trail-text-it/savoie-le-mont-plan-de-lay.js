@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Le Mont, La Léchère, where the waymarked path starts": "Le Mont, La Léchère, dove parte il sentiero segnato",
   "Route map of Plan de Lay from Le Mont: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Mont al Plan de Lay: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Mont (La Léchère), at about 1,486 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Mont (La Léchère), a circa 1.486 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Plan de Lay. The path climbs about 160 m to Plan de Lay, at about 1,647 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Plan de Lay. Si sale di circa 160 m fino al Plan de Lay, a circa 1.647 m. Torna per la stessa via.",
   "The waymarked path signs at Le Mont; Plan de Lay; back the same way.": "Segnavia del sentiero segnato a Le Mont; Plan de Lay; ritorno per la stessa via.",

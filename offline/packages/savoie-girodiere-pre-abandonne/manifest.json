@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-girodiere-pre-abandonne",
   "name": "Pré Abandonné from Girodière",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:19:45.344Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.033Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 381917,
@@ -233,7 +233,7 @@
       "label": "Pré Abandonné from Girodière safety information",
       "url": "safety.json",
       "bytes": 2059,
-      "sha256": "421ce99d40803a850015d1dfdb20838743ce4f17bef11e78006dad9ecbf3ed42"
+      "sha256": "26e7c6ff41e985f399314317c158abad0f5b08e314244f0978bfeb01dc883297"
     }
   ]
 }

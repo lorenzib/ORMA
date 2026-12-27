@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-montoggio-monte-bano",
   "name": "Montoggio to Monte Bano",
-  "version": "2026.12.12-beta.1",
-  "generatedAt": "2026-12-12T18:47:46.187Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.858Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 533394,
@@ -233,7 +233,7 @@
       "label": "Montoggio to Monte Bano safety information",
       "url": "safety.json",
       "bytes": 2017,
-      "sha256": "96ad2871843f27adea62dc8cbcb1c7ef6ce331ec9d0da36c3a8d109b63fe4b8a"
+      "sha256": "6e9178cf30ac64ca229c140b0b4e59caad4767c21922720ca81a9ce52e59d29e"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-pineta-di-scurano-monte-castellaro",
   "name": "Pineta di Scurano to Monte Castellaro",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:43:04.818Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.394Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 302400,
@@ -233,7 +233,7 @@
       "label": "Pineta di Scurano to Monte Castellaro safety information",
       "url": "safety.json",
       "bytes": 1625,
-      "sha256": "eb5b5cae0d4ae2592f98c58298a02f2f9e04650953b2dad4d080a5374c947ffa"
+      "sha256": "a17234acf226df3edfa7df8fb49c4137a9e08426c3e19b39ff3c4197d9a589fe"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava",
   "name": "Cadelfoglia to Bocchetta di Piazzacava",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:29:33.800Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.589Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1118692,
@@ -233,7 +233,7 @@
       "label": "Cadelfoglia to Bocchetta di Piazzacava safety information",
       "url": "safety.json",
       "bytes": 1612,
-      "sha256": "17c9f0212c6313236dbb001e5d4098a323190b1ed4c584685880f4b9966262cd"
+      "sha256": "d76fe2292e99a8ca3a1f57bd5d56cff173cc9a6349d053e87501f7be1a9c66f5"
     }
   ]
 }

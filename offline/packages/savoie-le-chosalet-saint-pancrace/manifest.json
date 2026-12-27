@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-chosalet-saint-pancrace",
   "name": "Saint-Pancrace from Le Chosalet",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:07:45.706Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.532Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408532,
+  "packageBytes": 408533,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2643,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Saint-Pancrace from Le Chosalet safety information",
       "url": "safety.json",
-      "bytes": 2031,
-      "sha256": "d766cfc9afe093c863dbb83708c392895d46e0b07e93e839b0b5cda771bf931b"
+      "bytes": 2032,
+      "sha256": "b0f714ba249284c107ded34e19d71b7abbd69bc0e332f2d0e6ccdbc11a305c0f"
     }
   ]
 }

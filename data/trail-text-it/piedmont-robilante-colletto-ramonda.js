@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 38% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 38% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Robilante, where waymarked path L40 starts": "Robilante, dove parte il sentiero L40",
-  "Route map of Colletto Ramonda from Robilante: its line and its climb, drawn by ORMA": "Mappa del percorso Da Robilante al Colletto Ramonda: il tracciato e la salita, disegnati da ORMA",
+  "A village in a wooded valley, with the plain behind": "Un paese in una valle boscosa, con la pianura dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Robilante, at about 684 m. The red and white signs for waymarked path L40 start here.": "Parti da Robilante, a circa 684 m. Qui partono i segnavia bianco-rossi del sentiero L40.",
   "Follow the signs for waymarked path L40 past Chiesa di San Donato, Tetto Giangiors, Tetto Puciu and Tetto Gheta to Colletto Ramonda. Come back the same way.": "Segui i segnavia del sentiero L40 passando per Chiesa di San Donato, Tetto Giangiors, Tetto Puciu e Tetto Gheta fino al Colletto Ramonda. Torna per la stessa via.",
   "Waymarked path L40 signs at Robilante; Chiesa di San Donato; Tetto Giangiors; Tetto Puciu; Tetto Gheta; Colletto Ramonda; back the same way.": "Segnavia del sentiero L40 a Robilante; Chiesa di San Donato; Tetto Giangiors; Tetto Puciu; Tetto Gheta; Colletto Ramonda; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Robilante and the plain seen from the big bench above the village": "Robilante e la pianura visti dalla panchina gigante sopra il paese"
 });

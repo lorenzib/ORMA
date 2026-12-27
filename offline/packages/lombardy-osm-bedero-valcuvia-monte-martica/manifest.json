@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-bedero-valcuvia-monte-martica",
   "name": "Bedero Valcuvia to Monte Martica",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:18:48.220Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.444Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 876452,
@@ -233,7 +233,7 @@
       "label": "Bedero Valcuvia to Monte Martica safety information",
       "url": "safety.json",
       "bytes": 2064,
-      "sha256": "47851712afeec580d8c06406b0ddfd2034159871fc912633e26d3970753c4f52"
+      "sha256": "296cc8d36c9837bef9c8c3b0712f8e7e41c33f3072208b11bbe598c16556f57b"
     }
   ]
 }

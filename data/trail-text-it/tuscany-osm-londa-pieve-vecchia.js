@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Londa, where path 205B starts": "Londa, dove parte il sentiero 205B",
   "The stone parapet of an old cobbled bridge with green woods behind": "Il parapetto in pietra di un antico ponte acciottolato, con il bosco verde sullo sfondo",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Londa. Path 205B starts here: follow its red and white waymarks.": "Parti da Londa. Il sentiero 205B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 205B to Pieve Vecchia. Come back the same way.": "Segui i segnavia del sentiero 205B fino alla Pieve Vecchia. Torna per la stessa via.",
   "Path 205B waymarks from Londa; Pieve Vecchia; back the same way.": "Segnavia del sentiero 205B da Londa; Pieve Vecchia; ritorno per la stessa via.",

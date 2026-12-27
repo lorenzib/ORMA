@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-geymonds-val-moliere",
   "name": "Val Molière from Les Geymonds",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:15:20.981Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.538Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 492646,
+  "packageBytes": 492647,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.07193,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Val Molière from Les Geymonds safety information",
       "url": "safety.json",
-      "bytes": 1665,
-      "sha256": "ddf1d6c5cfa738cf1694148240555a74f96e5d8c5ef6874cd30fa3548b3b8db4"
+      "bytes": 1666,
+      "sha256": "ff0bb2dc274ba1f0c797c22311c1a02fbe92a9b9b6f920ffe31f57479bb5c9e9"
     }
   ]
 }

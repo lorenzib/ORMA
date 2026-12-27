@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Anfo, where CAI path 433 starts": "Anfo, dove parte il sentiero CAI 433",
-  "A long blue lake between steep green mountains, with villages along the shore": "Un lungo lago azzurro tra ripide montagne verdi, con paesi lungo la riva",
+  "A dark green lake below steep wooded mountains, with a stone chimney of the fortress in front": "Un lago verde scuro sotto ripide montagne boscose, con un comignolo in pietra della fortezza in primo piano",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Anfo, at about 529 m. The red and white signs for CAI path 433 start here.": "Parti da Anfo, a circa 529 m. Qui partono i segnavia bianco-rossi del sentiero CAI 433.",
   "Follow the signs for CAI path 433 past Chiesa di Santa Petronilla and Bivacco Vedetta del Censo to Cuca Chetoi. Come back the same way.": "Segui i segnavia del sentiero CAI 433 passando per Chiesa di Santa Petronilla e Bivacco Vedetta del Censo fino a Cuca Chetoi. Torna per la stessa via.",
   "CAI path 433 signs at Anfo; Chiesa di Santa Petronilla; Bivacco Vedetta del Censo; Cuca Chetoi; back the same way.": "Segnavia del sentiero CAI 433 ad Anfo; Chiesa di Santa Petronilla; Bivacco Vedetta del Censo; Cuca Chetoi; ritorno per la stessa via.",
-  "Lago d’Idro between steep wooded mountains, near the walk": "Il Lago d’Idro tra ripide montagne boscose, vicino al percorso"
+  "Lago d’Idro seen from the Rocca d’Anfo fortress, near the walk": "Il Lago d’Idro visto dalla Rocca d’Anfo, vicino al percorso"
 });

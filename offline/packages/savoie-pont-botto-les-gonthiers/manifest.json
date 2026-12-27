@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-pont-botto-les-gonthiers",
   "name": "Les Gonthiers from Pont Botto",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:08:05.644Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.698Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 247821,
@@ -233,7 +233,7 @@
       "label": "Les Gonthiers from Pont Botto safety information",
       "url": "safety.json",
       "bytes": 2060,
-      "sha256": "25407afae39a4a024eac362b954de64a11c1fc79e37bbd183d604e332811d7df"
+      "sha256": "7e39d0ddde7d6d9c67cf4744d7b1e80e81ce959779927d590cef727fc66f5615"
     }
   ]
 }

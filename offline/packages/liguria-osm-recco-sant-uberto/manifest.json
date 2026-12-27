@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-recco-sant-uberto",
   "name": "Recco to Sant’Uberto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:58:16.966Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.129Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 860552,
@@ -233,7 +233,7 @@
       "label": "Recco to Sant’Uberto safety information",
       "url": "safety.json",
       "bytes": 1537,
-      "sha256": "cf42840d5e258b56d0230a4f01fed3138fc21b78f646e62ad99a8b2e6c8b9fdc"
+      "sha256": "a2cfa48964535d2fcdef0d215f581d9559c973c7c951142177d323f689b88117"
     }
   ]
 }

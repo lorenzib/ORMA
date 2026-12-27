@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mortschach-path-152-glocknerblick",
+  "distanceKm": 6,
+  "ascentM": 263,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1871
+    },
+    {
+      "km": 0.5,
+      "elev": 1930
+    },
+    {
+      "km": 0.9,
+      "elev": 2025
+    },
+    {
+      "km": 1.4,
+      "elev": 2069
+    },
+    {
+      "km": 1.8,
+      "elev": 2046
+    },
+    {
+      "km": 2.3,
+      "elev": 2035
+    },
+    {
+      "km": 2.8,
+      "elev": 2042
+    },
+    {
+      "km": 3.1,
+      "elev": 2038
+    },
+    {
+      "km": 3.6,
+      "elev": 2043
+    },
+    {
+      "km": 4,
+      "elev": 2027
+    },
+    {
+      "km": 4.5,
+      "elev": 2061
+    },
+    {
+      "km": 4.9,
+      "elev": 2043
+    },
+    {
+      "km": 5.4,
+      "elev": 1947
+    },
+    {
+      "km": 5.8,
+      "elev": 1894
+    },
+    {
+      "km": 6,
+      "elev": 1871
+    }
+  ]
+}

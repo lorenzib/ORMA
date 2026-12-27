@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-gromolo-monte-soresano",
   "name": "Gromolo to Monte Soresano",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:42:26.736Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.498Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 333024,
@@ -233,7 +233,7 @@
       "label": "Gromolo to Monte Soresano safety information",
       "url": "safety.json",
       "bytes": 1572,
-      "sha256": "33c4fca2346b051f76f662288a04958589028e6d9885b8535d2115de94d387f7"
+      "sha256": "4a4eff55d7da54acc5e6264484e4f493c7043b737fe5ec4baa097b6d5a793bad"
     }
   ]
 }

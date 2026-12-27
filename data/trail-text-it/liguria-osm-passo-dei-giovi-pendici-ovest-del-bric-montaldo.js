@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Passo dei Giovi, where path 211C starts": "Passo dei Giovi, dove parte il sentiero 211C",
-  "Route map of Passo dei Giovi to Pendici ovest del Bric Montaldo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Passo dei Giovi a Pendici ovest del Bric Montaldo: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "A lake between wooded hills": "Un lago tra colline boscose",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Passo dei Giovi. Path 211C starts here: follow its red and white waymarks.": "Parti dal Passo dei Giovi. Il sentiero 211C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 211C to Pendici ovest del Bric Montaldo. Come back the same way.": "Segui i segnavia del sentiero 211C fino a Pendici ovest del Bric Montaldo. Torna per la stessa via.",
   "Path 211C waymarks from Passo dei Giovi; Pendici ovest del Bric Montaldo; back the same way.": "Segnavia del sentiero 211C dal Passo dei Giovi; Pendici ovest del Bric Montaldo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago della Busalletta, near the walk": "Il lago della Busalletta, vicino al percorso"
 });

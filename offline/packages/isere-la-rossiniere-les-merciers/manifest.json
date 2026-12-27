@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-la-rossiniere-les-merciers",
   "name": "Les Merciers from La Rossinière",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:01:30.699Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.310Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 307913,
@@ -233,7 +233,7 @@
       "label": "Les Merciers from La Rossinière safety information",
       "url": "safety.json",
       "bytes": 1600,
-      "sha256": "b14c525199d9ef8b64670f0de0cca83ae3abfba1531d99b1febee59055f0c180"
+      "sha256": "91c21aa83d14fadb229bd7dd7c56f640c581f2b2678ca6d0b6eaa1754bd18b55"
     }
   ]
 }

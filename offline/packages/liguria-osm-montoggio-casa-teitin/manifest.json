@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-montoggio-casa-teitin",
   "name": "Montoggio to Casa Teitin",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T09:45:32.985Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.592Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 514308,
@@ -233,7 +233,7 @@
       "label": "Montoggio to Casa Teitin safety information",
       "url": "safety.json",
       "bytes": 1736,
-      "sha256": "fa2edcec58eb67ba47420d75e6e961b68179cdaabb5a91044377a8c832fe5e66"
+      "sha256": "c7e13c5f69d9f7478833ac01ffa223704009e6fc83ceaee9f7adb8932f01b5b9"
     }
   ]
 }

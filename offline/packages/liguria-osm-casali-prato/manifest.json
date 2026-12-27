@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-casali-prato",
   "name": "Casali to Prato",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:18:09.593Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.745Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 950643,
@@ -233,7 +233,7 @@
       "label": "Casali to Prato safety information",
       "url": "safety.json",
       "bytes": 1984,
-      "sha256": "f4b4033d220a28edf3a5e9208d7ca862e891f7348f4b29e28d7c70de951e6fa9"
+      "sha256": "66fb32c9655cd8ba82d2307b210817de61332d8e54beac871da1f43e4780209b"
     }
   ]
 }

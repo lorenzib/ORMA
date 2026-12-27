@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-choseaux-ville-plan-de-la-villette",
   "name": "Plan de la Villette from Les Choseaux Ville",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:21:03.738Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.071Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 412427,
@@ -233,7 +233,7 @@
       "label": "Plan de la Villette from Les Choseaux Ville safety information",
       "url": "safety.json",
       "bytes": 1782,
-      "sha256": "ab1c88e5e18dd52e84df21944bd93edd070d793af029971603ef562009b738de"
+      "sha256": "e439f37f46dbd87d11ea8e5ba547b28fabfa796a78166e7ffc6ff4257d960936"
     }
   ]
 }

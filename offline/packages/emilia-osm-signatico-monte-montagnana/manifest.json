@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-signatico-monte-montagnana",
   "name": "Signatico to Monte Montagnana",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:20.911Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.665Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 439122,
@@ -233,7 +233,7 @@
       "label": "Signatico to Monte Montagnana safety information",
       "url": "safety.json",
       "bytes": 1589,
-      "sha256": "d0a6f2425b50a72b0af314ec636308959792f41e1433a7d96994030a80055e33"
+      "sha256": "9de54587407c7b4cbebbaa4194eca9d7b97432698a0ef25a815e86e5889ba79c"
     }
   ]
 }

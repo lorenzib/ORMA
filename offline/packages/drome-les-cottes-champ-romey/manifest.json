@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "drome-les-cottes-champ-romey",
   "name": "Champ Romey from Les Cottes",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:43:55.354Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.425Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 269101,
+  "packageBytes": 269027,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.95547,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Champ Romey from Les Cottes safety information",
       "url": "safety.json",
-      "bytes": 1745,
-      "sha256": "1a43de8e8795e0e5e4a09a004880aeed10b74122c9febc9a097dbfe6ce70906b"
+      "bytes": 1671,
+      "sha256": "7b45ffa7634563023ddf4abce85bdf5d23b23d6e4fdf3cff948e7fc58d5a2807"
     }
   ]
 }

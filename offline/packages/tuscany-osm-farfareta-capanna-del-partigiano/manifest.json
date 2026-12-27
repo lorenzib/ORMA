@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-farfareta-capanna-del-partigiano",
   "name": "Farfareta to Capanna del Partigiano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:35:30.204Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.703Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 417430,
@@ -233,7 +233,7 @@
       "label": "Farfareta to Capanna del Partigiano safety information",
       "url": "safety.json",
       "bytes": 1613,
-      "sha256": "d8ac5a2c1bb5887f44f7c58cac0a7a234e184936ab823635afade86715f41380"
+      "sha256": "f176991b4661b5836ee687dc624cd2fd3095cff77edb0239ae9d0a9d9cab72b8"
     }
   ]
 }

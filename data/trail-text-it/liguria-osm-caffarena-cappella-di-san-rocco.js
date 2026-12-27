@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Caffarena, where path 613 starts": "Caffarena, dove parte il sentiero 613",
   "Route map of Caffarena to Cappella di San Rocco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caffarena alla Cappella di San Rocco: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Caffarena. Path 613 starts here: follow its red and white waymarks.": "Parti da Caffarena. Il sentiero 613 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 613 to Cappella di San Rocco. Come back the same way.": "Segui i segnavia del sentiero 613 fino alla Cappella di San Rocco. Torna per la stessa via.",
   "Path 613 waymarks from Caffarena; Cappella di San Rocco; back the same way.": "Segnavia del sentiero 613 da Caffarena; Cappella di San Rocco; ritorno per la stessa via.",

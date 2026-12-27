@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bormida-madonna-della-neve",
   "name": "Bormida to Madonna della Neve",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T09:44:41.470Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:10.895Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 783552,
@@ -233,7 +233,7 @@
       "label": "Bormida to Madonna della Neve safety information",
       "url": "safety.json",
       "bytes": 1746,
-      "sha256": "7ead5c41e0a24f7303e6a9da15f3659249e3e5fb81919870274d1f142b11fc3c"
+      "sha256": "0ce14d7136f13d7d135e3eecaa2cca721c525cd34414607850e435e70a28777a"
     }
   ]
 }

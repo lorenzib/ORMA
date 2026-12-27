@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 30 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 30 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Tirano, where waymarked path SI starts": "Tirano, dove parte il sentiero SI",
-  "Route map of Camp Lunc from Tirano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tirano a Camp Lunc: il tracciato e la salita, disegnati da ORMA",
+  "Stone-roofed houses on a slope above a broad valley": "Case con tetti in pietra su un versante sopra un’ampia valle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Tirano, at about 430 m. The red and white signs for waymarked path SI start here.": "Parti da Tirano, a circa 430 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Chiesa di San Giacomo, Chiesa di Santo Stefano, La Crus and Li Brati to Camp Lunc. Come back the same way.": "Segui i segnavia del sentiero SI passando per Chiesa di San Giacomo, Chiesa di Santo Stefano, La Crus e Li Brati fino a Camp Lunc. Torna per la stessa via.",
   "Waymarked path SI signs at Tirano; Chiesa di San Giacomo; Chiesa di Santo Stefano; La Crus; Li Brati; Camp Lunc; back the same way.": "Segnavia del sentiero SI a Tirano; Chiesa di San Giacomo; Chiesa di Santo Stefano; La Crus; Li Brati; Camp Lunc; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Stone roofs of Roncaiola above Tirano, near the walk": "Tetti in pietra di Roncaiola sopra Tirano, vicino al percorso"
 });

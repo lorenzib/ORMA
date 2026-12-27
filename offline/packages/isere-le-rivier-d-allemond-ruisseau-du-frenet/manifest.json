@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-le-rivier-d-allemond-ruisseau-du-frenet",
   "name": "Ruisseau du Frénet from Le Rivier d'Allemond",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:16:24.531Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.568Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 235989,
+  "packageBytes": 235988,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.18636,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ruisseau du Frénet from Le Rivier d'Allemond safety information",
       "url": "safety.json",
-      "bytes": 1784,
-      "sha256": "c5178f96b4ec2fe45f92bc82487e2649de0e1eeed669d913926b23cb564a3ec8"
+      "bytes": 1783,
+      "sha256": "bf6c47597670af7ece7bc5e1d1c023a603c45d7c6c2c08de425764907de17b67"
     }
   ]
 }

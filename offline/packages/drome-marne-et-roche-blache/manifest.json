@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "drome-marne-et-roche-blache",
   "name": "Blache from Marne et Roche",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:45:48.126Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.452Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 243910,
@@ -233,7 +233,7 @@
       "label": "Blache from Marne et Roche safety information",
       "url": "safety.json",
       "bytes": 1629,
-      "sha256": "15440e1aca9a3d65eb6c137788256b09443cedb0ace8c8d0ced752bc8cde0702"
+      "sha256": "f82668f984c2a9af6fbd79a710cc30d97916b77d431b3ae5f9ed72e681781bd7"
     }
   ]
 }

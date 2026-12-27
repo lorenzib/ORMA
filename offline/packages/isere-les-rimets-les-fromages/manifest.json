@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-rimets-les-fromages",
   "name": "Les Fromages from Les Rimets",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:14:23.726Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.671Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 249752,
@@ -233,7 +233,7 @@
       "label": "Les Fromages from Les Rimets safety information",
       "url": "safety.json",
       "bytes": 1639,
-      "sha256": "44a188e70801effee1802bc4847e04a3862ca40b8bbf47dfe9b67dc122d44a9b"
+      "sha256": "2ecea8bec37bff1d778629e0b1635ed445ce70d9af8ecc9220b09d62f3df7131"
     }
   ]
 }

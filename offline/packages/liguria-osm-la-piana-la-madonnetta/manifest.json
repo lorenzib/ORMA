@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-la-piana-la-madonnetta",
   "name": "La Piana to La Madonnetta",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:14:54.201Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.489Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 376313,
@@ -233,7 +233,7 @@
       "label": "La Piana to La Madonnetta safety information",
       "url": "safety.json",
       "bytes": 1877,
-      "sha256": "9a74b28b2a61974b007dafe7e78e602b63a4b77f145041a8a3894052a2d2ebca"
+      "sha256": "c1b74a81385a79d4388476b6709b2d4a0af36b3fdc68991f009ee7ef4b88523e"
     }
   ]
 }

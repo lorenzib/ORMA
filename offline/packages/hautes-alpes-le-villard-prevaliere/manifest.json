@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-villard-prevaliere",
   "name": "Prévaliere from Le Villard",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:53.749Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.387Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 358812,
+  "packageBytes": 358739,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.52434,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prévaliere from Le Villard safety information",
       "url": "safety.json",
-      "bytes": 1702,
-      "sha256": "d3b7510f1248bd5f1b2eb2ac2cb11dd8d7fd46afee47b07e1059c84da93d5910"
+      "bytes": 1629,
+      "sha256": "9e44de3dc490b38b25313453a179b258516eb944964b026d377742bcc919ae04"
     }
   ]
 }

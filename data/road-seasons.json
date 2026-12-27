@@ -523,6 +523,11 @@
         "stelvio-zones-a-b"
       ]
     },
+    "liguria-osm-anello-delle-moglie": {
+      "access": [
+        "giacopiane-road"
+      ]
+    },
     "liguria-osm-lago-di-giacopiane-loop": {
       "access": [
         "giacopiane-road"

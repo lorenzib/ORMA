@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-stiazieux-ruisseau-de-manant",
   "name": "Ruisseau de Manant from Stiazieux",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:30.408Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.969Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 408184,
@@ -233,7 +233,7 @@
       "label": "Ruisseau de Manant from Stiazieux safety information",
       "url": "safety.json",
       "bytes": 1713,
-      "sha256": "92911d1491a6e5825c08abcbdbea5bb8abd051ab0c6d67f46c513c0f5b4e64f8"
+      "sha256": "042d7cf97426d5390d3d1631bdfc83400fa2df32c2815042ff9c6957131a4d66"
     }
   ]
 }

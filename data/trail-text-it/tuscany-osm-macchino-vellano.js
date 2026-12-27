@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Macchino, where path 257A starts": "Macchino, dove parte il sentiero 257A",
   "Stone village on a hill above olive groves, with wooded hills behind": "Borgo di pietra su un colle sopra gli oliveti, con colline boscose sullo sfondo",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Macchino. Path 257A starts here: follow its red and white waymarks.": "Parti da Macchino. Il sentiero 257A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 257A to Vellano. Come back the same way.": "Segui i segnavia del sentiero 257A fino a Vellano. Torna per la stessa via.",
   "Path 257A waymarks from Macchino; Vellano; back the same way.": "Segnavia del sentiero 257A da Macchino; Vellano; ritorno per la stessa via.",

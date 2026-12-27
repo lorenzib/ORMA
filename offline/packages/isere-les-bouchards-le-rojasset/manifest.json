@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-bouchards-le-rojasset",
   "name": "Le Rojasset from Les Bouchards",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:18:17.631Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.960Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 266351,
+  "packageBytes": 266352,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.04018,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Rojasset from Les Bouchards safety information",
       "url": "safety.json",
-      "bytes": 1612,
-      "sha256": "3cee9f7d16f08ac8fc6aa5dae8b954c3ef0d6e28efaff725ef5c05c21524b8e1"
+      "bytes": 1613,
+      "sha256": "b8527d57c6404b93f4ef60e8951f4a561232cd855019953622c50d2c4113e137"
     }
   ]
 }

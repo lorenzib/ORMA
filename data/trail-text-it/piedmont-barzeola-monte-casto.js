@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Barzeola, Tavigliano, where waymarked path E99 starts": "Barzeola, Tavigliano, dove parte il sentiero E99",
-  "Route map of Monte Casto from Barzeola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Barzeola al Monte Casto: il tracciato e la salita, disegnati da ORMA",
+  "A wooded hill in blue evening haze, with the plain and distant hills beyond": "Una collina boscosa nella foschia azzurra della sera, con la pianura e colline lontane",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Barzeola (Tavigliano), at about 902 m. The red and white signs for waymarked path E99 start here.": "Parti da Barzeola (Tavigliano), a circa 902 m. Qui partono i segnavia bianco-rossi del sentiero E99.",
   "Follow the signs for waymarked path E99 to Monte Casto. Come back the same way.": "Segui i segnavia del sentiero E99 fino al Monte Casto. Torna per la stessa via.",
   "Waymarked path E99 signs at Barzeola; Monte Casto; back the same way.": "Segnavia del sentiero E99 a Barzeola; Monte Casto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bric Burcina seen from Monte Casto, near the walk": "Il Bric Burcina visto dal Monte Casto, vicino al percorso"
 });

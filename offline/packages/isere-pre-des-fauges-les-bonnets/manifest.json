@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-pre-des-fauges-les-bonnets",
   "name": "Les Bonnets from Pré des Fauges",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:41.183Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.412Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 312189,
+  "packageBytes": 312190,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.08362,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Bonnets from Pré des Fauges safety information",
       "url": "safety.json",
-      "bytes": 1625,
-      "sha256": "ad3429b1d906e741f6d847919e78ac5676795e2b252fc0eb7280eb3154bd5664"
+      "bytes": 1626,
+      "sha256": "812e8c08728da4ea7a9f977cc5c0c5caf8ead0763707295f090d1352736200a3"
     }
   ]
 }

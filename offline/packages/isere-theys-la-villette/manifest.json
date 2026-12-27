@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-theys-la-villette",
   "name": "La Villette from Theys",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:05:50.479Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.478Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 523003,
+  "packageBytes": 523004,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.30105,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Villette from Theys safety information",
       "url": "safety.json",
-      "bytes": 1651,
-      "sha256": "ad78fe2e586d8ed0ad80332fb73f24debd2bb8bde0e18f7264d9c7ac9d2b15c3"
+      "bytes": 1652,
+      "sha256": "f8bcadf330013ed7403df0233e8b7bd97c005539cdb086392e5a8f8e52592e4a"
     }
   ]
 }

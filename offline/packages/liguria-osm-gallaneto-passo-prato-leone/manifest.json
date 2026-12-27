@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-gallaneto-passo-prato-leone",
   "name": "Gallaneto to Passo Prato Leone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:05:33.615Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.194Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 558481,
@@ -233,7 +233,7 @@
       "label": "Gallaneto to Passo Prato Leone safety information",
       "url": "safety.json",
       "bytes": 2347,
-      "sha256": "3a1543ce3cd5af845650079a66eab8e87c309849556c81bbabeaef7ca3e04521"
+      "sha256": "15bd703c3beef0dd7de4fd5cfac8f482c7db5bcc8e4ddd00baab28657bccb845"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-jailleux-combe-du-cret",
   "name": "Combe du Crêt from Les Jailleux",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:09:26.440Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.738Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 388935,
@@ -233,7 +233,7 @@
       "label": "Combe du Crêt from Les Jailleux safety information",
       "url": "safety.json",
       "bytes": 1629,
-      "sha256": "290ff5da6a9c72ebc5ba2fc4dd48d6584998bf00d6d154ba57384478cb3e4323"
+      "sha256": "15d5266b3bf2a3e9e758bbbf66b4074127f9633361b3dfd747a4402a5aafcb5f"
     }
   ]
 }

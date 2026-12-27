@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Plan Pitton, Queige, where the waymarked path starts": "Plan Pitton, Queige, dove parte il sentiero segnato",
   "Route map of Le Villaret from Plan Pitton: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Plan Pitton a Le Villaret: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Plan Pitton (Queige), at about 556 m. The yellow waymarks for the waymarked path start here.": "Parti dal Plan Pitton (Queige), a circa 556 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Villaret. The path climbs about 120 m to Le Villaret, at about 679 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Villaret. Si sale di circa 120 m fino a Le Villaret, a circa 679 m. Torna per la stessa via.",
   "The waymarked path signs at Plan Pitton; Le Villaret; back the same way.": "Segnavia del sentiero segnato al Plan Pitton; Le Villaret; ritorno per la stessa via.",

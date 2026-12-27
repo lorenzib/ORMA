@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-sure-les-fees",
   "name": "Les Fées from La Sure",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:18:50.194Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.631Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 292644,
+  "packageBytes": 292643,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.21039,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Fées from La Sure safety information",
       "url": "safety.json",
-      "bytes": 1737,
-      "sha256": "f297472a0c7661f9c82b12bc4717bb8e2e770da81b191219612b95e4aa2bfcfc"
+      "bytes": 1736,
+      "sha256": "4386bc1b121834bc5ef34bd1bc4762e271cd896a23687675f90f76188b8e214b"
     }
   ]
 }

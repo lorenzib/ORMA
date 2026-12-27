@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-santa-restituta-macchie-730",
+  "distanceKm": 12.9,
+  "ascentM": 400,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 626
+    },
+    {
+      "km": 1,
+      "elev": 696
+    },
+    {
+      "km": 2,
+      "elev": 672
+    },
+    {
+      "km": 3,
+      "elev": 613
+    },
+    {
+      "km": 3.9,
+      "elev": 557
+    },
+    {
+      "km": 4.9,
+      "elev": 557
+    },
+    {
+      "km": 5.9,
+      "elev": 460
+    },
+    {
+      "km": 6.7,
+      "elev": 462
+    },
+    {
+      "km": 6.9,
+      "elev": 459
+    },
+    {
+      "km": 7.8,
+      "elev": 534
+    },
+    {
+      "km": 8.8,
+      "elev": 564
+    },
+    {
+      "km": 9.7,
+      "elev": 590
+    },
+    {
+      "km": 10.6,
+      "elev": 689
+    },
+    {
+      "km": 11.6,
+      "elev": 681
+    },
+    {
+      "km": 12.3,
+      "elev": 712
+    },
+    {
+      "km": 12.6,
+      "elev": 696
+    },
+    {
+      "km": 12.9,
+      "elev": 626
+    }
+  ]
+}

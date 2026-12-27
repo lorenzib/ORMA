@@ -10,7 +10,7 @@
     "highestPointM": 74,
     "expectedDuration": "50 min",
     "difficulty": "Easy",
-    "shadePercent": 50
+    "shadePercent": 28
   },
   "trailhead": {
     "lat": 44.065714,
@@ -19,7 +19,9 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +44,7 @@
   "textIt": {
     "Le Grazie to Sant’Antonio": "Dalle Grazie a Sant’Antonio",
     "Le Grazie, where path 518C starts": "Le Grazie, dove parte il sentiero 518C",
-    "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kartitsch-path-465-tscharre",
+  "distanceKm": 11.4,
+  "ascentM": 559,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1355
+    },
+    {
+      "km": 0.9,
+      "elev": 1415
+    },
+    {
+      "km": 1.7,
+      "elev": 1459
+    },
+    {
+      "km": 2.6,
+      "elev": 1521
+    },
+    {
+      "km": 3.5,
+      "elev": 1578
+    },
+    {
+      "km": 4.3,
+      "elev": 1701
+    },
+    {
+      "km": 5.2,
+      "elev": 1831
+    },
+    {
+      "km": 5.7,
+      "elev": 1928
+    },
+    {
+      "km": 5.9,
+      "elev": 1904
+    },
+    {
+      "km": 6.8,
+      "elev": 1723
+    },
+    {
+      "km": 7.6,
+      "elev": 1612
+    },
+    {
+      "km": 8.5,
+      "elev": 1530
+    },
+    {
+      "km": 9.4,
+      "elev": 1490
+    },
+    {
+      "km": 10.3,
+      "elev": 1424
+    },
+    {
+      "km": 11.1,
+      "elev": 1383
+    },
+    {
+      "km": 11.4,
+      "elev": 1355
+    }
+  ]
+}

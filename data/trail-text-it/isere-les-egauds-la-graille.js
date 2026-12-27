@@ -1,8 +1,8 @@
 // isere-les-egauds-la-graille in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Égauds up through the woods to La Graille, and back the same way": "il sentiero segnato da Les Égauds nel bosco fino a La Graille, e ritorno per la stessa via",
-  "The waymarked path from Les Égauds up through the woods to La Graille, and back the same way: 4.6 km there and back with 267 m of climb, about 2 h.": "Il sentiero segnato da Les Égauds nel bosco fino a La Graille, e ritorno per la stessa via: 4,6 km andata e ritorno con 267 m di dislivello, circa 2 h.",
-  "Start at Les Égauds: 2.3 km and about 267 m up to La Graille, then the same way back, about 2 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Égauds: 2,3 km e circa 267 m di salita fino a La Graille, poi ritorno per la stessa via, circa 2 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "the waymarked path from Les Égauds up through woods and clearings to La Graille, and back the same way": "il sentiero segnato da Les Égauds tra boschi e radure fino a La Graille, e ritorno per la stessa via",
+  "The waymarked path from Les Égauds up through woods and clearings to La Graille, and back the same way: 4.6 km there and back with 267 m of climb, about 2 h.": "Il sentiero segnato da Les Égauds tra boschi e radure fino a La Graille, e ritorno per la stessa via: 4,6 km andata e ritorno con 267 m di dislivello, circa 2 h.",
+  "Start at Les Égauds: 2.3 km and about 267 m up to La Graille, then the same way back, about 2 h in all, measured by ORMA. Part shaded, part open.": "Parti da Les Égauds: 2,3 km e circa 267 m di salita fino a La Graille, poi ritorno per la stessa via, circa 2 h in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Égauds, Engins, where the waymarked path starts": "Les Égauds, Engins, dove parte il sentiero segnato",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Montoggio, where path QZ4 starts": "Montoggio, dove parte il sentiero QZ4",
   "A village in a valley between dark wooded hills under a cloudy sky": "Un paese in una valle tra colline boscose sotto un cielo nuvoloso",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Montoggio. Path QZ4 starts here: follow its red and white waymarks.": "Parti da Montoggio. Il sentiero QZ4 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path QZ4 to Casa Teitin. Come back the same way.": "Segui i segnavia del sentiero QZ4 fino alla Casa Teitin. Torna per la stessa via.",
   "Path QZ4 waymarks from Montoggio; Casa Teitin; back the same way.": "Segnavia del sentiero QZ4 da Montoggio; Casa Teitin; ritorno per la stessa via.",

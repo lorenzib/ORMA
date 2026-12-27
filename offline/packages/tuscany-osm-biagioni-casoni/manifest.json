@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-biagioni-casoni",
   "name": "Biagioni to Il Puntone",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:43:30.607Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.241Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 513424,
@@ -233,7 +233,7 @@
       "label": "Biagioni to Il Puntone safety information",
       "url": "safety.json",
       "bytes": 1545,
-      "sha256": "f75e375ed7d29fc16cfe065a7ba03c872a65c71d32ee1076da9bf0c1320b0f55"
+      "sha256": "0f77102336db72550a9472d689c91de5bb19e573e07d1d75377ff49a1701586d"
     }
   ]
 }

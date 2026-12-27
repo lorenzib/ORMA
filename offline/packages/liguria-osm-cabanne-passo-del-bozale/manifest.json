@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-cabanne-passo-del-bozale",
   "name": "Cabanne to Passo del Bozale",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T09:43:24.573Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.189Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 277607,
@@ -233,7 +233,7 @@
       "label": "Cabanne to Passo del Bozale safety information",
       "url": "safety.json",
       "bytes": 1743,
-      "sha256": "f93f3faf639b64c2448e1755f46c1005fe105b38496e7aed087e7244b6c950bc"
+      "sha256": "5ff7b611170192302b532532a5c91f242ef879ff4305324d52789fbe8a16017d"
     }
   ]
 }

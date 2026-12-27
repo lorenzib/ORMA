@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pieve-di-molli-sovicille",
   "name": "Pieve di Molli to Sovicille",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:49:32.462Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.350Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 600536,
@@ -233,7 +233,7 @@
       "label": "Pieve di Molli to Sovicille safety information",
       "url": "safety.json",
       "bytes": 1893,
-      "sha256": "2c9d223fee07aada29334a377a4098d8f2cf70ec3d0da81b521d66fb91d71ddb"
+      "sha256": "4a841408a86e5ad7cd3f96bfd9164e9aec618e9d01e724b8273696a50d2d6650"
     }
   ]
 }

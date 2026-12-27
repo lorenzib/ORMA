@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-thyl-les-routes-d-en-haut",
   "name": "Les Routes d'en Haut from Le Thyl",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:12:40.295Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.836Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 352430,
+  "packageBytes": 352431,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.2211,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Routes d'en Haut from Le Thyl safety information",
       "url": "safety.json",
-      "bytes": 1768,
-      "sha256": "7711f350e35d85feef904295082c209bee852fd06517e1ae91f3a3438e4b909f"
+      "bytes": 1769,
+      "sha256": "d1548b3a6e3347b96c8d2293c8b26d64f02b8d6fcb2a52dac5bb3a8c2c8f5f73"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-vezzola-la-debbia",
   "name": "Vezzola to La Debbia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:50:20.143Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.900Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 255431,
@@ -233,7 +233,7 @@
       "label": "Vezzola to La Debbia safety information",
       "url": "safety.json",
       "bytes": 1538,
-      "sha256": "4e50e25913bb529f0ebaf470639a9e6c15fde4ee5c84c3a89edff130a87e83bc"
+      "sha256": "bde5c7cb6b753ed4c009ccca47990e9877b2b9ad10ec6b1989e7c2fade762f84"
     }
   ]
 }

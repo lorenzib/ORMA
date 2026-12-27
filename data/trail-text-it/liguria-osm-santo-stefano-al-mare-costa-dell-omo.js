@@ -5,6 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Santo Stefano al Mare: 5.4 km and about 440 m up to Costa dell’Omo, then the same way back, about 4 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.": "Parti da Santo Stefano al Mare: 5,4 km e circa 440 m di salita fino alla Costa dell’Omo, poi ritorno per la stessa via, circa 4 h in tutto, misurate da ORMA. Abbastanza bassa da percorrere tutto l’anno; nelle giornate calde d’estate parti presto.",
   "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto",
+  "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Santo Stefano al Mare, where path 215C starts": "Santo Stefano al Mare, dove parte il sentiero 215C",
   "Route map of Santo Stefano al Mare to Costa dell’Omo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santo Stefano al Mare alla Costa dell’Omo: il tracciato e la salita, disegnati da ORMA",

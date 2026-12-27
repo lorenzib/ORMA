@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-vinca-foce-di-giovo",
   "name": "Vinca to Foce di Giovo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:37:04.149Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.222Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 483140,
@@ -233,7 +233,7 @@
       "label": "Vinca to Foce di Giovo safety information",
       "url": "safety.json",
       "bytes": 1719,
-      "sha256": "2bb9c8446d99169187d6d9c14d5a06802aecb4638c51c734e2ec700c05193089"
+      "sha256": "5085a680e70e1f3ae64f4fe73cf5fc0f03fa93c805065e185f2ffe5b61252b06"
     }
   ]
 }

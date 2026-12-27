@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pianacci-fossato",
   "name": "Pianacci to Fossato",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:14.319Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.543Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 392224,
@@ -233,7 +233,7 @@
       "label": "Pianacci to Fossato safety information",
       "url": "safety.json",
       "bytes": 2320,
-      "sha256": "55edf41a8c369ba8409f4ee11c10a66c0c9fc5c08ff28e8f16fc4d12e13008e1"
+      "sha256": "c97673ed95c7fd0bcd9decc31208bfbb25d861e2bff141b6dc22ff0a2996351c"
     }
   ]
 }

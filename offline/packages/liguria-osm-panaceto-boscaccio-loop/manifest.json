@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-panaceto-boscaccio-loop",
   "name": "Panaceto to Boscaccio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:02:23.838Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.311Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 256098,
@@ -233,7 +233,7 @@
       "label": "Panaceto to Boscaccio safety information",
       "url": "safety.json",
       "bytes": 1564,
-      "sha256": "47ed9412caefb480eb8f1302f138ceb8d636e6d2afeddb5bc9b27cb65cd61a0b"
+      "sha256": "8882004b312d171e163137ec08d204730572e1033442be858d1a1bfe8f159401"
     }
   ]
 }

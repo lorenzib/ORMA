@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-di-ri-polverara",
   "name": "Polverara to Passo di Ri",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.615Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.211Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 463218,
@@ -233,7 +233,7 @@
       "label": "Polverara to Passo di Ri safety information",
       "url": "safety.json",
       "bytes": 1565,
-      "sha256": "602cea94afad3a920a364ac1d86e72924b43daba6ad285c414e22317819546f2"
+      "sha256": "4cde527de613606ecdb588173d65b818c5eb317b3b710812e34988a256b4b134"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-prato-spilla-lago-verdarolo",
   "name": "Prato Spilla to Lago Verdarolo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:02:46.185Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.129Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 189772,
+  "packageBytes": 189771,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.35536,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prato Spilla to Lago Verdarolo safety information",
       "url": "safety.json",
-      "bytes": 1606,
-      "sha256": "3690b0f0dedaaffebddd88b40b9e8b7bf4a86bd8e96dc0bd646f3f79a0c818cf"
+      "bytes": 1605,
+      "sha256": "902e770ed45cdbfe7489f69bbf525bd389d52d1af0ed34f45ff6b9f0bbe15f48"
     }
   ]
 }

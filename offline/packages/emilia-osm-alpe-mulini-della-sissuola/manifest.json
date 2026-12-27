@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-alpe-mulini-della-sissuola",
   "name": "Alpe to mulini della Sissuola",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:50:14.105Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.700Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 248842,
@@ -233,7 +233,7 @@
       "label": "Alpe to mulini della Sissuola safety information",
       "url": "safety.json",
       "bytes": 1578,
-      "sha256": "bf66a34ca9db787dbd4a32597c22b5f2bd58e845bff6798e5046f1f9c68832db"
+      "sha256": "2840454190e8e14824cfd019292c7b73a3e0f02bed7bb44803bfb2ddac3d0cd1"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-madonna-del-sasso-il-giogo",
   "name": "Madonna del Sasso to Il Giogo",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:57:01.813Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.245Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 320880,
@@ -233,7 +233,7 @@
       "label": "Madonna del Sasso to Il Giogo safety information",
       "url": "safety.json",
       "bytes": 1611,
-      "sha256": "0ed0be7362f92252cf6d782edd564679270d8fa2a580ffc1156b6443a191702e"
+      "sha256": "81541c238682012745eed9ed51dbee439ed902cbeeb9defa8dbd422871edf855"
     }
   ]
 }

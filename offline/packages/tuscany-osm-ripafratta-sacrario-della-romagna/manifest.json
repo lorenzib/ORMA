@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ripafratta-sacrario-della-romagna",
   "name": "Ripafratta to Sacrario della Romagna",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T04:46:24.863Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.773Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 404146,
@@ -233,7 +233,7 @@
       "label": "Ripafratta to Sacrario della Romagna safety information",
       "url": "safety.json",
       "bytes": 2059,
-      "sha256": "1a1b44829c12e91cff204281a32305f333a33ed73afa02e28e82de56890c6b89"
+      "sha256": "78992de766ef2d5fd35dec499141efc51611290615d2745143684e048b7b61e7"
     }
   ]
 }

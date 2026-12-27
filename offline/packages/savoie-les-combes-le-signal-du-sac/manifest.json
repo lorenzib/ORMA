@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-combes-le-signal-du-sac",
   "name": "Le Signal du Sac from Les Combes",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:08:45.870Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.717Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 363952,
@@ -233,7 +233,7 @@
       "label": "Le Signal du Sac from Les Combes safety information",
       "url": "safety.json",
       "bytes": 2048,
-      "sha256": "eaa336ce6af9cd4b63956b0145c877c4457291c0c654aaca2927890dcbaf435c"
+      "sha256": "0da1366f148ae04f4820bd111e2eeb5b45ff8eaae308a92a902cd7ccee5a8676"
     }
   ]
 }

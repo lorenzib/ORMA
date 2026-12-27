@@ -1,0 +1,19 @@
+// samerberg-path-216d-hochries in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "Alpenverein path 216d from Spatenau on the Samerberg, in the Chiemgau Alps, up through woods and clearings, past Seitenalm (1,350 m), to Hochries, and back the same way": "il sentiero dell’Alpenverein 216d da Spatenau sul Samerberg, nelle Alpi del Chiemgau, su tra boschi e radure, oltre Seitenalm (1.350 m), fino a Hochries, e ritorno per la stessa via",
+  "Alpenverein path 216d from Spatenau through woods and clearings, past Seitenalm (1,350 m), to Hochries at about 1,547 m: 12.0 km there and back with 775 m of climb, about 5 h 40.": "Il sentiero dell’Alpenverein 216d da Spatenau tra boschi e radure, oltre Seitenalm (1.350 m), fino a Hochries a circa 1.547 m: 12,0 km andata e ritorno con 775 m di dislivello, circa 5 h 40.",
+  "Start at Spatenau: 6.0 km and about 775 m of climbing to Hochries, then the same way back, about 5 h 40 in all, measured by ORMA.": "Parti da Spatenau: 6,0 km e circa 775 m di salita fino a Hochries, poi ritorno per la stessa via, circa 5 h 40 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk": "Tieni il cane al guinzaglio per tutto il percorso",
+  "About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 3,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Cows may graze around Wimmeralm and Seitenalm in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno a Wimmeralm e a Seitenalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "The car park at Spatenau": "Il parcheggio di Spatenau",
+  "A gravel path runs over an autumn meadow towards wooded ridges under an orange sunrise sky": "Un sentiero di ghiaia attraversa un prato autunnale verso creste boscose sotto un cielo arancione all’alba",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at the car park at Spatenau (about 772 m), where Alpenverein path 216d begins.": "Parti dal parcheggio di Spatenau (circa 772 m), dove inizia il sentiero dell’Alpenverein 216d.",
+  "Follow the red-white-red signs for Alpenverein path 216d towards Hochries. On the way the path passes Seitenalm (1,350 m) after about 4.9 km. It reaches Hochries (about 1,547 m) after 6.0 km. Come back the same way.": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 216d in direzione Hochries. Lungo il percorso il sentiero passa per Seitenalm (1.350 m) dopo circa 4,9 km. Arriva a Hochries (circa 1.547 m) dopo 6,0 km. Torna per la stessa via.",
+  "Alpenverein 216d signs from Spatenau; past Seitenalm; on to Hochries; back the same way.": "Segnavia Alpenverein 216d da Spatenau; oltre Seitenalm; fino a Hochries; ritorno per la stessa via.",
+  "Sunrise over the Chiemgau Alps from the top of the Hochries": "Alba sulle Alpi del Chiemgau dalla cima dell’Hochries"
+});

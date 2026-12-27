@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-jean-babois-la-cerisiere",
   "name": "La Cerisière from Jean Babois",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:17.506Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.922Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 340738,
+  "packageBytes": 340737,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.18688,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Cerisière from Jean Babois safety information",
       "url": "safety.json",
-      "bytes": 1650,
-      "sha256": "ef065a07bea5a6306dd968c83af250c6d8884ed298fc6a83ac840dba36993068"
+      "bytes": 1649,
+      "sha256": "d3f5d19e0516c8e55e67818424f293f81764506ea932b2b7fe47932630a74af0"
     }
   ]
 }

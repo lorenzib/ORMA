@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Campra, Muzzano, where waymarked path C22 starts": "Campra, Muzzano, dove parte il sentiero C22",
-  "Route map of Oratorio San Rocco e dell'Immacolata from Campra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campra all’Oratorio San Rocco e dell'Immacolata: il tracciato e la salita, disegnati da ORMA",
+  "A long row of houses at the foot of a green mountain slope": "Una lunga fila di case ai piedi di un versante verde",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Campra (Muzzano), at about 603 m. The red and white signs for waymarked path C22 start here.": "Parti da Campra (Muzzano), a circa 603 m. Qui partono i segnavia bianco-rossi del sentiero C22.",
   "Follow the signs for waymarked path C22 to Oratorio San Rocco e dell'Immacolata. Come back the same way.": "Segui i segnavia del sentiero C22 fino all’Oratorio San Rocco e dell'Immacolata. Torna per la stessa via.",
   "Waymarked path C22 signs at Campra; Oratorio San Rocco e dell'Immacolata; back the same way.": "Segnavia del sentiero C22 a Campra; Oratorio San Rocco e dell'Immacolata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sordevolo below its wooded mountain, near the walk": "Sordevolo sotto la sua montagna boscosa, vicino al percorso"
 });

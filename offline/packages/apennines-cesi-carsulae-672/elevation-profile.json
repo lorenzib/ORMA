@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cesi-carsulae-672",
+  "distanceKm": 10.7,
+  "ascentM": 481,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 447
+    },
+    {
+      "km": 0.8,
+      "elev": 512
+    },
+    {
+      "km": 1.6,
+      "elev": 556
+    },
+    {
+      "km": 2.5,
+      "elev": 551
+    },
+    {
+      "km": 3.3,
+      "elev": 592
+    },
+    {
+      "km": 4.1,
+      "elev": 584
+    },
+    {
+      "km": 4.9,
+      "elev": 505
+    },
+    {
+      "km": 5.6,
+      "elev": 474
+    },
+    {
+      "km": 6.4,
+      "elev": 556
+    },
+    {
+      "km": 6.9,
+      "elev": 641
+    },
+    {
+      "km": 7.2,
+      "elev": 615
+    },
+    {
+      "km": 8,
+      "elev": 527
+    },
+    {
+      "km": 8.9,
+      "elev": 565
+    },
+    {
+      "km": 9.6,
+      "elev": 496
+    },
+    {
+      "km": 10.5,
+      "elev": 471
+    },
+    {
+      "km": 10.7,
+      "elev": 447
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-paris-chapelle-saint-michel",
   "name": "Chapelle Saint-Michel from Le Paris",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:09:39.470Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.368Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 269201,
@@ -233,7 +233,7 @@
       "label": "Chapelle Saint-Michel from Le Paris safety information",
       "url": "safety.json",
       "bytes": 1656,
-      "sha256": "11726ba8d86b76847162424665baebd9b30542f3e1b802ad34e56052aafb04b8"
+      "sha256": "3e4460cf316e2bea61ad2c3defeb7ce220915ac4ed0aac3bfbc3a913648859f8"
     }
   ]
 }

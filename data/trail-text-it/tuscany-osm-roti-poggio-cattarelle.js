@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Rotì, where path 454 starts": "Rotì, dove parte il sentiero 454",
   "Old stone villa buildings in a green clearing among woods with young spring leaves": "Vecchi edifici in pietra di una villa in una radura verde tra boschi con le foglie giovani di primavera",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Rotì. Path 454 starts here: follow its red and white waymarks.": "Parti da Rotì. Il sentiero 454 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 454 to Poggio Cattarelle. Come back the same way.": "Segui i segnavia del sentiero 454 fino al Poggio Cattarelle. Torna per la stessa via.",
   "Path 454 waymarks from Rotì; Poggio Cattarelle; back the same way.": "Segnavia del sentiero 454 da Rotì; Poggio Cattarelle; ritorno per la stessa via.",

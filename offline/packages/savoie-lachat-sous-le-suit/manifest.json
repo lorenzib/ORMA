@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-lachat-sous-le-suit",
   "name": "Sous le Suit from Lachat",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:06:51.746Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.661Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 312554,
@@ -233,7 +233,7 @@
       "label": "Sous le Suit from Lachat safety information",
       "url": "safety.json",
       "bytes": 2006,
-      "sha256": "9731c58fe7165c0cad5510fdf3a6d9af962eb27954917cf6ca76423123df902b"
+      "sha256": "8d60271b71e7632c7f2098cbe5f2247de5789be391afdaa65ccb4cbe793749de"
     }
   ]
 }

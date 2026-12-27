@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Sant’Eusebio, where path 415 starts": "Sant’Eusebio, dove parte il sentiero 415",
   "Wooded hills running down to the city and a shining sea": "Colline boscose che scendono verso la città e un mare luccicante",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Sant’Eusebio. Path 415 starts here: follow its red and white waymarks.": "Parti da Sant’Eusebio. Il sentiero 415 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 415 to Forte Ratti. Come back the same way.": "Segui i segnavia del sentiero 415 fino al Forte Ratti. Torna per la stessa via.",
   "Path 415 waymarks from Sant’Eusebio; Forte Ratti; back the same way.": "Segnavia del sentiero 415 da Sant’Eusebio; Forte Ratti; ritorno per la stessa via.",

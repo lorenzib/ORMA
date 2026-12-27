@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-biscaccia-pre-di-mele-loop",
   "name": "Prè di Mele loop from Biscaccia",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:16:32.924Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.340Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 631139,
@@ -233,7 +233,7 @@
       "label": "Prè di Mele loop from Biscaccia safety information",
       "url": "safety.json",
       "bytes": 2051,
-      "sha256": "4dd2623ce28371cbe2f89b5972a24785695d2c0f3f537ce67e886733d4fc2835"
+      "sha256": "7a8abad4a3f2cc0077924dbc6d0c53fb6c1955a36c94719b75c9ddfe60563665"
     }
   ]
 }

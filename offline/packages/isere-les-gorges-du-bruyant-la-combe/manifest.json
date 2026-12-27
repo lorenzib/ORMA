@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-gorges-du-bruyant-la-combe",
   "name": "La Combe from Les Gorges du Bruyant",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:06.930Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.887Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 401611,
@@ -233,7 +233,7 @@
       "label": "La Combe from Les Gorges du Bruyant safety information",
       "url": "safety.json",
       "bytes": 1716,
-      "sha256": "1fea926ca8a04c1af0a9da16a314b3090d45404005724e4192c7328d33fb916b"
+      "sha256": "299f9fc47d130cb8088ef737a8ae42a511db0c4ef6cdc86b12b0f9c0e00befb0"
     }
   ]
 }

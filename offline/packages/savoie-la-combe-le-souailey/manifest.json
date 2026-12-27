@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-combe-le-souailey",
   "name": "Le Souailey from La Combe",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:11.633Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.918Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 394337,
+  "packageBytes": 394339,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.50955,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Souailey from La Combe safety information",
       "url": "safety.json",
-      "bytes": 2101,
-      "sha256": "903157b4ccb8469277234b3d444ae445155531fc19323ee09ff416649bd76325"
+      "bytes": 2103,
+      "sha256": "a131d912012b46014014f25138c63828d3cf70d554f8399a184067151dfc0f69"
     }
   ]
 }

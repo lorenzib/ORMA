@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-uclaire-pas-du-bru",
   "name": "Pas du Bru from Uclaire",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:07:05.465Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.669Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 236485,
@@ -233,7 +233,7 @@
       "label": "Pas du Bru from Uclaire safety information",
       "url": "safety.json",
       "bytes": 1593,
-      "sha256": "258f01b967c9a0cd86545645f0fd5ca5a4e3f6bfffc50d8a5396c03a95d2644c"
+      "sha256": "4ef1160fd8061c189282d68dd93e8753a6bfafed076f3e6ab2dee5ca678c32a4"
     }
   ]
 }

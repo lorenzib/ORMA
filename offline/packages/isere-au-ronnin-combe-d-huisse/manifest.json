@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-au-ronnin-combe-d-huisse",
   "name": "Combe d'Huisse from Au Ronnin",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:08:42.993Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.547Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 259874,
@@ -233,7 +233,7 @@
       "label": "Combe d'Huisse from Au Ronnin safety information",
       "url": "safety.json",
       "bytes": 1767,
-      "sha256": "9ca8bc8323cf0ff9ba9d37bf4d51dac2a4db859c44fb4fe13e38f3443908e580"
+      "sha256": "50001cd5a3a16520fac75819c151a65825e84053d66e2c09ba16d2a88243c041"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-fournieux-planvillard",
   "name": "Planvillard from Fournieux",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:19:05.575Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.016Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 304303,
+  "packageBytes": 304230,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.62069,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Planvillard from Fournieux safety information",
       "url": "safety.json",
-      "bytes": 1708,
-      "sha256": "6f2c4bb7838ced897bc93462abc2b20c9af654f2e11602420969fb5d3902df79"
+      "bytes": 1635,
+      "sha256": "dba8befb61db7ac77212dea7a8c5813ecc2447e627e4b6d8f364d3a6460662e9"
     }
   ]
 }

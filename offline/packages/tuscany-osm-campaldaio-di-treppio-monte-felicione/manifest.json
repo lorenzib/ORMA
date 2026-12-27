@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-campaldaio-di-treppio-monte-felicione",
   "name": "Castiglioni to Monte Felicione",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.979Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.626Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 236526,
@@ -233,7 +233,7 @@
       "label": "Castiglioni to Monte Felicione safety information",
       "url": "safety.json",
       "bytes": 1770,
-      "sha256": "de26b125765ac2109b300b83c8ad3aa73181a84259578c2b1bdb97bcaadc16fb"
+      "sha256": "d8d9876eeb2d0daa41c3c8d060bca48c68f24fa0677f72ce7f8e42df1b184289"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Oncino, where waymarked path V41C starts": "Oncino, dove parte il sentiero V41C",
-  "Route map of Paschie from Oncino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Oncino a Paschie: il tracciato e la salita, disegnati da ORMA",
+  "A stone bell tower beside a green slope, with wooded mountains behind": "Un campanile in pietra accanto a un pendio verde, con montagne boscose dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Oncino, at about 1,224 m. The red and white signs for waymarked path V41C start here.": "Parti da Oncino, a circa 1.224 m. Qui partono i segnavia bianco-rossi del sentiero V41C.",
   "Follow the signs for waymarked path V41C past Chiesa parrocchiale di Santo Stefano, Serre Logie and Chiotti to Paschie. Come back the same way.": "Segui i segnavia del sentiero V41C passando per Chiesa parrocchiale di Santo Stefano, Serre Logie e Chiotti fino a Paschie. Torna per la stessa via.",
   "Waymarked path V41C signs at Oncino; Chiesa parrocchiale di Santo Stefano; Serre Logie; Chiotti; Paschie; back the same way.": "Segnavia del sentiero V41C a Oncino; Chiesa parrocchiale di Santo Stefano; Serre Logie; Chiotti; Paschie; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The bell tower of Oncino and the hills beyond, near the walk": "Il campanile di Oncino e le montagne alle spalle, vicino al percorso"
 });

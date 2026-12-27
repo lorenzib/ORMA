@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "La Cassa, where CAI path 008 starts": "La Cassa, dove parte il sentiero CAI 008",
-  "Route map of Truc di Miola from La Cassa: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Cassa a Truc di Miola: il tracciato e la salita, disegnati da ORMA",
+  "A village among autumn woods, seen from above in light haze": "Un paese tra boschi autunnali, visto dall’alto in una leggera foschia",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Cassa, at about 345 m. The red and white signs for CAI path 008 start here.": "Parti da La Cassa, a circa 345 m. Qui partono i segnavia bianco-rossi del sentiero CAI 008.",
   "Follow the signs for CAI path 008 past Chiesa di San Lorenzo Martire and Costa Bella to Truc di Miola. Come back the same way.": "Segui i segnavia del sentiero CAI 008 passando per Chiesa di San Lorenzo Martire e Costa Bella fino a Truc di Miola. Torna per la stessa via.",
   "CAI path 008 signs at La Cassa; Chiesa di San Lorenzo Martire; Costa Bella; Truc di Miola; back the same way.": "Segnavia del sentiero CAI 008 a La Cassa; Chiesa di San Lorenzo Martire; Costa Bella; Truc di Miola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "La Cassa seen from Monte Bernard, near the walk": "La Cassa vista dal Monte Bernard, vicino al percorso"
 });

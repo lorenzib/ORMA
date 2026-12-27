@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Talivières, La Chapelle-en-Vercors, where the waymarked path starts": "Les Talivières, La Chapelle-en-Vercors, dove parte il sentiero segnato",
   "Route map of Les Griffes from Les Talivières: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Talivières a Les Griffes: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Les Talivières (La Chapelle-en-Vercors), at about 884 m. The yellow and green waymarks for the waymarked path start here.": "Parti da Les Talivières (La Chapelle-en-Vercors), a circa 884 m. Qui partono i segnavia giallo-verdi del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Griffes. The path climbs about 50 m to Les Griffes, at about 930 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Griffes. Si sale di circa 50 m fino a Les Griffes, a circa 930 m. Torna per la stessa via.",
   "The waymarked path signs at Les Talivières; Les Griffes; back the same way.": "Segnavia del sentiero segnato a Les Talivières; Les Griffes; ritorno per la stessa via.",

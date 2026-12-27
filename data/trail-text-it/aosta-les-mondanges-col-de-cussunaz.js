@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Les Mondanges, Valgrisenche, where waymarked path 8 starts": "Les Mondanges, Valgrisenche, dove parte il sentiero 8",
-  "Route map of Col de Cussunaz from Les Mondanges: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Mondanges al Col de Cussunaz: il tracciato e la salita, disegnati da ORMA",
+  "A long mountain lake between dark wooded slopes": "Un lungo lago di montagna tra versanti boscosi scuri",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Mondanges (Valgrisenche), at about 1,657 m. The red and white signs for waymarked path 8 start here.": "Parti da Les Mondanges (Valgrisenche), a circa 1.657 m. Qui partono i segnavia bianco-rossi del sentiero 8.",
   "Follow the signs for waymarked path 8 past Cappella di Saint Joseph, Benevy and Le Bois to Col de Cussunaz. Come back the same way.": "Segui i segnavia del sentiero 8 passando per Cappella di Saint Joseph, Benevy e Le Bois fino al Col de Cussunaz. Torna per la stessa via.",
   "Waymarked path 8 signs at Les Mondanges; Cappella di Saint Joseph; Benevy; Le Bois; Col de Cussunaz; back the same way.": "Segnavia del sentiero 8 a Les Mondanges; Cappella di Saint Joseph; Benevy; Le Bois; Col de Cussunaz; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The water of Lago di Beauregard, near the walk": "Le acque del lago di Beauregard, vicino al percorso"
 });

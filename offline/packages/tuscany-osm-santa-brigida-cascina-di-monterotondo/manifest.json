@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-santa-brigida-cascina-di-monterotondo",
   "name": "Santa Brigida to Cascina di Monterotondo",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:57:20.776Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.943Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 429088,
@@ -233,7 +233,7 @@
       "label": "Santa Brigida to Cascina di Monterotondo safety information",
       "url": "safety.json",
       "bytes": 2083,
-      "sha256": "647ecf1731f21b149bea0463c0cc876907344a4c96984945294f7f4ad9be67ec"
+      "sha256": "f86470ff3630e0cb166466d63a29c91fddfaf41d0afb5974b432344c96bd2bd0"
     }
   ]
 }
