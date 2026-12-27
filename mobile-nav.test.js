@@ -59,9 +59,10 @@ describe('shared navigation hardening', () => {
     expect(bar).not.toBeNull();
     expect([...bar.querySelectorAll('a')].map(a => a.textContent)).toEqual(['Explore', 'Saved', 'Record', 'Journal']);
     bar.querySelectorAll('a').forEach(a => expect(a.querySelector('svg')).not.toBeNull());
-    // Owner, 10 Dec 2026: Saved is a member's tab, so a guest sees three.
+    // Owner, 27 Dec 2026: the same four for everyone. A guest's Saved page
+    // says what to do, and the bar lights it.
     expect([...bar.querySelectorAll('a')].filter(a => a.style.display !== 'none').map(a => a.textContent))
-      .toEqual(['Explore', 'Record', 'Journal']);
+      .toEqual(['Explore', 'Saved', 'Record', 'Journal']);
     frame.remove();
   });
 
@@ -745,7 +746,13 @@ describe('shared navigation hardening', () => {
     expect(mobileNav).toContain("if(f === 'saved.html' || f === 'downloads.html') return 'saved';");
     expect(mobileNav).toContain("if(f === 'dog.html' || f === 'journal.html') return 'dog';");
     expect(mobileNav).toContain("return tabbarMode ? 'trails' : 'collections';");
-    expect(mobileNav).toContain("(file === 'walk.html' || file === 'route-planner.html') ? 'record'");
+    // Owner, 27 Dec 2026: Draw a route keeps its routes in Saved, Account
+    // sits under Journal, Dog safety and its guides are part of Explore.
+    expect(mobileNav).toContain("const current = file === 'walk.html' ? 'record'");
+    expect(mobileNav).toContain(": file === 'route-planner.html' ? 'saved'");
+    expect(mobileNav).toContain(": (file === 'account.html' || file === 'profile.html') ? 'dog'");
+    expect(mobileNav).toContain(": (file === 'safety-guide.html' || guide) ? 'trails'");
+    expect(mobileNav).toContain("if(f === 'route-planner.html' || f === 'walk.html') return 'trails';");
   });
 });
 
