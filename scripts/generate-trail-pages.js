@@ -40,6 +40,7 @@ const ormaIcons = require('../orma-icons.js');
 const seasonWords = require('../trail-season-words.js');
 const alongTheWay = require('../trail-along-the-way.js');
 const readerVoice = require('../trail-reader-voice.js');
+const { plainTable } = require('./plain-wording.js');
 
 const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'trails');
@@ -172,6 +173,7 @@ function fullTrailPage(staticHtml, slug, t, lang = 'en', app = APP_TRAIL_PAGE(la
 const IT_DIR = 'it';
 let LANG = 'en';
 let TRAIL_TEXT = null;
+let TRAIL_PLAIN = null;
 let PHRASES_IT = null;
 const TRAIL_TEXT_CACHE = new Map();
 const hasOwn = (object, key) => !!object && Object.prototype.hasOwnProperty.call(object, key);
@@ -241,7 +243,10 @@ function italianEuphony(text) {
 
 /** A trail's own text in the page's language, English when not translated. */
 function tr(text) {
-  if (LANG !== 'it' || typeof text !== 'string') return text;
+  if (typeof text !== 'string') return text;
+  // The plain wording (data/trail-plain) wins, as in i18n.js trailText.
+  if (TRAIL_PLAIN && hasOwn(TRAIL_PLAIN[LANG], text)) return TRAIL_PLAIN[LANG][text];
+  if (LANG !== 'it') return text;
   return (hasOwn(TRAIL_TEXT, text) && TRAIL_TEXT[text]) || text;
 }
 
@@ -310,6 +315,7 @@ function sentencesOf(text) {
  * same place; when the two do not line up sentence for sentence, English.
  */
 function trStripped(original, stripped) {
+  if (TRAIL_PLAIN && hasOwn(TRAIL_PLAIN[LANG], original)) return TRAIL_PLAIN[LANG][original];
   if (LANG !== 'it') return stripped;
   const direct = tr(stripped);
   if (direct !== stripped || original === stripped) return direct;
@@ -617,7 +623,7 @@ function directionsSection(t) {
     ]),
   ];
   const split = routeGuidanceSources.splitSources(given);
-  const lines = split.lines.map(([label, text], index) => [label, trStripped(given[index][1], text)]);
+  const lines = split.lines.map(([label, text], index) => [label, trStripped(given[index][1], text)]).filter(([, text]) => text);
   // Styled here rather than in the page head, so only the pages that have
   // steps carry the rules for them.
   const steps = stepped
@@ -689,7 +695,7 @@ function walkStepsSection(t) {
   else if (guidance) {
     const given = [['Route', guidance.sequence], ['Turns', guidance.switches]].filter(([, text]) => String(text || '').trim());
     const split = routeGuidanceSources.splitSources(given);
-    steps = split.lines.map(([, text], index) => escapeHtml(trStripped(given[index][1], text)));
+    steps = split.lines.map(([, text], index) => escapeHtml(trStripped(given[index][1], text))).filter(Boolean);
   } else {
     const written = routeRefs.writtenDirections(t);
     if (written.written) steps = [escapeHtml(tr(written.text))];
@@ -1089,7 +1095,12 @@ function nearbySection(t, slug, all) {
  * (it/trails/<slug>.html).
  */
 function trailPage(t, slug, all, lang = 'en') {
-  return inLanguage(lang, t && t.id, () => renderTrailPage(t, slug, all));
+  TRAIL_PLAIN = t ? plainTable(t) : null;
+  try {
+    return inLanguage(lang, t && t.id, () => renderTrailPage(t, slug, all));
+  } finally {
+    TRAIL_PLAIN = null;
+  }
 }
 
 // A page in the site root that the trail page links to. From it/trails/ the

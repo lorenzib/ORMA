@@ -4830,7 +4830,14 @@
   // from data/trail-text-it/<id>.js, keyed by the English sentence. The trail
   // record itself stays English: search and the dog-match engine read it.
   function trailText(text){
-    if (lang !== 'it' || typeof text !== 'string') return text;
+    if (typeof text !== 'string') return text;
+    // The plain wording readers get (data/trail-plain, docs/editorial/trail-wording.md),
+    // keyed by the record's own English sentence. Only what is shown changes:
+    // the record, which scoring and seasons read, stays as it is, and a record
+    // that is edited later simply stops matching.
+    const plain = window.ORMA_TRAIL_PLAIN && window.ORMA_TRAIL_PLAIN[lang === 'it' ? 'it' : 'en'];
+    if (plain && Object.prototype.hasOwnProperty.call(plain, text)) return plain[text];
+    if (lang !== 'it') return text;
     const table = window.ORMA_TRAIL_TEXT_IT;
     return (table && Object.prototype.hasOwnProperty.call(table, text) && table[text]) || text;
   }
@@ -4857,7 +4864,7 @@
       // hand translations in a generated data file.
       if (field === 'desc' && obj.curated === false) return translateImportedDesc(obj.desc || '');
     }
-    return obj[field] || '';
+    return trailText(obj[field]) || '';
   }
 
   function translateImportedDesc(s){

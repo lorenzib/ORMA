@@ -118,15 +118,15 @@ function plainFor(trail, table){
   if(!(loop ? /^Follow the signs for .+ and round back to [^.]+\.(?: The waymarks run on past the start: the loop ends where you began\.)?$/ : /^Follow the signs for .+? to .+\. (?:The path (?:climbs|drops|runs) .+? m\. )?Come back the same way\.$/).test(seq)) return { why: 'directions not a usual pattern' };
   const itStart = String(tr(guide.start) || '').match(/^Parti da(.+?)(?: \([^()]+\))?, a circa /);
   if(!itStart) return { why: 'no Italian for the start' };
-  const [, , , startHeight, park, colour, ref] = s;
+  const [, , , , , colour, ref] = s;
   const itColour = { 'red and white': 'bianco-rossi', yellow: 'gialli', 'red-white-red': 'rosso-bianco-rossi' }[colour];
 
   // Good to know: every sentence of the tips has to be recognised.
-  let rest = String(trail.tips || ''), oneWay = 0, upWord = '', top = '', lead = null;
+  let rest = String(trail.tips || ''), upWord = '', top = '', lead = null;
   const itTips = tr(trail.tips) || '';
   const t = rest.match(/^Start at .+?: ([\d.]+) km (?:and about ([\d,]+) m (up|down|of climbing) to .+?, then the same way back, about \d+ h(?: \d+)? in all|round with about [\d,]+ m of climb, about \d+ h(?: \d+)?), measured by ORMA\./);
   if(!t) return { why: 'good to know not a usual pattern' };
-  oneWay = number(t[1]); upWord = t[3] || '';
+  upWord = t[3] || '';
   rest = rest.slice(t[0].length).trim();
   const topMatch = rest.match(/^The top is at about ([\d,]+) m, where snow lies late: a walk for summer and early autumn\.\s*/);
   if(topMatch){ top = topMatch[1]; rest = rest.slice(topMatch[0].length); }
@@ -172,7 +172,6 @@ function plainFor(trail, table){
   const add = pair => { tips[0].push(pair[0]); tips[1].push(pair[1]); };
   if(top) add([`Go in summer or early autumn: the highest point is at about ${top} m, where snow stays late.`, `Vai d’estate o a inizio autunno: il punto più alto è a circa ${top.replace(',', '.')} m, dove la neve resta a lungo.`]);
   add(shade);
-  if(park) add([`There is a car park at ${start}.`, `C’è un parcheggio ${itAt}.`]);
   if(lead) add(lead);
 
   const enRef = ref ? `for path ${ref}` : '', itRef = ref ? ` del sentiero ${ref}` : '';
@@ -184,9 +183,48 @@ function plainFor(trail, table){
     `Start at ${start} and follow the ${colour} signs${enRef ? ' ' + enRef : ''}${goal ? ` to ${dest}` : ''}.${enWay}${loop ? (past ? ' The signs carry on past the start, so stop when you are back where you began.' : '') : ' Come back the same way.'}`,
     `Parti ${itFrom} e segui i segnavia ${itColour}${itRef}${goal ? ` ${itTo}` : ''}.${itWay}${loop ? (past ? ' I segnavia proseguono oltre la partenza: fermati quando sei di nuovo al punto di inizio.' : '') : ' Torna per la stessa via.'}`,
   ];
-  void startHeight; void oneWay;
-  const side = i => ({ summary: summary[i], tips: tips[i].join(' '), directions: directions[i], care: care.map(c => c[i]) });
+  const itStartLine = String(tr(guide.start)).match(/^Parti da.+?, a circa [\d.]+ m(?:; c’è un parcheggio)?/);
+  if(!itStartLine) return { why: 'no Italian for the start line' };
+  const starts = [`${guide.start.match(/^Start at .+?, at about [\d,]+ m(?:; there is a car park)?/)[0]}.`, `${itStartLine[0]}.`];
+  const side = i => ({ summary: summary[i], tips: tips[i].join(' '), directions: directions[i], start: starts[i], care: care.map(c => c[i]) });
   return { plain: { en: side(0), it: side(1) } };
+}
+
+// The stored wording, all regions, hand-written texts last so they win.
+let stored = null;
+function storedPlain(){
+  if(!stored){
+    stored = {};
+    const files = fs.existsSync(OUT) ? fs.readdirSync(OUT).filter(f => f.endsWith('.json')).sort((a, b) => (a === 'hand.json') - (b === 'hand.json') || (a < b ? -1 : 1)) : [];
+    for(const f of files) Object.assign(stored, JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8')));
+  }
+  return stored;
+}
+
+// What the pages look up: the record's own sentence -> the words shown for it.
+// The start has a line of its own on every page, so the directions leave it out.
+function plainTable(trail, all = storedPlain()){
+  const plain = all[trail.id];
+  if(!plain) return null;
+  const guide = trail.routeNumberGuidance || {};
+  const table = { en: {}, it: {} };
+  for(const lang of ['en', 'it']){
+    const p = plain[lang], out = table[lang];
+    const put = (key, value) => { if(typeof key === 'string' && key.trim() && typeof value === 'string') out[key] = value; };
+    put(trail.desc, p.summary);
+    if(trail.about) put(trail.about.summary, p.summary);
+    put(trail.tips, p.tips);
+    if((trail.surfaceHazards || []).length === p.care.length) trail.surfaceHazards.forEach((line, i) => put(line, p.care[i]));
+    if(p.directions && guide.sequence && !(trail.walkSteps && trail.walkSteps.length)){
+      put(guide.sequence, p.directions
+        .replace(/^Start at .+? and follow the /, 'Follow the ')
+        .replace(/^Parti da.+? e segui i /, 'Segui i '));
+      // The turns say the directions again ("signs at A; B; C; back the same way").
+      put(guide.switches, '');
+      if(p.start) put(guide.start, p.start);
+    }
+  }
+  return table;
 }
 
 function regionOf(){
@@ -212,5 +250,5 @@ function main(args){
   if(args.includes('--write')) fs.writeFileSync(path.join(OUT, `${region}.json`), `${JSON.stringify(out, null, 1)}\n`);
 }
 
-module.exports = { plainFor, hazard, SHARES, fold, regionOf, OUT };
+module.exports = { plainFor, plainTable, storedPlain, hazard, SHARES, fold, regionOf, OUT };
 if(require.main === module) main(process.argv.slice(2));
