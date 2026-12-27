@@ -197,6 +197,30 @@ describe('storms, and a day that is ruled out', () => {
     } finally { shared.reset(); delete globalThis.OrmaAreaWarnings; }
   });
 
+  test('a list forecast reaches 150 km, and its storm 50', async () => {
+    const times = [...Array(24).keys()].map(hour => `2026-07-15T${String(hour).padStart(2, '0')}:00`);
+    const area = require('./homepage-conditions.js').create({ DoloPawsWeatherWindow: weather, fetch: async () => ({ ok: true, json: async () => ({
+      elevation: 900, current: { time: times[8], temperature_2m: 14 },
+      hourly: { time: times, temperature_2m: times.map(() => 14), weather_code: times.map(() => 95) } }) }) });
+    expect(await area.load(46.5, 11.6)).toBe(true);
+    expect(area.forTrail({ lat: 46.6, lng: 11.7 }).storm).toBe(true);
+    const farther = area.forTrail({ lat: 46.5, lng: 12.6 });
+    expect(farther.status).toBe('known');
+    expect(farther.storm).toBeUndefined();
+    expect(farther.stormLaterFrom).toBeUndefined();
+    expect(area.forTrail({ lat: 44.1, lng: 7.6 })).toBeUndefined();
+  });
+
+  test('a list of ruled-out walks keeps the order of their usual match', () => {
+    const read = file => require('fs').readFileSync(file, 'utf8');
+    expect(read('script.js')).toContain('b.score - a.score || liUsualScore(b) - liUsualScore(a)');
+    expect(read('app-saved.js')).toContain('b.score - a.score || b.usual - a.usual');
+  });
+
+  test('a visitor with no dog sees the list redrawn when the forecast lands', () => {
+    expect(require('fs').readFileSync('script.js', 'utf8')).toMatch(/area-conditions-ready'[\s\S]{0,400}profile \|\| \(list && !list\.hidden\)/);
+  });
+
   test('a walk that bans dogs stays not recommended, storm or not', () => {
     const banned = { ...EASY, dogAccess: { status: 'prohibited' } };
     expect(run(banned, { day: { storm: true } }).category).toBe('not-recommended');

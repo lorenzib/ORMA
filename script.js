@@ -1476,6 +1476,13 @@ function liConsumeExploreIntent(){
   return intent;
 }
 
+// On a day that rules walks out they all rest on one number, so the match they
+// usually have orders them.
+function liUsualScore(row){
+  const usual = row && row.recommendation && row.recommendation.usual;
+  return usual ? usual.score : 0;
+}
+
 // Today, for this area, corrected for each trail's altitude. Undefined until a
 // forecast arrives, which makes the engine report conditions as not included --
 // the same answer the trail page gives for the same trail.
@@ -3994,7 +4001,10 @@ function liScheduleNewMatchSync(scored, profile){
 // order and the scores it had before the day was known.
 if(typeof window !== 'undefined'){
   window.addEventListener('dolopaws-area-conditions-ready', () => {
-    if(typeof currentProfileForAdjust !== 'undefined' && currentProfileForAdjust) renderReturningHomepage(currentProfileForAdjust);
+    const profile = typeof currentProfileForAdjust !== 'undefined' ? currentProfileForAdjust : null;
+    // A visitor with no dog reads the same list: a storm rules out their day too.
+    const list = document.getElementById('returningCustomerHomepage');
+    if(profile || (list && !list.hidden)) renderReturningHomepage(profile);
   });
 }
 
@@ -4155,7 +4165,7 @@ async function renderReturningHomepage(profile, options = {}){
   const scored = trails.map(t => {
     const recommendation = recommendTrail(t, overrides, liConditionsFor(t));
     return {...t, score: recommendation.score, recommendation};
-  }).sort((a,b) => b.score - a.score);
+  }).sort((a,b) => b.score - a.score || liUsualScore(b) - liUsualScore(a));
   if(listEl && window.DoloPawsScoring){
     listEl.dataset.scoringVersion = window.DoloPawsScoring.VERSION;
   }

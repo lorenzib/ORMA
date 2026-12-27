@@ -25,6 +25,18 @@
   // with the trail page so both score the walk at the same height.
   const HOURLY = 'temperature_2m,apparent_temperature,weather_code,snowfall,snow_depth,wind_gusts_10m';
   const DAILY = '&daily=sunrise,sunset';
+  // How far from its own point one forecast is believed. A storm is local, and
+  // it can rule a walk out, so it reaches less far than the temperature. The
+  // list can hold the whole catalogue: beyond this the day is simply unknown.
+  const STORM_KM = 50;
+  const FORECAST_KM = 150;
+
+  function kmBetween(point, trail){
+    if(!point || !trail || ![point.lat, point.lng, trail.lat, trail.lng].every(Number.isFinite)) return 0;
+    const rad = Math.PI / 180;
+    const x = (trail.lng - point.lng) * Math.cos((trail.lat + point.lat) / 2 * rad);
+    return Math.hypot(x, trail.lat - point.lat) * 111.2;
+  }
 
   function create(root){
     let area = null;
@@ -55,8 +67,8 @@
           hourlyTimes: area.hourlyTimes,
           hourlyTemps: area.hourlyTemps,
           hourly: area.hourly,
-          // One forecast for the whole area: its storms and wind hold across it,
-          // its snow depth does not, so the season answers for snow here.
+          // One forecast for the whole area: its temperature and wind hold across
+          // it (forTrail says how far, and storms less far), its snow depth does not, so the season answers for snow here.
           snowIsLocal: false,
           capturedAt: area.capturedAt,
         });
@@ -65,7 +77,7 @@
       return typeof api.scoringConditions === 'function' ? api.scoringConditions(snapshot) : snapshot;
     }
 
-    function adopt(payload, at, targetDate){
+    function adopt(payload, at, targetDate, point){
       let current = payload && payload.current;
       const hourly = payload && payload.hourly;
       let hourlyTimes = (hourly && hourly.time) || null;
@@ -81,6 +93,7 @@
       }
       if(!current || !Number.isFinite(Number(current.temperature_2m))) return false;
       area = {
+        ...point,
         baseAltitude: Number.isFinite(Number(payload.elevation)) ? Number(payload.elevation) : null,
         currentTime: current.time,
         temperatureC: Number(current.temperature_2m),
@@ -114,7 +127,7 @@
         if(!response || !response.ok) return false;
         const payload = await response.json();
         if(requestVersion !== loadVersion) return false;
-        const accepted = adopt(payload, settings.at, futureDate);
+        const accepted = adopt(payload, settings.at, futureDate, { lat:Number(lat), lng:Number(lng) });
         // Two independent renderers draw this page. Announcing the forecast lets
         // each repaint itself rather than one reaching into the other.
         if(accepted && root.dispatchEvent && typeof root.CustomEvent === 'function'){
@@ -133,7 +146,12 @@
     // the engine reports conditions as not included rather than guessing.
     function forTrail(trail){
       const api = weather();
-      return conditionsAt(area && api && api.altitudeDelta ? api.altitudeDelta(trail, area.baseAltitude) : 0, trail && trail.hours);
+      const km = kmBetween(area, trail);
+      if(km > FORECAST_KM) return undefined;
+      const conditions = conditionsAt(area && api && api.altitudeDelta ? api.altitudeDelta(trail, area.baseAltitude) : 0, trail && trail.hours);
+      if(!conditions || km <= STORM_KM) return conditions;
+      const { storm, stormLaterFrom, stormBackBy, ...rest } = conditions;
+      return rest;
     }
 
     // The area headline. Deliberately not per trail: it describes the day over

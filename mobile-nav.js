@@ -30,7 +30,7 @@
     locationScript.src=beside('hazard-location.js?v=20260908-1');
     locationScript.defer=true;document.head.appendChild(locationScript);
     const hazardScript=document.createElement('script');
-    hazardScript.src=beside('trail-hazards.js?v=20261207-1');
+    hazardScript.src=beside('trail-hazards.js?v=20261227-1');
     hazardScript.defer=true;document.head.appendChild(hazardScript);
   }
   function installSkipLink(){
@@ -1124,7 +1124,7 @@
             });
           }
           // i18n first, auth-ui's modal copy calls window.t().
-          const script = loadScript('i18n.js?v=20261202-95')
+          const script = loadScript('i18n.js?v=20261227-1')
             .then(() => loadScript('auth-ui.js?v=20261214-1'));
           // import() inside a classic script resolves against THIS script's
           // URL (the site root), not the page, resolve explicitly against

@@ -60,7 +60,7 @@ describe('multi-dog account experience', () => {
     expect(source('profile-design.js')).toContain("name.addEventListener('input'");
     expect(source('profile-design.js')).toContain("legacyName.dispatchEvent(new Event('input',{bubbles:true}))");
     expect(page).toContain('placeholder="Your dog\'s name"');
-    expect(page).toContain('profile-design.js?v=20261203-1');
+    expect(page).toContain('profile-design.js?v=20261227-1');
     const manager = source('profile-design.js');
     expect(manager).toContain("attributeFilter:['hidden']");
     expect(manager).not.toContain("{attributes:true,subtree:true}");
