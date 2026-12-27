@@ -227,10 +227,12 @@ describe('"Today is cool enough" only when heat was a question', () => {
     expect(fits(july)).toContain('Cool enough today');
   });
 
-  test('a warm spring day just under a heat-sensitive dog\'s line still lists it', () => {
+  test('a warm spring day just under an ordinary dog\'s line still lists it', () => {
     const warm = day([15, 17, 19, 20, 21, 20], '2026-05-10T08:00');
     expect(warm.dayMaxC).toBeLessThan(engine.COOL_DAY_MAX_C);
-    const result = run(SENSITIVE, warm);
+    // From 20 °C a dog that feels the heat is charged for it instead.
+    expect(shown(run(SENSITIVE, warm))).toBe(false);
+    const result = run(ORDINARY, warm);
     expect(shown(result)).toBe(true);
     expect(fits(result)).toContain('Cool enough today');
   });
@@ -238,8 +240,8 @@ describe('"Today is cool enough" only when heat was a question', () => {
   test('an ordinary spring day does not, and the score does not move', () => {
     // 19 °C and 20 °C sit either side of the spring line and are both cool
     // days, so nothing else in the reading changes between them.
-    const quiet = run(SENSITIVE, day([12, 15, 19, 19], '2026-04-20T09:00'));
-    const warmer = run(SENSITIVE, day([12, 15, 20, 20], '2026-04-20T09:00'));
+    const quiet = run(ORDINARY, day([12, 15, 19, 19], '2026-04-20T09:00'));
+    const warmer = run(ORDINARY, day([12, 15, 20, 20], '2026-04-20T09:00'));
     expect(shown(quiet)).toBe(false);
     expect(shown(warmer)).toBe(true);
     expect(quiet.score).toBe(warmer.score);

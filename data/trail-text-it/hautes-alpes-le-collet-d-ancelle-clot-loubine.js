@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Le Collet d'Ancelle, Ancelle, where the waymarked path starts": "Le Collet d'Ancelle, Ancelle, dove parte il sentiero segnato",
-  "Route map of Clot Loubine from Le Collet d'Ancelle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Collet d'Ancelle a Clot Loubine: il tracciato e la salita, disegnati da ORMA",
+  "A small round pond in a green hollow edged by conifers": "Un piccolo stagno rotondo in una conca verde orlata di conifere",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Collet d'Ancelle (Ancelle), at about 1,423 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Collet d'Ancelle (Ancelle), a circa 1.423 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Clot Loubine. The path climbs about 100 m to Clot Loubine, at about 1,526 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Clot Loubine. Si sale di circa 100 m fino a Clot Loubine, a circa 1.526 m. Torna per la stessa via.",
   "The waymarked path signs at Le Collet d'Ancelle; Clot Loubine; back the same way.": "Segnavia del sentiero segnato a Le Collet d'Ancelle; Clot Loubine; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lac de Faudon, near the walk": "Il Lac de Faudon, vicino al percorso"
 });

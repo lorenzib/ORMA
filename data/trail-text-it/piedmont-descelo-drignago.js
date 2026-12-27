@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Dèscelo, Valle Cannobina, where waymarked path S00A starts": "Dèscelo, Valle Cannobina, dove parte il sentiero S00A",
-  "Route map of Drignago from Dèscelo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dèscelo a Drignago: il tracciato e la salita, disegnati da ORMA",
+  "A small stone church with a bell tower on a green wooded slope": "Una piccola chiesa in pietra con campanile su un versante verde e boscoso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Dèscelo (Valle Cannobina), at about 433 m. The red and white signs for waymarked path S00A start here.": "Parti da Dèscelo (Valle Cannobina), a circa 433 m. Qui partono i segnavia bianco-rossi del sentiero S00A.",
   "Follow the signs for waymarked path S00A past Slina to Drignago. Come back the same way.": "Segui i segnavia del sentiero S00A passando per Slina fino a Drignago. Torna per la stessa via.",
   "Waymarked path S00A signs at Dèscelo; Slina; Drignago; back the same way.": "Segnavia del sentiero S00A a Dèscelo; Slina; Drignago; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Giovanni Evangelista at Lunecco, near the walk": "La chiesa di San Giovanni Evangelista a Lunecco, vicino al percorso"
 });

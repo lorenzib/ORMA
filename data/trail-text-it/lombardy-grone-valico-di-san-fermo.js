@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 280 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 280 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Grone, where CAI path 614 starts": "Grone, dove parte il sentiero CAI 614",
-  "Route map of Valico di San Fermo from Grone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Grone a Valico di San Fermo: il tracciato e la salita, disegnati da ORMA",
+  "A village on a slope with a large pale church on a green rise": "Un paese su un versante con una grande chiesa chiara su un’altura verde",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grone, at about 399 m; there is a car park. The red and white signs for CAI path 614 start here.": "Parti da Grone, a circa 399 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 614.",
   "Follow the signs for CAI path 614 past Salino, Chiesa di Sant'Antonio Abate, Sant'Antonio and Chiesa di San Fermo to Valico di San Fermo. Come back the same way.": "Segui i segnavia del sentiero CAI 614 passando per Salino, Chiesa di Sant'Antonio Abate, Sant'Antonio e Chiesa di San Fermo fino a Valico di San Fermo. Torna per la stessa via.",
   "CAI path 614 signs at Grone; Salino; Chiesa di Sant'Antonio Abate; Sant'Antonio; Chiesa di San Fermo; Valico di San Fermo; back the same way.": "Segnavia del sentiero CAI 614 a Grone; Salino; Chiesa di Sant'Antonio Abate; Sant'Antonio; Chiesa di San Fermo; Valico di San Fermo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Grone and its hillside church, near the walk": "Grone e la sua chiesa sul pendio, vicino al percorso"
 });

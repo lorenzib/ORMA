@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Casate Lago, Lezzeno, where waymarked path 437 starts": "Casate Lago, Lezzeno, dove parte il sentiero 437",
-  "Route map of Rovenzola from Casate Lago: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casate Lago a Rovenzola: il tracciato e la salita, disegnati da ORMA",
+  "A rounded wooded mountain in blue haze above Lake Como": "Una montagna boscosa e tondeggiante nella foschia azzurra sopra il Lago di Como",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Casate Lago (Lezzeno), at about 230 m. The red and white signs for waymarked path 437 start here.": "Parti da Casate Lago (Lezzeno), a circa 230 m. Qui partono i segnavia bianco-rossi del sentiero 437.",
   "Follow the signs for waymarked path 437 past Cascina Dosdegno, Cascina Nassada, Bocchetta del Nuvolone and Cascina Roccolo to Rovenzola. Come back the same way.": "Segui i segnavia del sentiero 437 passando per Cascina Dosdegno, Cascina Nassada, Bocchetta del Nuvolone e Cascina Roccolo fino a Rovenzola. Torna per la stessa via.",
   "Waymarked path 437 signs at Casate Lago; Cascina Dosdegno; Cascina Nassada; Bocchetta del Nuvolone; Cascina Roccolo; Rovenzola; back the same way.": "Segnavia del sentiero 437 a Casate Lago; Cascina Dosdegno; Cascina Nassada; Bocchetta del Nuvolone; Cascina Roccolo; Rovenzola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Nuvolone seen from Ossino, near the walk": "Il Monte Nuvolone visto da Ossino, vicino al percorso"
 });

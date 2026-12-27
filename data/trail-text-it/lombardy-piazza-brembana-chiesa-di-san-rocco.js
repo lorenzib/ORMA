@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 8.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 8,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Piazza Brembana, where CAI path 129A starts": "Piazza Brembana, dove parte il sentiero CAI 129A",
-  "Route map of Chiesa di San Rocco from Piazza Brembana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazza Brembana alla Chiesa di San Rocco: il tracciato e la salita, disegnati da ORMA",
+  "A mountain town below a wooded slope, with high mountains behind": "Una cittadina di montagna sotto un versante boscoso, con alte montagne dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Piazza Brembana, at about 544 m. The red and white signs for CAI path 129A start here.": "Parti da Piazza Brembana, a circa 544 m. Qui partono i segnavia bianco-rossi del sentiero CAI 129A.",
   "Follow the signs for CAI path 129A past Chiesa di San Bernardo to Chiesa di San Rocco. Come back the same way.": "Segui i segnavia del sentiero CAI 129A passando per Chiesa di San Bernardo fino alla Chiesa di San Rocco. Torna per la stessa via.",
   "CAI path 129A signs at Piazza Brembana; Chiesa di San Bernardo; Chiesa di San Rocco; back the same way.": "Segnavia del sentiero CAI 129A a Piazza Brembana; Chiesa di San Bernardo; Chiesa di San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Piazza Brembana in its valley, near the walk": "Piazza Brembana nella sua valle, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Villadossola, where waymarked path C01 starts": "Villadossola, dove parte il sentiero C01",
-  "Route map of Alpe Vancone from Villadossola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villadossola all’Alpe Vancone: il tracciato e la salita, disegnati da ORMA",
+  "A stony stream with low weirs between bushes, with colourful houses behind": "Un torrente sassoso con basse briglie tra i cespugli, con case colorate dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Villadossola, at about 265 m; there is a car park. The red and white signs for waymarked path C01 start here.": "Parti da Villadossola, a circa 265 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero C01.",
   "Follow the signs for waymarked path C01 past Cappella dei Santi Sebastiano e Rocco, Oratorio San Maurizio, Piaggio sopra and Alpe Corticcio to Alpe Vancone. Come back the same way.": "Segui i segnavia del sentiero C01 passando per Cappella dei Santi Sebastiano e Rocco, Oratorio San Maurizio, Piaggio sopra e Alpe Corticcio fino all’Alpe Vancone. Torna per la stessa via.",
   "Waymarked path C01 signs at Villadossola; Cappella dei Santi Sebastiano e Rocco; Oratorio San Maurizio; Piaggio sopra; Alpe Corticcio; Alpe Vancone; back the same way.": "Segnavia del sentiero C01 a Villadossola; Cappella dei Santi Sebastiano e Rocco; Oratorio San Maurizio; Piaggio sopra; Alpe Corticcio; Alpe Vancone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Torrente Ovesca in Villadossola, near the walk": "Il Torrente Ovesca a Villadossola, vicino al percorso"
 });

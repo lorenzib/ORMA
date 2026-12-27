@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-giutte-loop",
   "name": "Giutte loop",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:13.538Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:49:48.447Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 548547,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Giutte loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 121297,
-      "sha256": "294b7a16a0ac4f19c2cb501eb92bbc9264f69609f3749cd287c85a900b650908"
+      "sha256": "dff30d5551735bb3754eaf502967c8f9c20aea04085fe6b63337a2809ba94d1a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Giutte loop safety information",
       "url": "safety.json",
       "bytes": 1985,
-      "sha256": "72a004a322719a12a30d95375f6f1382a9e2a1887d570863c3ab7b00f5c10ced"
+      "sha256": "2b5d6285c856bf2fb390424cc4af0f48f0924127dda9751a081590b5d32916a5"
     }
   ]
 }

@@ -21,29 +21,28 @@
   // 1000m, so the untreated number can be ten degrees wrong -- the whole
   // distance between "low" and "high" heat risk. Each trail's own summit
   // altitude corrects the area reading before it reaches the score.
-  const LAPSE_C_PER_1000M = 6.5;
+  // The correction itself is trail-weather-window.js's altitudeDelta, shared
+  // with the trail page so both score the walk at the same height.
+  const HOURLY = 'temperature_2m,apparent_temperature,weather_code,snowfall,snow_depth,wind_gusts_10m';
+  const DAILY = '&daily=sunrise,sunset';
+  // How far from its own point one forecast is believed. A storm is local, and
+  // it can rule a walk out, so it reaches less far than the temperature. The
+  // list can hold the whole catalogue: beyond this the day is simply unknown.
+  const STORM_KM = 50;
+  const FORECAST_KM = 150;
 
-  function highestPoint(trail){
-    const profile = trail && trail.elevationProfile;
-    if(!Array.isArray(profile) || !profile.length) return null;
-    let highest = null;
-    for(const point of profile){
-      const value = Number(point && point.elev);
-      if(Number.isFinite(value) && (highest === null || value > highest)) highest = value;
-    }
-    return highest;
-  }
-
-  function shiftAll(values, delta){
-    return Array.isArray(values) ? values.map(value => {
-      const number = Number(value);
-      return Number.isFinite(number) ? number - delta : value;
-    }) : values;
+  function kmBetween(point, trail){
+    if(!point || !trail || ![point.lat, point.lng, trail.lat, trail.lng].every(Number.isFinite)) return 0;
+    const rad = Math.PI / 180;
+    const x = (trail.lng - point.lng) * Math.cos((trail.lat + point.lat) / 2 * rad);
+    return Math.hypot(x, trail.lat - point.lat) * 111.2;
   }
 
   function create(root){
     let area = null;
     let loadVersion = 0;
+    // One snapshot per height and walk length: a list asks for thousands.
+    let snapshots = new Map();
 
     function weather(){
       const api = root.DoloPawsWeatherWindow;
@@ -51,28 +50,34 @@
     }
 
     // Trails with no elevation profile keep the area reading unchanged. That
-    // reports a summit as warmer than it is, which overstates heat risk rather
-    // than understating it -- the safe direction to be wrong in.
-    function deltaFor(trail){
-      const summit = highestPoint(trail);
-      if(summit === null || !Number.isFinite(area && area.baseAltitude)) return 0;
-      return ((summit - area.baseAltitude) / 1000) * LAPSE_C_PER_1000M;
-    }
-
-    function conditionsAt(delta){
+    // reports a summit as warmer than it is, which overstates heat risk.
+    function conditionsAt(delta, hours){
       const api = weather();
       if(!area || !api) return undefined;
-      const snapshot = api.currentConditions({
-        currentTime: area.currentTime,
-        temperatureC: area.temperatureC - delta,
-        hourlyTimes: area.hourlyTimes,
-        hourlyTemps: shiftAll(area.hourlyTemps, delta),
-        capturedAt: area.capturedAt,
-      });
+      const key = `${Math.round(delta * 10)}|${hours == null ? '' : hours}`;
+      let snapshot = snapshots.get(key);
+      if(!snapshot){
+        snapshot = api.currentConditions({
+          currentTime: area.currentTime,
+          future: area.future,
+          temperatureC: area.temperatureC,
+          altitudeDeltaC: Math.round(delta * 10) / 10,
+          durationHours: hours,
+          daily: area.daily,
+          hourlyTimes: area.hourlyTimes,
+          hourlyTemps: area.hourlyTemps,
+          hourly: area.hourly,
+          // One forecast for the whole area: its temperature and wind hold across
+          // it (forTrail says how far, and storms less far), its snow depth does not, so the season answers for snow here.
+          snowIsLocal: false,
+          capturedAt: area.capturedAt,
+        });
+        snapshots.set(key, snapshot);
+      }
       return typeof api.scoringConditions === 'function' ? api.scoringConditions(snapshot) : snapshot;
     }
 
-    function adopt(payload, at, targetDate){
+    function adopt(payload, at, targetDate, point){
       let current = payload && payload.current;
       const hourly = payload && payload.hourly;
       let hourlyTimes = (hourly && hourly.time) || null;
@@ -88,15 +93,19 @@
       }
       if(!current || !Number.isFinite(Number(current.temperature_2m))) return false;
       area = {
+        ...point,
         baseAltitude: Number.isFinite(Number(payload.elevation)) ? Number(payload.elevation) : null,
         currentTime: current.time,
         temperatureC: Number(current.temperature_2m),
         hourlyTimes,
         hourlyTemps,
+        hourly: hourly || null,
+        daily: (payload && payload.daily) || null,
         capturedAt: Number.isFinite(Number(at)) ? Number(at) : Date.now(),
         date:targetDate || String(current.time).slice(0, 10),
         future:!!targetDate,
       };
+      snapshots = new Map();
       return true;
     }
 
@@ -110,19 +119,23 @@
       const futureDate = targetDate && targetDate !== today ? targetDate : '';
       const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}`
         + (futureDate
-          ? `&hourly=temperature_2m&start_date=${futureDate}&end_date=${futureDate}&timezone=auto`
-          : '&current=temperature_2m&hourly=temperature_2m&forecast_days=1&timezone=auto');
+          ? `&hourly=${HOURLY}${DAILY}&start_date=${futureDate}&end_date=${futureDate}&timezone=auto`
+          : `&current=temperature_2m&hourly=${HOURLY}${DAILY}&forecast_days=1&timezone=auto`);
       const requestVersion = loadVersion;
       try{
         const response = await request(url);
         if(!response || !response.ok) return false;
         const payload = await response.json();
         if(requestVersion !== loadVersion) return false;
-        const accepted = adopt(payload, settings.at, futureDate);
+        const accepted = adopt(payload, settings.at, futureDate, { lat:Number(lat), lng:Number(lng) });
         // Two independent renderers draw this page. Announcing the forecast lets
         // each repaint itself rather than one reaching into the other.
         if(accepted && root.dispatchEvent && typeof root.CustomEvent === 'function'){
-          root.dispatchEvent(new root.CustomEvent('dolopaws-area-conditions-ready'));
+          const announce = () => root.dispatchEvent(new root.CustomEvent('dolopaws-area-conditions-ready'));
+          announce();
+          // Official storm warnings are a file of their own; most days hold none.
+          const shared = root.ORMAScoringConditions;
+          if(!settings.fetch && shared && shared.loadStormWarnings) shared.loadStormWarnings().then(found => { if(found) announce(); });
         }
         return accepted;
       }catch(error){ return false; }
@@ -132,7 +145,13 @@
     // the shared staleness rule. Undefined when there is no usable forecast, so
     // the engine reports conditions as not included rather than guessing.
     function forTrail(trail){
-      return conditionsAt(deltaFor(trail));
+      const api = weather();
+      const km = kmBetween(area, trail);
+      if(km > FORECAST_KM) return undefined;
+      const conditions = conditionsAt(area && api && api.altitudeDelta ? api.altitudeDelta(trail, area.baseAltitude) : 0, trail && trail.hours);
+      if(!conditions || km <= STORM_KM) return conditions;
+      const { storm, stormLaterFrom, stormBackBy, ...rest } = conditions;
+      return rest;
     }
 
     // The area headline. Deliberately not per trail: it describes the day over
@@ -141,6 +160,9 @@
       const conditions = conditionsAt(0);
       if(!conditions || conditions.status !== 'known') return null;
       const future = !!area.future;
+      if(conditions.storm) return { tone:'high', detail:future
+        ? tx('Thunderstorms are forecast here on the selected day. Check the hours before you go.')
+        : tx('Thunderstorms are forecast here today. Check the hours before you go.') };
       if(conditions.heatRisk === 'high') return { tone:'high', detail:future
         ? tx('Hot in the selected morning window. Prefer shade and water, or choose another day.')
         : tx('Hot now. Prefer shade and water, or wait for the evening.') };
@@ -167,22 +189,24 @@
       await Promise.all(list.slice(0, 3).map(async trail => {
         if(!trail || !Number.isFinite(Number(trail.lat)) || !Number.isFinite(Number(trail.lng))) return;
         const url = `https://api.open-meteo.com/v1/forecast?latitude=${trail.lat}&longitude=${trail.lng}`
-          + '&current=temperature_2m&hourly=temperature_2m&forecast_days=1&timezone=auto';
+          + `&current=temperature_2m&hourly=${HOURLY}${DAILY}&forecast_days=1&timezone=auto`;
         try{
           const response = await request(url);
           if(!response || !response.ok) return;
           const payload = await response.json();
           const current = payload && payload.current;
           if(!current || !Number.isFinite(Number(current.temperature_2m))) return;
-          const base = Number.isFinite(Number(payload.elevation)) ? Number(payload.elevation) : null;
-          const summit = highestPoint(trail);
-          const delta = (summit === null || base === null) ? 0 : ((summit - base) / 1000) * LAPSE_C_PER_1000M;
           const snapshotAt = Number.isFinite(Number(settings.at)) ? Number(settings.at) : Date.now();
           const conditions = api.currentConditions({
             currentTime: current.time,
-            temperatureC: Number(current.temperature_2m) - delta,
+            temperatureC: Number(current.temperature_2m),
+            altitudeDeltaC: api.altitudeDelta ? api.altitudeDelta(trail, payload.elevation) : 0,
+            durationHours: trail.hours,
+            daily: payload.daily || null,
             hourlyTimes: (payload.hourly && payload.hourly.time) || null,
-            hourlyTemps: shiftAll((payload.hourly && payload.hourly.temperature_2m) || null, delta),
+            hourlyTemps: (payload.hourly && payload.hourly.temperature_2m) || null,
+            hourly: payload.hourly || null,
+            elevationM: payload.elevation,
             capturedAt: snapshotAt,
           });
           found.set(trail.id, typeof api.scoringConditions === 'function'
@@ -194,10 +218,10 @@
 
     function snapshot(){ return area; }
 
-    function reset(){ area = null; loadVersion += 1; }
+    function reset(){ area = null; snapshots = new Map(); loadVersion += 1; }
 
     return { load, loadTrails, forTrail, band, snapshot, reset };
   }
 
-  return { create, highestPoint, LAPSE_C_PER_1000M };
+  return { create };
 });

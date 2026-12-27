@@ -198,7 +198,7 @@
   // where every other surface calls 75 "Possible with cautions" and reserves
   // its top verdict for 85. The same trail was sorted into different tiers
   // depending on which page the reader happened to be on.
-  var TIER_BG = { 'strong-option':'#DCEBDD', 'possible-with-cautions':'#F5E4C6', 'not-recommended':'#F3D9D2' };
+  var TIER_BG = { 'strong-option':'#DCEBDD', 'possible-with-cautions':'#F5E4C6', 'not-recommended':'#F3D9D2', 'not-recommended-today':'#F3D9D2' };
   function tier(s) {
     var shared = window.OrmaMatchVerdict;
     var verdict = shared ? shared.verdictFor(s) : null;
@@ -587,7 +587,7 @@
         '<span class="hp-sug-chip" style="background:' + m.chipBg + ';color:' + m.chipColor + '">' + (m.badgeIcon ? (window.ormaDogAvatarSvg || '') : esc(m.badge)) + '</span>' +
         tr('hp.sug.topFor', 'Top matches for {name}', { name: esc(m.name) }) + '</span><span class="hp-sug-count">' + countTxt + '</span></div>' +
       list.slice(0, 5).map(function (entry, index) {
-        var t = entry.t, s = entry.score, ti = tier(s), df = difficulty(t);
+        var t = entry.t, s = entry.score, ti = tier(verdictOf(t) || s), df = difficulty(t);
         return '<button type="button" class="hp-sug-item" id="hpSuggestion' + index + '" role="option" aria-selected="' + (state.activeSuggest === index ? 'true' : 'false') + '" data-href="' + esc(trailHref(t)) + '">' +
           '<span class="hp-sug-thumb">' + thumb(t) + '</span>' +
           '<span class="hp-sug-main"><span class="hp-sug-name">' + esc(trailDisplayName(t)) + '</span>' +
@@ -609,7 +609,7 @@
 
   // ---- main content: results OR browse sections ----
   function rowHtml(entry) {
-    var t = entry.t, s = entry.score, ti = tier(s), df = difficulty(t);
+    var t = entry.t, s = entry.score, ti = tier(verdictOf(t) || s), df = difficulty(t);
     var badges = '<span class="hp-badge hp-badge-diff"><span class="hp-badge-dot" style="background:' + df.dot + '"></span>' + df.label + '</span>' +
       badgesFor(t).map(function (b) { return '<span class="hp-badge" style="' + TONE[b.tone] + '">' + esc(b.label) + '</span>'; }).join('');
     return '<button type="button" class="hp-trailrow" data-href="' + esc(trailHref(t)) + '">' +
@@ -1299,11 +1299,12 @@
     return name ? t(key, fallback, { name: name }) : t(key + '.anon', anonFallback);
   }
   // The optional health line, as on the homepage photo (owner, 16 Dec 2026):
-  // the same seven boxes, codes and words as homepage-dog-first.js, the full
+  // the same nine boxes, codes and words as homepage-dog-first.js, the full
   // form and Account (one list, owner 17 Dec 2026).
   var WIZ_CONDITIONS = [
     ['joints', 'Joints or hips'], ['back', 'Back or discs'], ['recovering', 'Recovering from injury or surgery'], ['cardiac', 'Heart condition'],
     ['overweight', 'Overweight'], ['heat', 'Struggles in heat, flat-nosed'], ['vision', 'Poor sight or hearing'],
+    ['breathing', 'Breathing condition'], ['underweight', 'Underweight'],
   ];
   function wizConditions(w) {
     if (Array.isArray(w.conditions)) return w.conditions;
@@ -1315,7 +1316,8 @@
     var out = [];
     if (has('joints') || has('back') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
     else if (has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heart', 'Shorter walks with less climb.'));
-    if (has('heat') || has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
+    if (has('heat') || has('cardiac') || has('overweight') || has('breathing')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
+    if (has('underweight')) out.push(t('hp.df.fx.cold', 'Very cold walks score lower.'));
     if (has('vision')) out.push(t('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
     return out;
   }

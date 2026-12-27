@@ -4,7 +4,7 @@
   "name": "Platta from Scalogna",
   "version": "2026.12.14-beta.1",
   "generatedAt": "2026-12-14T12:05:45.028Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 279795,
   "packageBudgetBytes": 5242880,

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How ORMA assesses a trail, ORMA</title>
-<meta name="description" content="How ORMA rates trails for your dog: the two separate judgements, the score step by step, the evidence behind it, and what the verified and imported badges mean.">
+<meta name="description" content="How ORMA finds the right walk for your dog: we assess the trail, the day and your dog, and bring them together in one match.">
 <link rel="alternate" hreflang="en" href="https://www.app-orma.com/how-scoring-works.html">
 <link rel="alternate" hreflang="it" href="https://www.app-orma.com/it/how-scoring-works.html">
 <link rel="alternate" hreflang="x-default" href="https://www.app-orma.com/how-scoring-works.html">
@@ -108,19 +108,15 @@
   .sc-dogname small{display:block;margin-top:2px;font:500 12px/1.4 'Inter',sans-serif;color:var(--ink-soft,#6b6350);}
   .sc-sum{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:6px 0;border-bottom:1px dashed #E0D8C6;font-size:13px;color:var(--ink-soft,#6b6350);font-variant-numeric:tabular-nums;}
   .sc-sum b{font:700 13px 'Inter',sans-serif;color:var(--ink,#22312A);white-space:nowrap;}
+  .sc-dogwhy{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--ink-soft,#6b6350);}
+  .sc-step-factors{grid-column:1/-1;}
+  .scoring-article .sc-scores .sc-result{margin:18px 0 8px;}
+  .sc-step-factors h3{margin:0;}
+  .scoring-article ul.sc-factors{margin:12px 0;}
   .sc-sum--total{flex-wrap:wrap;align-items:center;border-bottom:none;padding-top:10px;}
   .sc-sum--total b{font-size:19px;color:#C98A2E;}
   .sc-sum--total .sc-band-chip{white-space:normal;line-height:1.25;}
   .sc-legend{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;}
-  .sc-ledger-disclosure{margin:20px 0 0;border:1px solid #D4CCBA;border-radius:16px;background:#fff;overflow:hidden;}
-  .sc-ledger-disclosure summary{cursor:pointer;list-style:none;padding:17px 20px;font:700 13px 'Inter',sans-serif;color:var(--ink,#22312A);display:flex;align-items:center;justify-content:space-between;gap:16px;}
-  .sc-ledger-disclosure summary::-webkit-details-marker{display:none;}
-  .sc-ledger-disclosure summary:after{content:"+";font-size:22px;font-weight:400;}
-  .sc-ledger-disclosure[open] summary:after{content:"−";}
-  .sc-ledger{border-top:1px solid var(--paper-line,#E5DECF);padding:4px 20px;}
-  .sc-mathrow{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--paper-line,#E5DECF);font-size:12.5px;color:var(--ink-soft,#6b6350);}
-  .sc-mathrow:last-of-type{border-bottom:none;}
-  .sc-mathrow b{font-weight:700;color:var(--ink,#22312A);white-space:nowrap;}
   /* One vertical rhythm for the whole section */
   .guide-section h3{margin:40px 0 8px;}
   .guide-section h3 + p{margin:0 0 4px;}
@@ -194,7 +190,8 @@
     .scoring-article [data-lang-block]{max-width:none;}
     .scoring-article .sc-step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;row-gap:28px;align-items:center;padding-top:44px!important;}
     .scoring-article .sc-step-photo{max-width:none;width:100%;height:100%;min-height:380px;aspect-ratio:auto;border-radius:20px;margin:0!important;align-self:stretch;}
-    .scoring-article #step-2 .sc-step-photo,.scoring-article #passo-2 .sc-step-photo{order:2;}
+    .scoring-article #step-3 .sc-step-photo,.scoring-article #passo-3 .sc-step-photo{order:2;}
+    .scoring-article .sc-step--day .sc-step-text{grid-column:1/-1;}
     .scoring-article .sc-step > .sc-more{grid-column:1 / -1;max-width:760px;}
   }
 </style>
@@ -214,109 +211,92 @@
 
 <header class="scoring-intro section-page-head">
   <h1 data-i18n="page.howScoringWorks.howOurScoringWorks">How ORMA assesses a trail</h1>
-  <p class="section-page-subtitle" data-i18n="page.howScoringWorks.aClearRatingForEvery">We look at the mountain first, then at your dog, then explain the match.</p>
+  <p class="section-page-subtitle" data-i18n="page.howScoringWorks.aClearRatingForEvery">We assess the trail, the day and your dog, and bring them together in one match.</p>
 </header>
 
 <div class="guide-article scoring-article" id="how-scoring-works">
   <div data-lang-block="en">
 
     <section class="guide-section sc-scores">
-      <h2>Two scores on every trail</h2>
-      <div class="sc-cards">
-        <div class="sc-card"><h4>Trail level</h4><p>The mountain. The same for every dog.</p><div class="sc-pills"><span class="sc-pill sc-pill--level">Easy</span><span class="sc-pill sc-pill--level">Moderate</span><span class="sc-pill sc-pill--level">Demanding</span></div></div>
-        <div class="sc-card"><h4>Match %</h4><p>This trail for your dog.</p><div class="sc-pills"><span class="sc-band-chip sc-band-chip--great">85%+ Strong option</span><span class="sc-band-chip sc-band-chip--good">60–84% Good with care</span><span class="sc-band-chip sc-band-chip--check">&lt;60% Low match</span></div></div>
-      </div>
+      <h2>One match, from three things</h2>
+      <div class="sc-cards"><div class="sc-card"><h4>The trail</h4><p>The ground, the effort, drops, shade and dog rules.</p></div><div class="sc-card"><h4>The day</h4><p>Storms, heat, cold, snow, wind and season.</p></div><div class="sc-card"><h4>Your dog</h4><p>Build, breed, age, fitness and health.</p></div></div>
+      <p class="sc-result">Together they give one match for your dog:</p>
+      <div class="sc-pills"><span class="sc-band-chip sc-band-chip--great">85%+ Strong option</span><span class="sc-band-chip sc-band-chip--good">60–84% Good with care</span><span class="sc-band-chip sc-band-chip--check">&lt;60% Low match</span></div>
     </section>
 
     <section class="guide-section sc-step" id="step-1">
       <img class="sc-step-photo sc-step-photo--trail-marker" src="images/orma-how-assess.jpg?v=20260821-4" srcset="images/orma-how-assess.jpg?v=20260821-4 1x, images/orma-how-assess-1920.jpg?v=20260821-4 2x" alt="A marked mountain trail crossing rocky alpine terrain" loading="lazy" decoding="async" width="960" height="600">
       <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Step 1</span><h2>We assess the trail</h2></div>
-      <p>Before any dog, we record the ground, the effort and the conditions. The ground alone sets the trail level.</p>
-      <ul class="sc-list"><li><b>The ground</b><span>surface, drops, scree, cables</span></li><li><b>The effort</b><span>distance, climb, descent</span></li><li><b>The conditions</b><span>shade, heat, water, dog rules</span></li></ul>
+      <p>We record what the walk asks of any dog.</p>
       <div class="sc-inline-score" data-score-card>
         <div class="sc-score-options" aria-label="Possible trail levels">
           <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Gentle all the way: the steepest stretch held for 300 m is under 10%, with no rough ground and no drops beside the path." aria-pressed="false">Easy</button>
           <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Steeper stretches (10% or more), or some rough ground on an otherwise gentle walk, but no drops beside the path." aria-pressed="false">Moderate</button>
           <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Drops beside the path, a very steep stretch (25% or more, held for 300 m), or rough ground such as scree, rock steps or chains on a route that is also steep." aria-pressed="false">Demanding</button>
         </div>
-        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Tap a level to see what it means.</p>
+        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Our words for the ground. Tap one to see what it means.</p>
       </div>
+      </div>
+      <div class="sc-step-factors">
+      <h3>What lowers the match</h3>
+      <ul class="sc-list sc-factors"><li><b>Harder ground</b><span>Moderate ground lowers the match a little, Demanding ground more. A very fit dog loses less.</span></li><li><b>Distance and climb</b><span>Longer or higher than your dog’s comfortable day.</span></li><li><b>Long descents</b><span>Beyond 400 m, for older or very large dogs, or joint or back trouble.</span></li><li><b>Drops</b><span>More for older dogs, joint or back trouble, or poor sight.</span></li><li><b>Heat and shade</b><span>A hot or open route, except on a day forecast to stay under 22 °C.</span></li><li><b>Route cautions</b><span>Such as sharp rock, scree or a road crossing. More for older dogs, or joint or back trouble.</span></li><li><b>Not checked yet</b><span>A path, drops, ground or dog rules we have not checked. Never a Strong option.</span></li><li><b>Never recommended</b><span>Dogs prohibited on the route, or an open chairlift it depends on. The chairlift is allowed only for a dog of 8 kg or less you have said rides one on your lap.</span></li></ul>
+      <p class="sc-small">Water points and lead rules are shown on the trail page, but do not change the match.</p>
       </div>
     </section>
 
-    <section class="guide-section sc-step" id="step-2">
-      <img class="sc-step-photo sc-step-photo--dog" src="images/orma-how-add-dog.jpg?v=20260821-1" srcset="images/orma-how-add-dog.jpg?v=20260821-1 1x, images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="A dog standing on a forest trail in the mountains" loading="lazy" decoding="async" width="960" height="600">
+    <section class="guide-section sc-step sc-step--day" id="step-2">
       <div class="sc-step-text">
-      <div class="sc-step-head"><span class="sc-step-kick">Step 2</span><h2>You add your dog</h2></div>
-      <p>Fitness sets how far and how high. Age, health and build can lower it. A blank answer never counts for or against a trail.</p>
-      <table class="sc-fit"><thead><tr><th></th><th scope="col">Distance</th><th scope="col">Climb</th></tr></thead><tbody><tr><th scope="row">Low fitness</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderate</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">High</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
-      <p class="sc-small" id="steepness">A path is steep where it climbs 18% or more for at least 300 m, and gentle under 10%. Steepness counts for low fitness, puppies, seniors and dogs with joint trouble.</p>
-      <p class="sc-small">Recall, livestock, traffic and crowds count only if you tell us about them.</p>
+      <div class="sc-step-head"><span class="sc-step-kick">Step 2</span><h2>We check the day</h2></div>
+      <p>We read the forecast for the hours of the walk. With no forecast, we assume nothing.</p>
+      </div>
+      <div class="sc-step-factors">
+      <h3>What lowers the match</h3>
+      <ul class="sc-list sc-factors"><li><b>Storms</b><span>A thunderstorm during the walk, or an orange or red official storm warning: not recommended today. A storm later that day: never a Strong option.</span></li><li><b>Heat</b><span>It counts from 24 °C, and from 32 °C the walk is not recommended today. For a dog that feels the heat: 20 °C and 28 °C.</span></li><li><b>Cold</b><span>We read how cold it feels, wind included. It counts from −10 °C for most dogs. For a dog that feels the cold it counts from freezing, and from −15 °C the walk is not recommended today.</span></li><li><b>Snow, ice and wind</b><span>More on harder ground. Rain without thunder changes nothing.</span></li><li><b>Season</b><span>A month outside the trail’s best season. Where snow is only possible and the forecast covers the walk, we use its snow instead.</span></li></ul>
+      <p class="sc-small">“Not recommended today” is about the day, not the trail: the usual match is shown beneath it. Forecasts are estimates. Mountain storms can come early, and a good match never means the path is clear of snow or ice.</p>
       </div>
     </section>
 
     <section class="guide-section sc-step" id="step-3">
+      <img class="sc-step-photo sc-step-photo--dog" src="images/orma-how-add-dog.jpg?v=20260821-1" srcset="images/orma-how-add-dog.jpg?v=20260821-1 1x, images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="A dog standing on a forest trail in the mountains" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
+      <div class="sc-step-head"><span class="sc-step-kick">Step 3</span><h2>We look at your dog</h2></div>
+      <p>Fitness sets how far and how high. Age, health and build can lower it. If you leave fitness blank, we use moderate.</p>
+      <table class="sc-fit"><thead><tr><th></th><th scope="col">Distance</th><th scope="col">Climb</th></tr></thead><tbody><tr><th scope="row">Low fitness</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderate</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">High</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
+      <ul class="sc-list sc-feels"><li><b>Feels the heat</b><span>Flat-faced, thick-coated and other heat-prone breeds, puppies, dogs of 12 and over or 50 kg and over, heart or breathing trouble, or extra weight.</span></li><li><b>Feels the cold</b><span>Dogs under 5 kg, thin-coated or underweight dogs, puppies, and dogs of 11 and over. Northern breeds cope better.</span></li></ul>
+      <p class="sc-small" id="steepness">A path is steep where it climbs 18% or more for at least 300 m, and gentle under 10%. Steepness counts for low fitness, puppies, dogs of 8 and over, joint, back, heart or weight trouble, short legs and dogs of 45 kg or more. It also counts if you ask for gentler slopes.</p>
+      <p class="sc-small">Recall, livestock, traffic, crowds and preferred walk length do not change the match yet.</p>
+      </div>
+    </section>
+
+    <section class="guide-section sc-step" id="step-4">
       <img class="sc-step-photo sc-step-photo--walking-pair" src="images/orma-how-match.jpg?v=20260821-4" srcset="images/orma-how-match.jpg?v=20260821-4 1x, images/orma-how-match-1920.jpg?v=20260821-4 2x" alt="A dog and human walking together on a Dolomites trail" loading="lazy" decoding="async" width="960" height="600">
       <div class="sc-step-text">
-      <div class="sc-step-head"><span class="sc-step-kick">Step 3</span><h2>We explain the match</h2></div>
-      <p>Your dog is checked against every fact from Step 1, not just the level. Same trail, two dogs, two scores.</p>
+      <div class="sc-step-head"><span class="sc-step-kick">Step 4</span><h2>You get one match</h2></div>
+      <p>Same trail, same day, two dogs, two matches.</p>
       <div class="sc-dogs" role="group" aria-label="Two dogs on the same trail">
         <div class="sc-dogcard" data-dog="bruna">
           <div class="sc-doghead"><img class="sc-dogface" src="images/editorial/scoring-dogs/bruna-labrador.png" width="46" height="46" alt="Bruna, a yellow Labrador"><span class="sc-dogname">Bruna<small>6 years, Labrador, feels the heat</small></span></div>
-          <div class="sc-sum"><span>Starts at</span><b>100%</b></div>
-          <div class="sc-sum"><span>Distance</span><b>−10</b></div>
-          <div class="sc-sum"><span>Climb</span><b>−4</b></div>
-          <div class="sc-sum"><span>Heat or shade, the larger</span><b>−10</b></div>
-          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--good">Good with care</span><b style="color:#C98A2E;">76%</b></div>
+          <p class="sc-dogwhy">A bit long for her, on moderate ground with more climb than she’s used to and little shade.</p>
+          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--good">Good with care</span><b style="color:#C98A2E;">70%</b></div>
         </div>
         <div class="sc-dogcard" data-dog="luna">
           <div class="sc-doghead"><img class="sc-dogface" src="images/editorial/scoring-dogs/luna-border-collie.png" width="46" height="46" alt="Luna, a young black-and-white border collie"><span class="sc-dogname">Luna<small>3 years, border collie, very fit</small></span></div>
-          <div class="sc-sum"><span>Starts at</span><b>100%</b></div>
-          <div class="sc-sum"><span>Distance</span><b>0</b></div>
-          <div class="sc-sum"><span>Climb</span><b>0</b></div>
-          <div class="sc-sum"><span>Heat or shade, the larger</span><b>−5</b></div>
-          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Strong option</span><b style="color:#4A7856;">95%</b></div>
+          <p class="sc-dogwhy">Well within her range. Only the moderate ground and limited shade count against her.</p>
+          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Strong option</span><b style="color:#4A7856;">92%</b></div>
         </div>
       </div>
         <p class="sc-photo-credit">Dog photos: <a href="https://commons.wikimedia.org/wiki/File:Labrador_Retriever_yellow_portrait.jpg" rel="noopener">Franca</a>, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Border_Collie_-_Isla_female_4_years_old.JPG" rel="noopener">Bellpej</a>, CC BY-SA 2.5, via Wikimedia Commons.</p>
       </div>
-      <details class="sc-more">
-        <summary>Every rule and what it costs</summary>
-        <div class="sc-ledger">
-        <div class="sc-mathrow"><span>Each step steeper than your dog handles, for low fitness, puppies, seniors, joint or back trouble, short legs and very large dogs</span><b>−10</b></div>
-        <div class="sc-mathrow"><span>Every kilometre beyond your dog's comfortable distance</span><b>−5, up to −35</b></div>
-        <div class="sc-mathrow"><span>Every extra 100 m of climb</span><b>−4, up to −20</b></div>
-        <div class="sc-mathrow"><span>Long descents over 400 m, for older, very large or joint-sensitive dogs</span><b>up to −20</b></div>
-        <div class="sc-mathrow"><span>Exposed ledges and drop-offs, more for older dogs or dogs with poor sight</span><b>−30 to −40</b></div>
-        <div class="sc-mathrow"><span>Heat on the route, most for flat-faced and thick-coated dogs</span><b>−4 to −25</b></div>
-        <div class="sc-mathrow"><span>Under 40% shade, under 20% shade. Heat and shade are one danger, so only the larger of the two counts</span><b>−5, −10</b></div>
-        <div class="sc-mathrow"><span>Today's heat, where we have a forecast</span><b>−4 to −25</b></div>
-        <div class="sc-mathrow"><span>Each recorded route caution, such as sharp rock, scree or a road crossing</span><b>−4, up to −10</b></div>
-        <div class="sc-mathrow"><span>A stretch we mark as one to avoid</span><b>−20</b></div>
-        <div class="sc-mathrow"><span>Seasonal access rules, until you check the date</span><b>held at 84</b></div>
-        <div class="sc-mathrow"><span>A path, drops, ground or dog rules we have not checked yet</span><b>held at 80, never a Strong option</b></div>
-        <div class="sc-mathrow"><span>Dogs prohibited on the route</span><b>never recommended</b></div>
-        <div class="sc-mathrow"><span>An open chairlift the route depends on</span><b>never recommended</b></div>
-        <div class="sc-mathrow"><span>The same chairlift, for a dog of 8 kg or less you have said rides one on your lap</span><b>−20, never a Strong option</b></div>
-        <div class="sc-mathrow"><span>Grazing livestock, weighed against recall, prey drive and how your dog is around stock</span><b>up to −38</b></div>
-        <div class="sc-mathrow"><span>Wildlife on the route, for a dog that chases</span><b>up to −20</b></div>
-        <div class="sc-mathrow"><span>Enclosed ground where you cannot keep your dog in view</span><b>up to −10</b></div>
-        <div class="sc-mathrow"><span>Roads and traffic, for a dog that is unsure of them</span><b>up to −22</b></div>
-        <div class="sc-mathrow"><span>Busy paths, for a dog that needs space</span><b>up to −16</b></div>
-        <div class="sc-mathrow"><span>A route well beyond the walk length you prefer</span><b>up to −10</b></div>
-        <div class="sc-mathrow"><span>Everything behavioural together, whatever the total comes to</span><b>capped at −45</b></div>
-        </div>
-      </details>
     </section>
 
     <div class="sc-panel">
       <section class="guide-section">
         <div class="sc-trust-title">How well we know the trail</div>
         <div class="sc-trust">
-          <div class="sc-trust-row"><span class="badge-pill badge-verified">VERIFIED BY ORMA</span><p>Checked against official sources, such as the tourist board or park, with directions you can follow.</p></div>
+          <div class="sc-trust-row"><span class="badge-pill badge-verified">VERIFIED BY ORMA</span><p>Checked against official sources, such as the tourist board, park or alpine club, with directions you can follow.</p></div>
           <div class="sc-trust-row"><span class="badge-pill badge-reviewed">REVIEWED BY ORMA</span><p>We checked it, but something is still missing. The trail page says what.</p></div>
-          <div class="sc-trust-row"><span class="badge-pill badge-imported">IMPORTED</span><p>From OpenStreetMap. Not checked by us yet.</p></div>
+          <div class="sc-trust-row"><span class="badge-pill badge-imported">NOT YET VERIFIED</span><p>From OpenStreetMap. Not checked by us yet.</p></div>
         </div>
       </section>
     </div>
@@ -325,102 +305,85 @@
   <div data-lang-block="it" hidden>
 
     <section class="guide-section sc-scores">
-      <h2>Due punteggi su ogni sentiero</h2>
-      <div class="sc-cards">
-        <div class="sc-card"><h4>Livello del percorso</h4><p>La montagna. Uguale per tutti i cani.</p><div class="sc-pills"><span class="sc-pill sc-pill--level">Facile</span><span class="sc-pill sc-pill--level">Moderato</span><span class="sc-pill sc-pill--level">Impegnativo</span></div></div>
-        <div class="sc-card"><h4>Compatibilità %</h4><p>Questo sentiero per il tuo cane.</p><div class="sc-pills"><span class="sc-band-chip sc-band-chip--great">85%+ Ottima scelta</span><span class="sc-band-chip sc-band-chip--good">60–84% Con attenzione</span><span class="sc-band-chip sc-band-chip--check">&lt;60% Poco adatta</span></div></div>
-      </div>
+      <h2>Una compatibilità, da tre cose</h2>
+      <div class="sc-cards"><div class="sc-card"><h4>Il sentiero</h4><p>Il terreno, lo sforzo, i salti, l’ombra e le regole per i cani.</p></div><div class="sc-card"><h4>La giornata</h4><p>Temporali, caldo, freddo, neve, vento e stagione.</p></div><div class="sc-card"><h4>Il tuo cane</h4><p>Corporatura, razza, età, forma fisica e salute.</p></div></div>
+      <p class="sc-result">Insieme danno una sola compatibilità per il tuo cane:</p>
+      <div class="sc-pills"><span class="sc-band-chip sc-band-chip--great">85%+ Ottima scelta</span><span class="sc-band-chip sc-band-chip--good">60–84% Con attenzione</span><span class="sc-band-chip sc-band-chip--check">&lt;60% Poco adatta</span></div>
     </section>
 
     <section class="guide-section sc-step" id="passo-1">
       <img class="sc-step-photo sc-step-photo--trail-marker" src="images/orma-how-assess.jpg?v=20260821-4" srcset="images/orma-how-assess.jpg?v=20260821-4 1x, images/orma-how-assess-1920.jpg?v=20260821-4 2x" alt="Un sentiero di montagna segnato che attraversa un terreno alpino roccioso" loading="lazy" decoding="async" width="960" height="600">
       <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Passo 1</span><h2>Valutiamo il sentiero</h2></div>
-      <p>Prima di qualsiasi cane, registriamo il terreno, lo sforzo e le condizioni. Il livello del percorso dipende solo dal terreno.</p>
-      <ul class="sc-list"><li><b>Il terreno</b><span>fondo, salti, ghiaioni, cavi</span></li><li><b>Lo sforzo</b><span>distanza, salita, discesa</span></li><li><b>Le condizioni</b><span>ombra, caldo, acqua, regole per i cani</span></li></ul>
+      <p>Registriamo cosa chiede la passeggiata a qualsiasi cane.</p>
       <div class="sc-inline-score" data-score-card>
         <div class="sc-score-options" aria-label="Possibili livelli del percorso">
           <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Dolce per tutto il percorso: il tratto più ripido su 300 m resta sotto il 10%, senza fondo difficile e senza salti accanto al sentiero." aria-pressed="false">Facile</button>
           <button type="button" class="sc-score-option sc-score-option--moderate" data-score-option data-explanation="Tratti più ripidi (dal 10%), oppure un po’ di fondo difficile su un percorso altrimenti dolce, ma senza salti accanto al sentiero." aria-pressed="false">Moderato</button>
           <button type="button" class="sc-score-option sc-score-option--caution" data-score-option data-explanation="Salti accanto al sentiero, un tratto molto ripido (25% o più su 300 m), oppure fondo difficile come ghiaioni, gradini di roccia o catene su un percorso anche ripido." aria-pressed="false">Impegnativo</button>
         </div>
-        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Tocca un livello per scoprirne il significato.</p>
+        <p class="scoring-card-copy" data-score-explanation aria-live="polite">Le nostre parole per il terreno. Toccane una per scoprirne il significato.</p>
       </div>
+      </div>
+      <div class="sc-step-factors">
+      <h3>Cosa abbassa la compatibilità</h3>
+      <ul class="sc-list sc-factors"><li><b>Terreno più difficile</b><span>Un terreno Moderato abbassa un po’ la compatibilità, uno Impegnativo di più. Un cane molto in forma perde meno.</span></li><li><b>Distanza e dislivello</b><span>Più lungo o più alto di una giornata comoda per il tuo cane.</span></li><li><b>Discese lunghe</b><span>Oltre i 400 m, per cani anziani o molto grandi, o con problemi di articolazioni o schiena.</span></li><li><b>Salti</b><span>Di più per cani anziani, con problemi di articolazioni o schiena, o che vedono poco.</span></li><li><b>Caldo e ombra</b><span>Un percorso caldo o scoperto, tranne in una giornata prevista sempre sotto i 22 °C.</span></li><li><b>Avvertenze</b><span>Come roccia tagliente, ghiaione o un attraversamento stradale. Di più per cani anziani, o con problemi di articolazioni o schiena.</span></li><li><b>Non ancora controllato</b><span>Percorso, salti, fondo o regole per i cani che non abbiamo controllato. Mai un’Ottima scelta.</span></li><li><b>Mai consigliato</b><span>Cani vietati sul percorso, o una seggiovia aperta da cui dipende. La seggiovia è ammessa solo per un cane fino a 8 kg che hai detto di tenere in braccio.</span></li></ul>
+      <p class="sc-small">Punti d’acqua e obbligo di guinzaglio sono mostrati nella pagina del sentiero, ma non cambiano la compatibilità.</p>
       </div>
     </section>
 
-    <section class="guide-section sc-step" id="passo-2">
-      <img class="sc-step-photo sc-step-photo--dog" src="images/orma-how-add-dog.jpg?v=20260821-1" srcset="images/orma-how-add-dog.jpg?v=20260821-1 1x, images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="Un cane su un sentiero nel bosco in montagna" loading="lazy" decoding="async" width="960" height="600">
+    <section class="guide-section sc-step sc-step--day" id="passo-2">
       <div class="sc-step-text">
-      <div class="sc-step-head"><span class="sc-step-kick">Passo 2</span><h2>Aggiungi il tuo cane</h2></div>
-      <p>La forma fisica dice quanto lontano e quanto in alto. Età, salute e corporatura possono abbassarla. Una risposta lasciata in bianco non conta mai né a favore né contro un sentiero.</p>
-      <table class="sc-fit"><thead><tr><th></th><th scope="col">Distanza</th><th scope="col">Dislivello</th></tr></thead><tbody><tr><th scope="row">Forma bassa</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderata</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">Alta</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
-      <p class="sc-small" id="pendenza">Un sentiero è ripido dove sale del 18% o più per almeno 300 m, e dolce sotto il 10%. La pendenza conta per la forma bassa, i cuccioli, i cani anziani e quelli con problemi alle articolazioni.</p>
-      <p class="sc-small">Richiamo, bestiame, traffico e folla contano solo se ce ne parli.</p>
+      <div class="sc-step-head"><span class="sc-step-kick">Passo 2</span><h2>Controlliamo la giornata</h2></div>
+      <p>Leggiamo le previsioni per le ore della passeggiata. Senza previsioni, non supponiamo nulla.</p>
+      </div>
+      <div class="sc-step-factors">
+      <h3>Cosa abbassa la compatibilità</h3>
+      <ul class="sc-list sc-factors"><li><b>Temporali</b><span>Un temporale durante la passeggiata, o un’allerta ufficiale arancione o rossa per temporali: sconsigliata oggi. Un temporale più tardi: mai un’Ottima scelta.</span></li><li><b>Caldo</b><span>Conta dai 24 °C, e dai 32 °C la passeggiata è sconsigliata oggi. Per un cane che soffre il caldo: 20 °C e 28 °C.</span></li><li><b>Freddo</b><span>Guardiamo la temperatura percepita, vento compreso. Conta da −10 °C per quasi tutti i cani. Per un cane che soffre il freddo conta da 0 °C, e da −15 °C la passeggiata è sconsigliata oggi.</span></li><li><b>Neve, ghiaccio e vento</b><span>Di più sul terreno difficile. La pioggia senza temporali non cambia nulla.</span></li><li><b>Stagione</b><span>Un mese fuori dalla stagione migliore del sentiero. Dove la neve è solo possibile e le previsioni coprono il percorso, usiamo la loro neve.</span></li></ul>
+      <p class="sc-small">“Sconsigliata oggi” riguarda la giornata, non il sentiero: sotto trovi la compatibilità di sempre. Le previsioni sono stime. In montagna i temporali possono arrivare prima, e una buona compatibilità non vuol dire che il sentiero sia libero da neve o ghiaccio.</p>
       </div>
     </section>
 
     <section class="guide-section sc-step" id="passo-3">
+      <img class="sc-step-photo sc-step-photo--dog" src="images/orma-how-add-dog.jpg?v=20260821-1" srcset="images/orma-how-add-dog.jpg?v=20260821-1 1x, images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="Un cane su un sentiero nel bosco in montagna" loading="lazy" decoding="async" width="960" height="600">
+      <div class="sc-step-text">
+      <div class="sc-step-head"><span class="sc-step-kick">Passo 3</span><h2>Guardiamo il tuo cane</h2></div>
+      <p>La forma fisica dice quanto lontano e quanto in alto. Età, salute e corporatura possono abbassarla. Se non indichi la forma fisica, usiamo quella moderata.</p>
+      <table class="sc-fit"><thead><tr><th></th><th scope="col">Distanza</th><th scope="col">Dislivello</th></tr></thead><tbody><tr><th scope="row">Forma bassa</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderata</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">Alta</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
+      <ul class="sc-list sc-feels"><li><b>Soffre il caldo</b><span>Razze dal muso piatto, dal pelo folto e altre sensibili al caldo, cuccioli, cani dai 12 anni o dai 50 kg in su, problemi di cuore o respiro, o sovrappeso.</span></li><li><b>Soffre il freddo</b><span>Cani sotto i 5 kg, dal pelo sottile o sottopeso, cuccioli e cani dagli 11 anni in su. Le razze nordiche lo reggono meglio.</span></li></ul>
+      <p class="sc-small" id="pendenza">Un sentiero è ripido dove sale del 18% o più per almeno 300 m, e dolce sotto il 10%. La pendenza conta per la forma bassa, i cuccioli, i cani dagli 8 anni in su, i problemi di articolazioni, schiena, cuore o peso, le zampe corte e i cani dai 45 kg in su. Conta anche se chiedi pendenze più dolci.</p>
+      <p class="sc-small">Richiamo, bestiame, traffico, folla e durata preferita non cambiano ancora la compatibilità.</p>
+      </div>
+    </section>
+
+    <section class="guide-section sc-step" id="passo-4">
       <img class="sc-step-photo sc-step-photo--walking-pair" src="images/orma-how-match.jpg?v=20260821-4" srcset="images/orma-how-match.jpg?v=20260821-4 1x, images/orma-how-match-1920.jpg?v=20260821-4 2x" alt="Un cane e una persona che camminano insieme su un sentiero delle Dolomiti" loading="lazy" decoding="async" width="960" height="600">
       <div class="sc-step-text">
-      <div class="sc-step-head"><span class="sc-step-kick">Passo 3</span><h2>Spieghiamo la compatibilità</h2></div>
-      <p>Il tuo cane viene confrontato con tutti i dati del passo 1, non solo con il livello. Stesso sentiero, due cani, due punteggi.</p>
+      <div class="sc-step-head"><span class="sc-step-kick">Passo 4</span><h2>Ottieni una sola compatibilità</h2></div>
+      <p>Stesso sentiero, stesso giorno, due cani, due compatibilità.</p>
       <div class="sc-dogs" role="group" aria-label="Due cani sullo stesso sentiero">
         <div class="sc-dogcard" data-dog="bruna">
           <div class="sc-doghead"><img class="sc-dogface" src="images/editorial/scoring-dogs/bruna-labrador.png" width="46" height="46" alt="Bruna, una labrador dal mantello giallo"><span class="sc-dogname">Bruna<small>6 anni, labrador, soffre il caldo</small></span></div>
-          <div class="sc-sum"><span>Si parte da</span><b>100%</b></div>
-          <div class="sc-sum"><span>Distanza</span><b>−10</b></div>
-          <div class="sc-sum"><span>Dislivello</span><b>−4</b></div>
-          <div class="sc-sum"><span>Caldo o ombra, il più alto</span><b>−10</b></div>
-          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--good">Con attenzione</span><b style="color:#C98A2E;">76%</b></div>
+          <p class="sc-dogwhy">Un po’ lungo per lei, su terreno moderato, con più dislivello del solito e poca ombra.</p>
+          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--good">Con attenzione</span><b style="color:#C98A2E;">70%</b></div>
         </div>
         <div class="sc-dogcard" data-dog="luna">
           <div class="sc-doghead"><img class="sc-dogface" src="images/editorial/scoring-dogs/luna-border-collie.png" width="46" height="46" alt="Luna, una giovane border collie bianca e nera"><span class="sc-dogname">Luna<small>3 anni, border collie, molto in forma</small></span></div>
-          <div class="sc-sum"><span>Si parte da</span><b>100%</b></div>
-          <div class="sc-sum"><span>Distanza</span><b>0</b></div>
-          <div class="sc-sum"><span>Dislivello</span><b>0</b></div>
-          <div class="sc-sum"><span>Caldo o ombra, il più alto</span><b>−5</b></div>
-          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Ottima scelta</span><b style="color:#4A7856;">95%</b></div>
+          <p class="sc-dogwhy">Ben alla sua portata. Pesano solo il terreno moderato e la poca ombra.</p>
+          <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Ottima scelta</span><b style="color:#4A7856;">92%</b></div>
         </div>
       </div>
         <p class="sc-photo-credit">Foto dei cani: <a href="https://commons.wikimedia.org/wiki/File:Labrador_Retriever_yellow_portrait.jpg" rel="noopener">Franca</a>, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Border_Collie_-_Isla_female_4_years_old.JPG" rel="noopener">Bellpej</a>, CC BY-SA 2.5, da Wikimedia Commons.</p>
       </div>
-      <details class="sc-more">
-        <summary>Vedi tutte le regole e quanto costano</summary>
-        <div class="sc-ledger">
-        <div class="sc-mathrow"><span>Ogni grado di pendenza oltre quanto il cane regga, per forma bassa, cuccioli, cani anziani, con problemi di articolazioni o schiena, a zampe corte e molto grandi</span><b>−10</b></div>
-        <div class="sc-mathrow"><span>Ogni chilometro oltre la distanza comoda del cane</span><b>−5, fino a −35</b></div>
-        <div class="sc-mathrow"><span>Ogni 100 m di dislivello in più</span><b>−4, fino a −20</b></div>
-        <div class="sc-mathrow"><span>Discese lunghe oltre 400 m, per cani anziani, molto grandi o con articolazioni delicate</span><b>fino a −20</b></div>
-        <div class="sc-mathrow"><span>Cenge esposte e salti di roccia, di più per cani anziani o che vedono poco</span><b>da −30 a −40</b></div>
-        <div class="sc-mathrow"><span>Caldo sul percorso, di più per cani brachicefali e dal pelo folto</span><b>da −4 a −25</b></div>
-        <div class="sc-mathrow"><span>Sotto il 40% di ombra, sotto il 20%. Caldo e ombra sono un solo pericolo, quindi conta solo il più alto dei due</span><b>−5, −10</b></div>
-        <div class="sc-mathrow"><span>Il caldo di oggi, quando abbiamo una previsione</span><b>da −4 a −25</b></div>
-        <div class="sc-mathrow"><span>Ogni avvertenza registrata sul percorso, come roccia tagliente, ghiaione o un attraversamento stradale</span><b>−4, fino a −10</b></div>
-        <div class="sc-mathrow"><span>Un tratto che segnaliamo da evitare</span><b>−20</b></div>
-        <div class="sc-mathrow"><span>Regole stagionali di accesso, finché non verifichi la data</span><b>trattenuto a 84</b></div>
-        <div class="sc-mathrow"><span>Percorso, esposizione, fondo o regole per i cani non ancora controllati</span><b>trattenuto a 80, mai un'Ottima scelta</b></div>
-        <div class="sc-mathrow"><span>Cani vietati sul percorso</span><b>mai consigliato</b></div>
-        <div class="sc-mathrow"><span>Una seggiovia aperta da cui dipende il percorso</span><b>mai consigliato</b></div>
-        <div class="sc-mathrow"><span>La stessa seggiovia, per un cane fino a 8 kg che hai detto di tenere in braccio</span><b>−20, mai un'Ottima scelta</b></div>
-        <div class="sc-mathrow"><span>Bestiame al pascolo, pesato su richiamo, istinto predatorio e disinvoltura con gli animali</span><b>fino a −38</b></div>
-        <div class="sc-mathrow"><span>Fauna selvatica sul percorso, per un cane che insegue</span><b>fino a −20</b></div>
-        <div class="sc-mathrow"><span>Terreno chiuso, dove non riesci a tenere il cane a vista</span><b>fino a −10</b></div>
-        <div class="sc-mathrow"><span>Strade e traffico, per un cane che non se ne fida</span><b>fino a −22</b></div>
-        <div class="sc-mathrow"><span>Sentieri affollati, per un cane che ha bisogno di spazio</span><b>fino a −16</b></div>
-        <div class="sc-mathrow"><span>Un percorso ben oltre la durata che preferisci</span><b>fino a −10</b></div>
-        <div class="sc-mathrow"><span>Tutto il comportamento insieme, qualunque sia il totale</span><b>tetto a −45</b></div>
-        </div>
-      </details>
     </section>
 
     <div class="sc-panel">
       <section class="guide-section">
         <div class="sc-trust-title">Quanto conosciamo il sentiero</div>
         <div class="sc-trust">
-          <div class="sc-trust-row"><span class="badge-pill badge-verified">VERIFICATO DA ORMA</span><p>Controllato su fonti ufficiali, come l'ente turistico o il parco, con indicazioni che puoi seguire.</p></div>
+          <div class="sc-trust-row"><span class="badge-pill badge-verified">VERIFICATO DA ORMA</span><p>Controllato su fonti ufficiali, come l'ente turistico, il parco o il club alpino, con indicazioni che puoi seguire.</p></div>
           <div class="sc-trust-row"><span class="badge-pill badge-reviewed">REVISIONATO DA ORMA</span><p>Lo abbiamo controllato, ma manca ancora qualcosa. La pagina del sentiero dice cosa.</p></div>
-          <div class="sc-trust-row"><span class="badge-pill badge-imported">IMPORTATO</span><p>Da OpenStreetMap. Non ancora controllato da noi.</p></div>
+          <div class="sc-trust-row"><span class="badge-pill badge-imported">NON ANCORA VERIFICATO</span><p>Da OpenStreetMap. Non ancora controllato da noi.</p></div>
         </div>
       </section>
     </div>
@@ -490,7 +453,7 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261214-2"></script>
+<script src="mobile-nav.js?v=20261227-1"></script>
 <script src="i18n.js"></script>
 <script type="module" src="firebase-init.js"></script>
 <script src="auth-ui.js?v=20261214-1" defer></script>

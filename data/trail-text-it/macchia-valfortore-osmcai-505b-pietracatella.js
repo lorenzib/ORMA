@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Pietracatella, where CAI path 505B begins": "Pietracatella, dove inizia il sentiero CAI 505B",
-  "Route map of Macchia Valfortore from Pietracatella: its line and its climb, drawn by ORMA": "Mappa del percorso Macchia Valfortore da Pietracatella: il tracciato e la salita, disegnati da ORMA",
+  "A long village on a low hill above meadows, scrub and olive trees": "Un lungo paese su una bassa collina sopra prati, arbusti e ulivi",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at Pietracatella (about 684 m), where CAI path 505B begins by the road; park with care where parking is allowed.": "Parti da Pietracatella (circa 684 m), dove il sentiero CAI 505B inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 505B towards Macchia Valfortore. It reaches Macchia Valfortore (about 414 m) after 3.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 505B in direzione Macchia Valfortore. Arriva a Macchia Valfortore (circa 414 m) dopo 3,9 km. Torna per la stessa via.",
   "CAI 505B signs from Pietracatella; on to Macchia Valfortore; back the same way.": "Segnavia CAI 505B da Pietracatella; fino a Macchia Valfortore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Macchia Valfortore, near the walk": "Macchia Valfortore, vicino al percorso"
 });

@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows may graze around Casera de Usea in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Casera de Usea: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Viei": "Il parcheggio di Viei",
-  "Route map of Casera de Usea from Viei: its line and its climb, drawn by ORMA": "Mappa del percorso Casera de Usea da Viei: il tracciato e la salita, disegnati da ORMA",
+  "A village with red roofs between fields and a dark wooded slope, seen from high above": "Un paese con tetti rossi tra i campi e un versante boscoso scuro, visto da molto in alto",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Viei (about 277 m), where CAI path 196 begins.": "Parti dal parcheggio di Viei (circa 277 m), dove inizia il sentiero CAI 196.",
   "Follow the red and white signs for CAI path 196 towards Casera de Usea. It reaches Casera de Usea (about 960 m) after 3.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 196 in direzione della Casera de Usea. Arriva alla Casera de Usea (circa 960 m) dopo 3,3 km. Torna per la stessa via.",
   "CAI 196 signs from Viei; on to Casera de Usea; back the same way.": "Segnavia CAI 196 da Viei; fino alla Casera de Usea; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Borso del Grappa seen from Monte Grappa, near the walk": "Borso del Grappa vista dal Monte Grappa, vicino al percorso"
 });

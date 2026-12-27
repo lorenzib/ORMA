@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Bedero Valcuvia, where path 316 starts": "Bedero Valcuvia, dove parte il sentiero 316",
-  "Route map of Bedero Valcuvia to Monte Martica: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bedero Valcuvia al Monte Martica: il tracciato e la salita, disegnati da ORMA",
+  "A village among green gardens, with blue mountains behind": "Un paese tra giardini verdi, con montagne azzurre dietro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Bedero Valcuvia. Path 316 starts here: follow its red and white waymarks.": "Parti da Bedero Valcuvia. Il sentiero 316 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 316 to Monte Martica. Come back the same way.": "Segui i segnavia del sentiero 316 fino al Monte Martica. Torna per la stessa via.",
   "Path 316 waymarks from Bedero Valcuvia; Monte Martica; back the same way.": "Segnavia del sentiero 316 da Bedero Valcuvia; Monte Martica; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bedero Valcuvia in evening light, near the walk": "Bedero Valcuvia nella luce della sera, vicino al percorso"
 });

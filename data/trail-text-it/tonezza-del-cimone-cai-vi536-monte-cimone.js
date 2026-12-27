@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "Tonezza Walking at Contrà Valle": "Tonezza Walking a Contrà Valle",
-  "Route map of Monte Cimone from Contrà Valle: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Cimone da Contrà Valle: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses with red roofs beside a lane, with meadows, conifers and rocky mountains behind": "Case di pietra con tetti rossi lungo una stradina, con prati, conifere e montagne rocciose dietro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Contrà Valle (about 1,082 m), where CAI path 536 begins.": "Parti dal parcheggio di Contrà Valle (circa 1.082 m), dove inizia il sentiero CAI 536.",
   "Follow the red and white signs for CAI path 536 towards Monte Cimone. On the way the path passes La Spada nella Roccia after about 1.1 km. It reaches Monte Cimone (about 1,196 m) after 5.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 536 in direzione del Monte Cimone. Lungo il percorso il sentiero passa per La Spada nella Roccia dopo circa 1,1 km. Arriva al Monte Cimone (circa 1.196 m) dopo 5,0 km. Torna per la stessa via.",
   "CAI 536 signs from Contrà Valle; past La Spada nella Roccia; on to Monte Cimone; back the same way.": "Segnavia CAI 536 da Contrà Valle; oltre La Spada nella Roccia; fino al Monte Cimone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Contrà Valla, near the walk": "Contrà Valla, vicino al percorso"
 });

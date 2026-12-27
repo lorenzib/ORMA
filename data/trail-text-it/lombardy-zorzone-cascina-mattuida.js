@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Zorzone, Oltre il Colle, where CAI path 234 starts": "Zorzone, Oltre il Colle, dove parte il sentiero CAI 234",
-  "Route map of Cascina Mattuida from Zorzone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Zorzone alla Cascina Mattuida: il tracciato e la salita, disegnati da ORMA",
+  "Village houses spread across meadows and woods below a steep mountain": "Case di paese sparse tra prati e boschi sotto una montagna ripida",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Zorzone (Oltre il Colle), at about 1,059 m. The red and white signs for CAI path 234 start here.": "Parti da Zorzone (Oltre il Colle), a circa 1.059 m. Qui partono i segnavia bianco-rossi del sentiero CAI 234.",
   "Follow the signs for CAI path 234 to Cascina Mattuida. Come back the same way.": "Segui i segnavia del sentiero CAI 234 fino alla Cascina Mattuida. Torna per la stessa via.",
   "CAI path 234 signs at Zorzone; Cascina Mattuida; back the same way.": "Segnavia del sentiero CAI 234 a Zorzone; Cascina Mattuida; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Zorzone on its green slope, near the walk": "Zorzone sul suo versante verde, vicino al percorso"
 });

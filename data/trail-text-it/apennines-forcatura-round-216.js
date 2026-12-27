@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 50 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Forcatura, Fiuminata, where CAI path 216 starts": "Forcatura, Fiuminata, dove parte il sentiero CAI 216",
-  "Route map of Passo la Forcatura from Forcatura: its line and its climb, drawn by ORMA": "Mappa del percorso Da Forcatura al Passo la Forcatura: il tracciato e la salita, disegnati da ORMA",
+  "A small village with a church tower above orange and brown trees": "Un piccolo paese con un campanile sopra alberi arancioni e marroni",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Forcatura (Fiuminata), at about 714 m. The red and white signs for CAI path 216 start here.": "Parti da Forcatura (Fiuminata), a circa 714 m. Qui partono i segnavia bianco-rossi del sentiero CAI 216.",
   "Follow the signs for CAI path 216 to Passo la Forcatura. Come back the same way.": "Segui i segnavia del sentiero CAI 216 fino al Passo la Forcatura. Torna per la stessa via.",
   "CAI path 216 signs at Forcatura; Passo la Forcatura; back the same way.": "Segnavia del sentiero CAI 216 a Forcatura; Passo la Forcatura; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Forcatura in autumn, near the walk": "Forcatura in autunno, vicino al percorso"
 });

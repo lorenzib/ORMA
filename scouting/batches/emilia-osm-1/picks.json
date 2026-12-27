@@ -1009,7 +1009,7 @@
   "areaNameIt": "della Val Baganza",
   "area": "Castello di Ravarano – Castello di Ravarano (Calestano, Berceto)",
   "quote": "770 · Castello di Ravarano – Castello di Ravarano · difficoltà E · 5.3 km · salita 606 m · tempo 3:00",
-  "official": "5.3 km, 606 m of climb, 3:00 h one way",
+  "official": "5.3 km, 606 m of climb, 3:00 h",
   "startNote": null,
   "startNoteIt": null,
   "photoWanted": "no openly licensed photo taken on the line yet",
@@ -1152,13 +1152,13 @@
   "reversed": false,
   "km1": 2.85,
   "km": 5.7,
-  "up": 277,
-  "up1": 277,
-  "din": 131,
-  "e0": 1269,
-  "e1": 1543,
+  "up": 300,
+  "up1": 300,
+  "din": 139,
+  "e0": 1278,
+  "e1": 1578,
   "emin": 1269,
-  "emax": 1546,
+  "emax": 1578,
   "scale": "E",
   "keeper": "Club Alpino Italiano (CAI)",
   "communes": [
@@ -1200,7 +1200,8 @@
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
   "itName": "Dalla Strada Monte Caio al Monte Caio",
-  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)",
+  "heightModel": "INGV TINITALY 10 m"
  },
  {
   "id": "emilia-osm-caneso-monte-orocco",

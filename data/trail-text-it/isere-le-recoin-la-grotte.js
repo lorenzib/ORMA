@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Recoin, Chamrousse, where the waymarked path starts": "Le Recoin, Chamrousse, dove parte il sentiero segnato",
-  "Route map of La Grotte from Le Recoin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Recoin a La Grotte: il tracciato e la salita, disegnati da ORMA",
+  "A resort village on a snowy ridge, with a wide valley and mountains beyond": "Un villaggio turistico su una cresta innevata, con un’ampia valle e montagne oltre",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Recoin (Chamrousse), at about 1,690 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Le Recoin (Chamrousse), a circa 1.690 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Grotte. The path climbs about 80 m to La Grotte, at about 1,768 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Grotte. Si sale di circa 80 m fino a La Grotte, a circa 1.768 m. Torna per la stessa via.",
   "The waymarked path signs at Le Recoin; La Grotte; back the same way.": "Segnavia del sentiero segnato a Le Recoin; La Grotte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Le Recoin seen from the ski slopes in winter, near the walk": "Le Recoin vista dalle piste da sci in inverno, vicino al percorso"
 });

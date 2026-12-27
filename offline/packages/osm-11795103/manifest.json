@@ -4,7 +4,7 @@
   "name": "Kranterrunde",
   "version": "2026.11.30-beta.1",
   "generatedAt": "2026-11-30T16:10:38.442Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 985176,
   "packageBudgetBytes": 5242880,
