@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Cittareale": "Il parcheggio di Cittareale",
-  "Route map of Monte Prato from Cittareale: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Prato da Cittareale: il tracciato e la salita, disegnati da ORMA",
+  "A round stone fortress wall beside a snowy lane, with white hills and a pink sky": "Un muro tondo di fortezza in pietra lungo una stradina innevata, con colline bianche e un cielo rosa",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Cittareale (about 1,021 m), where CAI path 474 begins.": "Parti dal parcheggio di Cittareale (circa 1.021 m), dove inizia il sentiero CAI 474.",
   "Follow the red and white signs for CAI path 474 towards Monte Prato. It reaches Monte Prato (about 1,766 m) after 6.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 474 in direzione del Monte Prato. Arriva al Monte Prato (circa 1.766 m) dopo 6,4 km. Torna per la stessa via.",
   "CAI 474 signs from Cittareale; on to Monte Prato; back the same way.": "Segnavia CAI 474 da Cittareale; fino al Monte Prato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rocca di Re Manfredi at sunset, near the walk": "La Rocca di Re Manfredi al tramonto, vicino al percorso"
 });

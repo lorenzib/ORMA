@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Avanays, La Giettaz, where the waymarked path starts": "Les Avanays, La Giettaz, dove parte il sentiero segnato",
-  "Route map of Covagnet from Les Avanays: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Avanays a Covagnet: il tracciato e la salita, disegnati da ORMA",
+  "A meadow full of yellow and white flowers below a green hillside with chalets": "Un prato pieno di fiori gialli e bianchi sotto un pendio verde con chalet",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Avanays (La Giettaz), at about 1,222 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Avanays (La Giettaz), a circa 1.222 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Covagnet. The path keeps roughly level to Covagnet, at about 1,244 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Covagnet. Il percorso resta più o meno in quota fino a Covagnet, a circa 1.244 m. Torna per la stessa via.",
   "The waymarked path signs at Les Avanays; Covagnet; back the same way.": "Segnavia del sentiero segnato a Les Avanays; Covagnet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Slopes seen from Le Plan, near the walk": "I pendii visti da Le Plan, vicino al percorso"
 });

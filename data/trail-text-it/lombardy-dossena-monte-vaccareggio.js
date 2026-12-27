@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Dossena, where CAI path 599A starts": "Dossena, dove parte il sentiero CAI 599A",
-  "Route map of Monte Vaccareggio from Dossena: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dossena al Monte Vaccareggio: il tracciato e la salita, disegnati da ORMA",
+  "A village with a bell tower on a wooded spur, with green slopes behind": "Un paese con un campanile su uno sperone boscoso, con pendii verdi dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Dossena, at about 1,086 m. The red and white signs for CAI path 599A start here.": "Parti da Dossena, a circa 1.086 m. Qui partono i segnavia bianco-rossi del sentiero CAI 599A.",
   "Follow the signs for CAI path 599A to Monte Vaccareggio. Come back the same way.": "Segui i segnavia del sentiero CAI 599A fino al Monte Vaccareggio. Torna per la stessa via.",
   "CAI path 599A signs at Dossena; Monte Vaccareggio; back the same way.": "Segnavia del sentiero CAI 599A a Dossena; Monte Vaccareggio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Dossena seen from the Tibetan bridge, near the walk": "Dossena vista dal ponte tibetano, vicino al percorso"
 });

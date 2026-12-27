@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Trevasco, Nembro, where CAI path 536A starts": "Trevasco, Nembro, dove parte il sentiero CAI 536A",
-  "Route map of Monte Cereto from Trevasco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Trevasco al Monte Cereto: il tracciato e la salita, disegnati da ORMA",
+  "Fields and vineyards above a town on a wide valley floor": "Campi e vigneti sopra una cittadina in un ampio fondovalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Trevasco (Nembro), at about 356 m. The red and white signs for CAI path 536A start here.": "Parti da Trevasco (Nembro), a circa 356 m. Qui partono i segnavia bianco-rossi del sentiero CAI 536A.",
   "Follow the signs for CAI path 536A past Piazza Canterina to Monte Cereto. Come back the same way.": "Segui i segnavia del sentiero CAI 536A passando per Piazza Canterina fino al Monte Cereto. Torna per la stessa via.",
   "CAI path 536A signs at Trevasco; Piazza Canterina; Monte Cereto; back the same way.": "Segnavia del sentiero CAI 536A a Trevasco; Piazza Canterina; Monte Cereto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from Piazzo over Nembro and Pradalunga, near the walk": "La vista da Piazzo su Nembro e Pradalunga, vicino al percorso"
 });

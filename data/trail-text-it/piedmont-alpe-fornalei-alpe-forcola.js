@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpe Fornalei, Antrona Schieranco, where waymarked path C32 starts": "Alpe Fornalei, Antrona Schieranco, dove parte il sentiero C32",
-  "Route map of Alpe Forcola from Alpe Fornalei: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Fornalei all’Alpe Forcola: il tracciato e la salita, disegnati da ORMA",
+  "A small lake in a deep green valley, with a house on a rocky slope above it": "Un piccolo lago in una profonda valle verde, con una casa su un pendio roccioso sopra",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Fornalei (Antrona Schieranco), at about 1,081 m. The red and white signs for waymarked path C32 start here.": "Parti dall’Alpe Fornalei (Antrona Schieranco), a circa 1.081 m. Qui partono i segnavia bianco-rossi del sentiero C32.",
   "Follow the signs for waymarked path C32 past Alpe Scispul and Alpe Forcola inferiore to Alpe Forcola. Come back the same way.": "Segui i segnavia del sentiero C32 passando per Alpe Scispul e Alpe Forcola inferiore fino all’Alpe Forcola. Torna per la stessa via.",
   "Waymarked path C32 signs at Alpe Fornalei; Alpe Scispul; Alpe Forcola inferiore; Alpe Forcola; back the same way.": "Segnavia del sentiero C32 all’Alpe Fornalei; Alpe Scispul; Alpe Forcola inferiore; Alpe Forcola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Antrona seen from the Campliccioli dam, near the walk": "Il Lago di Antrona visto dalla diga di Campliccioli, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,7 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Orvinio": "Il parcheggio di Orvinio",
-  "Route map of Santa Maria del Piano loop from Orvinio: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Santa Maria del Piano da Orvinio: il tracciato e la salita, disegnati da ORMA",
+  "A round castle tower between tall cedars, beside an old house with a tiled roof": "Una torre rotonda di castello tra alti cedri, accanto a una vecchia casa con tetto di tegole",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Orvinio (about 817 m), where CAI path 315 begins.": "Parti dal parcheggio di Orvinio (circa 817 m), dove inizia il sentiero CAI 315.",
   "Follow the red and white signs for CAI path 315 towards Orvinio. The path comes back round to Orvinio after 4.1 km.": "Segui i segnavia bianco-rossi del sentiero CAI 315 in direzione Orvinio. Il sentiero torna a Orvinio dopo 4,1 km.",
   "CAI 315 signs from Orvinio; round to Orvinio.": "Segnavia CAI 315 da Orvinio; giro fino a Orvinio.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Orvinio, near the walk": "Orvinio, vicino al percorso"
 });

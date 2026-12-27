@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Pré Long, Chorges, where the waymarked path starts": "Pré Long, Chorges, dove parte il sentiero segnato",
-  "Route map of Mareisson from Pré Long: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pré Long a Mareisson: il tracciato e la salita, disegnati da ORMA",
+  "A stone viaduct with five arches between autumn trees, behind a green field": "Un viadotto in pietra a cinque arcate tra alberi autunnali, dietro un campo verde",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pré Long (Chorges), at about 855 m. The yellow waymarks for the waymarked path start here.": "Parti da Pré Long (Chorges), a circa 855 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Mareisson. The path keeps roughly level to Mareisson, at about 877 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Mareisson. Il percorso resta più o meno in quota fino a Mareisson, a circa 877 m. Torna per la stessa via.",
   "The waymarked path signs at Pré Long; Mareisson; back the same way.": "Segnavia del sentiero segnato a Pré Long; Mareisson; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old railway viaduct at Pralong, near the walk": "Il vecchio viadotto ferroviario di Pralong, vicino al percorso"
 });

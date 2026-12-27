@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Le Verney, Orelle, where the waymarked path starts": "Le Verney, Orelle, dove parte il sentiero segnato",
-  "Route map of Chapelle de la Turraz from Le Verney: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Verney alla Chapelle de la Turraz: il tracciato e la salita, disegnati da ORMA",
+  "A pale church spire among yellow and brown trees, against a dark wooded slope": "La guglia chiara di una chiesa tra alberi gialli e marroni, contro un versante boscoso scuro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Verney (Orelle), at about 1,247 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Verney (Orelle), a circa 1.247 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Rossillon to Chapelle de la Turraz. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Rossillon fino alla Chapelle de la Turraz. Torna per la stessa via.",
   "The waymarked path signs at Le Verney; Rossillon; Chapelle de la Turraz; back the same way.": "Segnavia del sentiero segnato a Le Verney; Rossillon; Chapelle de la Turraz; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Sainte-Marguerite at Orelle in autumn, near the walk": "La chiesa di Sainte-Marguerite a Orelle in autunno, vicino al percorso"
 });

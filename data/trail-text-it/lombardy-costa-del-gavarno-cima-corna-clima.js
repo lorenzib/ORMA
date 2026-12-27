@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Costa del Gavarno, Scanzorosciate, where waymarked path AC starts": "Costa del Gavarno, Scanzorosciate, dove parte il sentiero AC",
-  "Route map of Cima Corna Clima from Costa del Gavarno: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Costa del Gavarno alla Cima Corna Clima: il tracciato e la salita, disegnati da ORMA",
+  "A wooded hill with houses and terraces, with a snowy mountain far behind": "Una collina boscosa con case e terrazzamenti, con una montagna innevata in lontananza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Costa del Gavarno (Scanzorosciate), at about 490 m. The red and white signs for waymarked path AC start here.": "Parti dalla Costa del Gavarno (Scanzorosciate), a circa 490 m. Qui partono i segnavia bianco-rossi del sentiero AC.",
   "Follow the signs for waymarked path AC past Valpredina, Rifugio Santa Maria di Misma and Santa Maria di Misma to Cima Corna Clima. Come back the same way.": "Segui i segnavia del sentiero AC passando per Valpredina, Rifugio Santa Maria di Misma e Santa Maria di Misma fino alla Cima Corna Clima. Torna per la stessa via.",
   "Waymarked path AC signs at Costa del Gavarno; Valpredina; Rifugio Santa Maria di Misma; Santa Maria di Misma; Cima Corna Clima; back the same way.": "Segnavia del sentiero AC alla Costa del Gavarno; Valpredina; Rifugio Santa Maria di Misma; Santa Maria di Misma; Cima Corna Clima; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Bastia seen from Tribulina, near the walk": "Il Monte Bastia visto da Tribulina, vicino al percorso"
 });

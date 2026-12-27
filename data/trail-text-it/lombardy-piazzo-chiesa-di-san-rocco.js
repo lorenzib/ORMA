@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 17% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Piazzo, Albino, where CAI path 515 starts": "Piazzo, Albino, dove parte il sentiero CAI 515",
-  "Route map of Chiesa di San Rocco from Piazzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazzo alla Chiesa di San Rocco: il tracciato e la salita, disegnati da ORMA",
+  "A pale track over a dry meadow above a wide mountain village": "Una pista chiara su un prato secco sopra un ampio paese di montagna",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Piazzo (Albino), at about 387 m. The red and white signs for CAI path 515 start here.": "Parti da Piazzo (Albino), a circa 387 m. Qui partono i segnavia bianco-rossi del sentiero CAI 515.",
   "Follow the signs for CAI path 515 past Pian della Loera to Chiesa di San Rocco. Come back the same way.": "Segui i segnavia del sentiero CAI 515 passando per Pian della Loera fino alla Chiesa di San Rocco. Torna per la stessa via.",
   "CAI path 515 signs at Piazzo; Pian della Loera; Chiesa di San Rocco; back the same way.": "Segnavia del sentiero CAI 515 a Piazzo; Pian della Loera; Chiesa di San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Selvino seen from Monte Purito, near the walk": "Selvino vista dal Monte Purito, vicino al percorso"
 });
