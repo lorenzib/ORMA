@@ -11271,16 +11271,16 @@ function breedInsights(name){
         todayStops.push(item('conditions.heat.stop', `It reaches ${vars.max} °C during the walk, too hot to walk this dog.`,
           vars, dog.heatSensitive && heatC < HEAT_BANDS.most[0][0] ? 'conditions.heat.stop.sensitive' : 'conditions.heat.stop'));
       }else if(dayHeat.points >= 25){
-        heatCharges.push([dayHeat.points, item('conditions.heat.high', dog.heatSensitive
+        penalise(dayHeat.points, item('conditions.heat.high', dog.heatSensitive
           ? 'Current heat conditions are high-risk for this heat-sensitive dog.'
           : 'Current heat conditions add material risk.', null,
-        dog.heatSensitive ? 'conditions.heat.high.sensitive' : 'conditions.heat.high')]);
+        dog.heatSensitive ? 'conditions.heat.high.sensitive' : 'conditions.heat.high'));
       }else{
-        heatCharges.push([dayHeat.points, item('conditions.heat.moderate',
+        penalise(dayHeat.points, item('conditions.heat.moderate',
           hotFrom ? `Current conditions add moderate heat load, and it turns hot from ${hotFrom}.`
             : 'Current conditions add moderate heat load.',
           hotFrom ? { hotFrom } : null,
-          hotFrom ? 'conditions.heat.moderate.from' : 'conditions.heat.moderate')]);
+          hotFrom ? 'conditions.heat.moderate.from' : 'conditions.heat.moderate'));
       }
     }
     if(coolDay){

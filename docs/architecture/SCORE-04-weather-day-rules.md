@@ -58,9 +58,9 @@ sits one band higher.
 | 28 to 31 °C | 25, never a strong option | Not recommended today |
 | 32 °C or more | Not recommended today | Not recommended today |
 
-The day's heat, the trail's own heat risk and its shade are one danger, so only
-the largest of the three is charged. On a day whose high stays under 22 °C the
-trail's own two count nothing.
+Of the trail's own heat risk and its shade only the larger is charged, and
+neither on a day whose high stays under 22 °C. The day's heat is charged beside
+them.
 
 Heat-sensitive, from 1.11.0:
 

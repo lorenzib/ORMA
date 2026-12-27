@@ -82,9 +82,9 @@ Current conditions are a separate, timestampable input. Version 1 consumes a
 known, unknown, or omitted heat-risk state.
 
 A route's baseline heat classification never changes merely because today's
-snapshot is cool. Conversely, a hot day adds its own caution; only the largest
-of the route's heat, its shade and the day's heat is charged. Conditions data must carry its observation time in the production
-adapter and must not be described as live after it becomes stale.
+snapshot is cool. Conversely, a hot day adds its own caution, charged beside the
+larger of the route's heat and its shade. Conditions data must carry its
+observation time in the production adapter and must not be described as live after it becomes stale.
 
 Weather and temporary trail state are not silently inferred when conditions
 are omitted. The output says they were not included.

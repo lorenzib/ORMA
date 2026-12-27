@@ -103,10 +103,10 @@ describe('heat, by the hottest hour of the walk', () => {
     expect(outcome(ORDINARY, { dayMaxC: 33, heatRisk: 'low' })).toBe('out');
   });
 
-  test('the trail’s heat, its shade and the day’s heat are one charge, the largest', () => {
+  test('the day’s heat is charged beside the larger of the trail’s heat and its shade', () => {
     const hot = { ...EASY, heatRisk: 'high', shadePercent: 5 };
-    expect(100 - run(hot, { day: { walkMaxC: 29, dayMaxC: 29 } }).score).toBe(25);
-    expect(100 - run(hot, { day: { walkMaxC: 25, dayMaxC: 25 } }).score).toBe(12);
+    expect(100 - run(hot, { day: { walkMaxC: 29, dayMaxC: 29 } }).score).toBe(25 + 12);
+    expect(100 - run(hot, { day: { walkMaxC: 25, dayMaxC: 25 } }).score).toBe(10 + 12);
   });
 
   test.each([

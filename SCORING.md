@@ -30,7 +30,7 @@ Version `1.11.0` (owner, 25 and 27 Dec 2026) gives the mountain and the day a we
 - **Heat** (`HEAT_BANDS`, the Vets Now bands) reads the hottest hour of the walk
   (`walkMaxC`), else the day's high. Most dogs: 24 °C −10; 28 °C −25, never
   strong; 32 °C out. Heat-sensitive: 20 °C −10; 24 °C −25, never strong; 28 °C
-  out. Only the largest of the trail's heat, its shade and the day's heat counts.
+  out. The day's heat counts beside the larger of the trail's own heat and shade.
 - **Cold** (`COLD_BANDS`) reads the coldest "feels like" of the walk. Hardy:
   −10 °C note; −15 °C −10. Most: 0 °C note; −10 °C −10; −15 °C −25, never
   strong. Sensitive: 5 °C note; 0 °C −10; −10 °C −25, never strong; −15 °C out.
@@ -53,9 +53,9 @@ Version `1.11.0` (owner, 25 and 27 Dec 2026) gives the mountain and the day a we
 
 On the 5,220 live walks for an ordinary dog, strong / care / low / ruled out
 moves (1.10.0 to 1.11.0): July with no forecast 3452/1671/97/0 to
-1291/3552/377/0; a 14 to 24 °C July day 3452/1671/97/0 to 1335/3590/295/0; a
-20 to 34 °C day 2319/2737/164/0 to 97/1894/2944/285, and for a Golden Retriever
-to 0/373/223/4624; a dry December day 1056/3466/698/0 to 1334/1663/2223/0.
+1291/3552/377/0; a 14 to 24 °C July day 3452/1671/97/0 to 1335/3588/297/0; a
+20 to 34 °C day 2319/2737/164/0 to 47/1505/3383/285, and for a Golden Retriever
+to 0/216/380/4624; a dry December day 1056/3466/698/0 to 1334/1663/2223/0.
 
 Version `1.10.0` gave dogs with a limit fairer steepness. A trail's terrain
 rank is its steepest grade anywhere, so one short steep step marked a whole
