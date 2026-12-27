@@ -9,7 +9,7 @@ const adapters = require('./scoring/recommendation-adapters-v1.js');
 const page = fs.readFileSync('how-scoring-works.html', 'utf8');
 const [english, italian] = page.slice(page.indexOf('<div data-lang-block="en">'), page.indexOf('<footer'))
   .split('<div data-lang-block="it" hidden>');
-const factors = block => [...block.match(/<ul class="sc-list sc-factors">([\s\S]*?)<\/ul>/)[1]
+const factors = block => [...[...block.matchAll(/<ul class="sc-list sc-(?:factors|feels)">([\s\S]*?)<\/ul>/g)].map(match => match[1]).join('')
   .matchAll(/<li><b>([^<]*)<\/b><span>([^<]*)<\/span>/g)].map(match => ({ name: match[1], text: match[2] }));
 const textOf = (block, name) => (factors(block).find(factor => factor.name === name) || {}).text;
 
@@ -80,6 +80,48 @@ test('it says which answers do not count, while live records cannot use them', (
   ['livestockPresence', 'wildlifePresence', 'sightlines', 'roadProximity', 'crowding']
     .forEach(key => expect(live.suitability[key]).toBe('unknown'));
   expect(live.metrics.durationMinutes).toBeNull();
-  expect(english).toContain('do not change the score yet');
-  expect(italian).toContain('non cambiano ancora il punteggio');
+  expect(english).toContain('do not change the match yet');
+  expect(italian).toContain('non cambiano ancora la compatibilità');
+});
+
+describe('the day and the dog, as the page words them', () => {
+  const steady = { fitness: 'moderate', ageYears: 4, weightKg: 20 };
+  const day = (conditions, dog = steady) => engine.calculateRecommendation({
+    trail: { metrics: { distanceKm: 4, ascentM: 100, descentM: 100 }, verification: { categories: verified },
+      suitability: { terrainRank: 0, exposure: false, heatRisk: 'low', shadePercent: 70, surfaceHazards: [], dogAccess: { status: 'allowed' } } },
+    dog, currentConditions: { status: 'known', heatRisk: 'low', dayMaxC: 15, ...conditions } });
+  const out = (conditions, dog) => day(conditions, dog).category === 'not-recommended-today';
+  const costs = (conditions, dog = steady) => day(conditions, dog).score < day({}, dog).score;
+  const feelsHeat = { ...steady, conditions: ['heat'] };
+  const small = { ...steady, weightKg: 4 };
+
+  test('heat: the four temperatures', () => {
+    const heat = (degrees, dog) => [costs({ walkMaxC: degrees - 1 }, dog), costs({ walkMaxC: degrees }, dog)];
+    expect(heat(24, steady)).toEqual([false, true]);
+    expect(heat(20, feelsHeat)).toEqual([false, true]);
+    expect([out({ walkMaxC: 31 }), out({ walkMaxC: 32 }), out({ walkMaxC: 27 }, feelsHeat), out({ walkMaxC: 28 }, feelsHeat)]).toEqual([false, true, false, true]);
+    [textOf(english, 'Heat'), textOf(italian, 'Caldo')].forEach(text => ['24 °C', '32 °C', '20 °C', '28 °C'].forEach(degrees => expect(text).toContain(degrees)));
+  });
+
+  test('cold: freezing, −10 and −15', () => {
+    const cold = (feelsLikeMinC, dog) => costs({ feelsLikeMinC, dayMaxC: 3 }, dog);
+    expect([cold(-9), cold(-10), cold(1, small), cold(0, small)]).toEqual([false, true, false, true]);
+    expect([out({ feelsLikeMinC: -15 }), out({ feelsLikeMinC: -14 }, small), out({ feelsLikeMinC: -15 }, small)]).toEqual([false, false, true]);
+    [textOf(english, 'Cold'), textOf(italian, 'Freddo')].forEach(text => ['−10 °C', '−15 °C'].forEach(degrees => expect(text).toContain(degrees)));
+  });
+
+  test('storms rule the day out; rain does not', () => {
+    expect(out({ storm: true })).toBe(true);
+    expect(costs({ rainMm: 20 })).toBe(false);
+    expect(textOf(english, 'Storms')).toContain('not recommended today');
+  });
+
+  test('who feels the heat and the cold', () => {
+    [{ ageYears: 0.5 }, { ageYears: 12 }, { weightKg: 50 }, { conditions: ['cardiac'] }, { conditions: ['breathing'] }, { conditions: ['overweight'] }]
+      .forEach(dog => expect(out({ walkMaxC: 28 }, { ...steady, ...dog })).toBe(true));
+    [{ ageYears: 0.5 }, { ageYears: 11 }, { weightKg: 4.9 }, { conditions: ['underweight'] }, { traits: { thinCoat: true } }]
+      .forEach(dog => expect(out({ feelsLikeMinC: -15 }, { ...steady, ...dog })).toBe(true));
+    expect(textOf(english, 'Feels the heat')).toMatch(/12 and over or 50 kg/);
+    expect(textOf(english, 'Feels the cold')).toMatch(/under 5 kg.*11 and over/);
+  });
 });
