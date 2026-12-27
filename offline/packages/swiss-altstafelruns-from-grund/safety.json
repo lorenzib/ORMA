@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-altstafelruns-from-grund",
+  "generatedAt": "2026-12-27T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.1,
+    "ascentM": 436,
+    "highestPointM": 1256,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 46.979255,
+    "lng": 9.156542,
+    "label": "Grund, Glarus Süd, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "There are about 440 m between the lowest and highest point: take the way down slowly to spare your dog’s paws.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-27",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Altstafelruns from Grund": "Da Grund ad Altstafelruns",
+    "Grund, Glarus Süd, where the waymarks start": "Grund, Glarus Süd, dove partono i segnavia",
+    "There are about 440 m between the lowest and highest point: take the way down slowly to spare your dog’s paws.": "Tra il punto più basso e il più alto ci sono circa 440 m: scendi con calma per proteggere le zampe del cane."
+  }
+}

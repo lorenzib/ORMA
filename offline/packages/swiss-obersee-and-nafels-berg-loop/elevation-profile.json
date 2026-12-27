@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-obersee-and-nafels-berg-loop",
+  "distanceKm": 10.5,
+  "ascentM": 552,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 999
+    },
+    {
+      "km": 0.8,
+      "elev": 1137
+    },
+    {
+      "km": 1.6,
+      "elev": 1159
+    },
+    {
+      "km": 2.4,
+      "elev": 1220
+    },
+    {
+      "km": 3.2,
+      "elev": 1443
+    },
+    {
+      "km": 3.5,
+      "elev": 1468
+    },
+    {
+      "km": 4,
+      "elev": 1439
+    },
+    {
+      "km": 4.8,
+      "elev": 1396
+    },
+    {
+      "km": 5.5,
+      "elev": 1356
+    },
+    {
+      "km": 6.3,
+      "elev": 1319
+    },
+    {
+      "km": 7.1,
+      "elev": 1211
+    },
+    {
+      "km": 7.9,
+      "elev": 1048
+    },
+    {
+      "km": 8.7,
+      "elev": 1001
+    },
+    {
+      "km": 9.2,
+      "elev": 992
+    },
+    {
+      "km": 9.5,
+      "elev": 1021
+    },
+    {
+      "km": 10.3,
+      "elev": 1025
+    },
+    {
+      "km": 10.5,
+      "elev": 999
+    }
+  ]
+}

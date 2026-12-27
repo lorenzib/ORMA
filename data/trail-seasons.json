@@ -62726,6 +62726,46 @@
         "highPoint": 1617
       }
     },
+    "swiss-alphutte-tritt-from-grund": {
+      "highPoint": 1578,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildlife rest zone Scheidegg, 15 December to 15 June (wildruhezonen.ch)",
+          "url": "https://www.wildruhezonen.ch/",
+          "accessedAt": "2026-12-26"
+        }
+      }
+    },
+    "swiss-altstafelruns-from-grund": {
+      "highPoint": 1256,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1256
+      }
+    },
+    "swiss-anzegg-from-luthern-bad": {
+      "highPoint": 1024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1024
+      }
+    },
     "swiss-ardeve-from-grugnay": {
       "highPoint": 1454,
       "snow": {
@@ -62738,6 +62778,23 @@
         "highPoint": 1454
       }
     },
+    "swiss-arosa-and-ochsenalp-loop": {
+      "highPoint": 2135,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildlife rest zone Arlenwald and Enthalbwald, 20 December to 15 April (wildruhezonen.ch)",
+          "url": "https://www.wildruhezonen.ch/",
+          "accessedAt": "2026-12-26"
+        }
+      }
+    },
     "swiss-bemont-from-bovernier": {
       "highPoint": 849,
       "snow": {
@@ -62748,6 +62805,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 849
+      }
+    },
+    "swiss-bergli-unter-stafel-from-chnu": {
+      "highPoint": 1366,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1366
       }
     },
     "swiss-bovine-from-plan-de-lau": {
@@ -62791,6 +62860,18 @@
         "highPoint": 1495
       }
     },
+    "swiss-chanzelsagen-from-hubeli": {
+      "highPoint": 910,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 910
+      }
+    },
     "swiss-chemin-dessous-from-martigny": {
       "highPoint": 774,
       "snow": {
@@ -62801,6 +62882,54 @@
         ],
         "likelihood": "occasional",
         "highPoint": 774
+      }
+    },
+    "swiss-chlustalden-from-richisau": {
+      "highPoint": 1174,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1174
+      }
+    },
+    "swiss-chlustalden-from-steppelbrucke": {
+      "highPoint": 1068,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1068
+      }
+    },
+    "swiss-chraje-from-eigenthal": {
+      "highPoint": 1014,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1014
+      }
+    },
+    "swiss-chreuelberg-from-mattlaui": {
+      "highPoint": 1331,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1331
       }
     },
     "swiss-coude-du-rhone-from-dorenaz": {
@@ -62815,6 +62944,30 @@
         "highPoint": 462
       }
     },
+    "swiss-crestasee-conn-and-caumasee-loop": {
+      "highPoint": 1265,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1265
+      }
+    },
+    "swiss-dachli-from-krabel": {
+      "highPoint": 920,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 920
+      }
+    },
     "swiss-durnand-bemont-from-le-borgeaud": {
       "highPoint": 850,
       "snow": {
@@ -62825,6 +62978,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 850
+      }
+    },
+    "swiss-euschblanggen-from-chnu": {
+      "highPoint": 1380,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1380
       }
     },
     "swiss-giw-gibidum-lake-loop": {
@@ -62841,6 +63006,94 @@
         ],
         "likelihood": "likely",
         "highPoint": 2300
+      }
+    },
+    "swiss-gmeinalp-from-holl": {
+      "highPoint": 1003,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1003
+      }
+    },
+    "swiss-grappli-from-obersee": {
+      "highPoint": 1360,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1360
+      }
+    },
+    "swiss-gubel-from-brulaui": {
+      "highPoint": 1330,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "SchweizMobil trail closures: the Fätschbach bridge is closed from 2 November to 30 April",
+          "url": "https://schweizmobil.ch/",
+          "accessedAt": "2026-12-26"
+        }
+      }
+    },
+    "swiss-habergschwand-from-fronalp": {
+      "highPoint": 1437,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildlife rest zone Mittler Nüen, 21 December to 30 June (wildruhezonen.ch)",
+          "url": "https://www.wildruhezonen.ch/",
+          "accessedAt": "2026-12-26"
+        }
+      }
+    },
+    "swiss-hinter-saggberg-from-weiden": {
+      "highPoint": 1069,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "SchweizMobil trail closures: the south shore path of the Klöntalersee is closed in winter",
+          "url": "https://schweizmobil.ch/",
+          "accessedAt": "2026-12-26"
+        }
+      }
+    },
+    "swiss-huttenberge-from-walenguflen": {
+      "highPoint": 1031,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1031
       }
     },
     "swiss-la-crevasse-from-col-des-planches": {
@@ -62867,6 +63120,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 912
+      }
+    },
+    "swiss-landwasserviadukt-from-alvaneu-bad": {
+      "highPoint": 1054,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1054
+      }
+    },
+    "swiss-leidboden-from-davos-wiesen": {
+      "highPoint": 1219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1219
       }
     },
     "swiss-les-avants-narcissus-path": {
@@ -62908,6 +63185,59 @@
         "highPoint": 1955
       }
     },
+    "swiss-menzberg-from-gutenegg": {
+      "highPoint": 1015,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1015
+      }
+    },
+    "swiss-ober-murtschen-from-merlen": {
+      "highPoint": 1730,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildlife rest zone Mürtschen and Murgtal, from 15 December to 30 April or the end of the ski season (wildruhezonen.ch)",
+          "url": "https://www.wildruhezonen.ch/",
+          "accessedAt": "2026-12-26"
+        }
+      }
+    },
+    "swiss-obersee-and-nafels-berg-loop": {
+      "highPoint": 1468,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1468
+      }
+    },
+    "swiss-obstock-from-facht": {
+      "highPoint": 902,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 902
+      }
+    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "highPoint": 832,
       "snow": {
@@ -62930,6 +63260,36 @@
         ],
         "likelihood": "possible",
         "highPoint": 1283
+      }
+    },
+    "swiss-plaun-sulla-sesa-from-alvaneu-dorf": {
+      "highPoint": 1523,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildlife rest zone Got Davains, 20 December to 30 April (wildruhezonen.ch)",
+          "url": "https://www.wildruhezonen.ch/",
+          "accessedAt": "2026-12-26"
+        }
+      }
+    },
+    "swiss-riom-from-lai-barnagn": {
+      "highPoint": 1258,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1258
       }
     },
     "swiss-saillon-from-la-cleusette": {
@@ -62968,6 +63328,44 @@
         "highPoint": 986
       }
     },
+    "swiss-schonboden-from-davos-wiesen": {
+      "highPoint": 1254,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1254
+      }
+    },
+    "swiss-schwandi-from-matt": {
+      "highPoint": 935,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 935
+      }
+    },
+    "swiss-schwandi-from-rigi-staffel": {
+      "highPoint": 1656,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1656
+      }
+    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "highPoint": 746,
       "snow": {
@@ -62978,6 +63376,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 746
+      }
+    },
+    "swiss-turliboden-from-moos": {
+      "highPoint": 1552,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1552
       }
     },
     "swiss-turtmanntal-gruben-holustei-loop": {
@@ -62996,6 +63406,18 @@
         "highPoint": 2352
       }
     },
+    "swiss-wildspitz-from-halsegg": {
+      "highPoint": 1555,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1555
+      }
+    },
     "swiss-wysswasser-path-from-fiesch": {
       "highPoint": 1115,
       "snow": {
@@ -63006,6 +63428,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1115
+      }
+    },
+    "swiss-zinols-from-surava": {
+      "highPoint": 965,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 965
       }
     },
     "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {

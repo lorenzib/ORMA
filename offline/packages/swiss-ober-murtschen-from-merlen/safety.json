@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-ober-murtschen-from-merlen",
+  "generatedAt": "2026-12-27T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 603,
+    "highestPointM": 1730,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 47.069552,
+    "lng": 9.198479,
+    "label": "Merlen, Quarten, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Almost the whole walk is on mountain path (grade T2), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-27",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ober Mürtschen from Merlen": "Da Merlen a Ober Mürtschen",
+    "Merlen, Quarten, where the waymarks start": "Merlen, Quarten, dove partono i segnavia",
+    "Almost the whole walk is on mountain path (grade T2), steep or rough in places: sure feet needed.": "Quasi tutto il percorso è su sentiero di montagna (grado T2), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

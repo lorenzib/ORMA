@@ -1162,8 +1162,10 @@ describe('the existing-site verification boundary',()=>{
     // northern and central Apennines (Apennines OSM batch 7).
     // Then 5220 and 5218 with Ligurian walks on the waymarked paths of the
     // regional path register.
-    expect(catalogue).toHaveLength(5220);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5218);
+    // Then 5253 and 5251 with 33 waymarked walks in northern Switzerland
+    // (Swiss north batch 1).
+    expect(catalogue).toHaveLength(5253);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5251);
   });
 
   test('requires the artwork the public trail page needs',()=>{

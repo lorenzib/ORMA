@@ -400887,6 +400887,2247 @@
       ],
       startPoint: { lat: 44.23621, lng: 8.113802, label: "Calizzano, where path 362 starts" },
       desc: "A loop on path 362 from Calizzano, through the woods and open slopes of the upper Val Bormida: 1.8 km with 128 m of climb, about 55 min."
+    },
+    'swiss-ober-murtschen-from-merlen': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Merlen – Ober Mürtschen”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Quarten and Glarus Nord (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; 11.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 943054, operator Verein Glarner Wanderwege), 5.6 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,126–1,722 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 36%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Murgtal",
+      distance: 11.2,
+      elevation: 603,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Merlen to Ober Mürtschen (5.6 km). ORMA walks it there and back on the same path: 11.2 km with 603 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Merlen (Quarten), at about 1,141 m; there is a car park nearby. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Gsponbachfall and Mürtschenalp to Ober Mürtschen. Come back the same way.",
+        "switches": "Waymarks at Merlen; Gsponbachfall; Mürtschenalp; Ober Mürtschen; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 943054 (relation 943054), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/943054",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Mürtschenstock above the pastures of Mürtschenalp (PantaRhei on Wikimedia Commons, CC BY-SA 4.0), 2020-06-20 17:38:21, 325 m from the line.",
+        route: "Official one-way walk of 5.6 km from Merlen, Quarten, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Merlen to Ober Mürtschen, about 5.6 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 5.6 km from Merlen (about 1,141 m) to Ober Mürtschen (about 1,722 m). There and back on the same path: 11.2 km with 603 m of climb in all, about 4 h 35, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 943054 (relation 943054): OpenStreetMap hiking route 943054 · from Merlen · to Ober Mürtschen · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "Kanton St. Gallen, dog law sGS 456.1 art. 8–10 (1 January 2020): a lead when the dog cannot otherwise be controlled.",
+          "Binding wildlife rest zone Mürtschen and Murgtal, from 15 December to 30 April or the end of the ski season (wildlife rest zone layer on geo.admin.ch, read 26 December 2026).",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Almost the whole walk is on mountain path (grade T2), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Murgtal): from Merlen (about 1,141 m) it climbs through woods and clearings past Gsponbachfall and Mürtschenalp to Ober Mürtschen (about 1,722 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. In St. Gallen, a lead is required whenever you cannot otherwise control your dog. Two wildlife rest zones lie on the way. Murgtal is closed to everyone from 15 December to the end of the ski season. In Mürtschen, stay on the marked paths with your dog on a lead from 21 December to 30 April.",
+      tips: "Start at Merlen: 5.6 km and about 591 m up to Ober Mürtschen, then the same way back, about 4 h 35 in all, measured by ORMA. The top is at about 1,722 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 943054: Merlen – Ober Mürtschen (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/943054" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "Kanton St. Gallen: law collection (sGS 456.1)", url: "https://www.gesetzessammlung.sg.ch/" },
+        { label: "Swiss wildlife rest zones", url: "https://www.wildruhezonen.ch/" },
+        { label: "OpenStreetMap hiking route (relation 943054), the waymarked line", url: "https://www.openstreetmap.org/relation/943054" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.069552, lng: 9.198479, label: "Merlen, Quarten, where the waymarks start" },
+      desc: "The waymarked path from Merlen up through woods and clearings past Gsponbachfall and Mürtschenalp to Ober Mürtschen, and back the same way: 11.2 km there and back with 603 m of climb, about 4 h 35."
+    },
+    'swiss-anzegg-from-luthern-bad': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Luthernbad - Änzegg”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Luthern (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 2%; no T2. The line is OSM hiking route (relation 3589323, operator Luzerner Wanderwege), 2.5 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 872–1,023 m; DIN 33466). Start checked on the official map: official stop Luthern Bad, Dreilindenplatz, 18 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 42%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Napf – Luthern",
+      distance: 5,
+      elevation: 166,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Luthern Bad to Änzegg (2.5 km). ORMA walks it there and back on the same path: 5.0 km with 166 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Luthern Bad (Luthern), at about 876 m; there is a car park nearby. The bus stop “Luthern Bad, Dreilindenplatz” is here. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Ober-Niespel to Änzegg. Come back the same way.",
+        "switches": "Waymarks at Luthern Bad; Ober-Niespel; Änzegg; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 3589323 (relation 3589323), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3589323",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The wooden footbridge over the Luthern at Badneuhaus, near the start (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2023-09-02 15:57:27, 412 m from the line.",
+        route: "Official one-way walk of 2.5 km from Luthern Bad, Luthern, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Luthern Bad to Änzegg, about 2.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.5 km from Luthern Bad (about 876 m) to Änzegg (about 1,022 m). There and back on the same path: 5.0 km with 166 m of climb in all, about 1 h 40, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 3589323 (relation 3589323): OpenStreetMap hiking route 3589323 · name Luthernbad - Änzegg · operator Luzerner Wanderwege",
+          "Kanton Luzern, hunting ordinance SRL 725a § 27: a lead in forest and within 50 m of its edge from 1 April to 31 July. No commune rule was found; one probably exists.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["There are about 150 m between the lowest and highest point: take the way down slowly to spare your dog’s paws"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Luthern valley): from Luthern Bad (about 876 m) it climbs through woods and clearings past Ober-Niespel to Änzegg (about 1,022 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Lucerne, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July.",
+      tips: "Start at Luthern Bad: 2.5 km and about 156 m up to Änzegg, then the same way back, about 1 h 40 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 3589323: Luthernbad - Änzegg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3589323" },
+        { label: "Kanton Luzern: law collection (SRL 725a)", url: "https://srl.lu.ch/" },
+        { label: "OpenStreetMap hiking route (relation 3589323), the waymarked line", url: "https://www.openstreetmap.org/relation/3589323" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.027124, lng: 7.925284, label: "Luthern Bad, Luthern, where the waymarks start" },
+      desc: "The waymarked path from Luthern Bad up through woods and clearings past Ober-Niespel to Änzegg, and back the same way: 5.0 km there and back with 166 m of climb, about 1 h 40."
+    },
+    'swiss-gmeinalp-from-holl': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Hapfig - Paradisli”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Hergiswil bei Willisau (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 7%; no T2. The line is OSM hiking route (relation 3808649, operator Luzerner Wanderwege), 2.8 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 775–1,010 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 61%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Napf – Hergiswil",
+      distance: 5.6,
+      elevation: 233,
+      hours: '2.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Höll to Gmeinalp (2.8 km). ORMA walks it there and back on the same path: 5.6 km with 233 m of climb, about 2 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Höll (Hergiswil bei Willisau), at about 775 m; there is a car park nearby. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks to Gmeinalp. The path climbs about 240 m to Gmeinalp, at about 1,010 m. Come back the same way.",
+        "switches": "Waymarks at Höll; Gmeinalp; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 3808649 (relation 3808649), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3808649",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Enziwigger stream under the Waldegg bridge, near the start (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2021-08-11 11:21:30, 12 m from the line.",
+        route: "Official one-way walk of 2.8 km from Höll, Hergiswil bei Willisau, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Höll to Gmeinalp, about 2.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.8 km from Höll (about 775 m) to Gmeinalp (about 1,010 m). There and back on the same path: 5.6 km with 233 m of climb in all, about 2 h, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 3808649 (relation 3808649): OpenStreetMap hiking route 3808649 · name Hapfig - Paradisli · operator Luzerner Wanderwege",
+          "Kanton Luzern, hunting ordinance SRL 725a § 27: a lead in forest and within 50 m of its edge from 1 April to 31 July. No commune rule was found; one probably exists.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["There are about 240 m between the lowest and highest point: take the way down slowly to spare your dog’s paws"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Enziwigger valley): from Höll (about 775 m) it climbs through the woods to Gmeinalp (about 1,010 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Lucerne, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July.",
+      tips: "Start at Höll: 2.8 km and about 233 m up to Gmeinalp, then the same way back, about 2 h in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 3808649: Hapfig - Paradisli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3808649" },
+        { label: "Kanton Luzern: law collection (SRL 725a)", url: "https://srl.lu.ch/" },
+        { label: "OpenStreetMap hiking route (relation 3808649), the waymarked line", url: "https://www.openstreetmap.org/relation/3808649" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.042521, lng: 7.957122, label: "Höll, Hergiswil bei Willisau, where the waymarks start" },
+      desc: "The waymarked path from Höll up through the woods to Gmeinalp, and back the same way: 5.6 km there and back with 233 m of climb, about 2 h."
+    },
+    'swiss-alphutte-tritt-from-grund': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Tritthütte - Cholstrasse”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Emmetten (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 2%; 1.2 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 3914238, operator Schwyzer Wanderwege), 4.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 995–1,571 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 38%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Emmetten – Niederbauen",
+      distance: 8.7,
+      elevation: 596,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Grund to Alphütte Tritt (4.3 km). ORMA walks it there and back on the same path: 8.7 km with 596 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Grund (Emmetten), at about 995 m; there is a car park nearby. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Unterst Hütte to Alphütte Tritt. Come back the same way.",
+        "switches": "Waymarks at Grund; Unterst Hütte; Alphütte Tritt; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 3914238 (relation 3914238), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3914238",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Pastures and rock ridges on the Niederbauen side of the Choltal (Arkelin on Wikimedia Commons, CC BY 4.0), 2024-08-11, 2 m from the line.",
+        route: "Official one-way walk of 4.3 km from Grund, Emmetten, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Grund to Alphütte Tritt, about 4.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 4.3 km from Grund (about 995 m) to Alphütte Tritt (about 1,571 m). There and back on the same path: 8.7 km with 596 m of climb in all, about 4 h 15, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 3914238 (relation 3914238): OpenStreetMap hiking route 3914238 · name Tritthütte - Cholstrasse · operator Schwyzer Wanderwege",
+          "Kanton Nidwalden, Biotopschutzverordnung NG 332.11 § 5 para. 2 (as at 1 September 2023): dogs on a lead in protected moors and dry sites, all year; the list names Hohberg-Scheidegg-Seeliboden in Emmetten. Hundegesetz NG 826.3 art. 4 and 7: no dogs loose without supervision; a lead on school and sports grounds.",
+          "Gemeinde Emmetten: its rule list could not be read; a dog rule probably exists.",
+          "Binding wildlife rest zone Scheidegg, 15 December to 15 June (wildlife rest zone layer on geo.admin.ch, read 26 December 2026).",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.2 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Choltal): from Grund (about 995 m) it climbs through woods and clearings past Unterst Hütte to Alphütte Tritt (about 1,571 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Nidwalden, dogs must be on a lead in protected moors, including those at Hohberg and Scheidegg on this walk. The Scheidegg wildlife rest zone on the way is closed to everyone from 15 December to 15 June.",
+      tips: "Start at Grund: 4.3 km and about 585 m up to Alphütte Tritt, then the same way back, about 4 h 15 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 3914238: Tritthütte - Cholstrasse (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3914238" },
+        { label: "Kanton Nidwalden: law collection (NG 332.11, NG 826.3)", url: "https://gesetze.nw.ch/" },
+        { label: "Swiss wildlife rest zones", url: "https://www.wildruhezonen.ch/" },
+        { label: "OpenStreetMap hiking route (relation 3914238), the waymarked line", url: "https://www.openstreetmap.org/relation/3914238" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.935266, lng: 8.512724, label: "Grund, Emmetten, where the waymarks start" },
+      desc: "The waymarked path from Grund up through woods and clearings past Unterst Hütte to Alphütte Tritt, and back the same way: 8.7 km there and back with 596 m of climb, about 4 h 15."
+    },
+    'swiss-wildspitz-from-halsegg': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Halsegg - Wildspitz”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Sattel, Steinerberg and Unterägeri (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 12%; 2.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 4835842, operator Zuger Wanderwege), 2.4 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,321–1,569 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 32%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rossberg – Wildspitz",
+      distance: 4.9,
+      elevation: 327,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Halsegg to Wildspitz (2.4 km). ORMA walks it there and back on the same path: 4.9 km with 327 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Halsegg (Sattel), at about 1,321 m; there is a car park nearby. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Langmatt to Wildspitz. Come back the same way.",
+        "switches": "Waymarks at Halsegg; Langmatt; Wildspitz; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 4835842 (relation 4835842), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4835842",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view south from the slopes of the Wildspitz (part of a wider panorama) (Björn S. on Wikimedia Commons, CC BY-SA 3.0), Taken on 18 May 2014, 3 m from the line.",
+        route: "Official one-way walk of 2.4 km from Halsegg, Sattel, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Halsegg to Wildspitz, about 2.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.4 km from Halsegg (about 1,321 m) to Wildspitz (about 1,564 m). There and back on the same path: 4.9 km with 327 m of climb in all, about 2 h 20, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 4835842 (relation 4835842): OpenStreetMap hiking route 4835842 · name Halsegg - Wildspitz · from Halsegg · to Wildspitz · operator Zuger Wanderwege",
+          "Kanton Schwyz, SRSZ 546.100 § 2: a lead on public paths and roads, all year. No commune rule was found; one probably exists.",
+          "Kanton Zug, forest law BGS 931.1 as revised on 24 November 2024: a lead in forest and at its edge from 1 April to 31 July; Unterägeri dog regulation (1 January 2024) art. 3–4: the same months.",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 32,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.8 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Rossberg): from Halsegg (about 1,321 m) it climbs through woods and clearings past Langmatt to Wildspitz (about 1,564 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Schwyz, dogs must be on a lead on public paths and roads all year. In Zug, dogs must be on a lead in woods and along their edges from 1 April to 31 July.",
+      tips: "Start at Halsegg: 2.4 km and about 284 m up to Wildspitz, then the same way back, about 2 h 20 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 4835842: Halsegg - Wildspitz (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4835842" },
+        { label: "Kanton Schwyz: law collection (SRSZ 546.100)", url: "https://www.sz.ch/" },
+        { label: "Kanton Zug: law collection (BGS 931.1)", url: "https://bgs.zg.ch/" },
+        { label: "OpenStreetMap hiking route (relation 4835842), the waymarked line", url: "https://www.openstreetmap.org/relation/4835842" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.088225, lng: 8.603609, label: "Halsegg, Sattel, where the waymarks start" },
+      desc: "The waymarked path from Halsegg up through woods and clearings past Langmatt to Wildspitz, and back the same way: 4.9 km there and back with 327 m of climb, about 2 h 20."
+    },
+    'swiss-chanzelsagen-from-hubeli': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Chanzelsagen - Hübeli”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Hergiswil bei Willisau (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 16%; no T2. The line is OSM hiking route (relation 6662205, operator Luzerner Wanderwege), 4.1 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 704–911 m; DIN 33466). Start checked on the official map: official stop Hübeli LU, Hintersagi, 3 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 23%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Napf – Hergiswil",
+      distance: 8.2,
+      elevation: 402,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Hübeli to Chanzelsagen (4.1 km). ORMA walks it there and back on the same path: 8.2 km with 402 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Hübeli (Hergiswil bei Willisau), at about 704 m. The bus stop “Hübeli LU, Hintersagi” is here. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Opfersei, Seeblenschür and Ober-Fluh to Chanzelsagen. Come back the same way.",
+        "switches": "Waymarks at Hübeli; Opfersei; Seeblenschür; Ober-Fluh; Chanzelsagen; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 6662205 (relation 6662205), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/6662205",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Sagiacher bridge over the Enziwigger at Hübeli, by the start (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2021-08-11 12:11:17, 9 m from the line.",
+        route: "Official one-way walk of 4.1 km from Hübeli, Hergiswil bei Willisau, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 8.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Hübeli to Chanzelsagen, about 4.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 4.1 km from Hübeli (about 704 m) to Chanzelsagen (about 708 m). There and back on the same path: 8.2 km with 402 m of climb in all, about 3 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 6662205 (relation 6662205): OpenStreetMap hiking route 6662205 · name Chanzelsagen - Hübeli · operator Luzerner Wanderwege",
+          "Kanton Luzern, hunting ordinance SRL 725a § 27: a lead in forest and within 50 m of its edge from 1 April to 31 July. No commune rule was found; one probably exists.",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Enziwigger valley): from Hübeli (about 704 m) it runs across open slopes and pastures past Opfersei, Seeblenschür and Ober-Fluh to Chanzelsagen (about 708 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Lucerne, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July.",
+      tips: "Start at Hübeli: 4.1 km and about 202 m up to Chanzelsagen, then the same way back, about 3 h 10 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 6662205: Chanzelsagen - Hübeli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6662205" },
+        { label: "Kanton Luzern: law collection (SRL 725a)", url: "https://srl.lu.ch/" },
+        { label: "OpenStreetMap hiking route (relation 6662205), the waymarked line", url: "https://www.openstreetmap.org/relation/6662205" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.064406, lng: 7.953087, label: "Hübeli, Hergiswil bei Willisau, where the waymarks start" },
+      desc: "The waymarked path from Hübeli across open slopes and pastures past Opfersei, Seeblenschür and Ober-Fluh to Chanzelsagen, and back the same way: 8.2 km there and back with 402 m of climb, about 3 h 10."
+    },
+    'swiss-menzberg-from-gutenegg': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Menzberg - Gutenegg”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Menznau (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: 300 m on tertiary or bigger roads (under 300 m); lanes 18%; no T2. The line is OSM hiking route (relation 7326144, operator Luzerner Wanderwege), 2.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 897–1,023 m; DIN 33466). Start checked on the official map: official stop Menzberg, Gutenegg, 150 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 22%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Napf – Menzberg",
+      distance: 4.6,
+      elevation: 197,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Gutenegg to Menzberg (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 197 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gutenegg (Menznau), at about 971 m. The bus stop “Menzberg, Gutenegg” is about 150 m away. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Chorb and Ankeschwändi to Menzberg. Come back the same way.",
+        "switches": "Waymarks at Gutenegg; Chorb; Ankeschwändi; Menzberg; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 7326144 (relation 7326144), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7326144",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A sea of fog below Menzberg, with the Alps on the horizon (Dario Stalder on Wikimedia Commons, CC BY-SA 3.0), 30 November 2014, 16:20:48, 0 m from the line.",
+        route: "Official one-way walk of 2.3 km from Gutenegg, Menznau, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Gutenegg to Menzberg, about 2.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.3 km from Gutenegg (about 971 m) to Menzberg (about 1,023 m). There and back on the same path: 4.6 km with 197 m of climb in all, about 1 h 40, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 7326144 (relation 7326144): OpenStreetMap hiking route 7326144 · name Menzberg - Gutenegg · operator Luzerner Wanderwege",
+          "Kanton Luzern, hunting ordinance SRL 725a § 27: a lead in forest and within 50 m of its edge from 1 April to 31 July. No commune rule was found; one probably exists.",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 300 m in all: lead on there"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Napf hills): from Gutenegg (about 971 m) it runs across open slopes and pastures past Chorb and Ankeschwändi to Menzberg (about 1,023 m).",
+      waterDescription: "2 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Lucerne, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July.",
+      tips: "Start at Gutenegg: 2.3 km and about 126 m up to Menzberg, then the same way back, about 1 h 40 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 7326144: Menzberg - Gutenegg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7326144" },
+        { label: "Kanton Luzern: law collection (SRL 725a)", url: "https://srl.lu.ch/" },
+        { label: "OpenStreetMap hiking route (relation 7326144), the waymarked line", url: "https://www.openstreetmap.org/relation/7326144" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.049109, lng: 7.997797, label: "Gutenegg, Menznau, where the waymarks start" },
+      desc: "The waymarked path from Gutenegg across open slopes and pastures past Chorb and Ankeschwändi to Menzberg, and back the same way: 4.6 km there and back with 197 m of climb, about 1 h 40."
+    },
+    'swiss-schwandi-from-rigi-staffel': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Schwändi-Rigi Staffel”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Arth (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 2%; 1.9 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 7749519, operator Schwyzer Wanderwege), 2.4 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,479–1,653 m; DIN 33466). Start reached by the Rigi railway (car-free resort). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 21%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rigi",
+      distance: 4.7,
+      elevation: 281,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Rigi Staffel to Schwändi (2.4 km). ORMA walks it there and back on the same path: 4.7 km with 281 m of climb, about 2 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rigi Staffel (Arth), at about 1,605 m. Rigi Staffel is car-free: come up on the Rigi railway, which stops here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Schwändi. The path drops about 130 m to Schwändi, at about 1,479 m. Come back the same way.",
+        "switches": "Waymarks at Rigi Staffel; Schwändi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 7749519 (relation 7749519), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7749519",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from Rigi Staffel towards the snowy Alps (pyraniton on Wikimedia Commons, CC BY 3.0), Taken on 12 December 2004, 67 m from the line.",
+        route: "Official one-way walk of 2.4 km from Rigi Staffel, Arth, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Rigi Staffel to Schwändi, about 2.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.4 km from Rigi Staffel (about 1,605 m) to Schwändi (about 1,479 m). There and back on the same path: 4.7 km with 281 m of climb in all, about 2 h 05, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 7749519 (relation 7749519): OpenStreetMap hiking route 7749519 · name Schwändi-Rigi Staffel · from Schwändi · to Rigi Staffel · operator Schwyzer Wanderwege",
+          "Kanton Schwyz, SRSZ 546.100 § 2: a lead on public paths and roads, all year. No commune rule was found; one probably exists.",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.9 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Rigi): from Rigi Staffel (about 1,605 m) it drops across open slopes and pastures to Schwändi (about 1,479 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Schwyz, dogs must be on a lead on public paths and roads all year.",
+      tips: "Start at Rigi Staffel: 2.4 km and about 203 m down to Schwändi, then the same way back, about 2 h 05 in all, measured by ORMA. The top is at about 1,653 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 7749519: Schwändi-Rigi Staffel (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7749519" },
+        { label: "Kanton Schwyz: law collection (SRSZ 546.100)", url: "https://www.sz.ch/" },
+        { label: "OpenStreetMap hiking route (relation 7749519), the waymarked line", url: "https://www.openstreetmap.org/relation/7749519" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.053723, lng: 8.474058, label: "Rigi Staffel, Arth, where the waymarks start" },
+      desc: "The waymarked path from Rigi Staffel down across open slopes and pastures to Schwändi, and back the same way: 4.7 km there and back with 281 m of climb, about 2 h 05."
+    },
+    'swiss-dachli-from-krabel': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Dächli-Kräbel”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Arth (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; 3.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 7750813, operator Schwyzer Wanderwege), 1.8 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 764–929 m; DIN 33466). Start checked on the official map: official stop Kräbel, 8 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 80%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rigi – Goldau",
+      distance: 3.6,
+      elevation: 198,
+      hours: '1.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Kräbel to Dächli (1.8 km). ORMA walks it there and back on the same path: 3.6 km with 198 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Kräbel (Arth), at about 764 m; there is a car park nearby. The train stop “Kräbel” is here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Dächli. The path climbs about 170 m to Dächli, at about 929 m. Come back the same way.",
+        "switches": "Waymarks at Kräbel; Dächli; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 7750813 (relation 7750813), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7750813",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Sheep on a meadow at the edge of the woods near Kräbel (Bybbisch94 on Wikimedia Commons, CC BY 4.0), 2024-09-06 10:20:17, 65 m from the line.",
+        route: "Official one-way walk of 1.8 km from Kräbel, Arth, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Kräbel to Dächli, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.8 km from Kräbel (about 764 m) to Dächli (about 929 m). There and back on the same path: 3.6 km with 198 m of climb in all, about 1 h 30, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 7750813 (relation 7750813): OpenStreetMap hiking route 7750813 · name Dächli-Kräbel · from Dächli · to Kräbel · operator Schwyzer Wanderwege",
+          "Kanton Schwyz, SRSZ 546.100 § 2: a lead on public paths and roads, all year. No commune rule was found; one probably exists.",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Almost the whole walk is on mountain path (grade T2), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Rigi): from Kräbel (about 764 m) it climbs through the woods to Dächli (about 929 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Schwyz, dogs must be on a lead on public paths and roads all year.",
+      tips: "Start at Kräbel: 1.8 km and about 180 m up to Dächli, then the same way back, about 1 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 7750813: Dächli-Kräbel (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7750813" },
+        { label: "Kanton Schwyz: law collection (SRSZ 546.100)", url: "https://www.sz.ch/" },
+        { label: "OpenStreetMap hiking route (relation 7750813), the waymarked line", url: "https://www.openstreetmap.org/relation/7750813" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.04013, lng: 8.530243, label: "Kräbel, Arth, where the waymarks start" },
+      desc: "The waymarked path from Kräbel up through the woods to Dächli, and back the same way: 3.6 km there and back with 198 m of climb, about 1 h 30."
+    },
+    'swiss-turliboden-from-moos': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Moos – Türliboden”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 8300061, operator Verein Glarner Wanderwege), 3.6 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,088–1,554 m; DIN 33466). Start checked on the official map: official stop Klöntal, Schwändeli, 260 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 21%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Klöntal",
+      distance: 7.2,
+      elevation: 466,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Moos to Türliboden (3.6 km). ORMA walks it there and back on the same path: 7.2 km with 466 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Moos (Glarus), at about 1,088 m; there is a car park nearby. The bus stop “Klöntal, Schwändeli” is about 250 m away. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Ratlis and Chängel to Türliboden. Come back the same way.",
+        "switches": "Waymarks at Moos; Ratlis; Chängel; Türliboden; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8300061 (relation 8300061), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8300061",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Klöntalersee in winter, seen from the road just below the start (pyraniton on Wikimedia Commons, CC BY 3.0), Taken on 20 December 2003, 165 m from the line.",
+        route: "Official one-way walk of 3.6 km from Moos, Glarus, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Moos to Türliboden, about 3.6 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.6 km from Moos (about 1,088 m) to Türliboden (about 1,554 m). There and back on the same path: 7.2 km with 466 m of climb in all, about 3 h 25, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8300061 (relation 8300061): OpenStreetMap hiking route 8300061 · from Moos · to Türliboden · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Klöntal): from Moos (about 1,088 m) it climbs across open slopes and pastures past Ratlis and Chängel to Türliboden (about 1,554 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Moos: 3.6 km and about 466 m up to Türliboden, then the same way back, about 3 h 25 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 8300061: Moos – Türliboden (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8300061" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8300061), the waymarked line", url: "https://www.openstreetmap.org/relation/8300061" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.027251, lng: 8.921334, label: "Moos, Glarus, where the waymarks start" },
+      desc: "The waymarked path from Moos up across open slopes and pastures past Ratlis and Chängel to Türliboden, and back the same way: 7.2 km there and back with 466 m of climb, about 3 h 25."
+    },
+    'swiss-hinter-saggberg-from-weiden': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Weiden – Hinter Saggberg”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 32%; no T2. The line is OSM hiking route (relation 8300067, operator Verein Glarner Wanderwege), 1.8 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 853–1,053 m; DIN 33466). Start checked on the official map: official stop Klöntal, Rhodannenberg, 247 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 71%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Klöntal",
+      distance: 3.5,
+      elevation: 199,
+      hours: '1.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Weiden to Hinter Saggberg (1.8 km). ORMA walks it there and back on the same path: 3.5 km with 199 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Weiden (Glarus), at about 853 m; there is a car park nearby. The bus stop “Klöntal, Rhodannenberg” is about 250 m away. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks to Hinter Saggberg. The path climbs about 200 m to Hinter Saggberg, at about 1,052 m. Come back the same way.",
+        "switches": "Waymarks at Weiden; Hinter Saggberg; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8300067 (relation 8300067), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8300067",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Klöntalersee through the trees, on the way up from Weiden (Josef Künzli on Wikimedia Commons, CC BY-SA 3.0), Taken on 24 June 2006, 16 m from the line.",
+        route: "Official one-way walk of 1.8 km from Weiden, Glarus, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Weiden to Hinter Saggberg, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.8 km from Weiden (about 853 m) to Hinter Saggberg (about 1,052 m). There and back on the same path: 3.5 km with 199 m of climb in all, about 1 h 30, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8300067 (relation 8300067): OpenStreetMap hiking route 8300067 · from Weiden · to Hinter Saggberg · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 32% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Klöntal): from Weiden (about 853 m) it climbs through the woods to Hinter Saggberg (about 1,052 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Weiden: 1.8 km and about 199 m up to Hinter Saggberg, then the same way back, about 1 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 8300067: Weiden – Hinter Saggberg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8300067" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8300067), the waymarked line", url: "https://www.openstreetmap.org/relation/8300067" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.03433, lng: 9.006938, label: "Weiden, Glarus, where the waymarks start" },
+      desc: "The waymarked path from Weiden up through the woods to Hinter Saggberg, and back the same way: 3.5 km there and back with 199 m of climb, about 1 h 30."
+    },
+    'swiss-plaun-sulla-sesa-from-alvaneu-dorf': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Alvaneu Dorf – Plaun sulla Sesa”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Albula/Alvra (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 23%; 2.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 8335237, operator BAW Bündner Wanderwege), 2.2 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,181–1,514 m; DIN 33466). Start checked on the official map: official stop Alvaneu Dorf, Dorfplatz, 56 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 44%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Albula – Alvaneu",
+      distance: 4.4,
+      elevation: 329,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Alvaneu Dorf to Plaun sulla Sesa (2.2 km). ORMA walks it there and back on the same path: 4.4 km with 329 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Alvaneu Dorf (Albula/Alvra), at about 1,181 m; there is a car park nearby. The bus stop “Alvaneu Dorf, Dorfplatz” is about 50 m away. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Plaun sulla Sesa. The path climbs about 330 m to Plaun sulla Sesa, at about 1,514 m. Come back the same way.",
+        "switches": "Waymarks at Alvaneu Dorf; Plaun sulla Sesa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8335237 (relation 8335237), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8335237",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Alvaneu Dorf and its church, seen from the slope above (Debianux on Wikimedia Commons, CC BY-SA 3.0), 2008-07-23, 42 m from the line.",
+        route: "Official one-way walk of 2.2 km from Alvaneu Dorf, Albula/Alvra, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Alvaneu Dorf to Plaun sulla Sesa, about 2.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.2 km from Alvaneu Dorf (about 1,181 m) to Plaun sulla Sesa (about 1,514 m). There and back on the same path: 4.4 km with 329 m of climb in all, about 2 h 20, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8335237 (relation 8335237): OpenStreetMap hiking route 8335237 · from Alvaneu · to Plaun sulla Sesa · operator BAW Bündner Wanderwege",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Albula/Alvra, Polizeigesetz art. 14 (1 July 2017): no dogs loose without supervision; a lead on school, play and sports grounds, in public parks, in wildlife rest zones and where the commune says so.",
+          "Binding wildlife rest zone Got Davains, 20 December to 30 April (wildlife rest zone layer on geo.admin.ch, read 26 December 2026).",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Albula valley): from Alvaneu Dorf (about 1,181 m) it climbs through woods and clearings to Plaun sulla Sesa (about 1,514 m).",
+      waterDescription: "3 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Albula/Alvra, dogs may not run loose without supervision, and must be on a lead in public parks and wildlife rest zones. From 20 December to 30 April, the Got Davains wildlife rest zone may be crossed only on the marked path.",
+      tips: "Start at Alvaneu Dorf: 2.2 km and about 329 m up to Plaun sulla Sesa, then the same way back, about 2 h 20 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 8335237: Alvaneu Dorf – Plaun sulla Sesa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8335237" },
+        { label: "Swiss wildlife rest zones", url: "https://www.wildruhezonen.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8335237), the waymarked line", url: "https://www.openstreetmap.org/relation/8335237" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.678714, lng: 9.647196, label: "Alvaneu Dorf, Albula/Alvra, where the waymarks start" },
+      desc: "The waymarked path from Alvaneu Dorf up through woods and clearings to Plaun sulla Sesa, and back the same way: 4.4 km there and back with 329 m of climb, about 2 h 20."
+    },
+    'swiss-landwasserviadukt-from-alvaneu-bad': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Alvaneu Bad – Landwasserviadukt”, drawn there and back on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Albula/Alvra, Schmitten (GR) and Bergün Filisur (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 10%; no T2. The line is OSM hiking route (relation 8335331, operator BAW Bündner Wanderwege), 3.1 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 957–1,016 m; DIN 33466). Start checked on the official map: official stop Alvaneu Bad, Dorfplatz, 6 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 19%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Albula – Landwasser",
+      distance: 6.3,
+      elevation: 139,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Alvaneu Bad to Landwasserviadukt (3.1 km). ORMA walks it there and back on the same path: 6.3 km with 139 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Alvaneu Bad (Albula/Alvra), at about 957 m; there is a car park nearby. The bus stop “Alvaneu Bad, Dorfplatz” is here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Landwasserviadukt. The path climbs about 30 m to Landwasserviadukt, at about 990 m. Come back the same way.",
+        "switches": "Waymarks at Alvaneu Bad; Landwasserviadukt; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8335331 (relation 8335331), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8335331",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Landwasser Viaduct from below, at the turning point (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2023-08-19 14:00:28, 3 m from the line.",
+        route: "Official one-way walk of 3.1 km from Alvaneu Bad, Albula/Alvra, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 57 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Alvaneu Bad to Landwasserviadukt, about 3.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.1 km from Alvaneu Bad (about 957 m) to Landwasserviadukt (about 990 m). There and back on the same path: 6.3 km with 139 m of climb in all, about 1 h 55, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8335331 (relation 8335331): OpenStreetMap hiking route 8335331 · from Alvaneu Bad · to Landwasserviadukt · operator BAW Bündner Wanderwege",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Albula/Alvra, Polizeigesetz art. 14 (1 July 2017): no dogs loose without supervision; a lead on school, play and sports grounds, in public parks, in wildlife rest zones and where the commune says so.",
+          "Gemeinde Schmitten (GR): no dog rule found; one probably exists.",
+          "Gemeinde Bergün Filisur, Hundeverordnung: dogs may not run loose without supervision.",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the route is an official mountain trail (white-red-white marks), so it can be steep or narrow: sure feet needed","About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Albula valley): from Alvaneu Bad (about 957 m) it runs across open slopes and pastures to Landwasserviadukt (about 990 m).",
+      waterDescription: "3 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Albula/Alvra, dogs may not run loose without supervision, and must be on a lead in public parks and wildlife rest zones. In Bergün Filisur, dogs may not run loose without supervision.",
+      tips: "Start at Alvaneu Bad: 3.1 km and about 86 m up to Landwasserviadukt, then the same way back, about 1 h 55 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 8335331: Alvaneu Bad – Landwasserviadukt (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8335331" },
+        { label: "OpenStreetMap hiking route (relation 8335331), the waymarked line", url: "https://www.openstreetmap.org/relation/8335331" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.668276, lng: 9.646491, label: "Alvaneu Bad, Albula/Alvra, where the waymarks start" },
+      desc: "The waymarked path from Alvaneu Bad across open slopes and pastures to Landwasserviadukt, and back the same way: 6.3 km there and back with 139 m of climb, about 1 h 55."
+    },
+    'swiss-zinols-from-surava': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Surava – Zinols”, drawn there and back on 61 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Albula/Alvra and Bergün Filisur (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: 90 m on tertiary or bigger roads (under 300 m); lanes 9%; no T2. The line is OSM hiking route (relation 8336590, operator BAW Bündner Wanderwege), 4.7 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 896–958 m; DIN 33466). Start checked on the official map: official stop Surava, Dorf, 12 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 49%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Albula – Surava",
+      distance: 9.4,
+      elevation: 64,
+      hours: '2.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Surava to Zinols (4.7 km). ORMA walks it there and back on the same path: 9.4 km with 64 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Surava (Albula/Alvra), at about 908 m; there is a car park nearby. The bus stop “Surava, Dorf” is here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Plan la Rezgia to Zinols. Come back the same way.",
+        "switches": "Waymarks at Surava; Plan la Rezgia; Zinols; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8336590 (relation 8336590), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8336590",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Niebel bridge over the Albula at Surava (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2019-08-17 16:19:07, 4 m from the line.",
+        route: "Official one-way walk of 4.7 km from Surava, Albula/Alvra, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 61 OSM ways along the published line out and back, 9.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Surava to Zinols, about 4.7 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 4.7 km from Surava (about 908 m) to Zinols (about 958 m). There and back on the same path: 9.4 km with 64 m of climb in all, about 2 h 30, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8336590 (relation 8336590): OpenStreetMap hiking route 8336590 · from Surava · to Zinols · operator BAW Bündner Wanderwege",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Albula/Alvra, Polizeigesetz art. 14 (1 July 2017): no dogs loose without supervision; a lead on school, play and sports grounds, in public parks, in wildlife rest zones and where the commune says so.",
+          "Gemeinde Bergün Filisur, Hundeverordnung: dogs may not run loose without supervision.",
+          "OpenStreetMap ways along the board’s line (61 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the route is an official mountain trail (white-red-white marks), so it can be steep or narrow: sure feet needed","The path crosses or follows a road for about 90 m in all: lead on there"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Albula valley): from Surava (about 908 m) it runs through woods and clearings past Plan la Rezgia to Zinols (about 958 m).",
+      waterDescription: "3 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Albula/Alvra, dogs may not run loose without supervision, and must be on a lead in public parks and wildlife rest zones. In Bergün Filisur, dogs may not run loose without supervision.",
+      tips: "Start at Surava: 4.7 km and about 59 m up to Zinols, then the same way back, about 2 h 30 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 8336590: Surava – Zinols (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8336590" },
+        { label: "OpenStreetMap hiking route (relation 8336590), the waymarked line", url: "https://www.openstreetmap.org/relation/8336590" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.665615, lng: 9.612622, label: "Surava, Albula/Alvra, where the waymarks start" },
+      desc: "The waymarked path from Surava through woods and clearings past Plan la Rezgia to Zinols, and back the same way: 9.4 km there and back with 64 m of climb, about 2 h 30."
+    },
+    'swiss-chraje-from-eigenthal': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Eigenthal - Chräje”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Schwarzenberg (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 8601165, operator Luzerner Wanderwege), 1.9 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 866–1,016 m; DIN 33466). Start checked on the official map: official stop Eigenthal, Eigenthalerhof, 3 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 55%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pilatus – Eigenthal",
+      distance: 3.7,
+      elevation: 147,
+      hours: '1.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Eigenthal to Chräje (1.9 km). ORMA walks it there and back on the same path: 3.7 km with 147 m of climb, about 1 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Eigenthal (Schwarzenberg), at about 1,016 m; there is a car park nearby. The bus stop “Eigenthal, Eigenthalerhof” is here. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Guberwald to Chräje. Come back the same way.",
+        "switches": "Waymarks at Eigenthal; Guberwald; Chräje; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8601165 (relation 8601165), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8601165",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A small waterfall in the woods near Eigenthal (David Lienhard on Wikimedia Commons, CC BY-SA 3.0), 11 April 2018, 17:37:48 (UTC), 40 m from the line.",
+        route: "Official one-way walk of 1.9 km from Eigenthal, Schwarzenberg, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Eigenthal to Chräje, about 1.9 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.9 km from Eigenthal (about 1,016 m) to Chräje (about 866 m). There and back on the same path: 3.7 km with 147 m of climb in all, about 1 h 20, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8601165 (relation 8601165): OpenStreetMap hiking route 8601165 · name Eigenthal - Chräje · operator Luzerner Wanderwege",
+          "Kanton Luzern, hunting ordinance SRL 725a § 27: a lead in forest and within 50 m of its edge from 1 April to 31 July. No commune rule was found; one probably exists.",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["There are about 150 m between the lowest and highest point: take the way down slowly to spare your dog’s paws"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Eigenthal): from Eigenthal (about 1,016 m) it drops through the woods past Guberwald to Chräje (about 866 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Lucerne, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July.",
+      tips: "Start at Eigenthal: 1.9 km and about 147 m down to Chräje, then the same way back, about 1 h 20 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 8601165: Eigenthal - Chräje (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8601165" },
+        { label: "Kanton Luzern: law collection (SRL 725a)", url: "https://srl.lu.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8601165), the waymarked line", url: "https://www.openstreetmap.org/relation/8601165" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.009636, lng: 8.209724, label: "Eigenthal, Schwarzenberg, where the waymarks start" },
+      desc: "The waymarked path from Eigenthal down through the woods past Guberwald to Chräje, and back the same way: 3.7 km there and back with 147 m of climb, about 1 h 20."
+    },
+    'swiss-chlustalden-from-steppelbrucke': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Steppelbrücke – Chlüstalden”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 48%; no T2. The line is OSM hiking route (relation 8611377, operator Verein Glarner Wanderwege), 2.4 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 855–1,062 m; DIN 33466). Start checked on the official map: official stop Klöntal, Plätz, 145 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 59%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Klöntal",
+      distance: 4.8,
+      elevation: 207,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Steppelbrücke to Chlüstalden (2.4 km). ORMA walks it there and back on the same path: 4.8 km with 207 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Steppelbrücke (Glarus), at about 855 m; there is a car park nearby. The bus stop “Klöntal, Plätz” is about 150 m away. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Chlüstaldenstutz to Chlüstalden. Come back the same way.",
+        "switches": "Waymarks at Steppelbrücke; Chlüstaldenstutz; Chlüstalden; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8611377 (relation 8611377), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8611377",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Meadows and huts at the head of the Klöntal, near the Steppelbrücke (Patrick Nouhailler's… on Wikimedia Commons, CC BY-SA 3.0), Taken on 20 August 2013, 41 m from the line.",
+        route: "Official one-way walk of 2.4 km from Steppelbrücke, Glarus, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Steppelbrücke to Chlüstalden, about 2.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.4 km from Steppelbrücke (about 855 m) to Chlüstalden (about 1,062 m). There and back on the same path: 4.8 km with 207 m of climb in all, about 1 h 45, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8611377 (relation 8611377): OpenStreetMap hiking route 8611377 · from Steppelbrücke · to Chlüstalden · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 48% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Klöntal): from Steppelbrücke (about 855 m) it climbs through the woods past Chlüstaldenstutz to Chlüstalden (about 1,062 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Steppelbrücke: 2.4 km and about 207 m up to Chlüstalden, then the same way back, about 1 h 45 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 8611377: Steppelbrücke – Chlüstalden (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8611377" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8611377), the waymarked line", url: "https://www.openstreetmap.org/relation/8611377" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.023098, lng: 8.938455, label: "Steppelbrücke, Glarus, where the waymarks start" },
+      desc: "The waymarked path from Steppelbrücke up through the woods past Chlüstaldenstutz to Chlüstalden, and back the same way: 4.8 km there and back with 207 m of climb, about 1 h 45."
+    },
+    'swiss-chlustalden-from-richisau': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Richisau – Chlüstalden”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; 3.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 8611438, operator Verein Glarner Wanderwege), 2.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,050–1,148 m; DIN 33466). Start checked on the official map: official stop Klöntal, Richisau, 3 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 57%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Klöntal",
+      distance: 4.5,
+      elevation: 227,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Richisau to Chlüstalden (2.3 km). ORMA walks it there and back on the same path: 4.5 km with 227 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Richisau (Glarus), at about 1,101 m; there is a car park nearby. The bus stop “Klöntal, Richisau” is here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Chlüstalden. The path drops about 40 m to Chlüstalden, at about 1,063 m. Come back the same way.",
+        "switches": "Waymarks at Richisau; Chlüstalden; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8611438 (relation 8611438), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8611438",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The open meadows of Richisau, near the start (Patrick Nouhailler's… on Wikimedia Commons, CC BY-SA 3.0), Taken on 19 August 2013, 172 m from the line.",
+        route: "Official one-way walk of 2.3 km from Richisau, Glarus, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Richisau to Chlüstalden, about 2.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.3 km from Richisau (about 1,101 m) to Chlüstalden (about 1,063 m). There and back on the same path: 4.5 km with 227 m of climb in all, about 1 h 45, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8611438 (relation 8611438): OpenStreetMap hiking route 8611438 · from Richisau · to Chlüstalden · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.8 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Klöntal): from Richisau (about 1,101 m) it runs through the woods to Chlüstalden (about 1,063 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Richisau: 2.3 km and about 135 m down to Chlüstalden, then the same way back, about 1 h 45 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 8611438: Richisau – Chlüstalden (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8611438" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8611438), the waymarked line", url: "https://www.openstreetmap.org/relation/8611438" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.0228, lng: 8.911733, label: "Richisau, Glarus, where the waymarks start" },
+      desc: "The waymarked path from Richisau through the woods to Chlüstalden, and back the same way: 4.5 km there and back with 227 m of climb, about 1 h 45."
+    },
+    'swiss-chreuelberg-from-mattlaui': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Mattlaui – Chreuelberg”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Süd (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 8646879, operator Verein Glarner Wanderwege), 2.7 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 802–1,334 m; DIN 33466). Start checked on the official map: official stop Engi, Landesplattenberg, 96 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 63%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sernftal – Engi",
+      distance: 5.4,
+      elevation: 552,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Mattlaui to Chreuelberg (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 552 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Mattlaui (Glarus Süd), at about 802 m; there is a car park nearby. The bus stop “Engi, Landesplattenberg” is about 100 m away. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Alten Ächer to Chreuelberg. Come back the same way.",
+        "switches": "Waymarks at Mattlaui; Alten Ächer; Chreuelberg; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8646879 (relation 8646879), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8646879",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Mattlaui bridge over the Sernf, at the start (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2023-09-11 13:02:08, 29 m from the line.",
+        route: "Official one-way walk of 2.7 km from Mattlaui, Glarus Süd, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Mattlaui to Chreuelberg, about 2.7 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.7 km from Mattlaui (about 802 m) to Chreuelberg (about 1,320 m). There and back on the same path: 5.4 km with 552 m of climb in all, about 3 h 35, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8646879 (relation 8646879): OpenStreetMap hiking route 8646879 · from Mattlaui · to Chreuelberg · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the route is an official mountain trail (white-red-white marks), so it can be steep or narrow: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Sernftal): from Mattlaui (about 802 m) it climbs through the woods past Alten Ächer to Chreuelberg (about 1,320 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Mattlaui: 2.7 km and about 534 m up to Chreuelberg, then the same way back, about 3 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 8646879: Mattlaui – Chreuelberg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8646879" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8646879), the waymarked line", url: "https://www.openstreetmap.org/relation/8646879" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.971948, lng: 9.161871, label: "Mattlaui, Glarus Süd, where the waymarks start" },
+      desc: "The waymarked path from Mattlaui up through the woods past Alten Ächer to Chreuelberg, and back the same way: 5.4 km there and back with 552 m of climb, about 3 h 35."
+    },
+    'swiss-schwandi-from-matt': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Matt – Schwändi”, drawn there and back on 65 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Süd (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: 150 m on tertiary or bigger roads (under 300 m); lanes 21%; no T2. The line is OSM hiking route (relation 8646885, operator Verein Glarner Wanderwege), 3.4 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 842–940 m; DIN 33466). Start checked on the official map: official stop Matt, Station, 5 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 6%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sernftal – Matt",
+      distance: 6.7,
+      elevation: 93,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Matt to Schwändi (3.4 km). ORMA walks it there and back on the same path: 6.7 km with 93 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Matt (Glarus Süd), at about 846 m; there is a car park nearby. The bus stop “Matt, Station” is here. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Brittern to Schwändi. Come back the same way.",
+        "switches": "Waymarks at Matt; Brittern; Schwändi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8646885 (relation 8646885), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8646885",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A footbridge over the Sernf on the way from Matt to Schwändi (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2023-09-11 11:42:02, 2 m from the line.",
+        route: "Official one-way walk of 3.4 km from Matt, Glarus Süd, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 65 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Matt to Schwändi, about 3.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.4 km from Matt (about 846 m) to Schwändi (about 936 m). There and back on the same path: 6.7 km with 93 m of climb in all, about 1 h 55, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8646885 (relation 8646885): OpenStreetMap hiking route 8646885 · from Matt Station · to Schwändi · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (65 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 6,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 150 m in all: lead on there"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Sernftal): from Matt (about 846 m) it runs across open slopes and pastures past Brittern to Schwändi (about 936 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Matt: 3.4 km and about 93 m up to Schwändi, then the same way back, about 1 h 55 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 8646885: Matt – Schwändi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8646885" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8646885), the waymarked line", url: "https://www.openstreetmap.org/relation/8646885" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.958029, lng: 9.171345, label: "Matt, Glarus Süd, where the waymarks start" },
+      desc: "The waymarked path from Matt across open slopes and pastures past Brittern to Schwändi, and back the same way: 6.7 km there and back with 93 m of climb, about 1 h 55."
+    },
+    'swiss-gubel-from-brulaui': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Brulaui – Gubel”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Süd and Spiringen (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: 60 m on tertiary or bigger roads (under 300 m); lanes 5%; 3.1 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 8682698, operator Verein Glarner Wanderwege), 1.7 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,258–1,340 m; DIN 33466). Start checked on the official map: official stop Linthal, Frittern, 108 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 66%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Linthal – Urnerboden",
+      distance: 3.4,
+      elevation: 114,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Brulaui to Gubel (1.7 km). ORMA walks it there and back on the same path: 3.4 km with 114 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Brulaui (Glarus Süd), at about 1,261 m; there is a car park nearby. The bus stop “Linthal, Frittern” is about 100 m away. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Rietboden to Gubel. Come back the same way.",
+        "switches": "Waymarks at Brulaui; Rietboden; Gubel; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 8682698 (relation 8682698), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8682698",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Bächi ridge near Linthal, seen from the walk (böhringer friedrich on Wikimedia Commons, CC BY-SA 2.5), 2008-07-15, 8 m from the line.",
+        route: "Official one-way walk of 1.7 km from Brulaui, Glarus Süd, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 3.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Brulaui to Gubel, about 1.7 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.7 km from Brulaui (about 1,261 m) to Gubel (about 1,315 m). There and back on the same path: 3.4 km with 114 m of climb in all, about 1 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 8682698 (relation 8682698): OpenStreetMap hiking route 8682698 · from Gubel · to Brulaui · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "Kanton Uri, hunting ordinance RB 40.3111 art. 28: a lead in forest and within 50 m of its edge from 1 April to 31 July. Spiringen: no commune rule was found; one probably exists.",
+          "Kanton Uri, Reglement RB 10.5112 art. 8 (moors on the Urnerboden): the fens may be entered only to tend or farm them. The route runs along the edge.",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.1 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs","The path crosses or follows a road for about 60 m in all: lead on there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Urnerboden road): from Brulaui (about 1,261 m) it runs through the woods past Rietboden to Gubel (about 1,315 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. In Uri, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July. Stay on the marked path beside the Argseeli moor: people and dogs may not walk on it.",
+      tips: "Start at Brulaui: 1.7 km and about 85 m up to Gubel, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 8682698: Brulaui – Gubel (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8682698" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "Kanton Uri: law collection (RB 40.3111)", url: "https://rechtsbuch.ur.ch/" },
+        { label: "Kanton Uri: law collection (RB 10.5112)", url: "https://rechtsbuch.ur.ch/" },
+        { label: "OpenStreetMap hiking route (relation 8682698), the waymarked line", url: "https://www.openstreetmap.org/relation/8682698" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.908973, lng: 8.959033, label: "Brulaui, Glarus Süd, where the waymarks start" },
+      desc: "The waymarked path from Brulaui through the woods past Rietboden to Gubel, and back the same way: 3.4 km there and back with 114 m of climb, about 1 h 10."
+    },
+    'swiss-schonboden-from-davos-wiesen': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Davos Wiesen – Schönboden”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Davos and Bergün Filisur (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 3%; 0.0 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 9594181, operator BAW Bündner Wanderwege), 3.4 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,129–1,249 m; DIN 33466). Start checked on the official map: official stop Davos Wiesen, 33 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 73%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Davos – Wiesen",
+      distance: 6.7,
+      elevation: 303,
+      hours: '2.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Davos Wiesen to Schönboden (3.4 km). ORMA walks it there and back on the same path: 6.7 km with 303 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Davos Wiesen (Davos), at about 1,197 m; there is a car park nearby. The train stop “Davos Wiesen” is here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Wiesner Viadukt to Schönboden. Come back the same way.",
+        "switches": "Waymarks at Davos Wiesen; Wiesner Viadukt; Schönboden; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 9594181 (relation 9594181), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9594181",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The stone arches of the Wiesen Viaduct, beside the path (Ikiwaner on Wikimedia Commons, CC BY-SA 3.0), 2006-07-30, 18 m from the line.",
+        route: "Official one-way walk of 3.4 km from Davos Wiesen, Davos, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Davos Wiesen to Schönboden, about 3.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.4 km from Davos Wiesen (about 1,197 m) to Schönboden (about 1,204 m). There and back on the same path: 6.7 km with 303 m of climb in all, about 2 h 30, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 9594181 (relation 9594181): OpenStreetMap hiking route 9594181 · from Station Wiesen · to Schönboden · operator BAW Bündner Wanderwege",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Davos, DRB 32.1 art. 3 (25 February 2020): a lead in woodland, wildlife refuges, public parks and playgrounds, all year.",
+          "Gemeinde Bergün Filisur, Hundeverordnung: dogs may not run loose without supervision.",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the route is an official mountain trail (white-red-white marks), so it can be steep or narrow: sure feet needed"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Landwasser valley): from Davos Wiesen (about 1,197 m) it runs through the woods past Wiesner Viadukt to Schönboden (about 1,204 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Davos, dogs must be on a lead in woodland, wildlife refuges and public parks, all year. In Bergün Filisur, dogs may not run loose without supervision.",
+      tips: "Start at Davos Wiesen: 3.4 km and about 156 m up to Schönboden, then the same way back, about 2 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 9594181: Davos Wiesen – Schönboden (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9594181" },
+        { label: "OpenStreetMap hiking route (relation 9594181), the waymarked line", url: "https://www.openstreetmap.org/relation/9594181" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.695833, lng: 9.716318, label: "Davos Wiesen, Davos, where the waymarks start" },
+      desc: "The waymarked path from Davos Wiesen through the woods past Wiesner Viadukt to Schönboden, and back the same way: 6.7 km there and back with 303 m of climb, about 2 h 30."
+    },
+    'swiss-leidboden-from-davos-wiesen': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Davos Wiesen – Leidboden”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Davos (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 4%; 3.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 9594579, operator BAW Bündner Wanderwege), 1.8 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,085–1,197 m; DIN 33466). Start checked on the official map: official stop Davos Wiesen, 33 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 75%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Davos – Wiesen",
+      distance: 3.5,
+      elevation: 123,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Davos Wiesen to Leidboden (1.8 km). ORMA walks it there and back on the same path: 3.5 km with 123 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Davos Wiesen (Davos), at about 1,197 m; there is a car park nearby. The train stop “Davos Wiesen” is here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Leidboden. The path drops about 90 m to Leidboden, at about 1,102 m. Come back the same way.",
+        "switches": "Waymarks at Davos Wiesen; Leidboden; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 9594579 (relation 9594579), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9594579",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Wiesen Viaduct from the north side, near the path (Ikiwaner on Wikimedia Commons, CC BY-SA 3.0), 2006-07-30, 30 m from the line.",
+        route: "Official one-way walk of 1.8 km from Davos Wiesen, Davos, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Davos Wiesen to Leidboden, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.8 km from Davos Wiesen (about 1,197 m) to Leidboden (about 1,102 m). There and back on the same path: 3.5 km with 123 m of climb in all, about 1 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 9594579 (relation 9594579): OpenStreetMap hiking route 9594579 · from Station Wiesen · to Leidboden · operator BAW Bündner Wanderwege",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Davos, DRB 32.1 art. 3 (25 February 2020): a lead in woodland, wildlife refuges, public parks and playgrounds, all year.",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Almost the whole walk is on mountain path (grade T2), steep or rough in places: sure feet needed"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Landwasser valley): from Davos Wiesen (about 1,197 m) it runs through the woods to Leidboden (about 1,102 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Davos, dogs must be on a lead in woodland, wildlife refuges and public parks, all year.",
+      tips: "Start at Davos Wiesen: 1.8 km and about 110 m down to Leidboden, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 9594579: Davos Wiesen – Leidboden (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9594579" },
+        { label: "OpenStreetMap hiking route (relation 9594579), the waymarked line", url: "https://www.openstreetmap.org/relation/9594579" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.695833, lng: 9.716318, label: "Davos Wiesen, Davos, where the waymarks start" },
+      desc: "The waymarked path from Davos Wiesen through the woods to Leidboden, and back the same way: 3.5 km there and back with 123 m of climb, about 1 h 10."
+    },
+    'swiss-obersee-and-nafels-berg-loop': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Ahornen-Rundweg”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Glarus Nord (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: 60 m on tertiary or bigger roads (under 300 m); lanes 12%; 4.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 9765379, operator Wanderland Schweiz), 10.6 km round, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 984–1,469 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 51%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Näfels – Obersee",
+      distance: 10.6,
+      elevation: 552,
+      hours: '4.25',
+      routeShape: 'loop',
+      routeShapeNote: "A waymarked loop of 10.6 km from Obersee, with 552 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Obersee (Glarus Nord), at about 992 m; there is a car park nearby. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks through woods and clearings, past Näfels Berg, Vorderahornen, Ällenboden and Stafelbrücke, and round back to Obersee.",
+        "switches": "Waymarks at Obersee; Näfels Berg; Vorderahornen; Ällenboden; Stafelbrücke; back to Obersee.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 9765379 (relation 9765379), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9765379",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Obersee in autumn, with the Brünnelistock behind (Shesmax on Wikimedia Commons, CC BY-SA 4.0), 2020-10-19 12:41:55, 75 m from the line.",
+        route: "Official loop of 10.6 km from Obersee, Glarus Nord, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it; the stored line is drawn on 39 OSM ways along the published line, 10.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks of the loop from Obersee, past Näfels Berg, Vorderahornen and Ällenboden, and back to Obersee on the same waymarked path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path: 10.6 km round from Obersee, between about 984 m and 1,469 m, with 552 m of climb, about 4 h 15, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 9765379 (relation 9765379): OpenStreetMap hiking route 9765379 · name Ahornen-Rundweg · from Obersee · to Obersee · operator Wanderland Schweiz",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "Rauti-Tros federal hunting reserve: VEJ SR 922.31 art. 5 para. 1 lit. c, dogs on a lead, all year.",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.6 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs","The path crosses or follows a road for about 60 m in all: lead on there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked loop (Oberseetal): from Obersee (about 992 m) it goes through woods and clearings past Näfels Berg, Vorderahornen, Ällenboden and Stafelbrücke and back to the start, between about 984 m and 1,469 m.",
+      waterDescription: "5 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. The walk crosses the Rauti-Tros federal hunting reserve, where a lead is required all year.",
+      tips: "Start at Obersee: 10.6 km round with about 552 m of climb, about 4 h 15, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 9765379: Ahornen-Rundweg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9765379" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "Federal ordinance on hunting reserves (VEJ, SR 922.31), art. 5", url: "https://www.fedlex.admin.ch/eli/cc/1991/1951_1951_1951/de" },
+        { label: "OpenStreetMap hiking route (relation 9765379), the waymarked line", url: "https://www.openstreetmap.org/relation/9765379" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.08807, lng: 9.020757, label: "Obersee, Glarus Nord, where the waymarks start" },
+      desc: "A waymarked loop from Obersee through woods and clearings past Näfels Berg, Vorderahornen, Ällenboden and Stafelbrücke, back to the start: 10.6 km round with 552 m of climb, about 4 h 15."
+    },
+    'swiss-obstock-from-facht': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Facht – Obstock”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Nord (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 21%; 2.4 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 11347294, operator Verein Glarner Wanderwege), 1.8 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 562–916 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 57%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mollis – Näfels",
+      distance: 3.6,
+      elevation: 351,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Facht to Obstock (1.8 km). ORMA walks it there and back on the same path: 3.6 km with 351 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Facht (Glarus Nord), at about 562 m; there is a car park nearby. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Wändenwald to Obstock. Come back the same way.",
+        "switches": "Waymarks at Facht; Wändenwald; Obstock; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 11347294 (relation 11347294), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11347294",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Näfels and its mountains, seen from the Mollis side near the walk (Adrian Michael on Wikimedia Commons, CC BY-SA 1.0), 2021-10-11, 469 m from the line.",
+        route: "Official one-way walk of 1.8 km from Facht, Glarus Nord, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Facht to Obstock, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.8 km from Facht (about 562 m) to Obstock (about 916 m). There and back on the same path: 3.6 km with 351 m of climb in all, about 2 h 20, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 11347294 (relation 11347294): OpenStreetMap hiking route 11347294 · from Facht · to Obstock · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Linth plain): from Facht (about 562 m) it climbs through the woods past Wändenwald to Obstock (about 916 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Facht: 1.8 km and about 351 m up to Obstock, then the same way back, about 2 h 20 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 11347294: Facht – Obstock (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11347294" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 11347294), the waymarked line", url: "https://www.openstreetmap.org/relation/11347294" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.092788, lng: 9.084499, label: "Facht, Glarus Nord, where the waymarks start" },
+      desc: "The waymarked path from Facht up through the woods past Wändenwald to Obstock, and back the same way: 3.6 km there and back with 351 m of climb, about 2 h 20."
+    },
+    'swiss-habergschwand-from-fronalp': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Schabziger Höhenweg”, drawn there and back on 67 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Nord (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 22%; no T2. The line is OSM hiking route (relation 11347309, operator Wanderland Schweiz), 7.2 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,161–1,435 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 42%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kerenzerberg – Fronalp",
+      distance: 14.4,
+      elevation: 708,
+      hours: '5.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Fronalp to Habergschwänd (7.2 km). ORMA walks it there and back on the same path: 14.4 km with 708 m of climb, about 5 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fronalp (Glarus Nord), at about 1,388 m; there is a car park nearby. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Mullern, Sattelboden and Mittlere Nüenalp to Habergschwänd. Come back the same way.",
+        "switches": "Waymarks at Fronalp; Mullern; Sattelboden; Mittlere Nüenalp; Habergschwänd; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 11347309 (relation 11347309), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11347309",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Sun rays over the Oberseetal, seen from the path near Mullern (Daniel Schwen on Wikimedia Commons, CC BY-SA 4.0), 2007-07-28, 4 m from the line.",
+        route: "Official one-way walk of 7.2 km from Fronalp, Glarus Nord, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 67 OSM ways along the published line out and back, 14.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Fronalp to Habergschwänd, about 7.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 7.2 km from Fronalp (about 1,388 m) to Habergschwänd (about 1,278 m). There and back on the same path: 14.4 km with 708 m of climb in all, about 5 h 35, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 11347309 (relation 11347309): OpenStreetMap hiking route 11347309 · name Schabziger Höhenweg · from Filzbach, Habergschwänd · to Mollig, Oberruestel · operator Wanderland Schweiz",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "Binding wildlife rest zone Mittler Nüen, 21 December to 30 June (wildlife rest zone layer on geo.admin.ch, read 26 December 2026).",
+          "OpenStreetMap ways along the board’s line (67 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Kerenzerberg): from Fronalp (about 1,388 m) it runs through woods and clearings past Mullern, Sattelboden and Mittlere Nüenalp to Habergschwänd (about 1,278 m).",
+      waterDescription: "6 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. In the Mittler Nüen wildlife rest zone, stay on the marked paths with your dog on a lead from 21 December to 30 June.",
+      tips: "Start at Fronalp: 7.2 km and about 408 m down to Habergschwänd, then the same way back, about 5 h 35 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 11347309: Schabziger Höhenweg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11347309" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "Swiss wildlife rest zones", url: "https://www.wildruhezonen.ch/" },
+        { label: "OpenStreetMap hiking route (relation 11347309), the waymarked line", url: "https://www.openstreetmap.org/relation/11347309" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.071131, lng: 9.091157, label: "Fronalp, Glarus Nord, where the waymarks start" },
+      desc: "The waymarked path from Fronalp through woods and clearings past Mullern, Sattelboden and Mittlere Nüenalp to Habergschwänd, and back the same way: 14.4 km there and back with 708 m of climb, about 5 h 35."
+    },
+    'swiss-riom-from-lai-barnagn': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Savognin Lai Barnagn - Riom”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Surses (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 12%; no T2. The line is OSM hiking route (relation 11696942, operator BAW), 1.7 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,150–1,258 m; DIN 33466). Start checked on the official map: official stop Savognin (Talstation), 196 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 8%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Surses – Savognin",
+      distance: 3.4,
+      elevation: 117,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Lai Barnagn to Riom (1.7 km). ORMA walks it there and back on the same path: 3.4 km with 117 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lai Barnagn (Surses), at about 1,162 m; there is a car park nearby. The bus stop “Savognin (Talstation)” is about 200 m away. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Crap Barnagn to Riom. Come back the same way.",
+        "switches": "Waymarks at Lai Barnagn; Crap Barnagn; Riom; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 11696942 (relation 11696942), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11696942",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The wooden Riom bridge over the Gelgia, on the walk (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2019-08-28 17:45:41, 10 m from the line.",
+        route: "Official one-way walk of 1.7 km from Lai Barnagn, Surses, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Lai Barnagn to Riom, about 1.7 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.7 km from Lai Barnagn (about 1,162 m) to Riom (about 1,258 m). There and back on the same path: 3.4 km with 117 m of climb in all, about 1 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 11696942 (relation 11696942): OpenStreetMap hiking route 11696942 · name Savognin Lai Barnagn - Riom · from Savognin Lai Barnagn · to Riom · operator BAW",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Surses, Lescha da pulizeia art. 17 (7 December 2026): a short lead in public squares, playgrounds, sports grounds and wildlife rest zones.",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 8,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Val Surses): from Lai Barnagn (about 1,162 m) it runs across open slopes and pastures past Crap Barnagn to Riom (about 1,258 m).",
+      waterDescription: "3 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Surses, dogs must be on a short lead in public squares and wildlife rest zones.",
+      tips: "Start at Lai Barnagn: 1.7 km and about 106 m up to Riom, then the same way back, about 1 h 10 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 11696942: Savognin Lai Barnagn - Riom (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11696942" },
+        { label: "OpenStreetMap hiking route (relation 11696942), the waymarked line", url: "https://www.openstreetmap.org/relation/11696942" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.598244, lng: 9.591345, label: "Lai Barnagn, Surses, where the waymarks start" },
+      desc: "The waymarked path from Lai Barnagn across open slopes and pastures past Crap Barnagn to Riom, and back the same way: 3.4 km there and back with 117 m of climb, about 1 h 10."
+    },
+    'swiss-bergli-unter-stafel-from-chnu': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Chnü – Bergli Unter Stafel”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Süd (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; 1.7 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 12345287, operator Verein Glarner Wanderwege), 1.5 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 904–1,356 m; DIN 33466). Start checked on the official map: official stop Matt, Brummbach, 337 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 44%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sernftal – Matt",
+      distance: 3,
+      elevation: 451,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Chnü to Bergli Unter Stafel (1.5 km). ORMA walks it there and back on the same path: 3.0 km with 451 m of climb, about 2 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Chnü (Glarus Süd), at about 904 m. The bus stop “Matt, Brummbach” is about 350 m away. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks past Stutz to Bergli Unter Stafel. Come back the same way.",
+        "switches": "Waymarks at Chnü; Stutz; Bergli Unter Stafel; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 12345287 (relation 12345287), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12345287",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Berglibach where it meets the Sernf, below the start (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2023-09-11 12:22:27, 296 m from the line.",
+        route: "Official one-way walk of 1.5 km from Chnü, Glarus Süd, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Chnü to Bergli Unter Stafel, about 1.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.5 km from Chnü (about 904 m) to Bergli Unter Stafel (about 1,356 m). There and back on the same path: 3.0 km with 451 m of climb in all, about 2 h 45, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 12345287 (relation 12345287): OpenStreetMap hiking route 12345287 · from Chnü · to Bergli Unter Stafel · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "Kärpf federal hunting reserve: VEJ SR 922.31 art. 5 para. 1 lit. c, dogs on a lead, all year.",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Sernftal): from Chnü (about 904 m) it climbs through woods and clearings past Stutz to Bergli Unter Stafel (about 1,356 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. The walk crosses the Kärpf federal hunting reserve, where a lead is required all year.",
+      tips: "Start at Chnü: 1.5 km and about 451 m up to Bergli Unter Stafel, then the same way back, about 2 h 45 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 12345287: Chnü – Bergli Unter Stafel (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12345287" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "Federal ordinance on hunting reserves (VEJ, SR 922.31), art. 5", url: "https://www.fedlex.admin.ch/eli/cc/1991/1951_1951_1951/de" },
+        { label: "OpenStreetMap hiking route (relation 12345287), the waymarked line", url: "https://www.openstreetmap.org/relation/12345287" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.955299, lng: 9.166821, label: "Chnü, Glarus Süd, where the waymarks start" },
+      desc: "The waymarked path from Chnü up through woods and clearings past Stutz to Bergli Unter Stafel, and back the same way: 3.0 km there and back with 451 m of climb, about 2 h 45."
+    },
+    'swiss-euschblanggen-from-chnu': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Chnü – Euschblanggen”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Süd (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 0%; 4.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 12345289, operator Verein Glarner Wanderwege), 2.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 904–1,369 m; DIN 33466). Start checked on the official map: official stop Matt, Brummbach, 337 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 85%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sernftal – Matt",
+      distance: 4.6,
+      elevation: 461,
+      hours: '3.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Chnü to Euschblanggen (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 461 m of climb, about 3 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Chnü (Glarus Süd), at about 904 m. The bus stop “Matt, Brummbach” is about 350 m away. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Euschblanggen. The path climbs about 470 m to Euschblanggen, at about 1,369 m. Come back the same way.",
+        "switches": "Waymarks at Chnü; Euschblanggen; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 12345289 (relation 12345289), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12345289",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Obere Allmeind bridge over the Sernf at Matt, near the start (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2023-09-11 12:18:11, 245 m from the line.",
+        route: "Official one-way walk of 2.3 km from Chnü, Glarus Süd, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Chnü to Euschblanggen, about 2.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.3 km from Chnü (about 904 m) to Euschblanggen (about 1,369 m). There and back on the same path: 4.6 km with 461 m of climb in all, about 3 h, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 12345289 (relation 12345289): OpenStreetMap hiking route 12345289 · from Chnü · to Loch · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "Kärpf federal hunting reserve: VEJ SR 922.31 art. 5 para. 1 lit. c, dogs on a lead, all year.",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Almost the whole walk is on mountain path (grade T2), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Sernftal): from Chnü (about 904 m) it climbs through the woods to Euschblanggen (about 1,369 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. The walk crosses the Kärpf federal hunting reserve, where a lead is required all year.",
+      tips: "Start at Chnü: 2.3 km and about 461 m up to Euschblanggen, then the same way back, about 3 h in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 12345289: Chnü – Euschblanggen (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12345289" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "Federal ordinance on hunting reserves (VEJ, SR 922.31), art. 5", url: "https://www.fedlex.admin.ch/eli/cc/1991/1951_1951_1951/de" },
+        { label: "OpenStreetMap hiking route (relation 12345289), the waymarked line", url: "https://www.openstreetmap.org/relation/12345289" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.955299, lng: 9.166821, label: "Chnü, Glarus Süd, where the waymarks start" },
+      desc: "The waymarked path from Chnü up through the woods to Euschblanggen, and back the same way: 4.6 km there and back with 461 m of climb, about 3 h."
+    },
+    'swiss-altstafelruns-from-grund': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Grund – Altstafelruns”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Süd (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route (relation 12360191, operator Verein Glarner Wanderwege), 1.5 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 819–1,255 m; DIN 33466). Start checked on the official map: official stop Engi, Dorf, 259 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 44%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sernftal – Engi",
+      distance: 3.1,
+      elevation: 436,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Grund to Altstafelruns (1.5 km). ORMA walks it there and back on the same path: 3.1 km with 436 m of climb, about 2 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Grund (Glarus Süd), at about 819 m. The bus stop “Engi, Dorf” is about 250 m away. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Fittereneggli to Altstafelruns. Come back the same way.",
+        "switches": "Waymarks at Grund; Fittereneggli; Altstafelruns; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 12360191 (relation 12360191), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12360191",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Eggenblanggen footbridge over the Sernf at Engi, near the start (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2023-09-11 13:09:40, 287 m from the line.",
+        route: "Official one-way walk of 1.5 km from Grund, Glarus Süd, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Grund to Altstafelruns, about 1.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.5 km from Grund (about 819 m) to Altstafelruns (about 1,255 m). There and back on the same path: 3.1 km with 436 m of climb in all, about 2 h 45, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 12360191 (relation 12360191): OpenStreetMap hiking route 12360191 · from Grund · to Altstafelrus · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["There are about 440 m between the lowest and highest point: take the way down slowly to spare your dog’s paws"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Sernftal): from Grund (about 819 m) it climbs through woods and clearings past Fittereneggli to Altstafelruns (about 1,255 m).",
+      waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Grund: 1.5 km and about 436 m up to Altstafelruns, then the same way back, about 2 h 45 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 12360191: Grund – Altstafelruns (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12360191" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 12360191), the waymarked line", url: "https://www.openstreetmap.org/relation/12360191" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.979255, lng: 9.156542, label: "Grund, Glarus Süd, where the waymarks start" },
+      desc: "The waymarked path from Grund up through woods and clearings past Fittereneggli to Altstafelruns, and back the same way: 3.1 km there and back with 436 m of climb, about 2 h 45."
+    },
+    'swiss-grappli-from-obersee': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Obersee – Grappli”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Nord (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: 30 m on tertiary or bigger roads (under 300 m); lanes 0%; 0.5 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 12427602, operator Verein Glarner Wanderwege), 2.4 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 987–1,358 m; DIN 33466). Start checked on the official map: mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 59%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Näfels – Obersee",
+      distance: 4.9,
+      elevation: 374,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Obersee to Grappli (2.4 km). ORMA walks it there and back on the same path: 4.9 km with 374 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Obersee (Glarus Nord), at about 992 m; there is a car park nearby. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks to Grappli. The path climbs about 370 m to Grappli, at about 1,358 m. Come back the same way.",
+        "switches": "Waymarks at Obersee; Grappli; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 12427602 (relation 12427602), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12427602",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The frozen Obersee in February, with the Brünnelistock behind (Daniel Kraft on Wikimedia Commons, CC BY-SA 3.0), Taken on 25 February 2021, 12:59:40, 54 m from the line.",
+        route: "Official one-way walk of 2.4 km from Obersee, Glarus Nord, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Obersee to Grappli, about 2.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.4 km from Obersee (about 992 m) to Grappli (about 1,358 m). There and back on the same path: 4.9 km with 374 m of climb in all, about 2 h 35, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 12427602 (relation 12427602): OpenStreetMap hiking route 12427602 · from Obersee · to Grapplialp · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "Rauti-Tros federal hunting reserve: VEJ SR 922.31 art. 5 para. 1 lit. c, dogs on a lead, all year.",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.5 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs","The path crosses or follows a road for about 30 m in all: lead on there"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Oberseetal): from Obersee (about 992 m) it climbs through the woods to Grappli (about 1,358 m).",
+      waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. The walk crosses the Rauti-Tros federal hunting reserve, where a lead is required all year.",
+      tips: "Start at Obersee: 2.4 km and about 369 m up to Grappli, then the same way back, about 2 h 35 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 12427602: Obersee – Grappli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12427602" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "Federal ordinance on hunting reserves (VEJ, SR 922.31), art. 5", url: "https://www.fedlex.admin.ch/eli/cc/1991/1951_1951_1951/de" },
+        { label: "OpenStreetMap hiking route (relation 12427602), the waymarked line", url: "https://www.openstreetmap.org/relation/12427602" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.08807, lng: 9.020757, label: "Obersee, Glarus Nord, where the waymarks start" },
+      desc: "The waymarked path from Obersee up through the woods to Grappli, and back the same way: 4.9 km there and back with 374 m of climb, about 2 h 35."
+    },
+    'swiss-huttenberge-from-walenguflen': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Walenguflen – Hüttenberge”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Glarus Nord (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 9%; no T2. The line is OSM hiking route (relation 12462101, operator Verein Glarner Wanderwege), 2.1 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 682–1,034 m; DIN 33466). Start checked on the official map: official stop Obstalden, Bödeli, 335 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 15%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kerenzerberg – Obstalden",
+      distance: 4.1,
+      elevation: 346,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Walenguflen to Hüttenberge (2.1 km). ORMA walks it there and back on the same path: 4.1 km with 346 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Walenguflen (Glarus Nord), at about 682 m; there is a car park nearby. The bus stop “Obstalden, Bödeli” is about 350 m away. The yellow waymarks start here.",
+        "sequence": "Follow the waymarks past Hüttlachen to Hüttenberge. Come back the same way.",
+        "switches": "Waymarks at Walenguflen; Hüttlachen; Hüttenberge; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 12462101 (relation 12462101), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12462101",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Farmhouses and meadows above the Walensee, near the walk (tiger rus on Wikimedia Commons, CC BY 3.0), Taken on 19 September 2013, 339 m from the line.",
+        route: "Official one-way walk of 2.1 km from Walenguflen, Glarus Nord, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Walenguflen to Hüttenberge, about 2.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.1 km from Walenguflen (about 682 m) to Hüttenberge (about 1,031 m). There and back on the same path: 4.1 km with 346 m of climb in all, about 2 h 20, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 12462101 (relation 12462101): OpenStreetMap hiking route 12462101 · from Walenguflen · to Hüttenberge · operator Verein Glarner Wanderwege",
+          "Kanton Glarus, hunting ordinance VI E/211/2 art. 30 para. 1 (1 January 2026): a lead all year in forest and along its edges; animal welfare law IV G/3/2 art. 31 and veterinary ordinance IX D/633/2 art. 19 and 25a: lead and muzzle in public for listed breeds from outside the canton, unless they hold a permit or a recognised test.",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["There are about 350 m between the lowest and highest point: take the way down slowly to spare your dog’s paws"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Kerenzerberg): from Walenguflen (about 682 m) it climbs across open slopes and pastures past Hüttlachen to Hüttenberge (about 1,031 m).",
+      waterDescription: "2 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
+      tips: "Start at Walenguflen: 2.1 km and about 346 m up to Hüttenberge, then the same way back, about 2 h 20 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 12462101: Walenguflen – Hüttenberge (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12462101" },
+        { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
+        { label: "OpenStreetMap hiking route (relation 12462101), the waymarked line", url: "https://www.openstreetmap.org/relation/12462101" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.113762, lng: 9.163869, label: "Walenguflen, Glarus Nord, where the waymarks start" },
+      desc: "The waymarked path from Walenguflen up across open slopes and pastures past Hüttlachen to Hüttenberge, and back the same way: 4.1 km there and back with 346 m of climb, about 2 h 20."
+    },
+    'swiss-crestasee-conn-and-caumasee-loop': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Senda quatter lags da Flem”, drawn on 72 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Flims and Trin (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: 45 m on tertiary or bigger roads (under 300 m); lanes 18%; 1.5 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17744576, operator Wanderland Schweiz), 15.0 km round, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 846–1,256 m; DIN 33466). Start checked on the official map: official stop Flims Waldhaus, Camping, 13 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 57%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Flims – Rhine Gorge",
+      distance: 15,
+      elevation: 470,
+      hours: '5.00',
+      routeShape: 'loop',
+      routeShapeNote: "A waymarked loop of 15.0 km from Flims Waldhaus, with 470 m of climb, about 5 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Flims Waldhaus (Flims), at about 1,112 m; there is a car park nearby. The bus stop “Flims Waldhaus, Camping” is here. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks through the woods, past Lag Prau Pulté, Crestasee, Conn and Caumasee, and round back to Flims Waldhaus.",
+        "switches": "Waymarks at Flims Waldhaus; Lag Prau Pulté; Crestasee; Conn; Caumasee; back to Flims Waldhaus.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17744576 (relation 17744576), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17744576",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The meadows at Conn, with the Flimserstein behind (Daniel Kraft on Wikimedia Commons, CC BY-SA 3.0), 2021-06-14 12:07:07, 3 m from the line.",
+        route: "Official loop of 15 km from Flims Waldhaus, Flims, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it; the stored line is drawn on 72 OSM ways along the published line, 15 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks of the loop from Flims Waldhaus, past Lag Prau Pulté, Crestasee and Conn, and back to Flims Waldhaus on the same waymarked path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path: 15.0 km round from Flims Waldhaus, between about 846 m and 1,256 m, with 470 m of climb, about 5 h, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17744576 (relation 17744576): OpenStreetMap hiking route 17744576 · name Senda quatter lags da Flem · from Flims · to Flims · operator Wanderland Schweiz",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Trin, Gemeindepolizeiordnung art. 40, 43 and 45: a lead at all times in the woods.",
+          "Graubünden Ferien, dog-friendly bathing lakes (read 26 December 2026): no dogs in the Caumasee lido; a lead at the Crestasee, with no dogs in the children’s pool or on the jetty. Gemeinde Flims: no dog rule in its published list of laws; one may exist.",
+          "OpenStreetMap ways along the board’s line (72 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.5 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed","About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 45 m in all: lead on there"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked loop (Flims forest): from Flims Waldhaus (about 1,112 m) it goes through the woods past Lag Prau Pulté, Crestasee, Conn and Caumasee and back to the start, between about 846 m and 1,256 m.",
+      waterDescription: "6 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Trin, dogs must always be on a lead in the woods. Dogs are not allowed in the Caumasee bathing area, so stay on the path outside the fence. Dogs must be on a lead around the Crestasee baths, and the children’s pool and jetty there are closed to dogs.",
+      tips: "Start at Flims Waldhaus: 15.0 km round with about 470 m of climb, about 5 h, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 17744576: Senda quatter lags da Flem (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17744576" },
+        { label: "Graubünden Ferien: Hundefreundliche Badeseen", url: "https://www.graubuenden.ch/de/aktivitaeten/ganzjaehrig/hund/badeseen" },
+        { label: "OpenStreetMap hiking route (relation 17744576), the waymarked line", url: "https://www.openstreetmap.org/relation/17744576" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.825058, lng: 9.281261, label: "Flims Waldhaus, Flims, where the waymarks start" },
+      desc: "A waymarked loop from Flims Waldhaus through the woods past Lag Prau Pulté, Crestasee, Conn and Caumasee, back to the start: 15.0 km round with 470 m of climb, about 5 h."
+    },
+    'swiss-arosa-and-ochsenalp-loop': {
+      // Hand audit: 27 December 2026, verified on arrival (new-trail Switzerland (north of the main ridge), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Arosa-Ochsenalp Rundtour”, drawn on 58 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Arosa (dog rules cited). Federal reserves, rest zones and trail closures read on the line (geo.admin.ch, 26 Dec 2026). Roads: none tertiary or bigger; lanes 5%; no T2. The line is OSM hiking route (relation 19714646, operator Wanderland Schweiz), 14.5 km round, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,738–2,142 m; DIN 33466). Start checked on the official map: official stop Arosa, 77 m; mapped car park within 350 m. No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 23%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Arosa",
+      distance: 14.5,
+      elevation: 522,
+      hours: '5.00',
+      routeShape: 'loop',
+      routeShapeNote: "A waymarked loop of 14.5 km from Arosa, with 522 m of climb, about 5 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Arosa, at about 1,738 m; there is a car park nearby. The train stop “Arosa” is about 100 m away. The yellow and white-red-white waymarks start here.",
+        "sequence": "Follow the waymarks across open slopes and pastures, past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, and round back to Arosa.",
+        "switches": "Waymarks at Arosa; Maran; Prätschalp; Rot Tritt; Ochsenalp; Scheidegg; back to Arosa.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 19714646 (relation 19714646), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19714646",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-27"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-27',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Open pastures above Arosa, on the way round (Tiia Monto on Wikimedia Commons, CC BY-SA 3.0), 2020-08-25 13:13, 1 m from the line.",
+        route: "Official loop of 14.5 km from Arosa, where the waymarks start, as the Swiss signposted hiking network on OpenStreetMap publishes it; the stored line is drawn on 58 OSM ways along the published line, 14.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks of the loop from Arosa, past Maran, Prätschalp and Rot Tritt, and back to Arosa on the same waymarked path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path: 14.5 km round from Arosa, between about 1,738 m and 2,142 m, with 522 m of climb, about 5 h, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 19714646 (relation 19714646): OpenStreetMap hiking route 19714646 · name Arosa-Ochsenalp Rundtour · from Arosa, Bahnhof · to Arosa, Bahnhof · operator Wanderland Schweiz",
+          "Graubünden has no cantonal lead rule in open country: Veterinärgesetz BR 914.000 art. 64 leaves dog rules to the communes.",
+          "Gemeinde Arosa, Polizeigesetz art. 44 para. 2 (1 December 2024), as stated in the commune’s own leaflet.",
+          "Binding wildlife rest zone Arlenwald and Enthalbwald, 20 December to 15 April (wildlife rest zone layer on geo.admin.ch, read 26 December 2026).",
+          "OpenStreetMap ways along the board’s line (58 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-27'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the route is an official mountain trail (white-red-white marks), so it can be steep or narrow: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked loop (Schanfigg): from Arosa (about 1,738 m) it goes across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg and back to the start, between about 1,738 m and 2,142 m.",
+      waterDescription: "5 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Arosa, dogs must be on a lead in woods and along their edges, in wildlife rest zones and on grazed land. Two wildlife rest zones lie on the way from 20 December to 15 April: Arlenwald is closed to everyone, and Enthalbwald may be crossed only on the marked path.",
+      tips: "Start at Arosa: 14.5 km round with about 522 m of climb, about 5 h, measured by ORMA. The top is at about 2,142 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 19714646: Arosa-Ochsenalp Rundtour (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19714646" },
+        { label: "Swiss wildlife rest zones", url: "https://www.wildruhezonen.ch/" },
+        { label: "OpenStreetMap hiking route (relation 19714646), the waymarked line", url: "https://www.openstreetmap.org/relation/19714646" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.783156, lng: 9.679551, label: "Arosa, where the waymarks start" },
+      desc: "A waymarked loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start: 14.5 km round with 522 m of climb, about 5 h."
     }
   };
 

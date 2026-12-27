@@ -17702,17 +17702,47 @@
       ],
       "highPoint": 1617
     },
+    "swiss-alphutte-tritt-from-grund": {
+      "regions": [
+        "CH-2124"
+      ],
+      "highPoint": 1578
+    },
+    "swiss-altstafelruns-from-grund": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1256
+    },
+    "swiss-anzegg-from-luthern-bad": {
+      "regions": [
+        "CH-9211"
+      ],
+      "highPoint": 1024
+    },
     "swiss-ardeve-from-grugnay": {
       "regions": [
         "CH-4114"
       ],
       "highPoint": 1454
     },
+    "swiss-arosa-and-ochsenalp-loop": {
+      "regions": [
+        "CH-5122"
+      ],
+      "highPoint": 2135
+    },
     "swiss-bemont-from-bovernier": {
       "regions": [
         "CH-4112"
       ],
       "highPoint": 849
+    },
+    "swiss-bergli-unter-stafel-from-chnu": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1366
     },
     "swiss-bovine-from-plan-de-lau": {
       "regions": [
@@ -17733,11 +17763,41 @@
       ],
       "highPoint": 1495
     },
+    "swiss-chanzelsagen-from-hubeli": {
+      "regions": [
+        "CH-9211"
+      ],
+      "highPoint": 910
+    },
     "swiss-chemin-dessous-from-martigny": {
       "regions": [
         "CH-4115"
       ],
       "highPoint": 774
+    },
+    "swiss-chlustalden-from-richisau": {
+      "regions": [
+        "CH-3114"
+      ],
+      "highPoint": 1174
+    },
+    "swiss-chlustalden-from-steppelbrucke": {
+      "regions": [
+        "CH-3114"
+      ],
+      "highPoint": 1068
+    },
+    "swiss-chraje-from-eigenthal": {
+      "regions": [
+        "CH-2112"
+      ],
+      "highPoint": 1014
+    },
+    "swiss-chreuelberg-from-mattlaui": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1331
     },
     "swiss-coude-du-rhone-from-dorenaz": {
       "regions": [
@@ -17748,17 +17808,72 @@
       ],
       "highPoint": 462
     },
+    "swiss-crestasee-conn-and-caumasee-loop": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 1265
+    },
+    "swiss-dachli-from-krabel": {
+      "regions": [
+        "CH-2131"
+      ],
+      "highPoint": 920
+    },
     "swiss-durnand-bemont-from-le-borgeaud": {
       "regions": [
         "CH-4112"
       ],
       "highPoint": 850
     },
+    "swiss-euschblanggen-from-chnu": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 1380
+    },
     "swiss-giw-gibidum-lake-loop": {
       "regions": [
         "CH-4221"
       ],
       "highPoint": 2300
+    },
+    "swiss-gmeinalp-from-holl": {
+      "regions": [
+        "CH-9211"
+      ],
+      "highPoint": 1003
+    },
+    "swiss-grappli-from-obersee": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1360
+    },
+    "swiss-gubel-from-brulaui": {
+      "regions": [
+        "CH-3112"
+      ],
+      "highPoint": 1330
+    },
+    "swiss-habergschwand-from-fronalp": {
+      "regions": [
+        "CH-3111",
+        "CH-3223"
+      ],
+      "highPoint": 1437
+    },
+    "swiss-hinter-saggberg-from-weiden": {
+      "regions": [
+        "CH-3114"
+      ],
+      "highPoint": 1069
+    },
+    "swiss-huttenberge-from-walenguflen": {
+      "regions": [
+        "CH-3223"
+      ],
+      "highPoint": 1031
     },
     "swiss-la-crevasse-from-col-des-planches": {
       "regions": [
@@ -17772,6 +17887,18 @@
         "CH-4113"
       ],
       "highPoint": 912
+    },
+    "swiss-landwasserviadukt-from-alvaneu-bad": {
+      "regions": [
+        "CH-5231"
+      ],
+      "highPoint": 1054
+    },
+    "swiss-leidboden-from-davos-wiesen": {
+      "regions": [
+        "CH-5231"
+      ],
+      "highPoint": 1219
     },
     "swiss-les-avants-narcissus-path": {
       "regions": [
@@ -17792,6 +17919,30 @@
       ],
       "highPoint": 1955
     },
+    "swiss-menzberg-from-gutenegg": {
+      "regions": [
+        "CH-2112"
+      ],
+      "highPoint": 1015
+    },
+    "swiss-ober-murtschen-from-merlen": {
+      "regions": [
+        "CH-3223"
+      ],
+      "highPoint": 1730
+    },
+    "swiss-obersee-and-nafels-berg-loop": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 1468
+    },
+    "swiss-obstock-from-facht": {
+      "regions": [
+        "CH-3111"
+      ],
+      "highPoint": 902
+    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "regions": [
         "CH-4114"
@@ -17803,6 +17954,18 @@
         "CH-4111"
       ],
       "highPoint": 1283
+    },
+    "swiss-plaun-sulla-sesa-from-alvaneu-dorf": {
+      "regions": [
+        "CH-5231"
+      ],
+      "highPoint": 1523
+    },
+    "swiss-riom-from-lai-barnagn": {
+      "regions": [
+        "CH-5232"
+      ],
+      "highPoint": 1258
     },
     "swiss-saillon-from-la-cleusette": {
       "regions": [
@@ -17822,6 +17985,24 @@
       ],
       "highPoint": 986
     },
+    "swiss-schonboden-from-davos-wiesen": {
+      "regions": [
+        "CH-5231"
+      ],
+      "highPoint": 1254
+    },
+    "swiss-schwandi-from-matt": {
+      "regions": [
+        "CH-3113"
+      ],
+      "highPoint": 935
+    },
+    "swiss-schwandi-from-rigi-staffel": {
+      "regions": [
+        "CH-2131"
+      ],
+      "highPoint": 1656
+    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "regions": [
         "CH-4111",
@@ -17829,17 +18010,35 @@
       ],
       "highPoint": 746
     },
+    "swiss-turliboden-from-moos": {
+      "regions": [
+        "CH-3114"
+      ],
+      "highPoint": 1552
+    },
     "swiss-turtmanntal-gruben-holustei-loop": {
       "regions": [
         "CH-4212"
       ],
       "highPoint": 2352
     },
+    "swiss-wildspitz-from-halsegg": {
+      "regions": [
+        "CH-2131"
+      ],
+      "highPoint": 1555
+    },
     "swiss-wysswasser-path-from-fiesch": {
       "regions": [
         "CH-4214"
       ],
       "highPoint": 1115
+    },
+    "swiss-zinols-from-surava": {
+      "regions": [
+        "CH-5231"
+      ],
+      "highPoint": 965
     },
     "taleggio-avolasio-piani-artavaggio": {
       "regions": [

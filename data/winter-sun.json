@@ -23521,15 +23521,40 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-alphutte-tritt-from-grund": {
+      "hours": 2.7,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "swiss-altstafelruns-from-grund": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "swiss-anzegg-from-luthern-bad": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-ardeve-from-grugnay": {
       "hours": 4.9,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-arosa-and-ochsenalp-loop": {
+      "hours": 4.8,
+      "noSunShare": 0.05,
       "points": 20
     },
     "swiss-bemont-from-bovernier": {
       "hours": 0.1,
       "noSunShare": 0.67,
       "points": 18
+    },
+    "swiss-bergli-unter-stafel-from-chnu": {
+      "hours": 0.7,
+      "noSunShare": 0.69,
+      "points": 13
     },
     "swiss-bovine-from-plan-de-lau": {
       "hours": 1.2,
@@ -23546,25 +23571,95 @@
       "noSunShare": 0,
       "points": 12
     },
+    "swiss-chanzelsagen-from-hubeli": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-chemin-dessous-from-martigny": {
       "hours": 0,
       "noSunShare": 1,
       "points": 15
+    },
+    "swiss-chlustalden-from-richisau": {
+      "hours": 1.2,
+      "noSunShare": 0.32,
+      "points": 19
+    },
+    "swiss-chlustalden-from-steppelbrucke": {
+      "hours": 0.1,
+      "noSunShare": 0.7,
+      "points": 20
+    },
+    "swiss-chraje-from-eigenthal": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "swiss-chreuelberg-from-mattlaui": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "swiss-coude-du-rhone-from-dorenaz": {
       "hours": 5,
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-crestasee-conn-and-caumasee-loop": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-dachli-from-krabel": {
+      "hours": 0.1,
+      "noSunShare": 0.88,
+      "points": 16
+    },
     "swiss-durnand-bemont-from-le-borgeaud": {
       "hours": 0,
       "noSunShare": 1,
       "points": 18
     },
+    "swiss-euschblanggen-from-chnu": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-giw-gibidum-lake-loop": {
       "hours": 6.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "swiss-gmeinalp-from-holl": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-grappli-from-obersee": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
+    "swiss-gubel-from-brulaui": {
+      "hours": 0.4,
+      "noSunShare": 0.53,
+      "points": 15
+    },
+    "swiss-habergschwand-from-fronalp": {
+      "hours": 3.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-hinter-saggberg-from-weiden": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 15
+    },
+    "swiss-huttenberge-from-walenguflen": {
+      "hours": 1.6,
+      "noSunShare": 0,
+      "points": 18
     },
     "swiss-la-crevasse-from-col-des-planches": {
       "hours": 5.7,
@@ -23575,6 +23670,16 @@
       "hours": 4.1,
       "noSunShare": 0,
       "points": 17
+    },
+    "swiss-landwasserviadukt-from-alvaneu-bad": {
+      "hours": 2.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-leidboden-from-davos-wiesen": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 15
     },
     "swiss-les-avants-narcissus-path": {
       "hours": 6.7,
@@ -23591,6 +23696,26 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-menzberg-from-gutenegg": {
+      "hours": 5.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-ober-murtschen-from-merlen": {
+      "hours": 2.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-obersee-and-nafels-berg-loop": {
+      "hours": 2.1,
+      "noSunShare": 0.35,
+      "points": 20
+    },
+    "swiss-obstock-from-facht": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 16
+    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "hours": 5.6,
       "noSunShare": 0,
@@ -23600,6 +23725,16 @@
       "hours": 6,
       "noSunShare": 0,
       "points": 19
+    },
+    "swiss-plaun-sulla-sesa-from-alvaneu-dorf": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "swiss-riom-from-lai-barnagn": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 15
     },
     "swiss-saillon-from-la-cleusette": {
       "hours": 5.3,
@@ -23616,19 +23751,49 @@
       "noSunShare": 0.3,
       "points": 20
     },
+    "swiss-schonboden-from-davos-wiesen": {
+      "hours": 2.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-schwandi-from-matt": {
+      "hours": 3.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-schwandi-from-rigi-staffel": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "hours": 4.8,
       "noSunShare": 0,
       "points": 18
+    },
+    "swiss-turliboden-from-moos": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "swiss-turtmanntal-gruben-holustei-loop": {
       "hours": 2.7,
       "noSunShare": 0.05,
       "points": 20
     },
+    "swiss-wildspitz-from-halsegg": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-wysswasser-path-from-fiesch": {
       "hours": 4.9,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-zinols-from-surava": {
+      "hours": 0.1,
+      "noSunShare": 0.9,
       "points": 20
     },
     "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {

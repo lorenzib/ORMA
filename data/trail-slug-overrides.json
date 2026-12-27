@@ -26411,6 +26411,171 @@
       "name": "Castello di Calizzano loop",
       "slug": "castello-di-calizzano-loop",
       "gloss": "a loop on path 362 from Calizzano, through the woods and open slopes of the upper Val Bormida"
+    },
+    "swiss-ober-murtschen-from-merlen": {
+      "name": "Ober Mürtschen from Merlen",
+      "slug": "ober-murtschen-from-merlen",
+      "gloss": "the waymarked path from Merlen up through woods and clearings past Gsponbachfall and Mürtschenalp to Ober Mürtschen, and back the same way"
+    },
+    "swiss-anzegg-from-luthern-bad": {
+      "name": "Änzegg from Luthern Bad",
+      "slug": "anzegg-from-luthern-bad",
+      "gloss": "the waymarked path from Luthern Bad up through woods and clearings past Ober-Niespel to Änzegg, and back the same way"
+    },
+    "swiss-gmeinalp-from-holl": {
+      "name": "Gmeinalp from Höll",
+      "slug": "gmeinalp-from-holl",
+      "gloss": "the waymarked path from Höll up through the woods to Gmeinalp, and back the same way"
+    },
+    "swiss-alphutte-tritt-from-grund": {
+      "name": "Alphütte Tritt from Grund",
+      "slug": "alphutte-tritt-from-grund",
+      "gloss": "the waymarked path from Grund up through woods and clearings past Unterst Hütte to Alphütte Tritt, and back the same way"
+    },
+    "swiss-wildspitz-from-halsegg": {
+      "name": "Wildspitz from Halsegg",
+      "slug": "wildspitz-from-halsegg",
+      "gloss": "the waymarked path from Halsegg up through woods and clearings past Langmatt to Wildspitz, and back the same way"
+    },
+    "swiss-chanzelsagen-from-hubeli": {
+      "name": "Chanzelsagen from Hübeli",
+      "slug": "chanzelsagen-from-hubeli",
+      "gloss": "the waymarked path from Hübeli across open slopes and pastures past Opfersei, Seeblenschür and Ober-Fluh to Chanzelsagen, and back the same way"
+    },
+    "swiss-menzberg-from-gutenegg": {
+      "name": "Menzberg from Gutenegg",
+      "slug": "menzberg-from-gutenegg",
+      "gloss": "the waymarked path from Gutenegg across open slopes and pastures past Chorb and Ankeschwändi to Menzberg, and back the same way"
+    },
+    "swiss-schwandi-from-rigi-staffel": {
+      "name": "Schwändi from Rigi Staffel",
+      "slug": "schwandi-from-rigi-staffel",
+      "gloss": "the waymarked path from Rigi Staffel down across open slopes and pastures to Schwändi, and back the same way"
+    },
+    "swiss-dachli-from-krabel": {
+      "name": "Dächli from Kräbel",
+      "slug": "dachli-from-krabel",
+      "gloss": "the waymarked path from Kräbel up through the woods to Dächli, and back the same way"
+    },
+    "swiss-turliboden-from-moos": {
+      "name": "Türliboden from Moos",
+      "slug": "turliboden-from-moos",
+      "gloss": "the waymarked path from Moos up across open slopes and pastures past Ratlis and Chängel to Türliboden, and back the same way"
+    },
+    "swiss-hinter-saggberg-from-weiden": {
+      "name": "Hinter Saggberg from Weiden",
+      "slug": "hinter-saggberg-from-weiden",
+      "gloss": "the waymarked path from Weiden up through the woods to Hinter Saggberg, and back the same way"
+    },
+    "swiss-plaun-sulla-sesa-from-alvaneu-dorf": {
+      "name": "Plaun sulla Sesa from Alvaneu Dorf",
+      "slug": "plaun-sulla-sesa-from-alvaneu-dorf",
+      "gloss": "the waymarked path from Alvaneu Dorf up through woods and clearings to Plaun sulla Sesa, and back the same way"
+    },
+    "swiss-landwasserviadukt-from-alvaneu-bad": {
+      "name": "Landwasserviadukt from Alvaneu Bad",
+      "slug": "landwasserviadukt-from-alvaneu-bad",
+      "gloss": "the waymarked path from Alvaneu Bad across open slopes and pastures to Landwasserviadukt, and back the same way"
+    },
+    "swiss-zinols-from-surava": {
+      "name": "Zinols from Surava",
+      "slug": "zinols-from-surava",
+      "gloss": "the waymarked path from Surava through woods and clearings past Plan la Rezgia to Zinols, and back the same way"
+    },
+    "swiss-chraje-from-eigenthal": {
+      "name": "Chräje from Eigenthal",
+      "slug": "chraje-from-eigenthal",
+      "gloss": "the waymarked path from Eigenthal down through the woods past Guberwald to Chräje, and back the same way"
+    },
+    "swiss-chlustalden-from-steppelbrucke": {
+      "name": "Chlüstalden from Steppelbrücke",
+      "slug": "chlustalden-from-steppelbrucke",
+      "gloss": "the waymarked path from Steppelbrücke up through the woods past Chlüstaldenstutz to Chlüstalden, and back the same way"
+    },
+    "swiss-chlustalden-from-richisau": {
+      "name": "Chlüstalden from Richisau",
+      "slug": "chlustalden-from-richisau",
+      "gloss": "the waymarked path from Richisau through the woods to Chlüstalden, and back the same way"
+    },
+    "swiss-chreuelberg-from-mattlaui": {
+      "name": "Chreuelberg from Mattlaui",
+      "slug": "chreuelberg-from-mattlaui",
+      "gloss": "the waymarked path from Mattlaui up through the woods past Alten Ächer to Chreuelberg, and back the same way"
+    },
+    "swiss-schwandi-from-matt": {
+      "name": "Schwändi from Matt",
+      "slug": "schwandi-from-matt",
+      "gloss": "the waymarked path from Matt across open slopes and pastures past Brittern to Schwändi, and back the same way"
+    },
+    "swiss-gubel-from-brulaui": {
+      "name": "Gubel from Brulaui",
+      "slug": "gubel-from-brulaui",
+      "gloss": "the waymarked path from Brulaui through the woods past Rietboden to Gubel, and back the same way"
+    },
+    "swiss-schonboden-from-davos-wiesen": {
+      "name": "Schönboden from Davos Wiesen",
+      "slug": "schonboden-from-davos-wiesen",
+      "gloss": "the waymarked path from Davos Wiesen through the woods past Wiesner Viadukt to Schönboden, and back the same way"
+    },
+    "swiss-leidboden-from-davos-wiesen": {
+      "name": "Leidboden from Davos Wiesen",
+      "slug": "leidboden-from-davos-wiesen",
+      "gloss": "the waymarked path from Davos Wiesen through the woods to Leidboden, and back the same way"
+    },
+    "swiss-obersee-and-nafels-berg-loop": {
+      "name": "Obersee and Näfels Berg loop",
+      "slug": "obersee-and-nafels-berg-loop",
+      "gloss": "a waymarked loop from Obersee through woods and clearings past Näfels Berg, Vorderahornen, Ällenboden and Stafelbrücke, back to the start"
+    },
+    "swiss-obstock-from-facht": {
+      "name": "Obstock from Facht",
+      "slug": "obstock-from-facht",
+      "gloss": "the waymarked path from Facht up through the woods past Wändenwald to Obstock, and back the same way"
+    },
+    "swiss-habergschwand-from-fronalp": {
+      "name": "Habergschwänd from Fronalp",
+      "slug": "habergschwand-from-fronalp",
+      "gloss": "the waymarked path from Fronalp through woods and clearings past Mullern, Sattelboden and Mittlere Nüenalp to Habergschwänd, and back the same way"
+    },
+    "swiss-riom-from-lai-barnagn": {
+      "name": "Riom from Lai Barnagn",
+      "slug": "riom-from-lai-barnagn",
+      "gloss": "the waymarked path from Lai Barnagn across open slopes and pastures past Crap Barnagn to Riom, and back the same way"
+    },
+    "swiss-bergli-unter-stafel-from-chnu": {
+      "name": "Bergli Unter Stafel from Chnü",
+      "slug": "bergli-unter-stafel-from-chnu",
+      "gloss": "the waymarked path from Chnü up through woods and clearings past Stutz to Bergli Unter Stafel, and back the same way"
+    },
+    "swiss-euschblanggen-from-chnu": {
+      "name": "Euschblanggen from Chnü",
+      "slug": "euschblanggen-from-chnu",
+      "gloss": "the waymarked path from Chnü up through the woods to Euschblanggen, and back the same way"
+    },
+    "swiss-altstafelruns-from-grund": {
+      "name": "Altstafelruns from Grund",
+      "slug": "altstafelruns-from-grund",
+      "gloss": "the waymarked path from Grund up through woods and clearings past Fittereneggli to Altstafelruns, and back the same way"
+    },
+    "swiss-grappli-from-obersee": {
+      "name": "Grappli from Obersee",
+      "slug": "grappli-from-obersee",
+      "gloss": "the waymarked path from Obersee up through the woods to Grappli, and back the same way"
+    },
+    "swiss-huttenberge-from-walenguflen": {
+      "name": "Hüttenberge from Walenguflen",
+      "slug": "huttenberge-from-walenguflen",
+      "gloss": "the waymarked path from Walenguflen up across open slopes and pastures past Hüttlachen to Hüttenberge, and back the same way"
+    },
+    "swiss-crestasee-conn-and-caumasee-loop": {
+      "name": "Crestasee, Conn and Caumasee loop",
+      "slug": "crestasee-conn-and-caumasee-loop",
+      "gloss": "a waymarked loop from Flims Waldhaus through the woods past Lag Prau Pulté, Crestasee, Conn and Caumasee, back to the start"
+    },
+    "swiss-arosa-and-ochsenalp-loop": {
+      "name": "Arosa and Ochsenalp loop",
+      "slug": "arosa-and-ochsenalp-loop",
+      "gloss": "a waymarked loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start"
     }
   }
 }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-wildspitz-from-halsegg",
+  "distanceKm": 4.8,
+  "ascentM": 327,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1323
+    },
+    {
+      "km": 0.1,
+      "elev": 1322
+    },
+    {
+      "km": 0.4,
+      "elev": 1382
+    },
+    {
+      "km": 0.7,
+      "elev": 1418
+    },
+    {
+      "km": 1.1,
+      "elev": 1483
+    },
+    {
+      "km": 1.5,
+      "elev": 1535
+    },
+    {
+      "km": 1.7,
+      "elev": 1555
+    },
+    {
+      "km": 1.8,
+      "elev": 1548
+    },
+    {
+      "km": 2.2,
+      "elev": 1506
+    },
+    {
+      "km": 2.5,
+      "elev": 1516
+    },
+    {
+      "km": 2.9,
+      "elev": 1521
+    },
+    {
+      "km": 3.2,
+      "elev": 1546
+    },
+    {
+      "km": 3.6,
+      "elev": 1501
+    },
+    {
+      "km": 4,
+      "elev": 1433
+    },
+    {
+      "km": 4.4,
+      "elev": 1404
+    },
+    {
+      "km": 4.7,
+      "elev": 1325
+    },
+    {
+      "km": 4.8,
+      "elev": 1323
+    }
+  ]
+}
