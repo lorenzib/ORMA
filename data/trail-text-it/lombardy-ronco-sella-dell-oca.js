@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Ronco, Villa Carcina, where CAI path 301 starts": "Ronco, Villa Carcina, dove parte il sentiero CAI 301",
-  "Route map of Sella dell'Oca from Ronco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronco alla Sella dell'Oca: il tracciato e la salita, disegnati da ORMA",
+  "A town along a valley floor between brown wooded hills in low winter sun": "Una cittadina lungo il fondovalle tra colline boscose e brune nel sole basso invernale",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ronco (Villa Carcina), at about 255 m. The red and white signs for CAI path 301 start here.": "Parti da Ronco (Villa Carcina), a circa 255 m. Qui partono i segnavia bianco-rossi del sentiero CAI 301.",
   "Follow the signs for CAI path 301 past Ronco, Roccolo della Costa, Roccolo di Zoadello and Uccellanda Sella dell'Oca to Sella dell'Oca. Come back the same way.": "Segui i segnavia del sentiero CAI 301 passando per Ronco, Roccolo della Costa, Roccolo di Zoadello e Uccellanda Sella dell'Oca fino alla Sella dell'Oca. Torna per la stessa via.",
   "CAI path 301 signs at Ronco; Ronco; Roccolo della Costa; Roccolo di Zoadello; Uccellanda Sella dell'Oca; Sella dell'Oca; back the same way.": "Segnavia del sentiero CAI 301 a Ronco; Ronco; Roccolo della Costa; Roccolo di Zoadello; Uccellanda Sella dell'Oca; Sella dell'Oca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Villa Carcina in the Val Trompia, near the walk": "Villa Carcina in Val Trompia, vicino al percorso"
 });

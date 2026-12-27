@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
   "Casali d'Aschi, where CAI path 481 begins": "Casali d'Aschi, dove inizia il sentiero CAI 481",
-  "Route map of Fonte di Vico from Casali d'Aschi: its line and its climb, drawn by ORMA": "Mappa del percorso Fonte di Vico da Casali d'Aschi: il tracciato e la salita, disegnati da ORMA",
+  "Broken stone walls in dry grass, with trees growing among them": "Muri di pietra in rovina tra l’erba secca, con alberi cresciuti in mezzo",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Casali d'Aschi (about 688 m), where CAI path 481 begins by the road; park with care where parking is allowed.": "Parti da Casali d'Aschi (circa 688 m), dove il sentiero CAI 481 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 481 towards Fonte di Vico. On the way the path passes Le Grippe after about 1.3 km and Rifugio Capo Croce after about 2.4 km. It reaches Fonte di Vico (about 1,098 m) after 3.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 481 in direzione Fonte di Vico. Lungo il percorso il sentiero passa per Le Grippe dopo circa 1,3 km e per il Rifugio Capo Croce dopo circa 2,4 km. Arriva a Fonte di Vico (circa 1.098 m) dopo 3,3 km. Torna per la stessa via.",
   "CAI 481 signs from Casali d'Aschi; past Le Grippe; past Rifugio Capo Croce; on to Fonte di Vico; back the same way.": "Segnavia CAI 481 da Casali d'Aschi; oltre Le Grippe; oltre il Rifugio Capo Croce; fino a Fonte di Vico; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruins of Le Grippe, near the walk": "I ruderi di Le Grippe, vicino al percorso"
 });

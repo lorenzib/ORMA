@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Perquelin, Saint-Pierre-de-Chartreuse, where the waymarked path starts": "Perquelin, Saint-Pierre-de-Chartreuse, dove parte il sentiero segnato",
-  "Route map of Ruisseau de Rajasse from Perquelin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Perquelin a Ruisseau de Rajasse: il tracciato e la salita, disegnati da ORMA",
+  "A clear shallow stream over stones, between green banks": "Un torrente limpido e basso tra i sassi, con rive verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Perquelin (Saint-Pierre-de-Chartreuse), at about 974 m. The yellow waymarks for the waymarked path start here.": "Parti da Perquelin (Saint-Pierre-de-Chartreuse), a circa 974 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Ruisseau de Rajasse. The path climbs about 250 m to Ruisseau de Rajasse, at about 1,224 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Ruisseau de Rajasse. Si sale di circa 250 m fino a Ruisseau de Rajasse, a circa 1.224 m. Torna per la stessa via.",
   "The waymarked path signs at Perquelin; Ruisseau de Rajasse; back the same way.": "Segnavia del sentiero segnato a Perquelin; Ruisseau de Rajasse; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A mountain stream near Perquelin, near the walk": "Un torrente di montagna vicino a Perquelin, vicino al percorso"
 });

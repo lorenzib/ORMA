@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Tavernole sul Mella, where waymarked path 1 starts": "Tavernole sul Mella, dove parte il sentiero 1",
-  "Route map of Monte Pergua from Tavernole sul Mella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tavernole sul Mella al Monte Pergua: il tracciato e la salita, disegnati da ORMA",
+  "A stony stream below village houses and a church, with rocky hills behind": "Un torrente sassoso sotto le case del paese e una chiesa, con colline rocciose dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Tavernole sul Mella, at about 491 m. The red and white signs for waymarked path 1 start here.": "Parti da Tavernole sul Mella, a circa 491 m. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care e Mazzocca fino al Monte Pergua. Torna per la stessa via.",
   "Waymarked path 1 signs at Tavernole sul Mella; Chiesa dei Santi Filippo e Giacomo; Chiesa di San Rocco; Care; Mazzocca; Monte Pergua; back the same way.": "Segnavia del sentiero 1 a Tavernole sul Mella; Chiesa dei Santi Filippo e Giacomo; Chiesa di San Rocco; Care; Mazzocca; Monte Pergua; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Mella at Tavernole sul Mella, near the walk": "Il Mella a Tavernole sul Mella, vicino al percorso"
 });

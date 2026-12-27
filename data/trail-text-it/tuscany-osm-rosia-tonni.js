@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Rosia, where path 114 starts": "Rosia, dove parte il sentiero 114",
-  "Route map of Rosia to Tonni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rosia a Tonni: il tracciato e la salita, disegnati da ORMA",
+  "Clear shallow water flowing around large pale stones": "Acqua bassa e limpida che scorre attorno a grandi pietre chiare",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Rosia. Path 114 starts here: follow its red and white waymarks.": "Parti da Rosia. Il sentiero 114 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 114 to Tonni. Come back the same way.": "Segui i segnavia del sentiero 114 fino a Tonni. Torna per la stessa via.",
   "Path 114 waymarks from Rosia; Tonni; back the same way.": "Segnavia del sentiero 114 da Rosia; Tonni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rosia stream at Rosia, near the walk": "Il torrente Rosia a Rosia, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-acquadalto-loop",
   "name": "Acquadalto loop",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:12.015Z",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:50:26.373Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 775859,
@@ -217,7 +217,7 @@
       "label": "Acquadalto loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 133214,
-      "sha256": "2fa03b188eae717c7ed594f166be2e0f40c39d021bc1c65901ca5d4b04534eaa"
+      "sha256": "4d697df929f279cccc124ed1345189857cdd5518f472463d58154b044600d50a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Acquadalto loop safety information",
       "url": "safety.json",
       "bytes": 2005,
-      "sha256": "d621e54c0903ea10eb79b4a64ec3f4c770cc4a25a2a89882cd4a6e21e5629e5c"
+      "sha256": "e6985cfa070fa61600a307b061dcd64c3531eff39a4e99493280ebc5f2fa7741"
     }
   ]
 }

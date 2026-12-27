@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-schia-monte-caio",
-  "generatedAt": "2026-12-21T00:00:00Z",
+  "generatedAt": "2026-12-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.7,
-    "ascentM": 277,
+    "ascentM": 300,
     "highestPointM": 1546,
-    "expectedDuration": "2 h 10 min",
+    "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
     "shadePercent": 59
   },
@@ -35,7 +35,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-21",
+      "downloadedAt": "2026-12-27",
       "licence": "ODbL"
     }
   ],

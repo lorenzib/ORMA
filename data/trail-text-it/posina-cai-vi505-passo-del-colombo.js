@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Contrà Ganna, where CAI path 505 begins": "Contrà Ganna, dove inizia il sentiero CAI 505",
-  "Route map of Passo del Colombo from Contrà Ganna: its line and its climb, drawn by ORMA": "Mappa del percorso Passo del Colombo da Contrà Ganna: il tracciato e la salita, disegnati da ORMA",
+  "A low stone wall with a dark doorway, surrounded by grass and bushes": "Un basso muro di pietra con un’apertura scura, circondato da erba e cespugli",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Contrà Ganna (about 646 m), where CAI path 505 begins by the road; park with care where parking is allowed.": "Parti da Contrà Ganna (circa 646 m), dove il sentiero CAI 505 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 505 towards Passo del Colombo. It reaches Passo del Colombo (about 1,363 m) after 2.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 505 in direzione del Passo del Colombo. Arriva al Passo del Colombo (circa 1.363 m) dopo 2,6 km. Torna per la stessa via.",
   "CAI 505 signs from Contrà Ganna; on to Passo del Colombo; back the same way.": "Segnavia CAI 505 da Contrà Ganna; fino al Passo del Colombo; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old lime kiln at Calcara, near the walk": "La vecchia fornace da calce di Calcara, vicino al percorso"
 });

@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 240 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 240 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Fontaine, Les Avanchers-Valmorel, where waymarked path B26 starts": "Fontaine, Les Avanchers-Valmorel, dove parte il sentiero B26",
-  "Route map of Les Balcons du Morel: its line and its climb, drawn by ORMA": "Mappa del percorso Les Balcons du Morel: il tracciato e la salita, disegnati da ORMA",
+  "A broad snowy pass between two rocky peaks in blue shade": "Un ampio valico innevato tra due cime rocciose in un’ombra azzurra",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Fontaine (Les Avanchers-Valmorel), at about 1,345 m; there is a car park. The yellow waymarks for waymarked path B26 start here.": "Parti dalla Fontaine (Les Avanchers-Valmorel), a circa 1.345 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero B26.",
   "Follow the signs for waymarked path B26 through woods and clearings, past Montolivet and Chapelle Saint-Georges, and round back to Fontaine.": "Segui i segnavia del sentiero B26 tra boschi e radure, passando per Montolivet e Chapelle Saint-Georges, e torna alla Fontaine.",
   "Waymarked path B26 signs at Fontaine; Montolivet; Chapelle Saint-Georges; back to Fontaine.": "Segnavia del sentiero B26 alla Fontaine; Montolivet; Chapelle Saint-Georges; ritorno alla Fontaine.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Col du Mottet seen from Combelouvière in winter, near the walk": "Il Col du Mottet visto da Combelouvière in inverno, vicino al percorso"
 });

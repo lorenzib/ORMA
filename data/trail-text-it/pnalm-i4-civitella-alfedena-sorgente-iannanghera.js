@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Stay on path I4 at the spring: the paths on up the Valle Iannanghera are not all open to dogs": "Alla sorgente resta sul sentiero I4: non tutti i sentieri che salgono per la Valle Iannanghera sono aperti ai cani",
   "Woodland path": "Sentiero nel bosco",
   "Via Nazionale on the edge of Civitella Alfedena, where park path I4 starts": "Via Nazionale al margine di Civitella Alfedena, dove parte il sentiero I4 del Parco",
-  "Route map of From Civitella Alfedena to the Sorgente Iannanghera on park path I4: its line and its climb, drawn by ORMA": "Mappa del percorso Da Civitella Alfedena alla Sorgente Iannanghera, sentiero I4: il tracciato e la salita, disegnati da ORMA",
+  "A white village on a slope below a wooded mountain, under a deep blue sky": "Un paese bianco su un pendio sotto una montagna boscosa, con un cielo blu intenso",
   "Shaded for more than half the way in woods; open in the clearings.": "All’ombra per più di metà nel bosco; scoperto nelle radure.",
   "Start on Via Nazionale on the edge of Civitella Alfedena, the village above the Lago di Barrea, and follow the park’s signs for path I4.": "Parti da Via Nazionale al margine di Civitella Alfedena, il paese sopra il Lago di Barrea, e segui i cartelli del Parco per il sentiero I4.",
   "The I4 path climbs gently out of the village through woods and small clearings to the Sorgente Iannanghera, a spring at the mouth of the Valle Iannanghera at about 1,270 m, where the park path ends. Come back the same way.": "Il sentiero I4 sale dolcemente fuori dal paese tra boschi e piccole radure fino alla Sorgente Iannanghera, una sorgente all’imbocco della Valle Iannanghera a circa 1.270 m, dove finisce il sentiero del Parco. Torna per la stessa via.",
   "I4 signs on Via Nazionale; the path through the woods; the Sorgente Iannanghera; back the same way.": "Cartelli I4 su Via Nazionale; il sentiero nel bosco; la Sorgente Iannanghera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Civitella Alfedena in summer, near the walk": "Civitella Alfedena in estate, vicino al percorso"
 });

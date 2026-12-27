@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Cadelfoglia, where path 592E starts": "Cadelfoglia, dove parte il sentiero 592E",
-  "Route map of Cadelfoglia to Bocchetta di Piazzacava: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cadelfoglia alla Bocchetta di Piazzacava: il tracciato e la salita, disegnati da ORMA",
+  "A small church with a bell tower on a wooded rise above a green meadow": "Una piccola chiesa con campanile su un’altura boscosa sopra un prato verde",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Cadelfoglia. Path 592E starts here: follow its red and white waymarks.": "Parti da Cadelfoglia. Il sentiero 592E parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 592E to Bocchetta di Piazzacava. Come back the same way.": "Segui i segnavia del sentiero 592E fino alla Bocchetta di Piazzacava. Torna per la stessa via.",
   "Path 592E waymarks from Cadelfoglia; Bocchetta di Piazzacava; back the same way.": "Segnavia del sentiero 592E da Cadelfoglia; Bocchetta di Piazzacava; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Blello, near the walk": "La chiesa di Blello, vicino al percorso"
 });

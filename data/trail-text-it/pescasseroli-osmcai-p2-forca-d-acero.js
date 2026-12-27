@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Strada Regionale 509, where CAI path P2 begins": "Strada Regionale 509, dove inizia il sentiero CAI P2",
-  "Route map of Forca d'Acero from Strada Regionale 509: its line and its climb, drawn by ORMA": "Mappa del percorso Forca d'Acero dalla Strada Regionale 509: il tracciato e la salita, disegnati da ORMA",
+  "Mossy beech trunks and red fallen leaves, with a road curving between them": "Tronchi di faggio con muschio e foglie rosse a terra, con una strada che curva nel bosco",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Strada Regionale 509 (about 1,505 m), where CAI path P2 begins by the road; park with care where parking is allowed.": "Parti dalla Strada Regionale 509 (circa 1.505 m), dove il sentiero CAI P2 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path P2 towards Forca d'Acero. It reaches Forca d'Acero (about 1,539 m) after 1.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI P2 in direzione Forca d'Acero. Arriva a Forca d'Acero (circa 1.539 m) dopo 1,3 km. Torna per la stessa via.",
   "CAI P2 signs from Strada Regionale 509; on to Forca d'Acero; back the same way.": "Segnavia CAI P2 dalla Strada Regionale 509; fino a Forca d'Acero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The beech wood at Forca d’Acero, near the walk": "La faggeta di Forca d’Acero, vicino al percorso"
 });

@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 180 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Villard, Orelle, where the waymarked path starts": "Le Villard, Orelle, dove parte il sentiero segnato",
-  "Route map of Chapelle Saint-Sébastien from Le Villard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Villard alla Chapelle Saint-Sébastien: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise lake below a steep forest, with dry grass in front": "Un lago turchese sotto un bosco ripido, con erba secca in primo piano",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Villard (Orelle), at about 932 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Villard (Orelle), a circa 932 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past L'Arc and Retenue de Bissortette to Chapelle Saint-Sébastien. Come back the same way.": "Segui i segnavia del sentiero segnato passando per L'Arc e Retenue de Bissortette fino alla Chapelle Saint-Sébastien. Torna per la stessa via.",
   "The waymarked path signs at Le Villard; L'Arc; Retenue de Bissortette; Chapelle Saint-Sébastien; back the same way.": "Segnavia del sentiero segnato a Le Villard; L'Arc; Retenue de Bissortette; Chapelle Saint-Sébastien; ritorno per la stessa via.",
   "Fontaine de la Terre": "Fontaine de la Terre",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "La Teurre at Orelle, near the walk": "La Teurre a Orelle, vicino al percorso"
 });
