@@ -2705,6 +2705,12 @@
       "summary": "A low walk from Wimmis past its castle and over the Spissi meadows below the Niesen, through the Zünigwald to the chapel at Oey, and back the same way. Go in March for the snowdrops.",
       "rows": [
         {
+          "icon": "lead",
+          "care": true,
+          "title": "On a lead",
+          "text": "1 December–31 July: lead on through the Niesen wildlife area, km 2.1–3.5 and again on the way back."
+        },
+        {
           "icon": "livestock",
           "care": true,
           "title": "Cows grazing",
@@ -5946,7 +5952,7 @@
         {
           "icon": "wildlife",
           "title": "Wildlife rest zone",
-          "text": "1 December–15 April: lead on, stay on the marked route."
+          "text": "1 December–15 April: lead on, stay on the marked route. Champoussin fen: lead on all year."
         },
         {
           "icon": "livestock",

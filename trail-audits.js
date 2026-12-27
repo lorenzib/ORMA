@@ -82873,6 +82873,7 @@
           "Berner Wanderwege, “Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis”",
           "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
           "geo.admin.ch (Swiss federal geoportal): the Oey end of the line is in the Diemtigtal regional nature park (no access or dog rule); no federal hunting reserve, bird reserve or wildlife rest zone",
+          "Canton of Bern, Wildtierschutzverordnung (WTSchV, BSG 922.63), annex 2, area no. 102 Niesen, zone 3: dogs on a lead from 1 December to 31 July; the line is inside it for about 1.4 km each way, read on the annex map; https://www.belex.sites.be.ch/app/de/texts_of_law/922.63 (read 27 December 2026)",
           "OpenStreetMap ways along the board’s line (109 ways), road, surface, woodland and water data"
         ],
         date: '2026-12-01'
@@ -82885,7 +82886,7 @@
       shadeDescription: "About a third in shade, in the Zünigwald; the Spissi meadows and the lanes in Wimmis and Oey are open.",
       terrainDescription: "A low walk for early spring at the foot of the Niesen: from Wimmis past its castle and church, across the Spissi meadows where spring snowflakes and snowdrops flower in March, along an old stone wall and through the Zünigwald to the chapel at Oey, in the Diemtigtal nature park.",
       waterDescription: "No drinking fountain mapped on the line; there are cafés and fountains in Wimmis and Oey at either end. Carry water for your dog.",
-      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). From 1 December to 31 July keep it on a lead through the Niesen wildlife protection area too, about km 2.1 to 3.5 on the way out and again on the way back.",
       tips: "Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the snowdrops; the walk is low enough for most of the year.",
       sourceLinks: [
         { label: "Berner Wanderwege, Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis", url: "https://www.outdooractive.com/it/r/37772583" },
@@ -88813,6 +88814,7 @@
           "Valais, Loi d’application de la loi fédérale sur la protection des animaux (LALPA, RS 455.1), art. 30: dogs on a lead in built-up areas and near farm animals (“à proximité des animaux de rente”), and under control everywhere else (Valais veterinary office, Sécurité publique)",
           "geo.admin.ch (Swiss federal geoportal): the line crosses the Champoussin wildlife rest zone (no. 134.0, 1 December – 15 April: “durchqueren nur auf eingezeichneter Route, Hunde an der Leine führen”) and the federal fen Champoussin (no. 2027); no hunting reserve, bird reserve or park",
           "Val-d’Illiez publishes no police regulation with a dog article online (searched 2 Dec 2026); the cantonal rule applies",
+          "Canton of Valais, decision protecting the fens Champoussin, Bochasse and Les Champeys (SGS 451.346, 9 November 2005), art. 4 para. 1 n: dogs must be on a lead in the reserves and their buffer zones, all year; https://lex.vs.ch/app/de/texts_of_law/451.346 (read 27 December 2026)",
           "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
         ],
         date: '2026-12-03'
@@ -88825,7 +88827,7 @@
       shadeDescription: "Half in the open on the sunny pastures of Champoussin, half in the woods on the way down and back up.",
       terrainDescription: "A short story trail on the sunny shelf of Champoussin, high above the Val d’Illiez, made with the schoolchildren of the valley around Frâchette, a little girl of their own invention. It crosses open pastures and alp tracks to the farm restaurants of Chez Gaby, drops through the old chalets of the hamlet, and comes back through the woods, with the long wall of the Dents du Midi across the valley almost all the way.",
       waterDescription: "No fountain or stream is mapped on the loop; the restaurants at Chez Gaby, about 1.8 km, and in Champoussin serve walkers. Carry water for your dog on warm days.",
-      dogNotes: "Keep your dog on a lead in Champoussin and near cows on the pastures, as Valais law asks; from 1 December to 15 April the Champoussin wildlife rest zone also asks for a lead and for walkers to stay on the marked route.",
+      dogNotes: "Keep your dog on a lead in Champoussin and near cows on the pastures, as Valais law asks, and all year across the protected Champoussin fen (about 660 m of the walk); from 1 December to 15 April the Champoussin wildlife rest zone also asks for a lead and for walkers to stay on the marked route.",
       tips: "Start at the Frâchette shelter just before Champoussin: a 6.3 km loop with 360 m of climb, 2:30 h as the board gives it. Children can follow the wooden boards of the story and the quiz on the way.",
       sourceLinks: [
         { label: "Région Dents du Midi, Légende de Frâchette", url: "https://www.outdooractive.com/it/r/805147113" },
@@ -214937,6 +214939,7 @@
           "Gemeinde Giswil, Reglement über das Halten von Hunden und die Hundesteuer (GSR 808, 28 November 1994, as amended 17 September 2018), art. 4 para. 1: dogs on a lead (d) on paths and hiking trails before meeting people, animals or vehicles, (e) in and along forests from mid-March to the end of June, (f) where signed, namely in wildlife rest zones and nature reserves; art. 3: no dogs in cemeteries, pools, school sports grounds and playgrounds (none on the walk); https://www.giswil.ch/_doc/5043964 (listed on https://www.giswil.ch/reglemente)",
           "Canton Obwalden, Reglement über die kantonalen Wildruhezonen (GDB 651.150, 21 January 2014, as of 1 August 2021), art. 3 and 4: in zones no. 1 to 7 from 1 December to 15 July only on marked paths, and dogs on a lead; zones no. 6 Teufimatt and no. 7 Ross- und Dälenboden (Giswil) on this walk; https://ow.lexwork.naz.ch/de/dta/651.150.pdf; perimeters from geo.admin.ch (ch.bafu.wrz-wildruhezonen_portal), 11 December 2026",
           "geo.admin.ch (Swiss federal geoportal), 11 December 2026: federal hunting reserves, wildlife rest zones, raised bogs, fens, moorlands, floodplains, dry meadows, amphibian sites, BLN, Ramsar and Emerald sites and forest reserves checked along the line (identify call proved with the Aletsch BLN control point); no federal hunting reserve; the Glaubenberg moorland, the BLN Flyschlandschaft Haglere – Glaubenberg – Schlieren and the federal moor inventories have no dog rule of their own; findings in the audit comment",
+          "Canton Obwalden, Amt für Wald und Landschaft, media release of 17 November 2022: dogs on a lead all year in the nature protection zones, which are signed on the ground; https://www.ow.ch/_doc/315484; the protection plan for the national moors of Giswil is GDB 786.50 (read 27 December 2026)",
           "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
         ],
         date: '2026-12-11'
@@ -214944,12 +214947,12 @@
       shadeCoverage: 10,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ["About 3.1 km along the ridge from the Looegg over the Haldimattstock is a mountain path (graded T2): wear proper shoes and keep your dog close","The descent from the Rotspitz to the Glaubenbielen alp huts is steep: take it slowly with your dog","The log path through the fens is slippery when wet, and the moors are protected: keep your dog on the path","Cattle graze the alps in summer: keep your dog on a lead near the herds"],
+      surfaceHazards: ["About 3.1 km along the ridge from the Looegg over the Haldimattstock is a mountain path (graded T2): wear proper shoes and keep your dog close","The descent from the Rotspitz to the Glaubenbielen alp huts is steep: take it slowly with your dog","The log path through the protected fens is slippery when wet: keep your dog on the path, and on a lead all year in the signed nature protection zones","Cattle graze the alps in summer: keep your dog on a lead near the herds"],
       terrainType: "Moor log path, alp tracks and ridge path",
       shadeDescription: "Almost all open moor, alp and ridge, with only short stretches of thin forest.",
       terrainDescription: "A small asphalt road at the start, then a log path and alp tracks through fens and open forest, a mountain path along a grassy ridge and a steep descent back to the alp huts.",
       waterDescription: "A spring by the path about 1.3 km from the start and streams in the moors on the way out; nothing on the ridge. The alp café at Glaubenbielen and the Jänzimatt alp shop by the car park sell food and drinks. Bring water and a bowl.",
-      dogNotes: "Giswil asks for a lead on paths before you meet people, animals or vehicles, which here includes the herds on the alps, and in and along the forest from mid-March to the end of June. In the two wildlife rest zones on the walk, Ross- und Dälenboden and Teufimatt, dogs must be on a lead and stay on the paths from 1 December to 15 July.",
+      dogNotes: "Giswil asks for a lead on paths before you meet people, animals or vehicles, which here includes the herds on the alps, and in and along the forest from mid-March to the end of June. In the two wildlife rest zones on the walk, Ross- und Dälenboden and Teufimatt, dogs must be on a lead and stay on the paths from 1 December to 15 July. In the signed nature protection zones of the fens, dogs must be on a lead all year.",
       tips: "Start at Glaubenbielen: a 13.1 km loop with 508 m of climb, about 4 h 15. The Panoramastrasse to the start is closed in winter; the board suggests July to October.",
       sourceLinks: [
         { label: "Obwalden Tourismus, Haldimattstock Rundtour", url: "https://www.outdooractive.com/de/r/44513365" },

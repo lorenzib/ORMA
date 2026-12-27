@@ -22,7 +22,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows grazing": "Mucche al pascolo",
   "Some shade": "Un po’ d’ombra",
   "In Champoussin and near cows on the pastures: Valais law.": "A Champoussin e vicino alle mucche sui pascoli: legge vallesana.",
-  "1 December–15 April: lead on, stay on the marked route.": "Dal 1° dicembre al 15 aprile: guinzaglio e resta sul percorso segnato.",
+  "1 December–15 April: lead on, stay on the marked route. Champoussin fen: lead on all year.": "Dal 1° dicembre al 15 aprile: guinzaglio e resta sul percorso segnato. Palude di Champoussin: guinzaglio tutto l’anno.",
   "Summer pastures: short lead, walk round the herds calmly.": "Pascoli estivi: guinzaglio corto, aggira le mandrie con calma.",
   "About half the walk.": "Circa metà della passeggiata.",
   "Frâchette shelter": "Rifugio di Frâchette",
