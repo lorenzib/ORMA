@@ -1,5 +1,5 @@
 {
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "trailFixtures": {
     "easy-reviewed": {
       "metrics": {
@@ -343,7 +343,7 @@
     },
     {
       "id": "heat-sensitive-dog-hot-day",
-      "decision": "A normally easy route drops to caution when current heat is high for a heat-sensitive dog.",
+      "decision": "A normally easy route drops to caution for a heat-sensitive dog when the walk reaches 25 °C (at 28 °C the day is ruled out).",
       "dog": {
         "ageYears": 4,
         "weightKg": 22,
@@ -356,7 +356,8 @@
       "trail": "easy-reviewed",
       "currentConditions": {
         "status": "known",
-        "heatRisk": "high"
+        "heatRisk": "moderate",
+        "walkMaxC": 25
       },
       "expected": {
         "score": 75,
@@ -380,7 +381,7 @@
         "heatRisk": "low"
       },
       "expected": {
-        "score": 79,
+        "score": 63,
         "category": "possible-with-cautions",
         "confidence": "high"
       }
@@ -401,14 +402,14 @@
         "heatRisk": "low"
       },
       "expected": {
-        "score": 66,
+        "score": 60,
         "category": "possible-with-cautions",
         "confidence": "high"
       }
     },
     {
       "id": "fit-adult-challenging-route",
-      "decision": "Fitness can make a reviewed demanding route viable, but recorded heat and surface cautions remain visible.",
+      "decision": "Fitness can make a reviewed demanding route viable, but recorded heat and surface cautions remain visible. From 1.11.0 the demanding ground costs even a very fit dog something, so with heat and cautions this route is good with care.",
       "dog": {
         "ageYears": 4,
         "weightKg": 25,
@@ -422,14 +423,14 @@
         "heatRisk": "low"
       },
       "expected": {
-        "score": 92,
-        "category": "strong-option",
+        "score": 82,
+        "category": "possible-with-cautions",
         "confidence": "high"
       }
     },
     {
       "id": "healthy-moderate-steep-route",
-      "decision": "A healthy adult dog of moderate fitness is not held back by steepness, which is most mountain paths; the distance and climb beyond its range are what make a long route good with care rather than a strong option.",
+      "decision": "A healthy adult dog of moderate fitness is not held back by steepness, which is most mountain paths; the distance and climb beyond its range are what make a long route good with care rather than a strong option. From 1.11.0 the demanding ground itself counts, and on top of the distance and climb it makes this route a low match.",
       "dog": {
         "ageYears": 4,
         "weightKg": 25,
@@ -443,8 +444,8 @@
         "heatRisk": "low"
       },
       "expected": {
-        "score": 74,
-        "category": "possible-with-cautions",
+        "score": 58,
+        "category": "not-recommended",
         "confidence": "high"
       }
     },
@@ -515,7 +516,7 @@
         "heatRisk": "low"
       },
       "expected": {
-        "score": 70,
+        "score": 64,
         "category": "possible-with-cautions",
         "confidence": "high"
       }
@@ -546,7 +547,7 @@
         "heatRisk": "low"
       },
       "expected": {
-        "score": 100,
+        "score": 94,
         "category": "strong-option",
         "confidence": "high"
       }
@@ -567,7 +568,7 @@
         "heatRisk": "low"
       },
       "expected": {
-        "score": 100,
+        "score": 94,
         "category": "strong-option",
         "confidence": "high"
       }

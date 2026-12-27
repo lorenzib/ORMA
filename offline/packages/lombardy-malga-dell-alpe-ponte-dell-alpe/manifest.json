@@ -4,7 +4,7 @@
   "name": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe",
   "version": "2026.12.24-beta.2",
   "generatedAt": "2026-12-24T18:45:00.893Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 213620,
   "packageBudgetBytes": 5242880,

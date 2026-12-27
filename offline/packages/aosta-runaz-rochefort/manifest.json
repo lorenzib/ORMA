@@ -4,7 +4,7 @@
   "name": "Rochefort from Runaz",
   "version": "2026.12.19-beta.1",
   "generatedAt": "2026-12-19T20:44:57.383Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 429105,
   "packageBudgetBytes": 5242880,
