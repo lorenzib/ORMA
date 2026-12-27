@@ -848,6 +848,15 @@
         tipsEl.hidden = false;
       }
     }
+    // Most walks with a written summary have nothing else to put here: leave
+    // the heading and its box out rather than draw an empty one.
+    const notes = [$('matchDescription'), aboutRows, tipsEl];
+    const notesBox = tipsEl && tipsEl.parentNode;
+    if (notesBox && $('td2OverviewSummary')) {
+      const empty = notes.every(el => !el || el.hidden || !el.textContent.trim());
+      notesBox.hidden = empty;
+      if ($('tpAbout')) $('tpAbout').hidden = empty;
+    }
     const whenCard = $('td2WhenCard');
     const whenHtml = whenToGoHtml(t) + whenExtraHtml(t);
     if (whenCard && whenHtml) {

@@ -20,13 +20,23 @@ html.tl-d .tl-phototile:focus-visible{outline:3px solid #2F6F8A;outline-offset:2
    or an ORMA drawing (trail.js, owner 10 Dec 2026). */
 /* The photo's credit, always visible under the tile (trail.js, owner
    24 Dec 2026); its links lead to the photo's page and the licence. */
-html.tl-d .tl-photo-credit{position:absolute;z-index:6;left:64px;top:85px;max-width:min(210px,calc(100% - 140px));margin:0;padding:3px 8px;border-radius:9px;background:rgba(255,255,255,.94);color:#23352A;box-shadow:0 1px 4px rgba(20,30,24,.25);font:600 10.5px/1.35 'Inter',sans-serif;overflow-wrap:anywhere;}
+html.tl-d .tl-photo-credit{position:absolute;z-index:6;left:64px;top:85px;box-sizing:border-box;width:92px;margin:0;padding:3px 6px;border-radius:9px;background:rgba(255,255,255,.94);color:#23352A;box-shadow:0 1px 4px rgba(20,30,24,.25);font:600 10.5px/1.35 'Inter',sans-serif;overflow-wrap:anywhere;}
 html.tl-d .tl-photo-credit a{color:inherit;}
 html.tl-d .tl-photo-credit a:focus-visible{outline:2px solid #2F6F8A;outline-offset:2px;border-radius:3px;}
 html.tl-d .tl-phototile[hidden] + .tl-photo-credit{display:none;}
+/* The walk's other photos (trail-reports.js, owner 27 Dec 2026): two small
+   ones beside the picture on a wide screen, a count on it on a phone. */
+html.tl-d .tl-thumbs{position:absolute;z-index:6;left:14px;top:12px;}
+@media (max-width:700px){html.tl-d .tl-thumbs{left:64px;}}
+html.tl-d .tl-phototile[hidden] ~ .tl-thumbs,html.tl-d .trail-map-box.map-fs .tl-thumbs{display:none;}
+html.tl-d .tl-thumb{display:none;}
+html.tl-d .tl-thumb img{display:block;width:100%;height:100%;object-fit:cover;}
+html.tl-d .tl-thumb:focus-visible{outline:3px solid #2F6F8A;outline-offset:2px;}
+html.tl-d .tl-thumb-more{position:absolute;inset:0;display:grid;place-items:center;background:rgba(20,30,24,.55);color:#fff;font:700 14px/1 'Inter',sans-serif;}
+html.tl-d .tl-thumb-count{position:absolute;left:58px;top:46px;min-width:26px;padding:3px 5px;border-radius:7px;background:rgba(20,30,24,.78);color:#fff;font:700 11px/1.1 'Inter',sans-serif;text-align:center;pointer-events:none;}
 /* The same place holds "Add the first photo" on a walk with only its map
    (trail-reports.js); it takes over from the "Photo wanted" note. */
-html.tl-d .tl-add-photo{min-height:36px;padding:0 13px;border:0;border-radius:999px;background:#fff;color:#23352A;font-weight:700;font-size:12px;cursor:pointer;}
+html.tl-d .tl-add-photo{width:auto;min-height:36px;padding:0 13px;border:0;border-radius:999px;background:#fff;color:#23352A;font-weight:700;font-size:12px;cursor:pointer;}
 html.tl-d .tl-add-photo:hover{background:#F3EBD8;}
 html.tl-d .tl-add-photo:focus-visible{outline:3px solid #2F6F8A;outline-offset:2px;}
 html.tl-d .tl-phototile:has(+ .tl-add-photo) .tl-photo-wanted{display:none;}
@@ -92,10 +102,9 @@ html.tl-d .tl-more[hidden]{display:none;}
 html.tl-d .tl-more:focus-visible{outline:2px solid #2F6F8A;outline-offset:2px;border-radius:4px;}
 
 /* "Important for your dog": title and a short lead; the rest on a tap. */
-html:is(.tl-d,.tl-app) .safety-row.tl-fold{position:relative;cursor:pointer;padding-right:34px;}
+html:is(.tl-d,.tl-app) .td2 #td2SafetyCard .safety-row.tl-fold{position:relative;cursor:pointer;padding-right:34px;}
 html:is(.tl-d,.tl-app) .td2 #td2SafetyCard .safety-row.tl-fold:not(.tl-open) .tl-rest,
 html:is(.tl-d,.tl-app) .td2 #td2SafetyCard .safety-row.tl-fold:not(.tl-open) .safety-row-guide{display:none;}
-html:is(.tl-d,.tl-app) .td2 #td2SafetyCard .safety-row.tl-fold:not(.tl-open) small{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 html:is(.tl-d,.tl-app) .tl-fold-btn{position:absolute;top:2px;right:-6px;width:40px;height:40px;padding:0;border:0;border-radius:8px;background:none;color:#59695D;cursor:pointer;}
 html:is(.tl-d,.tl-app) .tl-fold-btn::before{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;
   transform:translate(-50%,-70%) rotate(45deg);transition:transform .15s;}
@@ -118,6 +127,14 @@ html:is(.tl-d,.tl-app) .tl-panel > *{margin-top:0 !important;order:0 !important;
 html:is(.tl-d,.tl-app) .tl-panel .td2-story,html:is(.tl-d,.tl-app) .tl-panel .tp-people{display:flex;flex-direction:column;gap:16px;}
 html:is(.tl-d,.tl-app) .tl-panel .td2-logistics{position:static;display:flex;flex-direction:column;gap:16px;max-height:none;overflow:visible;}
 html:is(.tl-d,.tl-app) .tl-panel .tp-h{display:none;}
+html:is(.tl-d,.tl-app) .tl-about-head{margin:18px 0 8px;color:var(--tp-ink,#24302A);font:700 22px/1.2 'Bricolage Grotesque',sans-serif;}
+@media (max-width:980px){
+  html:is(.tl-d,.tl-app) .tl-about-head,html:is(.tl-d,.tl-app) .td2 #td2SafetyCard>.td2-kick{margin:0 0 6px;color:var(--tp-ink,#24302A);font:700 19px/1.25 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;}
+  html:is(.tl-d,.tl-app) .td2 #td2SafetyCard>.td2-kick{margin-top:18px;font-size:19px!important;}
+  html:is(.tl-d,.tl-app) .td2 #td2SafetyCard>.td2-kick>span{font:inherit;letter-spacing:inherit;}
+  html:is(.tl-d,.tl-app) .td2 #td2SafetyCard .safety-row-copy>.safety-row-guide{margin-left:0;}
+}
+html:is(.tl-d,.tl-app) .tl-about-head[hidden],html:is(.tl-d,.tl-app) .td2 #tpAbout[hidden],html:is(.tl-d,.tl-app) .td2 #td2AboutCard .tp-body[hidden]{display:none;}
 html.tl-d #nearbyWalks{margin-top:20px;}
 
 /* ---- Wide screens: map band across the page, cards left, score right ---- */
@@ -126,7 +143,10 @@ html.tl-d #nearbyWalks{margin-top:20px;}
   html.tl-d .tl-mapband .td2-mapcard{border-radius:16px;overflow:hidden;}
   html.tl-d .tl-mapband .td2-mapcard .trail-map-box{height:clamp(380px,48vh,460px);}
   html.tl-d .tl-phototile{width:150px;height:108px;}
-  html.tl-d .tl-photo-credit{top:125px;max-width:240px;font-size:11px;}
+  html.tl-d .tl-photo-credit{top:125px;width:150px;padding:4px 8px;font-size:11px;}
+  html.tl-d .tl-thumbs{left:172px;top:12px;display:grid;gap:6px;}
+  html.tl-d .tl-thumb{position:relative;display:block;width:51px;height:51px;padding:0;overflow:hidden;border:3px solid #fff;border-radius:10px;background:#DDE3D3;box-shadow:0 2px 10px rgba(20,30,24,.28);cursor:zoom-in;}
+  html.tl-d .tl-thumb-count{display:none;}
   html.tl-d .td2 .td2-sidebar-column{grid-row:2 / span 12;}
   html:is(.tl-d,.tl-app) .tl-tabs{top:var(--tp-top,81px);}
   html.tl-d .td2 .td2-content-column{gap:0;}

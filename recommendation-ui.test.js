@@ -33,7 +33,7 @@ describe('UX-04 canonical recommendation journey', () => {
 
   test('the breakdown shows short reasons and fit chips, with no "not checked" list', () => {
     // Since 14 Dec the page draws one sum from the factor rows; the green
-    // "Fits" chips are gone ("No points lost" names what costs nothing).
+    // "Fits" chips are gone.
     expect(controller).toContain('view.factorRows');
     expect(controller).not.toContain('view.fitChips');
     expect(html).toContain('.recommendation-sum>li{');
@@ -202,7 +202,7 @@ describe('the score card at the top of a phone: add your dog, white Directions (
   });
 });
 
-describe('the trail page breakdown: the score as one sum (owner, 14 Dec)', () => {
+describe('the trail page breakdown: what lowers the score, in words (owner, 27 Dec)', () => {
   const controller = fs.readFileSync(path.join(__dirname, 'trail-recommendation.js'), 'utf8');
   const slice = (start, end) => controller.slice(controller.indexOf(start), controller.indexOf(end));
   // eslint-disable-next-line no-new-func
@@ -225,31 +225,15 @@ describe('the trail page breakdown: the score as one sum (owner, 14 Dec)', () =>
   const rowsOf = html => html.slice(html.indexOf('<ol class="recommendation-sum">'), html.indexOf('</ol>'))
     .split(/(?=<li class="is-)/).slice(1);
 
-  test('it starts at 100, takes each cost with its own reason, and ends on the score', () => {
-    const rows = rowsOf(breakdown(view, tr));
-    expect(rows.map(row => row.match(/^<li class="(is-[a-z]+)"/)[1])).toEqual(['is-start', 'is-cost', 'is-cost', 'is-free', 'is-total']);
-    expect(rows[0]).toContain('<b>Every walk starts at 100</b>');
-    expect(rows[1]).toContain('<b>Steepness</b><small>Steeper than Teo likes, up to 26% in places.</small>');
-    expect(rows[1]).toContain('<span class="recommendation-sum-points">−10</span>');
-    expect(rows[4]).toContain('<b>Score for Teo</b>');
-    expect(rows[4]).toContain('<span class="recommendation-sum-points">82%</span>');
-    // 100 − 10 − 8 = 82: the lines are the score.
-    const points = rows.slice(1, 3).map(row => Number(row.match(/sum-points">−(\d+)</)[1]));
-    expect(100 - points[0] - points[1]).toBe(view.score);
-  });
-
-  test('several recorded cautions are one factor: listed one by one, counted together', () => {
-    const rows = rowsOf(breakdown(view, tr));
-    expect(rows[2]).toContain('<b>Cautions on the way</b><ul><li>Icy patches after a frost</li><li>A short road stretch: keep a short lead.</li></ul>');
-    expect(rows[2]).toContain('These 2 count together.');
-    expect(rows[2]).toContain('−8');
-  });
-
-  test('what costs nothing is one line, and there are no green chips', () => {
+  test('it lists only what lowers the score, each with its reason, and no points', () => {
     const html = breakdown(view, tr);
-    expect(rowsOf(html)[3]).toContain('<b>No points lost</b><small>Distance · Climb · Drops</small>');
-    expect(rowsOf(html)[3]).toContain('<span class="recommendation-sum-points">0</span>');
-    expect(html).not.toContain('recommendation-fits');
+    const rows = rowsOf(html);
+    expect(html).toContain('<h3>What lowers the score</h3>');
+    expect(rows.map(row => row.match(/^<li class="(is-[a-z]+)"/)[1])).toEqual(['is-cost', 'is-cost']);
+    expect(rows[0]).toContain('<b>Steepness</b><small>Steeper than Teo likes, up to 26% in places.</small>');
+    expect(rows[1]).toContain('<b>Cautions on the way</b><ul><li>Icy patches after a frost</li><li>A short road stretch: keep a short lead.</li></ul>');
+    expect(html).not.toMatch(/−\d|sum-points|starts at 100|No points lost|count together|Score for/);
+    expect(html).not.toContain('Distance');
     expect(html).not.toContain('<details');
     expect(html).toContain('How ORMA scores a walk');
   });
@@ -262,21 +246,20 @@ describe('the trail page breakdown: the score as one sum (owner, 14 Dec)', () =>
     expect(know).not.toContain('Icy patches');
   });
 
-  test('a walk with nothing to deduct is just "No points lost" and the total', () => {
+  test('a walk with nothing to deduct says so', () => {
     const html = breakdown({ score:100, breakdownFor:'a medium dog', breakdown:[{}], floorPoints:0,
       factorRows:[{ topic:'Distance', tone:'ok', impact:0 }, { topic:'Climb', tone:'ok', impact:0 }] }, tr);
-    expect(rowsOf(html).map(row => row.match(/^<li class="(is-[a-z]+)"/)[1])).toEqual(['is-start', 'is-free', 'is-total']);
-    expect(html).toContain('<b>Score for a medium dog</b>');
-    expect(html).toContain('100%');
+    expect(html).toContain('Nothing on this walk lowers the score.');
+    expect(html).not.toContain('<ol');
+    expect(html).not.toContain('<h3>');
     expect(html).not.toContain('recommendation-know');
   });
 
-  test('the floor shows what it gives back, so a walk at the lowest score still adds up', () => {
+  test('a walk at the lowest score says why in words', () => {
     const html = breakdown({ score:5, breakdownFor:'Teo', breakdown:[{}], floorPoints:25,
       breakdownNote:'This walk asks too much of Teo, so the score stays at its lowest.',
-      factorRows:[{ topic:'Climb', tone:'cost', impact:-60, detail:'A lot of climbing.' }, { topic:'Distance', tone:'cost', impact:-60, detail:'Very long.' }] }, tr);
-    expect(html).toContain('<li class="is-floor">');
-    expect(html).toContain('+25');
-    expect(100 - 60 - 60 + 25).toBe(5);
+      factorRows:[{ topic:'Climb', tone:'cost', impact:-60, detail:'A lot of climbing.' }] }, tr);
+    expect(html).toContain('This walk asks too much of Teo, so the score stays at its lowest.');
+    expect(html).not.toContain('+25');
   });
 });
