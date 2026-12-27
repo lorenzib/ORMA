@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Plampinet, Névache, where the waymarked path starts": "Plampinet, Névache, dove parte il sentiero segnato",
-  "Route map of Oratoire Saint-Roch from Plampinet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Plampinet all’Oratoire Saint-Roch: il tracciato e la salita, disegnati da ORMA",
+  "Old houses and a clock tower below high grey cliffs": "Vecchie case e un campanile con orologio sotto alte pareti grigie",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Plampinet (Névache), at about 1,487 m. The yellow waymarks for the waymarked path start here.": "Parti da Plampinet (Névache), a circa 1.487 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Auberge de la Cleida to Oratoire Saint-Roch. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Auberge de la Cleida fino all’Oratoire Saint-Roch. Torna per la stessa via.",
   "The waymarked path signs at Plampinet; Auberge de la Cleida; Oratoire Saint-Roch; back the same way.": "Segnavia del sentiero segnato a Plampinet; Auberge de la Cleida; Oratoire Saint-Roch; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Plampinet, near the walk": "La frazione di Plampinet, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Cülsinera, Parre, where CAI path 242 starts": "Cülsinera, Parre, dove parte il sentiero CAI 242",
-  "Route map of Beita de Sura from Cülsinera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cülsinera a Beita de Sura: il tracciato e la salita, disegnati da ORMA",
+  "A stone hut on a green knoll, with rocky mountains and a blue sky behind": "Una baita in pietra su un dosso verde, con montagne rocciose e cielo azzurro dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cülsinera (Parre), at about 655 m. The red and white signs for CAI path 242 start here.": "Parti da Cülsinera (Parre), a circa 655 m. Qui partono i segnavia bianco-rossi del sentiero CAI 242.",
   "Follow the signs for CAI path 242 past Contrada Cossaglio to Beita de Sura. Come back the same way.": "Segui i segnavia del sentiero CAI 242 passando per Contrada Cossaglio fino a Beita de Sura. Torna per la stessa via.",
   "CAI path 242 signs at Cülsinera; Contrada Cossaglio; Beita de Sura; back the same way.": "Segnavia del sentiero CAI 242 a Cülsinera; Contrada Cossaglio; Beita de Sura; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Beita de Sura in the Val Dossana, near the walk": "La Beita de Sura in Val Dossana, vicino al percorso"
 });

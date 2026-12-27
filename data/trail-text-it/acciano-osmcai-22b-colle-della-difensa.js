@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "Roccapreturo, where CAI path 22B begins": "Roccapreturo, dove inizia il sentiero CAI 22B",
-  "Route map of Colle della Difensa from Roccapreturo: its line and its climb, drawn by ORMA": "Mappa del percorso Colle della Difensa da Roccapreturo: il tracciato e la salita, disegnati da ORMA",
+  "A lone stone tower on a rocky ridge, with dark wooded hills beyond": "Una torre di pietra isolata su una cresta rocciosa, con scure colline boscose oltre",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Roccapreturo (about 740 m), where CAI path 22B begins by the road; park with care where parking is allowed.": "Parti da Roccapreturo (circa 740 m), dove il sentiero CAI 22B inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 22B towards Colle della Difensa. On the way the path passes Chiesa Madonna della Valle after about 1.7 km. It reaches Colle della Difensa (about 1,100 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 22B in direzione del Colle della Difensa. Lungo il percorso il sentiero passa per la Chiesa Madonna della Valle dopo circa 1,7 km. Arriva al Colle della Difensa (circa 1.100 m) dopo 3,5 km. Torna per la stessa via.",
   "CAI 22B signs from Roccapreturo; past Chiesa Madonna della Valle; on to Colle della Difensa; back the same way.": "Segnavia CAI 22B da Roccapreturo; oltre la Chiesa Madonna della Valle; fino al Colle della Difensa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The tower of Roccapreturo above the valley, near the walk": "La torre di Roccapreturo sopra la valle, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Selvett, Erba, where waymarked path 314V starts": "Selvett, Erba, dove parte il sentiero 314V",
-  "Route map of Alpe del Vicerè from Selvett: its line and its climb, drawn by ORMA": "Mappa del percorso Da Selvett all’Alpe del Vicerè: il tracciato e la salita, disegnati da ORMA",
+  "A picnic table on open ground among tall trees, with a bare wooded hill behind": "Un tavolo da picnic in uno spiazzo tra alberi alti, con una collina di boschi spogli dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Selvett (Erba), at about 666 m. The red and white signs for waymarked path 314V start here.": "Parti da Selvett (Erba), a circa 666 m. Qui partono i segnavia bianco-rossi del sentiero 314V.",
   "Follow the signs for waymarked path 314V past Albarell to Alpe del Vicerè. Come back the same way.": "Segui i segnavia del sentiero 314V passando per Albarell fino all’Alpe del Vicerè. Torna per la stessa via.",
   "Waymarked path 314V signs at Selvett; Albarell; Alpe del Vicerè; back the same way.": "Segnavia del sentiero 314V a Selvett; Albarell; Alpe del Vicerè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Alpe del Vicerè, near the walk": "L’Alpe del Vicerè, vicino al percorso"
 });

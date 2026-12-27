@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-castello-di-ravarano-loop",
-  "generatedAt": "2026-12-21T00:00:00Z",
+  "generatedAt": "2026-12-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -35,7 +35,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-21",
+      "downloadedAt": "2026-12-27",
       "licence": "ODbL"
     }
   ],

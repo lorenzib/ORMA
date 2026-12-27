@@ -11,11 +11,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Tempio di Possagno": "Il parcheggio di Tempio di Possagno",
-  "Route map of Castel Cesil from Tempio di Possagno: its line and its climb, drawn by ORMA": "Mappa del percorso Castel Cesil da Tempio di Possagno: il tracciato e la salita, disegnati da ORMA",
+  "A small town at the foot of a wooded slope, with a wide plain and low hills beyond": "Una cittadina ai piedi di un versante boscoso, con un’ampia pianura e basse colline oltre",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Tempio di Possagno (about 337 m), where CAI path 195 begins.": "Parti dal parcheggio di Tempio di Possagno (circa 337 m), dove inizia il sentiero CAI 195.",
   "Follow the red and white signs for CAI path 195 towards Castel Cesil. On the way the path passes Cristo del Buon Ladrone after about 0.3 km. It reaches Castel Cesil (about 1,094 m) after 4.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 195 in direzione del Castel Cesil. Lungo il percorso il sentiero passa per Cristo del Buon Ladrone dopo circa 0,3 km. Arriva al Castel Cesil (circa 1.094 m) dopo 4,0 km. Torna per la stessa via.",
   "CAI 195 signs from Tempio di Possagno; past Cristo del Buon Ladrone; on to Castel Cesil; back the same way.": "Segnavia CAI 195 da Tempio di Possagno; oltre Cristo del Buon Ladrone; fino al Castel Cesil; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Possagno seen from Sant’Andrea, near the walk": "Possagno vista da Sant’Andrea, vicino al percorso"
 });

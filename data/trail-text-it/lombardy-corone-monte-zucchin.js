@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Corone, Serina, where CAI path 598A starts": "Corone, Serina, dove parte il sentiero CAI 598A",
-  "Route map of Monte Zucchin from Corone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Corone al Monte Zucchin: il tracciato e la salita, disegnati da ORMA",
+  "A pointed grassy mountain rising from haze behind autumn woods": "Una montagna erbosa a punta che emerge dalla foschia dietro boschi autunnali",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Corone (Serina), at about 1,003 m. The red and white signs for CAI path 598A start here.": "Parti da Corone (Serina), a circa 1.003 m. Qui partono i segnavia bianco-rossi del sentiero CAI 598A.",
   "Follow the signs for CAI path 598A to Monte Zucchin. Come back the same way.": "Segui i segnavia del sentiero CAI 598A fino al Monte Zucchin. Torna per la stessa via.",
   "CAI path 598A signs at Corone; Monte Zucchin; back the same way.": "Segnavia del sentiero CAI 598A a Corone; Monte Zucchin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Gioco seen from the Alben, near the walk": "Il Monte Gioco visto dall’Alben, vicino al percorso"
 });

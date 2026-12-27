@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Pressana, Vigolo, where CAI path 755 starts": "Pressana, Vigolo, dove parte il sentiero CAI 755",
-  "Route map of Vigolo from Pressana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pressana a Vigolo: il tracciato e la salita, disegnati da ORMA",
+  "Red-tiled village roofs with a blue lake and mountains below": "Tetti di tegole rosse di un paese con un lago blu e montagne più in basso",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pressana (Vigolo), at about 541 m. The red and white signs for CAI path 755 start here.": "Parti da Pressana (Vigolo), a circa 541 m. Qui partono i segnavia bianco-rossi del sentiero CAI 755.",
   "Follow the signs for CAI path 755 to Vigolo. Come back the same way.": "Segui i segnavia del sentiero CAI 755 fino a Vigolo. Torna per la stessa via.",
   "CAI path 755 signs at Pressana; Vigolo; back the same way.": "Segnavia del sentiero CAI 755 a Pressana; Vigolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vigolo above Lake Iseo, near the walk": "Vigolo sopra il Lago d’Iseo, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Avacelli, Arcevia, where waymarked path 141 starts": "Avacelli, Arcevia, dove parte il sentiero 141",
-  "Route map of Case Brega from Avacelli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Avacelli alle Case Brega: il tracciato e la salita, disegnati da ORMA",
+  "A compact stone village high on a wooded hillside under a grey sky": "Un compatto borgo di pietra in alto su un versante boscoso sotto un cielo grigio",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Avacelli (Arcevia), at about 432 m. The red and white signs for waymarked path 141 start here.": "Parti da Avacelli (Arcevia), a circa 432 m. Qui partono i segnavia bianco-rossi del sentiero 141.",
   "Follow the signs for waymarked path 141 past Chiesa di Sant'Ansovino to Case Brega. Come back the same way.": "Segui i segnavia del sentiero 141 passando per Chiesa di Sant'Ansovino fino alle Case Brega. Torna per la stessa via.",
   "Waymarked path 141 signs at Avacelli; Chiesa di Sant'Ansovino; Case Brega; back the same way.": "Segnavia del sentiero 141 ad Avacelli; Chiesa di Sant'Ansovino; Case Brega; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The castle village of Avacelli, near the walk": "Il castello di Avacelli, vicino al percorso"
 });

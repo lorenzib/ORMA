@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Zogno, where path 507A starts": "Zogno, dove parte il sentiero 507A",
-  "Route map of Zogno to Casèl: its line and its climb, drawn by ORMA": "Mappa del percorso Da Zogno a Casèl: il tracciato e la salita, disegnati da ORMA",
+  "A tall white bell tower above village roofs, with a dark wooded slope behind": "Un alto campanile bianco sopra i tetti del paese, con un versante boscoso scuro dietro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Zogno. Path 507A starts here: follow its red and white waymarks.": "Parti da Zogno. Il sentiero 507A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 507A to Casèl. Come back the same way.": "Segui i segnavia del sentiero 507A fino a Casèl. Torna per la stessa via.",
   "Path 507A waymarks from Zogno; Casèl; back the same way.": "Segnavia del sentiero 507A da Zogno; Casèl; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santa Maria in Zogno, near the walk": "La chiesa di Santa Maria a Zogno, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Sotto il Monte Giovanni XXIII, where CAI path 894 starts": "Sotto il Monte Giovanni XXIII, dove parte il sentiero CAI 894",
-  "Route map of Monte Canto from Sotto il Monte Giovanni XXIII: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sotto il Monte Giovanni XXIII al Monte Canto: il tracciato e la salita, disegnati da ORMA",
+  "Scattered houses among vineyards on a sunny winter hillside": "Case sparse tra i vigneti su un pendio soleggiato in inverno",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Sotto il Monte Giovanni XXIII, at about 315 m; there is a car park. The red and white signs for CAI path 894 start here.": "Parti da Sotto il Monte Giovanni XXIII, a circa 315 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 894.",
   "Follow the signs for CAI path 894 past Corna, Madonna delle Caneve, Caneve and Loghen to Monte Canto. Come back the same way.": "Segui i segnavia del sentiero CAI 894 passando per Corna, Madonna delle Caneve, Caneve e Loghen fino al Monte Canto. Torna per la stessa via.",
   "CAI path 894 signs at Sotto il Monte Giovanni XXIII; Corna; Madonna delle Caneve; Caneve; Loghen; Monte Canto; back the same way.": "Segnavia del sentiero CAI 894 a Sotto il Monte Giovanni XXIII; Corna; Madonna delle Caneve; Caneve; Loghen; Monte Canto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hill of Fontanella at Sotto il Monte, near the walk": "La collina di Fontanella a Sotto il Monte, vicino al percorso"
 });

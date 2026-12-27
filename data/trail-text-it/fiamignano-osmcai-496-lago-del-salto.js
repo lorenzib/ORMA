@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 4,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Peschieta, where CAI path 496 begins": "Peschieta, dove inizia il sentiero CAI 496",
-  "Route map of Lago del Salto from Peschieta: its line and its climb, drawn by ORMA": "Mappa del percorso Lago del Salto da Peschieta: il tracciato e la salita, disegnati da ORMA",
+  "A village on the shore of a long lake, below wooded mountains in haze": "Un paese sulla riva di un lungo lago, sotto montagne boscose nella foschia",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Peschieta (about 796 m), where CAI path 496 begins by the road; park with care where parking is allowed.": "Parti da Peschieta (circa 796 m), dove il sentiero CAI 496 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 496 towards Lago del Salto. It reaches Lago del Salto (about 548 m) after 5.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 496 in direzione del Lago del Salto. Arriva al Lago del Salto (circa 548 m) dopo 5,2 km. Torna per la stessa via.",
   "CAI 496 signs from Peschieta; on to Lago del Salto; back the same way.": "Segnavia CAI 496 da Peschieta; fino al Lago del Salto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Borgo San Pietro and the Lago del Salto, near the walk": "Borgo San Pietro e il Lago del Salto, vicino al percorso"
 });

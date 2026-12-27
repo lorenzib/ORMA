@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "Patrica, where CAI path 726 begins": "Patrica, dove inizia il sentiero CAI 726",
-  "Route map of Monte Cacume from Patrica: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Cacume da Patrica: il tracciato e la salita, disegnati da ORMA",
+  "A hill village with tiled roofs and church towers above green trees": "Un paese collinare con tetti di tegole e campanili sopra alberi verdi",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Patrica (about 434 m), where CAI path 726 begins by the road; park with care where parking is allowed.": "Parti da Patrica (circa 434 m), dove il sentiero CAI 726 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 726 towards Monte Cacume. It reaches Monte Cacume (about 1,051 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 726 in direzione del Monte Cacume. Arriva al Monte Cacume (circa 1.051 m) dopo 3,6 km. Torna per la stessa via.",
   "CAI 726 signs from Patrica; on to Monte Cacume; back the same way.": "Segnavia CAI 726 da Patrica; fino al Monte Cacume; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Patrica, near the walk": "Patrica, vicino al percorso"
 });

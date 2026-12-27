@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Coimo, Druogno, where waymarked path M03 starts": "Coimo, Druogno, dove parte il sentiero M03",
-  "Route map of Bivacco Cortina from Coimo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Coimo al Bivacco Cortina: il tracciato e la salita, disegnati da ORMA",
+  "A row of pale houses in the middle of bare brown woods": "Una fila di case chiare in mezzo a boschi spogli e bruni",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Coimo (Druogno), at about 841 m. The red and white signs for waymarked path M03 start here.": "Parti da Coimo (Druogno), a circa 841 m. Qui partono i segnavia bianco-rossi del sentiero M03.",
   "Follow the signs for waymarked path M03 past Oratorio dell' Immacolata, Alpe Varsaia and Alpe Cortina to Bivacco Cortina. Come back the same way.": "Segui i segnavia del sentiero M03 passando per Oratorio dell' Immacolata, Alpe Varsaia e Alpe Cortina fino al Bivacco Cortina. Torna per la stessa via.",
   "Waymarked path M03 signs at Coimo; Oratorio dell' Immacolata; Alpe Varsaia; Alpe Cortina; Bivacco Cortina; back the same way.": "Segnavia del sentiero M03 a Coimo; Oratorio dell' Immacolata; Alpe Varsaia; Alpe Cortina; Bivacco Cortina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Coimo on its sunny slope, near the walk": "Coimo sul suo versante soleggiato, vicino al percorso"
 });

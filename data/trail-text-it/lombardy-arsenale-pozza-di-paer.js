@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Arsenale, Gardone Val Trompia, where CAI path 360 starts": "Arsenale, Gardone Val Trompia, dove parte il sentiero CAI 360",
-  "Route map of Pozza di Paer from Arsenale: its line and its climb, drawn by ORMA": "Mappa del percorso Da Arsenale alla Pozza di Paer: il tracciato e la salita, disegnati da ORMA",
+  "A town along a narrow valley between steep green slopes": "Una cittadina lungo una valle stretta tra ripidi versanti verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Arsenale (Gardone Val Trompia), at about 318 m. The red and white signs for CAI path 360 start here.": "Parti da Arsenale (Gardone Val Trompia), a circa 318 m. Qui partono i segnavia bianco-rossi del sentiero CAI 360.",
   "Follow the signs for CAI path 360 past Casì de le Siùre and Goletto Valle Larga to Pozza di Paer. Come back the same way.": "Segui i segnavia del sentiero CAI 360 passando per Casì de le Siùre e Goletto Valle Larga fino alla Pozza di Paer. Torna per la stessa via.",
   "CAI path 360 signs at Arsenale; Casì de le Siùre; Goletto Valle Larga; Pozza di Paer; back the same way.": "Segnavia del sentiero CAI 360 ad Arsenale; Casì de le Siùre; Goletto Valle Larga; Pozza di Paer; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Gardone Val Trompia seen from the church of San Rocco, near the walk": "Gardone Val Trompia vista dalla chiesa di San Rocco, vicino al percorso"
 });

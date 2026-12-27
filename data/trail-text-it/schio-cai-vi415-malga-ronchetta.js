@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Sotto Malga Pianeti, where CAI path 415 begins": "Sotto Malga Pianeti, dove inizia il sentiero CAI 415",
-  "Route map of Malga Ronchetta from Sotto Malga Pianeti: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Ronchetta da Sotto Malga Pianeti: il tracciato e la salita, disegnati da ORMA",
+  "A stony viewpoint with a flagpole and railing, above green hills and a wide plain": "Un punto panoramico sassoso con un’asta e una ringhiera, sopra colline verdi e un’ampia pianura",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Sotto Malga Pianeti (about 1,283 m), where CAI path 415 begins by the road; park with care where parking is allowed.": "Parti da Sotto Malga Pianeti (circa 1.283 m), dove il sentiero CAI 415 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 415 towards Malga Ronchetta. It reaches Malga Ronchetta (about 1,398 m) after 2.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 415 in direzione della Malga Ronchetta. Arriva alla Malga Ronchetta (circa 1.398 m) dopo 2,8 km. Torna per la stessa via.",
   "CAI 415 signs from Sotto Malga Pianeti; on to Malga Ronchetta; back the same way.": "Segnavia CAI 415 da Sotto Malga Pianeti; fino alla Malga Ronchetta; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the old Forte Rione, near the walk": "La vista dall’ex Forte Rione, vicino al percorso"
 });

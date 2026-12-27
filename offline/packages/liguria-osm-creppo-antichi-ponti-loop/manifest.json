@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-creppo-antichi-ponti-loop",
   "name": "Old bridges loop from Creppo",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:13.594Z",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:49:44.700Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 257841,
@@ -217,7 +217,7 @@
       "label": "Old bridges loop from Creppo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47962,
-      "sha256": "2a1867c1f55a0a0b6b738960c64ab52e15762f40eb2baa6d315c8f1584237c2e"
+      "sha256": "f3e4eb8b10b0c884a3bf2d54aa348208bc0715401093e9209c8b8f3c3871b89e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Old bridges loop from Creppo safety information",
       "url": "safety.json",
       "bytes": 1746,
-      "sha256": "dd821e5fe8eacfd4919ac7c23cab78c6629bcdf49d3d227dade087758f36f65d"
+      "sha256": "53ad2ec4b5d5bd341e6123e7e14b064784f3ec31dd27aec1fa1070307c10a43b"
     }
   ]
 }

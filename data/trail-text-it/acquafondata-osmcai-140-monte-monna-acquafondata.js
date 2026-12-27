@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Acquafondata, where CAI path 140 begins": "Acquafondata, dove inizia il sentiero CAI 140",
-  "Route map of Monte Monna Acquafondata from Acquafondata: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Monna Acquafondata da Acquafondata: il tracciato e la salita, disegnati da ORMA",
+  "Pale houses stacked on a slope with snow on the roofs and bare woods behind": "Case chiare addossate su un pendio, con neve sui tetti e boschi spogli dietro",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Acquafondata (about 936 m), where CAI path 140 begins by the road; park with care where parking is allowed.": "Parti da Acquafondata (circa 936 m), dove il sentiero CAI 140 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 140 towards Monte Monna Acquafondata. It reaches Monte Monna Acquafondata (about 1,304 m) after 3.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 140 in direzione del Monte Monna Acquafondata. Arriva al Monte Monna Acquafondata (circa 1.304 m) dopo 3,2 km. Torna per la stessa via.",
   "CAI 140 signs from Acquafondata; on to Monte Monna Acquafondata; back the same way.": "Segnavia CAI 140 da Acquafondata; fino al Monte Monna Acquafondata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Acquafondata in winter, near the walk": "Acquafondata in inverno, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Col de Chalimont, Villard-de-Lans, where the waymarked path starts": "Col de Chalimont, Villard-de-Lans, dove parte il sentiero segnato",
-  "Route map of Belvédère de Château Julien from Col de Chalimont: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col de Chalimont al Belvédère de Château Julien: il tracciato e la salita, disegnati da ORMA",
+  "Shrubs and small trees at a viewpoint over endless dark forest": "Arbusti e alberelli in un punto panoramico su una foresta scura e sconfinata",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Col de Chalimont (Villard-de-Lans), at about 1,378 m. The yellow waymarks for the waymarked path start here.": "Parti dal Col de Chalimont (Villard-de-Lans), a circa 1.378 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Col de Chalimont to Belvédère de Château Julien. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Col de Chalimont fino al Belvédère de Château Julien. Torna per la stessa via.",
   "The waymarked path signs at Col de Chalimont; Col de Chalimont; Belvédère de Château Julien; back the same way.": "Segnavia del sentiero segnato al Col de Chalimont; Col de Chalimont; Belvédère de Château Julien; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the Belvédère de Château Julien, near the walk": "La vista dal Belvédère de Château Julien, vicino al percorso"
 });

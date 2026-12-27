@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-del-rastrello-passo-calzavitello",
   "name": "Passo del Rastrello to Passo Calzavitello",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.334Z",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:50:52.592Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 718168,
@@ -217,7 +217,7 @@
       "label": "Passo del Rastrello to Passo Calzavitello routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 213887,
-      "sha256": "6e43dc99c3716915f91399227f7887806ad36f956c58d2225d5f305489f13181"
+      "sha256": "75a182d66e8f24321768ae57acd1fd36528dcf7c0558dc6dc6a4cdf045eb222b"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Passo del Rastrello to Passo Calzavitello safety information",
       "url": "safety.json",
       "bytes": 2129,
-      "sha256": "18778acae39019d0f4a00aff33c5e530ea8ab603033f5aaaa4844ffd36c9aa00"
+      "sha256": "78870235b65bf896bdd145ffc15a4ffc3f5969f60c64ebfb5a2c3132787c3fec"
     }
   ]
 }

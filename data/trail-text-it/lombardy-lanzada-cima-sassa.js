@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Lanzada, where waymarked path 338 starts": "Lanzada, dove parte il sentiero 338",
-  "Route map of Cima Sassa from Lanzada: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lanzada alla Cima Sassa: il tracciato e la salita, disegnati da ORMA",
+  "A deep valley with villages far below, bare ridges and a snowy peak": "Una valle profonda con paesi molto più in basso, creste spoglie e una cima innevata",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Lanzada, at about 1,017 m. The red and white signs for waymarked path 338 start here.": "Parti da Lanzada, a circa 1.017 m. Qui partono i segnavia bianco-rossi del sentiero 338.",
   "Follow the signs for waymarked path 338 past Ponte di Sotto and Fracia to Cima Sassa. Come back the same way.": "Segui i segnavia del sentiero 338 passando per Ponte di Sotto e Fracia fino alla Cima Sassa. Torna per la stessa via.",
   "Waymarked path 338 signs at Lanzada; Ponte di Sotto; Fracia; Cima Sassa; back the same way.": "Segnavia del sentiero 338 a Lanzada; Ponte di Sotto; Fracia; Cima Sassa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chiesa, Caspoggio and Lanzada seen from Pizzo Scalino, near the walk": "Chiesa, Caspoggio e Lanzada visti dal Pizzo Scalino, vicino al percorso"
 });

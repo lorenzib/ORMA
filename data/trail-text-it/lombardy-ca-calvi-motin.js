@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Ca Calvi, Sondalo, where waymarked path 272 starts": "Ca Calvi, Sondalo, dove parte il sentiero 272",
-  "Route map of Motin from Ca Calvi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ca Calvi a Motin: il tracciato e la salita, disegnati da ORMA",
+  "A village below green meadows, with a huge wooded mountain behind": "Un paese sotto prati verdi, con un’enorme montagna boscosa dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ca Calvi (Sondalo), at about 980 m. The red and white signs for waymarked path 272 start here.": "Parti da Ca Calvi (Sondalo), a circa 980 m. Qui partono i segnavia bianco-rossi del sentiero 272.",
   "Follow the signs for waymarked path 272 past Giada and Bedognè to Motin. Come back the same way.": "Segui i segnavia del sentiero 272 passando per Giada e Bedognè fino a Motin. Torna per la stessa via.",
   "Waymarked path 272 signs at Ca Calvi; Giada; Bedognè; Motin; back the same way.": "Segnavia del sentiero 272 a Ca Calvi; Giada; Bedognè; Motin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley at Le Prese and Frontale, near the walk": "La valle a Le Prese e Frontale, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track": "Strada forestale",
   "San Benedetto in Perillis, where CAI path 577 begins": "La San Benedetto in Perillis, dove inizia il sentiero CAI 577",
-  "Route map of Forcella di Acciano from San Benedetto in Perillis on path 577: its line and its climb, drawn by ORMA": "Mappa del percorso Forcella di Acciano da San Benedetto in Perillis sul sentiero 577: il tracciato e la salita, disegnati da ORMA",
+  "Low hills with bushes and dry grass under a pink evening sky": "Basse colline con arbusti ed erba secca sotto un cielo rosa della sera",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at San Benedetto in Perillis (about 876 m), where CAI path 577 begins by the road; park with care where parking is allowed.": "Parti da San Benedetto in Perillis (circa 876 m), dove il sentiero CAI 577 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 577 towards Forcella di Acciano. On the way the path passes Colle Acquare after about 2.8 km. It reaches Forcella di Acciano (about 1,044 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 577 in direzione della Forcella di Acciano. Lungo il percorso il sentiero passa per il Colle Acquare dopo circa 2,8 km. Arriva alla Forcella di Acciano (circa 1.044 m) dopo 3,5 km. Torna per la stessa via.",
   "CAI 577 signs from San Benedetto in Perillis; past Colle Acquare; on to Forcella di Acciano; back the same way.": "Segnavia CAI 577 da San Benedetto in Perillis; oltre il Colle Acquare; fino alla Forcella di Acciano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Hills at San Benedetto in Perillis, near the walk": "Le colline a San Benedetto in Perillis, vicino al percorso"
 });
