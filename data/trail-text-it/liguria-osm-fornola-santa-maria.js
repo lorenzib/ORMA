@@ -10,8 +10,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Fornola, where path 201C starts": "Fornola, dove parte il sentiero 201C",
   "Route map of Fornola to Santa Maria: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fornola a Santa Maria: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
-  "Start at Fornola. Path 201C starts here: follow its red and white waymarks.": "Parti da Fornola. Il sentiero 201C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 201C to Santa Maria. Come back the same way.": "Segui i segnavia del sentiero 201C fino a Santa Maria. Torna per la stessa via.",
-  "Path 201C waymarks from Fornola; Santa Maria; back the same way.": "Segnavia del sentiero 201C da Fornola; Santa Maria; ritorno per la stessa via.",
+  "Start at Fornola. Path 201C starts here. It is probably not waymarked: follow the line on the map.": "Parti da Fornola. Il sentiero 201C parte da qui. Probabilmente non è segnalato: segui la linea sulla mappa.",
+  "Follow path 201C on the map to Santa Maria. Come back the same way.": "Segui sulla mappa il sentiero 201C fino a Santa Maria. Torna per la stessa via.",
+  "Path 201C from Fornola; Santa Maria; back the same way.": "Sentiero 201C da Fornola; Santa Maria; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

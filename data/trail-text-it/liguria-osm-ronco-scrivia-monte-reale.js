@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Ronco Scrivia, where path 506 starts": "Ronco Scrivia, dove parte il sentiero 506",
   "A town along a river in a deep green valley, seen from a wooded summit": "Un paese lungo un fiume in una profonda valle verde, visto da una cima boscosa",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Ronco Scrivia. Path 506 starts here: follow its red and white waymarks.": "Parti da Ronco Scrivia. Il sentiero 506 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Ronco Scrivia. Path 506 starts here: look for its waymark, two empty yellow triangles.": "Parti da Ronco Scrivia. Il sentiero 506 parte da qui: cerca il suo segnavia, due triangoli gialli vuoti.",
   "Follow the waymarks of path 506 to Monte Reale. Come back the same way.": "Segui i segnavia del sentiero 506 fino al Monte Reale. Torna per la stessa via.",
   "Path 506 waymarks from Ronco Scrivia; Monte Reale; back the same way.": "Segnavia del sentiero 506 da Ronco Scrivia; Monte Reale; ritorno per la stessa via.",
   "Ronco Scrivia from Monte Reale": "Ronco Scrivia dal Monte Reale"

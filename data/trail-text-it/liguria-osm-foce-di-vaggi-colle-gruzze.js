@@ -9,8 +9,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Foce di Vaggi, where path 631 starts": "Foce di Vaggi, dove parte il sentiero 631",
   "Route map of Foce di Vaggi to Colle Gruzze: its line and its climb, drawn by ORMA": "Mappa del percorso Da Foce di Vaggi al Colle Gruzze: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Foce di Vaggi. Path 631 starts here: follow its red and white waymarks.": "Parti dalla Foce di Vaggi. Il sentiero 631 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 631 to Colle Gruzze. Come back the same way.": "Segui i segnavia del sentiero 631 fino al Colle Gruzze. Torna per la stessa via.",
-  "Path 631 waymarks from Foce di Vaggi; Colle Gruzze; back the same way.": "Segnavia del sentiero 631 dalla Foce di Vaggi; Colle Gruzze; ritorno per la stessa via.",
+  "Start at Foce di Vaggi. Path 631 starts here. It is not waymarked: follow the line on the map.": "Parti dalla Foce di Vaggi. Il sentiero 631 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 631 on the map to Colle Gruzze. Come back the same way.": "Segui sulla mappa il sentiero 631 fino al Colle Gruzze. Torna per la stessa via.",
+  "Path 631 from Foce di Vaggi; Colle Gruzze; back the same way.": "Sentiero 631 dalla Foce di Vaggi; Colle Gruzze; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

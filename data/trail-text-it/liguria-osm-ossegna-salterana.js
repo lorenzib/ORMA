@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Ossegna, where path 612 starts": "Ossegna, dove parte il sentiero 612",
   "A village with a tall bell tower surrounded by green hills": "Un paese con un alto campanile circondato da colline verdi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Ossegna. Path 612 starts here: follow its red and white waymarks.": "Parti da Ossegna. Il sentiero 612 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 612 to Salterana. Come back the same way.": "Segui i segnavia del sentiero 612 fino a Salterana. Torna per la stessa via.",
-  "Path 612 waymarks from Ossegna; Salterana; back the same way.": "Segnavia del sentiero 612 da Ossegna; Salterana; ritorno per la stessa via.",
+  "Start at Ossegna. Path 612 starts here. It is not waymarked: follow the line on the map.": "Parti da Ossegna. Il sentiero 612 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 612 on the map to Salterana. Come back the same way.": "Segui sulla mappa il sentiero 612 fino a Salterana. Torna per la stessa via.",
+  "Path 612 from Ossegna; Salterana; back the same way.": "Sentiero 612 da Ossegna; Salterana; ritorno per la stessa via.",
   "The village of Ossegna among wooded hills, near the walk": "Il paese di Ossegna tra le colline boscose, vicino al percorso"
 });

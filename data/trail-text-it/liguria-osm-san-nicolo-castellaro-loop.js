@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Santuario della Pace, where the waymarked path starts": "Santuario della Pace, dove parte il sentiero segnato",
   "Crumbling grey stone walls on a rise, framed by shrubs under a blue sky": "Muri di pietra grigia in rovina su un’altura, tra arbusti sotto un cielo azzurro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Santuario della Pace. The waymarked path starts here: follow its red and white waymarks.": "Parti dal Santuario della Pace. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Santuario della Pace. The waymarked path starts here: look for its waymark, two red dots.": "Parti dal Santuario della Pace. Il sentiero segnato parte da qui: cerca il suo segnavia, due pallini rossi.",
   "Follow the waymarks of the waymarked path to Albisola Superiore. Come back the same way.": "Segui i segnavia del sentiero segnato fino ad Albisola Superiore. Torna per la stessa via.",
   "The waymarked path waymarks from Santuario della Pace; Albisola Superiore; back the same way.": "Segnavia del sentiero segnato dal Santuario della Pace; Albisola Superiore; ritorno per la stessa via.",
   "The Castellaro of Albisola Superiore, a rocky ruin the path passes": "Il Castellaro di Albisola Superiore, un rudere roccioso lungo il sentiero"

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Terisso, where path 311 starts": "Terisso, dove parte il sentiero 311",
   "Route map of Terisso to Gambatesa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Terisso a Gambatesa: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Terisso. Path 311 starts here: follow its red and white waymarks.": "Parti da Terisso. Il sentiero 311 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Terisso. Path 311 starts here: look for its waymark, a red cross.": "Parti da Terisso. Il sentiero 311 parte da qui: cerca il suo segnavia, una croce rossa.",
   "Follow the waymarks of path 311 to Gambatesa. Come back the same way.": "Segui i segnavia del sentiero 311 fino a Gambatesa. Torna per la stessa via.",
   "Path 311 waymarks from Terisso; Gambatesa; back the same way.": "Segnavia del sentiero 311 da Terisso; Gambatesa; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

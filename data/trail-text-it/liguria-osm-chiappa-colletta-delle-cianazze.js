@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Chiappa, where path 620 starts": "Chiappa, dove parte il sentiero 620",
   "A small village of pale houses on a steep wooded hillside in summer": "Un piccolo paese di case chiare su un ripido versante boscoso d’estate",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Chiappa. Path 620 starts here: follow its red and white waymarks.": "Parti dalla Chiappa. Il sentiero 620 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Chiappa. Path 620 starts here: look for its waymark, a yellow cross. The marks may not all be painted yet, so follow the line on the map as well.": "Parti dalla Chiappa. Il sentiero 620 parte da qui: cerca il suo segnavia, una croce gialla. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 620 to Colletta delle Cianazze. Come back the same way.": "Segui i segnavia del sentiero 620 fino alla Colletta delle Cianazze. Torna per la stessa via.",
   "Path 620 waymarks from Chiappa; Colletta delle Cianazze; back the same way.": "Segnavia del sentiero 620 dalla Chiappa; Colletta delle Cianazze; ritorno per la stessa via.",
   "Chiappa in the Valbrevenna": "Chiappa in Valbrevenna"

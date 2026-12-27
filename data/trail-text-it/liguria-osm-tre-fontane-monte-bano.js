@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Tre Fontane, where path 314 starts": "Tre Fontane, dove parte il sentiero 314",
   "Route map of Tre Fontane to Monte Bano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tre Fontane al Monte Bano: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Tre Fontane. Path 314 starts here: follow its red and white waymarks.": "Parti dai Tre Fontane. Il sentiero 314 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Tre Fontane. Path 314 starts here: look for its waymark, a yellow diamond. The marks may not all be painted yet, so follow the line on the map as well.": "Parti dai Tre Fontane. Il sentiero 314 parte da qui: cerca il suo segnavia, un rombo giallo. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 314 to Monte Bano. Come back the same way.": "Segui i segnavia del sentiero 314 fino al Monte Bano. Torna per la stessa via.",
   "Path 314 waymarks from Tre Fontane; Monte Bano; back the same way.": "Segnavia del sentiero 314 dai Tre Fontane; Monte Bano; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

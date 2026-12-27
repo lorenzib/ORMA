@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bonassola, where path 664 starts": "Bonassola, dove parte il sentiero 664",
   "A turquoise bay with a long beach below a green headland under a blue sky.": "Una baia turchese con una lunga spiaggia sotto un promontorio verde e il cielo azzurro.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Bonassola. Path 664 starts here: follow its red and white waymarks.": "Parti da Bonassola. Il sentiero 664 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 664 to Scernio. Come back the same way.": "Segui i segnavia del sentiero 664 fino a Scernio. Torna per la stessa via.",
-  "Path 664 waymarks from Bonassola; Scernio; back the same way.": "Segnavia del sentiero 664 da Bonassola; Scernio; ritorno per la stessa via.",
+  "Start at Bonassola. Path 664 starts here. It is not waymarked: follow the line on the map.": "Parti da Bonassola. Il sentiero 664 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 664 on the map to Scernio. Come back the same way.": "Segui sulla mappa il sentiero 664 fino a Scernio. Torna per la stessa via.",
+  "Path 664 from Bonassola; Scernio; back the same way.": "Sentiero 664 da Bonassola; Scernio; ritorno per la stessa via.",
   "The bay of Bonassola, near the walk": "La baia di Bonassola, vicino al percorso"
 });

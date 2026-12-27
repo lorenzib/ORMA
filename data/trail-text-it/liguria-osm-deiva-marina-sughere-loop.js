@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Deiva Marina, where path 642 starts": "Deiva Marina, dove parte il sentiero 642",
   "Route map of Anello delle Sughere from Deiva Marina: its line and its climb, drawn by ORMA": "Mappa del percorso Anello delle Sughere da Deiva Marina: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Deiva Marina. Path 642 starts here: follow its red and white waymarks.": "Parti da Deiva Marina. Il sentiero 642 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 642 to Deiva Marina. Come back the same way.": "Segui i segnavia del sentiero 642 fino a Deiva Marina. Torna per la stessa via.",
-  "Path 642 waymarks from Deiva Marina; Deiva Marina; back the same way.": "Segnavia del sentiero 642 da Deiva Marina; Deiva Marina; ritorno per la stessa via.",
+  "Start at Deiva Marina. Path 642 starts here. It is probably not waymarked: follow the line on the map.": "Parti da Deiva Marina. Il sentiero 642 parte da qui. Probabilmente non è segnalato: segui la linea sulla mappa.",
+  "Follow path 642 on the map to Deiva Marina. Come back the same way.": "Segui sulla mappa il sentiero 642 fino a Deiva Marina. Torna per la stessa via.",
+  "Path 642 from Deiva Marina; Deiva Marina; back the same way.": "Sentiero 642 da Deiva Marina; Deiva Marina; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

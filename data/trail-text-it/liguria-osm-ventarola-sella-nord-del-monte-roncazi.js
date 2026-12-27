@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Ventarola, where path 220 starts": "Ventarola, dove parte il sentiero 220",
   "Route map of Ventarola to Sella nord del Monte Roncazi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ventarola alla Sella nord del Monte Roncazi: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Ventarola. Path 220 starts here: follow its red and white waymarks.": "Parti da Ventarola. Il sentiero 220 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Ventarola. Path 220 starts here: look for its waymark, two yellow squares.": "Parti da Ventarola. Il sentiero 220 parte da qui: cerca il suo segnavia, due quadrati gialli.",
   "Follow the waymarks of path 220 to Sella nord del Monte Roncazi. Come back the same way.": "Segui i segnavia del sentiero 220 fino alla Sella nord del Monte Roncazi. Torna per la stessa via.",
   "Path 220 waymarks from Ventarola; Sella nord del Monte Roncazi; back the same way.": "Segnavia del sentiero 220 da Ventarola; Sella nord del Monte Roncazi; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

@@ -9,8 +9,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Lungo Borsa, where path 618C starts": "Lungo Borsa, dove parte il sentiero 618C",
   "Route map of Lungo Borsa to Casa Alpe: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lungo Borsa alla Casa Alpe: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Lungo Borsa. Path 618C starts here: follow its red and white waymarks.": "Parti da Lungo Borsa. Il sentiero 618C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 618C to Casa Alpe. Come back the same way.": "Segui i segnavia del sentiero 618C fino alla Casa Alpe. Torna per la stessa via.",
-  "Path 618C waymarks from Lungo Borsa; Casa Alpe; back the same way.": "Segnavia del sentiero 618C da Lungo Borsa; Casa Alpe; ritorno per la stessa via.",
+  "Start at Lungo Borsa. Path 618C starts here. It is not waymarked: follow the line on the map.": "Parti da Lungo Borsa. Il sentiero 618C parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 618C on the map to Casa Alpe. Come back the same way.": "Segui sulla mappa il sentiero 618C fino alla Casa Alpe. Torna per la stessa via.",
+  "Path 618C from Lungo Borsa; Casa Alpe; back the same way.": "Sentiero 618C da Lungo Borsa; Casa Alpe; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

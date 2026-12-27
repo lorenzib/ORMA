@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bardineto, where path 356C starts": "Bardineto, dove parte il sentiero 356C",
   "A village with a church tower in a green valley, seen through pine branches": "Un paese con un campanile in una valle verde, visto tra i rami dei pini",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Bardineto. Path 356C starts here: follow its red and white waymarks.": "Parti da Bardineto. Il sentiero 356C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Bardineto. Path 356C starts here: look for its waymark, an empty yellow triangle.": "Parti da Bardineto. Il sentiero 356C parte da qui: cerca il suo segnavia, un triangolo giallo vuoto.",
   "Follow the waymarks of path 356C to Giogo di Giustenice. Come back the same way.": "Segui i segnavia del sentiero 356C fino al Giogo di Giustenice. Torna per la stessa via.",
   "Path 356C waymarks from Bardineto; Giogo di Giustenice; back the same way.": "Segnavia del sentiero 356C da Bardineto; Giogo di Giustenice; ritorno per la stessa via.",
   "Bardineto from the pines above the village": "Bardineto dai pini sopra il paese"
