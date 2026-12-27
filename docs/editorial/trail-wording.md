@@ -33,6 +33,9 @@ Italian, the app, and the other public pages.
   fact ORMA does not hold, leave it out.
 - Every warning in the record is still there after the rewrite.
 - The approved lead and muzzle lines and the "Not recommended today" wording.
+- **Never delete "T2" from a record's `surfaceHazards`.** The trail level looks
+  for that word to spot rough ground, and from #2447 the match score charges for
+  the level. Take it out only in the plain wording that readers see.
 - The original sentences stay in the walk's record. Match scoring, search and
   audits read those, so a new wording can never move a score.
 

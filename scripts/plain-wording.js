@@ -72,6 +72,8 @@ function hazard(en){
     return ['In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.', 'D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.'];
   if((m = en.match(/^About ([\d.]+) km of the walk is mountain path \(T2(?: in OSM| on OSM)?\), steep or rough in places: sure feet needed$/)))
     return [`About ${m[1]} km is mountain path, steep or rough in places: you and your dog need to be sure-footed.`, `Circa ${m[1].replace('.', ',')} km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.`];
+  if((m = en.match(/^About ([\d.]+) km is mountain path \(T2\), stony or rooty in places\.?$/)))
+    return [`About ${m[1]} km is mountain path, stony or rooty in places: you and your dog need to be sure-footed.`, `Circa ${m[1].replace('.', ',')} km sono su sentiero di montagna, con sassi o radici in alcuni punti: serve passo sicuro, per te e per il cane.`];
   if((m = en.match(/^About (\d+)% of the walk is on quiet paved lanes: keep your dog close where cars may pass$/)))
 {
     const [en1, it1] = share(Number(m[1]));
