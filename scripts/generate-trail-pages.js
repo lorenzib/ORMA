@@ -1455,7 +1455,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
 <div class="wrap sp-hero">
   <div class="sp-breadcrumb"><a href="${sitePageHref('browse-trails.html')}">${L('Trails')}</a> › ${escapeHtml(regionLabel)} › ${escapeHtml(t.valley || t.area)}</div>
   <h1>${escapeHtml(nm(t))}</h1>
-  ${t.nameGloss ? `<p class="sp-gloss">${escapeHtml(tr(t.nameGloss))}</p>` : ''}
+  ${tr(t.nameGloss) ? `<p class="sp-gloss">${escapeHtml(tr(t.nameGloss))}</p>` : ''}
   <div class="sp-badges">
     ${seasonTagsHtml(t)}
     <span class="dp-badge dp-badge--${t.safetyLevel}"><span data-dp-icon="${t.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(t)}</span></span>

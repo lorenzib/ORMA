@@ -170,7 +170,10 @@ function plainFor(trail, table){
 
   const tips = [[], []];
   const add = pair => { tips[0].push(pair[0]); tips[1].push(pair[1]); };
-  if(top) add([`Go in summer or early autumn: the highest point is at about ${top} m, where snow stays late.`, `Vai d’estate o a inizio autunno: il punto più alto è a circa ${top.replace(',', '.')} m, dove la neve resta a lungo.`]);
+  // The page prints the walk's highest point; a figure that differs from it is left out.
+  const highest = Math.max(...(trail.elevationProfile || []).map(p => p.elev));
+  if(top && Math.abs(highest - number(top)) <= 5) add([`Go in summer or early autumn: the highest point is at about ${top} m, where snow stays late.`, `Vai d’estate o a inizio autunno: il punto più alto è a circa ${top.replace(',', '.')} m, dove la neve resta a lungo.`]);
+  else if(top) add(['Go in summer or early autumn: snow stays late near the top.', 'Vai d’estate o a inizio autunno: in alto la neve resta a lungo.']);
   add(shade);
   if(lead) add(lead);
 
@@ -211,7 +214,10 @@ function plainTable(trail, all = storedPlain()){
   for(const lang of ['en', 'it']){
     const p = plain[lang], out = table[lang];
     const put = (key, value) => { if(typeof key === 'string' && key.trim() && typeof value === 'string') out[key] = value; };
+    // The line under the title said the summary over again.
+    put(trail.nameGloss, '');
     put(trail.desc, p.summary);
+    for(const [key, value] of Object.entries(p.other || {})) put(key, value);
     if(trail.about) put(trail.about.summary, p.summary);
     put(trail.tips, p.tips);
     if((trail.surfaceHazards || []).length === p.care.length) trail.surfaceHazards.forEach((line, i) => put(line, p.care[i]));
@@ -224,6 +230,10 @@ function plainTable(trail, all = storedPlain()){
       if(p.start) put(guide.start, p.start);
     }
   }
+  // "Barmasc, Ayas, where waymarked path 2A starts": the signs are in the directions.
+  const label = trail.startPoint && trail.startPoint.label, place = String(label || '').match(/^(.+), (?:where (?:the )?waymarked path .*starts|the register’s start)$/);
+  const itLabel = place && String(require('./trail-text-it.js').readTable(trail.id)[label] || '').match(/^(.+), (?:dove parte il sentiero .*|la partenza indicata dal catasto)$/);
+  if(place && itLabel){ table.en[label] = place[1]; table.it[label] = itLabel[1]; }
   return table;
 }
 

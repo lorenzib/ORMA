@@ -12774,8 +12774,8 @@ function effectiveOverrides(profile, adjustOverride){
     const pick=(exposed||list[0]).trim();
     const i18n=opts.i18n||(typeof globalThis!=='undefined'&&globalThis.DoloPawsI18n);
     const lang=i18n?(typeof i18n.lang==='function'?i18n.lang():i18n.lang):'en';
-    if(!lang||lang==='en')return pick;
-    const shown=typeof i18n.trailText==='function'?i18n.trailText(pick):pick;
+    const shown=i18n&&typeof i18n.trailText==='function'?i18n.trailText(pick):pick;
+    if(!lang||lang==='en')return shown||pick;
     return shown&&shown!==pick?shown:'';
   }
   function cardWatch(trail,recommendation,options){
@@ -25871,7 +25871,7 @@ function renderTrail(t){
   const gloss = document.getElementById('trailNameGloss');
   if(gloss){
     gloss.textContent = trailWords(t.nameGloss) || '';
-    gloss.hidden = !t.nameGloss;
+    gloss.hidden = !gloss.textContent;
   }
   document.getElementById('trailName').removeAttribute('aria-busy');
   // The homepage's Explore menu lists the last trails opened. Kept in this

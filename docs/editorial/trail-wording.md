@@ -75,3 +75,9 @@ read the summary and tips. So:
   as the record. The check enforces this.
 - The change that puts it live must compare level, match, seasons and warning
   groups for every live walk before and after. The expected difference is none.
+
+`node scripts/compare-wording-effects.js --save before.json` before the change
+and `--against before.json` after it make that comparison. In the browser the
+words are looked up in `window.ORMA_TRAIL_PLAIN` by the record's own sentence
+(`trailText` in `i18n.js`); a record edited later stops matching and shows its
+own text until its plain wording is written again.
