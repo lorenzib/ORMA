@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Miragolo San Marco, Zogno, where waymarked path H50 starts": "Miragolo San Marco, Zogno, dove parte il sentiero H50",
-  "Route map of Miragolo San Marco to the path H53 junction near Villaggio La Baita: its line and its climb, drawn by ORMA": "Mappa del percorso Da Miragolo San Marco al bivio col sentiero H53 presso il Villaggio La Baita: il tracciato e la salita, disegnati da ORMA",
+  "Houses scattered over open meadows, with mountains behind": "Case sparse su prati aperti, con montagne dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Miragolo San Marco (Zogno), at about 951 m. The red and white signs for waymarked path H50 start here.": "Parti da Miragolo San Marco (Zogno), a circa 951 m. Qui partono i segnavia bianco-rossi del sentiero H50.",
   "Follow the signs for waymarked path H50 past Chiesa di San Marco to the path H53 junction near Villaggio La Baita. Come back the same way.": "Segui i segnavia del sentiero H50 passando per Chiesa di San Marco fino al bivio col sentiero H53 presso il Villaggio La Baita. Torna per la stessa via.",
   "Waymarked path H50 signs at Miragolo San Marco; Chiesa di San Marco; the path H53 junction near Villaggio La Baita; back the same way.": "Segnavia del sentiero H50 a Miragolo San Marco; Chiesa di San Marco; bivio col sentiero H53 presso il Villaggio La Baita; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Miragolo San Marco seen from Cà Longa, near the walk": "Miragolo San Marco visto da Cà Longa, vicino al percorso"
 });

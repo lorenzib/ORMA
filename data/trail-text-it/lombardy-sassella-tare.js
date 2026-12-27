@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 80 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Sassella, Albosaggia, where waymarked path 232 starts": "Sassella, Albosaggia, dove parte il sentiero 232",
-  "Route map of Tarè from Sassella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sassella a Tarè: il tracciato e la salita, disegnati da ORMA",
+  "A church with a bell tower beside vineyards and a grassy path, above a wide valley": "Una chiesa con campanile accanto a vigneti e un sentiero erboso, sopra un’ampia valle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sassella (Albosaggia), at about 282 m; there is a car park. The red and white signs for waymarked path 232 start here.": "Parti da Sassella (Albosaggia), a circa 282 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 232.",
   "Follow the signs for waymarked path 232 to Tarè. Come back the same way.": "Segui i segnavia del sentiero 232 fino a Tarè. Torna per la stessa via.",
   "Waymarked path 232 signs at Sassella; Tarè; back the same way.": "Segnavia del sentiero 232 a Sassella; Tarè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Santuario della Sassella above Sondrio, near the walk": "Il Santuario della Sassella sopra Sondrio, vicino al percorso"
 });

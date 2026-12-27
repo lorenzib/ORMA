@@ -7,8 +7,8 @@
       "properties": {
         "name": "Strada Monte Caio to Monte Caio",
         "distanceKm": 5.7,
-        "ascentM": 277,
-        "durationHours": 2.17,
+        "ascentM": 300,
+        "durationHours": 2.33,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },

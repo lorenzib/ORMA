@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Scorgiano, where path 103 starts": "Scorgiano, dove parte il sentiero 103",
-  "Route map of Scorgiano to Casa Giubileo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Scorgiano alla Casa Giubileo: il tracciato e la salita, disegnati da ORMA",
+  "Tall cypresses around old stone buildings beside a gravel road": "Alti cipressi attorno a vecchi edifici di pietra lungo una strada bianca",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Scorgiano. Path 103 starts here: follow its red and white waymarks.": "Parti da Scorgiano. Il sentiero 103 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 103 to Casa Giubileo. Come back the same way.": "Segui i segnavia del sentiero 103 fino alla Casa Giubileo. Torna per la stessa via.",
   "Path 103 waymarks from Scorgiano; Casa Giubileo; back the same way.": "Segnavia del sentiero 103 da Scorgiano; Casa Giubileo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Scorgiano, near the walk": "Scorgiano, vicino al percorso"
 });

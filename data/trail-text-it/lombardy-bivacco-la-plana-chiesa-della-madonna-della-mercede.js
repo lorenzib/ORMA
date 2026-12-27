@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Colzate, where CAI path 526A starts": "Colzate, dove parte il sentiero CAI 526A",
-  "Route map of Chiesa della Madonna della Mercede from Colzate: its line and its climb, drawn by ORMA": "Mappa del percorso Da Colzate alla Chiesa della Madonna della Mercede: il tracciato e la salita, disegnati da ORMA",
+  "Houses among fir trees and bare woods on a hillside": "Case tra abeti e boschi spogli su un pendio",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Colzate, at about 454 m. The red and white signs for CAI path 526A start here. The start is beside the valley road, about 1.7 km north of the centre of Colzate.": "Parti da Colzate, a circa 454 m. Qui partono i segnavia bianco-rossi del sentiero CAI 526A. La partenza è accanto alla strada della valle, a circa 1,7 km a nord del centro di Colzate.",
   "Follow the signs for CAI path 526A past Chiesa di San Bernardino, Bondo and Barbata to Chiesa della Madonna della Mercede. Come back the same way.": "Segui i segnavia del sentiero CAI 526A passando per Chiesa di San Bernardino, Bondo e Barbata fino alla Chiesa della Madonna della Mercede. Torna per la stessa via.",
   "CAI path 526A signs at Colzate; Chiesa di San Bernardino; Bondo; Barbata; Chiesa della Madonna della Mercede; back the same way.": "Segnavia del sentiero CAI 526A a Colzate; Chiesa di San Bernardino; Bondo; Barbata; Chiesa della Madonna della Mercede; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bondo in Colzate, near the walk": "Bondo a Colzate, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Lepreno, Serina, where CAI path 593A starts": "Lepreno, Serina, dove parte il sentiero CAI 593A",
-  "Route map of Pradai from Lepreno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lepreno a Pradai: il tracciato e la salita, disegnati da ORMA",
+  "Old village houses beside a green meadow, with blue mountains behind": "Vecchie case di paese accanto a un prato verde, con montagne azzurre dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Lepreno (Serina), at about 824 m. The red and white signs for CAI path 593A start here.": "Parti da Lepreno (Serina), a circa 824 m. Qui partono i segnavia bianco-rossi del sentiero CAI 593A.",
   "Follow the signs for CAI path 593A to Pradai. Come back the same way.": "Segui i segnavia del sentiero CAI 593A fino a Pradai. Torna per la stessa via.",
   "CAI path 593A signs at Lepreno; Pradai; back the same way.": "Segnavia del sentiero CAI 593A a Lepreno; Pradai; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lepreno and the mountains beyond, near the walk": "Lepreno e le montagne alle spalle, vicino al percorso"
 });

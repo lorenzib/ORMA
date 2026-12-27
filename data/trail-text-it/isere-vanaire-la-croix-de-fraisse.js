@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 70 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 70 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Vanaire, Roissard, where the waymarked path starts": "Vanaire, Roissard, dove parte il sentiero segnato",
-  "Route map of La Croix de Fraisse from Vanaire: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vanaire a La Croix de Fraisse: il tracciato e la salita, disegnati da ORMA",
+  "A meadow and leafy trees, with a long mountain range under clouds behind": "Un prato e alberi frondosi, con una lunga catena montuosa sotto le nuvole dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Vanaire (Roissard), at about 902 m. The yellow waymarks for the waymarked path start here.": "Parti da Vanaire (Roissard), a circa 902 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Col du Fau, Ferrier and Col de Ferrier to La Croix de Fraisse. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Col du Fau, Ferrier e Col de Ferrier fino a La Croix de Fraisse. Torna per la stessa via.",
   "The waymarked path signs at Vanaire; Col du Fau; Ferrier; Col de Ferrier; La Croix de Fraisse; back the same way.": "Segnavia del sentiero segnato a Vanaire; Col du Fau; Ferrier; Col de Ferrier; La Croix de Fraisse; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the Col du Fau, near the walk": "La vista dal Col du Fau, vicino al percorso"
 });

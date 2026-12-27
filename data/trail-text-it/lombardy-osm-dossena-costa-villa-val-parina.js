@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.4 km of path 599 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 4,4 km del sentiero 599 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Dossena (Costa Villa), where path 599 starts": "Dossena (Costa Villa), dove parte il sentiero 599",
-  "Route map of Dossena (Costa Villa) to Val Parina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dossena (Costa Villa) alla Val Parina: il tracciato e la salita, disegnati da ORMA",
+  "A bell tower and red roofs above green woods, with hazy mountains behind": "Un campanile e tetti rossi sopra boschi verdi, con montagne nella foschia dietro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Dossena (Costa Villa). Path 599 starts here: follow its red and white waymarks.": "Parti da Dossena (Costa Villa). Il sentiero 599 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 599 to Val Parina. Come back the same way.": "Segui i segnavia del sentiero 599 fino alla Val Parina. Torna per la stessa via.",
   "Path 599 waymarks from Dossena (Costa Villa); Val Parina; back the same way.": "Segnavia del sentiero 599 da Dossena (Costa Villa); Val Parina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Dossena on its wooded ridge, near the walk": "Dossena sulla sua dorsale boscosa, vicino al percorso"
 });

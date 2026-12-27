@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Ruthière, Chichilianne, where the waymarked path starts": "Ruthière, Chichilianne, dove parte il sentiero segnato",
-  "Route map of Pont de Donnière from Ruthière: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ruthière al Pont de Donnière: il tracciato e la salita, disegnati da ORMA",
+  "A huge flat-topped rock tower above green woods and meadows": "Un’enorme torre di roccia dalla cima piatta sopra boschi e prati verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ruthière (Chichilianne), at about 1,015 m. The yellow waymarks for the waymarked path start here.": "Parti da Ruthière (Chichilianne), a circa 1.015 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pont de Donnière. The path keeps roughly level to Pont de Donnière, at about 1,022 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Pont de Donnière. Il percorso resta più o meno in quota fino al Pont de Donnière, a circa 1.022 m. Torna per la stessa via.",
   "The waymarked path signs at Ruthière; Pont de Donnière; back the same way.": "Segnavia del sentiero segnato a Ruthière; Pont de Donnière; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Aiguille seen from the hamlet of Ruthière, near the walk": "Il Mont Aiguille visto dalla frazione di Ruthière, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.1 km of path 229 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,1 km del sentiero 229 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Catene (Sorisole), where path 229 starts": "Catene (Sorisole), dove parte il sentiero 229",
-  "Route map of Catene (Sorisole) to Forcella del Sorriso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Catene (Sorisole) alla Forcella del Sorriso: il tracciato e la salita, disegnati da ORMA",
+  "A wooded mountain with a cross on top, seen between sunlit trees": "Una montagna boscosa con una croce in cima, vista tra alberi al sole",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Catene (Sorisole). Path 229 starts here: follow its red and white waymarks.": "Parti da Catene (Sorisole). Il sentiero 229 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 229 to Forcella del Sorriso. Come back the same way.": "Segui i segnavia del sentiero 229 fino alla Forcella del Sorriso. Torna per la stessa via.",
   "Path 229 waymarks from Catene (Sorisole); Forcella del Sorriso; back the same way.": "Segnavia del sentiero 229 da Catene (Sorisole); Forcella del Sorriso; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Canto Alto seen from Monte Luvrida, near the walk": "Il Canto Alto visto dal Monte Luvrida, vicino al percorso"
 });

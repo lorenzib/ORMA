@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track": "Strada forestale",
   "Terracino, where CAI path 390 begins": "Terracino, dove inizia il sentiero CAI 390",
-  "Route map of Rifugio Tosti from Terracino: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Tosti da Terracino: il tracciato e la salita, disegnati da ORMA",
+  "A wooden cross on a dry meadow, with a small village and long mountains behind": "Una croce di legno su un prato secco, con un piccolo paese e lunghe montagne dietro",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Terracino (about 1,159 m), where CAI path 390 begins by the road; park with care where parking is allowed.": "Parti da Terracino (circa 1.159 m), dove il sentiero CAI 390 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 390 towards Rifugio Tosti. It reaches Rifugio Tosti (about 1,530 m) after 3.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 390 in direzione Rifugio Tosti. Arriva a Rifugio Tosti (circa 1.530 m) dopo 3,7 km. Torna per la stessa via.",
   "CAI 390 signs from Terracino; on to Rifugio Tosti; back the same way.": "Segnavia CAI 390 da Terracino; fino a Rifugio Tosti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Terracino and the Monti della Laga seen from Monte la Croce, near the walk": "Terracino e i Monti della Laga visti da Monte la Croce, vicino al percorso"
 });

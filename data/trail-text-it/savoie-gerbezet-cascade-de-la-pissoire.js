@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Gerbezet, Attignat-Oncin, where the waymarked path starts": "Gerbezet, Attignat-Oncin, dove parte il sentiero segnato",
-  "Route map of Cascade de la Pissoire from Gerbezet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gerbezet alla Cascade de la Pissoire: il tracciato e la salita, disegnati da ORMA",
+  "A tall, thin waterfall dropping over a rock face between bare trees": "Un’alta e sottile cascata che scende da una parete di roccia tra alberi spogli",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Gerbezet (Attignat-Oncin), at about 636 m. The yellow waymarks for the waymarked path start here.": "Parti da Gerbezet (Attignat-Oncin), a circa 636 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Cascade de la Pissoire. The path climbs about 250 m to Cascade de la Pissoire, at about 882 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Cascade de la Pissoire. Si sale di circa 250 m fino alla Cascade de la Pissoire, a circa 882 m. Torna per la stessa via.",
   "The waymarked path signs at Gerbezet; Cascade de la Pissoire; back the same way.": "Segnavia del sentiero segnato a Gerbezet; Cascade de la Pissoire; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Pissoire waterfall, near the walk": "La cascata della Pissoire, vicino al percorso"
 });

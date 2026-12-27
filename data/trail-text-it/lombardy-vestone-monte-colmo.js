@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Vestone, where waymarked path 466 starts": "Vestone, dove parte il sentiero 466",
-  "Route map of Monte Colmo from Vestone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vestone al Monte Colmo: il tracciato e la salita, disegnati da ORMA",
+  "A small town in a deep wooded valley below a wide sky with white clouds": "Una cittadina in una profonda valle boscosa sotto un ampio cielo con nuvole bianche",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vestone, at about 319 m. The red and white signs for waymarked path 466 start here.": "Parti da Vestone, a circa 319 m. Qui partono i segnavia bianco-rossi del sentiero 466.",
   "Follow the signs for waymarked path 466 to Monte Colmo. Come back the same way.": "Segui i segnavia del sentiero 466 fino al Monte Colmo. Torna per la stessa via.",
   "Waymarked path 466 signs at Vestone; Monte Colmo; back the same way.": "Segnavia del sentiero 466 a Vestone; Monte Colmo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vestone from the air, near the walk": "Vestone dall’alto, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 44% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 44% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Felisa, Sant'Omobono Terme, where waymarked path 572A starts": "Felisa, Sant'Omobono Terme, dove parte il sentiero 572A",
-  "Route map of Santuario della Madonna della Cornabusa from Felisa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Felisa al Santuario della Madonna della Cornabusa: il tracciato e la salita, disegnati da ORMA",
+  "A shallow river between autumn bushes and houses, with a rocky mountain behind": "Un fiume poco profondo tra cespugli autunnali e case, con una montagna rocciosa dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Felisa (Sant'Omobono Terme), at about 405 m. The red and white signs for waymarked path 572A start here.": "Parti da Felisa (Sant'Omobono Terme), a circa 405 m. Qui partono i segnavia bianco-rossi del sentiero 572A.",
   "Follow the signs for waymarked path 572A past Ca' Frosio, Caretti, Cepino and Cà Contaglio to Santuario della Madonna della Cornabusa. Come back the same way.": "Segui i segnavia del sentiero 572A passando per Ca' Frosio, Caretti, Cepino e Cà Contaglio fino al Santuario della Madonna della Cornabusa. Torna per la stessa via.",
   "Waymarked path 572A signs at Felisa; Ca' Frosio; Caretti; Cepino; Cà Contaglio; Santuario della Madonna della Cornabusa; back the same way.": "Segnavia del sentiero 572A a Felisa; Ca' Frosio; Caretti; Cepino; Cà Contaglio; Santuario della Madonna della Cornabusa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The river at Selino Basso, with the Resegone behind, near the walk": "Il fiume a Selino Basso, con il Resegone alle spalle, vicino al percorso"
 });

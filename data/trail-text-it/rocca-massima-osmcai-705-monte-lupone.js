@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "Località Lubro, where CAI path 705 begins": "La Località Lubro, dove inizia il sentiero CAI 705",
-  "Route map of Monte Lupone from Località Lubro: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Lupone da Località Lubro: il tracciato e la salita, disegnati da ORMA",
+  "A stony slope with autumn trees, facing long wooded ridges": "Un pendio sassoso con alberi autunnali, di fronte a lunghe creste boscose",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Località Lubro (about 771 m), where CAI path 705 begins by the road; park with care where parking is allowed.": "Parti dalla Località Lubro (circa 771 m), dove il sentiero CAI 705 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 705 towards Monte Lupone. It reaches Monte Lupone (about 1,367 m) after 6.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 705 in direzione del Monte Lupone. Arriva al Monte Lupone (circa 1.367 m) dopo 6,3 km. Torna per la stessa via.",
   "CAI 705 signs from Località Lubro; on to Monte Lupone; back the same way.": "Segnavia CAI 705 dalla Località Lubro; fino al Monte Lupone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Volsci mountains seen from Monte Lupone, near the walk": "I Monti Volsci visti dal Monte Lupone, vicino al percorso"
 });

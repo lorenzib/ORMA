@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "La Croisée, Sainte-Hélène-sur-Isère, where the waymarked path starts": "La Croisée, Sainte-Hélène-sur-Isère, dove parte il sentiero segnato",
-  "Route map of La Tuile from La Croisée: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Croisée a La Tuile: il tracciato e la salita, disegnati da ORMA",
+  "A long snowy ridge above dark forest, under a pale blue sky": "Una lunga cresta innevata sopra boschi scuri, sotto un cielo azzurro pallido",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Croisée (Sainte-Hélène-sur-Isère), at about 1,825 m. The yellow waymarks for the waymarked path start here.": "Parti da La Croisée (Sainte-Hélène-sur-Isère), a circa 1.825 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Tuile. The path climbs about 390 m to La Tuile, at about 2,218 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Tuile. Si sale di circa 390 m fino a La Tuile, a circa 2.218 m. Torna per la stessa via.",
   "The waymarked path signs at La Croisée; La Tuile; back the same way.": "Segnavia del sentiero segnato a La Croisée; La Tuile; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "La Thuile seen from the Col de Tamié, near the walk": "La Thuile vista dal Col de Tamié, vicino al percorso"
 });

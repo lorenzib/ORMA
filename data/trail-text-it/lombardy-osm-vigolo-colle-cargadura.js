@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Vigolo, where path 704 starts": "Vigolo, dove parte il sentiero 704",
-  "Route map of Vigolo to Colle Cargadura: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vigolo al Colle Cargadura: il tracciato e la salita, disegnati da ORMA",
+  "Dry summer meadows dotted with trees between dark woods": "Prati estivi secchi punteggiati di alberi tra boschi scuri",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vigolo. Path 704 starts here: follow its red and white waymarks.": "Parti da Vigolo. Il sentiero 704 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 704 to Colle Cargadura. Come back the same way.": "Segui i segnavia del sentiero 704 fino al Colle Cargadura. Torna per la stessa via.",
   "Path 704 waymarks from Vigolo; Colle Cargadura; back the same way.": "Segnavia del sentiero 704 da Vigolo; Colle Cargadura; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The slopes around Vigolo, near the walk": "I pendii attorno a Vigolo, vicino al percorso"
 });

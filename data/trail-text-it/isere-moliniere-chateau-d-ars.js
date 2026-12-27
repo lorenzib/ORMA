@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 49% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 49% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Molinière, Avignonet, where the waymarked path starts": "Molinière, Avignonet, dove parte il sentiero segnato",
-  "Route map of Château d'Ars from Molinière: its line and its climb, drawn by ORMA": "Mappa del percorso Da Molinière al Château d'Ars: il tracciato e la salita, disegnati da ORMA",
+  "A still green lake curving round a wooded headland": "Un lago verde e calmo che gira attorno a un promontorio boscoso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Molinière (Avignonet), at about 765 m. The yellow waymarks for the waymarked path start here.": "Parti da Molinière (Avignonet), a circa 765 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Château d'Ars. The path drops about 280 m to Château d'Ars, at about 485 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Château d'Ars. Si scende di circa 280 m fino al Château d'Ars, a circa 485 m. Torna per la stessa via.",
   "The waymarked path signs at Molinière; Château d'Ars; back the same way.": "Segnavia del sentiero segnato a Molinière; Château d'Ars; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lac de Notre-Dame-de-Commiers, near the walk": "Il lago di Notre-Dame-de-Commiers, vicino al percorso"
 });
