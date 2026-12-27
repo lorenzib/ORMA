@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-rastel-dagay-antheor-saint-raphael",
   "name": "Rastel d’Agay from the Plateau d’Anthéor",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T10:15:39.124Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.080Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 383352,
+  "packageBytes": 383353,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.43741,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rastel d’Agay from the Plateau d’Anthéor safety information",
       "url": "safety.json",
-      "bytes": 3272,
-      "sha256": "7a0debd29b02cbb3d6e25e4086471356b3219f6cfb1d11ff488050451803738d"
+      "bytes": 3273,
+      "sha256": "105398e12cd2af1f4fd61d488a5be739471025c3c9282f1e21287d749597a5db"
     }
   ]
 }

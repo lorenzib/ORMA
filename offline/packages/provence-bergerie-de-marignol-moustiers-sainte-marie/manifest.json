@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-bergerie-de-marignol-moustiers-sainte-marie",
   "name": "Bergerie de Marignol loop from the Collet de Naverre",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:08:07.856Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.727Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 422739,
@@ -233,7 +233,7 @@
       "label": "Bergerie de Marignol loop from the Collet de Naverre safety information",
       "url": "safety.json",
       "bytes": 2952,
-      "sha256": "4fedcf1e89a1002497845b53537552cb5206486934f6d6369e7496c606664a61"
+      "sha256": "a5148fba5153d4ecdda8aa469a1deaa8737f9dd8328b5deabd266e554fa11fbe"
     }
   ]
 }

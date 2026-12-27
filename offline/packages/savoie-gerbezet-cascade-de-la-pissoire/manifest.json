@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-gerbezet-cascade-de-la-pissoire",
   "name": "Cascade de la Pissoire from Gerbezet",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:03.658Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.428Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 215756,
@@ -233,7 +233,7 @@
       "label": "Cascade de la Pissoire from Gerbezet safety information",
       "url": "safety.json",
       "bytes": 1679,
-      "sha256": "49a0bf3b9d9843383008e3786705d5606ed193822de8d73b18eed47a59f76ebe"
+      "sha256": "b86723cfd03d63eaa77eef9cfcb0280a2b0ba3bbe9c51e22e08cf00ea47a3a52"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-merla-sentiero-delle-miniere",
   "name": "Sentiero delle Miniere",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:04:53.458Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.819Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 402753,
+  "packageBytes": 402680,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97583,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero delle Miniere safety information",
       "url": "safety.json",
-      "bytes": 1584,
-      "sha256": "ad6b63e54932b1b8e5bce295c48243bb24c5fae99502f8542f519bfef24220d9"
+      "bytes": 1511,
+      "sha256": "77bda4cf891437279d3336d92cb8e1ba480338b6b7c29fb8569276477c83faa9"
     }
   ]
 }

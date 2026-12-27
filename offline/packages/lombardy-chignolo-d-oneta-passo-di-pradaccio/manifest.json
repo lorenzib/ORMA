@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-chignolo-d-oneta-passo-di-pradaccio",
   "name": "Passo di Pradaccio from Chignolo d'Oneta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:05:29.367Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.676Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 574587,
+  "packageBytes": 574588,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.843,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di Pradaccio from Chignolo d'Oneta safety information",
       "url": "safety.json",
-      "bytes": 2389,
-      "sha256": "926f986c0a216ee5ccde19abe0d52483fa516347c7bbbf7d63a970cc5cfbc4c4"
+      "bytes": 2390,
+      "sha256": "69e327d26ed546c5296e9019dc22c7d8e2b15771ac2b38a423ea4ca9be3588b0"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ponteacqua-pian-di-reste",
   "name": "Ponteacqua to Pian di Reste",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T09:48:11.236Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.263Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1154121,
@@ -233,7 +233,7 @@
       "label": "Ponteacqua to Pian di Reste safety information",
       "url": "safety.json",
       "bytes": 2033,
-      "sha256": "ade561c4e71988e55786c54af3af5977ad309cd8fa31dceb33faffe3c588dd97"
+      "sha256": "2baeadd3ce1fb6fa09f0436b93bf03c202e263a444fc23fe245a923e3ceb39ad"
     }
   ]
 }

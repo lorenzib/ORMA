@@ -1,0 +1,16 @@
+// heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the “Naturlehrweg Gößnitzfall - Kachlmoor” trail from the Bricciusweg car park at Heiligenblut, in the upper Mölltal, through woods and open meadows to Kachlmoor, and back the same way": "il percorso “Naturlehrweg Gößnitzfall - Kachlmoor” dal parcheggio Bricciusweg a Heiligenblut, nell’alta Mölltal, tra boschi e prati aperti fino a Kachlmoor, e ritorno per la stessa via",
+  "The “Naturlehrweg Gößnitzfall - Kachlmoor” trail from the Bricciusweg car park through woods and open meadows to Kachlmoor at about 1,294 m: 3.3 km there and back with 109 m of climb, about 1 h 05.": "Il percorso “Naturlehrweg Gößnitzfall - Kachlmoor” dal parcheggio Bricciusweg tra boschi e prati aperti fino a Kachlmoor a circa 1.294 m: 3,3 km andata e ritorno con 109 m di dislivello, circa 1 h 05.",
+  "Start at the Bricciusweg car park: 1.6 km and about 73 m of climbing to Kachlmoor, then the same way back, about 1 h 05 in all, measured by ORMA.": "Parti dal parcheggio Bricciusweg: 1,6 km e circa 73 m di salita fino a Kachlmoor, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurate da ORMA.",
+  "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "The Bricciusweg car park, where the “Naturlehrweg Gößnitzfall - Kachlmoor” trail begins": "Il parcheggio Bricciusweg, dove inizia il percorso “Naturlehrweg Gößnitzfall - Kachlmoor”",
+  "White water runs over rocks between spruces, with a stony path along the bank": "Acqua bianca scorre sulle rocce tra gli abeti rossi, con un sentiero sassoso lungo la riva",
+  "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+  "Start at the Bricciusweg car park below Heiligenblut (about 1,260 m), where the “Naturlehrweg Gößnitzfall - Kachlmoor” trail begins.": "Parti dal parcheggio Bricciusweg, sotto Heiligenblut (circa 1.260 m), dove inizia il percorso “Naturlehrweg Gößnitzfall - Kachlmoor”.",
+  "Follow the waymark signs for the “Naturlehrweg Gößnitzfall - Kachlmoor” trail towards Kachlmoor. It reaches Kachlmoor (about 1,294 m) after 1.6 km. Come back the same way.": "Segui i segnavia del percorso “Naturlehrweg Gößnitzfall - Kachlmoor” in direzione Kachlmoor. Arriva a Kachlmoor (circa 1.294 m) dopo 1,6 km. Torna per la stessa via.",
+  "“Naturlehrweg Gößnitzfall - Kachlmoor” signs from the Bricciusweg car park; on to Kachlmoor; back the same way.": "Segnavia “Naturlehrweg Gößnitzfall - Kachlmoor” dal parcheggio Bricciusweg; fino a Kachlmoor; ritorno per la stessa via.",
+  "A mountain stream near the walk at Heiligenblut, in August": "Un torrente di montagna vicino al percorso a Heiligenblut, ad agosto"
+});

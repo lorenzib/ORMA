@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-plateau-des-courens-beaumes",
   "name": "Plateau des Courens loop from Beaumes-de-Venise",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:02:41.957Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.036Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 768125,
+  "packageBytes": 768126,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.11649,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Plateau des Courens loop from Beaumes-de-Venise safety information",
       "url": "safety.json",
-      "bytes": 2672,
-      "sha256": "dc405adcc440c5071ea73363570f3d3cd48599766bfb0186fbe40b16d5945786"
+      "bytes": 2673,
+      "sha256": "32e8e8dfefbca66c74171455fe0babd49b16af9fccc9dec9d864aca48be03a72"
     }
   ]
 }

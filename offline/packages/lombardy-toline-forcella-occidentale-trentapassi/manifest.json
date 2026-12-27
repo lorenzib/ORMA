@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-toline-forcella-occidentale-trentapassi",
   "name": "Forcella Occidentale Trentapassi from Toline",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:51:47.828Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.302Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 539310,
+  "packageBytes": 539237,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76747,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcella Occidentale Trentapassi from Toline safety information",
       "url": "safety.json",
-      "bytes": 2075,
-      "sha256": "01a6ed51f452673cc678794b3e162ebb7b29084879b3bf31f6fe76e71fe5f257"
+      "bytes": 2002,
+      "sha256": "0a5230fc65ad70c4d447765b41e4c047fdfea0494844b0fbacba969fd2a54797"
     }
   ]
 }

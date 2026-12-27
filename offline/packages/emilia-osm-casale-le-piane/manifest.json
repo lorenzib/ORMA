@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-casale-le-piane",
   "name": "Casale to Le Piane",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:18:51.351Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.226Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 194415,
@@ -233,7 +233,7 @@
       "label": "Casale to Le Piane safety information",
       "url": "safety.json",
       "bytes": 1558,
-      "sha256": "c4ffc51c8abf8b4392e332cf5a93688771d8ebe03eaba5e92b1ec66df26fa7db"
+      "sha256": "5c5c9bebaeff3e736ac98f9a988362633c42317717ddf9cdfd41364eec19965f"
     }
   ]
 }

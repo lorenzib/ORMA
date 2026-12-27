@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Giovanni, Campiglia Cervo, where waymarked path E26 starts": "San Giovanni, Campiglia Cervo, dove parte il sentiero E26",
-  "Route map of Monte Mazzaro from San Giovanni: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Giovanni al Monte Mazzaro: il tracciato e la salita, disegnati da ORMA",
+  "A rocky, wooded mountain rising beyond green trees": "Una montagna rocciosa e boscosa oltre gli alberi verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Giovanni (Campiglia Cervo), at about 1,026 m; there is a car park. The red and white signs for waymarked path E26 start here.": "Parti da San Giovanni (Campiglia Cervo), a circa 1.026 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero E26.",
   "Follow the signs for waymarked path E26 past Capanne Bele and Alpe Selle di Bele to Monte Mazzaro. Come back the same way.": "Segui i segnavia del sentiero E26 passando per Capanne Bele e Alpe Selle di Bele fino al Monte Mazzaro. Torna per la stessa via.",
   "Waymarked path E26 signs at San Giovanni; Capanne Bele; Alpe Selle di Bele; Monte Mazzaro; back the same way.": "Segnavia del sentiero E26 a San Giovanni; Capanne Bele; Alpe Selle di Bele; Monte Mazzaro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Mazzaro seen from the Panoramica Zegna, near the walk": "Il Monte Mazzaro visto dalla Panoramica Zegna, vicino al percorso"
 });

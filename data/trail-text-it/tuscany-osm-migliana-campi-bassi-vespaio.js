@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Migliana, where path 416A starts": "Migliana, dove parte il sentiero 416A",
   "A small stone hut with a red tiled roof among trees and long grass": "Una piccola casetta in pietra con il tetto di tegole rosse tra gli alberi e l’erba alta",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Migliana. Path 416A starts here: follow its red and white waymarks.": "Parti da Migliana. Il sentiero 416A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 416A to Campi bassi Vespaio. Come back the same way.": "Segui i segnavia del sentiero 416A fino a Campi bassi Vespaio. Torna per la stessa via.",
   "Path 416A waymarks from Migliana; Campi bassi Vespaio; back the same way.": "Segnavia del sentiero 416A da Migliana; Campi bassi Vespaio; ritorno per la stessa via.",

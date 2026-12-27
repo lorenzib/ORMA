@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Panera, Arola, where waymarked path T32 starts": "La Panera, Arola, dove parte il sentiero T32",
-  "Route map of Monte Massaro from La Panera: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Panera al Monte Massaro: il tracciato e la salita, disegnati da ORMA",
+  "A village with a pointed bell tower below green meadows and woods": "Un paese con un campanile a punta sotto prati verdi e boschi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Panera (Arola), at about 710 m. The red and white signs for waymarked path T32 start here.": "Parti da La Panera (Arola), a circa 710 m. Qui partono i segnavia bianco-rossi del sentiero T32.",
   "Follow the signs for waymarked path T32 past Alpe Sella d'Oro and Sella del Riale d'Acqua to Monte Massaro. Come back the same way.": "Segui i segnavia del sentiero T32 passando per Alpe Sella d'Oro e Sella del Riale d'Acqua fino al Monte Massaro. Torna per la stessa via.",
   "Waymarked path T32 signs at La Panera; Alpe Sella d'Oro; Sella del Riale d'Acqua; Monte Massaro; back the same way.": "Segnavia del sentiero T32 a La Panera; Alpe Sella d'Oro; Sella del Riale d'Acqua; Monte Massaro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Arola seen from Artò, near the walk": "Arola vista da Artò, vicino al percorso"
 });

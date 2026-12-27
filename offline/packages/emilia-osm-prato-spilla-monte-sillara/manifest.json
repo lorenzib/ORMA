@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-prato-spilla-monte-sillara",
   "name": "Prato Spilla to Monte Sillara",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:14:19.936Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.971Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 585716,
@@ -233,7 +233,7 @@
       "label": "Prato Spilla to Monte Sillara safety information",
       "url": "safety.json",
       "bytes": 2066,
-      "sha256": "61d7805f36d211c8b2d05e8320e024fc8ab36799fea2331521432c7c8c6f2618"
+      "sha256": "d490625c60630b51e1826871d60bf5dd6ba8c2c0ef428f8f354183d254c754fd"
     }
   ]
 }

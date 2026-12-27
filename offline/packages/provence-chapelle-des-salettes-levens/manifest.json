@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-des-salettes-levens",
   "name": "Chapelle des Salettes from Levens",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:25:55.636Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.817Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1672464,
@@ -233,7 +233,7 @@
       "label": "Chapelle des Salettes from Levens safety information",
       "url": "safety.json",
       "bytes": 2611,
-      "sha256": "19f0c8f972a9920be51bf4e7840fa3b94e3f858664cc6cf8f8c47ccc2eb10881"
+      "sha256": "25cd074e8fc47819b0d5268c53aec3e170515e125cc936f5480a500813d4fb09"
     }
   ]
 }

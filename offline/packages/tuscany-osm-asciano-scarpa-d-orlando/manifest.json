@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-asciano-scarpa-d-orlando",
   "name": "Asciano to Scarpa d’Orlando",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:38:45.991Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.577Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 411254,
@@ -233,7 +233,7 @@
       "label": "Asciano to Scarpa d’Orlando safety information",
       "url": "safety.json",
       "bytes": 2027,
-      "sha256": "f66df1fe98c070dcdd4905cf2efaeb1566b7babe7a410a8256168ec49b077f52"
+      "sha256": "a4cd167b976d2377abe4346c34b2b8551e7ab99707ea3e99f938fa71d67b2d04"
     }
   ]
 }

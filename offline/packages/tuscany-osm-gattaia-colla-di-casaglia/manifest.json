@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-gattaia-colla-di-casaglia",
   "name": "Gattaia to Poggio Pettinelle",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:34:22.332Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.139Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 863645,
@@ -233,7 +233,7 @@
       "label": "Gattaia to Poggio Pettinelle safety information",
       "url": "safety.json",
       "bytes": 2026,
-      "sha256": "d20fb61110425d24175d6b5d7034851d38d952f8bb846b9cc82548a0459a9652"
+      "sha256": "79abeddc376e73812913de81845fb4ba71719e2bbab6520537d69d26ceb6b4b9"
     }
   ]
 }

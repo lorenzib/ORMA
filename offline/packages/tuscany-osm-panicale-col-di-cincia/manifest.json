@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-panicale-col-di-cincia",
   "name": "Panicale to Col di Cincia",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:31:45.531Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.008Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 397587,
@@ -233,7 +233,7 @@
       "label": "Panicale to Col di Cincia safety information",
       "url": "safety.json",
       "bytes": 1566,
-      "sha256": "d6a7db6320df0c2f4f91b3afffa8f4575e8ccbdc9431f48de2766cf7ecd9f1e6"
+      "sha256": "0cf35892acf5efd974b2e08bbe54a22f284a622b92c2ebf3a119d682f173c7e4"
     }
   ]
 }

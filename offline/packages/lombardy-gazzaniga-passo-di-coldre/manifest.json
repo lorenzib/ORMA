@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gazzaniga-passo-di-coldre",
   "name": "Passo di Coldrè from Gazzaniga",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:44:16.623Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.795Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1570297,
+  "packageBytes": 1570298,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79245,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di Coldrè from Gazzaniga safety information",
       "url": "safety.json",
-      "bytes": 1943,
-      "sha256": "9fbf7cec0226b06b81da694780d9fb5ff971a90a0edfae42aecf18c6a6502613"
+      "bytes": 1944,
+      "sha256": "218148d9f214ff4fac7d5671eef21c219519188f188f7af1e32f4d37f2eadb0e"
     }
   ]
 }

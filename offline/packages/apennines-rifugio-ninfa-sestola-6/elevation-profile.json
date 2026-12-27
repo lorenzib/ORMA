@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rifugio-ninfa-sestola-6",
+  "distanceKm": 13.7,
+  "ascentM": 726,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1548
+    },
+    {
+      "km": 0.2,
+      "elev": 1559
+    },
+    {
+      "km": 1.1,
+      "elev": 1514
+    },
+    {
+      "km": 2.1,
+      "elev": 1472
+    },
+    {
+      "km": 3.1,
+      "elev": 1493
+    },
+    {
+      "km": 4.2,
+      "elev": 1465
+    },
+    {
+      "km": 5.2,
+      "elev": 1345
+    },
+    {
+      "km": 6.3,
+      "elev": 1125
+    },
+    {
+      "km": 6.9,
+      "elev": 1022
+    },
+    {
+      "km": 7.1,
+      "elev": 1063
+    },
+    {
+      "km": 8.2,
+      "elev": 1312
+    },
+    {
+      "km": 9.2,
+      "elev": 1421
+    },
+    {
+      "km": 10.3,
+      "elev": 1524
+    },
+    {
+      "km": 11.3,
+      "elev": 1492
+    },
+    {
+      "km": 12.3,
+      "elev": 1457
+    },
+    {
+      "km": 13.4,
+      "elev": 1553
+    },
+    {
+      "km": 13.7,
+      "elev": 1548
+    }
+  ]
+}

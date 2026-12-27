@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-eglise-saint-michel-seranon",
   "name": "Église Saint-Michel from Séranon",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:05:22.853Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.917Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 290189,
+  "packageBytes": 290190,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.76828,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Église Saint-Michel from Séranon safety information",
       "url": "safety.json",
-      "bytes": 2048,
-      "sha256": "a34b54bdf97890206f1a34ca5afaa2fc1df16d4519f12f293021f3ae13f0efd4"
+      "bytes": 2049,
+      "sha256": "d1f8a6bdc74c1bf3901ad3bf6fa4818de9ea540b84bcde7d349ee59c9045f5da"
     }
   ]
 }

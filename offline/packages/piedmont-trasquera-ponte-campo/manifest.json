@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-trasquera-ponte-campo",
   "name": "Ponte Campo from Trasquera",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:44:53.180Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.588Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 874315,
+  "packageBytes": 874316,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20903,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ponte Campo from Trasquera safety information",
       "url": "safety.json",
-      "bytes": 2314,
-      "sha256": "23225e7be659a488071f49af98afa645e3a60b7bc7070a6e4b602557c6e76433"
+      "bytes": 2315,
+      "sha256": "abbda1c95ac751d3fe2ccf39b14eb929565feaaf9ddf78a672d0dc6c46cabb0e"
     }
   ]
 }

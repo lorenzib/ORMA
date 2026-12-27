@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-combe-le-souailey",
+  "distanceKm": 8.5,
+  "ascentM": 447,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 640
+    },
+    {
+      "km": 0.6,
+      "elev": 715
+    },
+    {
+      "km": 1.3,
+      "elev": 805
+    },
+    {
+      "km": 2,
+      "elev": 845
+    },
+    {
+      "km": 2.6,
+      "elev": 912
+    },
+    {
+      "km": 3.2,
+      "elev": 988
+    },
+    {
+      "km": 3.9,
+      "elev": 1051
+    },
+    {
+      "km": 4.3,
+      "elev": 1092
+    },
+    {
+      "km": 4.4,
+      "elev": 1081
+    },
+    {
+      "km": 5.1,
+      "elev": 1013
+    },
+    {
+      "km": 5.7,
+      "elev": 944
+    },
+    {
+      "km": 6.4,
+      "elev": 866
+    },
+    {
+      "km": 7,
+      "elev": 808
+    },
+    {
+      "km": 7.6,
+      "elev": 746
+    },
+    {
+      "km": 8.3,
+      "elev": 667
+    },
+    {
+      "km": 8.5,
+      "elev": 640
+    }
+  ]
+}

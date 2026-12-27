@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "prossedi-osmcai-739-fontana-dei-papi-prossedi",
   "name": "Giro di Costa La Grilla from Prossedi",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:06:19.818Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.333Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 313402,
@@ -233,7 +233,7 @@
       "label": "Giro di Costa La Grilla from Prossedi safety information",
       "url": "safety.json",
       "bytes": 1279,
-      "sha256": "b23e26782fa89eb662e5ccf759f8b52b9dda84c762e97b40709267516ac39ef0"
+      "sha256": "c72e547146df8699ef0dbee8fb9ba115e5b47e632a22eddaaae0e32fab80b711"
     }
   ]
 }

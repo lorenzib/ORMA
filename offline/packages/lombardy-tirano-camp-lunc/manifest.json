@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tirano-camp-lunc",
   "name": "Camp Lunc from Tirano",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T14:01:59.750Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.887Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 925045,
+  "packageBytes": 925046,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.21179,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Camp Lunc from Tirano safety information",
       "url": "safety.json",
-      "bytes": 2172,
-      "sha256": "8a788c3a13ff97038c4e5a5fda4d131cc23bf9abe8dd327beafb56a232975c54"
+      "bytes": 2173,
+      "sha256": "2df35869db7b0ff0e55c3412f8c855805d8b8db346ad8f6c80ae902465c38436"
     }
   ]
 }

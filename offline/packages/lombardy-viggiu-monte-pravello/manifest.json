@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-viggiu-monte-pravello",
   "name": "Monte Pravello from Viggiù",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:35:16.418Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.141Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 750391,
+  "packageBytes": 750318,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86677,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Pravello from Viggiù safety information",
       "url": "safety.json",
-      "bytes": 2006,
-      "sha256": "ba4ccf2e834e35fd66e743311764463db4d9dd7a6d880a853f9045f99b139aec"
+      "bytes": 1933,
+      "sha256": "43976da4f58a7928504527a5d08cca968795e93bb33f3d45898d7b14c63c2f3d"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pic-des-mouches-puyloubier",
   "name": "Pic des Mouches from Puyloubier",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:40.676Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.279Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 553262,
@@ -233,7 +233,7 @@
       "label": "Pic des Mouches from Puyloubier safety information",
       "url": "safety.json",
       "bytes": 3323,
-      "sha256": "cd323dedf4853a96cb646e2501c66cd40bb661a4111af5e215ea9ceb87d0441e"
+      "sha256": "58df5d89094441d9c37e5e02a1ea7c7fc88a7ac921166a761048a4ec020f89bb"
     }
   ]
 }

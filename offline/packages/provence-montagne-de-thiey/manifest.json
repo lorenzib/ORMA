@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-montagne-de-thiey",
   "name": "Montagne de Thiey loop from the Nans car park",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:02:30.597Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.679Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 314019,
@@ -233,7 +233,7 @@
       "label": "Montagne de Thiey loop from the Nans car park safety information",
       "url": "safety.json",
       "bytes": 2630,
-      "sha256": "6f20ebf01f82d703942bb43c82d088ce219cf65b1eb7547823696abd05f0afb7"
+      "sha256": "335469597142ece08fcd97e6b1a27ce3c9606b41d5187b93a694563730f8afc6"
     }
   ]
 }

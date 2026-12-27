@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-la-costa-valene",
   "name": "Valene from Alpe la Costa",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:12:35.873Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.075Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 209538,
+  "packageBytes": 209539,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19415,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Valene from Alpe la Costa safety information",
       "url": "safety.json",
-      "bytes": 2011,
-      "sha256": "e18ddec5a7cd1797b1e429facc558002468a77f4dcaea5ad85899987668dd573"
+      "bytes": 2012,
+      "sha256": "98240d502982f474b1f276a8d868d074371469453a6d48245458ebf8299aa220"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-gabbio-alpe-arvaldo",
   "name": "Alpe Arvaldo from Gabbio",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:56:10.090Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.858Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 250933,
+  "packageBytes": 250934,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16835,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Arvaldo from Gabbio safety information",
       "url": "safety.json",
-      "bytes": 1641,
-      "sha256": "581e311ff727fb09acd96a4dae0e40d7de5ba538aae32bc47ed5bb37f05b4294"
+      "bytes": 1642,
+      "sha256": "76af9d1d6757041bdb886cd096b0fc1726d6120a023e02133b49ab1a717fa5de"
     }
   ]
 }

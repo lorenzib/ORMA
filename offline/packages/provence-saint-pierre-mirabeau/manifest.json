@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-saint-pierre-mirabeau",
   "name": "Saint-Pierre from Mirabeau",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:31:24.709Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.665Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 437062,
@@ -233,7 +233,7 @@
       "label": "Saint-Pierre from Mirabeau safety information",
       "url": "safety.json",
       "bytes": 2401,
-      "sha256": "83fe6483b525fc5d9225970767e663cb293642995eba19b6714b61b54433d389"
+      "sha256": "d33067bc80cd070213cf909133d879cf35e72ddcdc78fc0146c1ff4c28fc0e8f"
     }
   ]
 }

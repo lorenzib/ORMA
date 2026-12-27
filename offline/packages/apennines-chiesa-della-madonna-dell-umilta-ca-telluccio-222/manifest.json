@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-della-madonna-dell-umilta-ca-telluccio-222",
   "name": "Ca' Telluccio from Chiesa della Madonna Dell'Umiltà",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:12:56.715Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.034Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 552633,
@@ -233,7 +233,7 @@
       "label": "Ca' Telluccio from Chiesa della Madonna Dell'Umiltà safety information",
       "url": "safety.json",
       "bytes": 2118,
-      "sha256": "7ea9d4b72508bf5b7ce5899dce75b53eae7af567a2775518f6320670e0cf63f4"
+      "sha256": "25b3fb31a0e1648b6b70f4ceb9034370190fef8ec485bac19bbcc6bb3830e567"
     }
   ]
 }

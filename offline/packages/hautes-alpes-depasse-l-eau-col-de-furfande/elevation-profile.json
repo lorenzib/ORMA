@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-depasse-l-eau-col-de-furfande",
+  "distanceKm": 3.9,
+  "ascentM": 334,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2155
+    },
+    {
+      "km": 0.3,
+      "elev": 2199
+    },
+    {
+      "km": 0.6,
+      "elev": 2249
+    },
+    {
+      "km": 0.9,
+      "elev": 2304
+    },
+    {
+      "km": 1.2,
+      "elev": 2354
+    },
+    {
+      "km": 1.5,
+      "elev": 2389
+    },
+    {
+      "km": 1.8,
+      "elev": 2466
+    },
+    {
+      "km": 1.9,
+      "elev": 2496
+    },
+    {
+      "km": 2,
+      "elev": 2490
+    },
+    {
+      "km": 2.3,
+      "elev": 2408
+    },
+    {
+      "km": 2.6,
+      "elev": 2374
+    },
+    {
+      "km": 2.9,
+      "elev": 2314
+    },
+    {
+      "km": 3.2,
+      "elev": 2266
+    },
+    {
+      "km": 3.5,
+      "elev": 2211
+    },
+    {
+      "km": 3.8,
+      "elev": 2166
+    },
+    {
+      "km": 3.9,
+      "elev": 2155
+    }
+  ]
+}

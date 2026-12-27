@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-place-de-depot-de-bois-du-pas-de-l-ane-alpage-du-charmont-som",
   "name": "Alpage du Charmont Som from Place de dépôt de bois du Pas de l'Âne",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:59:38.324Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.281Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 331518,
+  "packageBytes": 331519,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.31009,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpage du Charmont Som from Place de dépôt de bois du Pas de l'Âne safety information",
       "url": "safety.json",
-      "bytes": 2315,
-      "sha256": "2bf33a4ff205c49a3dd38c33eabd3d127cc49f1ed14b1b0363d2204aabbd429b"
+      "bytes": 2316,
+      "sha256": "3a3f8c5838bfcf89a12cf8ee9dbbf45fc94aacfb1dfbde3d0ebe8186bd371475"
     }
   ]
 }

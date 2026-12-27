@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-martiniere-refuge-des-narces",
+  "distanceKm": 4.5,
+  "ascentM": 279,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1061
+    },
+    {
+      "km": 0.4,
+      "elev": 1136
+    },
+    {
+      "km": 0.7,
+      "elev": 1217
+    },
+    {
+      "km": 1,
+      "elev": 1232
+    },
+    {
+      "km": 1.4,
+      "elev": 1284
+    },
+    {
+      "km": 1.7,
+      "elev": 1302
+    },
+    {
+      "km": 1.9,
+      "elev": 1322
+    },
+    {
+      "km": 2.1,
+      "elev": 1311
+    },
+    {
+      "km": 2.4,
+      "elev": 1311
+    },
+    {
+      "km": 2.8,
+      "elev": 1311
+    },
+    {
+      "km": 3.1,
+      "elev": 1282
+    },
+    {
+      "km": 3.5,
+      "elev": 1231
+    },
+    {
+      "km": 3.8,
+      "elev": 1222
+    },
+    {
+      "km": 4.2,
+      "elev": 1136
+    },
+    {
+      "km": 4.5,
+      "elev": 1062
+    }
+  ]
+}

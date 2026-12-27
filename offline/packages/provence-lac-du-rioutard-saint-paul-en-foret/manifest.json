@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-lac-du-rioutard-saint-paul-en-foret",
   "name": "Lac du Rioutard from the Chemin de la Tyre, Saint-Paul-en-Forêt",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:37:59.803Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.170Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 226780,
+  "packageBytes": 226781,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.54976,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lac du Rioutard from the Chemin de la Tyre, Saint-Paul-en-Forêt safety information",
       "url": "safety.json",
-      "bytes": 2842,
-      "sha256": "b0752915ac077b32859245da8cd64a148050cc13dad8ce63a603e9e70ebc9e33"
+      "bytes": 2843,
+      "sha256": "de6d60ec53152c0cef608d53c9cd894a957ae7f6d6107104644e0be6dc3db4be"
     }
   ]
 }

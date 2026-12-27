@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-graticelle-laghetto-di-campomolle",
   "name": "Laghetto di Campomolle from Graticelle",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:36:20.885Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.384Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 570314,
+  "packageBytes": 570315,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79909,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Laghetto di Campomolle from Graticelle safety information",
       "url": "safety.json",
-      "bytes": 2032,
-      "sha256": "2452d4151dd1f7b3bb498be6ab77469804f86cbbbded2e23e691889d17bc49b1"
+      "bytes": 2033,
+      "sha256": "91df6433fc44dca0402b29c3d45de0642524db15c0c1012dd90698fd49c0d5e5"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "feistritz-im-rosental-path-660-oreinzasattel",
+  "distanceKm": 7.9,
+  "ascentM": 524,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 637
+    },
+    {
+      "km": 0.6,
+      "elev": 624
+    },
+    {
+      "km": 1.2,
+      "elev": 672
+    },
+    {
+      "km": 1.8,
+      "elev": 752
+    },
+    {
+      "km": 2.4,
+      "elev": 855
+    },
+    {
+      "km": 3,
+      "elev": 993
+    },
+    {
+      "km": 3.6,
+      "elev": 1125
+    },
+    {
+      "km": 3.9,
+      "elev": 1143
+    },
+    {
+      "km": 4.1,
+      "elev": 1138
+    },
+    {
+      "km": 4.7,
+      "elev": 1015
+    },
+    {
+      "km": 5.3,
+      "elev": 885
+    },
+    {
+      "km": 5.9,
+      "elev": 780
+    },
+    {
+      "km": 6.5,
+      "elev": 682
+    },
+    {
+      "km": 7.1,
+      "elev": 643
+    },
+    {
+      "km": 7.7,
+      "elev": 635
+    },
+    {
+      "km": 7.9,
+      "elev": 637
+    }
+  ]
+}

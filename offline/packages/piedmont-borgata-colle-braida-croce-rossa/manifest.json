@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-borgata-colle-braida-croce-rossa",
   "name": "Croce Rossa from Borgata Colle Braida",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:29.023Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.602Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 334726,
@@ -233,7 +233,7 @@
       "label": "Croce Rossa from Borgata Colle Braida safety information",
       "url": "safety.json",
       "bytes": 2036,
-      "sha256": "ff8726a5d5e985eab3139e934aebed6a3172b1c9589c61d0077086a1e4e53532"
+      "sha256": "f0d98df0a49293b52d647adc27d438a749e79f88da174b48df628a6bce4c745e"
     }
   ]
 }

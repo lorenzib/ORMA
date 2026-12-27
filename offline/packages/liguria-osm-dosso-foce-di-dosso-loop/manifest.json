@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-dosso-foce-di-dosso-loop",
   "name": "Dosso to Foce di Dosso",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:01:18.087Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.842Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 471831,
+  "packageBytes": 471810,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.18891,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dosso to Foce di Dosso safety information",
       "url": "safety.json",
-      "bytes": 1565,
-      "sha256": "48a8ec5faf49dfab863d6bc63b4884081e7ff348f9001e370735667470007959"
+      "bytes": 1544,
+      "sha256": "75e1f332aa570aafe699a90d2ba81d36ae9d8d01c6d8ebbf5457e43cc3d828f6"
     }
   ]
 }

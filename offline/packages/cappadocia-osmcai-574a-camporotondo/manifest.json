@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cappadocia-osmcai-574a-camporotondo",
   "name": "Pian delle Scagne from Camporotondo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.762Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.440Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 341320,
@@ -233,7 +233,7 @@
       "label": "Pian delle Scagne from Camporotondo safety information",
       "url": "safety.json",
       "bytes": 2266,
-      "sha256": "75d1878a5d92f4a50d1463b87f93cfc8b4d7617a92a6a49d9cf3686edb038bac"
+      "sha256": "5f3b15e89ea77cfb12a994fcfc92740c470f411d4688a883bf42dcd7dbf9ed05"
     }
   ]
 }

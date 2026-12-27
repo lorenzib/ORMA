@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-pratolina-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from La Pratolina",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:47:26.949Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.979Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 785743,
+  "packageBytes": 785670,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96884,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Rocco from La Pratolina safety information",
       "url": "safety.json",
-      "bytes": 2048,
-      "sha256": "42987a7acf687095baa45179c66303b4c8e8da65750b936697f8a352b2416b30"
+      "bytes": 1975,
+      "sha256": "4b9a08905e7d66cde3f7d61b5178ad50b9a0cb03992bdc29c4e449e84a71bfd1"
     }
   ]
 }

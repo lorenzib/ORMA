@@ -517,7 +517,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 79,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 44,
@@ -558,7 +558,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12714933,
@@ -763,7 +764,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 79,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -804,7 +805,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14924344,
@@ -854,7 +856,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 35,
   "lanePct": 46,
   "mainm": 0,
   "trackPct": 14,
@@ -894,7 +896,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14588785,
@@ -1003,7 +1006,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 59,
   "lanePct": 9,
   "mainm": 0,
   "trackPct": 0,
@@ -1043,7 +1046,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 15882877,
@@ -1167,7 +1171,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 73,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 100,
@@ -1207,7 +1211,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 15913212,
@@ -1474,7 +1479,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 74,
   "lanePct": 1,
   "mainm": 0,
   "trackPct": 51,
@@ -1520,7 +1525,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12264363,
@@ -1562,7 +1568,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 80,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 0,
@@ -1602,7 +1608,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 15853968,
@@ -1831,7 +1838,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 31,
   "lanePct": 43,
   "mainm": 120,
   "trackPct": 16,
@@ -1871,7 +1878,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12943965,

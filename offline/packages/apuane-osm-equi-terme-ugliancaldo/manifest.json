@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-equi-terme-ugliancaldo",
   "name": "Equi Terme to Ugliancaldo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:45:04.019Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.494Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 437254,
@@ -233,7 +233,7 @@
       "label": "Equi Terme to Ugliancaldo safety information",
       "url": "safety.json",
       "bytes": 1564,
-      "sha256": "6e39e4c7c8bf423494494b26fa45e76e00907b2b94f1c57a0400e4f207595ced"
+      "sha256": "fec1d05bd7dd49d6e5d27f70fc07781a966f9f083b003136c2e9476d055e231a"
     }
   ]
 }

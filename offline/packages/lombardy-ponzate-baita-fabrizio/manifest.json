@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponzate-baita-fabrizio",
   "name": "Baita Fabrizio from Ponzate",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:11:45.968Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.539Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 681119,
+  "packageBytes": 681120,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80529,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baita Fabrizio from Ponzate safety information",
       "url": "safety.json",
-      "bytes": 1666,
-      "sha256": "6d93003c03bd723eb4c7b745cbfb7e4ba27e4ce1770df75229bfa4787a08ce8e"
+      "bytes": 1667,
+      "sha256": "8b2cb4017d695acc4f3dd201cb2ca2a67c51771f8c93af7777fc51f78cb1d60a"
     }
   ]
 }

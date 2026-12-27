@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-costa-guaggio-di-sotto",
   "name": "Guaggio di sotto from La Costa",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:48:28.956Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.849Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 921287,
+  "packageBytes": 921214,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12403,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Guaggio di sotto from La Costa safety information",
       "url": "safety.json",
-      "bytes": 2051,
-      "sha256": "69dc95c5d2ab8bb66ca48af6c7f16b5c9e2ad2e7bb2d965dff6a8fdcd5983ff4"
+      "bytes": 1978,
+      "sha256": "5f4e386cd0171ea9a26e0fd38681681f5aa93591caf94f2f3f11d989b63c7f0f"
     }
   ]
 }

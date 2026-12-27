@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Track, then a hill path": "Pista, poi un sentiero di collina",
   "A car park on the GR above Roquebrune-Cap-Martin": "Un parcheggio sul GR sopra Roquebrune-Cap-Martin",
   "Route map of Mont Gros from Roquebrune-Cap-Martin: its line and its climb, drawn by ORMA": "Mappa del percorso Mont Gros da Roquebrune-Cap-Martin: il tracciato e la salita, disegnati da ORMA",
-  "Little shade: most of the way is open ground, with woodland on only about 10% of it": "Poca ombra: gran parte del percorso è allo scoperto, con bosco solo su circa il 10%",
+  "Little shade (about 30%): a few stretches run through woodland, most of the way is open.": "Poca ombra (circa il 30%): qualche tratto passa nel bosco, gran parte del percorso è allo scoperto.",
   "Start at the car park where the GR from Roquebrune to Cipières passes, above Roquebrune-Cap-Martin.": "Parti dal parcheggio dove passa il GR da Roquebrune a Cipières, sopra Roquebrune-Cap-Martin.",
   "From the car park, follow the red-and-white waymarks of the GR along a track for about 900 m. Then the route carries on as a path for about 1.8 km, climbing to Mont Gros (686 m), about 2.6 km from the start. Turn round at Mont Gros and walk back the same way.": "Dal parcheggio segui i segnavia bianco-rossi del GR lungo una pista per circa 900 m. Poi il percorso continua come sentiero per circa 1,8 km e sale fino al Mont Gros (686 m), a circa 2,6 km dalla partenza. Torna indietro dal Mont Gros per la stessa strada.",
   "Track from the car park (0.9 km); path to Mont Gros (about 2.6 km); back the same way.": "Pista dal parcheggio (0,9 km); sentiero fino al Mont Gros (circa 2,6 km); ritorno per la stessa strada.",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-badia-della-valle-passo-della-cavallara",
   "name": "Badia della Valle to Passo della Cavallara",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:29.325Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.848Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 431859,
@@ -233,7 +233,7 @@
       "label": "Badia della Valle to Passo della Cavallara safety information",
       "url": "safety.json",
       "bytes": 2109,
-      "sha256": "28fa274c8056c51128807acc9c59ce952c984586937dc2c4607a3180b66b82dc"
+      "sha256": "9d3f0312da3573d847aa2eecb898512f03ef3c492756d8c5e4ffd3672f7435ac"
     }
   ]
 }

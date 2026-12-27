@@ -29,7 +29,7 @@ describe('logged-in discovery workspace layout', () => {
     expect(html.indexOf('id="liLocationNudge"')).toBeGreaterThan(html.indexOf('id="liToolbar"'));
     expect(html.indexOf('id="liLocationNudge"')).toBeLessThan(html.indexOf('id="liSearch"'));
     expect(html).toContain('id="liLocationNudgeBtn"');
-    expect(html).toContain('Your position stays in this browser session and is not added to your profile.');
+    expect(html).toContain('Your position stays on this device for this visit and is not added to your profile.');
     // Scope lives in one place: Country, Region and Valley sit together in
     // the menu the headline's place opens, not behind an Explore button.
     expect(html).not.toContain('id="liShowAllBtn"');

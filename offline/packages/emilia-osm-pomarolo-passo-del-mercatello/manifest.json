@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-pomarolo-passo-del-mercatello",
   "name": "Pomarolo to Passo del Mercatello",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:48.969Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.115Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 282023,
@@ -233,7 +233,7 @@
       "label": "Pomarolo to Passo del Mercatello safety information",
       "url": "safety.json",
       "bytes": 1606,
-      "sha256": "40b2789d6ca4c5abd7bf8eb124fd12ebe380c361621015eb6b6a28d6e3a2fbd0"
+      "sha256": "500a12c51072cc0f87c878732d1c3e7a5cc665de2cca0ce684995e8f66782cf6"
     }
   ]
 }

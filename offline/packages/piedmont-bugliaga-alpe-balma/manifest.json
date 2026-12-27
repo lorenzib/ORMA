@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bugliaga-alpe-balma",
   "name": "Alpe Balma from Bugliaga",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:31.132Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.606Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 268160,
+  "packageBytes": 268161,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2031,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Balma from Bugliaga safety information",
       "url": "safety.json",
-      "bytes": 1693,
-      "sha256": "23eb5342b9007503df1765ef765006119ec3817c777de93c5c6764e072904082"
+      "bytes": 1694,
+      "sha256": "eccf57771989db62b02d25548dfb41dd6cf1ccca9a6bd5134d215baa4a3fa99f"
     }
   ]
 }

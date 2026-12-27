@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.8 km of the loop is on quiet lanes: keep your dog close where cars may pass": "Circa 1,8 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Arenzano, where path 123 starts": "Arenzano, dove parte il sentiero 123",
-  "Route map of Sentiero degli Inglesi loop from Arenzano: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Sentiero degli Inglesi da Arenzano: il tracciato e la salita, disegnati da ORMA",
+  "Large leafy tree on a lawn with other trees around it": "Grande albero frondoso su un prato, circondato da altri alberi",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Arenzano. Path 123 starts here: follow its red and white waymarks.": "Parti da Arenzano. Il sentiero 123 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 123 round the loop and back to Arenzano. The last 360 m or so go back to the start along the same way you set out on.": "Segui i segnavia del sentiero 123 lungo tutto l’anello fino a tornare ad Arenzano. Gli ultimi 360 m circa tornano alla partenza per la stessa via percorsa all’andata.",
   "Path 123 waymarks from Arenzano; back to Arenzano.": "Segnavia del sentiero 123 da Arenzano; ritorno ad Arenzano.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monumental camphor tree in Arenzano, near the walk": "Canfora monumentale ad Arenzano, vicino al percorso"
 });

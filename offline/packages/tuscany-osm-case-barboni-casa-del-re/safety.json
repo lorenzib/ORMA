@@ -10,7 +10,7 @@
     "highestPointM": 1018,
     "expectedDuration": "1 h 40 min",
     "difficulty": "Moderate",
-    "shadePercent": 50
+    "shadePercent": 38
   },
   "trailhead": {
     "lat": 43.748877,
@@ -20,6 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 0.7 km of path 861C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +43,7 @@
   "textIt": {
     "Case Barboni to Casa del Re": "Da Case Barboni alla Casa del Re",
     "Case Barboni, where path 861C starts": "Case Barboni, dove parte il sentiero 861C",
-    "About 0.7 km of path 861C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,7 km del sentiero 861C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+    "About 0.7 km of path 861C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,7 km del sentiero 861C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

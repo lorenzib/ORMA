@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vestreno-chiesa-di-sant-agata",
   "name": "Chiesa di Sant'Agata from Vestreno",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:46:53.211Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.929Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 959037,
+  "packageBytes": 958964,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.06901,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Agata from Vestreno safety information",
       "url": "safety.json",
-      "bytes": 2068,
-      "sha256": "62d3d60e8555c649a5e847785f95bc63d402a2b0132e0e5057511750ba6de55a"
+      "bytes": 1995,
+      "sha256": "fc7b8954994ca2218b2bc6437f969fa6c6ee3b4e1bb6918b48f7ea1b4c845e42"
     }
   ]
 }

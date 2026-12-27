@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-lac-de-sainte-croix-chaudon-moustiers-sainte-marie",
   "name": "Chaudon viewpoint over the Lac de Sainte-Croix, loop from Moustiers-Sainte-Marie",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:23:06.715Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.810Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 795812,
@@ -233,7 +233,7 @@
       "label": "Chaudon viewpoint over the Lac de Sainte-Croix, loop from Moustiers-Sainte-Marie safety information",
       "url": "safety.json",
       "bytes": 3013,
-      "sha256": "36b7d650db200770c95b5553214e1de09153644be5f74130f1714145eec1d5e1"
+      "sha256": "4f4ea76851bb5fec952fbec9e3dc5bb6329a5fe959581baf6439a2f4a9de6747"
     }
   ]
 }

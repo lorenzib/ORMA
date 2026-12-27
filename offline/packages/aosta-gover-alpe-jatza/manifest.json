@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-gover-alpe-jatza",
   "name": "Alpe Jatza from Gòver",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:26:54.155Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.717Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408846,
+  "packageBytes": 408847,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77202,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Jatza from Gòver safety information",
       "url": "safety.json",
-      "bytes": 2384,
-      "sha256": "4ce52bcb2cb31c2e17fb552a5aa99b4952a621998088b88054c90e3fd9987f7f"
+      "bytes": 2385,
+      "sha256": "cc808fcc4a74c6edef5862820077caa380f084e949d4b9c5ea1276e35a70b97a"
     }
   ]
 }

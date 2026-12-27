@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-taceno-santa-maria-maddalena",
   "name": "Santa Maria Maddalena from Taceno",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:50.225Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.500Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 772363,
+  "packageBytes": 772289,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.02184,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santa Maria Maddalena from Taceno safety information",
       "url": "safety.json",
-      "bytes": 1629,
-      "sha256": "5123c29f3e3117ef5ea543925512ac06ebe438873a42ec1e6b3ae7dd84c9a75d"
+      "bytes": 1555,
+      "sha256": "ecbafad134e3cd3add58a169c35dd2f28370c0f065c403dbff8f673bded0b26c"
     }
   ]
 }

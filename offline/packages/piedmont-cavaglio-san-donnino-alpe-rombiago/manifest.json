@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-cavaglio-san-donnino-alpe-rombiago",
   "name": "Alpe Rombiago from Cavaglio San Donnino",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:50:18.530Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.273Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 418003,
+  "packageBytes": 418004,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.06575,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Rombiago from Cavaglio San Donnino safety information",
       "url": "safety.json",
-      "bytes": 1756,
-      "sha256": "90bbe153d889854451ce8d0a2c55f646411aed71803e5ddb0f16c1bf08feaef1"
+      "bytes": 1757,
+      "sha256": "076b73a5159750301c90b6a77f5b356ac1cdf8902da975d7251385ee6defb3be"
     }
   ]
 }

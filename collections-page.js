@@ -422,7 +422,7 @@
     const leadHtml = lead ? `<a class="coll-lead" href="${collectionHref(lead.id)}" data-collection-tile="${esc(lead.id)}">
       <span class="coll-lead__photo" style="background-image:url('${esc(lead.coverImage)}')"></span>
       <span class="coll-lead__text">
-        <span class="coll-kicker">${tx('This month')}</span>
+        <span class="coll-kicker">${tx('In season now')}</span>
         <span class="coll-lead__title">${esc(lead.title)}</span>
         <span class="coll-lead__sub">${esc(lead.subtitle)}</span>
         <span class="coll-tile__count">${esc(lead.regionLabel)} · ${countLine(lead)}</span>

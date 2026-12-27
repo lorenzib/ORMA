@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-picciola-ponte-di-pianezza",
   "name": "Ponte di Pianezza from Picciola",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:47:36.382Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.822Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 354984,
+  "packageBytes": 354985,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11101,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ponte di Pianezza from Picciola safety information",
       "url": "safety.json",
-      "bytes": 1670,
-      "sha256": "e62273c1b7e7a2f59288df09faac43473919a778a5bc2e3b814924ad3baec9a9"
+      "bytes": 1671,
+      "sha256": "f1d65f52c62124902a4630e7e5c991ef4cae7da6b5934a6109961e5492ff3e77"
     }
   ]
 }

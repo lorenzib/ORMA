@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Borgone, Ceppo Morelli, where waymarked path B23A starts": "Borgone, Ceppo Morelli, dove parte il sentiero B23A",
-  "Route map of Alpe Laveggio from Borgone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgone all’Alpe Laveggio: il tracciato e la salita, disegnati da ORMA",
+  "Old houses with stone roofs around a bell tower, below a wooded slope": "Vecchie case con tetti in pietra attorno a un campanile, sotto un versante boscoso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Borgone (Ceppo Morelli), at about 739 m; there is a car park. The red and white signs for waymarked path B23A start here.": "Parti da Borgone (Ceppo Morelli), a circa 739 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B23A.",
   "Follow the signs for waymarked path B23A past Piana di Borgone to Alpe Laveggio. Come back the same way.": "Segui i segnavia del sentiero B23A passando per Piana di Borgone fino all’Alpe Laveggio. Torna per la stessa via.",
   "Waymarked path B23A signs at Borgone; Piana di Borgone; Alpe Laveggio; back the same way.": "Segnavia del sentiero B23A a Borgone; Piana di Borgone; Alpe Laveggio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Borgone in Ceppo Morelli, near the walk": "La frazione Borgone di Ceppo Morelli, vicino al percorso"
 });

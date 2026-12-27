@@ -1,7 +1,7 @@
 // piedmont-aranzone-prato-di-francia in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path R56 from Aranzone along through the woods to Prato di Francia, and back the same way": "il sentiero R56 da Aranzone nel bosco fino al Prato di Francia, e ritorno per la stessa via",
-  "Waymarked path R56 from Aranzone along through the woods to Prato di Francia, and back the same way: 4.8 km there and back with 183 m of climb, about 1 h 40.": "Il sentiero R56 da Aranzone nel bosco fino al Prato di Francia, e ritorno per la stessa via: 4,8 km andata e ritorno con 183 m di dislivello, circa 1 h 40.",
+  "waymarked path R56 from Aranzone through the woods to Prato di Francia, and back the same way": "il sentiero R56 da Aranzone nel bosco fino al Prato di Francia, e ritorno per la stessa via",
+  "Waymarked path R56 from Aranzone through the woods to Prato di Francia, and back the same way: 4.8 km there and back with 183 m of climb, about 1 h 40.": "Il sentiero R56 da Aranzone nel bosco fino al Prato di Francia, e ritorno per la stessa via: 4,8 km andata e ritorno con 183 m di dislivello, circa 1 h 40.",
   "Start at Aranzone: 2.4 km and about 138 m up to Prato di Francia, then the same way back, about 1 h 40 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Aranzone: 2,4 km e circa 138 m di salita fino al Prato di Francia, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

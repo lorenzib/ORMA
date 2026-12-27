@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-roviasca-cascina-sarasino",
   "name": "Roviasca to Cascina Sarasino",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:50:57.222Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.750Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 628357,
@@ -233,7 +233,7 @@
       "label": "Roviasca to Cascina Sarasino safety information",
       "url": "safety.json",
       "bytes": 1566,
-      "sha256": "eb10ff18e357859f3ca58bfc51a3c53343cb7b011117f1c3071a9117a50dc794"
+      "sha256": "8fc4d303e766c6c6680710dd1cd8b9c10a48e8006a623991feb19509b8bd4036"
     }
   ]
 }

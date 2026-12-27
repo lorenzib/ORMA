@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-primaluna-alpe-crevesto-di-sopra",
   "name": "Alpe Crevesto di Sopra from Primaluna",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:45.799Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.083Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 407099,
+  "packageBytes": 407100,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98407,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Crevesto di Sopra from Primaluna safety information",
       "url": "safety.json",
-      "bytes": 1962,
-      "sha256": "f565db205ee8b3f4d14c1153ffce5672c825c53fcc278de27db99862a0e43ec1"
+      "bytes": 1963,
+      "sha256": "6249cbe1ad51555a106387dc70359a90cb6a0228631095b92db8748edd1dc193"
     }
   ]
 }

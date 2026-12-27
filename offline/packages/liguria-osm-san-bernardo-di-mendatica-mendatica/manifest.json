@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-bernardo-di-mendatica-mendatica",
   "name": "San Bernardo di Mendatica to Mendatica",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:46:32.781Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.733Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 439036,
@@ -233,7 +233,7 @@
       "label": "San Bernardo di Mendatica to Mendatica safety information",
       "url": "safety.json",
       "bytes": 2428,
-      "sha256": "9dab89c9653a02e2bebf4717d6fd589f9068177f8f5347d9805841a8ce4cff37"
+      "sha256": "db4c8b4ad185586a114e1db4284ef7f98f29119245f2aa58e48635ab5c42df7b"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-monte-di-sovere-laghetto-crus",
   "name": "Laghetto Crus from Monte di Sovere",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:13.601Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.104Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 362068,
+  "packageBytes": 362069,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82344,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Laghetto Crus from Monte di Sovere safety information",
       "url": "safety.json",
-      "bytes": 2080,
-      "sha256": "aca8490c91b8e145f40dbb97ead654fda94d77cd415200b2979388947f99a2d6"
+      "bytes": 2081,
+      "sha256": "917a71c72d257df1fcd4fd64b3e6acb4198b58d600e6c1c61e11fc088272d7d7"
     }
   ]
 }

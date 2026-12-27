@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tournee-des-chenes-theze",
   "name": "La tournée des Chênes loop from Thèze",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:06:37.525Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.230Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 507070,
+  "packageBytes": 507071,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.30556,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La tournée des Chênes loop from Thèze safety information",
       "url": "safety.json",
-      "bytes": 2498,
-      "sha256": "0e2a9039a80915e6b5608dc7e0b0b9e45bb7117dfcd28da67b93e768648c01bb"
+      "bytes": 2499,
+      "sha256": "76d0ff43cd297bec26f0193decb84a176f567bc9e72ddb668cfa0d24f416afc2"
     }
   ]
 }

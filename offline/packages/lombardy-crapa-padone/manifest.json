@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-crapa-padone",
   "name": "Padone from Crapa",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:52:09.470Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.312Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359647,
+  "packageBytes": 359574,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90401,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Padone from Crapa safety information",
       "url": "safety.json",
-      "bytes": 1610,
-      "sha256": "a390fec41fc945b6a4dd9af6c2d699f3db3addcee2a5d7e31d941a77f442db81"
+      "bytes": 1537,
+      "sha256": "56c64adb08fbaf043c81f586bceb39adb58690849f78a14b6ae314dd29ad615d"
     }
   ]
 }

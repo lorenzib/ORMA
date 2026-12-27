@@ -10,7 +10,7 @@
     "highestPointM": 696,
     "expectedDuration": "3 h 30 min",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 18
   },
   "trailhead": {
     "lat": 44.458705,
@@ -19,8 +19,10 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "About 1.4 km of path 224 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +46,7 @@
     "Acquasanta to Cappellina Baiarda": "Da Acquasanta a Cappellina Baiarda",
     "Acquasanta, where path 224 starts": "Acquasanta, dove parte il sentiero 224",
     "About 1.4 km of path 224 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,4 km del sentiero 224 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

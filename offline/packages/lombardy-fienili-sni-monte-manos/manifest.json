@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fienili-sni-monte-manos",
   "name": "Monte Manos from Fienili Sni",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:56.344Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.365Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 425820,
+  "packageBytes": 425821,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72919,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Manos from Fienili Sni safety information",
       "url": "safety.json",
-      "bytes": 1714,
-      "sha256": "d8466baf78604cd73b045fc2bc6d010332417e50ac847fb85e620bb8f124dbb4"
+      "bytes": 1715,
+      "sha256": "728fec34a65e6249f4c009f8b748cf9086704fc0cbec4766891abd4a990a7232"
     }
   ]
 }

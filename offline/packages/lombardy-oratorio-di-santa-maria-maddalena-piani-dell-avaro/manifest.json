@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-oratorio-di-santa-maria-maddalena-piani-dell-avaro",
   "name": "Piani dell'Avaro from Oratorio di Santa Maria Maddalena",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:10:45.480Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.057Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 437788,
+  "packageBytes": 437789,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99071,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piani dell'Avaro from Oratorio di Santa Maria Maddalena safety information",
       "url": "safety.json",
-      "bytes": 2193,
-      "sha256": "1b8b2f3806689a7aa6324d7d9c0b5e3bd03f1cdfff71cb1048c258a8d4eab1ff"
+      "bytes": 2194,
+      "sha256": "ab62b60fd4b56e2cc987df9885ada963ca714ee31cf0e90563a851dd7f168996"
     }
   ]
 }

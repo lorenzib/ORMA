@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-du-castellet-saint-jeannet",
   "name": "Le Castellet loop from Saint-Jeannet",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:25.841Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.859Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 647906,
@@ -233,7 +233,7 @@
       "label": "Le Castellet loop from Saint-Jeannet safety information",
       "url": "safety.json",
       "bytes": 3292,
-      "sha256": "0a54290999e6b524201a9dbb131ef67d232f02c8d6d30527a1312365ccc9eeb5"
+      "sha256": "f6480592aa591752b199275e2308426c36aff46b1236e340a4a1fa9e8b6d520c"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti",
   "name": "Sella dei Pradetti from Forcella Zovo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:43:49.754Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.312Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 287744,
@@ -233,7 +233,7 @@
       "label": "Sella dei Pradetti from Forcella Zovo safety information",
       "url": "safety.json",
       "bytes": 2208,
-      "sha256": "cc118b08c622b1ab1c6033d1c381656472c22d4b5316a9e2fee50c1cf84576c6"
+      "sha256": "7425c3516b3a4a52d5b6570a9e1a6234722d11f94afa0982e569e99d02304c3a"
     }
   ]
 }

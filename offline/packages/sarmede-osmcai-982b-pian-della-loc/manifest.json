@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "sarmede-osmcai-982b-pian-della-loc",
   "name": "Pian della Loc from Valsalega",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:05:46.549Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.214Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 269982,
+  "packageBytes": 269908,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01426,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pian della Loc from Valsalega safety information",
       "url": "safety.json",
-      "bytes": 2319,
-      "sha256": "fee2076b5478da64493b96b6de30887143f7511cd6c0870587dcad0d63167496"
+      "bytes": 2245,
+      "sha256": "f63b14122dfdf5071149954deefd07463cedc1ea0583e050103de4a8e12b3703"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazzur-ponte-ganda",
   "name": "Ponte Ganda from Piazzur",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:50:22.186Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.027Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427491,
+  "packageBytes": 427418,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13585,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ponte Ganda from Piazzur safety information",
       "url": "safety.json",
-      "bytes": 1684,
-      "sha256": "96604d001c4a1059ae89f271ddadbb2268577323ad32a0c923a6f1137807cf91"
+      "bytes": 1611,
+      "sha256": "003f84035fcc73249bae97e952856659a8248ae01ecae707009ebdabecfc96bc"
     }
   ]
 }

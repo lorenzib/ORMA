@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-levanto-campodonia",
   "name": "Levanto to Campodonia",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:49:50.090Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.897Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 732653,
@@ -233,7 +233,7 @@
       "label": "Levanto to Campodonia safety information",
       "url": "safety.json",
       "bytes": 1996,
-      "sha256": "6804cd4479e20ac1b6ee23639eb65c26f9319408d0515f02410d8bf0fcd7aa0c"
+      "sha256": "6f27c3f8a262a99a46451bc9961843b0dfbaedac7d97f5f72165212d34ea6699"
     }
   ]
 }

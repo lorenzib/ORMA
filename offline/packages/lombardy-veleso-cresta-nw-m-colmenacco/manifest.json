@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-veleso-cresta-nw-m-colmenacco",
   "name": "Cresta NW M. Colmenacco from Veleso",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:15.986Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.109Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 675011,
+  "packageBytes": 675012,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90634,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cresta NW M. Colmenacco from Veleso safety information",
       "url": "safety.json",
-      "bytes": 1563,
-      "sha256": "36862ee32e823f306b3eac7e191086f32d36f4dbe6b669378480959de97edf45"
+      "bytes": 1564,
+      "sha256": "575739395e4627336888632284a9fc871e8848629da22879601fec5e610c17a0"
     }
   ]
 }

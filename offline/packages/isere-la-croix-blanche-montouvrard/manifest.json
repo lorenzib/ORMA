@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-croix-blanche-montouvrard",
   "name": "Montouvrard from La Croix Blanche",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:23:22.040Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.815Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 508377,
+  "packageBytes": 508304,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.37557,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Montouvrard from La Croix Blanche safety information",
       "url": "safety.json",
-      "bytes": 2082,
-      "sha256": "2a155af808fcfa7c01e6c15870f2eb81138ed321cfa3d5292b1455fd978defae"
+      "bytes": 2009,
+      "sha256": "c7422264027f1df0cb8f11aa6cad8bb67a5ca15587f9206531581c154b1099cc"
     }
   ]
 }

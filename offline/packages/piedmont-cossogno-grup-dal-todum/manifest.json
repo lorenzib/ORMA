@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-cossogno-grup-dal-todum",
   "name": "Grup dal Todum from Cossogno",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:40:35.927Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.120Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 678714,
+  "packageBytes": 678715,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96172,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Grup dal Todum from Cossogno safety information",
       "url": "safety.json",
-      "bytes": 1630,
-      "sha256": "86b4b34749c7ddb2bf43d03421928ea3f816b7d32e2b0080da5129545999a862"
+      "bytes": 1631,
+      "sha256": "76bc78534455598fc4a23deec5ea97d00df33b9f86423999250142742dc44d3a"
     }
   ]
 }

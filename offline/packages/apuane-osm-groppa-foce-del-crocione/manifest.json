@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-groppa-foce-del-crocione",
   "name": "Groppa to Foce del Crocione",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:42:21.150Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.304Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 480250,
@@ -233,7 +233,7 @@
       "label": "Groppa to Foce del Crocione safety information",
       "url": "safety.json",
       "bytes": 1737,
-      "sha256": "6c5def9e2530e0b596981b3a54c3857ac2aa0f7f8a1012230082a995ca9c1982"
+      "sha256": "ad248d7eb77f288e6d0046418a4b781de0f1c88cb0de90c5d8e498bbb4d2b434"
     }
   ]
 }

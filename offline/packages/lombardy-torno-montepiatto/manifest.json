@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-torno-montepiatto",
   "name": "Montepiatto from Torno",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:48.370Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.215Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 721286,
+  "packageBytes": 721213,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84191,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Montepiatto from Torno safety information",
       "url": "safety.json",
-      "bytes": 1646,
-      "sha256": "9154415afa1e3fe7cfa878c3e51f92346a1684dda0ac51fa4624d3ebf3747e7b"
+      "bytes": 1573,
+      "sha256": "e00afa37a99cd60f7ad9cdbf37e86f96ddf6263afd8fc34a93a9e5ad13e342ae"
     }
   ]
 }

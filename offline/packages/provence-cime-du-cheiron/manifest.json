@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-cime-du-cheiron",
   "name": "Cime du Cheiron from Gréolières-les-Neiges",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:22:29.573Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.100Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 316659,
@@ -233,7 +233,7 @@
       "label": "Cime du Cheiron from Gréolières-les-Neiges safety information",
       "url": "safety.json",
       "bytes": 2655,
-      "sha256": "cdd76f1f3756d654acaf50f436140748579a77f3cba755b3f8ba32c177a5e63d"
+      "sha256": "a7622095d1dee04ae7914fca230514490d6226f0627cb3cf25b5a8dd94e6e1e2"
     }
   ]
 }

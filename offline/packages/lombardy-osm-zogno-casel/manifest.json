@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-zogno-casel",
   "name": "Zogno to Casèl",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:48:08.444Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.084Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1071789,
@@ -233,7 +233,7 @@
       "label": "Zogno to Casèl safety information",
       "url": "safety.json",
       "bytes": 1986,
-      "sha256": "0ef58752dc95fbcbb06d231beffa1eb54248ad4e3fc8c8ff6023efaa8a8ce519"
+      "sha256": "2df031e4c63030bd22b2dd575e48cc6ec46129bd962e3d79dbe53a17b6c6a1f3"
     }
   ]
 }

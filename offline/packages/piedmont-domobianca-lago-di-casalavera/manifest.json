@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-domobianca-lago-di-casalavera",
   "name": "Lago di Casalavera from Domobianca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:35:55.236Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.757Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 378519,
+  "packageBytes": 378520,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.09238,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lago di Casalavera from Domobianca safety information",
       "url": "safety.json",
-      "bytes": 2074,
-      "sha256": "4b71e8931f9353087ca9b9cc0a634f8610166e12b3cd0bad646914ae15a31fca"
+      "bytes": 2075,
+      "sha256": "c8ba5802f001a0cf4b232f959805390b185e5f408ebbaed3916e6f9c7ec188dd"
     }
   ]
 }

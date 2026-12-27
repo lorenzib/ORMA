@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-cap-dramont-saint-raphael",
   "name": "Cap Dramont loop from Camp Long beach, Saint-Raphaël",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T22:07:31.943Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.135Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 414340,
+  "packageBytes": 414341,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.40901,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cap Dramont loop from Camp Long beach, Saint-Raphaël safety information",
       "url": "safety.json",
-      "bytes": 3144,
-      "sha256": "3c4f8f7d5bbdcbdef10c8dfcd487ed6da74c253e013a0eddde62e2b9f462a937"
+      "bytes": 3145,
+      "sha256": "29bd2571fdbcc3c3d78d7ce368f1eca99b2b9d90b39563341bb101e9ecb24db4"
     }
   ]
 }

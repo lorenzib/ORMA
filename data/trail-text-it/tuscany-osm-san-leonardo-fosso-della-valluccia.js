@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "San Leonardo, where path 424 starts": "San Leonardo, dove parte il sentiero 424",
   "Route map of San Leonardo to Fosso della Valluccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Leonardo al Fosso della Valluccia: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Leonardo. Path 424 starts here: follow its red and white waymarks.": "Parti da San Leonardo. Il sentiero 424 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 424 to Fosso della Valluccia. Come back the same way.": "Segui i segnavia del sentiero 424 fino al Fosso della Valluccia. Torna per la stessa via.",
   "Path 424 waymarks from San Leonardo; Fosso della Valluccia; back the same way.": "Segnavia del sentiero 424 da San Leonardo; Fosso della Valluccia; ritorno per la stessa via.",

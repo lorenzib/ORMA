@@ -6,7 +6,7 @@ const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('shared trail-filter experience', () => {
   const vocabulary = [
-    'Under 5 km', '5–10 km', '10 km+',
+    'Under 5 km', '5–10 km', 'Over 10 km',
     'Low risk', 'Moderate risk', 'Higher risk',
     'Easy only', 'Up to moderate', 'Demanding is okay',
     '60%+', '75%+', '85%+',

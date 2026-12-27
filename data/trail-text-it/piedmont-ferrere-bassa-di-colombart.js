@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Ferrere, Argentera, where waymarked path P39 starts": "Ferrere, Argentera, dove parte il sentiero P39",
-  "Route map of Bassa di Colombart from Ferrere: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ferrere a Bassa di Colombart: il tracciato e la salita, disegnati da ORMA",
+  "A small stone village on a bright green mountain slope": "Un piccolo paese in pietra su un pendio verde brillante",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ferrere (Argentera), at about 1,890 m. The red and white signs for waymarked path P39 start here.": "Parti da Ferrere (Argentera), a circa 1.890 m. Qui partono i segnavia bianco-rossi del sentiero P39.",
   "Follow the signs for waymarked path P39 past Chiesa Parrocchiale di San Giacomo, Rifugio Becchi Rossi and Gias Colombart to Bassa di Colombart. Come back the same way.": "Segui i segnavia del sentiero P39 passando per Chiesa Parrocchiale di San Giacomo, Rifugio Becchi Rossi e Gias Colombart fino a Bassa di Colombart. Torna per la stessa via.",
   "Waymarked path P39 signs at Ferrere; Chiesa Parrocchiale di San Giacomo; Rifugio Becchi Rossi; Gias Colombart; Bassa di Colombart; back the same way.": "Segnavia del sentiero P39 a Ferrere; Chiesa Parrocchiale di San Giacomo; Rifugio Becchi Rossi; Gias Colombart; Bassa di Colombart; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ferrere among its green slopes, near the walk": "Ferrere tra i suoi pendii verdi, vicino al percorso"
 });

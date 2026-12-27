@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-du-massif-de-marseilleveyre",
   "name": "Tour of the Marseilleveyre massif from La Madrague-de-Montredon",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:08:31.289Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.132Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1337132,
+  "packageBytes": 1337133,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.20412,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tour of the Marseilleveyre massif from La Madrague-de-Montredon safety information",
       "url": "safety.json",
-      "bytes": 3057,
-      "sha256": "3612522f629b5c997c0a135469a9bc96d2c84339b1ede100b885fbbed244d947"
+      "bytes": 3058,
+      "sha256": "67e01e6733debc1adabfebc9da3f5e475965f5759b9bd735f21679c42ee95cda"
     }
   ]
 }

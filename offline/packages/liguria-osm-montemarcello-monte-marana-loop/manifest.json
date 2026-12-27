@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-montemarcello-monte-marana-loop",
   "name": "Monte Marana loop from Montemarcello",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:23:28.595Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.686Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 287359,
@@ -233,7 +233,7 @@
       "label": "Monte Marana loop from Montemarcello safety information",
       "url": "safety.json",
       "bytes": 1620,
-      "sha256": "9bd197ac7d8b4de8aa27d9b2f58d913283e19a9dfb01615f409d528a7a1dd910"
+      "sha256": "1f773964b96ddc2e2fae750cd0304b7452589f55a5885c6ad57ed9e10b55801d"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-ca-caroti-borlino",
   "name": "Ca’ Caroti to Borlino",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:45:27.860Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.576Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 298378,
@@ -233,7 +233,7 @@
       "label": "Ca’ Caroti to Borlino safety information",
       "url": "safety.json",
       "bytes": 1567,
-      "sha256": "60398b1f0a5641d7a83bb3b890c288588cc9596244cb8196217a9bace452ffac"
+      "sha256": "9b8ffbe9260521f81fbe98f637efe6433b7e08371a69703aa2fbd8a864c6f6fc"
     }
   ]
 }

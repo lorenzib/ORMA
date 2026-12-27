@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lorenzago-di-cadore-osmcai-325-passo-mauria",
   "name": "Ricovero Miaron from Passo Mauria",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.291Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.308Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 264492,
+  "packageBytes": 264493,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44713,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ricovero Miaron from Passo Mauria safety information",
       "url": "safety.json",
-      "bytes": 1772,
-      "sha256": "1530db55ecadb58573b72661959c630396e9eccb7fd8ca5222233e7bb23cb903"
+      "bytes": 1773,
+      "sha256": "bc58b4037a9bba7ebe3d91697c785d505801e54aec683eb97efae989e73b4d41"
     }
   ]
 }

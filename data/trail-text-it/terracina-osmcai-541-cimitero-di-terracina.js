@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Terracina asks for dogs on a lead in places open to the public": "Terracina chiede i cani al guinzaglio nei luoghi aperti al pubblico",
   "About 2.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 2,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
   "About 2.6 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,6 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
-  "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+  "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Cimitero di Terracina": "Il parcheggio del Cimitero di Terracina",
   "Route map of Sentiero Emilio Selvaggi loop from Cimitero di Terracina: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Sentiero Emilio Selvaggi da Cimitero di Terracina: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",

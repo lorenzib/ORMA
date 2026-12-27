@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-pradleves-san-bartolomeo-e-san-giovanni",
   "name": "San Bartolomeo e San Giovanni from Pradleves",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:26:22.257Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.914Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 498368,
+  "packageBytes": 498369,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.39006,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Bartolomeo e San Giovanni from Pradleves safety information",
       "url": "safety.json",
-      "bytes": 2020,
-      "sha256": "ade1550e935790b52896dfed3793e59ced02f88516a427aff9abb8818bce2394"
+      "bytes": 2021,
+      "sha256": "57591fd07a7151c0d1a16fb7db8fddd0c9ca964007ea1721837a4f9fff90073e"
     }
   ]
 }

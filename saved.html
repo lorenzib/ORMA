@@ -273,7 +273,7 @@ document.addEventListener('DOMContentLoaded', function(){
         ? Math.round(record.distanceM / 10) * 10 + ' m'
         : num((record.distanceM / 1000).toFixed(1)) + ' km';
       var date = new Date(record.updatedAt || record.createdAt);
-      var dateLabel = Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString();
+      var dateLabel = Number.isNaN(date.getTime()) ? '' : date.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day:'numeric', month:'short', year:'numeric' });
       return '<article style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px;border:1px solid var(--paper-line);border-radius:14px;background:var(--card);">' +
         '<div><strong style="display:block;font-size:15px;">' + esc(record.name) + '</strong><span style="display:block;margin-top:5px;color:var(--ink-soft);font-size:12px;">' + esc(distance + (dateLabel ? ' · ' + tx('Saved {date}', { date: dateLabel }) : '')) + '</span></div>' +
         '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;">' +
@@ -572,7 +572,7 @@ document.addEventListener('DOMContentLoaded', function(){
           '</div>' +
           '<a href="' + esc(savedTrailHref(tr.id)) + '" class="name" style="margin-top:2px;display:block;text-decoration:none;color:inherit;">' + esc(trailDisplayName(tr)) + '</a>' +
           '<div class="tc-reason"><span class="mark">&#10022;</span><span class="txt">' + esc(tr.notToday || whyFits(tr.recommendation, name)) + '</span></div>' +
-          '<div class="tc-stats">' + esc(tr.area || '') + ' · ' + num(tr.distance) + ' km · ' + num(tr.elevation) + ' m' + (tr.hours ? ' · ' + esc(num(tr.hours)) + ' h' : '') + '</div>' +
+          '<div class="tc-stats">' + esc(tr.area || '') + ' · ' + num(tr.distance) + ' km · ' + num(tr.elevation) + ' m' + (tr.hours ? ' · ' + esc(num(window.ORMARouteReturn && window.ORMARouteReturn.formatDuration(tr.hours) || (tr.hours + ' h'))) : '') + '</div>' +
           '<div class="tc-actions">' +
             '<a href="' + esc(savedTrailHref(tr.id)) + '">' + esc(window.t('card.details')) + '</a>' +
             '<button type="button" class="save save-btn saved" data-remove="' + esc(tr.id) + '">' + esc(window.t('saved.card.remove')) + '</button>' +

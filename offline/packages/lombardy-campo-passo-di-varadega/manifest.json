@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-campo-passo-di-varadega",
   "name": "Passo di Varadega from Campo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:28:28.242Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.437Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286267,
+  "packageBytes": 286268,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26735,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di Varadega from Campo safety information",
       "url": "safety.json",
-      "bytes": 1695,
-      "sha256": "2e8866f4e8ef730731045544d80381c913fd417da34175c06600c9c5c5ee9752"
+      "bytes": 1696,
+      "sha256": "f8327b9e5c518d387f32de8d9c479a2969174b0cfbb531a8b2c2361c7d3f5fd1"
     }
   ]
 }

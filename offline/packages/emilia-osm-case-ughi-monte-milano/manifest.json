@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-case-ughi-monte-milano",
   "name": "Case Ughi to Monte Milano",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:39:57.995Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.205Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 328770,
+  "packageBytes": 328717,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.61528,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Case Ughi to Monte Milano safety information",
       "url": "safety.json",
-      "bytes": 1633,
-      "sha256": "014d41f780be8f1feefb020be1e661f9c23eebe46e1010c282c681dfd6583b07"
+      "bytes": 1580,
+      "sha256": "0ff5cf236c1b65eb30e6e20014ce5d59d9a63a332aba6d68d6aa9d2937c3160a"
     }
   ]
 }

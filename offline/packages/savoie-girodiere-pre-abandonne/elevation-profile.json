@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-girodiere-pre-abandonne",
+  "distanceKm": 4.2,
+  "ascentM": 367,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1527
+    },
+    {
+      "km": 0.3,
+      "elev": 1603
+    },
+    {
+      "km": 0.6,
+      "elev": 1686
+    },
+    {
+      "km": 1,
+      "elev": 1758
+    },
+    {
+      "km": 1.3,
+      "elev": 1828
+    },
+    {
+      "km": 1.6,
+      "elev": 1840
+    },
+    {
+      "km": 1.9,
+      "elev": 1883
+    },
+    {
+      "km": 2.1,
+      "elev": 1901
+    },
+    {
+      "km": 2.2,
+      "elev": 1892
+    },
+    {
+      "km": 2.5,
+      "elev": 1846
+    },
+    {
+      "km": 2.8,
+      "elev": 1821
+    },
+    {
+      "km": 3.1,
+      "elev": 1785
+    },
+    {
+      "km": 3.4,
+      "elev": 1703
+    },
+    {
+      "km": 3.8,
+      "elev": 1628
+    },
+    {
+      "km": 4.1,
+      "elev": 1557
+    },
+    {
+      "km": 4.2,
+      "elev": 1527
+    }
+  ]
+}

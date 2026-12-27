@@ -10,7 +10,7 @@
     "highestPointM": 1416,
     "expectedDuration": "2 h 25 min",
     "difficulty": "Moderate",
-    "shadePercent": 66
+    "shadePercent": 40
   },
   "trailhead": {
     "lat": 44.476619,
@@ -20,6 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,6 +43,7 @@
   "textIt": {
     "Schia to Corno di Caneto": "Da Schia a Corno di Caneto",
     "Schia, where path 734 starts": "Schia, dove parte il sentiero 734",
-    "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

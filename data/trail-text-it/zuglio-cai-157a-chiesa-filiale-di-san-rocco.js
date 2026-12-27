@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 616 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 616 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at San Pietro in Carnia": "Il parcheggio di San Pietro in Carnia",
-  "Route map of Chiesa filiale di San Rocco from San Pietro in Carnia: its line and its climb, drawn by ORMA": "Mappa del percorso Chiesa filiale di San Rocco da San Pietro in Carnia: il tracciato e la salita, disegnati da ORMA",
+  "A chapel on a wooded spur high above a village and a valley floor": "Una chiesetta su uno sperone boscoso alta sopra il paese e il fondovalle",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at San Pietro in Carnia (about 722 m), where CAI path 157A begins.": "Parti dal parcheggio di San Pietro in Carnia (circa 722 m), dove inizia il sentiero CAI 157A.",
   "Follow the red and white signs for CAI path 157A towards Chiesa filiale di San Rocco. On the way the path passes Poç after about 0.6 km. It reaches Chiesa filiale di San Rocco (about 823 m) after 0.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 157A in direzione della Chiesa filiale di San Rocco. Lungo il percorso il sentiero passa per Poç dopo circa 0,6 km. Arriva alla Chiesa filiale di San Rocco (circa 823 m) dopo 0,9 km. Torna per la stessa via.",
   "CAI 157A signs from San Pietro in Carnia; past Poç; on to Chiesa filiale di San Rocco; back the same way.": "Segnavia CAI 157A da San Pietro in Carnia; oltre Poç; fino alla Chiesa filiale di San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Zuglio seen from the Pieve di San Pietro in Carnia, near the walk": "Zuglio visto dalla Pieve di San Pietro in Carnia, vicino al percorso"
 });

@@ -10,7 +10,7 @@
     "highestPointM": 445,
     "expectedDuration": "1 h 40 min",
     "difficulty": "Moderate",
-    "shadePercent": 0
+    "shadePercent": 58
   },
   "trailhead": {
     "lat": 41.488166,
@@ -19,8 +19,6 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -42,7 +40,6 @@
   ],
   "textIt": {
     "Montecassino from Cassino": "Montecassino da Cassino",
-    "The car park at Cassino": "Il parcheggio di Cassino",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+    "The car park at Cassino": "Il parcheggio di Cassino"
   }
 }

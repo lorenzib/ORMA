@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "blera-osmcai-130-necropoli-san-giovenale",
   "name": "Necropoli San Giovenale from Blera",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:02:46.800Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.666Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 893588,
@@ -233,7 +233,7 @@
       "label": "Necropoli San Giovenale from Blera safety information",
       "url": "safety.json",
       "bytes": 1673,
-      "sha256": "9436269dea14d04be541971c60978e072561bd4228fdc2f2092e1ac472f9ad2d"
+      "sha256": "ccf046c7a0c96e75f86714113d8f9a47dc119907f6470a09f89fc92214b9bf26"
     }
   ]
 }

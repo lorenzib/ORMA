@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-briotti-lago-di-s-stefano-di-sotto",
   "name": "Lago di S. Stefano di Sotto from Briotti",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:41:54.014Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.152Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 583847,
+  "packageBytes": 583848,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11591,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lago di S. Stefano di Sotto from Briotti safety information",
       "url": "safety.json",
-      "bytes": 2103,
-      "sha256": "62f0829d64e6e33a4bbf86d6bd3d651d7e2eacc56e0b737d22a965ac1b80f6a5"
+      "bytes": 2104,
+      "sha256": "d8780b704b1ab5c4ee42e780dd6df9b23fbc2c0aae473d0a7cf995e4b82df5d3"
     }
   ]
 }

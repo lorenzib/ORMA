@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-mutti-dadomo-921",
   "name": "Dadomo from Mutti",
-  "version": "2026.12.18-beta.1",
-  "generatedAt": "2026-12-18T04:46:44.307Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.113Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 341306,
@@ -233,7 +233,7 @@
       "label": "Dadomo from Mutti safety information",
       "url": "safety.json",
       "bytes": 1530,
-      "sha256": "a8e26c472aea7ee0fbedbdc329f5a9e3e10cf3ece92b659c6df7049da1928172"
+      "sha256": "cc23b169e9e06310cce458cfb198687a18660ba92741056366c2cd3f3ae68725"
     }
   ]
 }

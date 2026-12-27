@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-levigliani-foce-di-mosceta",
   "name": "Levigliani to Foce di Mosceta",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:39:36.433Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.714Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 590957,
+  "packageBytes": 591264,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.01815,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Levigliani to Foce di Mosceta safety information",
       "url": "safety.json",
-      "bytes": 2040,
-      "sha256": "dbf32ad005028e693f192391802e1d65aded495d026e51a9c0359ea94bdf9789"
+      "bytes": 2347,
+      "sha256": "7512162bb95664167f66b568453862d33478243ed5011cdcafbcd97c5c5049af"
     }
   ]
 }

@@ -97,8 +97,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
             <legend id="hpDfSizeQ">Che taglia ha il tuo cane?</legend>
             <div class="hp-df-opts">
               <label><input type="radio" name="hpDfSize" value="small"><span><b data-i18n="hp.df.small">Piccola</b><small data-i18n="hp.df.smallSub">fino a 10 kg</small></span></label>
-              <label><input type="radio" name="hpDfSize" value="medium"><span><b data-i18n="hp.df.medium">Media</b><small data-i18n="hp.df.mediumSub">da 10 a 30 kg</small></span></label>
-              <label><input type="radio" name="hpDfSize" value="large"><span><b data-i18n="hp.df.large">Grande</b><small data-i18n="hp.df.largeSub">oltre 30 kg</small></span></label>
+              <label><input type="radio" name="hpDfSize" value="medium"><span><b data-i18n="hp.df.medium">Media</b><small data-i18n="hp.df.mediumSub">da 10 a 25 kg</small></span></label>
+              <label><input type="radio" name="hpDfSize" value="large"><span><b data-i18n="hp.df.large">Grande</b><small data-i18n="hp.df.largeSub">oltre 25 kg</small></span></label>
             </div>
           </fieldset>
           <fieldset class="hp-df-q">
@@ -341,7 +341,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         </button>
         <div class="li-menu li-new-menu" id="liNewMenu" hidden>
           <div class="li-menu-kick" data-i18n="page.index.create">Crea</div>
-          <a class="li-menu-item li-plan-route" href="/route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Disegna il tuo percorso <span class="li-menu-badge">Nuovo</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Anello, solo andata o andata e ritorno · sperimentale</small></a>
+          <a class="li-menu-item li-plan-route" href="/route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Disegna il tuo percorso <span class="li-menu-badge">Nuovo</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Anello, solo andata o andata e ritorno · beta</small></a>
         </div>
       </div>
       <!-- Opened from the place in the headline ("in the Dolomites"): the
@@ -373,7 +373,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
          session once dismissed; Near me in the headline still works either way. -->
     <div class="li-location-nudge" id="liLocationNudge" hidden>
       <span class="li-location-nudge-pin" aria-hidden="true">⌖</span>
-      <span class="li-location-nudge-copy"><strong id="liLocationNudgeTitle" data-i18n="page.index.seeTrailsNearYou">Vedi i sentieri vicino a te</strong><small id="liLocationNudgeDetail" data-i18n="page.index.yourPositionStaysInThis">La tua posizione resta in questa sessione del browser e non viene aggiunta al tuo profilo.</small></span>
+      <span class="li-location-nudge-copy"><strong id="liLocationNudgeTitle" data-i18n="page.index.seeTrailsNearYou">Vedi i sentieri vicino a te</strong><small id="liLocationNudgeDetail" data-i18n="page.index.yourPositionStaysInThis">La tua posizione resta su questo dispositivo per questa visita e non viene aggiunta al tuo profilo.</small></span>
       <button type="button" class="li-location-nudge-action" id="liLocationNudgeBtn" data-i18n="page.index.turnOnLocation">Attiva la posizione</button>
       <button type="button" class="li-location-nudge-dismiss" id="liLocationNudgeDismiss" aria-label="Chiudi" data-i18n-aria-label="page.index.dismiss">×</button>
     </div>

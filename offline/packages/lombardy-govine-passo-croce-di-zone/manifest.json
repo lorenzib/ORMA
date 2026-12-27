@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-govine-passo-croce-di-zone",
   "name": "Passo Croce di Zone from Gòvine",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:41:38.546Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.141Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 606236,
+  "packageBytes": 606163,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77367,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Croce di Zone from Gòvine safety information",
       "url": "safety.json",
-      "bytes": 1733,
-      "sha256": "83f650174a1f68be521a260fcc3d64ea116b1896f924f8c7931a09060842913c"
+      "bytes": 1660,
+      "sha256": "25b8a352d99afbd9e78fe54c70d0de7bbaebd9aadd3e694d5ec60398c3d6b7b3"
     }
   ]
 }

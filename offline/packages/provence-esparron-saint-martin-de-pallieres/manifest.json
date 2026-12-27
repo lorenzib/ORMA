@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-esparron-saint-martin-de-pallieres",
   "name": "Saint-Martin-de-Pallières loop from Esparron-de-Pallières",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:05:40.486Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.191Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 460402,
+  "packageBytes": 460403,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.57401,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Saint-Martin-de-Pallières loop from Esparron-de-Pallières safety information",
       "url": "safety.json",
-      "bytes": 3207,
-      "sha256": "b8451ed28098c50442c5f55292dada536d03207a4a795b3db2a000cbe9333501"
+      "bytes": 3208,
+      "sha256": "5c909530e1588b7411f2f00c1d4dedbd8bdae3eae414a05d7e7bb39b03cf539f"
     }
   ]
 }

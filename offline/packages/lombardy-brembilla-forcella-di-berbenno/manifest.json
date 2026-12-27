@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-brembilla-forcella-di-berbenno",
   "name": "Forcella di Berbenno from Brembilla",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:27:58.778Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.919Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 673985,
+  "packageBytes": 673912,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81088,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcella di Berbenno from Brembilla safety information",
       "url": "safety.json",
-      "bytes": 2086,
-      "sha256": "2070001ffff2c078b06a504924675536b034474b988aa60164e72c61ab366e7e"
+      "bytes": 2013,
+      "sha256": "72c5f1f37cb1d128440c31d67bf5292e9dd1a36f6e434b6a911613f63a3f448e"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-boucle-des-bergers-allauch",
   "name": "Pueg Auri on the Boucle des Bergers from the Chemin des Pradeaux",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:30.689Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.611Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 275947,
@@ -233,7 +233,7 @@
       "label": "Pueg Auri on the Boucle des Bergers from the Chemin des Pradeaux safety information",
       "url": "safety.json",
       "bytes": 2652,
-      "sha256": "88198c604fc054411162e8fd8e91841733e8f8be85f4a7a23feac48587ca7d08"
+      "sha256": "10a1b926d6679af32920ccf08bc95153cf9d7d5132b2e6824127c42afd70b773"
     }
   ]
 }

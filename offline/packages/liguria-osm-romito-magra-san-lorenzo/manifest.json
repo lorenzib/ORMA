@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-romito-magra-san-lorenzo",
   "name": "Romito Magra to San Lorenzo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:34:04.534Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.155Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 476471,
@@ -233,7 +233,7 @@
       "label": "Romito Magra to San Lorenzo safety information",
       "url": "safety.json",
       "bytes": 1579,
-      "sha256": "1f639f1574edcf7ccba62556ae8d5257021cf68618fe8f971166e2f3afa28372"
+      "sha256": "4ccbab4a7cd6691c50a0c50d3bbb1d92ff3c32904db14aeb7743fd84c21a3bcf"
     }
   ]
 }

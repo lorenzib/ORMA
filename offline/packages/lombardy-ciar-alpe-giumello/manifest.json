@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ciar-alpe-giumello",
   "name": "Alpe Giumello from Ciar",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:41:19.312Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.866Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 584273,
+  "packageBytes": 584274,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.02856,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Giumello from Ciar safety information",
       "url": "safety.json",
-      "bytes": 1980,
-      "sha256": "54bffa586e60b910de3ff6d822caca5d610a2eaa83352d706f659a828fd40848"
+      "bytes": 1981,
+      "sha256": "fbefbb38971b20941071968537a9caa125a7f7ee056cc765abb2fbbdbd61a93a"
     }
   ]
 }

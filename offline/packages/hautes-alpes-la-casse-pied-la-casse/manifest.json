@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-casse-pied-la-casse",
   "name": "Les Bachasses from Pied la Casse",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.064Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T11:11:34.154Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 257931,
@@ -233,7 +233,7 @@
       "label": "Les Bachasses from Pied la Casse safety information",
       "url": "safety.json",
       "bytes": 2110,
-      "sha256": "4b53de228b2cc4930d978027ca675788717079dc463bddda8c083fcc22ceea16"
+      "sha256": "c35edf9f3f52aeb8376a9ec0a09bfa952ea204a89a2c7ac1fcf40b3c8bcddf6b"
     }
   ]
 }

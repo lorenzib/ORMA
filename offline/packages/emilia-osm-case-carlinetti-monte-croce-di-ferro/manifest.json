@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-case-carlinetti-monte-croce-di-ferro",
   "name": "Case Carlinetti to Monte Croce di Ferro",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:27:11.396Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.772Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 350457,
@@ -233,7 +233,7 @@
       "label": "Case Carlinetti to Monte Croce di Ferro safety information",
       "url": "safety.json",
       "bytes": 1628,
-      "sha256": "709b86139dadc37d359c6c1810d53d9a9a850bbfabd70dc7983760b148bd9bc9"
+      "sha256": "c7c557741faf82a134dac90a3e5c4695dbf886ffc4550892af30bd293a2ba180"
     }
   ]
 }

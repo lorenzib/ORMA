@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pie-martin-tourrettes",
   "name": "Plateau de Pié Martin loop from Tourrettes-sur-Loup",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:04.403Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.994Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 531434,
@@ -233,7 +233,7 @@
       "label": "Plateau de Pié Martin loop from Tourrettes-sur-Loup safety information",
       "url": "safety.json",
       "bytes": 3238,
-      "sha256": "083d53516aac9bce8f6d78e1c4a233511ac0a8361de81260b6d46974e73b6c5d"
+      "sha256": "a599568a3b838c9706d41db2762d8638c7f8c69f0f652a4421b5ed62bc59d8f9"
     }
   ]
 }

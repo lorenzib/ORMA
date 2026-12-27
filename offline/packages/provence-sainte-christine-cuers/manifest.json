@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sainte-christine-cuers",
   "name": "Sainte-Christine loop from the chapels car park, Cuers",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:29:25.452Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.167Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 182946,
+  "packageBytes": 182947,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.21382,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sainte-Christine loop from the chapels car park, Cuers safety information",
       "url": "safety.json",
-      "bytes": 3115,
-      "sha256": "c7b0d401383f015873436791735b776c29d8af01cf33fc8b098eb948a4e5e6f4"
+      "bytes": 3116,
+      "sha256": "c144ef955c85499ebce92ee96b19f3501d37d0727ffa06c753544a86f69d4a10"
     }
   ]
 }

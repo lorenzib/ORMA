@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cappadocia-osmcai-582-cappadocia-largo-vittorio-veneto",
   "name": "Sentiero di San Tommaso loop from Cappadocia",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:18:03.218Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.431Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 592998,
+  "packageBytes": 592837,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.99475,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero di San Tommaso loop from Cappadocia safety information",
       "url": "safety.json",
-      "bytes": 2448,
-      "sha256": "e8cea75ca6b024c4eda746e84ca7bf32590b3988c13a97f679fa71aeaba056f5"
+      "bytes": 2287,
+      "sha256": "52ad4256ab18c2cb525d5189fa16cd3b3028b3527c05abdccdbb33df58cb8988"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-le-castellas-saint-martin-les-eaux",
   "name": "Le Castellas loop from Saint-Martin-les-Eaux",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:07:37.788Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.106Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 222405,
@@ -233,7 +233,7 @@
       "label": "Le Castellas loop from Saint-Martin-les-Eaux safety information",
       "url": "safety.json",
       "bytes": 2456,
-      "sha256": "11ac3a8cbbeac7aa5432a1cfe538dea1a8d6230b0228e6c6b2bccbd75a6de554"
+      "sha256": "429cb81a18ba1c9e571a2f17b4e628becc2a206f5c96b1e8642f67e1d5349994"
     }
   ]
 }

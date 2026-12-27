@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bavastri-passo-del-colletto",
   "name": "Bavastri to Passo del Colletto",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:21:05.519Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.912Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 361861,
@@ -233,7 +233,7 @@
       "label": "Bavastri to Passo del Colletto safety information",
       "url": "safety.json",
       "bytes": 1743,
-      "sha256": "312bd697eda591742ec61217c6c6381228444176fd11901f5e46b08d42f12658"
+      "sha256": "3ab04ea84bf6167e4670373d3108957d6613ce54be745060698d2e5cec957520"
     }
   ]
 }

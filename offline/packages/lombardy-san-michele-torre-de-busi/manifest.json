@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-michele-torre-de-busi",
   "name": "Carenno from Torre de' Busi",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.912Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:48.742Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 945349,
+  "packageBytes": 945276,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77179,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Carenno from Torre de' Busi safety information",
       "url": "safety.json",
-      "bytes": 2028,
-      "sha256": "36a6a6c3a8949a03c3361dcae6c01032af81c380de3994cb1dc0fa5973303bd1"
+      "bytes": 1955,
+      "sha256": "c48199ec36a247dd9512ac04b8fff0c6c83ade9490ef6580cfa37b4b2f3c61d2"
     }
   ]
 }

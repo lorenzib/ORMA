@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-pianale-alpe-corticcio",
   "name": "Alpe Corticcio from Alpe Pianale",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:10:16.578Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.954Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 645427,
+  "packageBytes": 645353,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03996,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Corticcio from Alpe Pianale safety information",
       "url": "safety.json",
-      "bytes": 2086,
-      "sha256": "376119a0fed8c88f81e902e2e85fd951877df5abcbb0110531f1a4c2b89b5970"
+      "bytes": 2012,
+      "sha256": "4b47dce8e284ebfba26e66ca66ab2db5b121c9f96b44cabe900024ecbad761a0"
     }
   ]
 }

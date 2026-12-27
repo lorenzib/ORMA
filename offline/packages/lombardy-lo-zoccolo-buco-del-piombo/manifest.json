@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lo-zoccolo-buco-del-piombo",
   "name": "Buco del Piombo from Lo Zoccolo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:21:16.944Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.661Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 376262,
+  "packageBytes": 376189,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81079,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Buco del Piombo from Lo Zoccolo safety information",
       "url": "safety.json",
-      "bytes": 1731,
-      "sha256": "f016c41c94b6ebe6d1ed3127bc6aaffafe6b6d2d7e379226daf7965f842b71e2"
+      "bytes": 1658,
+      "sha256": "c14eef115284d99dc8870b48b25e9129a208e0fce25ddc901f97c82acd8cff79"
     }
   ]
 }

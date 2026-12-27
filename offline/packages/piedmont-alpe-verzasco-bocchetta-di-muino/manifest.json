@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-verzasco-bocchetta-di-muino",
   "name": "Bocchetta di Muino from Alpe Verzasco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:42:58.512Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.615Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 570375,
@@ -233,7 +233,7 @@
       "label": "Bocchetta di Muino from Alpe Verzasco safety information",
       "url": "safety.json",
       "bytes": 2082,
-      "sha256": "cb9fb3e0314eb8430752d8b1e680ede1eda589f2060c0c78444c6d6f7f8d4002"
+      "sha256": "2bf095dc526db538aa51cd2be8978cf16b089cbb37536c7fa61540f933185eb2"
     }
   ]
 }

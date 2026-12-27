@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-madonna-del-camicione-macinaie",
   "name": "Madonna del Camicione to Macinaie",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:38:16.003Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.863Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 178582,
+  "packageBytes": 178581,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.88467,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Madonna del Camicione to Macinaie safety information",
       "url": "safety.json",
-      "bytes": 1640,
-      "sha256": "84221ba7d5ea39d659da712443e651a95d37ea2d75b4412a261301f22eb5efad"
+      "bytes": 1639,
+      "sha256": "a3145685c6d9e58c9867c84cf2d9da8f06b3108142d0be3f2cb0c892dedc3fbf"
     }
   ]
 }

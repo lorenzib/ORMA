@@ -10,7 +10,7 @@
     "highestPointM": 1486,
     "expectedDuration": "3 h 45 min",
     "difficulty": "Hard",
-    "shadePercent": 22
+    "shadePercent": 33
   },
   "trailhead": {
     "lat": 42.493825,
@@ -19,9 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "Borbona asks for every dog to be on a lead and muzzled in places open to the public.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "From late autumn to spring the path can hold snow and ice.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
@@ -46,7 +44,6 @@
     "Monte Gabbia from Santa Maria del Monte": "Monte Gabbia da Santa Maria del Monte",
     "Santa Maria del Monte, where CAI path 468 begins": "Santa Maria del Monte, dove inizia il sentiero CAI 468",
     "Borbona asks for every dog to be on a lead and muzzled in places open to the public.": "Borbona chiede che ogni cane sia al guinzaglio e con la museruola nei luoghi aperti al pubblico.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }
 }

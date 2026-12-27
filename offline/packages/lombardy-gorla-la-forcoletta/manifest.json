@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-gorla-la-forcoletta",
   "name": "La Forcoletta from Gorla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:36.865Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.132Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 701711,
+  "packageBytes": 701712,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90441,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Forcoletta from Gorla safety information",
       "url": "safety.json",
-      "bytes": 1633,
-      "sha256": "b9c588fac6ed928640a1574d6bc6468f291378f61c62b3e3cb9c3734e1cd70bd"
+      "bytes": 1634,
+      "sha256": "cb750da03795bd3b3b77edd50791273f7021970c759c5fcd1a56a26ae1112464"
     }
   ]
 }

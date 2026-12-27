@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-cros-les-fraches",
+  "distanceKm": 4.5,
+  "ascentM": 180,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1045
+    },
+    {
+      "km": 0.4,
+      "elev": 1084
+    },
+    {
+      "km": 0.7,
+      "elev": 1112
+    },
+    {
+      "km": 1,
+      "elev": 1143
+    },
+    {
+      "km": 1.4,
+      "elev": 1159
+    },
+    {
+      "km": 1.7,
+      "elev": 1167
+    },
+    {
+      "km": 2,
+      "elev": 1162
+    },
+    {
+      "km": 2.4,
+      "elev": 1142
+    },
+    {
+      "km": 2.6,
+      "elev": 1174
+    },
+    {
+      "km": 2.7,
+      "elev": 1170
+    },
+    {
+      "km": 3,
+      "elev": 1148
+    },
+    {
+      "km": 3.4,
+      "elev": 1147
+    },
+    {
+      "km": 3.7,
+      "elev": 1121
+    },
+    {
+      "km": 4.1,
+      "elev": 1088
+    },
+    {
+      "km": 4.4,
+      "elev": 1059
+    },
+    {
+      "km": 4.5,
+      "elev": 1045
+    }
+  ]
+}

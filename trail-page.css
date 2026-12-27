@@ -799,6 +799,15 @@ body{background:#EFECE2;}
 .td2 .tp-guest-review{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;margin:0 0 14px;color:var(--tp-soft,#59695D);font:400 15px/1.45 'Inter',sans-serif;}
 .td2 .tp-guest-review__btn{flex:none;min-height:40px;padding:0 16px;border:1.5px solid #E4E0D3;border-radius:12px;background:#fff;color:#2E4034;font:700 14px 'Inter',sans-serif;cursor:pointer;}
 .td2 .tp-guest-review__btn:hover{border-color:#3E7A91;}
+/* "Walked this? Add the first photo." on a walk with only its route map. */
+.td2 .tp-first-photo{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:0 0 16px;padding:14px 16px;border-radius:14px;background:#F3EBD8;color:#23352A;}
+.td2 .tp-first-photo[hidden]{display:none;}
+.td2 .tp-first-photo__ico{flex:none;display:inline-flex;}
+.td2 .tp-first-photo__text{flex:1 1 220px;display:grid;gap:2px;font:400 14px/1.45 'Inter',sans-serif;}
+.td2 .tp-first-photo__text strong{font-weight:700;font-size:15.5px;}
+.td2 .tp-first-photo__btn{flex:none;min-height:44px;padding:0 18px;border:0;border-radius:12px;background:#2E4034;color:#fff;font:700 14px 'Inter',sans-serif;cursor:pointer;}
+.td2 .tp-first-photo__btn:hover{background:#23352A;}
+.td2 .tp-first-photo__btn:focus-visible{outline:3px solid #2F6F8A;outline-offset:2px;}
 
 .td2-fc6>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;}
 .td2-fc6>summary::-webkit-details-marker{display:none;}

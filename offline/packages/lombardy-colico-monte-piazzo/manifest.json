@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-colico-monte-piazzo",
   "name": "Monte Piazzo from Colico",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:45:14.105Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.212Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1117755,
+  "packageBytes": 1117682,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10444,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Piazzo from Colico safety information",
       "url": "safety.json",
-      "bytes": 1656,
-      "sha256": "8a54bd72811f8585695b7d49401a010c83a53494cb1bc56843f5f81e27d9b78c"
+      "bytes": 1583,
+      "sha256": "75eee18c1392fa80066e625a3e8e1149e24fb805863466bdfe348e7d19278cc8"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-giumello-alpe-ortighera-san-ulderico",
   "name": "Alpe Ortighera - San Ulderico from Alpe Giumello",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:11:12.973Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.710Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 485869,
+  "packageBytes": 485870,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04147,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Ortighera - San Ulderico from Alpe Giumello safety information",
       "url": "safety.json",
-      "bytes": 2423,
-      "sha256": "30f185e54cd6c91ceee24c52d56357328d14a88834dc7397e74e234cdad5c379"
+      "bytes": 2424,
+      "sha256": "fdd17802f1b005a812d224a8527ff16c0f684a054a07d237372f7fd9e47ba925"
     }
   ]
 }

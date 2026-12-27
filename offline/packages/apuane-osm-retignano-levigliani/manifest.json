@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-retignano-levigliani",
   "name": "Retignano to Levigliani",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:44:52.583Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.625Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 555408,
@@ -233,7 +233,7 @@
       "label": "Retignano to Levigliani safety information",
       "url": "safety.json",
       "bytes": 1567,
-      "sha256": "a3fd5c1993073dcd4dcd286d2f933a1544241c22a929783893ba75f7c6bbed69"
+      "sha256": "80c32a8f64c7370d6f9ec5dd2adb9f0571a7330864577e806457a61d2ec239a8"
     }
   ]
 }

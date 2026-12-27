@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-solzago-dosso-porcion",
   "name": "Dosso Porcion from Solzago",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:27.914Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.356Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 707520,
+  "packageBytes": 707447,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7984,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dosso Porcion from Solzago safety information",
       "url": "safety.json",
-      "bytes": 1701,
-      "sha256": "dde35b929860ed5dbfc5c0c0dd9036baa4665204a5f6f14f8b0ddb7a891dc34e"
+      "bytes": 1628,
+      "sha256": "48f4628b7f905c78f75836782d7f74c0f4c6d0a8ac63162ffaca736f38c0398b"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-volastra-case-pianca",
   "name": "Volastra to Case Pianca",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:54:54.756Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.277Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 377027,
@@ -233,7 +233,7 @@
       "label": "Volastra to Case Pianca safety information",
       "url": "safety.json",
       "bytes": 1570,
-      "sha256": "3ebba46d66b21b3e5dc75c6128063de1458736b9bd9511c68f1ceaece1b7c8c4"
+      "sha256": "fcae40bb3ff0ba2f7d2581896310cb29b34d9efde53ea761e1501ae49082596a"
     }
   ]
 }

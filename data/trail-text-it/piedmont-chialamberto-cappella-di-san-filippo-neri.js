@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Chialamberto, where CAI path 302 starts": "Chialamberto, dove parte il sentiero CAI 302",
-  "Route map of Cappella di San Filippo Neri from Chialamberto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chialamberto alla Cappella di San Filippo Neri: il tracciato e la salita, disegnati da ORMA",
+  "A village in a narrow valley seen from above, with forested mountainsides": "Un paese in una valle stretta visto dall’alto, tra versanti coperti di boschi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Chialamberto, at about 857 m; there is a car park. The red and white signs for CAI path 302 start here.": "Parti da Chialamberto, a circa 857 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 302.",
   "Follow the signs for CAI path 302 past Cà di Berta, Girot and Urtorei to Cappella di San Filippo Neri. Come back the same way.": "Segui i segnavia del sentiero CAI 302 passando per Cà di Berta, Girot e Urtorei fino alla Cappella di San Filippo Neri. Torna per la stessa via.",
   "CAI path 302 signs at Chialamberto; Cà di Berta; Girot; Urtorei; Cappella di San Filippo Neri; back the same way.": "Segnavia del sentiero CAI 302 a Chialamberto; Cà di Berta; Girot; Urtorei; Cappella di San Filippo Neri; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley floor at Chialamberto and its wooded slopes, near the walk": "Il fondovalle di Chialamberto e i suoi pendii boscosi, vicino al percorso"
 });

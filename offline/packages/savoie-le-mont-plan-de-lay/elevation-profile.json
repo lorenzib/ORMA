@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-mont-plan-de-lay",
+  "distanceKm": 3.8,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1486
+    },
+    {
+      "km": 0.1,
+      "elev": 1485
+    },
+    {
+      "km": 0.3,
+      "elev": 1516
+    },
+    {
+      "km": 0.6,
+      "elev": 1547
+    },
+    {
+      "km": 0.9,
+      "elev": 1577
+    },
+    {
+      "km": 1.2,
+      "elev": 1612
+    },
+    {
+      "km": 1.4,
+      "elev": 1621
+    },
+    {
+      "km": 1.7,
+      "elev": 1637
+    },
+    {
+      "km": 1.9,
+      "elev": 1650
+    },
+    {
+      "km": 2,
+      "elev": 1642
+    },
+    {
+      "km": 2.3,
+      "elev": 1625
+    },
+    {
+      "km": 2.5,
+      "elev": 1625
+    },
+    {
+      "km": 2.8,
+      "elev": 1589
+    },
+    {
+      "km": 3.1,
+      "elev": 1585
+    },
+    {
+      "km": 3.4,
+      "elev": 1524
+    },
+    {
+      "km": 3.7,
+      "elev": 1488
+    },
+    {
+      "km": 3.8,
+      "elev": 1486
+    }
+  ]
+}

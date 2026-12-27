@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Passo della Futa, where path VD alt starts": "Passo della Futa, dove parte il sentiero VD alt",
   "Route map of Passo della Futa to Bivio sentiero 352A: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Passo della Futa al Bivio sentiero 352A: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Passo della Futa. Path VD alt starts here: follow its red and white waymarks.": "Parti dal Passo della Futa. Il sentiero VD alt parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path VD alt to Bivio sentiero 352A. Come back the same way.": "Segui i segnavia del sentiero VD alt fino al Bivio sentiero 352A. Torna per la stessa via.",
   "Path VD alt waymarks from Passo della Futa; Bivio sentiero 352A; back the same way.": "Segnavia del sentiero VD alt dal Passo della Futa; Bivio sentiero 352A; ritorno per la stessa via.",

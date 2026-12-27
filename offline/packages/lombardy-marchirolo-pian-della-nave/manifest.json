@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-marchirolo-pian-della-nave",
   "name": "Pian della Nave from Marchirolo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:41:26.967Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.872Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 925748,
+  "packageBytes": 925675,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94415,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pian della Nave from Marchirolo safety information",
       "url": "safety.json",
-      "bytes": 1691,
-      "sha256": "75c4e834038e1a8cc1e032c0616342929eaef64996562851b826b19638fc43ba"
+      "bytes": 1618,
+      "sha256": "e05755510dc58bc236b8991b4effa3cfecb2068249bad78d7b6ede2999321770"
     }
   ]
 }

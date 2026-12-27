@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-montagny-le-lichat",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 233,
+    "highestPointM": 901,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 45.591472,
+    "lng": 6.005138,
+    "label": "Montagny, Saint-Jean-d'Arvey, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Lichat from Montagny": "Da Montagny a Le Lichat",
+    "Montagny, Saint-Jean-d'Arvey, where the waymarked path starts": "Montagny, Saint-Jean-d'Arvey, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

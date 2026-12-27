@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-vinaigre-testanier-frejus",
   "name": "Mont Vinaigre from the Col du Testanier",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:45:13.533Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.137Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 484469,
+  "packageBytes": 484470,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.49191,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont Vinaigre from the Col du Testanier safety information",
       "url": "safety.json",
-      "bytes": 2726,
-      "sha256": "e089a7d924346e187879b350c8b55dc47c501968b0b4b6acd9d95c9bd161fecc"
+      "bytes": 2727,
+      "sha256": "d1d4ffc2dd533386fe4ae05723156905b39f956d796d36fd4d3c985e37a8abe7"
     }
   ]
 }

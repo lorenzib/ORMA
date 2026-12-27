@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tagliata-passo-barbata",
   "name": "Passo Barbata from Tagliata",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:25:15.677Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.750Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 367864,
+  "packageBytes": 367865,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82956,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Barbata from Tagliata safety information",
       "url": "safety.json",
-      "bytes": 2036,
-      "sha256": "9df335bff3c0b4259165f4cba500a9a3178e2540cfd24416c702cd1d337a6195"
+      "bytes": 2037,
+      "sha256": "a28c53c4ae4d65a7f9c573921deab3e89057ef53792d0d6d0a5f78936539cf3e"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Villaggio Primavera, Argentera, where waymarked path P65 starts": "Villaggio Primavera, Argentera, dove parte il sentiero P65",
-  "Route map of Rifugio Becchi Rossi from Villaggio Primavera: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Villaggio Primavera al Rifugio Becchi Rossi: il tracciato e la salita, disegnati da ORMA",
+  "A grassy lane between old stone houses, green slopes behind": "Un viottolo erboso tra vecchie case in pietra, con pendii verdi dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Villaggio Primavera (Argentera), at about 1,490 m. The red and white signs for waymarked path P65 start here.": "Parti dal Villaggio Primavera (Argentera), a circa 1.490 m. Qui partono i segnavia bianco-rossi del sentiero P65.",
   "Follow the signs for waymarked path P65 past Chiesa Parrocchiale di San Giacomo to Rifugio Becchi Rossi. Come back the same way.": "Segui i segnavia del sentiero P65 passando per Chiesa Parrocchiale di San Giacomo fino al Rifugio Becchi Rossi. Torna per la stessa via.",
   "Waymarked path P65 signs at Villaggio Primavera; Chiesa Parrocchiale di San Giacomo; Rifugio Becchi Rossi; back the same way.": "Segnavia del sentiero P65 al Villaggio Primavera; Chiesa Parrocchiale di San Giacomo; Rifugio Becchi Rossi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Grassy lane between the stone houses of Ferrere, near the walk": "Viottolo erboso tra le case in pietra di Ferrere, vicino al percorso"
 });

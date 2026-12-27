@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zarri-crisci",
   "name": "Crisci from Zarri",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:35:34.286Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.577Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 315850,
+  "packageBytes": 315851,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.23123,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Crisci from Zarri safety information",
       "url": "safety.json",
-      "bytes": 1656,
-      "sha256": "aa65e2571dc39796c52aab3a2ed069f7c802b19deb53ed87516eae651433e7c0"
+      "bytes": 1657,
+      "sha256": "0075a3000e64c6f8514aae0bd431af7415fa436426c4f2caa7f1f974ae4cd4bc"
     }
   ]
 }

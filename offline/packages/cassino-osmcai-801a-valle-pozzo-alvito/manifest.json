@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cassino-osmcai-801a-valle-pozzo-alvito",
   "name": "Valle Pozzo Alvito from San Silvestro",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:42:24.072Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.898Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 504709,
@@ -233,7 +233,7 @@
       "label": "Valle Pozzo Alvito from San Silvestro safety information",
       "url": "safety.json",
       "bytes": 2050,
-      "sha256": "2b5634accb41f8d5eba3162a87ee00f6744deca469f2e368dba075de7a527bd3"
+      "sha256": "99de240c6bc9877454a9656d112896f4044aecacbed91b4e656972e65a531159"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-brouis-breil-sur-roya",
   "name": "Col de Brouis from Breil-sur-Roya",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:37:59.750Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.804Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 556353,
@@ -233,7 +233,7 @@
       "label": "Col de Brouis from Breil-sur-Roya safety information",
       "url": "safety.json",
       "bytes": 2678,
-      "sha256": "7ea73f543c7354652120ba405beaf39e413aa3e47b65b4762a0e5ab54646ec59"
+      "sha256": "dfca964649f997f1a9c4ebfb8e1c3e3b689a6267b155c40aa317b5813e0c6529"
     }
   ]
 }

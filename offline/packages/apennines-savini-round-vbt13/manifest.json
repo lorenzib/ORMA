@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-savini-round-vbt13",
   "name": "Savini round",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:39:13.306Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.064Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 508228,
@@ -233,7 +233,7 @@
       "label": "Savini round safety information",
       "url": "safety.json",
       "bytes": 1962,
-      "sha256": "ce78fb09ed7cc75fd5a9b389ce6304682152ba1a0cb240b4709de86d66d4b1cf"
+      "sha256": "9435db9b1421e5668fdd37f957d1c8948689db14d9e1c4030d8d0b4f6a71d67c"
     }
   ]
 }

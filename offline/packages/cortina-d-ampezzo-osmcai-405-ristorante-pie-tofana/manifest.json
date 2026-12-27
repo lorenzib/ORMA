@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana",
   "name": "Piè Tofana loop",
-  "version": "2026.12.20-beta.2",
-  "generatedAt": "2026-12-20T04:45:52.009Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.535Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 373457,
@@ -233,7 +233,7 @@
       "label": "Piè Tofana loop safety information",
       "url": "safety.json",
       "bytes": 2664,
-      "sha256": "8cd5731b454e4da394cf66511bf01eb9c848a7d6b157997239b431e1de09dd19"
+      "sha256": "2242e0e7b2e755cea89be06cd6cca3f635f9f5e8c11ea76c8d0fc7a95b307bb6"
     }
   ]
 }

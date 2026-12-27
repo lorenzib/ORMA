@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "barcis-osmcai-980-bivacco-val-di-zea",
   "name": "Bivacco Val di Zea from Palazzo del Prescudin",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:15:04.163Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.231Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 441682,
@@ -233,7 +233,7 @@
       "label": "Bivacco Val di Zea from Palazzo del Prescudin safety information",
       "url": "safety.json",
       "bytes": 1571,
-      "sha256": "cdd06ad9e1b7050bbc898e7fe2028bcf596562ae9216a773118350feaf6bb3e2"
+      "sha256": "14cc4f76d290745dfe6d6fbc1363374c935a10fe8a2c64c0e62cf7790cbf45b6"
     }
   ]
 }

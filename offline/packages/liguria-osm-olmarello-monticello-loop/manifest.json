@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-olmarello-monticello-loop",
   "name": "Olmarello to Case Bertella",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:34:46.100Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.887Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1283308,
@@ -233,7 +233,7 @@
       "label": "Olmarello to Case Bertella safety information",
       "url": "safety.json",
       "bytes": 1567,
-      "sha256": "6a9ee489e0c7895c1e0c940ac32e862da49d9fddd89f55de3fdaea4bba1789b0"
+      "sha256": "08b6e6ea50e84f0a5c27384f4aa207ce04b4bd0d6b391da108db85fdb04fa204"
     }
   ]
 }

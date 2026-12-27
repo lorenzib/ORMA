@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Evigno, where path 213 starts": "Evigno, dove parte il sentiero 213",
   "Two walkers with a small white dog follow a path along a green ridge towards a summit": "Due escursionisti con un piccolo cane bianco seguono un sentiero su una cresta verde verso una cima",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Evigno. Path 213 starts here: follow its red and white waymarks.": "Parti da Evigno. Il sentiero 213 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 213 to La Colla. Come back the same way.": "Segui i segnavia del sentiero 213 fino a La Colla. Torna per la stessa via.",
   "Path 213 waymarks from Evigno; La Colla; back the same way.": "Segnavia del sentiero 213 da Evigno; La Colla; ritorno per la stessa via.",

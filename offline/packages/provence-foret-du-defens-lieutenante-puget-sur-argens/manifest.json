@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-foret-du-defens-lieutenante-puget-sur-argens",
   "name": "Forêt du Défens loop from La Lieutenante",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:45:46.776Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.124Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 418802,
+  "packageBytes": 418803,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.49349,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forêt du Défens loop from La Lieutenante safety information",
       "url": "safety.json",
-      "bytes": 3238,
-      "sha256": "cec9dd105bb3119cabbdfa87d534231cdd2863e03e9123c76d2a00b1d0e79b00"
+      "bytes": 3239,
+      "sha256": "2a3939cee533da1054e0a53613c00fffcb9f34894a0b8b0ee0df32ee85411d53"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "santorso-osmcai-457a-pra-minore",
   "name": "Prà Minore from Cava di Pietra",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:32:02.066Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.182Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 437964,
@@ -233,7 +233,7 @@
       "label": "Prà Minore from Cava di Pietra safety information",
       "url": "safety.json",
       "bytes": 1650,
-      "sha256": "d4fa335bf5658035dc4c73949f498dec54fd5813b373d7b8a8d72eb032640bf4"
+      "sha256": "72604bfcc76e2c14b05e443239dae0516c8e5a988c11202fd04955adcdfa6cfd"
     }
   ]
 }

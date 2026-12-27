@@ -148,7 +148,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
         ? `${Math.round(record.distanceM / 10) * 10} m`
         : `${num((record.distanceM / 1000).toFixed(1))} km`;
       const date = new Date(record.updatedAt || record.createdAt);
-      const when = Number.isNaN(date.getTime()) ? '' : tx('drawn {date}', { date:date.toLocaleDateString(undefined, { day:'numeric', month:'short' }) });
+      const when = Number.isNaN(date.getTime()) ? '' : tx('drawn {date}', { date:date.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day:'numeric', month:'short' }) });
       return `<a class="app-saved-route" href="route-planner.html?route=${encodeURIComponent(record.id)}"><span class="app-saved-ri">${PEN}</span>` +
         `<span class="app-saved-text"><span class="app-saved-name">${esc(record.name)}</span>` +
         `<span class="app-saved-meta">${esc(when ? `${distance} · ${when}` : distance)}</span></span></a>`;

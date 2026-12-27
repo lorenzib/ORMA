@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-casun-du-rissu-case-luxiata",
   "name": "Case Luxiata to Casun du Rissu",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T21:33:32.603Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.998Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 238412,
@@ -233,7 +233,7 @@
       "label": "Case Luxiata to Casun du Rissu safety information",
       "url": "safety.json",
       "bytes": 1597,
-      "sha256": "7d1535187ff394ab0a8147ae480f02928e43b7084ed24c053a268707b265e206"
+      "sha256": "2218a34ed9bab4c258f4149ce99d5d1f2af6639240a675ad9a2f27f25d6a9f89"
     }
   ]
 }

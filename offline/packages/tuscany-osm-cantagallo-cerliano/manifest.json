@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cantagallo-cerliano",
   "name": "Cantagallo to Cerliano",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:35.638Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.994Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 325787,
@@ -233,7 +233,7 @@
       "label": "Cantagallo to Cerliano safety information",
       "url": "safety.json",
       "bytes": 1578,
-      "sha256": "69ae87d6f897fe22ff797115f69dbf3df2e82eda5d0ff8aa87ec2ccfadb8ec17"
+      "sha256": "7c22e09e067c8f629ca0fbe5f5f869739491b7a880b9863951d9a0cbcb838765"
     }
   ]
 }

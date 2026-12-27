@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-monno-sambucc",
   "name": "Sambùcc",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:28.385Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.654Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 540147,
+  "packageBytes": 540148,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.20186,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sambùcc safety information",
       "url": "safety.json",
-      "bytes": 1774,
-      "sha256": "745760986d41a213d7142e2eced0bb2036602355c63e7fed84f3c73a0a1854fe"
+      "bytes": 1775,
+      "sha256": "1a290f8254bf94c9bd4af881c3a71899b570342a52c71ebc2f16fc3602c6b224"
     }
   ]
 }

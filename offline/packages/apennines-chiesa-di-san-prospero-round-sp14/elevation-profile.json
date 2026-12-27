@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-di-san-prospero-round-sp14",
+  "distanceKm": 13.9,
+  "ascentM": 525,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 836
+    },
+    {
+      "km": 1.1,
+      "elev": 860
+    },
+    {
+      "km": 2.1,
+      "elev": 846
+    },
+    {
+      "km": 3.2,
+      "elev": 786
+    },
+    {
+      "km": 4.2,
+      "elev": 758
+    },
+    {
+      "km": 5.3,
+      "elev": 836
+    },
+    {
+      "km": 6.4,
+      "elev": 957
+    },
+    {
+      "km": 7.4,
+      "elev": 1094
+    },
+    {
+      "km": 8.3,
+      "elev": 1242
+    },
+    {
+      "km": 8.4,
+      "elev": 1238
+    },
+    {
+      "km": 9.3,
+      "elev": 1091
+    },
+    {
+      "km": 10.4,
+      "elev": 1037
+    },
+    {
+      "km": 11.5,
+      "elev": 948
+    },
+    {
+      "km": 12.5,
+      "elev": 913
+    },
+    {
+      "km": 13.6,
+      "elev": 832
+    },
+    {
+      "km": 13.9,
+      "elev": 801
+    }
+  ]
+}

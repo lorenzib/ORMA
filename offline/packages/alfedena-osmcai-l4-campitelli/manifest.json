@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "alfedena-osmcai-l4-campitelli",
   "name": "Campitelli from Le Forme",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:42:08.423Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.892Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 193527,
+  "packageBytes": 193365,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.68861,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Campitelli from Le Forme safety information",
       "url": "safety.json",
-      "bytes": 2396,
-      "sha256": "a3af7ab1102092fb6644159f78d95eb75686ae0937050a1dfe445cdb9f4be6f7"
+      "bytes": 2234,
+      "sha256": "11d33c9a98db1381cb43f4ab6cd7d92c933a659d0ae66e2ec537c4842a1becd5"
     }
   ]
 }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-perrerette-la-lechere",
+  "distanceKm": 3.8,
+  "ascentM": 247,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 551
+    },
+    {
+      "km": 0.3,
+      "elev": 596
+    },
+    {
+      "km": 0.6,
+      "elev": 652
+    },
+    {
+      "km": 0.9,
+      "elev": 711
+    },
+    {
+      "km": 1.2,
+      "elev": 719
+    },
+    {
+      "km": 1.5,
+      "elev": 767
+    },
+    {
+      "km": 1.7,
+      "elev": 802
+    },
+    {
+      "km": 1.9,
+      "elev": 806
+    },
+    {
+      "km": 2,
+      "elev": 800
+    },
+    {
+      "km": 2.3,
+      "elev": 767
+    },
+    {
+      "km": 2.6,
+      "elev": 725
+    },
+    {
+      "km": 2.9,
+      "elev": 710
+    },
+    {
+      "km": 3.2,
+      "elev": 652
+    },
+    {
+      "km": 3.5,
+      "elev": 603
+    },
+    {
+      "km": 3.8,
+      "elev": 554
+    }
+  ]
+}

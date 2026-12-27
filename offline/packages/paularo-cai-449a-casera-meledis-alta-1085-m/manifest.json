@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "paularo-cai-449a-casera-meledis-alta-1085-m",
   "name": "Casera Meledis Alta: 1085 M from .",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:59:46.162Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.636Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 247422,
@@ -233,7 +233,7 @@
       "label": "Casera Meledis Alta: 1085 M from . safety information",
       "url": "safety.json",
       "bytes": 2125,
-      "sha256": "f766e5dcd64b1d0e40587cadb24b2f4d488f45cad2dd971113b8cf5365b3eabf"
+      "sha256": "b2ba82b20d41c2af005aefee43824bd506f351623d51808c5a2671a9ec407ccf"
     }
   ]
 }

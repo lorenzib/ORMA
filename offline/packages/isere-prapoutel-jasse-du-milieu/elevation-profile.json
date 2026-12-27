@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-prapoutel-jasse-du-milieu",
+  "distanceKm": 3.9,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1335
+    },
+    {
+      "km": 0.1,
+      "elev": 1333
+    },
+    {
+      "km": 0.3,
+      "elev": 1357
+    },
+    {
+      "km": 0.6,
+      "elev": 1417
+    },
+    {
+      "km": 0.9,
+      "elev": 1455
+    },
+    {
+      "km": 1.2,
+      "elev": 1477
+    },
+    {
+      "km": 1.5,
+      "elev": 1520
+    },
+    {
+      "km": 1.8,
+      "elev": 1555
+    },
+    {
+      "km": 1.9,
+      "elev": 1573
+    },
+    {
+      "km": 2,
+      "elev": 1567
+    },
+    {
+      "km": 2.3,
+      "elev": 1531
+    },
+    {
+      "km": 2.6,
+      "elev": 1485
+    },
+    {
+      "km": 2.9,
+      "elev": 1458
+    },
+    {
+      "km": 3.2,
+      "elev": 1433
+    },
+    {
+      "km": 3.5,
+      "elev": 1375
+    },
+    {
+      "km": 3.8,
+      "elev": 1335
+    },
+    {
+      "km": 3.9,
+      "elev": 1335
+    }
+  ]
+}

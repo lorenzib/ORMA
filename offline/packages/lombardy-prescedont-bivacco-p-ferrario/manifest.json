@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-prescedont-bivacco-p-ferrario",
   "name": "Bivacco P. Ferrario from Prescedont",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:25:18.193Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.754Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 431958,
+  "packageBytes": 431959,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43017,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bivacco P. Ferrario from Prescedont safety information",
       "url": "safety.json",
-      "bytes": 2075,
-      "sha256": "98f5781b5e4541cb2df4e5b6354ec22bf37ab4290a008e8b4c7f11bacf5b1f4a"
+      "bytes": 2076,
+      "sha256": "a5e5aa39227cf37b124f151cab2dde64f0e647af5067a26ca0cd24206ac34ffb"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cimaschi-quarone-di-sopra",
   "name": "Quarone di Sopra from Cimaschi",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:02.317Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.229Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 582456,
+  "packageBytes": 582383,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.60886,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Quarone di Sopra from Cimaschi safety information",
       "url": "safety.json",
-      "bytes": 1649,
-      "sha256": "bb7d61b7c37f5d88e3e1920d31603c0a14bd548833fa987abf06a59b77a762f4"
+      "bytes": 1576,
+      "sha256": "52089d7f5aa4f32b9054810f8ff9aa6a31def97db97aa922b1cd4fd3b16a2a99"
     }
   ]
 }

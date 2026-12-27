@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Villa Poma, Ceresole Reale, where waymarked path 520 starts": "Villa Poma, Ceresole Reale, dove parte il sentiero 520",
-  "Route map of Alpe Fumanova from Villa Poma: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villa Poma all’Alpe Fumanova: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise lake between smooth rocks and wooded mountains": "Un lago turchese tra rocce levigate e montagne boscose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Villa Poma (Ceresole Reale), at about 1,588 m. The red and white signs for waymarked path 520 start here.": "Parti da Villa Poma (Ceresole Reale), a circa 1.588 m. Qui partono i segnavia bianco-rossi del sentiero 520.",
   "Follow the signs for waymarked path 520 past La Balma and Gran Ciavanna to Alpe Fumanova. Come back the same way.": "Segui i segnavia del sentiero 520 passando per La Balma e Gran Ciavanna fino all’Alpe Fumanova. Torna per la stessa via.",
   "Waymarked path 520 signs at Villa Poma; La Balma; Gran Ciavanna; Alpe Fumanova; back the same way.": "Segnavia del sentiero 520 a Villa Poma; La Balma; Gran Ciavanna; Alpe Fumanova; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Ceresole near Pian della Balma, near the walk": "Il Lago di Ceresole presso Pian della Balma, vicino al percorso"
 });

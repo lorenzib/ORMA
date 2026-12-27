@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "soraga-di-fassa-sat-e639-le-pociace-bivacco-forestale",
   "name": "Le Pociace - Bivacco Forestale from Soraga - Località Pènt",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:32:04.835Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.774Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 500814,
@@ -233,7 +233,7 @@
       "label": "Le Pociace - Bivacco Forestale from Soraga - Località Pènt safety information",
       "url": "safety.json",
       "bytes": 2692,
-      "sha256": "f7b0cd8b92f6eba1d5882f723d8becf43db12b19cab77ce5f8d63d2b5d63477d"
+      "sha256": "55255b7a2ebee9c27e6c567f129d2ecfc2328fe9ac94b3f6fdf8c82657c197c0"
     }
   ]
 }

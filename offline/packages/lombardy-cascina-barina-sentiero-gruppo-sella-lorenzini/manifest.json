@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cascina-barina-sentiero-gruppo-sella-lorenzini",
   "name": "Passo di San Bartolomeo from Cascina Barina",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:43:48.126Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.014Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374057,
+  "packageBytes": 374058,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9169,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di San Bartolomeo from Cascina Barina safety information",
       "url": "safety.json",
-      "bytes": 1777,
-      "sha256": "ccd69ea156f265e5296c608f5b56dae928ea08b87521a7f4ca711b51d20c5c50"
+      "bytes": 1778,
+      "sha256": "100ffee2ff89003a0196139f8d85d7634049c312bb449874bcb7654a8387c139"
     }
   ]
 }

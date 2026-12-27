@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite",
   "name": "Forcella Deona o de Rite from Forcella Cibiana - Rifugio Remauro",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:51:58.195Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.839Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 532465,
+  "packageBytes": 532391,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.37148,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcella Deona o de Rite from Forcella Cibiana - Rifugio Remauro safety information",
       "url": "safety.json",
-      "bytes": 2721,
-      "sha256": "70cf352397fefdae3a009a95895bf1b2f3e79210ca703fb8d10cf4bbc8c991cf"
+      "bytes": 2647,
+      "sha256": "946a606f987348e5431dc70b781b4119bbac6a03ec41304355b1bbf9072e05d5"
     }
   ]
 }

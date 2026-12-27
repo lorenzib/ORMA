@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-guggiate-paum",
   "name": "Paum from Guggiate",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:40:59.723Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.126Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1187891,
+  "packageBytes": 1187818,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9287,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Paum from Guggiate safety information",
       "url": "safety.json",
-      "bytes": 1678,
-      "sha256": "257b34f9d3e9b95a970bdf22d3a3e53cdef995aede51b0a4b4940077e1ece529"
+      "bytes": 1605,
+      "sha256": "8af7904324b3170503e48cc0c4db4c461b36ca428e5df35dcd289a23626964df"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-crocetta-d-orero-colle-di-creto",
   "name": "Crocetta d’Orero to Colle di Creto",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:00:35.237Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.834Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1457893,
@@ -233,7 +233,7 @@
       "label": "Crocetta d’Orero to Colle di Creto safety information",
       "url": "safety.json",
       "bytes": 2399,
-      "sha256": "5d053d877f1a001898bfe0904cf0324f81073badd72f87a0aad775aed1448186"
+      "sha256": "15e0cabfa019ab8b7db491f41dc8fb3d2ade0b84fbce4ce71f388ddbda6aca77"
     }
   ]
 }

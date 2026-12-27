@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-la-parisienne-velleron",
   "name": "La Parisienne woods loop from Velleron",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:04:08.868Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.217Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 584963,
+  "packageBytes": 584964,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.95011,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Parisienne woods loop from Velleron safety information",
       "url": "safety.json",
-      "bytes": 3030,
-      "sha256": "88627d5900a0a72d7b1d77b955e002134d6f035d9906fff0843a43b4caa878c9"
+      "bytes": 3031,
+      "sha256": "47a70eb41175aa5e44ae58d9dc9a6d34aa7798bff43b79650e5b908da9ff415b"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-adrara-san-rocco-bariletti",
   "name": "Bariletti from Adrara San Rocco",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:51:12.168Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.286Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 474982,
+  "packageBytes": 474909,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71145,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bariletti from Adrara San Rocco safety information",
       "url": "safety.json",
-      "bytes": 1698,
-      "sha256": "61a43cb158255dd6b7c1a492bb66901c69e0bc09fe12757a3a844277ce5ef781"
+      "bytes": 1625,
+      "sha256": "f1e7e1f896bcadb21d90f181a0cfb2a82148b7925368ff95f1034b1954d09e70"
     }
   ]
 }

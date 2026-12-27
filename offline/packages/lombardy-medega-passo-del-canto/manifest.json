@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-medega-passo-del-canto",
   "name": "Passo del Canto from Medega",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:50.252Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.505Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 775857,
+  "packageBytes": 775784,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78134,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Canto from Medega safety information",
       "url": "safety.json",
-      "bytes": 1687,
-      "sha256": "8ccac4b6991300d3378249ccef2ce1f8324cd1a6d091ea728c9a522769a1f5d8"
+      "bytes": 1614,
+      "sha256": "7fd4fceccf1bb262a0fa6eb850fdfa9f3cb084d24fe4d27efe94b79199632b51"
     }
   ]
 }

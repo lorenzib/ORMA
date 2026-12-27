@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mairise-libre",
   "name": "Mairise ruins loop from Libre",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:01.851Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.854Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 369458,
@@ -233,7 +233,7 @@
       "label": "Mairise ruins loop from Libre safety information",
       "url": "safety.json",
       "bytes": 3056,
-      "sha256": "27fbf07ac7613e9f0bf9f11c2acaa8b231c6ebd00706a63a32b49dbbb4dffd11"
+      "sha256": "9575668e9663c6d1bf50edca831d683396158590348ebbd3123ce77da6a48376"
     }
   ]
 }

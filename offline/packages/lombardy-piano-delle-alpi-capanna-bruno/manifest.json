@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piano-delle-alpi-capanna-bruno",
   "name": "Capanna Bruno from Piano delle Alpi",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:06:40.539Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.871Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1301178,
@@ -233,7 +233,7 @@
       "label": "Capanna Bruno from Piano delle Alpi safety information",
       "url": "safety.json",
       "bytes": 2043,
-      "sha256": "b9bcf4baad35dac32798fd796a6ec28137876cd15d882695ee8c7e63d9c01bc7"
+      "sha256": "8b375e9a25e5008fcf0265d66311ef88da33aeaf1a601fcde6a281ac585d67e4"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "ovindoli-osmcai-11d-pizzo-di-ovindoli",
   "name": "Anello Pizzo di Ovindoli from San Potito",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:23:25.733Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.489Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 305731,
@@ -233,7 +233,7 @@
       "label": "Anello Pizzo di Ovindoli from San Potito safety information",
       "url": "safety.json",
       "bytes": 2394,
-      "sha256": "b8a00ab3651e22de3e963e7c505ce0a13e46bf1e0ff53e7134ea012e1f11a5c8"
+      "sha256": "388382cc1f3768e0a93846775bdf05ea2a78478fd72b481ec05eee06bf05b8fd"
     }
   ]
 }

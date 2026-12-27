@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-erbanno-prat-de-sura",
   "name": "Prat de Sura from Erbanno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:44:00.230Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.651Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 501487,
+  "packageBytes": 501414,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89217,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prat de Sura from Erbanno safety information",
       "url": "safety.json",
-      "bytes": 1757,
-      "sha256": "acde987d80ecea849da19850947ee3cdb9245ab688db45d186af7161fd9d7f9c"
+      "bytes": 1684,
+      "sha256": "d35c71fb957225b59cc27adb6b75c72fa4d586bba129677ac24ea32344060695"
     }
   ]
 }

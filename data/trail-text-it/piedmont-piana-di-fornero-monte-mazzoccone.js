@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Piana di Fornero, Valstrona, where waymarked path Z03 starts": "Piana di Fornero, Valstrona, dove parte il sentiero Z03",
-  "Route map of Monte Mazzoccone from Piana di Fornero: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Piana di Fornero al Monte Mazzoccone: il tracciato e la salita, disegnati da ORMA",
+  "A wooded mountain in late autumn colours, with a higher ridge behind.": "Una montagna boscosa nei colori del tardo autunno, con una cresta più alta sullo sfondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Piana di Fornero (Valstrona), at about 594 m; there is a car park. The red and white signs for waymarked path Z03 start here.": "Parti dalla Piana di Fornero (Valstrona), a circa 594 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero Z03.",
   "Follow the signs for waymarked path Z03 past Colle di Stobj to Monte Mazzoccone. Come back the same way.": "Segui i segnavia del sentiero Z03 passando per Colle di Stobj fino al Monte Mazzoccone. Torna per la stessa via.",
   "Waymarked path Z03 signs at Piana di Fornero; Colle di Stobj; Monte Mazzoccone; back the same way.": "Segnavia del sentiero Z03 alla Piana di Fornero; Colle di Stobj; Monte Mazzoccone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summit and slopes of Monte Mazzoccone, which the walk reaches": "La cima e i versanti del Monte Mazzoccone, raggiunto dal percorso"
 });

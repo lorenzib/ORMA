@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vedeseta-madonna-della-neve",
   "name": "Madonna della neve from Vedeseta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:08:16.164Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.385Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 414828,
+  "packageBytes": 414829,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88811,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Madonna della neve from Vedeseta safety information",
       "url": "safety.json",
-      "bytes": 1650,
-      "sha256": "f6fa8f4d9907200f0dba969f24193079c0cc49602a74f0d0ba3da30e6ad98ad6"
+      "bytes": 1651,
+      "sha256": "42db6fc794e8e53d987d0867f6f22d017eaebd166c2a9caee68f88d14c781acd"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-narozz-culcinera",
   "name": "Culcinera from Fornaci Villa",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.930Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.302Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 593258,
+  "packageBytes": 593185,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82943,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Culcinera from Fornaci Villa safety information",
       "url": "safety.json",
-      "bytes": 1749,
-      "sha256": "f444b7726146d79f7f908ac957b85b410de207aed47a5902d7aa6719316c3c58"
+      "bytes": 1676,
+      "sha256": "2c598f3ceb5625af5fdfc8f493943ec87cb3871a15e80c4ed55417a56f6a2c68"
     }
   ]
 }

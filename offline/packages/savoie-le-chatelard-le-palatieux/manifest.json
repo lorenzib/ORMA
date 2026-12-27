@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-chatelard-le-palatieux",
   "name": "Le Palatieux from Le Châtelard",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:24:49.028Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.818Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 361418,
+  "packageBytes": 361345,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66382,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Palatieux from Le Châtelard safety information",
       "url": "safety.json",
-      "bytes": 1740,
-      "sha256": "fb527319b5506b2a029546df15dfc851071a365ec6794904e5177e88771f13a0"
+      "bytes": 1667,
+      "sha256": "adf72fc7882baaf363aa45ff92874d68a383e7d21a953252479b72b0a4e1a8d1"
     }
   ]
 }

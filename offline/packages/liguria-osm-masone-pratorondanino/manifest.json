@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-masone-pratorondanino",
   "name": "Masone to Pratorondanino",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:10:46.490Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.937Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 832103,
@@ -233,7 +233,7 @@
       "label": "Masone to Pratorondanino safety information",
       "url": "safety.json",
       "bytes": 1548,
-      "sha256": "543b2f381e8d8d7b321810396c4b5d1ec7e5dfb62d46927d5dc180ce4a587398"
+      "sha256": "8ebe806e97e918008443dce3220891245a20206db0a987f1325977aaf90bfcc4"
     }
   ]
 }

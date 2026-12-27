@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-belvedere-de-treguier-moustiers-sainte-marie",
   "name": "Belvédère de Tréguier from Moustiers-Sainte-Marie",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:04:28.842Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.604Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 482987,
@@ -233,7 +233,7 @@
       "label": "Belvédère de Tréguier from Moustiers-Sainte-Marie safety information",
       "url": "safety.json",
       "bytes": 2956,
-      "sha256": "71370fcc6e42ecd0edb4d75df897154b76ef8a3c8815527d700dc5ffdbe90c55"
+      "sha256": "915bf467efa9c7a8347a35e87b643462411e4a70eb58709fb052259ec8483834"
     }
   ]
 }

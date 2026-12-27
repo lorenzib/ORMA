@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-montemaggio-martellona",
   "name": "Montemaggio to Martellona",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:00.178Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.499Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 613703,
@@ -233,7 +233,7 @@
       "label": "Montemaggio to Martellona safety information",
       "url": "safety.json",
       "bytes": 2341,
-      "sha256": "d2718fb907ffe75458da3aa28eb8701dcfe5fc23d3daed8f9939cc35d1cef55d"
+      "sha256": "c368b364e0a8861a5a257415592f2505506e29f22ba5f2818a0bf5d46b798670"
     }
   ]
 }

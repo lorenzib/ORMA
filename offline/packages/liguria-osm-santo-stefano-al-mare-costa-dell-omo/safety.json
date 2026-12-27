@@ -10,7 +10,7 @@
     "highestPointM": 389,
     "expectedDuration": "4 h",
     "difficulty": "Hard",
-    "shadePercent": 50
+    "shadePercent": 34
   },
   "trailhead": {
     "lat": 43.838962,
@@ -21,6 +21,7 @@
   "cautions": [
     "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +45,7 @@
     "Santo Stefano al Mare to Costa dell’Omo": "Da Santo Stefano al Mare alla Costa dell’Omo",
     "Santo Stefano al Mare, where path 215C starts": "Santo Stefano al Mare, dove parte il sentiero 215C",
     "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
-    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto."
+    "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

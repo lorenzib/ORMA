@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cambreceir-di-sotto-mot",
   "name": "Mot from Cambreceir di sotto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:43.131Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.557Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 278165,
+  "packageBytes": 278166,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42442,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mot from Cambreceir di sotto safety information",
       "url": "safety.json",
-      "bytes": 1733,
-      "sha256": "db320ec00147a1f0294d9eb335a0cb615a383bdac9a1284c3c1b05d680f82979"
+      "bytes": 1734,
+      "sha256": "0cd93d07ed24126edd17f06a045dd1105adc23ec4e0cc8efbf7042303c28382b"
     }
   ]
 }

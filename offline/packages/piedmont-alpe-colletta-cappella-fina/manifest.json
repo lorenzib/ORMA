@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-colletta-cappella-fina",
   "name": "Alpe Colletta to the path P02 junction below Monte Todum",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.206Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.243Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 365713,
+  "packageBytes": 365714,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98093,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Colletta to the path P02 junction below Monte Todum safety information",
       "url": "safety.json",
-      "bytes": 1754,
-      "sha256": "3cdc0754e3e09fef420d3c9548d07eea46800258252c39e8655524ddbd956695"
+      "bytes": 1755,
+      "sha256": "f96097d82211d65f6ae31ca3ae1a343f94ea4706cfee45cf16c57844e8860fc4"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-candalino-colletta-dei-corni",
   "name": "Colletta dei Corni from Candalino",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:46:01.429Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.808Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 394143,
+  "packageBytes": 394070,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85654,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colletta dei Corni from Candalino safety information",
       "url": "safety.json",
-      "bytes": 1724,
-      "sha256": "ba811cf49b3abb2a69b179847017cbdfc7754bc83323e82b82cb90df3cff9fc0"
+      "bytes": 1651,
+      "sha256": "77b97ae53daa319810e2115474090a83d33ee86012058aa8a1b035f10d52a46c"
     }
   ]
 }

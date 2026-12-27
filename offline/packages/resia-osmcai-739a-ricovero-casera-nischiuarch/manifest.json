@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "resia-osmcai-739a-ricovero-casera-nischiuarch",
   "name": "Ricovero Casera Nischiuarch from Casere Taptomalicucon",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:56:37.768Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.320Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 468439,
@@ -233,7 +233,7 @@
       "label": "Ricovero Casera Nischiuarch from Casere Taptomalicucon safety information",
       "url": "safety.json",
       "bytes": 2633,
-      "sha256": "01b918c7b1cf78082f8862693af62296b0811aed5b8e5a3096a2773a4f168eda"
+      "sha256": "e6b1fa41d57daefbc26bd537a1501ffa8666647474404326b33b0ba64b8e8cd3"
     }
   ]
 }

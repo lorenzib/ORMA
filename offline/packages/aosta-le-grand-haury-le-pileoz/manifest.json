@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-le-grand-haury-le-pileoz",
   "name": "Le Piléoz from Le Grand-Haury",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:33:00.672Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.463Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 547199,
+  "packageBytes": 547200,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.67258,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Piléoz from Le Grand-Haury safety information",
       "url": "safety.json",
-      "bytes": 2226,
-      "sha256": "189282d61cca823443364abe344b9f14dde3d8794c1e287af75a8c6ccefaae9c"
+      "bytes": 2227,
+      "sha256": "abeac0a8b9912efc027651e986f6110023841e2c8abd07e4553a537730fa0f90"
     }
   ]
 }

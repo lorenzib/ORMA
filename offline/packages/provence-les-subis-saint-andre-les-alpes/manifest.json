@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-les-subis-saint-andre-les-alpes",
   "name": "Les Subis loop from Saint-André-les-Alpes",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:07:43.060Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.650Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 630813,
@@ -233,7 +233,7 @@
       "label": "Les Subis loop from Saint-André-les-Alpes safety information",
       "url": "safety.json",
       "bytes": 2381,
-      "sha256": "cc1eba9fd9198e7599ddce1c793775875c09889194df6aa6c531ed439867db1e"
+      "sha256": "cfbbac7150a164180dfd856fcdaaecb9b58f1afcdad74a74bd083320ab6edacb"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-castello-di-valenzano-il-casotto",
   "name": "Castello di Valenzano to Il Casotto",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:38:08.270Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.637Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 306015,
@@ -233,7 +233,7 @@
       "label": "Castello di Valenzano to Il Casotto safety information",
       "url": "safety.json",
       "bytes": 1642,
-      "sha256": "3762c5133e3147e91f31c203d8a70cdc211fc5cfddfcab995c08d862526e76a5"
+      "sha256": "9e3eeca365c61721b9f6dfecb8740ddf23458e2bff983310f2b4f6a8bb545645"
     }
   ]
 }

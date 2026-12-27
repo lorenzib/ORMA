@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Malciaussia, Usseglio, where CAI path 116 starts": "Malciaussia, Usseglio, dove parte il sentiero CAI 116",
-  "Route map of Pian Sulè from Malciaussia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Malciaussia al Pian Sulè: il tracciato e la salita, disegnati da ORMA",
+  "A blue-green mountain lake below green slopes and snowy peaks": "Un lago di montagna verde-azzurro sotto pendii verdi e cime innevate",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Malciaussia (Usseglio), at about 1,798 m. The red and white signs for CAI path 116 start here.": "Parti da Malciaussia (Usseglio), a circa 1.798 m. Qui partono i segnavia bianco-rossi del sentiero CAI 116.",
   "Follow the signs for CAI path 116 past Lago di Malciaussia to Pian Sulè. Come back the same way.": "Segui i segnavia del sentiero CAI 116 passando per Lago di Malciaussia fino al Pian Sulè. Torna per la stessa via.",
   "CAI path 116 signs at Malciaussia; Lago di Malciaussia; Pian Sulè; back the same way.": "Segnavia del sentiero CAI 116 a Malciaussia; Lago di Malciaussia; Pian Sulè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Malciaussia in May, near the walk": "Il Lago di Malciaussia a maggio, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-di-colonno-alpe-di-sala",
   "name": "Alpe di Sala from Alpe di Colonno",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T05:53:15.332Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.898Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 386186,
+  "packageBytes": 386187,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97472,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe di Sala from Alpe di Colonno safety information",
       "url": "safety.json",
-      "bytes": 1740,
-      "sha256": "a585a37ed2b0bb89b0217b8f2b61b768c8bebb44d1352b5f7055aa51bb75bd5b"
+      "bytes": 1741,
+      "sha256": "ff399afccd39294287c408733b3bb48728eb84befcb95cb2f2d58e5f13f8f664"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cervara-di-roma-osmcai-663-campaegli",
+  "distanceKm": 10.3,
+  "ascentM": 273,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1410
+    },
+    {
+      "km": 0.8,
+      "elev": 1426
+    },
+    {
+      "km": 1.6,
+      "elev": 1379
+    },
+    {
+      "km": 2.4,
+      "elev": 1443
+    },
+    {
+      "km": 3.2,
+      "elev": 1440
+    },
+    {
+      "km": 3.9,
+      "elev": 1431
+    },
+    {
+      "km": 4.7,
+      "elev": 1417
+    },
+    {
+      "km": 5.5,
+      "elev": 1449
+    },
+    {
+      "km": 6.2,
+      "elev": 1463
+    },
+    {
+      "km": 6.7,
+      "elev": 1509
+    },
+    {
+      "km": 7,
+      "elev": 1499
+    },
+    {
+      "km": 7.7,
+      "elev": 1435
+    },
+    {
+      "km": 8.5,
+      "elev": 1392
+    },
+    {
+      "km": 9.3,
+      "elev": 1417
+    },
+    {
+      "km": 10.1,
+      "elev": 1415
+    },
+    {
+      "km": 10.3,
+      "elev": 1410
+    }
+  ]
+}

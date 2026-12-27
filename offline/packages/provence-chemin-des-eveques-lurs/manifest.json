@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chemin-des-eveques-lurs",
   "name": "Chemin des Évêques and Roman bridge loop from Lurs",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:01.503Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.079Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 611176,
@@ -233,7 +233,7 @@
       "label": "Chemin des Évêques and Roman bridge loop from Lurs safety information",
       "url": "safety.json",
       "bytes": 2818,
-      "sha256": "eabdd1999ca27e964557e2c9db14e568c910425c95c6804866485adbafddcd18"
+      "sha256": "d8db3e144f603233322ae37dc2ae95e9e967bfaa928c1450d49cdeffb48ec2f6"
     }
   ]
 }

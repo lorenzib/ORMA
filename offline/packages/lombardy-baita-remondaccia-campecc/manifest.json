@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baita-remondaccia-campecc",
   "name": "Campecc from Baita Remondaccia",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:09:57.747Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.610Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 380713,
+  "packageBytes": 380714,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.42898,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Campecc from Baita Remondaccia safety information",
       "url": "safety.json",
-      "bytes": 2051,
-      "sha256": "4eefadf43725ade31db9c279ed0bcd323553a7da7eea9e86f074de5d757b6897"
+      "bytes": 2052,
+      "sha256": "c7286da0638d110a1535dde53c25fe3ae40bfec16614f14a634e61eee0c63182"
     }
   ]
 }

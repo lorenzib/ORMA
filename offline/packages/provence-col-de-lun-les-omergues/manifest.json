@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-lun-les-omergues",
   "name": "Col de Lun and Piedblacun loop from Montfroc",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:51.321Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.239Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 388023,
@@ -233,7 +233,7 @@
       "label": "Col de Lun and Piedblacun loop from Montfroc safety information",
       "url": "safety.json",
       "bytes": 2884,
-      "sha256": "27e56a87e458189199a8825b69bb39b0ec97145d926e10696c87fbfa9b8d9175"
+      "sha256": "42bb4041647fbec0be2ef545fa3a0a2a09992c5224f6912f53a72666be68c465"
     }
   ]
 }

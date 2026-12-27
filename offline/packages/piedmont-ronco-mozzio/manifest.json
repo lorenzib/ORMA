@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ronco-mozzio",
   "name": "Mozzio from Ronco",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:46:10.639Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.785Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1519397,
+  "packageBytes": 1519323,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.11501,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mozzio from Ronco safety information",
       "url": "safety.json",
-      "bytes": 1923,
-      "sha256": "67684edb11ad3fe98ef9fca936287a10e0f300d1a32bf7c2e45944b567c7c039"
+      "bytes": 1849,
+      "sha256": "5ffb8ab9d612a3a7324937d58dcb7a4f377d8ee664524035312dcc10df6fea99"
     }
   ]
 }

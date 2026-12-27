@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mapello-monte-canto",
   "name": "Monte Canto from Mapello",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T16:15:00.196Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.178Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1645656,
+  "packageBytes": 1645582,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69957,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Canto from Mapello safety information",
       "url": "safety.json",
-      "bytes": 1992,
-      "sha256": "8b90c4c92885933b433ba8aaec079be5db680a08d86ddc7f2283276f76a70f3a"
+      "bytes": 1918,
+      "sha256": "baa2925c605e87fb4abf315dc60297306afa142bd88aa7feb1ef3babb8144dfe"
     }
   ]
 }

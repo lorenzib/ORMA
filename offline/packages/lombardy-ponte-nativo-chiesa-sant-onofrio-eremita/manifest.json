@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita",
   "name": "Chiesa Sant'Onofrio Eremita from Ponte Nativo",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:35:41.734Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.154Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 957146,
+  "packageBytes": 957073,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90593,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa Sant'Onofrio Eremita from Ponte Nativo safety information",
       "url": "safety.json",
-      "bytes": 1764,
-      "sha256": "8205f7db52b0627071472fa8f78257ca9282a5e0ffbce89945322de7157b2a1e"
+      "bytes": 1691,
+      "sha256": "8c76df4e5d341542e28e85dfcea9489ce4e82cedf788c457282f54fd36f96014"
     }
   ]
 }

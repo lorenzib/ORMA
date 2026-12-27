@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Garessio 2000, Garessio, where waymarked path A38A starts": "Garessio 2000, Garessio, dove parte il sentiero A38A",
-  "Route map of Monte Berlino from Garessio 2000: its line and its climb, drawn by ORMA": "Mappa del percorso Da Garessio 2000 al Monte Berlino: il tracciato e la salita, disegnati da ORMA",
+  "Green wooded mountains and grassy pistes under a blue sky with white clouds": "Montagne boscose e piste erbose sotto un cielo azzurro con nuvole bianche",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Garessio 2000 (Garessio), at about 1,379 m. The red and white signs for waymarked path A38A start here.": "Parti da Garessio 2000 (Garessio), a circa 1.379 m. Qui partono i segnavia bianco-rossi del sentiero A38A.",
   "Follow the signs for waymarked path A38A past Colla di Casotto to Monte Berlino. Come back the same way.": "Segui i segnavia del sentiero A38A passando per Colla di Casotto fino al Monte Berlino. Torna per la stessa via.",
   "Waymarked path A38A signs at Garessio 2000; Colla di Casotto; Monte Berlino; back the same way.": "Segnavia del sentiero A38A a Garessio 2000; Colla di Casotto; Monte Berlino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The mountains and summer ski slopes of Garessio 2000, near the walk": "Le montagne e le piste estive di Garessio 2000, vicino al percorso"
 });

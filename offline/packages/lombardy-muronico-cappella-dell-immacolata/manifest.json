@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-muronico-cappella-dell-immacolata",
   "name": "Cappella dell'Immacolata from Muronico",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:34:46.621Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.125Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 588459,
+  "packageBytes": 588386,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94138,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella dell'Immacolata from Muronico safety information",
       "url": "safety.json",
-      "bytes": 1733,
-      "sha256": "b38f86044d5e623b4d75ecbc343c876a83bae913b0157f3f750d032711b2ba94"
+      "bytes": 1660,
+      "sha256": "538f79fce8a6c48adf0986560dfd7ed219cb7efdda6cb1f2a9a6076bafae72ba"
     }
   ]
 }

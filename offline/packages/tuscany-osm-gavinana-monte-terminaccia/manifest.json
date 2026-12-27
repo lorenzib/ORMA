@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-gavinana-monte-terminaccia",
   "name": "Gavinana to Monte Terminaccia",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:47.542Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.682Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 368654,
@@ -233,7 +233,7 @@
       "label": "Gavinana to Monte Terminaccia safety information",
       "url": "safety.json",
       "bytes": 2034,
-      "sha256": "170bcca391eec36af86417836a290d75f891621e3f8785294b0655916d999abe"
+      "sha256": "23993565eb711573cb4aa213352208819694197b70b269fd7d7e081f8897eea7"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-prim-alpe-rifugio-sec-marisa-consigliere",
   "name": "Rifugio SEC Marisa Consigliere from Prim'Alpe",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:07.743Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.527Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 255665,
+  "packageBytes": 255666,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83594,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio SEC Marisa Consigliere from Prim'Alpe safety information",
       "url": "safety.json",
-      "bytes": 1711,
-      "sha256": "1683b26a26b53955bd60593f41702079b1f4b75e7fed3ef72f101559ad544bf8"
+      "bytes": 1712,
+      "sha256": "0fde7fcec293f82a1c25f70becc60dc0b980ba58cd519a3b8ced752f1d06f3be"
     }
   ]
 }

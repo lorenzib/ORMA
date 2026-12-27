@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "capriana-sat-e482-malga-monte-corno",
   "name": "Malga Monte Corno from Capriana - Chiesa",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:48:23.326Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.724Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 951689,
@@ -233,7 +233,7 @@
       "label": "Malga Monte Corno from Capriana - Chiesa safety information",
       "url": "safety.json",
       "bytes": 3833,
-      "sha256": "0c0e4b90dacb9aaaafcadb79f97bfbe353129a3503bd9e8c83ddf75cc1ed9330"
+      "sha256": "fe0183b68654155b532e3da0392b1bfbff3a3bf0b5efd6788e491dd18b0702b6"
     }
   ]
 }

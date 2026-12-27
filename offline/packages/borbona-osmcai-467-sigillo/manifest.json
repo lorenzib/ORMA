@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "borbona-osmcai-467-sigillo",
   "name": "Vallemare from Sigillo",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.452Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.997Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 598382,
@@ -233,7 +233,7 @@
       "label": "Vallemare from Sigillo safety information",
       "url": "safety.json",
       "bytes": 2321,
-      "sha256": "1c1ec4e9020ba0c479ab189a60e7b6aa05e1c40158209a5f5e6df7a3382e9735"
+      "sha256": "61e96133f95f47c9187fb8f517e42b37df537ce388ecd3cd12c2f335843df877"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-grou-de-bane-banon",
   "name": "Grou de Bane loop from Banon",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:06:00.189Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.366Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 506780,
@@ -233,7 +233,7 @@
       "label": "Grou de Bane loop from Banon safety information",
       "url": "safety.json",
       "bytes": 2561,
-      "sha256": "7d09c6c7a42cf6847b3de2e5182cd7ccf5f99c6eddf630a89a5bcca36d99045b"
+      "sha256": "39f5095d017b182ad1c8171a15b7e8e0f422ae5bc3c0627bfebaeda508971285"
     }
   ]
 }

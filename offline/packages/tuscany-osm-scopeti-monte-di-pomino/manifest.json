@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-scopeti-monte-di-pomino",
   "name": "Scopeti to Monte di Pomino",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:59:19.299Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.647Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 611290,
@@ -233,7 +233,7 @@
       "label": "Scopeti to Monte di Pomino safety information",
       "url": "safety.json",
       "bytes": 1578,
-      "sha256": "55a9bb2c66956732863f33627d20bc311918571b2653da02f58e869fe183c4ac"
+      "sha256": "53ec678cb7ad72bdd292f2fcdd562d2b263eccfbd923564a044e3e969ec3daa1"
     }
   ]
 }

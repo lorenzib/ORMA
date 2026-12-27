@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bossare-loop",
   "name": "Bossarè loop",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:17:22.007Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.916Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 283374,
@@ -233,7 +233,7 @@
       "label": "Bossarè loop safety information",
       "url": "safety.json",
       "bytes": 1705,
-      "sha256": "9e87ac4cb18c43deb67d77bbca89dc58f066b9b1fe0505ac64424cb3e3f292cf"
+      "sha256": "8ad8f9a84629633c469926a172cfe4463ab46e7a718b67c47062d6055c585ebd"
     }
   ]
 }

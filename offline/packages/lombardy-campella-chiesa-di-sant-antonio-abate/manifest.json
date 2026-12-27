@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-campella-chiesa-di-sant-antonio-abate",
   "name": "Chiesa di Sant'Antonio Abate from Campella",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:48:18.813Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.826Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 478761,
+  "packageBytes": 478762,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87744,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Antonio Abate from Campella safety information",
       "url": "safety.json",
-      "bytes": 1658,
-      "sha256": "d96fdb1240c6276412468884b4cc2d8405a307236347263002f12941785af1c8"
+      "bytes": 1659,
+      "sha256": "96ac1879c8ef5aaae9a7c7f8423c6df06c7be004ec2166e786d6aee162f26679"
     }
   ]
 }

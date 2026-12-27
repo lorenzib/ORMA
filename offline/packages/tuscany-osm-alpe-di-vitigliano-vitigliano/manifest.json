@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-alpe-di-vitigliano-vitigliano",
   "name": "Vitigliano to Alpe di Vitigliano",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T21:33:32.616Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:10.804Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 587060,
@@ -233,7 +233,7 @@
       "label": "Vitigliano to Alpe di Vitigliano safety information",
       "url": "safety.json",
       "bytes": 1767,
-      "sha256": "58d4900e80e5cd89d0d527c14490faae8d020f77bd3b2bca685f909c1df4b6e0"
+      "sha256": "f416782775941725af33d069169de14e4f51b167e95010e39a8ad8c1f0db9b9f"
     }
   ]
 }

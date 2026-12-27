@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-comenduno-ganda",
   "name": "Ganda from Comenduno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:56.906Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.515Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 985180,
+  "packageBytes": 985107,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76566,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ganda from Comenduno safety information",
       "url": "safety.json",
-      "bytes": 1699,
-      "sha256": "710d4cd600b9b91d4d6c798f2788afc399cb9e7719b606f54c796439bc6a46f0"
+      "bytes": 1626,
+      "sha256": "b6b4d6b8c21be2dbe832e09d68dab6f8f2c236eef728d35fdb7b1045740bd663"
     }
   ]
 }

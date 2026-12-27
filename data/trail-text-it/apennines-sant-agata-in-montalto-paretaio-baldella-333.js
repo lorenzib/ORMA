@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Sant'Agata in Montalto, Premilcuore, where waymarked path 333 starts": "Sant'Agata in Montalto, Premilcuore, dove parte il sentiero 333",
-  "Route map of Paretaio Baldella from Sant'Agata in Montalto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sant'Agata in Montalto a Paretaio Baldella: il tracciato e la salita, disegnati da ORMA",
+  "Rough meadows, shrubs and woods around a small pool": "Prati, cespugli e boschi intorno a una piccola pozza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Sant'Agata in Montalto (Premilcuore), at about 581 m. The red and white signs for waymarked path 333 start here.": "Parti da Sant'Agata in Montalto (Premilcuore), a circa 581 m. Qui partono i segnavia bianco-rossi del sentiero 333.",
   "Follow the signs for waymarked path 333 to Paretaio Baldella. Come back the same way.": "Segui i segnavia del sentiero 333 fino a Paretaio Baldella. Torna per la stessa via.",
   "Waymarked path 333 signs at Sant'Agata in Montalto; Paretaio Baldella; back the same way.": "Segnavia del sentiero 333 a Sant'Agata in Montalto; Paretaio Baldella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The countryside at Baldella, near the walk": "La campagna di Baldella, vicino al percorso"
 });

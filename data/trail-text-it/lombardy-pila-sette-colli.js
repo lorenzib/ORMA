@@ -1,7 +1,7 @@
 // lombardy-pila-sette-colli in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path Q05 from Pila along through the woods to Sette Colli, and back the same way": "il sentiero Q05 da Pila nel bosco fino a Sette Colli, e ritorno per la stessa via",
-  "Waymarked path Q05 from Pila along through the woods to Sette Colli, and back the same way: 2.6 km there and back with 88 m of climb, about 0 h 55.": "Il sentiero Q05 da Pila nel bosco fino a Sette Colli, e ritorno per la stessa via: 2,6 km andata e ritorno con 88 m di dislivello, circa 0 h 55.",
+  "waymarked path Q05 from Pila through the woods to Sette Colli, and back the same way": "il sentiero Q05 da Pila nel bosco fino a Sette Colli, e ritorno per la stessa via",
+  "Waymarked path Q05 from Pila through the woods to Sette Colli, and back the same way: 2.6 km there and back with 88 m of climb, about 0 h 55.": "Il sentiero Q05 da Pila nel bosco fino a Sette Colli, e ritorno per la stessa via: 2,6 km andata e ritorno con 88 m di dislivello, circa 0 h 55.",
   "Start at Pila: 1.3 km and about 88 m up to Sette Colli, then the same way back, about 0 h 55 in all, measured by ORMA. Part shaded, part open.": "Parti da Pila: 1,3 km e circa 88 m di salita fino a Sette Colli, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

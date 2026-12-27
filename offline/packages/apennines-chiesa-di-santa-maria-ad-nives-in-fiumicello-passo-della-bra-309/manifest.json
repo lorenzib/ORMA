@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-di-santa-maria-ad-nives-in-fiumicello-passo-della-bra-309",
   "name": "Passo della Braccina from Chiesa di Santa Maria Ad Nives in Fiumicello",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T14:46:10.955Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.971Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 432243,
+  "packageBytes": 432170,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.91795,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo della Braccina from Chiesa di Santa Maria Ad Nives in Fiumicello safety information",
       "url": "safety.json",
-      "bytes": 2246,
-      "sha256": "7f53176ebe87b14e15822d3828b9a9d4e9c76fba70a4c2ca4535f5859c3b5e90"
+      "bytes": 2173,
+      "sha256": "02b2a3f209d00fdde6b91df8f3ea50d532774f15cbbef563158d20edff5a99bc"
     }
   ]
 }

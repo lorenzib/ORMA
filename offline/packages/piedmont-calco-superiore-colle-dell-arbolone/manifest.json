@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-calco-superiore-colle-dell-arbolone",
   "name": "Colle dell'Arbolone from Calco Superiore",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:58.254Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.695Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 261860,
+  "packageBytes": 261787,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72951,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle dell'Arbolone from Calco Superiore safety information",
       "url": "safety.json",
-      "bytes": 1799,
-      "sha256": "659cce8fed5f36e90023c2f6a11711605b8fbb5867d1c38ec2c642d657fa8d86"
+      "bytes": 1726,
+      "sha256": "493aab821e6f04e9ad63b75ffc104e984d9ef34408b05fda9c451c684ba782a3"
     }
   ]
 }

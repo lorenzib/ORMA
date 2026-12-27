@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-maresca-maceglia",
   "name": "Maresca to Maceglia",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:31.820Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.368Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 801949,
@@ -233,7 +233,7 @@
       "label": "Maresca to Maceglia safety information",
       "url": "safety.json",
       "bytes": 1997,
-      "sha256": "0a36f6c9382d376ce9d713b669ab31dfb11bdc8a4490913c12b6d7a32ddd5b34"
+      "sha256": "bc4b2c84a1ad652365bf976c50df585f821b85b60c7098c49744282751590879"
     }
   ]
 }

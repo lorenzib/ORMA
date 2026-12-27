@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-albavilla-rifugio-bolettone",
   "name": "Rifugio Bolettone from Albavilla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:11:30.850Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.525Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1095180,
+  "packageBytes": 1095181,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79976,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Bolettone from Albavilla safety information",
       "url": "safety.json",
-      "bytes": 1956,
-      "sha256": "1528a63b7e9c7e697bf46c8ce8dbd604efb7346dbfc29d87b138070c6d689f44"
+      "bytes": 1957,
+      "sha256": "2d09680cdc3e72496af9e12cbdb5f1f730fd726d456aca0e4bf9c5abaa352ec2"
     }
   ]
 }

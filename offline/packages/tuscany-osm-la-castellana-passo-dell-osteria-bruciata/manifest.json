@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-la-castellana-passo-dell-osteria-bruciata",
   "name": "La Castellana to Passo dell’Osteria Bruciata",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:41.991Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.934Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 479119,
@@ -233,7 +233,7 @@
       "label": "La Castellana to Passo dell’Osteria Bruciata safety information",
       "url": "safety.json",
       "bytes": 1650,
-      "sha256": "254e9ac9a1369ce3071d243f15aa50396f5e52b77d13ffd780071d447858f74f"
+      "sha256": "34b8a4f0915fbb1facee33a6bcec82f76dc66fb7954a4b9974c537749ad95d3d"
     }
   ]
 }

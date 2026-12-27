@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "amatrice-osmcai-381e-santa-giusta",
   "name": "Santa Giusta from Conche",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:51:55.886Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.032Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 232368,
+  "packageBytes": 231998,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.63476,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santa Giusta from Conche safety information",
       "url": "safety.json",
-      "bytes": 2013,
-      "sha256": "fd410a7a6d1e2275187ad486b7ba5a3aaa3cbdef00b1fcf11ac4bf3c2b26bb15"
+      "bytes": 1643,
+      "sha256": "641cf69b6e0ab33e9d6932e41e1959ad7b448587788675f68e10c8b90b4101c9"
     }
   ]
 }

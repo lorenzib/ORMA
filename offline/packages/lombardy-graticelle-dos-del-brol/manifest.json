@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-graticelle-dos-del-brol",
   "name": "Dos del Brol from Graticelle",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:39:19.773Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.520Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 714187,
+  "packageBytes": 714188,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79972,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Dos del Brol from Graticelle safety information",
       "url": "safety.json",
-      "bytes": 2035,
-      "sha256": "3423ede5deaf6294962c3702f3f7863129a5e2fafb30731f95f6f92f938660e9"
+      "bytes": 2036,
+      "sha256": "34aa19472c83c7b37c36d6121815625c66bfd8bf3da8ad3e5cf2e2947587c9f5"
     }
   ]
 }

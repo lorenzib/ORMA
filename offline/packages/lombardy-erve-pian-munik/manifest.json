@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-erve-pian-munik",
   "name": "Pian Munik from Erve",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:36:52.131Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.595Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 397195,
+  "packageBytes": 397196,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81612,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pian Munik from Erve safety information",
       "url": "safety.json",
-      "bytes": 1907,
-      "sha256": "39442b6d83936ca0835b4f9724db88cf37305c0b8533f9d46fc1ec400791d6cb"
+      "bytes": 1908,
+      "sha256": "20a7f4da93e4e126d912c2d9ecb9059192d975f6d8192bb6cb18e4ff555908a6"
     }
   ]
 }

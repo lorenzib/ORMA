@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-civiglio-santuario-di-santa-rita",
   "name": "Santuario di Santa Rita from Civiglio",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:49.893Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.220Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 539519,
+  "packageBytes": 539446,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80792,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santuario di Santa Rita from Civiglio safety information",
       "url": "safety.json",
-      "bytes": 1722,
-      "sha256": "8d2b731341947b4657829cbbb6cc69e2f29cd6fcc3c8d4984a38ff8118657931"
+      "bytes": 1649,
+      "sha256": "aece70fb51b00dddb133ffc8df9290f8a9bf9b47a8914f51932e77068445ba48"
     }
   ]
 }

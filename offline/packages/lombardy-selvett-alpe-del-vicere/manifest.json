@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-selvett-alpe-del-vicere",
   "name": "Alpe del Vicerè from Selvett",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:27:46.633Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.727Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 310537,
+  "packageBytes": 310464,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81512,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe del Vicerè from Selvett safety information",
       "url": "safety.json",
-      "bytes": 1733,
-      "sha256": "6acce4310dd9a79a177762885f32f39d1798fe69e8df7bb4b5ecb34768d33ed3"
+      "bytes": 1660,
+      "sha256": "cc7951fa336fea4783a42c98c5d6e6e10fbc8073510e39bdfa0c372fe2a7ae2d"
     }
   ]
 }

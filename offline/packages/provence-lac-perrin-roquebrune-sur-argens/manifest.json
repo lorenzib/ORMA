@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-lac-perrin-roquebrune-sur-argens",
   "name": "Lac Perrin and the banks of the Argens from Roquebrune-sur-Argens",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T09:39:00.820Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.015Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 324684,
+  "packageBytes": 324685,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.44587,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Lac Perrin and the banks of the Argens from Roquebrune-sur-Argens safety information",
       "url": "safety.json",
-      "bytes": 2705,
-      "sha256": "fe38879f7884cba44877d7da45406a197e60a7a196e8a3bf86ecad53b3086979"
+      "bytes": 2706,
+      "sha256": "3ceb0ce7dc471665575753ddbfc8702d60c685988426a77e0d22a4ef5b5f885b"
     }
   ]
 }

@@ -1,7 +1,7 @@
 // apennines-casa-zucchelli-bergotto-708a in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 708A from Casa Zucchelli along through the woods to Bergotto, and back the same way": "il sentiero 708A dalla Casa Zucchelli nel bosco fino a Bergotto, e ritorno per la stessa via",
-  "Waymarked path 708A from Casa Zucchelli along through the woods to Bergotto, and back the same way: 4.4 km there and back with 156 m of climb, about 1 h 30.": "Il sentiero 708A dalla Casa Zucchelli nel bosco fino a Bergotto, e ritorno per la stessa via: 4,4 km andata e ritorno con 156 m di dislivello, circa 1 h 30.",
+  "waymarked path 708A from Casa Zucchelli through the woods to Bergotto, and back the same way": "il sentiero 708A dalla Casa Zucchelli nel bosco fino a Bergotto, e ritorno per la stessa via",
+  "Waymarked path 708A from Casa Zucchelli through the woods to Bergotto, and back the same way: 4.4 km there and back with 156 m of climb, about 1 h 30.": "Il sentiero 708A dalla Casa Zucchelli nel bosco fino a Bergotto, e ritorno per la stessa via: 4,4 km andata e ritorno con 156 m di dislivello, circa 1 h 30.",
   "Start at Casa Zucchelli: 2.2 km and about 33 m up to Bergotto, then the same way back, about 1 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalla Casa Zucchelli: 2,2 km e circa 33 m di salita fino a Bergotto, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

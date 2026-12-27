@@ -61,6 +61,7 @@ describe('SEC-01 Firestore configuration contract', () => {
       'backofficeReviews',
       'backofficePublicationReviews',
       'backofficeDossierReviews',
+      'backofficePhotoRequests',
       'backofficeRouteReviews',
       'backofficeNewTrailReviews',
       'backofficeHazardReviews',

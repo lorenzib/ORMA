@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-eglise-saint-pierre-auvare-puget-rostang",
   "name": "Église Saint-Pierre in Auvare from Puget-Rostang",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:23:26.092Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.060Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 355521,
@@ -233,7 +233,7 @@
       "label": "Église Saint-Pierre in Auvare from Puget-Rostang safety information",
       "url": "safety.json",
       "bytes": 2237,
-      "sha256": "9682550696e2238a5894e1817bc3b44929782af2f86348cca77bb1e2edcd8f37"
+      "sha256": "51fac3ffc1b8c9d004be8b92c942fbad06f1781a6b1d6be33461397f71e0bbb7"
     }
   ]
 }

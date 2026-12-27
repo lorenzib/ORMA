@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-avigeer-porsciil",
   "name": "Porscìil from Avigèer",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:44:38.621Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.665Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 394743,
+  "packageBytes": 394744,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.03877,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Porscìil from Avigèer safety information",
       "url": "safety.json",
-      "bytes": 1647,
-      "sha256": "c76bb162770e7f72e5cc07e7880942a0d570cf2b605c8fa80531b0d19f085d93"
+      "bytes": 1648,
+      "sha256": "65aebda9fbd1ad98f53c3e36b0809c80b4496cd355f43283936b5a560b04e855"
     }
   ]
 }

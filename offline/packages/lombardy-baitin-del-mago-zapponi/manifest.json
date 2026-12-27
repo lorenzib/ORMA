@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-baitin-del-mago-zapponi",
   "name": "Zapponi from Baitin del Mago",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:11:25.541Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.066Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 538599,
+  "packageBytes": 538600,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.46379,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Zapponi from Baitin del Mago safety information",
       "url": "safety.json",
-      "bytes": 1718,
-      "sha256": "1ae200ab1ee2ac204c3e8080b1201ac45db46910e9360bfd4416f3786a458191"
+      "bytes": 1719,
+      "sha256": "f18fed279476dbf9d7f0bb23d342d03d51ef77a3a136e6c9e2938c2ef283ef2a"
     }
   ]
 }

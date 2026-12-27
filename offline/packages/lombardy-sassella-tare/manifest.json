@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sassella-tare",
   "name": "Tarè from Sassella",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:12:56.331Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.079Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 642664,
+  "packageBytes": 642665,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14111,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tarè from Sassella safety information",
       "url": "safety.json",
-      "bytes": 1943,
-      "sha256": "fb63b3d3047c28cd9de6ac7d82add6b34e43be5989bc2a127fea15868b5f8916"
+      "bytes": 1944,
+      "sha256": "c3f039efbf53e52f011e68a6ac5e6952b8fef166443b8197c9638a63d71220d8"
     }
   ]
 }

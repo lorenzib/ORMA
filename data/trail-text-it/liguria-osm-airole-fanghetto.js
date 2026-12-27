@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Airole, where path 111 starts": "Airole, dove parte il sentiero 111",
-  "Route map of Airole to Fanghetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Airole a Fanghetto: il tracciato e la salita, disegnati da ORMA",
+  "A clear river running through a gorge of slanting pale rock layers": "Un fiume limpido in una gola di strati di roccia chiara inclinati",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Airole. Path 111 starts here: follow its red and white waymarks.": "Parti da Airole. Il sentiero 111 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 111 to Fanghetto. Come back the same way.": "Segui i segnavia del sentiero 111 fino a Fanghetto. Torna per la stessa via.",
   "Path 111 waymarks from Airole; Fanghetto; back the same way.": "Segnavia del sentiero 111 da Airole; Fanghetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Roya in its rocky bed near Airole, near the walk": "Il Roya nel suo letto di roccia vicino ad Airole, vicino al percorso"
 });

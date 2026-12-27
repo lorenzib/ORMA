@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bruga-ca-verina",
   "name": "Ca'Verina from Bruga",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:23:59.920Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.318Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 522155,
+  "packageBytes": 522082,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14753,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ca'Verina from Bruga safety information",
       "url": "safety.json",
-      "bytes": 1655,
-      "sha256": "83fb492e62dcee1853fb505abc2651dcdcb066bd2e5a36b670d17aae620acf82"
+      "bytes": 1582,
+      "sha256": "9109cb8ef87ef1f60524a75ca9e28f52f3210608590016a8e8d539feff0d4722"
     }
   ]
 }

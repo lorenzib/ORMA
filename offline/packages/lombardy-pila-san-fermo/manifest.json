@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pila-san-fermo",
   "name": "San Fermo from Pila",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:04:15.735Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.793Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 496573,
@@ -233,7 +233,7 @@
       "label": "San Fermo from Pila safety information",
       "url": "safety.json",
       "bytes": 1580,
-      "sha256": "ae69510b09161e5bd933d7c26ad8b7962ef92dec8bd3f94d1d4f0616af0d4566"
+      "sha256": "53a4e360a1573631a3e6eea53f504604b85077905294208a0cf7bce8c82e0c4c"
     }
   ]
 }

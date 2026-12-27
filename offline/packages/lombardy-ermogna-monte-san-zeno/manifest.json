@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ermogna-monte-san-zeno",
   "name": "Monte San Zeno from Ermogna",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:19:17.276Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.019Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1142835,
+  "packageBytes": 1142762,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92016,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte San Zeno from Ermogna safety information",
       "url": "safety.json",
-      "bytes": 1684,
-      "sha256": "97b769d9d51816000d01cfa97df3964ed018ea98fc48e2245e6080f367e3f154"
+      "bytes": 1611,
+      "sha256": "561f0b912651ddfad12c466865f680fc794a87dab17e6f801ea63ba2066c6c3b"
     }
   ]
 }

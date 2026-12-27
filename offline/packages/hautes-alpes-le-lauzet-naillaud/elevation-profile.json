@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-le-lauzet-naillaud",
+  "distanceKm": 9.6,
+  "ascentM": 218,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1667
+    },
+    {
+      "km": 0.7,
+      "elev": 1693
+    },
+    {
+      "km": 1.5,
+      "elev": 1734
+    },
+    {
+      "km": 2.2,
+      "elev": 1769
+    },
+    {
+      "km": 2.9,
+      "elev": 1804
+    },
+    {
+      "km": 3.6,
+      "elev": 1825
+    },
+    {
+      "km": 4.4,
+      "elev": 1857
+    },
+    {
+      "km": 4.8,
+      "elev": 1888
+    },
+    {
+      "km": 5,
+      "elev": 1874
+    },
+    {
+      "km": 5.7,
+      "elev": 1827
+    },
+    {
+      "km": 6.4,
+      "elev": 1817
+    },
+    {
+      "km": 7.2,
+      "elev": 1791
+    },
+    {
+      "km": 7.9,
+      "elev": 1748
+    },
+    {
+      "km": 8.6,
+      "elev": 1699
+    },
+    {
+      "km": 9.3,
+      "elev": 1679
+    },
+    {
+      "km": 9.6,
+      "elev": 1667
+    }
+  ]
+}

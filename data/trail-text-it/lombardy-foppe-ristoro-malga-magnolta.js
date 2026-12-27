@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Foppe, Aprica, where waymarked path 328 starts": "Foppe, Aprica, dove parte il sentiero 328",
-  "Route map of Ristoro Malga Magnolta from Foppe: its line and its climb, drawn by ORMA": "Mappa del percorso Da Foppe a Ristoro Malga Magnolta: il tracciato e la salita, disegnati da ORMA",
+  "A grassy slope and dark conifers below a rounded mountain": "Un pendio erboso e conifere scure sotto una montagna arrotondata",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Foppe (Aprica), at about 1,343 m. The red and white signs for waymarked path 328 start here.": "Parti da Foppe (Aprica), a circa 1.343 m. Qui partono i segnavia bianco-rossi del sentiero 328.",
   "Follow the signs for waymarked path 328 to Ristoro Malga Magnolta. Come back the same way.": "Segui i segnavia del sentiero 328 fino a Ristoro Malga Magnolta. Torna per la stessa via.",
   "Waymarked path 328 signs at Foppe; Ristoro Malga Magnolta; back the same way.": "Segnavia del sentiero 328 a Foppe; Ristoro Malga Magnolta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pastures below the Magnolta above Aprica, near the walk": "I pascoli sotto la Magnolta sopra Aprica, vicino al percorso"
 });

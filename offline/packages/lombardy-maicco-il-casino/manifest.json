@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-maicco-il-casino",
   "name": "Il Casino from Maicco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:34:58.427Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.722Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 474387,
+  "packageBytes": 474314,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69702,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Il Casino from Maicco safety information",
       "url": "safety.json",
-      "bytes": 1701,
-      "sha256": "78418544301661db5bf67e75875f4e74bd669986780aae32e81b2ef614f66c16"
+      "bytes": 1628,
+      "sha256": "1c7693a0ca57ac79bea32d0a2711b81ed6d721ff86a558069640b712a39938f0"
     }
   ]
 }

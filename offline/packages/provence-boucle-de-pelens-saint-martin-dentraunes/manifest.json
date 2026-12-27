@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-boucle-de-pelens-saint-martin-dentraunes",
   "name": "Saint-Barnabé chapel loop from Saint-Martin-d’Entraunes",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T19:45:16.641Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.120Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 378380,
+  "packageBytes": 378381,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.13375,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Saint-Barnabé chapel loop from Saint-Martin-d’Entraunes safety information",
       "url": "safety.json",
-      "bytes": 2892,
-      "sha256": "3c30d49cfd20ca5c739eb9f38c2fb808d167413211eedfad2471e9f810d5893e"
+      "bytes": 2893,
+      "sha256": "1bcfe4f6f558847a58e06b2dd7fc3479a284cbf4ffb5e49f9f783e86bfc19ef4"
     }
   ]
 }

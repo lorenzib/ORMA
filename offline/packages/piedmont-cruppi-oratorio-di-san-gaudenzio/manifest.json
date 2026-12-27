@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-cruppi-oratorio-di-san-gaudenzio",
   "name": "Oratorio di San Gaudenzio from Cruppi",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:13.854Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.561Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 297957,
+  "packageBytes": 297884,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10176,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oratorio di San Gaudenzio from Cruppi safety information",
       "url": "safety.json",
-      "bytes": 1744,
-      "sha256": "822a541f211dd77f41c7cbf7b7a4c6fb42656eb6c3a565304093398beff8c5bc"
+      "bytes": 1671,
+      "sha256": "63fc1b598eec52e571a978a7000331c127c80058234eb79ab6109ff43ef3bbcc"
     }
   ]
 }

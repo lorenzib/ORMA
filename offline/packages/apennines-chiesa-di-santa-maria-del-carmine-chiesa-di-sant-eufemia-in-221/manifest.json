@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-di-santa-maria-del-carmine-chiesa-di-sant-eufemia-in-221",
   "name": "Chiesa di Sant'Eufemia in Pietrapazza from Chiesa di Santa Maria del Carmine",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T14:10:38.671Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.948Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 684817,
+  "packageBytes": 684816,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.83228,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Eufemia in Pietrapazza from Chiesa di Santa Maria del Carmine safety information",
       "url": "safety.json",
-      "bytes": 1893,
-      "sha256": "56d20327d0bb061be678483ca83cd4c25b9dc2da714c7c412a06d51f8a2ab2aa"
+      "bytes": 1892,
+      "sha256": "051776937918bc358cfbd8ceec3e52db2add4a95da1450a9f9c8d9e504e5dd3a"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ponte-a-rigoli-bal-di-carnevale",
   "name": "Ponte a Rigoli to Bal di Carnevale",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:02.118Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.353Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 467897,
@@ -233,7 +233,7 @@
       "label": "Ponte a Rigoli to Bal di Carnevale safety information",
       "url": "safety.json",
       "bytes": 1920,
-      "sha256": "1af85847e987f5dc9a294a9a46ee6110f469a435ce18788aa131b20ee6a3de03"
+      "sha256": "fa247e818843bbcce2ff4baaf694201a576b083d2e319c2956c3f773737544f1"
     }
   ]
 }

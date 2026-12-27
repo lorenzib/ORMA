@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Contrà Cerbaro": "Il parcheggio di Contrà Cerbaro",
-  "Route map of Ex Cimitero Militare di Busa Novegno from Contrà Cerbaro: its line and its climb, drawn by ORMA": "Mappa del percorso Ex Cimitero Militare di Busa Novegno da Contrà Cerbaro: il tracciato e la salita, disegnati da ORMA",
+  "A limestone knoll topped with beeches, with dark openings in the rock": "Un dosso di calcare coronato da faggi, con aperture scure nella roccia",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Contrà Cerbaro (about 917 m), where CAI path 433 begins.": "Parti dal parcheggio di Contrà Cerbaro (circa 917 m), dove inizia il sentiero CAI 433.",
   "Follow the red and white signs for CAI path 433 towards Ex Cimitero Militare di Busa Novegno. On the way the path passes Casara Vecchia after about 0.9 km. It reaches Ex Cimitero Militare di Busa Novegno (about 1,510 m) after 3.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 433 in direzione dell’Ex Cimitero Militare di Busa Novegno. Lungo il percorso il sentiero passa per Casara Vecchia dopo circa 0,9 km. Arriva all’Ex Cimitero Militare di Busa Novegno (circa 1.510 m) dopo 3,8 km. Torna per la stessa via.",
   "CAI 433 signs from Contrà Cerbaro; past Casara Vecchia; on to Ex Cimitero Militare di Busa Novegno; back the same way.": "Segnavia CAI 433 da Contrà Cerbaro; oltre Casara Vecchia; fino all’Ex Cimitero Militare di Busa Novegno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A rocky knoll with wartime cave openings on Monte Novegno, near the walk": "Un dosso roccioso con gli ingressi di gallerie di guerra sul Monte Novegno, vicino al percorso"
 });

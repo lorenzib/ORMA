@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-castellana-roccolo-delle-pozzette",
   "name": "Roccolo delle Pozzette from Castellana",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:27.219Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.265Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 380945,
+  "packageBytes": 380872,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72311,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccolo delle Pozzette from Castellana safety information",
       "url": "safety.json",
-      "bytes": 1695,
-      "sha256": "b271f5f4e694dec4f603768d04c6f1e8029166e797b90baa32f17553b1884b56"
+      "bytes": 1622,
+      "sha256": "2731d9bbcd51b8f25437987508928b3bf9df49f77ecd2030b2405acd519b645d"
     }
   ]
 }

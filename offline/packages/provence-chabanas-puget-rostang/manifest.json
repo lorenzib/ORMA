@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chabanas-puget-rostang",
   "name": "Chabanas from Puget-Rostang",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:21:27.244Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.723Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 320437,
@@ -233,7 +233,7 @@
       "label": "Chabanas from Puget-Rostang safety information",
       "url": "safety.json",
       "bytes": 2688,
-      "sha256": "73d80615c10247bf53ec18ba87f44cc7ae0cf0abee7fa6a7e60084c645b577ea"
+      "sha256": "808b7f36aa87aa6f26c6cf5166530ec7da6c3d4463f76580d5ccabeb1768c7b4"
     }
   ]
 }

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "Rosia, where path 114 starts": "Rosia, dove parte il sentiero 114",
   "Route map of Rosia to Tonni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rosia a Tonni: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Rosia. Path 114 starts here: follow its red and white waymarks.": "Parti da Rosia. Il sentiero 114 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 114 to Tonni. Come back the same way.": "Segui i segnavia del sentiero 114 fino a Tonni. Torna per la stessa via.",
   "Path 114 waymarks from Rosia; Tonni; back the same way.": "Segnavia del sentiero 114 da Rosia; Tonni; ritorno per la stessa via.",

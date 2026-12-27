@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-refuge-art-la-forest-saint-geniez",
   "name": "Refuge d’Art La Forest from the Vançon car park",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:59:38.543Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.222Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 260915,
@@ -233,7 +233,7 @@
       "label": "Refuge d’Art La Forest from the Vançon car park safety information",
       "url": "safety.json",
       "bytes": 3019,
-      "sha256": "3dafa8d746ff61101d8005462fa758cfcf76efb66841f19b9773adf46aadcab1"
+      "sha256": "9514a5d67e898ef0184f242da679c30567935527eaab8346619b9c50e990ea29"
     }
   ]
 }

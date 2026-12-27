@@ -1,0 +1,16 @@
+// apennines-casa-principe-ca-severino-478 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 478 from Casa Principe down through the woods past Santi Faustino e Giovita, Castello di Monfestino and Cascate del Bucamante to Ca' Severino, and back the same way": "il sentiero CAI 478 dalla Casa Principe nel bosco passando per Santi Faustino e Giovita, Castello di Monfestino e Cascate del Bucamante fino a Ca' Severino, e ritorno per la stessa via",
+  "CAI path 478 from Casa Principe down through the woods past Santi Faustino e Giovita, Castello di Monfestino and Cascate del Bucamante to Ca' Severino, and back the same way: 14.0 km there and back with 584 m of climb, about 5 h 05.": "Il sentiero CAI 478 dalla Casa Principe nel bosco passando per Santi Faustino e Giovita, Castello di Monfestino e Cascate del Bucamante fino a Ca' Severino, e ritorno per la stessa via: 14,0 km andata e ritorno con 584 m di dislivello, circa 5 h 05.",
+  "Start at Casa Principe: 7.0 km and about 178 m up to Ca' Severino, then the same way back, about 5 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalla Casa Principe: 7,0 km e circa 178 m di salita fino a Ca' Severino, poi ritorno per la stessa via, circa 5 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 25% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Casa Principe, Serramazzoni, where CAI path 478 starts": "Casa Principe, Serramazzoni, dove parte il sentiero CAI 478",
+  "A thin waterfall running down mossy rock among young trees with light green leaves": "Una cascata sottile che scende sulla roccia muschiosa tra giovani alberi dalle foglie verde chiaro",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Casa Principe (Serramazzoni), at about 804 m. The red and white signs for CAI path 478 start here.": "Parti dalla Casa Principe (Serramazzoni), a circa 804 m. Qui partono i segnavia bianco-rossi del sentiero CAI 478.",
+  "Follow the signs for CAI path 478 past Santi Faustino e Giovita, Castello di Monfestino and Cascate del Bucamante to Ca' Severino. Come back the same way.": "Segui i segnavia del sentiero CAI 478 passando per Santi Faustino e Giovita, Castello di Monfestino e Cascate del Bucamante fino a Ca' Severino. Torna per la stessa via.",
+  "CAI path 478 signs at Casa Principe; Santi Faustino e Giovita; Castello di Monfestino; Cascate del Bucamante; Ca' Severino; back the same way.": "Segnavia del sentiero CAI 478 alla Casa Principe; Santi Faustino e Giovita; Castello di Monfestino; Cascate del Bucamante; Ca' Severino; ritorno per la stessa via.",
+  "The Bucamante waterfalls, which the walk passes": "Le cascate del Bucamante, lungo il percorso"
+});

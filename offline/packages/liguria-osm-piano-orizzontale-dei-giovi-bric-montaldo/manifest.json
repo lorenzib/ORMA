@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-piano-orizzontale-dei-giovi-bric-montaldo",
   "name": "Piano Orizzontale dei Giovi to Pendici ovest del Bric Montaldo",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:49:02.688Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.074Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1119623,
@@ -233,7 +233,7 @@
       "label": "Piano Orizzontale dei Giovi to Pendici ovest del Bric Montaldo safety information",
       "url": "safety.json",
       "bytes": 2168,
-      "sha256": "ab898ac54cdb3db6a206c3723a336888b8eeaffdcb1bd27700e259dd7c0bb64f"
+      "sha256": "ecb6c96627e6653c354f47982dfcb0b5da8078b6c946cd51f28316a862ee4ee4"
     }
   ]
 }

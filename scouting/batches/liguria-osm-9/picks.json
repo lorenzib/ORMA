@@ -31,7 +31,7 @@
    "path": 3105,
    "T2": 2412
   },
-  "shade": 70,
+  "shade": 29,
   "via": [],
   "seq": [
    "Foce di Rastello"
@@ -56,7 +56,8 @@
   "parkNames": [],
   "pageName": "AV39: Passo del Rastrello – Passo Calzavitello",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019, and Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-passo-dei-giovi-passo-della-bocchetta",
@@ -88,7 +89,7 @@
    "path": 296,
    "lane": 1718
   },
-  "shade": 98,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -109,7 +110,8 @@
   "parkNames": [],
   "pageName": "AV24: Passo dei Giovi – Passo della Bocchetta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019, and Regione Piemonte, AGEA 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-crocetta-d-orero-colle-di-creto",
@@ -158,7 +160,7 @@
     "SP13"
    ]
   },
-  "shade": 77,
+  "shade": 52,
   "via": [],
   "seq": [
    "Passo della Crocetta di Orero"
@@ -183,7 +185,8 @@
   "parkNames": [],
   "pageName": "AV26: Crocetta d’Orero – Colle di Creto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-colle-scravaion-giogo-di-toirano",
@@ -232,7 +235,7 @@
    "path": 3002,
    "T2": 368
   },
-  "shade": 98,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -253,7 +256,8 @@
   "parkNames": [],
   "pageName": "AV12: Colle Scravaion – Giogo di Toirano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-valico-dei-solini-passo-alpicella",
@@ -285,7 +289,7 @@
    "track": 4215,
    "road": 37
   },
-  "shade": 98,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -306,7 +310,8 @@
   "parkNames": [],
   "pageName": "AV42: Valico dei Solini – Passo Alpicella",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019, and Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-capanne-di-carrega-passo-della-maddalena",
@@ -317,8 +322,8 @@
   "B": "Passo della Maddalena",
   "loop": false,
   "reversed": false,
-  "km1": 4.0,
-  "km": 8.0,
+  "km1": 4,
+  "km": 8,
   "up": 324,
   "up1": 175,
   "din": 172,
@@ -340,7 +345,7 @@
   "ground": {
    "path": 4000
   },
-  "shade": 94,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -361,7 +366,8 @@
   "parkNames": [],
   "pageName": "612: Capanne di Carrega – Passo della Maddalena",
   "more": [],
-  "keeperBy": "dall’Ente Parco Antola"
+  "keeperBy": "dall’Ente Parco Antola",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-montemaggio-martellona",
@@ -407,7 +413,7 @@
    "lane": 427,
    "track": 11
   },
-  "shade": 97,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -428,7 +434,8 @@
   "parkNames": [],
   "pageName": "505: Montemaggio – Martellona",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-pietralavezzara-passo-della-bocchetta",
@@ -461,7 +468,7 @@
    "T2": 1768,
    "track": 298
   },
-  "shade": 96,
+  "shade": 49,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -482,7 +489,8 @@
   "parkNames": [],
   "pageName": "258C: Pietralavezzara – Passo della Bocchetta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-ossegna-salterana",
@@ -517,7 +525,7 @@
    ],
    "path": 952
   },
-  "shade": 80,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -538,7 +546,8 @@
   "parkNames": [],
   "pageName": "612: Ossegna – Salterana",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-arzeno-passo-del-biscia",
@@ -575,7 +584,7 @@
    "T2": 1378,
    "track": 422
   },
-  "shade": 50,
+  "shade": 29,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -596,7 +605,8 @@
   "parkNames": [],
   "pageName": "310: Arzeno – Passo del Biscia",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-selva-torbiera-le-buche",
@@ -627,7 +637,7 @@
    "track": 534,
    "T2": 2462
   },
-  "shade": 88,
+  "shade": 75,
   "via": [
    "Flagello",
    "Strada Statale 654"
@@ -651,7 +661,8 @@
   "parkNames": [],
   "pageName": "005: Selva – Le Buche",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-chalet-molinatico-lago-martino-di-sopra",
@@ -682,7 +693,7 @@
    "path": 1203,
    "track": 1226
   },
-  "shade": 99,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -703,7 +714,8 @@
   "parkNames": [],
   "pageName": "839A: Chalet – Lago Martino di Sopra",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-schia-corno-di-caneto",
@@ -734,7 +746,7 @@
    "track": 2281,
    "path": 268
   },
-  "shade": 66,
+  "shade": 40,
   "via": [
    "Percorso 736"
   ],
@@ -757,7 +769,8 @@
   "parkNames": [],
   "pageName": "734: Schia – Corno di Caneto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-pomarolo-passo-del-mercatello",
@@ -791,7 +804,7 @@
     "SP50"
    ]
   },
-  "shade": 96,
+  "shade": 52,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -812,7 +825,8 @@
   "parkNames": [],
   "pageName": "025: Pomarolo – Passo del Mercatello",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-varsi-contile",
@@ -854,7 +868,7 @@
    "path": 789,
    "track": 5712
   },
-  "shade": 87,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -875,6 +889,7 @@
   "parkNames": [],
   "pageName": "814F: Varsi – Varsi",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

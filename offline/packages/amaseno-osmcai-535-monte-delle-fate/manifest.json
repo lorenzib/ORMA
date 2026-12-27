@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "amaseno-osmcai-535-monte-delle-fate",
   "name": "Monte delle Fate from Ravicelle",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:12:26.419Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.262Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 274061,
@@ -233,7 +233,7 @@
       "label": "Monte delle Fate from Ravicelle safety information",
       "url": "safety.json",
       "bytes": 1914,
-      "sha256": "e821e1945d481441bf6d4fbba3146cdd4277e1de674485c3c8bea8215d1621b7"
+      "sha256": "47a6205ce032f59effe006c1d7d3727a2ac5802e1141fb559a341745d0275d88"
     }
   ]
 }

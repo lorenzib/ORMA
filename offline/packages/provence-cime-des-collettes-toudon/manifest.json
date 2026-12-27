@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-cime-des-collettes-toudon",
   "name": "Cime des Collettes loop from Toudon",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:44:28.940Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.449Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 374588,
@@ -233,7 +233,7 @@
       "label": "Cime des Collettes loop from Toudon safety information",
       "url": "safety.json",
       "bytes": 2888,
-      "sha256": "423374f83ccdf98409fba865e70b811fe9703995482352029cd8f26aee346afa"
+      "sha256": "8df01b6238f2ec6754ea812774772ad2be1d911289d726c59311b7a317da2d4e"
     }
   ]
 }

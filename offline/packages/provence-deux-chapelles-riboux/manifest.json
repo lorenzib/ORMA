@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-deux-chapelles-riboux",
   "name": "Sentier des deux chapelles loop from Riboux",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:23.178Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.948Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 644199,
@@ -233,7 +233,7 @@
       "label": "Sentier des deux chapelles loop from Riboux safety information",
       "url": "safety.json",
       "bytes": 3250,
-      "sha256": "aa8b8a562b03691e6e21f1d5a2d6932c859dd57764fb4e0999d162a94f00ce6e"
+      "sha256": "883ca158c6000482158363d363fc10ed0f9f65411e93b940087e8a104ce412db"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "schio-cai-vi415-malga-ronchetta",
   "name": "Malga Ronchetta from Sotto Malga Pianeti",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:14:31.238Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.794Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 446482,
@@ -233,7 +233,7 @@
       "label": "Malga Ronchetta from Sotto Malga Pianeti safety information",
       "url": "safety.json",
       "bytes": 2690,
-      "sha256": "f08ed4d9e786ecdff81bcc927900263dd57ea7f7d5511bbbbf888fe85edcf598"
+      "sha256": "4208d64b684d08fe7650b0af6bd39f1b5288f71358887df67e38feb72d8d8c80"
     }
   ]
 }

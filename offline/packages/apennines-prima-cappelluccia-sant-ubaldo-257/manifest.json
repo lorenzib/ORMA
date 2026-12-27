@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-prima-cappelluccia-sant-ubaldo-257",
   "name": "Prima Cappelluccia to the path 251 junction on Monte Ingino",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.938Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T06:17:33.611Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 376220,
+  "packageBytes": 376293,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.34926,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prima Cappelluccia to the path 251 junction on Monte Ingino safety information",
       "url": "safety.json",
-      "bytes": 1678,
-      "sha256": "de24b08d8c4e100be03acfd33f2ce4be3fbc7bc72c6ba513a86f70468eaa16e1"
+      "bytes": 1751,
+      "sha256": "e521fb961f1b94daf321be323b4f7982f87ba2318424c7efad34574130976169"
     }
   ]
 }

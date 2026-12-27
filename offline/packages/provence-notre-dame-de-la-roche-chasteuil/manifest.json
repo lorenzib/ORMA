@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-notre-dame-de-la-roche-chasteuil",
   "name": "Notre-Dame de la Roche from Chasteuil",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:47:50.727Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.147Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 554108,
@@ -233,7 +233,7 @@
       "label": "Notre-Dame de la Roche from Chasteuil safety information",
       "url": "safety.json",
       "bytes": 1898,
-      "sha256": "26cdeb01cf76fed314203d9bb79d312646baf5d68001d6351022eb6b9437f99d"
+      "sha256": "01469402a112e5371cb4b1215a580b4c8bf0fcdcbc19d8ff0928ccde7bad049f"
     }
   ]
 }

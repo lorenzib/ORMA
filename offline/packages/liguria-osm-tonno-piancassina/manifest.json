@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-tonno-piancassina",
   "name": "Tonno to Piancassina",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:31:49.101Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.565Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 473533,
@@ -233,7 +233,7 @@
       "label": "Tonno to Piancassina safety information",
       "url": "safety.json",
       "bytes": 1997,
-      "sha256": "7898cd133ff08752baad5e14822285d42e900803721eb6d24faa2f652a1b6ee7"
+      "sha256": "4bb7140974757d25421dea23a584bc6d5d92e0f229162917962838bd838fd74d"
     }
   ]
 }

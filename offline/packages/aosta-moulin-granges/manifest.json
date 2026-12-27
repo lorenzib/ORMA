@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-moulin-granges",
   "name": "Granges from Moulin",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T19:33:55.027Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T06:17:33.578Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 392200,
@@ -233,7 +233,7 @@
       "label": "Granges from Moulin safety information",
       "url": "safety.json",
       "bytes": 1819,
-      "sha256": "3f8c265e0fb279f1808a0bd3eb6aa24b1f7e2b9efadcf92a47ab49ad75566877"
+      "sha256": "eb116a17cdab1391bffca4fb2706dc6113c8fc7b825990992410f4921a718946"
     }
   ]
 }

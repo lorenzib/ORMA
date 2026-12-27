@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-semaphore-gigaro-la-croix-valmer",
   "name": "Vieux Sémaphore loop from the Plage de Gigaro",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:09:02.953Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.170Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 322011,
+  "packageBytes": 322012,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.16533,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Vieux Sémaphore loop from the Plage de Gigaro safety information",
       "url": "safety.json",
-      "bytes": 3108,
-      "sha256": "8f46a83cb8840805360b86cdc8e3424e2cbb766200d81ead0f1fda858108cab1"
+      "bytes": 3109,
+      "sha256": "4eb0a3189866f4d17d49fec6c8e384d26b8e730753baa7953f8ba6aa135d6a2e"
     }
   ]
 }

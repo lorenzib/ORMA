@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-falghera-costa-alta",
   "name": "Costa Alta from Falghera",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:59:26.968Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.867Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 943544,
+  "packageBytes": 943471,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84849,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Costa Alta from Falghera safety information",
       "url": "safety.json",
-      "bytes": 1684,
-      "sha256": "5da4a7214805f8055ef9122d3aeb9becff91b1b8763e34fb3bcf235b329b6706"
+      "bytes": 1611,
+      "sha256": "32581351cecc8ea13f7cec1e6a990e632adbdad921ae4dc96ed48bad92cda53b"
     }
   ]
 }

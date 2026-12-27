@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The first and last metres are on the village lane: keep your dog close": "I primi e gli ultimi metri sono sulla strada del paese: tieni il cane vicino",
   "Woodland path": "Sentiero nel bosco",
   "The village centre of Rorà, the published start": "Il centro di Rorà, la partenza ufficiale",
-  "Route map of The Bandì loop above Rorà: its line and its climb, drawn by ORMA": "Mappa del percorso L’anello dei Bandì sopra Rorà: il tracciato e la salita, disegnati da ORMA",
+  "A mountain village spread over a green slope in autumn": "Un paese di montagna sparso su un pendio verde in autunno",
   "Almost all in the wood.": "Quasi tutto nel bosco.",
   "Start in the centre of Rorà, above Luserna San Giovanni in the Val Pellice, where there are free car parks.": "Parti dal centro di Rorà, sopra Luserna San Giovanni in Val Pellice, dove ci sono parcheggi gratuiti.",
   "From the village take the signed Anello dei Bandì and walk it clockwise, as the board recommends. The loop climbs through the wood onto the Bandì heights above Gianavella, the house of Giosuè Gianavello, and Tribulèt, where he and his companions had their hiding places, and comes back down to the village by the same short stretch you left it.": "Dal paese prendi l’Anello dei Bandì segnalato e percorrilo in senso orario, come consiglia la scheda. L’anello sale nel bosco sulle alture dei Bandì sopra la Gianavella, la casa di Giosuè Gianavello, e il Tribulèt, dove lui e i suoi avevano i nascondigli, e rientra in paese per lo stesso breve tratto da cui sei partito.",
   "Rorà centre; signs for the Anello dei Bandì, clockwise; up through the wood to the Bandì heights above Gianavella and Tribulèt; round and back down to Rorà.": "Centro di Rorà; indicazioni Anello dei Bandì, in senso orario; salita nel bosco alle alture dei Bandì sopra la Gianavella e il Tribulèt; giro e discesa a Rorà.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rorà on its green slope, near the walk": "Rorà sul suo versante verde, vicino al percorso"
 });

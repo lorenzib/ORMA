@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-palazzo-saitta-premilcuore-313",
   "name": "La Macchia from Palazzo Saitta",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:16:40.427Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:48.958Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 721749,
@@ -233,7 +233,7 @@
       "label": "La Macchia from Palazzo Saitta safety information",
       "url": "safety.json",
       "bytes": 1697,
-      "sha256": "7ece93d49b656e6decdc9719c611ed8c6c528068a2f1cb1c4bfea1eac4702da4"
+      "sha256": "0a973f7f45cd521cce8b920d5de71ea9204f3d7fd9140e2af18d7c3de1cff3f6"
     }
   ]
 }

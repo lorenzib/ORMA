@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bardineto-bric-schenasso",
   "name": "Bardineto to Bric Schenasso",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:47:35.655Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.008Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 578111,
@@ -233,7 +233,7 @@
       "label": "Bardineto to Bric Schenasso safety information",
       "url": "safety.json",
       "bytes": 1572,
-      "sha256": "028fadf080cb9f541eb007d854562ca4b1ee2a85c5ef1770c80d953f01904e69"
+      "sha256": "1b9def3130c75e84ba42245ec48e1fbdfcd9d755065ad5da573aa9711283c03a"
     }
   ]
 }

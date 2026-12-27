@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-le-fayet-comps",
   "name": "Le Fayet loop from Comps-sur-Artuby",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:08:50.217Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.522Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 393020,
@@ -233,7 +233,7 @@
       "label": "Le Fayet loop from Comps-sur-Artuby safety information",
       "url": "safety.json",
       "bytes": 2408,
-      "sha256": "947b99033da9c3be359c31f6164ed4a2eb64387c4dbaf2f474e6ca9b8d7c369b"
+      "sha256": "a71ba6fd20e2182f574e2af8e1c7d8b5b85252c4dad8871fb50fd73ba2a288bd"
     }
   ]
 }

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Molinaccio, where path 711 starts": "Molinaccio, dove parte il sentiero 711",
   "A layered rock outcrop rises above woods in orange and green autumn colours.": "Uno sperone di roccia stratificata si alza sopra boschi dai colori autunnali, arancio e verde.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Molinaccio. Path 711 starts here: follow its red and white waymarks.": "Parti da Molinaccio. Il sentiero 711 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 711 to Cascata del Rovigo. Come back the same way.": "Segui i segnavia del sentiero 711 fino alla Cascata del Rovigo. Torna per la stessa via.",
   "Path 711 waymarks from Molinaccio; Cascata del Rovigo; back the same way.": "Segnavia del sentiero 711 da Molinaccio; Cascata del Rovigo; ritorno per la stessa via.",

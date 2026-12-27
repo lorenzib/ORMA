@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lanzo-d-intelvi-bocchetta-d-orimento",
   "name": "Bocchetta d'Orimento from Crotto Dogana",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.846Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.541Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1204023,
+  "packageBytes": 1204024,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94263,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta d'Orimento from Crotto Dogana safety information",
       "url": "safety.json",
-      "bytes": 1783,
-      "sha256": "5ca1ab1244545f1ed7b08ba4365134c417124e3aac13a398197bfdefcc6eff18"
+      "bytes": 1784,
+      "sha256": "e41a1ed88388b7ce4a2710666ffe835d5fe001fecc53c2d461556a3e6ff7b90a"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Château Beaulard, Oulx, where waymarked path 715C starts": "Château Beaulard, Oulx, dove parte il sentiero 715C",
-  "Route map of Château Beaulard to the path 715B junction near Cappella di Sant’Anna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Château Beaulard al bivio col sentiero 715B presso la Cappella di Sant’Anna: il tracciato e la salita, disegnati da ORMA",
+  "A hamlet among meadows and woods below rocky mountains": "Una borgata tra prati e boschi sotto montagne rocciose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Château Beaulard (Oulx), at about 1,403 m. The red and white signs for waymarked path 715C start here.": "Parti da Château Beaulard (Oulx), a circa 1.403 m. Qui partono i segnavia bianco-rossi del sentiero 715C.",
   "Follow the signs for waymarked path 715C to the path 715B junction near Cappella di Sant’Anna. Come back the same way.": "Segui i segnavia del sentiero 715C fino al bivio col sentiero 715B presso la Cappella di Sant’Anna. Torna per la stessa via.",
   "Waymarked path 715C signs at Château Beaulard; the path 715B junction near Cappella di Sant’Anna; back the same way.": "Segnavia del sentiero 715C a Château Beaulard; bivio col sentiero 715B presso la Cappella di Sant’Anna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Château Beaulard in its green valley, near the walk": "Château Beaulard nella sua valle verde, vicino al percorso"
 });

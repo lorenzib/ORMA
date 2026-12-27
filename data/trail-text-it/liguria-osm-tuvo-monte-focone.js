@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Tuvo, where path 571 starts": "Tuvo, dove parte il sentiero 571",
   "A blue bay with a beach and a seaside town below a green mountain.": "Una baia azzurra con una spiaggia e un paese di mare ai piedi di una montagna verde.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Tuvo. Path 571 starts here: follow its red and white waymarks.": "Parti da Tuvo. Il sentiero 571 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 571 to Monte Focone. Come back the same way.": "Segui i segnavia del sentiero 571 fino al Monte Focone. Torna per la stessa via.",
   "Path 571 waymarks from Tuvo; Monte Focone; back the same way.": "Segnavia del sentiero 571 da Tuvo; Monte Focone; ritorno per la stessa via.",

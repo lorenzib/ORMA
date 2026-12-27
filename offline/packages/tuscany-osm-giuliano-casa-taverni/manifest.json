@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-giuliano-casa-taverni",
   "name": "Giuliano to Casa Taverni",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:56.075Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.419Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 398550,
@@ -233,7 +233,7 @@
       "label": "Giuliano to Casa Taverni safety information",
       "url": "safety.json",
       "bytes": 1560,
-      "sha256": "40f8ac1de624b477c344ab0e89df5d596d12335897fb8f3066f4aa58bdae1633"
+      "sha256": "7b5abefc9235119468b9146ef0b0b2f9b58f63dedbb2b195b93001961309332f"
     }
   ]
 }

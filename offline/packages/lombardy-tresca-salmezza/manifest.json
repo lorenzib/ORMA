@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tresca-salmezza",
   "name": "Salmezza from Tresca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:27:54.644Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.414Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 2092292,
+  "packageBytes": 2092293,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73652,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Salmezza from Tresca safety information",
       "url": "safety.json",
-      "bytes": 1622,
-      "sha256": "069021f1e2410554df35d113956c1dc6d28263c762af4757e147643d82cc2429"
+      "bytes": 1623,
+      "sha256": "e37c73514a5700efc37a69cfe4a6c6ff54b39405435e291bd69144269b8b5aa3"
     }
   ]
 }

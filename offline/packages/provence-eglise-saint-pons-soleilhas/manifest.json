@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-eglise-saint-pons-soleilhas",
   "name": "Église Saint-Pons from the Route de Vauplane",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.983Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:51.177Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317623,
@@ -233,7 +233,7 @@
       "label": "Église Saint-Pons from the Route de Vauplane safety information",
       "url": "safety.json",
       "bytes": 3003,
-      "sha256": "aadc97b045f6821fa450606715fff565d07d63acc5de2d33be28d561840f135c"
+      "sha256": "9452bb12122f8c71568f15aa3be90dc923843423c73c7457be4310fbbe8829f4"
     }
   ]
 }

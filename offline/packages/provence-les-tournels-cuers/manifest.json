@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-les-tournels-cuers",
   "name": "Les Tournels loop below the Barres de Cuers from Cuers cemetery",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:28:57.746Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.097Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 795651,
+  "packageBytes": 795652,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.23307,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Tournels loop below the Barres de Cuers from Cuers cemetery safety information",
       "url": "safety.json",
-      "bytes": 3036,
-      "sha256": "6e5639514665af3eaf3ca85fcee052ff200057fbeac86ddfd8aa63276b6e6663"
+      "bytes": 3037,
+      "sha256": "460326aa356ced7be768d306baaf77f2ca2dc65b196f6d910e2a922d3bf97f49"
     }
   ]
 }

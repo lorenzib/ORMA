@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Rosazza, where waymarked path E77 starts": "Rosazza, dove parte il sentiero E77",
-  "Route map of Alpe Fontanamora from Rosazza: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rosazza all’Alpe Fontanamora: il tracciato e la salita, disegnati da ORMA",
+  "A green park with a path and a stone bear, with a village and snowy peaks behind": "Un parco verde con un sentiero e un orso in pietra, con il paese e cime innevate dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Rosazza, at about 892 m; there is a car park. The red and white signs for waymarked path E77 start here.": "Parti da Rosazza, a circa 892 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero E77.",
   "Follow the signs for waymarked path E77 past Fornaca and Fienbello to Alpe Fontanamora. Come back the same way.": "Segui i segnavia del sentiero E77 passando per Fornaca e Fienbello fino all’Alpe Fontanamora. Torna per la stessa via.",
   "Waymarked path E77 signs at Rosazza; Fornaca; Fienbello; Alpe Fontanamora; back the same way.": "Segnavia del sentiero E77 a Rosazza; Fornaca; Fienbello; Alpe Fontanamora; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rosazza seen from the village park, near the walk": "Rosazza vista dal parco comunale, vicino al percorso"
 });

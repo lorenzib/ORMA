@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-casa-magona-casa-giuncaine",
   "name": "Casa Magona to Casa Giuncaine",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:02:00.101Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.002Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 235137,
@@ -233,7 +233,7 @@
       "label": "Casa Magona to Casa Giuncaine safety information",
       "url": "safety.json",
       "bytes": 1596,
-      "sha256": "3b2e37e690dbb5e38c03b3bd4bbeb69879b68252f7ad8b40d1972fc3b79318e6"
+      "sha256": "588bcf185bc792479bd3425a4fed3fbfa65a06e22f2289eb8aff44e6c1e09d0a"
     }
   ]
 }

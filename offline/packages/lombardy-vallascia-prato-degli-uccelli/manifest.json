@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vallascia-prato-degli-uccelli",
   "name": "Prato degli Uccelli from Vallascia",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:00.632Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.545Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 309050,
+  "packageBytes": 309051,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.28819,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prato degli Uccelli from Vallascia safety information",
       "url": "safety.json",
-      "bytes": 1762,
-      "sha256": "ab08255c2304f4014a512db4b552bf13c62c510b12314559b672eafd624a2ec4"
+      "bytes": 1763,
+      "sha256": "9b02f146873c47984b8b7bd48726db7a963d810f062a4972dd2e9753352c327d"
     }
   ]
 }

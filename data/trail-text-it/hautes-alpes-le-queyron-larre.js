@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Queyron, Arvieux, where the waymarked path starts": "Le Queyron, Arvieux, dove parte il sentiero segnato",
-  "Route map of Larre from Le Queyron: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Queyron a Larre: il tracciato e la salita, disegnati da ORMA",
+  "A deep green valley below a long rocky ridge, with a grassy slope in front": "Una profonda valle verde sotto una lunga cresta rocciosa, con un pendio erboso in primo piano",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Queyron (Arvieux), at about 1,983 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Le Queyron (Arvieux), a circa 1.983 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Larre. The path drops about 170 m to Larre, at about 1,813 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Larre. Si scende di circa 170 m fino a Larre, a circa 1.813 m. Torna per la stessa via.",
   "The waymarked path signs at Le Queyron; Larre; back the same way.": "Segnavia del sentiero segnato a Le Queyron; Larre; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Guil valley with Bramousse and Les Escoyères, seen from near the walk": "La valle del Guil con Bramousse e Les Escoyères, vista da vicino al percorso"
 });

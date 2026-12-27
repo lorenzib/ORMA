@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Madonna di Reggio, where path 581 starts": "Madonna di Reggio, dove parte il sentiero 581",
   "Steep hillsides covered in trees and scrub under a bright sky with some cloud.": "Ripidi pendii coperti di alberi e macchia sotto un cielo luminoso con qualche nuvola.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Madonna di Reggio. Path 581 starts here: follow its red and white waymarks.": "Parti dalla Madonna di Reggio. Il sentiero 581 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 581 to San Bernardino. Come back the same way.": "Segui i segnavia del sentiero 581 fino a San Bernardino. Torna per la stessa via.",
   "Path 581 waymarks from Madonna di Reggio; San Bernardino; back the same way.": "Segnavia del sentiero 581 dalla Madonna di Reggio; San Bernardino; ritorno per la stessa via.",

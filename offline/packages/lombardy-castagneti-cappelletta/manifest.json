@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-castagneti-cappelletta",
   "name": "Cappelletta from Castagneti",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:25:31.515Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.702Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 377080,
+  "packageBytes": 377007,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.91702,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappelletta from Castagneti safety information",
       "url": "safety.json",
-      "bytes": 2055,
-      "sha256": "8bdcc802a87f5dea4732ac3475a0998d8988ec9d5b847c1091fc7811c6eb27e0"
+      "bytes": 1982,
+      "sha256": "522537eed07f6d3ea1538c5ed98dd3b8982b05c05f58d6c7f5bb4ee5ecb4708a"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-prato-valentino-verdomana",
   "name": "Verdomana from Prato Valentino",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:06:23.475Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.861Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 479445,
+  "packageBytes": 479446,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18153,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Verdomana from Prato Valentino safety information",
       "url": "safety.json",
-      "bytes": 2036,
-      "sha256": "8df677dacb646c0ff1e3ad3d6e366d1db7dff746a807bffd977b0445a10008c4"
+      "bytes": 2037,
+      "sha256": "3620290238ef411b5b4f5f175999895fb2714267cef80add533ea09c34b7a63b"
     }
   ]
 }

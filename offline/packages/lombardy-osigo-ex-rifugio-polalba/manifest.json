@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osigo-ex-rifugio-polalba",
   "name": "Ex Rifugio Polalba from Osigo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:19:34.271Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.629Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 456358,
+  "packageBytes": 456285,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.86514,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ex Rifugio Polalba from Osigo safety information",
       "url": "safety.json",
-      "bytes": 2036,
-      "sha256": "2e9748f8c50cd26037d61c136e54de300d37fd7f4ef5ace3035fe5abce61717e"
+      "bytes": 1963,
+      "sha256": "e12add1fa9bd25594de18379e378038101596e7cbdd96d17122f62a2e8b98ccf"
     }
   ]
 }

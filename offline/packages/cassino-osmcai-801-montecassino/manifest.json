@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cassino-osmcai-801-montecassino",
   "name": "Montecassino from Monacato",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:14:31.574Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.339Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 445397,
@@ -233,7 +233,7 @@
       "label": "Montecassino from Monacato safety information",
       "url": "safety.json",
       "bytes": 1279,
-      "sha256": "4e9ce4f6c95a0c16eeb04016c76a8d113f9ae2a687a4d3398d4bfcda4ca89293"
+      "sha256": "cf01ecce38c9e456fa4db1affb1c87371b460d9aa3ded0d3b14ca351623a8fcd"
     }
   ]
 }

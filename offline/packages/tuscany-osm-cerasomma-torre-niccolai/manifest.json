@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cerasomma-torre-niccolai",
   "name": "Cerasomma to Torre Niccolai",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:44:14.656Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.290Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 330093,
@@ -233,7 +233,7 @@
       "label": "Cerasomma to Torre Niccolai safety information",
       "url": "safety.json",
       "bytes": 1571,
-      "sha256": "00694898b7a6e6dc33ef119ad6051609d05eb1f1887131fcd7f367797cb1f46d"
+      "sha256": "a57a4c3b1882d08842851a5dfade8f8c4eeefb353f98d32f0d11d1c681a74766"
     }
   ]
 }

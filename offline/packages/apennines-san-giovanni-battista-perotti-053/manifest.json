@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-san-giovanni-battista-perotti-053",
   "name": "Perotti from San Giovanni Battista",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:51:14.660Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.104Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 356645,
+  "packageBytes": 356571,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.6409,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Perotti from San Giovanni Battista safety information",
       "url": "safety.json",
-      "bytes": 1796,
-      "sha256": "916e8448782fff686cdd2ab25fda167b82df3d1c24a50ffcaa09ae3aa8b69ce8"
+      "bytes": 1722,
+      "sha256": "5aae57f6f1bc95c11505f9a2ec6119938dfa9ad662b1551afb8992d620a02d00"
     }
   ]
 }

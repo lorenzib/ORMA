@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-santicolo-fienili-lezzola",
   "name": "Fienili Lezzola from Santicolo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:46:52.842Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.818Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 316893,
+  "packageBytes": 316894,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15287,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Fienili Lezzola from Santicolo safety information",
       "url": "safety.json",
-      "bytes": 1724,
-      "sha256": "61a651028d27e9bd278bc6e5afeb186d8defa4728eae51ba3ef8c7a725be034e"
+      "bytes": 1725,
+      "sha256": "e01eba45bb8f24ffdae48576f3b1ce1f6feba6078763f682d199a9ac763fbe28"
     }
   ]
 }

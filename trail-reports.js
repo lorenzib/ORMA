@@ -161,7 +161,7 @@ function initTrailReports(map, trail){
 
     reviewListEl.innerHTML = visible.slice(0, 3).map(review => {
       const date = reviewDate(review);
-      const dateLabel = date ? date.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : tx('Recently');
+      const dateLabel = date ? date.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day: 'numeric', month: 'short', year: 'numeric' }) : tx('Recently');
       const dogName = review.dogContext && review.dogContext.name;
       const reviewer = dogName ? tx('{name}’s human', { name:trEsc(dogName) }) : tx('A ORMA member');
       const stars = [1, 2, 3, 4, 5].map(n => starSvgIcon(n <= Number(review.rating), 13)).join('');
@@ -303,6 +303,44 @@ function initTrailReports(map, trail){
   if (photoStripPrev) photoStripPrev.addEventListener('click', () => scrollPhotoStrip(-1));
   if (photoStripNext) photoStripNext.addEventListener('click', () => scrollPhotoStrip(1));
 
+  // A walk whose picture is only its route map asks walkers for the first
+  // photo (owner, 25 Dec 2026): a button under the picture on the map and a
+  // box in Photos and reviews. Both open the page's own Add a photo, which
+  // sends a guest to log in first. Once a photo is shown, both go.
+  function paintFirstPhoto(noPhotos){
+    const provenance = window.DoloPawsPhotoProvenance;
+    const ask = !!(noPhotos && provenance && provenance.needsPhoto(trail));
+    // Built here, not in trail.html: every walk's static page is generated
+    // from that file, and most walks never need the box.
+    const strip = document.getElementById('td2PhotosCard');
+    let box = document.getElementById('tpFirstPhoto');
+    if (ask && !box && strip){
+      box = document.createElement('div');
+      box.className = 'tp-first-photo';
+      box.id = 'tpFirstPhoto';
+      const word = key => `data-i18n="${key}">${trEsc(window.t(key))}`;
+      box.innerHTML = `<span class="tp-first-photo__ico" data-orma-icon="line:camera" aria-hidden="true"></span>
+        <span class="tp-first-photo__text"><strong ${word('page.trail.firstPhotoTitle')}</strong><span ${word('page.trail.firstPhotoLine')}</span></span>
+        <button type="button" class="tp-first-photo__btn" ${word('page.trail.addPhoto')}</button>`;
+      const add = box.querySelector('button');
+      add.addEventListener('click', () => openPhotoModal(add));
+      strip.before(box);
+      if (window.ORMAIcons && window.ORMAIcons.upgrade) window.ORMAIcons.upgrade(box);
+    }
+    if (box) box.hidden = !ask;
+    const tile = document.querySelector('.tl-phototile');
+    const shown = document.querySelector('.tl-add-photo');
+    if (!ask){ if (shown) shown.remove(); return; }
+    if (!tile || shown) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'tl-photo-credit tl-add-photo';
+    button.setAttribute('data-i18n', 'page.trail.firstPhotoShort');
+    button.textContent = window.t('page.trail.firstPhotoShort');
+    button.addEventListener('click', () => openPhotoModal(button));
+    tile.after(button);
+  }
+
   function renderPhotos(photos){
     if (!photosListEl) return;
     const visible = editorialPhotos.concat(licensedPhotos, photos.filter(photo =>
@@ -319,6 +357,7 @@ function initTrailReports(map, trail){
         return (bDate ? bDate.getTime() : 0) - (aDate ? aDate.getTime() : 0);
       });
     updatePhotoStripControls(visible.length);
+    paintFirstPhoto(visible.length === 0);
     if (!visible.length){
       // Photos and reviews share one card (owner, 10 Dec): with no photos the
       // strip is simply left out; "Add a photo" sits in the card's header.
@@ -385,7 +424,7 @@ function initTrailReports(map, trail){
       listEl.innerHTML = flags.map(f => {
         const t = FLAG_TYPES[f.type] || FLAG_TYPES.other;
         const d = flagDate(f);
-        const dateStr = d ? d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+        const dateStr = d ? d.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day: 'numeric', month: 'short', year: 'numeric' }) : '';
         const kmChip = (typeof f.km === 'number')
           ? `<span style="font-size:11px;font-weight:700;background:rgba(0,0,0,.07);padding:2px 8px;border-radius:10px;margin-left:8px;">km ${num(f.km)}</span>` : '';
         const removeLink = (uid && f.uid === uid)
@@ -533,9 +572,9 @@ function initTrailReports(map, trail){
     return false;
   }
 
-  function openPhotoModal(){
+  function openPhotoModal(from){
     if (!signedInFor('photo')) return;
-    if (window.OrmaTrailPopups) window.OrmaTrailPopups.photo(trail, addPhotoBtn);
+    if (window.OrmaTrailPopups) window.OrmaTrailPopups.photo(trail, from instanceof Element ? from : addPhotoBtn);
   }
 
   function openReviewModal(rating){

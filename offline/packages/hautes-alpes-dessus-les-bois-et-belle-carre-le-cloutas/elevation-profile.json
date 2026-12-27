@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas",
+  "distanceKm": 3,
+  "ascentM": 87,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 993
+    },
+    {
+      "km": 0.1,
+      "elev": 979
+    },
+    {
+      "km": 0.3,
+      "elev": 983
+    },
+    {
+      "km": 0.5,
+      "elev": 984
+    },
+    {
+      "km": 0.7,
+      "elev": 1020
+    },
+    {
+      "km": 0.9,
+      "elev": 1025
+    },
+    {
+      "km": 1.2,
+      "elev": 1043
+    },
+    {
+      "km": 1.4,
+      "elev": 1055
+    },
+    {
+      "km": 1.6,
+      "elev": 1058
+    },
+    {
+      "km": 1.7,
+      "elev": 1055
+    },
+    {
+      "km": 1.9,
+      "elev": 1044
+    },
+    {
+      "km": 2.1,
+      "elev": 1025
+    },
+    {
+      "km": 2.3,
+      "elev": 1020
+    },
+    {
+      "km": 2.6,
+      "elev": 984
+    },
+    {
+      "km": 2.8,
+      "elev": 983
+    },
+    {
+      "km": 3,
+      "elev": 991
+    }
+  ]
+}

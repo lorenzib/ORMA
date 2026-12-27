@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-calanque-de-sormiou-baumettes",
   "name": "Calanque de Sormiou over the Col des Baumettes from Les Baumettes",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:08:08.056Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.182Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 570774,
+  "packageBytes": 570763,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.20785,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Calanque de Sormiou over the Col des Baumettes from Les Baumettes safety information",
       "url": "safety.json",
-      "bytes": 3379,
-      "sha256": "196a59f5885712f9e4ae6e07676e300f9db30c99e34e0bd134f5613df13bd60e"
+      "bytes": 3368,
+      "sha256": "6ccc3aed02de279ef48a462be4bb9bc6130a488e5d04b70d96bb086631b35b75"
     }
   ]
 }

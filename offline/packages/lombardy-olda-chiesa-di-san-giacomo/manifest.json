@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-olda-chiesa-di-san-giacomo",
   "name": "Chiesa di San Giacomo from Olda",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:12.209Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.466Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 644834,
+  "packageBytes": 644761,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87068,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Giacomo from Olda safety information",
       "url": "safety.json",
-      "bytes": 1999,
-      "sha256": "041cc6fd725a064dc58ebf92448a435256d8bcc3aa97a0d31f950f5f18679c71"
+      "bytes": 1926,
+      "sha256": "fb08330795743211c376ba1a92c2bd1df8e78633ca9b2f2822be0aa183076ac4"
     }
   ]
 }

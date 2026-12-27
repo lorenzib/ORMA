@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Strada Monte Caio, where path 732 starts": "Strada Monte Caio, dove parte il sentiero 732",
   "Route map of Strada Monte Caio to Monte Caio: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Strada Monte Caio al Monte Caio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Strada Monte Caio. Path 732 starts here: follow its red and white waymarks.": "Parti da Strada Monte Caio. Il sentiero 732 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 732 to Monte Caio. Come back the same way.": "Segui i segnavia del sentiero 732 fino al Monte Caio. Torna per la stessa via.",
   "Path 732 waymarks from Strada Monte Caio; Monte Caio; back the same way.": "Segnavia del sentiero 732 da Strada Monte Caio; Monte Caio; ritorno per la stessa via.",

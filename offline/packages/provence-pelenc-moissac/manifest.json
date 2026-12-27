@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pelenc-moissac",
   "name": "Forêt du Pélenc loop from Moissac-Bellevue",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T17:09:44.275Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.617Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 629535,
@@ -233,7 +233,7 @@
       "label": "Forêt du Pélenc loop from Moissac-Bellevue safety information",
       "url": "safety.json",
       "bytes": 3074,
-      "sha256": "9dde0277e3c2e2f869253c9f79924c06de59aa99b218a0abe168d3a8404f728f"
+      "sha256": "229117d8bc0c000c156187058137326169227e55df30892c4221f139fd3d167e"
     }
   ]
 }

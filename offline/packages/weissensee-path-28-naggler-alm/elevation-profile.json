@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "weissensee-path-28-naggler-alm",
+  "distanceKm": 6.4,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 959
+    },
+    {
+      "km": 0.5,
+      "elev": 999
+    },
+    {
+      "km": 1,
+      "elev": 1083
+    },
+    {
+      "km": 1.5,
+      "elev": 1112
+    },
+    {
+      "km": 2,
+      "elev": 1196
+    },
+    {
+      "km": 2.4,
+      "elev": 1260
+    },
+    {
+      "km": 2.9,
+      "elev": 1327
+    },
+    {
+      "km": 3.4,
+      "elev": 1335
+    },
+    {
+      "km": 3.8,
+      "elev": 1284
+    },
+    {
+      "km": 4.3,
+      "elev": 1228
+    },
+    {
+      "km": 4.8,
+      "elev": 1137
+    },
+    {
+      "km": 5.3,
+      "elev": 1094
+    },
+    {
+      "km": 5.8,
+      "elev": 1008
+    },
+    {
+      "km": 6.3,
+      "elev": 974
+    },
+    {
+      "km": 6.4,
+      "elev": 959
+    }
+  ]
+}

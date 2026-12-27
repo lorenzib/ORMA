@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pighe-casniolo",
   "name": "Casniolo from Pighè",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T16:14:45.688Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.168Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1069029,
+  "packageBytes": 1069030,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.17428,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casniolo from Pighè safety information",
       "url": "safety.json",
-      "bytes": 1633,
-      "sha256": "3ed11604463a2c9a2a751daba25c1aa7d6225baf5126b2374bbe81e79b6dff19"
+      "bytes": 1634,
+      "sha256": "626cdf10422c02aa5b18b3658755736fa861285dc814e1cebfbb3143af72cb83"
     }
   ]
 }

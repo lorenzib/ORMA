@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "acciano-osmcai-577-san-benedetto-in-perillis",
   "name": "Forcella di Acciano from San Benedetto in Perillis on path 577",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.606Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:50.023Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 502078,
+  "packageBytes": 501708,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.17532,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Forcella di Acciano from San Benedetto in Perillis on path 577 safety information",
       "url": "safety.json",
-      "bytes": 2336,
-      "sha256": "f8a938dd03f70421289614218f3a6c2f2a30d592a4a560d46046b68c35146370"
+      "bytes": 1966,
+      "sha256": "de82e9733b0f565349200ec3cb67c44058070450dfd116f62f4105ad94208b83"
     }
   ]
 }

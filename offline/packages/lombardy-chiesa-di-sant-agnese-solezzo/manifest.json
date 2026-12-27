@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-chiesa-di-sant-agnese-solezzo",
   "name": "Solezzo from Chiesa di Sant'Agnese",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:58:42.369Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.117Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 607096,
+  "packageBytes": 607097,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32364,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Solezzo from Chiesa di Sant'Agnese safety information",
       "url": "safety.json",
-      "bytes": 2063,
-      "sha256": "089a15eaffdbe3f55d903365453322c6de106989df337b46d7159f1ac543428e"
+      "bytes": 2064,
+      "sha256": "6e6fa04d57a37f293f1af9fff4b78f4aa60fce634e7598e7725903b783e11a5c"
     }
   ]
 }

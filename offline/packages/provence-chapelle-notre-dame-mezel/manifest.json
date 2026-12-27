@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-notre-dame-mezel",
   "name": "Chapelle Notre-Dame loop from Mézel",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:03:34.253Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.475Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 309317,
@@ -233,7 +233,7 @@
       "label": "Chapelle Notre-Dame loop from Mézel safety information",
       "url": "safety.json",
       "bytes": 2263,
-      "sha256": "139f4f11299057be19cc2a59d4c3acab74dafa614d9ab8c2754c8a8c5f8931c1"
+      "sha256": "aa142836f39e4625a3a2f9ab34e72a2fab6d24f746088d695dcb322b73916b41"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-d-auvare-croix-sur-roudoule",
   "name": "Mont d’Auvare and Auvare loop from La Croix-sur-Roudoule",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:02:39.438Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.867Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 357275,
@@ -233,7 +233,7 @@
       "label": "Mont d’Auvare and Auvare loop from La Croix-sur-Roudoule safety information",
       "url": "safety.json",
       "bytes": 3358,
-      "sha256": "1ea848682fd71031075879483c58e0bf78fbaa2e5b14564c124244deb01c8c25"
+      "sha256": "f6589e6d974e52ba9dded674f3dce21d5bd16a7d4473feb61fd97393be2a48f1"
     }
   ]
 }

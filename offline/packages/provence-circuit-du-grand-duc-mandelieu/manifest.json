@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-du-grand-duc-mandelieu",
   "name": "Sentier du Grand Duc loop from Mandelieu-la-Napoule",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T18:17:53.374Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.343Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 386005,
@@ -233,7 +233,7 @@
       "label": "Sentier du Grand Duc loop from Mandelieu-la-Napoule safety information",
       "url": "safety.json",
       "bytes": 3026,
-      "sha256": "9a7c52547544d53b020f33831f487bbd1c379935dbf7b8680c070777024bc245"
+      "sha256": "ce0358e3fdf2ec12b657376f6118360fe647532960614c96bcc5838ebec1e327"
     }
   ]
 }

@@ -27,8 +27,8 @@ beforeEach(() => window.localStorage.clear());
 describe('homepage dog first', () => {
   test('the first screen asks the name in the owner\'s words', () => {
     setup();
-    expect(document.querySelector('#hpDfNameStep h1').textContent).toBe('Who\'s coming on the walk today?');
-    expect(document.querySelector('.hp-df-sub').textContent).toBe('Tell us your dog\'s name and we\'ll show you their best walks.');
+    expect(document.querySelector('#hpDfNameStep h1').textContent).toBe('Who’s coming on the walk today?');
+    expect(document.querySelector('.hp-df-sub').textContent).toBe('Tell us your dog’s name and we’ll show you their best walks.');
     expect(document.querySelector('#hpDfNameStep [type="submit"]').textContent).toBe('Show me walks');
     // No second box to switch to (owner, 5 Dec 2026): search is in the top bar.
     expect(document.getElementById('hpDfSearch')).toBeNull();

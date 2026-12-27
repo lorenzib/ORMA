@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cascina-oro-ceppo-della-forcola",
   "name": "Ceppo della Forcola from Cascina Oro",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:44:36.806Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.200Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 427470,
+  "packageBytes": 427397,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82817,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ceppo della Forcola from Cascina Oro safety information",
       "url": "safety.json",
-      "bytes": 1752,
-      "sha256": "a052ba53a61c2b37a1d6a7495ab85d223b214898e3c01a07f655b36e03645941"
+      "bytes": 1679,
+      "sha256": "2764285c37900daa0fbd9912f290e158ee85c0e46bfd4c20c504d92e9e97b04a"
     }
   ]
 }

@@ -1163,7 +1163,7 @@ function initHikeMode(map, trail, options){
           <p class="hk-outcome-intro">${esc(window.t('hike.suitPrivate'))}</p>
           <div class="hk-outcome-options" id="hkOutcomeOptions" role="radiogroup" aria-labelledby="hkSuitQ"></div>
           <div class="hk-outcome-followups" id="hkOutcomeFollowups" hidden>
-            <label for="hkWaterAccuracy">${esc(tx('Was the listed water information accurate?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkWaterAccuracy">${esc(tx('Was the listed water information accurate?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkWaterAccuracy">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="accurate">${esc(tx('Yes, it was accurate'))}</option>
@@ -1171,35 +1171,35 @@ function initHikeMode(map, trail, options){
               <option value="more_than_listed">${esc(tx('More water than listed'))}</option>
               <option value="not_checked">${esc(tx('I did not check'))}</option>
             </select>
-            <label for="hkLivestock">${esc(tx('Did you encounter livestock?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkLivestock">${esc(tx('Did you encounter livestock?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkLivestock">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="none">${esc(tx('No livestock at all'))}</option>
               <option value="seen_at_distance">${esc(tx('Seen, but at a distance'))}</option>
               <option value="close_encounter">${esc(tx('Passed close to them'))}</option>
             </select>
-            <label for="hkOffLead">${esc(tx('Were dogs off-lead on this route?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkOffLead">${esc(tx('Were dogs off-lead on this route?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkOffLead">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="all_on_lead">${esc(tx('Everyone kept dogs on the lead'))}</option>
               <option value="some_off_lead">${esc(tx('Some dogs were off-lead'))}</option>
               <option value="mostly_off_lead">${esc(tx('Most dogs were off-lead'))}</option>
             </select>
-            <label for="hkCrowding">${esc(tx('How busy was it?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkCrowding">${esc(tx('How busy was it?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkCrowding">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="quiet">${esc(tx('Quiet, room to give space'))}</option>
               <option value="moderate">${esc(tx('Steady foot traffic'))}</option>
               <option value="busy">${esc(tx('Busy throughout'))}</option>
             </select>
-            <label for="hkEnjoyment">${esc(tx('Did {name} enjoy it?', { name: dogName }))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkEnjoyment">${esc(tx('Did {name} enjoy it?', { name: dogName }))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkEnjoyment">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="loved_it">${esc(tx('Loved it'))}</option>
               <option value="fine">${esc(tx('Took it in their stride'))}</option>
               <option value="struggled">${esc(tx('Struggled with it'))}</option>
             </select>
-            <label for="hkReactiveFit">${esc(tx('Would you recommend it for a reactive dog?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkReactiveFit">${esc(tx('Would you recommend it for a reactive dog?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkReactiveFit">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="yes">${esc(tx('Yes, there is room to pass'))}</option>
@@ -1211,7 +1211,7 @@ function initHikeMode(map, trail, options){
               ${esc(tx('A posted restriction was missing from ORMA'))}
             </label>
             <fieldset>
-              <legend>${esc(tx('Any material hazard we should account for?'))} <span>${esc(tx('Optional'))}</span></legend>
+              <legend>${esc(tx('Any material hazard we should account for?'))} <span>${esc(tx('(optional)'))}</span></legend>
               <div class="hk-hazard-options">
                 <label><input type="checkbox" value="surface"> ${esc(tx('Surface'))}</label>
                 <label><input type="checkbox" value="exposure"> ${esc(tx('Exposure'))}</label>

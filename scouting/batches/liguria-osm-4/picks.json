@@ -38,7 +38,7 @@
    "path": 2690,
    "T2": 2678
   },
-  "shade": 50,
+  "shade": 49,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -59,7 +59,8 @@
   "parkNames": [],
   "pageName": "238: Gallaneto – Passo Prato Leone (AVML)",
   "more": [],
-  "keeperBy": "dal Comune di Campomorone"
+  "keeperBy": "dal Comune di Campomorone",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-valgiuncata-monte-stronzo",
@@ -94,7 +95,7 @@
    "T2": 2673,
    "track": 569
   },
-  "shade": 50,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -115,7 +116,8 @@
   "parkNames": [],
   "pageName": "133: Valgiuncata – Monte Stronzo (AVML)",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-pornassio-forte-bellarasco",
@@ -145,7 +147,7 @@
    "track": 621,
    "path": 1062
   },
-  "shade": 50,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -166,7 +168,8 @@
   "parkNames": [],
   "pageName": "332C: Forte Bellarasco (AVML) – Pornassio",
   "more": [],
-  "keeperBy": "dal Comune di Pornassio"
+  "keeperBy": "dal Comune di Pornassio",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-borgo-fornari-case-novella-superiore",
@@ -197,7 +200,7 @@
    "T2": 18,
    "track": 2363
   },
-  "shade": 50,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -218,6 +221,7 @@
   "parkNames": [],
   "pageName": "261C: Borgo Fornari – C. Novella Superiore (Incrocio con Anello Ronco Scrivia)",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

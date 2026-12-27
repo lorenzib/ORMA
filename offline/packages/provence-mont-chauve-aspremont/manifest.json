@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-mont-chauve-aspremont",
   "name": "Mont Chauve d’Aspremont loop from Aspremont",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:11.862Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.286Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 806536,
+  "packageBytes": 806516,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.76466,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont Chauve d’Aspremont loop from Aspremont safety information",
       "url": "safety.json",
-      "bytes": 3261,
-      "sha256": "aecbd49431331edd860c796d893a77c226e7a16e2355fb72f4bf745be71508ad"
+      "bytes": 3241,
+      "sha256": "45953329f43ef4576f1b331d5d00a95817b3e048724dd399019e7b08fc00bbcc"
     }
   ]
 }

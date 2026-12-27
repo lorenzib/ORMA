@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-martins-col-de-marignac",
+  "distanceKm": 5.3,
+  "ascentM": 141,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 625
+    },
+    {
+      "km": 0.4,
+      "elev": 646
+    },
+    {
+      "km": 0.8,
+      "elev": 662
+    },
+    {
+      "km": 1.2,
+      "elev": 668
+    },
+    {
+      "km": 1.6,
+      "elev": 681
+    },
+    {
+      "km": 2,
+      "elev": 710
+    },
+    {
+      "km": 2.4,
+      "elev": 723
+    },
+    {
+      "km": 2.7,
+      "elev": 740
+    },
+    {
+      "km": 2.8,
+      "elev": 730
+    },
+    {
+      "km": 3.2,
+      "elev": 711
+    },
+    {
+      "km": 3.6,
+      "elev": 691
+    },
+    {
+      "km": 4,
+      "elev": 661
+    },
+    {
+      "km": 4.4,
+      "elev": 661
+    },
+    {
+      "km": 4.8,
+      "elev": 658
+    },
+    {
+      "km": 5.2,
+      "elev": 641
+    },
+    {
+      "km": 5.3,
+      "elev": 625
+    }
+  ]
+}

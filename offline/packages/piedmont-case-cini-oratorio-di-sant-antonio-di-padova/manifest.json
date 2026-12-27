@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-case-cini-oratorio-di-sant-antonio-di-padova",
   "name": "Oratorio di Sant'Antonio di Padova from Case Cini",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:06.567Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.550Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 402802,
+  "packageBytes": 402803,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32261,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oratorio di Sant'Antonio di Padova from Case Cini safety information",
       "url": "safety.json",
-      "bytes": 2368,
-      "sha256": "a2329170b337cbe3a139f915229eef793137d7dbe86011be651f840fc92eada2"
+      "bytes": 2369,
+      "sha256": "051de7c9e18fb17fed919a56806b4c9d8f58625827e0acc986e4ffe6bb5c041d"
     }
   ]
 }

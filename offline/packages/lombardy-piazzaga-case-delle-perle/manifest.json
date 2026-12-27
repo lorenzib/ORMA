@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazzaga-case-delle-perle",
   "name": "Case delle Perle from Piazzaga",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:23:18.390Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.685Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 486723,
+  "packageBytes": 486650,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84124,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Case delle Perle from Piazzaga safety information",
       "url": "safety.json",
-      "bytes": 1732,
-      "sha256": "8a897dbeed912df43f9778e4a82518f5014cc421c7cdc840c96653202266a731"
+      "bytes": 1659,
+      "sha256": "f8a00a3a2a7c503d158b9129f9b6c7ae9d62f5b6fcf31b640457a42e6681eb54"
     }
   ]
 }

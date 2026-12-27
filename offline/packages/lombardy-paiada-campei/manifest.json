@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-paiada-campei",
   "name": "Campei from Paiada",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:58:07.209Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.113Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374968,
+  "packageBytes": 374969,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18742,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Campei from Paiada safety information",
       "url": "safety.json",
-      "bytes": 1595,
-      "sha256": "478f9ba59012dc56c7dfa1213b2bffc338f8c7ce9de388764618b0aafb90f0d9"
+      "bytes": 1596,
+      "sha256": "dc8f0b5f8ac513d725ff16a4d8f2b56fe99da35793e5d6fc69fb08826b7515fc"
     }
   ]
 }

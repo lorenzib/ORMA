@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-roviasca-colle-del-termine",
   "name": "Roviasca to Colle del Termine",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:35:49.027Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.504Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 766656,
@@ -233,7 +233,7 @@
       "label": "Roviasca to Colle del Termine safety information",
       "url": "safety.json",
       "bytes": 2039,
-      "sha256": "280d4f3d42413ffda758cfc71adf69bdb30284fe37f0a43b87de923098e4ba92"
+      "sha256": "dfd47db5676e6f42c4b2309cd92507a8a9bd4ca11ced72168bf2d73fdf08380d"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "ortona-dei-marsi-osmcai-v6-ortona-dei-marsi",
   "name": "Ortona dei Marsi from Casalotto",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:45:59.555Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.942Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 430841,
+  "packageBytes": 430471,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.9794,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ortona dei Marsi from Casalotto safety information",
       "url": "safety.json",
-      "bytes": 2500,
-      "sha256": "c8bd5fb2ceec71f893ed02c70c7dd176a3b0d3fd8ebb9f7153ac46988b5db0b9"
+      "bytes": 2130,
+      "sha256": "e363c578183e449a3d84ae3c317e268b23939670a7d3bb254bf5dc8d6b84d458"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sotto-il-monte-giovanni-xxiii-monte-canto",
   "name": "Monte Canto from Sotto il Monte Giovanni XXIII",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:58.354Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.154Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 686718,
+  "packageBytes": 686645,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70468,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Canto from Sotto il Monte Giovanni XXIII safety information",
       "url": "safety.json",
-      "bytes": 1783,
-      "sha256": "3fae176aec93fcd85aa81da48389ead1f4f639ae97c1dd209cfb7294bf8fc080"
+      "bytes": 1710,
+      "sha256": "fe71adac88dfa5809b36a8ee252044d44d380a8fa443736a3091f4e159986188"
     }
   ]
 }

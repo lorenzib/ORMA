@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-plateau-de-saint-barnabe-courmes",
   "name": "Plateau de Saint-Barnabé loop from Courmes",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:02:21.990Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.695Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 344074,
@@ -233,7 +233,7 @@
       "label": "Plateau de Saint-Barnabé loop from Courmes safety information",
       "url": "safety.json",
       "bytes": 2997,
-      "sha256": "4644be6dffed8a40b9025092038ed5cb29b09e842e047d9e8cea2ce5b95a3829"
+      "sha256": "c4548cfaf002446f274a46314a5c9a01e4a1c3bb7456fd07a457fab5dcfd27e3"
     }
   ]
 }

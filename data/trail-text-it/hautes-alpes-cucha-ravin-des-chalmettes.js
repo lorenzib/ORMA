@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cucha, Cervières, where the waymarked path starts": "Cucha, Cervières, dove parte il sentiero segnato",
-  "Route map of Ravin des Chalmettes from Cucha: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cucha a Ravin des Chalmettes: il tracciato e la salita, disegnati da ORMA",
+  "Orange larches on a slope and a rocky hillside above dry pasture under cloud": "Larici arancioni su un pendio roccioso sopra pascoli secchi, con cielo nuvoloso",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cucha (Cervières), at about 2,051 m. The yellow waymarks for the waymarked path start here.": "Parti da Cucha (Cervières), a circa 2.051 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Ravin des Chalmettes. The path climbs about 130 m to Ravin des Chalmettes, at about 2,184 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Ravin des Chalmettes. Si sale di circa 130 m fino a Ravin des Chalmettes, a circa 2.184 m. Torna per la stessa via.",
   "The waymarked path signs at Cucha; Ravin des Chalmettes; back the same way.": "Segnavia del sentiero segnato a Cucha; Ravin des Chalmettes; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn larches above open pasture, on the walk": "Larici d’autunno sopra i pascoli aperti, lungo il percorso"
 });

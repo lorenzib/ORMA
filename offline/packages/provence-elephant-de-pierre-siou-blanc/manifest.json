@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-elephant-de-pierre-siou-blanc",
   "name": "Éléphant de pierre loop from La Lébrière",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:39:08.928Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.984Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 304878,
+  "packageBytes": 304879,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.21945,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Éléphant de pierre loop from La Lébrière safety information",
       "url": "safety.json",
-      "bytes": 3373,
-      "sha256": "d24ce3fdddcf1a361e4a084dd53b7384f4864489e93a11e970e016d0538146df"
+      "bytes": 3374,
+      "sha256": "f437da6dc60f4ca04caab90b1464da9486f231e4663806ab1b2b26639ce5c81c"
     }
   ]
 }

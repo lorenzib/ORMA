@@ -15,7 +15,7 @@ describe('standalone draft route planner', () => {
   test('is entered from Explore and absent from trail detail', () => {
     // Named for what it does -- loops, one-way and out and back -- marked new
     // and experimental, in the menu under Record a walk.
-    expect(homeHtml).toContain('href="route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Draw your own route <span class="li-menu-badge">New</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Loop, one-way or out and back · experimental</small>');
+    expect(homeHtml).toContain('href="route-planner.html"><span class="li-menu-title" data-i18n="page.index.drawYourOwnRouteNew">Draw your own route <span class="li-menu-badge">New</span></span><small data-i18n="page.index.loopOnewayOrOutAnd">Loop, one-way or out and back · beta</small>');
     expect(homeHtml).not.toContain('Draft a loop');
     expect(homeHtml).toContain('li-plan-route');
     expect(homeHtml.indexOf('li-plan-route')).toBeLessThan(homeHtml.indexOf('class="li-body"'));

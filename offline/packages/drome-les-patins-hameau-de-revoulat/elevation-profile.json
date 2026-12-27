@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-patins-hameau-de-revoulat",
+  "distanceKm": 3.9,
+  "ascentM": 86,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1001
+    },
+    {
+      "km": 0.3,
+      "elev": 1002
+    },
+    {
+      "km": 0.6,
+      "elev": 1008
+    },
+    {
+      "km": 0.9,
+      "elev": 1018
+    },
+    {
+      "km": 1.2,
+      "elev": 1033
+    },
+    {
+      "km": 1.6,
+      "elev": 1074
+    },
+    {
+      "km": 1.8,
+      "elev": 1069
+    },
+    {
+      "km": 2,
+      "elev": 1087
+    },
+    {
+      "km": 2.1,
+      "elev": 1069
+    },
+    {
+      "km": 2.5,
+      "elev": 1055
+    },
+    {
+      "km": 2.7,
+      "elev": 1037
+    },
+    {
+      "km": 3,
+      "elev": 1019
+    },
+    {
+      "km": 3.3,
+      "elev": 1009
+    },
+    {
+      "km": 3.5,
+      "elev": 1001
+    },
+    {
+      "km": 3.6,
+      "elev": 1001
+    },
+    {
+      "km": 3.9,
+      "elev": 1002
+    }
+  ]
+}

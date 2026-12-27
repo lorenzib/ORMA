@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bardineto-pianfieno",
   "name": "Bardineto to Pianfieno",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:48:52.198Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.732Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 421243,
@@ -233,7 +233,7 @@
       "label": "Bardineto to Pianfieno safety information",
       "url": "safety.json",
       "bytes": 1575,
-      "sha256": "f1eb017a6c27e7a3c1128443a4a90de7d6c93f314f2b27a8283302a452438620"
+      "sha256": "0229c835bc74a47b3371dbc1e515a6cd414f19bc8d5d5b84ad25136bb947b12d"
     }
   ]
 }

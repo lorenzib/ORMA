@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-lagoni-rocca-pumaccioletto",
   "name": "Lagoni to Rocca Pumaccioletto",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:16:11.405Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.493Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 366613,
@@ -233,7 +233,7 @@
       "label": "Lagoni to Rocca Pumaccioletto safety information",
       "url": "safety.json",
       "bytes": 1585,
-      "sha256": "34bb3c9a55a6bc2331848585a0240fc8448899bc04cb9f3a51963980992ae79a"
+      "sha256": "c7dddc51f5cf3c6702e8a1666e052053daac0031a3bca2dda0c56baedf63cb5f"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-negron-col-du-fanget-auzet",
   "name": "Négron from the Col du Fanget",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:21:52.307Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.832Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 245159,
@@ -233,7 +233,7 @@
       "label": "Négron from the Col du Fanget safety information",
       "url": "safety.json",
       "bytes": 2755,
-      "sha256": "fd57f07eb82f5bd19dc6f7269c8017e8ea90bb1b9e12d7f8072369994c2ed651"
+      "sha256": "ec2abbe0cffb774f595d0fae9b93a626c6b8a3300abedcd790c3eacb4a3f7f8d"
     }
   ]
 }

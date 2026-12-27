@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Germagnano, where path 806B starts": "Germagnano, dove parte il sentiero 806B",
   "Route map of Germagnano to La Spinella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Germagnano a La Spinella: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Germagnano. Path 806B starts here: follow its red and white waymarks.": "Parti da Germagnano. Il sentiero 806B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 806B to La Spinella. Come back the same way.": "Segui i segnavia del sentiero 806B fino a La Spinella. Torna per la stessa via.",
   "Path 806B waymarks from Germagnano; La Spinella; back the same way.": "Segnavia del sentiero 806B da Germagnano; La Spinella; ritorno per la stessa via.",

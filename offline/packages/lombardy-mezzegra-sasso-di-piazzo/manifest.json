@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mezzegra-sasso-di-piazzo",
   "name": "Sasso di Piazzo from Mezzegra",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:34:43.047Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.707Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1499399,
+  "packageBytes": 1499326,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97884,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sasso di Piazzo from Mezzegra safety information",
       "url": "safety.json",
-      "bytes": 1745,
-      "sha256": "03dd0d0a1729614c1aaf65cd7220ac6bbdf26aa2ec65fbb7ebb07cb8424c5c65"
+      "bytes": 1672,
+      "sha256": "a28d6411e5c8e111cf189009709e1451d7ae23bbd73ce873845250f9840c3a5a"
     }
   ]
 }

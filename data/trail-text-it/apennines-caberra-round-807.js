@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Caberra, Bardi, where CAI path 807 starts": "Caberra, Bardi, dove parte il sentiero CAI 807",
   "Route map of Caberra round: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Caberra: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Caberra (Bardi), at about 680 m. The red and white signs for CAI path 807 start here.": "Parti da Caberra (Bardi), a circa 680 m. Qui partono i segnavia bianco-rossi del sentiero CAI 807.",
   "Follow the signs for CAI path 807 through the woods and round back to Caberra.": "Segui i segnavia del sentiero CAI 807 nel bosco e torna a Caberra.",
   "CAI path 807 signs at Caberra; back to Caberra.": "Segnavia del sentiero CAI 807 a Caberra; ritorno a Caberra.",

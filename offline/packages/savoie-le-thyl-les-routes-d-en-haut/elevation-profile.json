@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-thyl-les-routes-d-en-haut",
+  "distanceKm": 6.8,
+  "ascentM": 284,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1361
+    },
+    {
+      "km": 0.6,
+      "elev": 1403
+    },
+    {
+      "km": 1,
+      "elev": 1447
+    },
+    {
+      "km": 1.6,
+      "elev": 1498
+    },
+    {
+      "km": 2.1,
+      "elev": 1530
+    },
+    {
+      "km": 2.6,
+      "elev": 1582
+    },
+    {
+      "km": 3.1,
+      "elev": 1623
+    },
+    {
+      "km": 3.4,
+      "elev": 1644
+    },
+    {
+      "km": 3.5,
+      "elev": 1630
+    },
+    {
+      "km": 4,
+      "elev": 1590
+    },
+    {
+      "km": 4.6,
+      "elev": 1550
+    },
+    {
+      "km": 5.1,
+      "elev": 1506
+    },
+    {
+      "km": 5.6,
+      "elev": 1464
+    },
+    {
+      "km": 6.1,
+      "elev": 1410
+    },
+    {
+      "km": 6.6,
+      "elev": 1365
+    },
+    {
+      "km": 6.8,
+      "elev": 1361
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-cai-bl451-campo-di-sotto",
   "name": "Pocol from Campo di Sotto",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.397Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.843Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 289784,
@@ -233,7 +233,7 @@
       "label": "Pocol from Campo di Sotto safety information",
       "url": "safety.json",
       "bytes": 2287,
-      "sha256": "c275ffeb165e95118bdf74c143c92adfb20fcacfd9a148becdbaa0798dc4d6b8"
+      "sha256": "5ff644b2d50b19ef559f2197eff01cd80b2b0ca38d2099ce0b0fcaa47d66d3d9"
     }
   ]
 }

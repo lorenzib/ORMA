@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "paularo-cai-454a-casera-lodin",
   "name": "Casera Lodin from Casera Ramaz",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:54:00.830Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.612Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 389257,
@@ -233,7 +233,7 @@
       "label": "Casera Lodin from Casera Ramaz safety information",
       "url": "safety.json",
       "bytes": 2097,
-      "sha256": "47407e0b45613117b441421b5508f2a5ae9d7c215cf50f1c1f00c939d719e47b"
+      "sha256": "f1dfbea13337a5e6e026b9c71508ed858f6f0e4c7218a45f2630c5b55a54e5ec"
     }
   ]
 }

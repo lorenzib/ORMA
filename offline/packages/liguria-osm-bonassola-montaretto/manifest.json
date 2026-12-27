@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bonassola-montaretto",
   "name": "Bonassola to Montaretto",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:19:33.338Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.289Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 631615,
@@ -233,7 +233,7 @@
       "label": "Bonassola to Montaretto safety information",
       "url": "safety.json",
       "bytes": 1729,
-      "sha256": "efa13b44eee544ba6e91a9149a1b979702b23850828a7690b321ccfbe36fd3f7"
+      "sha256": "d917da447a69c0504849c7969d9212db8e637358f9e244eacf83d27485759d43"
     }
   ]
 }

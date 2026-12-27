@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-le-chateau-les-blancs",
   "name": "Les Blancs from Le Château",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:23:14.114Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.223Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 352728,
@@ -233,7 +233,7 @@
       "label": "Les Blancs from Le Château safety information",
       "url": "safety.json",
       "bytes": 1914,
-      "sha256": "a27d92ae350155424582382f8cdfa542064a01afa33b4a4b8d071a839d2049e9"
+      "sha256": "d0555ce9bebb480a93288fcfa2819a15c3a0e2389dffdbe0211f7fd3e6bdeebc"
     }
   ]
 }

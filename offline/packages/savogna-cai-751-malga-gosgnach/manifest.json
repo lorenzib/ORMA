@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savogna-cai-751-malga-gosgnach",
   "name": "Malga Gosgnach from Montemaggiore",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:37:04.297Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.585Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 386502,
+  "packageBytes": 386132,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19268,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Gosgnach from Montemaggiore safety information",
       "url": "safety.json",
-      "bytes": 2274,
-      "sha256": "f25044f881afd917f9053400a823ef27c2408495d89715cfec37d1e0810def19"
+      "bytes": 1904,
+      "sha256": "3cb0820e4a64bb5a3e9ac5397bd69e08316b5c74f9d936e89a720becf636d531"
     }
   ]
 }

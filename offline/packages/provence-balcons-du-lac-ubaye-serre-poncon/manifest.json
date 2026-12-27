@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-balcons-du-lac-ubaye-serre-poncon",
   "name": "Balcons du Lac loop from Le Fein",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:09:27.208Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.483Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 525718,
@@ -233,7 +233,7 @@
       "label": "Balcons du Lac loop from Le Fein safety information",
       "url": "safety.json",
       "bytes": 2389,
-      "sha256": "6dfd7e40eb255eef1de037f97207d7ea6c1eadc33f95ab7575b8051ec64ac511"
+      "sha256": "e5dc7f5d7734e1a34a271ca7a1bb751cefb2f2c5bc0210cf3f503e5db628ebbf"
     }
   ]
 }

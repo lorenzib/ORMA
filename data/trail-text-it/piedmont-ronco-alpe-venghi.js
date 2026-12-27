@@ -7,12 +7,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Ronco, Alagna Valsesia, where waymarked path 208 starts": "Ronco, Alagna Valsesia, dove parte il sentiero 208",
-  "Route map of Alpe Venghi from Ronco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronco all’Alpe Venghi: il tracciato e la salita, disegnati da ORMA",
+  "Dark timber houses with stone roofs around a stone fountain, with green wooded slopes behind": "Case in legno scuro con tetti in pietra attorno a una fontana, con pendii boscosi alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ronco (Alagna Valsesia), at about 1,280 m. The red and white signs for waymarked path 208 start here.": "Parti da Ronco (Alagna Valsesia), a circa 1.280 m. Qui partono i segnavia bianco-rossi del sentiero 208.",
   "Follow the signs for waymarked path 208 past Ronco Superiore, Z'Ise Hus and Hinundre Mud to Alpe Venghi. Come back the same way.": "Segui i segnavia del sentiero 208 passando per Ronco Superiore, Z'Ise Hus e Hinundre Mud fino all’Alpe Venghi. Torna per la stessa via.",
   "Waymarked path 208 signs at Ronco; Ronco Superiore; Z'Ise Hus; Hinundre Mud; Alpe Venghi; back the same way.": "Segnavia del sentiero 208 a Ronco; Ronco Superiore; Z'Ise Hus; Hinundre Mud; Alpe Venghi; ritorno per la stessa via.",
   "Fontana delle tre acque": "Fontana delle tre acque",
   "Fontanella": "Fontanella",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old wooden houses and a stone fountain at Pedemonte, near the walk": "Antiche case in legno e una fontana di pietra a Pedemonte, vicino al percorso"
 });

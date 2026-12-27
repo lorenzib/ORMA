@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-fiumari-poggio-squilla-283",
   "name": "Poggio Squilla from Fiumari",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T15:28:26.728Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.992Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 431291,
+  "packageBytes": 431292,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.88027,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Poggio Squilla from Fiumari safety information",
       "url": "safety.json",
-      "bytes": 1664,
-      "sha256": "9c3f270ee7c199a1b917292f91b51299710cc24ae5976df2e62c97792e3c2f6e"
+      "bytes": 1665,
+      "sha256": "6c6a980b2d02a1fad9863e4efba51f4fadcf48109bcb1ad3f0c7d4340bdbf4bc"
     }
   ]
 }

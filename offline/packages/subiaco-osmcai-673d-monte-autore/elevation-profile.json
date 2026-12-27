@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "subiaco-osmcai-673d-monte-autore",
+  "distanceKm": 14.3,
+  "ascentM": 641,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1546
+    },
+    {
+      "km": 1.1,
+      "elev": 1582
+    },
+    {
+      "km": 2.2,
+      "elev": 1670
+    },
+    {
+      "km": 3.3,
+      "elev": 1631
+    },
+    {
+      "km": 4.4,
+      "elev": 1528
+    },
+    {
+      "km": 4.5,
+      "elev": 1500
+    },
+    {
+      "km": 5.5,
+      "elev": 1611
+    },
+    {
+      "km": 6.5,
+      "elev": 1762
+    },
+    {
+      "km": 7.1,
+      "elev": 1829
+    },
+    {
+      "km": 7.4,
+      "elev": 1796
+    },
+    {
+      "km": 8.5,
+      "elev": 1681
+    },
+    {
+      "km": 9.6,
+      "elev": 1511
+    },
+    {
+      "km": 10.7,
+      "elev": 1611
+    },
+    {
+      "km": 11.8,
+      "elev": 1679
+    },
+    {
+      "km": 12.9,
+      "elev": 1578
+    },
+    {
+      "km": 14,
+      "elev": 1544
+    },
+    {
+      "km": 14.3,
+      "elev": 1546
+    }
+  ]
+}

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-roncacci-sentiero-dei-cervi",
   "name": "Sentiero dei cervi",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:06:58.577Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:46.495Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 584384,
+  "packageBytes": 584385,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1916,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero dei cervi safety information",
       "url": "safety.json",
-      "bytes": 2274,
-      "sha256": "28a4e8a23d3ecb12653e7f80facdfb34b549141758f61dccb51386f8f2e6da8c"
+      "bytes": 2275,
+      "sha256": "862308781ae7d5c46176f1e1785a5fa55dc2562d159411ed00014ce8c23afdba"
     }
   ]
 }

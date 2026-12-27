@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "roccantica-osmcai-360b-roccantica",
   "name": "Colle Orselli from Roccantica",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.254Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:50.001Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 407102,
@@ -233,7 +233,7 @@
       "label": "Colle Orselli from Roccantica safety information",
       "url": "safety.json",
       "bytes": 1260,
-      "sha256": "498eda9f33ae3c58a485471e954a23eb4e021ccc533c0c0a93cffc7a7e8b6dcb"
+      "sha256": "7f7352af45e7f5faddf03c8d93e0e244abbbee9582b18f80a47c9e7914c69305"
     }
   ]
 }

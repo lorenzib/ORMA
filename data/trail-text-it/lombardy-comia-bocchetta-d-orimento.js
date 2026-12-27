@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Comia, Centro Valle Intelvi, where waymarked path 950 starts": "Comia, Centro Valle Intelvi, dove parte il sentiero 950",
-  "Route map of Bocchetta d'Orimento from Comia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Comia alla Bocchetta d'Orimento: il tracciato e la salita, disegnati da ORMA",
+  "Dry summer meadows with a small pond, scattered trees and wooded hills": "Prati estivi con un piccolo stagno, alberi sparsi e colline boscose",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Comia (Centro Valle Intelvi), at about 740 m. The red and white signs for waymarked path 950 start here.": "Parti da Comia (Centro Valle Intelvi), a circa 740 m. Qui partono i segnavia bianco-rossi del sentiero 950.",
   "Follow the signs for waymarked path 950 past Alpe Grande to Bocchetta d'Orimento. Come back the same way.": "Segui i segnavia del sentiero 950 passando per Alpe Grande fino alla Bocchetta d'Orimento. Torna per la stessa via.",
   "Waymarked path 950 signs at Comia; Alpe Grande; Bocchetta d'Orimento; back the same way.": "Segnavia del sentiero 950 a Comia; Alpe Grande; Bocchetta d'Orimento; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows between Alpe d’Orimento and Monte Generoso, near the walk": "Prati tra l’Alpe d’Orimento e il Monte Generoso, vicino al percorso"
 });

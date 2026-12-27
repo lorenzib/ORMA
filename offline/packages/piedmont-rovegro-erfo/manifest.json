@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-rovegro-erfo",
   "name": "Erfo from Rovegro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:22:53.871Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.680Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 501617,
+  "packageBytes": 501544,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.95907,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Erfo from Rovegro safety information",
       "url": "safety.json",
-      "bytes": 1741,
-      "sha256": "535ab05fb518596107cc63ac98eb2a360b674f30ab09bdbe4f379562c1ad44e6"
+      "bytes": 1668,
+      "sha256": "a5029d6fcf07e3568f09318045f5e1fda7a0adb5fde36fac4bb2252856b5f201"
     }
   ]
 }

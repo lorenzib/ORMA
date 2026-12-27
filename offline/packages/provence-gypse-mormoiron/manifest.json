@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-gypse-mormoiron",
   "name": "Le Gypse loop from Mormoiron",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:08:59.023Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.938Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 645665,
+  "packageBytes": 645666,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.05946,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Gypse loop from Mormoiron safety information",
       "url": "safety.json",
-      "bytes": 3063,
-      "sha256": "87d9f5ccd8f5ae2d6a4d4f59b478ba287c2cdb7357db0ec4413e8f591653411c"
+      "bytes": 3064,
+      "sha256": "943d06b75e1250c9679cf02418555bd44f686a205b8e3cc1f9aa5370cefb80bf"
     }
   ]
 }

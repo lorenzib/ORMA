@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-san-lorenzo-pra-la-varda",
   "name": "Prà la Varda from San Lorenzo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:14.171Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.172Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 380756,
+  "packageBytes": 380683,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.08965,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prà la Varda from San Lorenzo safety information",
       "url": "safety.json",
-      "bytes": 1749,
-      "sha256": "889e5a6b884969e3abca713e010c7c81591d5df798cb52a26993c41584995bde"
+      "bytes": 1676,
+      "sha256": "6707146e9930036935deea82e2101411ddce458286bffc4d264ef0dd6471e44b"
     }
   ]
 }

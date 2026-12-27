@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-croix-de-cabris-cabris",
   "name": "Croix de Cabris from Cabris",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:03:27.747Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.162Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 524639,
@@ -233,7 +233,7 @@
       "label": "Croix de Cabris from Cabris safety information",
       "url": "safety.json",
       "bytes": 3104,
-      "sha256": "9769eae0611ebc3d5ebaa3fcd9444c10ad588164bfe82fb2b83937ce076debc4"
+      "sha256": "278efaf31085934c5a6f50144f1fc86f4519f96f5e55b143b356ba6639e855e9"
     }
   ]
 }

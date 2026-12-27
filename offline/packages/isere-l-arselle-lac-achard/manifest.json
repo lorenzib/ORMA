@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-l-arselle-lac-achard",
   "name": "Lac Achard from L'Arselle",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:09.576Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.373Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 494148,
@@ -233,7 +233,7 @@
       "label": "Lac Achard from L'Arselle safety information",
       "url": "safety.json",
       "bytes": 2040,
-      "sha256": "49dd6922bf17b3d520a17f60cf2e56b8d0687075cc0604da0e5f0aec24c39ad7"
+      "sha256": "8d183ef7f62cded009b7fea9fca1431bf2dc09dab053ae5f43d82d3fb5d82693"
     }
   ]
 }

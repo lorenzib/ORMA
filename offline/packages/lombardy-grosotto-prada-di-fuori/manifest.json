@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-grosotto-prada-di-fuori",
   "name": "Prada di fuori from Grosotto",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:28:03.360Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.423Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 569597,
+  "packageBytes": 569598,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26715,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prada di fuori from Grosotto safety information",
       "url": "safety.json",
-      "bytes": 1863,
-      "sha256": "5a43e95a46ad18509fcc75cbbc3ec9d0ff5bd920a350e74be57eb5c06370e91c"
+      "bytes": 1864,
+      "sha256": "b6a302c23ae4161a5a0b024c32ebbd2e042c2709bc16bd0c6fb39d2c98de432e"
     }
   ]
 }

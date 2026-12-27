@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-palazzo-del-pero-crocina",
   "name": "Palazzo del Pero to Crocina",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:35:22.628Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.069Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 653956,
@@ -233,7 +233,7 @@
       "label": "Palazzo del Pero to Crocina safety information",
       "url": "safety.json",
       "bytes": 1613,
-      "sha256": "853af41f1fb57f5b6261de54d117db2f06a6a85bde2eba00a2b79fa546c5d6de"
+      "sha256": "b4c6c8ececa8aab43ed67b5cd5e7d7403e82e9bbaa24b8bb2538d7a9509434fd"
     }
   ]
 }

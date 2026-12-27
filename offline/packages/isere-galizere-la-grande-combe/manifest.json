@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-galizere-la-grande-combe",
   "name": "La Grande Combe from Galizère",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:59:46.308Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.285Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 373628,
@@ -233,7 +233,7 @@
       "label": "La Grande Combe from Galizère safety information",
       "url": "safety.json",
       "bytes": 1670,
-      "sha256": "2df21401c700aa5f856cd4447732730e620e38c23bde7b54ca9599c610059563"
+      "sha256": "51544ae66381697b0224c5254ded842d9b386625c477e8e1fcf4b38d85d21932"
     }
   ]
 }

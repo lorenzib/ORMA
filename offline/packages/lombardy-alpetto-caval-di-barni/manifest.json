@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpetto-caval-di-barni",
   "name": "Caval di Barni from Alpetto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:10.247Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.304Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 804200,
+  "packageBytes": 804127,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90335,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Caval di Barni from Alpetto safety information",
       "url": "safety.json",
-      "bytes": 1714,
-      "sha256": "860930bd57349ef13216ff60cfba3927b73f8e931d5150ba9faf2bf739d58696"
+      "bytes": 1641,
+      "sha256": "2bfe17f0863720cb4330506ef043b87a8c5711c3ff1205085c70a3fb46391370"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-rosets-peloset",
+  "distanceKm": 6.6,
+  "ascentM": 378,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1371
+    },
+    {
+      "km": 0.5,
+      "elev": 1432
+    },
+    {
+      "km": 1,
+      "elev": 1493
+    },
+    {
+      "km": 1.5,
+      "elev": 1525
+    },
+    {
+      "km": 2,
+      "elev": 1585
+    },
+    {
+      "km": 2.5,
+      "elev": 1629
+    },
+    {
+      "km": 3,
+      "elev": 1689
+    },
+    {
+      "km": 3.3,
+      "elev": 1711
+    },
+    {
+      "km": 3.4,
+      "elev": 1703
+    },
+    {
+      "km": 3.9,
+      "elev": 1659
+    },
+    {
+      "km": 4.5,
+      "elev": 1598
+    },
+    {
+      "km": 5,
+      "elev": 1560
+    },
+    {
+      "km": 5.5,
+      "elev": 1513
+    },
+    {
+      "km": 6,
+      "elev": 1451
+    },
+    {
+      "km": 6.5,
+      "elev": 1391
+    },
+    {
+      "km": 6.6,
+      "elev": 1371
+    }
+  ]
+}

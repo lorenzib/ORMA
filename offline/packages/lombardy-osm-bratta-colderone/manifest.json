@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-bratta-colderone",
   "name": "Bratta to Colderone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:25:22.927Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.454Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286594,
+  "packageBytes": 286593,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72405,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bratta to Colderone safety information",
       "url": "safety.json",
-      "bytes": 1556,
-      "sha256": "4e2031f94a3dbfd39ce08efefa41338e13cd614332c79215c31ef04804ff43bc"
+      "bytes": 1555,
+      "sha256": "22b35589d25ab0f18c2f03627316f8bd3901e1ff2abc96c00119768736bba4d2"
     }
   ]
 }

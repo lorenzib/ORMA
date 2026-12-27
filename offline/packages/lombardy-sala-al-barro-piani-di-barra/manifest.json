@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sala-al-barro-piani-di-barra",
   "name": "Piani di Barra from Sala al Barro",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:38.074Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.293Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 714105,
+  "packageBytes": 714032,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81772,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piani di Barra from Sala al Barro safety information",
       "url": "safety.json",
-      "bytes": 1734,
-      "sha256": "22472b08f6b4df9b16a45f32387960dd0804cccf5bd29967950487f5162320a1"
+      "bytes": 1661,
+      "sha256": "910a471f36a413fab4f448e64f9258a3819df05c2e567ea1595f5f4a04584ac6"
     }
   ]
 }

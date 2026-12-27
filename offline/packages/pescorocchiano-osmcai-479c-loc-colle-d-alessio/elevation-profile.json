@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescorocchiano-osmcai-479c-loc-colle-d-alessio",
+  "distanceKm": 2.7,
+  "ascentM": 169,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 589
+    },
+    {
+      "km": 0.2,
+      "elev": 609
+    },
+    {
+      "km": 0.4,
+      "elev": 625
+    },
+    {
+      "km": 0.6,
+      "elev": 687
+    },
+    {
+      "km": 0.9,
+      "elev": 746
+    },
+    {
+      "km": 1,
+      "elev": 760
+    },
+    {
+      "km": 1.2,
+      "elev": 769
+    },
+    {
+      "km": 1.3,
+      "elev": 762
+    },
+    {
+      "km": 1.5,
+      "elev": 764
+    },
+    {
+      "km": 1.7,
+      "elev": 761
+    },
+    {
+      "km": 1.9,
+      "elev": 746
+    },
+    {
+      "km": 2.1,
+      "elev": 696
+    },
+    {
+      "km": 2.3,
+      "elev": 628
+    },
+    {
+      "km": 2.5,
+      "elev": 613
+    },
+    {
+      "km": 2.7,
+      "elev": 590
+    }
+  ]
+}

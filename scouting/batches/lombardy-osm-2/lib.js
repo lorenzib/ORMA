@@ -155,7 +155,7 @@ function walk(p, ctx) {
     t2 >= 100 ? `OSM sac_scale: ${fmtKm(t2 / 1000)} km of T2 (mountain_hiking), no T3 or harder: caution line.` : 'No T3 or harder on OSM.',
     `The line is OSM hiking route ${ref || ''} (relation ${p.rel}${p.regRef ? `, register code ${p.regRef}` : ''}, kept by the ${keeper}), ${fmtKm(km1)} km ${loop ? 'round' : 'one way'}, chained with no gaps${p.reversed ? ' and drawn from the other end, so it starts at ' + A : ''}; figures measured by ORMA (EU-DEM 25 m: ${about(p.emin)} to ${about(p.emax)} m; DIN 33466).`,
     `No overlap with any ORMA walk.`,
-    `Shade ${shade}%: share of the line in tree cover on ESA WorldCover 2021 (10 m).`,
+    `Shade ${shade}%: ${p.shadeNote || 'share of the line in tree cover on ESA WorldCover 2021 (10 m)'}.`,
     p.photo ? `Photo: ${p.photo.credit}, ${p.photo.distance} m from the line.` : `No photo yet: map picture (owner, 10 Dec 2026).`,
   ].join(' ');
 

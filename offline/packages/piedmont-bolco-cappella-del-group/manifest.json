@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bolco-cappella-del-group",
   "name": "Cappella del Group from Bolco",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:56.827Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.954Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 546101,
+  "packageBytes": 546102,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10343,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella del Group from Bolco safety information",
       "url": "safety.json",
-      "bytes": 2032,
-      "sha256": "8952e2a66e209ab4afa973d3534d21dce4caa943a0b98494b07224bac612f2b9"
+      "bytes": 2033,
+      "sha256": "7a2d639648c3f07b69ad7fbb4e0a098ff071bf1538e74496713866e87a27c00e"
     }
   ]
 }

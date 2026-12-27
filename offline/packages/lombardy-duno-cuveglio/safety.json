@@ -10,7 +10,7 @@
     "highestPointM": 869,
     "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 50
   },
   "trailhead": {
     "lat": 45.91299,
@@ -19,7 +19,6 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "A short steep pitch of about 10 m is graded T3 in OSM: take it slowly and keep your dog close.",
     "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
     "The path crosses or follows a road for about 30 m in all: lead on there.",

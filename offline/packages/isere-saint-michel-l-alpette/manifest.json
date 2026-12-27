@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-saint-michel-l-alpette",
   "name": "L'Alpette from Saint-Michel",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:21:48.097Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.175Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 295936,
@@ -233,7 +233,7 @@
       "label": "L'Alpette from Saint-Michel safety information",
       "url": "safety.json",
       "bytes": 2100,
-      "sha256": "14604e774541a59e9cec29274b963aa37c6fe894bcd24fb3707d6b21da7bff8c"
+      "sha256": "9017ae1d603cecca519e05041380390c250c158d8b6e88aeb7eb20eb626adbd4"
     }
   ]
 }

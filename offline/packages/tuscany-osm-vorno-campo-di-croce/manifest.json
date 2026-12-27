@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vorno-campo-di-croce",
   "name": "Strada Comunale di Vorno to Campo di Croce",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.810Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.399Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 390297,
@@ -233,7 +233,7 @@
       "label": "Strada Comunale di Vorno to Campo di Croce safety information",
       "url": "safety.json",
       "bytes": 1818,
-      "sha256": "aec88a24a28ce00036a0da2bf2cc7f1107376ce2a7222b9c3a93a49357ae61f2"
+      "sha256": "ef4fa0631a29c956be06b197677737e2aef5c6abf5e39a4648c729da7b080243"
     }
   ]
 }

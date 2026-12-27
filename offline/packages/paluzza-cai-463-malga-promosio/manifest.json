@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "paluzza-cai-463-malga-promosio",
   "name": "Malga Promosio from Cleulis di Laipacco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:53:20.494Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.607Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 546229,
@@ -233,7 +233,7 @@
       "label": "Malga Promosio from Cleulis di Laipacco safety information",
       "url": "safety.json",
       "bytes": 2338,
-      "sha256": "a42ca8d0d503ed7ff4fb80bd1d696e28ccc557045770a273002609f9735d3bfb"
+      "sha256": "79d6ed2edd1e344838cad51b5e199c605d82a67764452c08fde7336fc3f9b0d7"
     }
   ]
 }

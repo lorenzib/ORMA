@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-des-cols-hautes-duyes",
   "name": "Col Saint-Pierre and Col d’Ainac loop from Auribeau",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:03:08.737Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.530Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 238714,
@@ -233,7 +233,7 @@
       "label": "Col Saint-Pierre and Col d’Ainac loop from Auribeau safety information",
       "url": "safety.json",
       "bytes": 2425,
-      "sha256": "3b209ae13fa7380388575c0f4f09e28cbd689e88a6708ca03951dd6bc9fce9f1"
+      "sha256": "a2cb0828eec2439715b88bfcdf099ea0997414d175e7e120f7486c5f62d8e2b2"
     }
   ]
 }

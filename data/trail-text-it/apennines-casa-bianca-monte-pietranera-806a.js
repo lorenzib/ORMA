@@ -1,7 +1,7 @@
 // apennines-casa-bianca-monte-pietranera-806a in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 806A from Casa Bianca along through woods and clearings to Monte Pietranera, and back the same way": "il sentiero CAI 806A dalla Casa Bianca tra boschi e radure fino al Monte Pietranera, e ritorno per la stessa via",
-  "CAI path 806A from Casa Bianca along through woods and clearings to Monte Pietranera, and back the same way: 7.4 km there and back with 481 m of climb, about 3 h 30.": "Il sentiero CAI 806A dalla Casa Bianca tra boschi e radure fino al Monte Pietranera, e ritorno per la stessa via: 7,4 km andata e ritorno con 481 m di dislivello, circa 3 h 30.",
+  "CAI path 806A from Casa Bianca through the woods to Monte Pietranera, and back the same way": "il sentiero CAI 806A dalla Casa Bianca nel bosco fino al Monte Pietranera, e ritorno per la stessa via",
+  "CAI path 806A from Casa Bianca through the woods to Monte Pietranera, and back the same way: 7.4 km there and back with 481 m of climb, about 3 h 30.": "Il sentiero CAI 806A dalla Casa Bianca nel bosco fino al Monte Pietranera, e ritorno per la stessa via: 7,4 km andata e ritorno con 481 m di dislivello, circa 3 h 30.",
   "Start at Casa Bianca: 3.7 km and about 240 m up to Monte Pietranera, then the same way back, about 3 h 30 in all, measured by ORMA. Part shaded, part open.": "Parti dalla Casa Bianca: 3,7 km e circa 240 m di salita fino al Monte Pietranera, poi ritorno per la stessa via, circa 3 h 30 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

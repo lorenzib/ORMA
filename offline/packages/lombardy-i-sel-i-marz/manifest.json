@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-i-sel-i-marz",
   "name": "I Marz from I Sel",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:22.623Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.536Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318755,
+  "packageBytes": 318756,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.41469,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "I Marz from I Sel safety information",
       "url": "safety.json",
-      "bytes": 1646,
-      "sha256": "4bc19722134ba6ae21c02906ca67f3d64d5924e7e08cc1142c49c8ced4cece11"
+      "bytes": 1647,
+      "sha256": "a602360bc087a22b80bb0c53674bb5178b87b70267abc369b176d61b7bab3c91"
     }
   ]
 }

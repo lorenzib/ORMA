@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-cascina-veirera-rossiglione",
   "name": "Rossiglione to Cascina Veirera",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.301Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.098Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 389454,
@@ -233,7 +233,7 @@
       "label": "Rossiglione to Cascina Veirera safety information",
       "url": "safety.json",
       "bytes": 1759,
-      "sha256": "caed0ea6386eea5bfd738dec8d98b618da067666b316f466b6d3c58848ed9f35"
+      "sha256": "6a8c47d7aa7135e0a4f30f91b540b6192a0d1a0c0fd5df392fd20b9cdd59e04c"
     }
   ]
 }

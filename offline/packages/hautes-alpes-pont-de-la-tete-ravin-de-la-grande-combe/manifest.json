@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pont-de-la-tete-ravin-de-la-grande-combe",
   "name": "Ravin de la Grande Combe from Pont de la Tête",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:01:38.739Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.828Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 269646,
+  "packageBytes": 269647,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.72414,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ravin de la Grande Combe from Pont de la Tête safety information",
       "url": "safety.json",
-      "bytes": 1831,
-      "sha256": "90cc89e49213f37c7d2f1a356370a1f23b98aada15ed5037c0552c6a3d5ab4ff"
+      "bytes": 1832,
+      "sha256": "0cdf5e7c5e7626e08deeb4f218b7d5e1686a0e0c4d67793e10ab8106fbcb554b"
     }
   ]
 }

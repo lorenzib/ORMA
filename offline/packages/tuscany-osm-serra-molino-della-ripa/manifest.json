@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-serra-molino-della-ripa",
   "name": "Serra to Molino della Ripa",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:45:37.714Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.763Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 584807,
@@ -233,7 +233,7 @@
       "label": "Serra to Molino della Ripa safety information",
       "url": "safety.json",
       "bytes": 1557,
-      "sha256": "049caa81221083ff884ff7003b430211019b145d692cccc8e0ea9e324c26a800"
+      "sha256": "3fc8876eb94bb68d2da70f898abfe1905f00eb88f9f90c4bf2dc724f9a7f5a23"
     }
   ]
 }

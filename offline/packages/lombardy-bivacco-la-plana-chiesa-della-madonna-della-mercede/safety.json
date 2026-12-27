@@ -10,7 +10,7 @@
     "highestPointM": 978,
     "expectedDuration": "4 h 5 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 51
   },
   "trailhead": {
     "lat": 45.830834,
@@ -19,7 +19,6 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
     "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",

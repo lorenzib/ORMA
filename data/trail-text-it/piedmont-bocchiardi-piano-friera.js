@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Bocchiardi, Pramollo, where waymarked path 305 starts": "Bocchiardi, Pramollo, dove parte il sentiero 305",
-  "Route map of Piano Friera from Bocchiardi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bocchiardi al Piano Friera: il tracciato e la salita, disegnati da ORMA",
+  "Old houses and a bell tower above bare trees on a hillside": "Vecchie case e un campanile sopra alberi spogli su un versante",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Bocchiardi (Pramollo), at about 1,190 m. The red and white signs for waymarked path 305 start here.": "Parti da Bocchiardi (Pramollo), a circa 1.190 m. Qui partono i segnavia bianco-rossi del sentiero 305.",
   "Follow the signs for waymarked path 305 past L'Eiretta to Piano Friera. Come back the same way.": "Segui i segnavia del sentiero 305 passando per L'Eiretta fino al Piano Friera. Torna per la stessa via.",
   "Waymarked path 305 signs at Bocchiardi; L'Eiretta; Piano Friera; back the same way.": "Segnavia del sentiero 305 a Bocchiardi; L'Eiretta; Piano Friera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of La Ruata in Pramollo, near the walk": "La borgata La Ruata a Pramollo, vicino al percorso"
 });

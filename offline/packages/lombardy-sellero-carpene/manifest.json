@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sellero-carpene",
   "name": "Carpene from Sellero",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:47:54.200Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.838Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 625904,
+  "packageBytes": 625831,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04054,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Carpene from Sellero safety information",
       "url": "safety.json",
-      "bytes": 1593,
-      "sha256": "932ec57b496f4b04d98d0502770146c8e2878e3808f52b8d6665ac45bf023e3c"
+      "bytes": 1520,
+      "sha256": "3faeb58e7f91bf159205026d3c372b2d519c14d18d573e3f97ff54def2db970d"
     }
   ]
 }

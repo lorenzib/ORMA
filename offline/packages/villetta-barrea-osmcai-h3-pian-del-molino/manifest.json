@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "villetta-barrea-osmcai-h3-pian-del-molino",
   "name": "Pian del Molino from Villetta Barrea",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:20:08.064Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.448Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 407185,
@@ -233,7 +233,7 @@
       "label": "Pian del Molino from Villetta Barrea safety information",
       "url": "safety.json",
       "bytes": 2581,
-      "sha256": "a1c0e12376381be48f0cdd9611583c76526500b8d7c5f8b09030cf79c08332fb"
+      "sha256": "f61a45334e6e5394ea47226486fadeb9c7d4127e019c7fd09250ae8a53559896"
     }
   ]
 }

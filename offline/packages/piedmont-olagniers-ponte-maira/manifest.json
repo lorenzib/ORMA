@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-olagniers-ponte-maira",
   "name": "Olagniers to the path S16 junction near Saretto",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.644Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:47.949Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 352666,
+  "packageBytes": 352667,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.46931,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Olagniers to the path S16 junction near Saretto safety information",
       "url": "safety.json",
-      "bytes": 2051,
-      "sha256": "d2b90f133cd10982a8e67f76544b0994b14fe2d376452c7e7de7e5e79d5996af"
+      "bytes": 2052,
+      "sha256": "714d560be6a5c137f33970d94dd7948dde764bc02efa46ece07cddf1615a1dde"
     }
   ]
 }

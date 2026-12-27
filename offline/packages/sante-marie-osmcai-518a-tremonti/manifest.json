@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "sante-marie-osmcai-518a-tremonti",
   "name": "Chiesetta di San Quirico from Tremonti",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.561Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.927Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 635804,
@@ -233,7 +233,7 @@
       "label": "Chiesetta di San Quirico from Tremonti safety information",
       "url": "safety.json",
       "bytes": 1475,
-      "sha256": "d829f47ac06bf7fa8e4aba4d18a0514442a78f30e65243e9a8d6baf6de275e46"
+      "sha256": "3326ab252ad1555520837a2775ef8cd496bfd6344dc981bd05ca74b54ac7597b"
     }
   ]
 }

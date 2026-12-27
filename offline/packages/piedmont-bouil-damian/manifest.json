@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bouil-damian",
   "name": "Ruhà from Bouil",
-  "version": "2026.12.25-beta.2",
-  "generatedAt": "2026-12-25T18:21:23.812Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.779Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 454723,
+  "packageBytes": 454724,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.37341,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ruhà from Bouil safety information",
       "url": "safety.json",
-      "bytes": 1610,
-      "sha256": "9ab111b0ecc6e96d7d5bbb76c70fdc3e918892db598110a13d35323ad158a5d6"
+      "bytes": 1611,
+      "sha256": "a38cdce5c8b34555b611e6aad440477c440e92c2ef514d4137b72afaa3d87d85"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alp-dal-prina-capanna-mara",
   "name": "Capanna Mara from Alp dal Prina",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:33:01.100Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.782Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 277336,
+  "packageBytes": 277337,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83745,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Capanna Mara from Alp dal Prina safety information",
       "url": "safety.json",
-      "bytes": 1707,
-      "sha256": "fde9449d6e772fc8c33d4ae21fe9d277a9b1c142c8a2daa69b6742aed3508c08"
+      "bytes": 1708,
+      "sha256": "f3bd0e159f5c5158d74ecd93b188245c13017254de73e3afd4196f1f20a56ffd"
     }
   ]
 }

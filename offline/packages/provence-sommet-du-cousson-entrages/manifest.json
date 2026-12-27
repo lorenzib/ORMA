@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-sommet-du-cousson-entrages",
   "name": "Sommet du Cousson loop from Entrages",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T05:17:47.999Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.705Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 344482,
@@ -233,7 +233,7 @@
       "label": "Sommet du Cousson loop from Entrages safety information",
       "url": "safety.json",
       "bytes": 3031,
-      "sha256": "3b0d07222368a7a8afb259b40a5e279a91a19b299c0d823f3ecdb43c1d72f9b9"
+      "sha256": "6201aedf0198b9cb00064f105e5330ab1d85ce20158e5e1cfc89ce9ae15ea897"
     }
   ]
 }

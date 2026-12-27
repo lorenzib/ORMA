@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-cascade-du-vegay-maison-du-fondeur",
   "name": "Cascade du Végay from the Maison du Fondeur",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:36:29.396Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.326Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 235442,
@@ -233,7 +233,7 @@
       "label": "Cascade du Végay from the Maison du Fondeur safety information",
       "url": "safety.json",
       "bytes": 3097,
-      "sha256": "faf9be8eb6052539908b3ea6143b97e988a7deca214fb1156d2f7b67c8a3a582"
+      "sha256": "30434deb50bb6bd1e9729e6a0107a1b1be82c4792d61c062fd0fe8c17d0843b4"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-vertova-dasla",
   "name": "Madonnina di Filanda to Dasla",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.831Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.188Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1128247,
@@ -233,7 +233,7 @@
       "label": "Madonnina di Filanda to Dasla safety information",
       "url": "safety.json",
       "bytes": 2060,
-      "sha256": "22e2f88586576d3c7b94751f3afe43d867dafd963ff6430dfd6c94e6a87656e3"
+      "sha256": "1b8c8461e61c269110c9da56f38351ec90368c60cbcc276a5056d417d24bf390"
     }
   ]
 }

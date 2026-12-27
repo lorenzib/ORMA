@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cugliate-monte-la-nave",
   "name": "Monte la Nave from Cugliate",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:48:32.936Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.959Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 506087,
+  "packageBytes": 506014,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94412,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte la Nave from Cugliate safety information",
       "url": "safety.json",
-      "bytes": 1672,
-      "sha256": "fa7b34bbdcccf754d95453e28b709e1986c40721a6e533244b6838769c7cd8ad"
+      "bytes": 1599,
+      "sha256": "bd9fcc2bc320536bb32d79f2ccddcf690c74168c7b3f68276366aef2886d4292"
     }
   ]
 }

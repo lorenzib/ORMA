@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ossuccio-gaggio",
   "name": "Gaggio from Ossuccio",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:44:48.046Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.555Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1165777,
+  "packageBytes": 1165704,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96926,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Gaggio from Ossuccio safety information",
       "url": "safety.json",
-      "bytes": 1629,
-      "sha256": "7b06636acd8fea0e73fd1f1e6297a54784bc5874a34a756a2356c06f25269829"
+      "bytes": 1556,
+      "sha256": "cd6451510c746eaf2c2cbd1e59e58c20f5ac0a7f17819d7022a5594594a8fc9d"
     }
   ]
 }

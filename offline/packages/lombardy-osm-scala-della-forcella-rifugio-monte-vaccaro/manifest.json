@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro",
   "name": "Rifugio Monte Vaccaro to Scala della Forcella",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.531Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.123Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 290405,
@@ -233,7 +233,7 @@
       "label": "Rifugio Monte Vaccaro to Scala della Forcella safety information",
       "url": "safety.json",
       "bytes": 2151,
-      "sha256": "8a316f1bc527ad0bd7ff65355725a844ce68692b16dc2be7ad69b00f24faaa0b"
+      "sha256": "f769bc0c7a48299e5e35fa6906f534877f27c0b0275c76244b89a063df550ad4"
     }
   ]
 }

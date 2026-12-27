@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-moia-sasso-della-vecchia",
   "name": "Sasso della Vecchia from Moia",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:51.733Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.310Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1092614,
+  "packageBytes": 1092541,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81654,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sasso della Vecchia from Moia safety information",
       "url": "safety.json",
-      "bytes": 2033,
-      "sha256": "b59badbbff4813608d8a843968a0be8278f3dc5e294a597ff6be0c7dd9699780"
+      "bytes": 1960,
+      "sha256": "88d1047a3dae02142c1b84c1437492009a96c76e1ef63cfac12b12488e658fe9"
     }
   ]
 }

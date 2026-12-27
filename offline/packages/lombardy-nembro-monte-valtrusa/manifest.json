@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-nembro-monte-valtrusa",
   "name": "Monte Valtrusa from Nembro",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:44:25.889Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.233Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 780012,
+  "packageBytes": 779939,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74103,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Valtrusa from Nembro safety information",
       "url": "safety.json",
-      "bytes": 1996,
-      "sha256": "7ac6ec634b52d51a1a73b38bb22be7a153ac484ed2aae0bc93b9fdb5e70892c2"
+      "bytes": 1923,
+      "sha256": "9800c25bf9d7b9b1a10f6f9b31d57743553bba0d60973632a206df28cfd4ba3b"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-monts-de-luminy",
   "name": "Monts de Luminy loop from Luminy",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:07:47.854Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.273Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 668005,
+  "packageBytes": 668006,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.21617,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monts de Luminy loop from Luminy safety information",
       "url": "safety.json",
-      "bytes": 2635,
-      "sha256": "820cf121db7651888507f75a0b910e3d57d320b88a20078bbc62a3d7f3fdbba9"
+      "bytes": 2636,
+      "sha256": "8a1faead36544ab7f7d5c3bdf62f8f0da15b9d6c264eae40e8cd9c35aaccdf3b"
     }
   ]
 }

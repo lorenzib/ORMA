@@ -10,7 +10,7 @@
     "highestPointM": 1186,
     "expectedDuration": "1 h 10 min",
     "difficulty": "Moderate",
-    "shadePercent": 22
+    "shadePercent": 78
   },
   "trailhead": {
     "lat": 46.196267,
@@ -19,9 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "Cows may graze around Malga Gosgnach in summer: keep your dog on a short lead near the herd and walk calmly past.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
     "From late autumn to spring the path can hold snow and ice.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
@@ -46,7 +44,6 @@
     "Malga Gosgnach from Montemaggiore": "Malga Gosgnach da Montemaggiore",
     "Montemaggiore, where CAI path 751 begins": "Montemaggiore, dove inizia il sentiero CAI 751",
     "Cows may graze around Malga Gosgnach in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Gosgnach: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
-    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }
 }

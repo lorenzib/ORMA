@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rocchetta-monte-le-malee-602b",
+  "distanceKm": 11.5,
+  "ascentM": 280,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 157
+    },
+    {
+      "km": 0.6,
+      "elev": 146
+    },
+    {
+      "km": 0.9,
+      "elev": 148
+    },
+    {
+      "km": 1.7,
+      "elev": 151
+    },
+    {
+      "km": 2.7,
+      "elev": 170
+    },
+    {
+      "km": 3.5,
+      "elev": 215
+    },
+    {
+      "km": 4.4,
+      "elev": 319
+    },
+    {
+      "km": 5.1,
+      "elev": 384
+    },
+    {
+      "km": 6,
+      "elev": 364
+    },
+    {
+      "km": 6.3,
+      "elev": 387
+    },
+    {
+      "km": 6.8,
+      "elev": 339
+    },
+    {
+      "km": 7.7,
+      "elev": 224
+    },
+    {
+      "km": 8.6,
+      "elev": 185
+    },
+    {
+      "km": 9.5,
+      "elev": 157
+    },
+    {
+      "km": 10.4,
+      "elev": 154
+    },
+    {
+      "km": 11.2,
+      "elev": 154
+    },
+    {
+      "km": 11.5,
+      "elev": 157
+    }
+  ]
+}

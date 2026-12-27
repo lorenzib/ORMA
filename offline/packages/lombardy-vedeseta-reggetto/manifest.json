@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vedeseta-reggetto",
   "name": "Reggetto from Vedeseta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:35:22.203Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.738Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 656696,
+  "packageBytes": 656697,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88766,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Reggetto from Vedeseta safety information",
       "url": "safety.json",
-      "bytes": 1617,
-      "sha256": "ebb43730542009590df68289e520604900d134919c69589c442a2d28871d7110"
+      "bytes": 1618,
+      "sha256": "c624f309043694f4866808798d0037a085368044b021f10b1d0f47a08c87e5b8"
     }
   ]
 }

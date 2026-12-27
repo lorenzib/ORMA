@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-nanchard-les-glieres",
   "name": "Les Glières from Nanchard",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:31.204Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.383Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 265983,
@@ -233,7 +233,7 @@
       "label": "Les Glières from Nanchard safety information",
       "url": "safety.json",
       "bytes": 1616,
-      "sha256": "1044c81f42e1842d28cdcafa7f42d8308ebb69d06b7e873b18c3de796d8fbca0"
+      "sha256": "b1cfce37873e8c1cab69d62abf570fb4dddf668d3b27b370bfef35a22968fce6"
     }
   ]
 }

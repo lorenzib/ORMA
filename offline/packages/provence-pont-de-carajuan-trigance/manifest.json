@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-pont-de-carajuan-trigance",
   "name": "Pont de Carajuan from Trigance",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:26.842Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.900Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 491574,
@@ -233,7 +233,7 @@
       "label": "Pont de Carajuan from Trigance safety information",
       "url": "safety.json",
       "bytes": 3212,
-      "sha256": "f1cf187998732df4717a8f005671bffa671041be063149c1a19ec401068a9dad"
+      "sha256": "2fcaa7f309d2849495af86420c054250524b60a81b6a5237a6209c0c7b8ba02e"
     }
   ]
 }

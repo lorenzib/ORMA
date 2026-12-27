@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rova-passo-di-ganda",
   "name": "Passo di Ganda from Rova",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:01.194Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.071Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 965276,
+  "packageBytes": 965277,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78504,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo di Ganda from Rova safety information",
       "url": "safety.json",
-      "bytes": 1941,
-      "sha256": "d722a4c0fef623d8c43d020aed88ca5f454d4f2085b6e03da0c88226399fa754"
+      "bytes": 1942,
+      "sha256": "43c74f17287a9d0eda50e745cdd8da502a45e1720cd5da158f701e2949ae9805"
     }
   ]
 }

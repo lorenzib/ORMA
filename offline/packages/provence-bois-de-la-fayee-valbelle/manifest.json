@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-bois-de-la-fayee-valbelle",
   "name": "Bois de la Fayée and Pas de Jean Richaud loop from the Aire de St Robert",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:29:28.259Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.330Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 254601,
@@ -233,7 +233,7 @@
       "label": "Bois de la Fayée and Pas de Jean Richaud loop from the Aire de St Robert safety information",
       "url": "safety.json",
       "bytes": 3015,
-      "sha256": "09d9ef79dbb2c131e2e8335605f723d72b253a495ae8e559f02d5e4b5b0d0134"
+      "sha256": "6a258205e8152cbbf991ba670d70c618c6267e38f64c898b1476ab7868362762"
     }
   ]
 }

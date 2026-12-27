@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-piazza-brembana-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from Piazza Brembana",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:55:15.834Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.335Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 986211,
+  "packageBytes": 986138,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94594,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Rocco from Piazza Brembana safety information",
       "url": "safety.json",
-      "bytes": 1759,
-      "sha256": "c66babb765cb252e4c0dd89d4875b35894c00bc2168206731c4bd72d5b9add04"
+      "bytes": 1686,
+      "sha256": "dcbf110cfe478aef98a1830d19bc890e0fdcf5819ccbd42af9279b873f0f9330"
     }
   ]
 }

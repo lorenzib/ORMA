@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tresenda-pian-vezzola",
   "name": "Pian Vezzola from Tresenda",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:01.859Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.518Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318529,
+  "packageBytes": 318530,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.48574,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pian Vezzola from Tresenda safety information",
       "url": "safety.json",
-      "bytes": 1711,
-      "sha256": "3fc21eeaa8c88eaebb319b82471824464b0d9b2abf061b7153babaeca54a058a"
+      "bytes": 1712,
+      "sha256": "0be485970d5bc741e3f79b02c3a043c1d4729000a9895eeba42410b04833091f"
     }
   ]
 }

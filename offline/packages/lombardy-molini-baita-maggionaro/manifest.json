@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-molini-baita-maggionaro",
   "name": "Baita Maggionaro from Molini",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:44:48.630Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.238Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 666269,
+  "packageBytes": 666270,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.4073,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baita Maggionaro from Molini safety information",
       "url": "safety.json",
-      "bytes": 2009,
-      "sha256": "cc9ff82c4b75f5441f18f62c94fc0a0b2793acc95c7914d32b9bae988e96942f"
+      "bytes": 2010,
+      "sha256": "7b9807a4dda629b1954827fd7f2b2fab1aab1f78f0148933b82aedcc432d5ea9"
     }
   ]
 }

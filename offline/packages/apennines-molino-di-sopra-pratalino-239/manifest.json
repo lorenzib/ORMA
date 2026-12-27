@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-molino-di-sopra-pratalino-239",
   "name": "Pratalino from Molino di Sopra",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T14:38:54.434Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.953Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 644143,
@@ -233,7 +233,7 @@
       "label": "Pratalino from Molino di Sopra safety information",
       "url": "safety.json",
       "bytes": 1679,
-      "sha256": "8c4b6b69f16a195ddf2c8ecdf9c4231e935c0f333f5a36a90f6ff63d181618f8"
+      "sha256": "fd761c1d4bdb011be9a36ea008cabf3e3b79d03ebdc4e3e2f7054c2dcc75e88b"
     }
   ]
 }

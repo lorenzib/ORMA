@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 240 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 240 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "San Bernardo di Mendatica, where path 360C starts": "San Bernardo di Mendatica, dove parte il sentiero 360C",
-  "Route map of San Bernardo di Mendatica to Mendatica: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Bernardo di Mendatica a Mendatica: il tracciato e la salita, disegnati da ORMA",
+  "A hillside village above terraced slopes, with a snow-topped mountain behind": "Un paese sul pendio sopra i terrazzamenti, con una montagna innevata alle spalle",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Bernardo di Mendatica. Path 360C starts here: follow its red and white waymarks.": "Parti da San Bernardo di Mendatica. Il sentiero 360C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 360C past Colle San Bernardo di Mendatica to Mendatica. Come back the same way.": "Segui i segnavia del sentiero 360C, passando Colle San Bernardo di Mendatica, fino a Mendatica. Torna per la stessa via.",
   "Path 360C waymarks from San Bernardo di Mendatica; Colle San Bernardo di Mendatica; Mendatica; back the same way.": "Segnavia del sentiero 360C da San Bernardo di Mendatica; Colle San Bernardo di Mendatica; Mendatica; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Mendatica below snow-dusted mountains, near the walk": "Il paese di Mendatica sotto le montagne imbiancate, vicino al percorso"
 });

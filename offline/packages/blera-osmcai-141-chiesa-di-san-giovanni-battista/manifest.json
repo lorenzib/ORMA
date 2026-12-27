@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "blera-osmcai-141-chiesa-di-san-giovanni-battista",
   "name": "Villa San Giovanni in Tuscia from Blera",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.477Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.670Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 565412,
@@ -233,7 +233,7 @@
       "label": "Villa San Giovanni in Tuscia from Blera safety information",
       "url": "safety.json",
       "bytes": 1686,
-      "sha256": "a5a07e8375b5e61d07e834f9e89bfc6ade2676aba4f3b66e4a6e81f0854697e7"
+      "sha256": "60cc334faf3c307c89543eda98607b8bdaeb02c2a3e8ba7743abed6ed6f260c1"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-plateau-de-la-palud-ubraye",
   "name": "Plateau de la Palud loop from Ubraye",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:06:26.602Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.928Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 323352,
@@ -233,7 +233,7 @@
       "label": "Plateau de la Palud loop from Ubraye safety information",
       "url": "safety.json",
       "bytes": 2645,
-      "sha256": "b15fa6fcff0bb2760434df27a045bccbeb66b3ce57506d2d6c2a4d256bd83177"
+      "sha256": "fc32eaabfe8d40f57c95f2f6fb4f2c4201409987a12a220c81d68ec0dcbd6518"
     }
   ]
 }

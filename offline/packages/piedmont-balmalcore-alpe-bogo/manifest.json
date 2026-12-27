@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-balmalcore-alpe-bogo",
   "name": "Alpe Bogo from Balmalcore",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:46:07.985Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.227Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 520990,
+  "packageBytes": 520991,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25384,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Bogo from Balmalcore safety information",
       "url": "safety.json",
-      "bytes": 2033,
-      "sha256": "9a822943c02bbdbbb06e93af0ea376c90cf418f60e47b478f79fb1232e69b3b3"
+      "bytes": 2034,
+      "sha256": "538f9cec6be222d1935023eb48613b2eb47110e1c2c8da236df3233ab37c970c"
     }
   ]
 }

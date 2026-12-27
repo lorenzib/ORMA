@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-tour-petit-monchardon",
+  "distanceKm": 4.6,
+  "ascentM": 420,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 363
+    },
+    {
+      "km": 0.4,
+      "elev": 354
+    },
+    {
+      "km": 0.7,
+      "elev": 446
+    },
+    {
+      "km": 1.1,
+      "elev": 520
+    },
+    {
+      "km": 1.4,
+      "elev": 595
+    },
+    {
+      "km": 1.7,
+      "elev": 598
+    },
+    {
+      "km": 2.1,
+      "elev": 675
+    },
+    {
+      "km": 2.3,
+      "elev": 688
+    },
+    {
+      "km": 2.4,
+      "elev": 680
+    },
+    {
+      "km": 2.8,
+      "elev": 624
+    },
+    {
+      "km": 3.1,
+      "elev": 603
+    },
+    {
+      "km": 3.4,
+      "elev": 535
+    },
+    {
+      "km": 3.8,
+      "elev": 463
+    },
+    {
+      "km": 4.1,
+      "elev": 378
+    },
+    {
+      "km": 4.4,
+      "elev": 323
+    },
+    {
+      "km": 4.5,
+      "elev": 352
+    },
+    {
+      "km": 4.6,
+      "elev": 363
+    }
+  ]
+}

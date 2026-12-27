@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ponte-esigo",
   "name": "Esigo from Ponte",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:16.327Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.598Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 330160,
+  "packageBytes": 330161,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.2723,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Esigo from Ponte safety information",
       "url": "safety.json",
-      "bytes": 1526,
-      "sha256": "366d796ec13b1f714909130a3a72ec37469499b21b5c66458e371a6135d6cabb"
+      "bytes": 1527,
+      "sha256": "28d26ce5e69ba42d78a7044c66ca0d3ecc5648a32f6ed5801ce9c5855c69e54c"
     }
   ]
 }

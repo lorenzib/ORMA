@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-piedblacun-montfroc",
   "name": "Crête de Piedblacun loop from Montfroc",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:18:22.972Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.914Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 315179,
@@ -233,7 +233,7 @@
       "label": "Crête de Piedblacun loop from Montfroc safety information",
       "url": "safety.json",
       "bytes": 2856,
-      "sha256": "5544c288fbbbe1181ae4e94ec71ff64ee72059cc536a0571879a50be9423dc6f"
+      "sha256": "11c7ecb14fb1de756a44b36818b8d65f41108b85f555c0e037f1f5f4dac85240"
     }
   ]
 }

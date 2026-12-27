@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "CAI path 576 from San Benedetto in Perillis through woods and clearings to Forcella di Acciano at about 1,045 m: 4.9 km there and back with 187 m of climb, about 1 h 45.": "Il sentiero CAI 576 da San Benedetto in Perillis tra boschi e radure fino alla Forcella di Acciano a circa 1.045 m: 4,9 km andata e ritorno con 187 m di dislivello, circa 1 h 45.",
   "Start at San Benedetto in Perillis: 2.4 km and about 187 m of climbing to Forcella di Acciano, then the same way back, about 1 h 45 in all, measured by ORMA.": "Parti da San Benedetto in Perillis: 2,4 km e circa 187 m di salita fino alla Forcella di Acciano, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurate da ORMA.",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
+  "Woodland path": "Sentiero nel bosco",
   "San Benedetto in Perillis, where CAI path 576 begins": "San Benedetto in Perillis, dove inizia il sentiero CAI 576",
   "Route map of Forcella di Acciano from San Benedetto in Perillis: its line and its climb, drawn by ORMA": "Mappa del percorso Forcella di Acciano da San Benedetto in Perillis: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",

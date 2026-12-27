@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zola-ghesa",
   "name": "Ghesa from Zola",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:53:33.169Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.849Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 582385,
+  "packageBytes": 582386,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43293,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ghesa from Zola safety information",
       "url": "safety.json",
-      "bytes": 1652,
-      "sha256": "02aff44dafd78f87f378562d05201bb6d87b5b12dae746edefd8e4cf789f855b"
+      "bytes": 1653,
+      "sha256": "9ca22c86582501511578c04ed38bd1e5bf13b647e1030ce535b3d9e60b48a114"
     }
   ]
 }

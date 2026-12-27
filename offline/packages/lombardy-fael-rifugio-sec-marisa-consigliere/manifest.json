@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-fael-rifugio-sec-marisa-consigliere",
   "name": "Rifugio SEC Marisa Consigliere from Fael",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:16.968Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.640Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 625516,
+  "packageBytes": 625517,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82676,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio SEC Marisa Consigliere from Fael safety information",
       "url": "safety.json",
-      "bytes": 1677,
-      "sha256": "97e1e9dee1f66f695f0cd65890cd4435bc14f59312efb0d3835dcf5156a40b1a"
+      "bytes": 1678,
+      "sha256": "32a7b230e75c7cf57a4160615c13d863ea2470067ec1b40f79daf3f6eabca75b"
     }
   ]
 }

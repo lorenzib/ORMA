@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-leonardo-fosso-della-valluccia",
   "name": "San Leonardo to Fosso della Valluccia",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:46:53.565Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.169Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1237436,
@@ -233,7 +233,7 @@
       "label": "San Leonardo to Fosso della Valluccia safety information",
       "url": "safety.json",
       "bytes": 1784,
-      "sha256": "4c237be7f007687d953a1c61456bf0943b53487f9cfcf408cd581eafd0dfa46f"
+      "sha256": "bed6689d6d70170b068f40442fbea156291d0d359ee24d38c9d3da52b8806954"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-borgata-isaia-meira-pilone",
   "name": "Meira Pilone from Borgata Isaia",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:16.526Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.250Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 231819,
+  "packageBytes": 231820,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.52204,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Meira Pilone from Borgata Isaia safety information",
       "url": "safety.json",
-      "bytes": 1651,
-      "sha256": "6e955862ee6120edb43b9fa28f7357e4aaa74badff9658db28cf2976914f1949"
+      "bytes": 1652,
+      "sha256": "c8767fa9c66b4b7d5df08b695b80747dce151ea45457adf502579218344048e6"
     }
   ]
 }

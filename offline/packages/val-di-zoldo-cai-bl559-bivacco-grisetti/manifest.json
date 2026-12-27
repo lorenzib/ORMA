@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "val-di-zoldo-cai-bl559-bivacco-grisetti",
   "name": "Bivacco Grisetti from Le Vare",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:48:28.900Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.834Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 336622,
@@ -233,7 +233,7 @@
       "label": "Bivacco Grisetti from Le Vare safety information",
       "url": "safety.json",
       "bytes": 2191,
-      "sha256": "4db1048dde89e49fc06e5fee9bdffe85ab1bf1a974fb6e93e884677047421bc6"
+      "sha256": "99a41fa163467e4eb64f8725a5ecae1330fe0695fd9269066bb1f138c02a640b"
     }
   ]
 }

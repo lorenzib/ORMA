@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-mitallons-source-de-l-adouin",
+  "distanceKm": 2.6,
+  "ascentM": 51,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 766
+    },
+    {
+      "km": 0.2,
+      "elev": 770
+    },
+    {
+      "km": 0.4,
+      "elev": 778
+    },
+    {
+      "km": 0.6,
+      "elev": 781
+    },
+    {
+      "km": 0.8,
+      "elev": 797
+    },
+    {
+      "km": 1,
+      "elev": 793
+    },
+    {
+      "km": 1.2,
+      "elev": 817
+    },
+    {
+      "km": 1.4,
+      "elev": 816
+    },
+    {
+      "km": 1.6,
+      "elev": 794
+    },
+    {
+      "km": 1.8,
+      "elev": 797
+    },
+    {
+      "km": 2,
+      "elev": 784
+    },
+    {
+      "km": 2.2,
+      "elev": 780
+    },
+    {
+      "km": 2.4,
+      "elev": 770
+    },
+    {
+      "km": 2.6,
+      "elev": 767
+    }
+  ]
+}

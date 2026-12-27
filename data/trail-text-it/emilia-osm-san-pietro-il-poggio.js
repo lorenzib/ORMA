@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "San Pietro, where path 851A starts": "San Pietro, dove parte il sentiero 851A",
   "Route map of San Pietro to Il Poggio: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Pietro a Il Poggio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Pietro. Path 851A starts here: follow its red and white waymarks.": "Parti da San Pietro. Il sentiero 851A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 851A to Il Poggio. Come back the same way.": "Segui i segnavia del sentiero 851A fino a Il Poggio. Torna per la stessa via.",
   "Path 851A waymarks from San Pietro; Il Poggio; back the same way.": "Segnavia del sentiero 851A da San Pietro; Il Poggio; ritorno per la stessa via.",

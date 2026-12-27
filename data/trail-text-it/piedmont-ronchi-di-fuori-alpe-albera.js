@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ronchi di Fuori, Vanzone con San Carlo, where waymarked path B16B starts": "Ronchi di Fuori, Vanzone con San Carlo, dove parte il sentiero B16B",
-  "Route map of Alpe Albera from Ronchi di Fuori: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronchi di Fuori all’Alpe Albera: il tracciato e la salita, disegnati da ORMA",
+  "A square stone tower on a green slope with wooded mountains behind": "Una torre quadrata in pietra su un pendio verde con montagne boscose dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ronchi di Fuori (Vanzone con San Carlo), at about 718 m. The red and white signs for waymarked path B16B start here.": "Parti da Ronchi di Fuori (Vanzone con San Carlo), a circa 718 m. Qui partono i segnavia bianco-rossi del sentiero B16B.",
   "Follow the signs for waymarked path B16B to Alpe Albera. Come back the same way.": "Segui i segnavia del sentiero B16B fino all’Alpe Albera. Torna per la stessa via.",
   "Waymarked path B16B signs at Ronchi di Fuori; Alpe Albera; back the same way.": "Segnavia del sentiero B16B a Ronchi di Fuori; Alpe Albera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Torre di Battiggio in the Valle Anzasca, near the walk": "La Torre di Battiggio in Valle Anzasca, vicino al percorso"
 });

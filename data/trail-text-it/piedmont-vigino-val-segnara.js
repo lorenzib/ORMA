@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Vigino, Calasca-Castiglione, where waymarked path SI starts": "Vigino, Calasca-Castiglione, dove parte il sentiero SI",
-  "Route map of Val Segnara from Vigino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vigino alla Val Segnara: il tracciato e la salita, disegnati da ORMA",
+  "A small church with a stone roof and porch beside an arched stone bridge, surrounded by dense woods": "Una chiesetta con portico e tetto in pietra accanto a un ponte ad arco, circondata da fitti boschi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vigino (Calasca-Castiglione), at about 474 m; there is a car park. The red and white signs for waymarked path SI start here.": "Parti da Vigino (Calasca-Castiglione), a circa 474 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Santuario Madonna delle Grazie Gurva to Val Segnara. Come back the same way.": "Segui i segnavia del sentiero SI passando per Santuario Madonna delle Grazie Gurva fino alla Val Segnara. Torna per la stessa via.",
   "Waymarked path SI signs at Vigino; Santuario Madonna delle Grazie Gurva; Val Segnara; back the same way.": "Segnavia del sentiero SI a Vigino; Santuario Madonna delle Grazie Gurva; Val Segnara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Madonna della Gurva sanctuary and its bridge over the Anza, near the walk": "Il santuario della Madonna della Gurva e il ponte sull’Anza, vicino al percorso"
 });

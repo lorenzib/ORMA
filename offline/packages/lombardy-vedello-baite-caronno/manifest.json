@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vedello-baite-caronno",
   "name": "Baite Caronno from Vedello",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:52:45.864Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.317Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 367131,
+  "packageBytes": 367132,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.07979,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baite Caronno from Vedello safety information",
       "url": "safety.json",
-      "bytes": 2335,
-      "sha256": "5905ee209d7b823358f86e70c0a5d34e5c8b15c3d8393002840e5b54d9b07371"
+      "bytes": 2336,
+      "sha256": "f5d4be6442c00d78f1e0e760a1d74e2799629e2cdf46ede0a4f55ac98523276e"
     }
   ]
 }

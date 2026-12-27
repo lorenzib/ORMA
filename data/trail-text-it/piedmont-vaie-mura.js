@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Vaie, where waymarked path 562A starts": "Vaie, dove parte il sentiero 562A",
-  "Route map of Mura from Vaie: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vaie a Mura: il tracciato e la salita, disegnati da ORMA",
+  "A village among green fields below a dark wooded mountain": "Un paese tra campi verdi sotto una montagna boscosa scura",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vaie, at about 421 m; there is a car park. The red and white signs for waymarked path 562A start here.": "Parti da Vaie, a circa 421 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 562A.",
   "Follow the signs for waymarked path 562A past Borgata Arpiat to Mura. Come back the same way.": "Segui i segnavia del sentiero 562A passando per Borgata Arpiat fino a Mura. Torna per la stessa via.",
   "Waymarked path 562A signs at Vaie; Borgata Arpiat; Mura; back the same way.": "Segnavia del sentiero 562A a Vaie; Borgata Arpiat; Mura; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vaie on the floor of the Susa Valley, near the walk": "Vaie nel fondovalle della Val di Susa, vicino al percorso"
 });

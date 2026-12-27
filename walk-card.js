@@ -310,7 +310,7 @@
     ctx.fillStyle = INK; ctx.font = '700 44px "Bricolage Grotesque", sans-serif'; ctx.fillText('ORMA', 70, 100);
     ctx.font = '700 24px Inter, sans-serif'; ctx.fillStyle = TERRA; ctx.fillText(tx('TRAIL TALE'), 70, 140);
     ctx.font = '600 28px Inter, sans-serif'; ctx.fillStyle = SOFT; ctx.textAlign = 'right';
-    ctx.fillText(new Date(entry.date).toLocaleDateString(undefined, { day:'numeric', month:'long', year:'numeric' }), W - 70, 104); ctx.textAlign = 'left';
+    ctx.fillText(new Date(entry.date).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day:'numeric', month:'long', year:'numeric' }), W - 70, 104); ctx.textAlign = 'left';
 
     var titleY = compact ? 215 : 225;
     ctx.fillStyle = INK; ctx.font = '700 ' + (compact ? 56 : 66) + 'px "Bricolage Grotesque", sans-serif';

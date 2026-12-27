@@ -30,7 +30,7 @@
    "path": 1008,
    "T2": 913
   },
-  "shade": 50,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -51,7 +51,8 @@
   "parkNames": [],
   "pageName": "215: Campo Ligure – Monte Pracaban",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "liguria-osm-montoggio-monte-bano",
@@ -82,7 +83,7 @@
    "path": 2330,
    "T2": 2330
   },
-  "shade": 50,
+  "shade": 69,
   "via": [],
   "seq": [
    "Valico Monte Bano"
@@ -107,6 +108,7 @@
   "parkNames": [],
   "pageName": "313: Montoggio – Monte Bano",
   "more": [],
-  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria"
+  "keeperBy": "nella Rete Escursionistica Ligure (REL) della Regione Liguria",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

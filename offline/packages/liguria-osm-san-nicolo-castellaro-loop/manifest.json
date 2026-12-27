@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-nicolo-castellaro-loop",
   "name": "Santuario della Pace to Albisola Superiore",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:59:12.896Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.538Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 872248,
@@ -233,7 +233,7 @@
       "label": "Santuario della Pace to Albisola Superiore safety information",
       "url": "safety.json",
       "bytes": 1849,
-      "sha256": "adb762e416f6de3244647fea53a3e23789b56d10f2f7822cc2998986f3d6f9d7"
+      "sha256": "aaac9cd7e26b418b8400a6daee73df941f5056caf077cf88030542a0774b2d7c"
     }
   ]
 }

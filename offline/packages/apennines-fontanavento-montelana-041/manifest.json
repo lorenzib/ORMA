@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-fontanavento-montelana-041",
   "name": "Montelana from Fontanavento",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:54:10.293Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.109Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 518822,
@@ -233,7 +233,7 @@
       "label": "Montelana from Fontanavento safety information",
       "url": "safety.json",
       "bytes": 1642,
-      "sha256": "c0277373f9f3c80cc03a0683b012b79b12ad634fa27f524f3d128129c48f4b29"
+      "sha256": "708949316cb5d253d92a8aa524ca202b24ad23b6922a4c1641c4ec0fd8a4b39a"
     }
   ]
 }

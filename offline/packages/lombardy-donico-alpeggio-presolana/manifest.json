@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-donico-alpeggio-presolana",
   "name": "Alpeggio Presolana from Donico",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:05.870Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.524Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 775126,
+  "packageBytes": 775127,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92434,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpeggio Presolana from Donico safety information",
       "url": "safety.json",
-      "bytes": 2083,
-      "sha256": "1522cef75e7b54b1dc146a70a4a9ace1dc62ec84a2c7bb95cb8ec51eac195e1c"
+      "bytes": 2084,
+      "sha256": "c5a286bafdffcbb7a0e0d42f87267e304313183e1896318666d62f360d421c31"
     }
   ]
 }

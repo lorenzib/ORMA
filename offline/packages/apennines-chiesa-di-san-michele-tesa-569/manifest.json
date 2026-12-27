@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-di-san-michele-tesa-569",
   "name": "Tesa from Chiesa di San Michele",
-  "version": "2026.12.18-beta.1",
-  "generatedAt": "2026-12-18T04:48:09.662Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.146Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 971669,
@@ -233,7 +233,7 @@
       "label": "Tesa from Chiesa di San Michele safety information",
       "url": "safety.json",
       "bytes": 2282,
-      "sha256": "be525e6c19e16cf135091f94e7a0d0531f69b57fd5bbfeb3c154897502e25a73"
+      "sha256": "d2e16c952fe18776898c9919e31ecca0de95d1f52420780dc41b81b9d969cc1f"
     }
   ]
 }

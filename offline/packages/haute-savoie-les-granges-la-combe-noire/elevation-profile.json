@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-les-granges-la-combe-noire",
+  "distanceKm": 3.2,
+  "ascentM": 295,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 745
+    },
+    {
+      "km": 0.2,
+      "elev": 798
+    },
+    {
+      "km": 0.5,
+      "elev": 832
+    },
+    {
+      "km": 0.8,
+      "elev": 876
+    },
+    {
+      "km": 1,
+      "elev": 904
+    },
+    {
+      "km": 1.2,
+      "elev": 951
+    },
+    {
+      "km": 1.5,
+      "elev": 1009
+    },
+    {
+      "km": 1.6,
+      "elev": 1041
+    },
+    {
+      "km": 1.7,
+      "elev": 1014
+    },
+    {
+      "km": 2,
+      "elev": 951
+    },
+    {
+      "km": 2.2,
+      "elev": 906
+    },
+    {
+      "km": 2.5,
+      "elev": 879
+    },
+    {
+      "km": 2.7,
+      "elev": 835
+    },
+    {
+      "km": 3,
+      "elev": 800
+    },
+    {
+      "km": 3.2,
+      "elev": 746
+    }
+  ]
+}

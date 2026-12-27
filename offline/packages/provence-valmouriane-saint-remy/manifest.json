@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-valmouriane-saint-remy",
   "name": "Gaudre de Valmouriane loop from the Lac du Peirou",
-  "version": "2026.12.12-beta.3",
-  "generatedAt": "2026-12-12T18:38:39.700Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:50.718Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1673252,
@@ -233,7 +233,7 @@
       "label": "Gaudre de Valmouriane loop from the Lac du Peirou safety information",
       "url": "safety.json",
       "bytes": 3146,
-      "sha256": "b185ffa7e0ce2a0192367c6d738b46a11c5a94a3274dfd5de7c7c8c6118fa5f7"
+      "sha256": "0b13f79486995b5910632b0e0a5076d8ca7a711b186ebc40687ea2e2e7f6a7c9"
     }
   ]
 }

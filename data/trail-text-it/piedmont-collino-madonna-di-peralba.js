@@ -1,7 +1,7 @@
 // piedmont-collino-madonna-di-peralba in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path U89B from Collino along through the woods to Madonna di Peralba, and back the same way": "il sentiero U89B da Collino nel bosco fino alla Madonna di Peralba, e ritorno per la stessa via",
-  "Waymarked path U89B from Collino along through the woods to Madonna di Peralba, and back the same way: 3.1 km there and back with 153 m of climb, about 1 h 10.": "Il sentiero U89B da Collino nel bosco fino alla Madonna di Peralba, e ritorno per la stessa via: 3,1 km andata e ritorno con 153 m di dislivello, circa 1 h 10.",
+  "waymarked path U89B from Collino through the woods to Madonna di Peralba, and back the same way": "il sentiero U89B da Collino nel bosco fino alla Madonna di Peralba, e ritorno per la stessa via",
+  "Waymarked path U89B from Collino through the woods to Madonna di Peralba, and back the same way: 3.1 km there and back with 153 m of climb, about 1 h 10.": "Il sentiero U89B da Collino nel bosco fino alla Madonna di Peralba, e ritorno per la stessa via: 3,1 km andata e ritorno con 153 m di dislivello, circa 1 h 10.",
   "Start at Collino: 1.6 km and about 122 m up to Madonna di Peralba, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Collino: 1,6 km e circa 122 m di salita fino alla Madonna di Peralba, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 34% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

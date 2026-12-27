@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "barcis-cai-974a-san-daniele-del-monte",
   "name": "San Daniele del Monte from Roppe",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:34:20.761Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 380696,
+  "packageBytes": 380695,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.19066,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Daniele del Monte from Roppe safety information",
       "url": "safety.json",
-      "bytes": 2035,
-      "sha256": "bfe412e2e4dc0232b1d23a85291ca15d50f66322b813afcd6b1479872b09b51b"
+      "bytes": 2034,
+      "sha256": "a27e7ddb1d4535b36830ad4f95a9fba7474ad7c5523850c10b7e358e54716ad2"
     }
   ]
 }

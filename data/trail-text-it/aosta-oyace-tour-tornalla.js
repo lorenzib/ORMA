@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 260 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 260 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Oyace, where waymarked path 3 starts": "Oyace, dove parte il sentiero 3",
-  "Route map of Tour Tornalla: its line and its climb, drawn by ORMA": "Mappa del percorso Tour Tornalla: il tracciato e la salita, disegnati da ORMA",
+  "Houses and small meadows below a steep wooded rock with a tower on top": "Case e piccoli prati sotto una ripida rocca boscosa con una torre in cima",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Oyace, at about 1,361 m. The red and white signs for waymarked path 3 start here.": "Parti da Oyace, a circa 1.361 m. Qui partono i segnavia bianco-rossi del sentiero 3.",
   "Follow the signs for waymarked path 3 through woods and clearings, past San Michele Arcangelo, Le Grenier, Vernosse and Bétendaz, and round back to Oyace.": "Segui i segnavia del sentiero 3 tra boschi e radure, passando per San Michele Arcangelo, Le Grenier, Vernosse e Bétendaz, e torna a Oyace.",
   "Waymarked path 3 signs at Oyace; San Michele Arcangelo; Le Grenier; Vernosse; Bétendaz; back to Oyace.": "Segnavia del sentiero 3 a Oyace; San Michele Arcangelo; Le Grenier; Vernosse; Bétendaz; ritorno a Oyace.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Oyace and its rocky hill in the Valpelline, near the walk": "Oyace e la sua altura rocciosa in Valpelline, vicino al percorso"
 });

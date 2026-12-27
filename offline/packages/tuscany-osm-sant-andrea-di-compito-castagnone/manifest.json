@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-sant-andrea-di-compito-castagnone",
   "name": "Sant’Andrea di Compito to Castagnone",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:45:33.758Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.970Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 413687,
@@ -233,7 +233,7 @@
       "label": "Sant’Andrea di Compito to Castagnone safety information",
       "url": "safety.json",
       "bytes": 1953,
-      "sha256": "904467059d1183f31f7049a64367dd3cd45426995affd620d88f2237ed40913e"
+      "sha256": "916ed8ea65f8e722a84a2370a3a14cc82db6be54032bab87c45ea8047a6603a0"
     }
   ]
 }

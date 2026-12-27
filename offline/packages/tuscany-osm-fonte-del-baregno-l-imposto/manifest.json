@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-fonte-del-baregno-l-imposto",
   "name": "Fonte del Baregno to L’Imposto",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:51.596Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.809Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 286744,
@@ -233,7 +233,7 @@
       "label": "Fonte del Baregno to L’Imposto safety information",
       "url": "safety.json",
       "bytes": 1619,
-      "sha256": "7fbf7b8393852f60d53bab9658f35a5e4a31ae904a86883c449ed6550c33e89c"
+      "sha256": "48ba6e9295f465014205dcf3c51ace49a6c0d5bcf0bd47f76e1ff5df949cf21d"
     }
   ]
 }

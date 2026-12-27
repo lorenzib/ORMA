@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ciappo-dei-ceci-calvisio",
   "name": "Calvisio to Ciappo dei Ceci",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.193Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.412Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 634254,
@@ -233,7 +233,7 @@
       "label": "Calvisio to Ciappo dei Ceci safety information",
       "url": "safety.json",
       "bytes": 1577,
-      "sha256": "09546cd19c3db4af3b7935dc8621ff38ef87090c1e178bb217eae600c57abe40"
+      "sha256": "50fbf9c9390253ade8274e8e0fed1df6de09dd3774e8dc557cb5bd14d450881f"
     }
   ]
 }

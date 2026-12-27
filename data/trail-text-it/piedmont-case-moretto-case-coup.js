@@ -1,7 +1,7 @@
 // piedmont-case-moretto-case-coup in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 418A from Case Moretto along through the woods to Case Coup, and back the same way": "il sentiero CAI 418A dalle Case Moretto nel bosco fino alle Case Coup, e ritorno per la stessa via",
-  "CAI path 418A from Case Moretto along through the woods to Case Coup, and back the same way: 2.5 km there and back with 98 m of climb, about 0 h 55.": "Il sentiero CAI 418A dalle Case Moretto nel bosco fino alle Case Coup, e ritorno per la stessa via: 2,5 km andata e ritorno con 98 m di dislivello, circa 0 h 55.",
+  "CAI path 418A from Case Moretto through the woods to Case Coup, and back the same way": "il sentiero CAI 418A dalle Case Moretto nel bosco fino alle Case Coup, e ritorno per la stessa via",
+  "CAI path 418A from Case Moretto through the woods to Case Coup, and back the same way: 2.5 km there and back with 98 m of climb, about 0 h 55.": "Il sentiero CAI 418A dalle Case Moretto nel bosco fino alle Case Coup, e ritorno per la stessa via: 2,5 km andata e ritorno con 98 m di dislivello, circa 0 h 55.",
   "Start at Case Moretto: 1.2 km and about 13 m up to Case Coup, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalle Case Moretto: 1,2 km e circa 13 m di salita fino alle Case Coup, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

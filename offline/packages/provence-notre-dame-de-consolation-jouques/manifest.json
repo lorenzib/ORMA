@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-notre-dame-de-consolation-jouques",
   "name": "Notre-Dame-de-Consolation chapel and the Chemin des Bourgades from Jouques",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:22.908Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.273Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 621699,
@@ -233,7 +233,7 @@
       "label": "Notre-Dame-de-Consolation chapel and the Chemin des Bourgades from Jouques safety information",
       "url": "safety.json",
       "bytes": 3334,
-      "sha256": "9e666cec82e96a58ae29478e0961532672eece13fa31fb16a858641059050a8d"
+      "sha256": "d0d19399957c3346567175517d4ba0c807a12c3bf28462bbe9d2f61697879c30"
     }
   ]
 }

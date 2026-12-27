@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ferrari-carro",
   "name": "Carro from Ferrari",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:40.170Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.569Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 285812,
+  "packageBytes": 285739,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12751,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Carro from Ferrari safety information",
       "url": "safety.json",
-      "bytes": 1653,
-      "sha256": "ad1cf8fbcaf66ae68c5b67a329d498e42bd203c0ef11a16b20a06e6aa8e41eed"
+      "bytes": 1580,
+      "sha256": "7e4ecda8941358a19934c790ace4fb4400b2a5791152308c9822f6d417487a5e"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ruspesso-eremo-di-vercio",
   "name": "Eremo di Vercio from Ruspesso",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:23.328Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.319Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 341741,
+  "packageBytes": 341668,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97328,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Eremo di Vercio from Ruspesso safety information",
       "url": "safety.json",
-      "bytes": 1769,
-      "sha256": "9f5922f3eb94b8eb3ed9a80c11203a90ce334f84b1ae1b40ec94ae6316729ecb"
+      "bytes": 1696,
+      "sha256": "2b41800f10310d25c58f5c71f99637d30ff7d2d045e88bafbf40f19394257f61"
     }
   ]
 }

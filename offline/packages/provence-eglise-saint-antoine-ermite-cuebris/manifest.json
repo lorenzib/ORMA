@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-eglise-saint-antoine-ermite-cuebris",
   "name": "Église Saint-Antoine-Ermite de Saint-Antonin from Cuébris",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:20:54.167Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.307Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 449662,
@@ -233,7 +233,7 @@
       "label": "Église Saint-Antoine-Ermite de Saint-Antonin from Cuébris safety information",
       "url": "safety.json",
       "bytes": 2680,
-      "sha256": "a6eebd0d3290655d6357cc726afc73af3ba7251ac6238f4dec8820b838374ac1"
+      "sha256": "6192601268c3bd97575a04f2045b0f49d59912eab8f8915122b2fe15214316c8"
     }
   ]
 }

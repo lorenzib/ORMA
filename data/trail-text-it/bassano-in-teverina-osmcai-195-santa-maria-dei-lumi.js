@@ -1,6 +1,6 @@
 // bassano-in-teverina-osmcai-195-santa-maria-dei-lumi in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 195 from Chia in the Sabina hills, along through woods and open meadows to Santa Maria dei Lumi, and back the same way": "il sentiero CAI 195 da Chia in Sabina, tra boschi e prati aperti fino a Santa Maria dei Lumi, e ritorno per la stessa via",
+  "CAI path 195 from Chia in the Sabina hills, through woods and open meadows to Santa Maria dei Lumi, and back the same way": "il sentiero CAI 195 da Chia in Sabina, tra boschi e prati aperti fino a Santa Maria dei Lumi, e ritorno per la stessa via",
   "CAI path 195 from Chia through woods and open meadows to Santa Maria dei Lumi at about 293 m: 10.0 km there and back with 142 m of climb, about 2 h 50.": "Il sentiero CAI 195 da Chia tra boschi e prati aperti fino a Santa Maria dei Lumi a circa 293 m: 10,0 km andata e ritorno con 142 m di dislivello, circa 2 h 50.",
   "Start at Chia: 5.0 km and about 93 m of climbing to Santa Maria dei Lumi, then the same way back, about 2 h 50 in all, measured by ORMA.": "Parti da Chia: 5,0 km e circa 93 m di salita fino a Santa Maria dei Lumi, poi ritorno per la stessa via, circa 2 h 50 in tutto, misurate da ORMA.",
   "Soriano nel Cimino asks for dogs on a lead on all its hiking trails": "Soriano nel Cimino chiede i cani al guinzaglio su tutti i suoi sentieri escursionistici",

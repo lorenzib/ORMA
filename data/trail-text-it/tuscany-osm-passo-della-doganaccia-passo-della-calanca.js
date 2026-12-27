@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2)": "Zona di peste suina africana: resta sul sentiero segnato (Regione Toscana, Ordinanza 4/2026, Allegato 2)",
   "Path and forest track": "Sentiero e strada forestale",
   "Passo della Doganaccia, where path 276 starts": "Passo della Doganaccia, dove parte il sentiero 276",
-  "Route map of Passo della Doganaccia to Passo della Calanca: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Passo della Doganaccia al Passo della Calanca: il tracciato e la salita, disegnati da ORMA",
+  "A smooth grassy mountain under a clear blue sky with a small pale moon": "Una montagna erbosa e tondeggiante sotto un cielo azzurro limpido, con una piccola luna chiara",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Passo della Doganaccia. Path 276 starts here: follow its red and white waymarks.": "Parti dal Passo della Doganaccia. Il sentiero 276 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 276 to Passo della Calanca. Come back the same way.": "Segui i segnavia del sentiero 276 fino al Passo della Calanca. Torna per la stessa via.",
   "Path 276 waymarks from Passo della Doganaccia; Passo della Calanca; back the same way.": "Segnavia del sentiero 276 dal Passo della Doganaccia; Passo della Calanca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Spigolino with the moon above it, near the walk": "Il Monte Spigolino con la luna, vicino al percorso"
 });

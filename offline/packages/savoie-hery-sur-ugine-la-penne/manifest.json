@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-hery-sur-ugine-la-penne",
   "name": "La Penne from Héry-sur-Ugine",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:07.283Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.768Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 270290,
@@ -233,7 +233,7 @@
       "label": "La Penne from Héry-sur-Ugine safety information",
       "url": "safety.json",
       "bytes": 2072,
-      "sha256": "24a2b5d7a4745df4f73ba567de4f2ffb78efcae1e555d797a74aeb645cb40344"
+      "sha256": "453d96f8d1360ade556ee4f3c1110a3154c945bcac390e12bac6a649e3079fc0"
     }
   ]
 }

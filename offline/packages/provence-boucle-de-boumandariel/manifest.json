@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-boucle-de-boumandariel",
   "name": "Boucle de Boumandariel loop from Les Tamaris, La Couronne",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:13:50.626Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.020Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 708317,
+  "packageBytes": 708318,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.32487,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Boucle de Boumandariel loop from Les Tamaris, La Couronne safety information",
       "url": "safety.json",
-      "bytes": 3325,
-      "sha256": "6888806a0d17e1464fdb257da23256a675006e56f28c14505233708691937823"
+      "bytes": 3326,
+      "sha256": "4864336559364fe05633d8f9380fae270315456bbf82cd72591cb6e3e36abc2b"
     }
   ]
 }

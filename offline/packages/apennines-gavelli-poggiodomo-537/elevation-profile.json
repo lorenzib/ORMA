@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-gavelli-poggiodomo-537",
+  "distanceKm": 11.4,
+  "ascentM": 602,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1165
+    },
+    {
+      "km": 0.9,
+      "elev": 1336
+    },
+    {
+      "km": 1,
+      "elev": 1339
+    },
+    {
+      "km": 1.7,
+      "elev": 1289
+    },
+    {
+      "km": 2.6,
+      "elev": 1248
+    },
+    {
+      "km": 3.5,
+      "elev": 1250
+    },
+    {
+      "km": 4.3,
+      "elev": 1197
+    },
+    {
+      "km": 5.2,
+      "elev": 1056
+    },
+    {
+      "km": 5.7,
+      "elev": 986
+    },
+    {
+      "km": 6,
+      "elev": 1016
+    },
+    {
+      "km": 6.8,
+      "elev": 1153
+    },
+    {
+      "km": 7.6,
+      "elev": 1258
+    },
+    {
+      "km": 8.5,
+      "elev": 1252
+    },
+    {
+      "km": 9.4,
+      "elev": 1297
+    },
+    {
+      "km": 10.2,
+      "elev": 1339
+    },
+    {
+      "km": 11.1,
+      "elev": 1236
+    },
+    {
+      "km": 11.4,
+      "elev": 1165
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "paularo-cai-451-sella-cordin",
   "name": "Sella Cordin from Casera Lanza",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:55:30.748Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.622Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 461418,
@@ -233,7 +233,7 @@
       "label": "Sella Cordin from Casera Lanza safety information",
       "url": "safety.json",
       "bytes": 2118,
-      "sha256": "5d1de7b4c33615b74b801007480c72174bdbbe4bd43bbde36456bd0d3bb028bb"
+      "sha256": "45c3689448d82e9e8d31f54e7830a272d5441a37dea96a0fa0f2c338133cf2a2"
     }
   ]
 }

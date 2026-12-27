@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track": "Strada forestale",
   "La Castellana, where path 350 starts": "La Castellana, dove parte il sentiero 350",
   "Route map of La Castellana to Passo dell’Osteria Bruciata: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Castellana al Passo dell’Osteria Bruciata: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at La Castellana. Path 350 starts here: follow its red and white waymarks.": "Parti da La Castellana. Il sentiero 350 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 350 to Passo dell’Osteria Bruciata. Come back the same way.": "Segui i segnavia del sentiero 350 fino al Passo dell’Osteria Bruciata. Torna per la stessa via.",
   "Path 350 waymarks from La Castellana; Passo dell’Osteria Bruciata; back the same way.": "Segnavia del sentiero 350 da La Castellana; Passo dell’Osteria Bruciata; ritorno per la stessa via.",

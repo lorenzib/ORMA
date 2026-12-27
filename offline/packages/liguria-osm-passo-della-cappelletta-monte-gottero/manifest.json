@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-della-cappelletta-monte-gottero",
   "name": "Passo della Cappelletta to Monte Gottero",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:09:56.777Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.976Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 736392,
@@ -233,7 +233,7 @@
       "label": "Passo della Cappelletta to Monte Gottero safety information",
       "url": "safety.json",
       "bytes": 1825,
-      "sha256": "5a8baec2394fbdcc76d576b5b5280252f3ea66368ffc3919dc60db94304bd016"
+      "sha256": "89e6181db52ca4f6b638552517b9910250f8a6ed56149c0e5c8dcbf57bc20063"
     }
   ]
 }

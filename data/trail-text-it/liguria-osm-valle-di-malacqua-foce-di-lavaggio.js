@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Valle di Malacqua, where path 676 starts": "Valle di Malacqua, dove parte il sentiero 676",
   "Route map of Valle di Malacqua to Foce di Lavaggio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valle di Malacqua alla Foce di Lavaggio: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Valle di Malacqua. Path 676 starts here: follow its red and white waymarks.": "Parti dalla Valle di Malacqua. Il sentiero 676 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 676 to Foce di Lavaggio. Come back the same way.": "Segui i segnavia del sentiero 676 fino alla Foce di Lavaggio. Torna per la stessa via.",
   "Path 676 waymarks from Valle di Malacqua; Foce di Lavaggio; back the same way.": "Segnavia del sentiero 676 dalla Valle di Malacqua; Foce di Lavaggio; ritorno per la stessa via.",

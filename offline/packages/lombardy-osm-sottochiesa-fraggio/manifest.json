@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-sottochiesa-fraggio",
   "name": "Sottochiesa to Fraggio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:17:21.480Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.806Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 792256,
@@ -233,7 +233,7 @@
       "label": "Sottochiesa to Fraggio safety information",
       "url": "safety.json",
       "bytes": 2047,
-      "sha256": "35486f1fb1bb16233c8b1e843cc6abfa0c787c4c4c1c85f54c919986327ff12a"
+      "sha256": "2a73f18dc3bc6b7d3538b95bf878357708984f790edd435f036d809d23a262e4"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-brumano-fuipiano-bocchetta-di-palio",
   "name": "Brumano–Fuipiano road to Bocchetta di Palio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:11:37.724Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.559Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 523430,
@@ -233,7 +233,7 @@
       "label": "Brumano–Fuipiano road to Bocchetta di Palio safety information",
       "url": "safety.json",
       "bytes": 1857,
-      "sha256": "cebff2898de61a21511adef9808768107133f4f5933065a1c432eb54a30f0710"
+      "sha256": "06a016ad4b1c1d006c7d0dea28ceecca4cdb4df9bafb20a6f209dc3d6f25e2df"
     }
   ]
 }

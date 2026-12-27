@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-oro-della-lamma-alpe-piana-dei-lavaggi",
   "name": "Alpe Piana dei Lavaggi from Oro della Lamma",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:44:53.942Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.206Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 495989,
+  "packageBytes": 495990,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69549,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Piana dei Lavaggi from Oro della Lamma safety information",
       "url": "safety.json",
-      "bytes": 1704,
-      "sha256": "7759f3eadc1b7c3acdfbbc519321a210c5a954ff349db0d3be906ec418b69472"
+      "bytes": 1705,
+      "sha256": "3816ac3ee7486b62cbe0d24ea0e7f117a166b2b13194de70aad909fb610085cb"
     }
   ]
 }

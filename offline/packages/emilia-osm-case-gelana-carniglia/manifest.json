@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-case-gelana-carniglia",
   "name": "Case Gelana to Carniglia",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:42:29.203Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.771Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 354367,
@@ -233,7 +233,7 @@
       "label": "Case Gelana to Carniglia safety information",
       "url": "safety.json",
       "bytes": 1583,
-      "sha256": "a5ec6290b3883d34175c781d9e08674acb0796f98246be87199b34886c24e45e"
+      "sha256": "882b60f614edb0fb66f3d8267daed68eb43b81e8b6dbf80e7f64c893dd5b93f6"
     }
   ]
 }

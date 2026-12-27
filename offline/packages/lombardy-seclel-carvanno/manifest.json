@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-seclel-carvanno",
   "name": "Carvanno from Seclel",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:20:12.658Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.643Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 625661,
+  "packageBytes": 625588,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6775,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Carvanno from Seclel safety information",
       "url": "safety.json",
-      "bytes": 1652,
-      "sha256": "3c339ca926b1e4d6af5955621dd4427c9d98acaa45fbf1865950b4346ee9a276"
+      "bytes": 1579,
+      "sha256": "4bb6ef16a5003c1f4192fa6ec0de411a502588210d9f970ff9971ff7a427ec6e"
     }
   ]
 }

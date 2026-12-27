@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ceppo-rosso-savino-giordano",
   "name": "Savino Giordano from Ceppo Rosso",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:04:58.416Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.662Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 499173,
+  "packageBytes": 499174,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83107,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Savino Giordano from Ceppo Rosso safety information",
       "url": "safety.json",
-      "bytes": 1674,
-      "sha256": "36b9a75a587256cf98e9f4b9120c55565308e582e94361e0ff5133483551f47d"
+      "bytes": 1675,
+      "sha256": "2349b752ddb8e41521049f833013ec4fb85364a58ee35df81bb606dc8dc7d979"
     }
   ]
 }

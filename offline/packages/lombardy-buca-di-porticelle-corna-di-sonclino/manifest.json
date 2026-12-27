@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-buca-di-porticelle-corna-di-sonclino",
   "name": "Corna di Sonclino from Buca di Porticelle",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:30:09.327Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.752Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 697978,
+  "packageBytes": 697979,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66789,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Corna di Sonclino from Buca di Porticelle safety information",
       "url": "safety.json",
-      "bytes": 2099,
-      "sha256": "ead14d7c8f54e8dca6d0ca80071ed2d6c9ef5aa319fe41b9c6b87f7e837ceada"
+      "bytes": 2100,
+      "sha256": "b324cea6b1a81a4c3e9e22fd6e55529cc6c0e8bd6c282cebb942c8a6d57850da"
     }
   ]
 }

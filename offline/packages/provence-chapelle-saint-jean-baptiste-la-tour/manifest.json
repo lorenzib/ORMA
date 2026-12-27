@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chapelle-saint-jean-baptiste-la-tour",
   "name": "Chapelle Saint-Jean-Baptiste from La Tour",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:22:46.251Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.235Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 387795,
@@ -233,7 +233,7 @@
       "label": "Chapelle Saint-Jean-Baptiste from La Tour safety information",
       "url": "safety.json",
       "bytes": 2726,
-      "sha256": "21fee64799915b03e572ed1d0cc05776dc66d6df8ca6e3c561aa4696a39f1cd9"
+      "sha256": "428e512cd01400d5e65585b191a4261576334ae5b7784ed7e3eaa24e9c26a896"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 25% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tetto Biava, Roaschia, where waymarked path N45 starts": "Tetto Biava, Roaschia, dove parte il sentiero N45",
-  "Route map of Tetto Virutra from Tetto Biava: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto Biava al Tetto Virutra: il tracciato e la salita, disegnati da ORMA",
+  "A village at the foot of green mountain slopes": "Un paese ai piedi di verdi versanti di montagna",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Tetto Biava (Roaschia), at about 831 m. The red and white signs for waymarked path N45 start here.": "Parti dal Tetto Biava (Roaschia), a circa 831 m. Qui partono i segnavia bianco-rossi del sentiero N45.",
   "Follow the signs for waymarked path N45 to Tetto Virutra. Come back the same way.": "Segui i segnavia del sentiero N45 fino al Tetto Virutra. Torna per la stessa via.",
   "Waymarked path N45 signs at Tetto Biava; Tetto Virutra; back the same way.": "Segnavia del sentiero N45 al Tetto Biava; Tetto Virutra; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Roaschia below its wooded slopes, near the walk": "Roaschia sotto i suoi versanti boscosi, vicino al percorso"
 });

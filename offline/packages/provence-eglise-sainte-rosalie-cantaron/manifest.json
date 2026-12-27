@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-eglise-sainte-rosalie-cantaron",
   "name": "Église Sainte-Rosalie from Cantaron",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:04:59.102Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.768Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 564611,
@@ -233,7 +233,7 @@
       "label": "Église Sainte-Rosalie from Cantaron safety information",
       "url": "safety.json",
       "bytes": 2705,
-      "sha256": "7661453ecdfdc05d50079c040e7f3b05bb13c4587366e02b5fe2e813e382e795"
+      "sha256": "dc80b53a7b796a0449f5e9c52eab6020a3c30807882fd838966f56bbfaf907ae"
     }
   ]
 }

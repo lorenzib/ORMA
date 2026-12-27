@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-fontanigorda-bosco-delle-fate",
   "name": "Fontanigorda to Bosco delle Fate",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:54:45.733Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.319Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 377011,
@@ -233,7 +233,7 @@
       "label": "Fontanigorda to Bosco delle Fate safety information",
       "url": "safety.json",
       "bytes": 2056,
-      "sha256": "aae12f00c16a31091a0800082551f4bb548465a5d1060863b87825858f88d51d"
+      "sha256": "0a481d5f6ea15d36897a341f4062968738f8f6249df99417423920a831d93edc"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sondalo-mont-bas",
   "name": "Mont Bas from Sondalo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T20:51:51.961Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.911Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 683885,
+  "packageBytes": 683886,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.31586,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont Bas from Sondalo safety information",
       "url": "safety.json",
-      "bytes": 1950,
-      "sha256": "1f7cdd8ed5f2f4226aaa9499268da505f76c3b4d7a10c85aa443f48fda0be5e4"
+      "bytes": 1951,
+      "sha256": "d886c507fa147e0e22ae0ee5cb6a881bd11bc36ddfb4799fc11c1123b488f21a"
     }
   ]
 }

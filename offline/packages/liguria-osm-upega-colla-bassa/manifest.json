@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-upega-colla-bassa",
   "name": "Upega to Colla Bassa",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:10:30.419Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.235Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 296658,
@@ -233,7 +233,7 @@
       "label": "Upega to Colla Bassa safety information",
       "url": "safety.json",
       "bytes": 1719,
-      "sha256": "92baeea1eb338a2a64015791ed567dac3406c86518b65b846771212c2c9a8842"
+      "sha256": "e2ddf7b9c7b8f691fb332f7c7a6b8630a3e8501c2368da6ef9994c5eabbf09b9"
     }
   ]
 }

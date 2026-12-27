@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-case-barboni-casa-del-re",
   "name": "Case Barboni to Casa del Re",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T16:04:29.325Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.596Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 273849,
+  "packageBytes": 274156,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.7363,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Case Barboni to Casa del Re safety information",
       "url": "safety.json",
-      "bytes": 1766,
-      "sha256": "588be191efaa367696966c610ac662e896bcd0581cb78fff784a6937792e2597"
+      "bytes": 2073,
+      "sha256": "d246f7f750e1142f5f57f9f4e6732a398d55af26d0f16aacd5dfda89344ebe25"
     }
   ]
 }

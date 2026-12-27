@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cornale-mesolt",
   "name": "Mesolt from Cornale",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:38:11.691Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.414Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 722560,
+  "packageBytes": 722487,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72797,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mesolt from Cornale safety information",
       "url": "safety.json",
-      "bytes": 1711,
-      "sha256": "4aed7516ff5932ab4222c7932d1fb3772c3b52c77f9e681fc1c688375341b60f"
+      "bytes": 1638,
+      "sha256": "139e97a44734e4a5b2f614b4c63dae4adab2b89e3a499b1b6bb8f21cca5d4f03"
     }
   ]
 }

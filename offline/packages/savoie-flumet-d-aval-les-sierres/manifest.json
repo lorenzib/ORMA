@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-flumet-d-aval-les-sierres",
   "name": "Les Sierres from Flumet d'Aval",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:10:00.905Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.855Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 245961,
+  "packageBytes": 245962,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79637,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Sierres from Flumet d'Aval safety information",
       "url": "safety.json",
-      "bytes": 1650,
-      "sha256": "e0e22a5053343657e636fcd4554f2e77ed9d223ce5c79d024c1f4ca9243a8c10"
+      "bytes": 1651,
+      "sha256": "0d309470c7acbb7f9715d9ff2736bc2aba43107f1a4c8567402812a8e078fb53"
     }
   ]
 }

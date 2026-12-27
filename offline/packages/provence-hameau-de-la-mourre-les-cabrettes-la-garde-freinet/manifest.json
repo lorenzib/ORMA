@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet",
   "name": "Les Cabrettes and Les Poulas loop from the Hameau de la Mourre",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:10:06.463Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.174Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 311352,
+  "packageBytes": 311353,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.33733,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Cabrettes and Les Poulas loop from the Hameau de la Mourre safety information",
       "url": "safety.json",
-      "bytes": 3181,
-      "sha256": "4784797058c19d25ecb8e6cde1a77bf2e65aa519e318fbecea98726a5cf68abd"
+      "bytes": 3182,
+      "sha256": "5dbe2bb4db36345b123028c79c7052e3a4da12ab186618cdc33c49adcba69000"
     }
   ]
 }

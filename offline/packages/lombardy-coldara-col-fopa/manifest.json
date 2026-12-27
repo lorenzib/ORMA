@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-coldara-col-fopa",
   "name": "Col Fopa from Coldara",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:11:42.902Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.533Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 617417,
+  "packageBytes": 617344,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7597,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col Fopa from Coldara safety information",
       "url": "safety.json",
-      "bytes": 1731,
-      "sha256": "504c0e0471c5973f67e782a49d3f1c32af1365a3a51210d12098d3f100dea099"
+      "bytes": 1658,
+      "sha256": "aaa06404473a0a8741c430a6fc2a039e7338083826939132fbeda7d327b69cfd"
     }
   ]
 }

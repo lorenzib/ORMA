@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Epraz, Quart, where waymarked path 1 starts": "Epraz, Quart, dove parte il sentiero 1",
-  "Route map of Borelly from Epraz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Epraz a Borelly: il tracciato e la salita, disegnati da ORMA",
+  "A stone castle on a ridge, with snowy peaks behind": "Un castello in pietra su un crinale, con cime innevate dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Epraz (Quart), at about 725 m. The red and white signs for waymarked path 1 start here.": "Parti da Epraz (Quart), a circa 725 m. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Moulin du Chateau and Élobert to Borelly. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Moulin du Chateau e Élobert fino a Borelly. Torna per la stessa via.",
   "Waymarked path 1 signs at Epraz; Moulin du Chateau; Élobert; Borelly; back the same way.": "Segnavia del sentiero 1 a Epraz; Moulin du Chateau; Élobert; Borelly; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Quart castle above the Aosta valley, near the walk": "Il castello di Quart sopra la valle di Aosta, vicino al percorso"
 });

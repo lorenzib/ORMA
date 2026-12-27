@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tambre-osmcai-922-pian-canaie",
   "name": "Sasson de la Madonna from Pian Canaie",
-  "version": "2026.12.24-beta.3",
-  "generatedAt": "2026-12-24T18:45:00.622Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T00:04:49.515Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 349473,
@@ -233,7 +233,7 @@
       "label": "Sasson de la Madonna from Pian Canaie safety information",
       "url": "safety.json",
       "bytes": 2598,
-      "sha256": "d100b9ee2145869289335618f4e098eeaf98afe74abb8ff604657e30149c60fd"
+      "sha256": "eeb65a7707450ea8667fc5c4f37dafd74ae8f4d99faf727c0ceaca7f948ec8d9"
     }
   ]
 }

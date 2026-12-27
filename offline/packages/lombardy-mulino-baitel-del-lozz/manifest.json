@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-mulino-baitel-del-lozz",
   "name": "Baitel del Lozz from Mulino",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:34:55.936Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.717Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 839674,
+  "packageBytes": 839675,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90551,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baitel del Lozz from Mulino safety information",
       "url": "safety.json",
-      "bytes": 2023,
-      "sha256": "8b7a6fe03e0750ea117673ad2353539e4f0c1a296e144451c8a76a1114dcd391"
+      "bytes": 2024,
+      "sha256": "df76225c17e1b04cd5a53bbbdf3c84226397604ad19945b98b7e6480062a25b6"
     }
   ]
 }

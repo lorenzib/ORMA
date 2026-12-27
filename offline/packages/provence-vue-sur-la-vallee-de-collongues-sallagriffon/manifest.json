@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-vue-sur-la-vallee-de-collongues-sallagriffon",
   "name": "Vue sur la vallée de Collongues from Sallagriffon",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:14:58.369Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.215Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 357608,
@@ -233,7 +233,7 @@
       "label": "Vue sur la vallée de Collongues from Sallagriffon safety information",
       "url": "safety.json",
       "bytes": 3090,
-      "sha256": "befbd1cf85570def09ef99a2995b9bf1a25276583e442ead3b83330c673e9f5c"
+      "sha256": "15e99de1e3d534967487e45e6de033414847ac53f1e1c3c06d125f6e234b4d7e"
     }
   ]
 }

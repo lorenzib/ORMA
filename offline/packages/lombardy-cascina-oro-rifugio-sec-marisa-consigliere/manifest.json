@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cascina-oro-rifugio-sec-marisa-consigliere",
   "name": "Rifugio SEC Marisa Consigliere from Cascina Oro",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:22.804Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.645Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 635784,
+  "packageBytes": 635785,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82586,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio SEC Marisa Consigliere from Cascina Oro safety information",
       "url": "safety.json",
-      "bytes": 1720,
-      "sha256": "a181352dde275f1b8901666434bff9132017f4d2a51f9695622f232f7f32d7c5"
+      "bytes": 1721,
+      "sha256": "621602317c0982848dea1c9f4a69ac9ab157505251e2d8f917e5f5645a6d0f0a"
     }
   ]
 }

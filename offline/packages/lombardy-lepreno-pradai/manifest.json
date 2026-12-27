@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lepreno-pradai",
   "name": "Pradai from Lepreno",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:14:48.174Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.109Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 590381,
+  "packageBytes": 590308,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84439,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pradai from Lepreno safety information",
       "url": "safety.json",
-      "bytes": 2000,
-      "sha256": "cc282fa90cd02c6a6dc683efcf59d2341240004a4b2f651ad555dcda5e896ad5"
+      "bytes": 1927,
+      "sha256": "c56ac8068ac7fcf5ed406453961934aff965c11eb43057d9625b0527a6aaf503"
     }
   ]
 }

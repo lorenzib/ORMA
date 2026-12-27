@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pieve-tesino-sat-e330-monte-lefre",
   "name": "Monte Lefre from Passo Forcella",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:06:20.512Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.748Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 643689,
@@ -233,7 +233,7 @@
       "label": "Monte Lefre from Passo Forcella safety information",
       "url": "safety.json",
       "bytes": 3024,
-      "sha256": "cad4929fb253a5174581c4381c03a8bbbe20f61d695db6e8198d43699f76c83e"
+      "sha256": "c4a4f10a160d9ed834811769e46d4f5abf586410fe1b8fc34ae50d453eeb80f1"
     }
   ]
 }

@@ -10,7 +10,7 @@
     "highestPointM": 290,
     "expectedDuration": "1 h 50 min",
     "difficulty": "Moderate",
-    "shadePercent": 50
+    "shadePercent": 24
   },
   "trailhead": {
     "lat": 44.182218,
@@ -19,8 +19,10 @@
   },
   "waypoints": [],
   "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
     "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "The path crosses or briefly follows a road (about 160 m): keep your dog on a short lead there.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +46,7 @@
     "Pie’ di Foce to Vara": "Da Pie’ di Foce a Vara",
     "Pie’ di Foce, where path 262 starts": "Pie’ di Foce, dove parte il sentiero 262",
     "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
-    "The path crosses or briefly follows a road (about 160 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 160 m): lì tieni il cane al guinzaglio corto."
+    "The path crosses or briefly follows a road (about 160 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 160 m): lì tieni il cane al guinzaglio corto.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
   }
 }

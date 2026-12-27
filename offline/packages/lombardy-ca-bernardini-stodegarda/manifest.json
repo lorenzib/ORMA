@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ca-bernardini-stodegarda",
   "name": "Stodegarda from Cà Bernardini",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:45:01.957Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.747Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 752085,
+  "packageBytes": 752086,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18099,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Stodegarda from Cà Bernardini safety information",
       "url": "safety.json",
-      "bytes": 2103,
-      "sha256": "fc405235b6a9081fbb13a9b2fa58d21e9a8daaf1aa90b4554d462750496766e2"
+      "bytes": 2104,
+      "sha256": "86798a6a748efdf63168c02c4950d211ed26ea14e2c68ab14a1716e984effe06"
     }
   ]
 }

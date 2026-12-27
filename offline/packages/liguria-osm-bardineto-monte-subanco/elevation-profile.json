@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bardineto-monte-subanco",
+  "distanceKm": 6.8,
+  "ascentM": 292,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 703
+    },
+    {
+      "km": 0.1,
+      "elev": 702
+    },
+    {
+      "km": 0.5,
+      "elev": 746
+    },
+    {
+      "km": 1,
+      "elev": 798
+    },
+    {
+      "km": 1.6,
+      "elev": 830
+    },
+    {
+      "km": 2.1,
+      "elev": 825
+    },
+    {
+      "km": 2.6,
+      "elev": 904
+    },
+    {
+      "km": 3.1,
+      "elev": 941
+    },
+    {
+      "km": 3.4,
+      "elev": 971
+    },
+    {
+      "km": 3.5,
+      "elev": 946
+    },
+    {
+      "km": 4,
+      "elev": 938
+    },
+    {
+      "km": 4.5,
+      "elev": 852
+    },
+    {
+      "km": 5.1,
+      "elev": 836
+    },
+    {
+      "km": 5.6,
+      "elev": 791
+    },
+    {
+      "km": 6.1,
+      "elev": 780
+    },
+    {
+      "km": 6.6,
+      "elev": 703
+    },
+    {
+      "km": 6.8,
+      "elev": 703
+    }
+  ]
+}

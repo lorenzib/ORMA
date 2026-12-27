@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-intragna-scarpiola",
   "name": "Scarpiola from Intragna",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T14:01:43.309Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 545605,
+  "packageBytes": 545606,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.99019,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Scarpiola from Intragna safety information",
       "url": "safety.json",
-      "bytes": 1991,
-      "sha256": "e3b14efa2c98e7ecfb2482d1237ae529f17dec50add7c29e654b4cda2206bd2e"
+      "bytes": 1992,
+      "sha256": "c72e1254cc396783513ae54cb32e9971ab0a59a8c2a403ca925684e8cc5b34b0"
     }
   ]
 }

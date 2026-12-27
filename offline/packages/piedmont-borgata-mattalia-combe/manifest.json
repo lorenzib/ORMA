@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-borgata-mattalia-combe",
   "name": "Combe from Borgata Mattalia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:35:12.849Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.379Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 322816,
+  "packageBytes": 322817,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.47059,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Combe from Borgata Mattalia safety information",
       "url": "safety.json",
-      "bytes": 1968,
-      "sha256": "34e6dd8dce3ad3d2b163a59fd44be5e0bbdabb7715820b944f4905fff68aaa51"
+      "bytes": 1969,
+      "sha256": "a2760afca83fbbe0783c881d1795401e86a647d48ff3c527847f646b2c6bbd01"
     }
   ]
 }

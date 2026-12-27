@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-stazzona-mazzuchi",
   "name": "Mazzuchi from Stazzona",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:42:16.713Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.161Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 517160,
+  "packageBytes": 517161,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1663,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mazzuchi from Stazzona safety information",
       "url": "safety.json",
-      "bytes": 1593,
-      "sha256": "6e208a6d60b8e3dbe48c5b7f43049809cbf58c3b3c1313ad85784253f32836fe"
+      "bytes": 1594,
+      "sha256": "9e97878575c926c9b11b84028c7d9d02cf4af0144b994eb46765c52fac2741f6"
     }
   ]
 }

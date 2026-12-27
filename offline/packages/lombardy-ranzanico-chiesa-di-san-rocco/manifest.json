@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ranzanico-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from Ranzanico",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:18:20.345Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.986Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 582774,
+  "packageBytes": 582701,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77011,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di San Rocco from Ranzanico safety information",
       "url": "safety.json",
-      "bytes": 2028,
-      "sha256": "0ca13d03be90fa30f7dc650caf18f67e0b08277402c535329fcf09c84d1549ed"
+      "bytes": 1955,
+      "sha256": "a3deb6f54841fd01fab4e23d694ce5ba3c6ad3d58092117fae0870ef0f0bf985"
     }
   ]
 }

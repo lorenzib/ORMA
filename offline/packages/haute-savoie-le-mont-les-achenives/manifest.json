@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-le-mont-les-achenives",
   "name": "Les Achenives from Le Mont",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:09:52.174Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.851Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 408946,
+  "packageBytes": 408947,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.05642,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Achenives from Le Mont safety information",
       "url": "safety.json",
-      "bytes": 1944,
-      "sha256": "7d06a8802f736d0f4e24623876e3324dd3f84006f1438f4b45229b7693057a6c"
+      "bytes": 1945,
+      "sha256": "d8428fd4da9c1d30346a9657a71467d4d97ba31aff1512ec1fc25a17e4b79826"
     }
   ]
 }

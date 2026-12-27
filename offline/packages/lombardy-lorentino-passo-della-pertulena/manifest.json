@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lorentino-passo-della-pertulena",
   "name": "Passo della Pertulena from Lorentino",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:05:37.377Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.837Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 985350,
+  "packageBytes": 985351,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.79301,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo della Pertulena from Lorentino safety information",
       "url": "safety.json",
-      "bytes": 2011,
-      "sha256": "cd200f04be0da2c356ffdd9a75f7bedaddecd66bdc25b965eaa2fb8c530d1b53"
+      "bytes": 2012,
+      "sha256": "17f4aff6a49dd2e6de5a133405151de5f313e781d417732ee06d5c4d86ba2852"
     }
   ]
 }

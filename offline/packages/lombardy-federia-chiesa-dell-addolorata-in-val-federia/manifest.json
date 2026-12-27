@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-federia-chiesa-dell-addolorata-in-val-federia",
   "name": "Chiesa dell'Addolorata in Val Federia from Federia",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:11:09.453Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.702Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286956,
+  "packageBytes": 286957,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.54295,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa dell'Addolorata in Val Federia from Federia safety information",
       "url": "safety.json",
-      "bytes": 1760,
-      "sha256": "5e90933036296346c9933c3d3b61cb5851ebfceff1fa4c1e86f3ab12923ab0a2"
+      "bytes": 1761,
+      "sha256": "0ac3c8eae5d62ef081c4612f2d49c21e18ac01c06b0f8e7df98fc6832031797d"
     }
   ]
 }

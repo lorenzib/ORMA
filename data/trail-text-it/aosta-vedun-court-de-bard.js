@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Vedun, Avise, where waymarked path 1C starts": "Vedun, Avise, dove parte il sentiero 1C",
-  "Route map of Court de Bard from Vedun: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vedun a Court de Bard: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses below a rocky hill with patches of snow": "Case in pietra sotto un’altura rocciosa con chiazze di neve",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vedun (Avise), at about 1,527 m. The red and white signs for waymarked path 1C start here.": "Parti da Vedun (Avise), a circa 1.527 m. Qui partono i segnavia bianco-rossi del sentiero 1C.",
   "Follow the signs for waymarked path 1C to Court de Bard. Come back the same way.": "Segui i segnavia del sentiero 1C fino a Court de Bard. Torna per la stessa via.",
   "Waymarked path 1C signs at Vedun; Court de Bard; back the same way.": "Segnavia del sentiero 1C a Vedun; Court de Bard; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Vedun below its hill, near the walk": "La frazione di Vedun sotto la sua altura, vicino al percorso"
 });

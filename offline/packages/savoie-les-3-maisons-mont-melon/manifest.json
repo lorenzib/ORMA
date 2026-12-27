@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-les-3-maisons-mont-melon",
   "name": "Mont Melon from Les 3 Maisons",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:23.269Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.787Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286159,
+  "packageBytes": 286086,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74162,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Mont Melon from Les 3 Maisons safety information",
       "url": "safety.json",
-      "bytes": 1707,
-      "sha256": "6223d3e913e29554dba373f5afa55c72aebbbae546dde547176d338c3df8d360"
+      "bytes": 1634,
+      "sha256": "87ca34748288e9b2027ac03fd3f0ca309d7a649b470ff88f682926f78f3a0d78"
     }
   ]
 }

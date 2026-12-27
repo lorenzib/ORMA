@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bardineto-giogo-di-giustenice",
   "name": "Case Pincipe to Giogo di Giustenice",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.823Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.081Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 511102,
@@ -233,7 +233,7 @@
       "label": "Case Pincipe to Giogo di Giustenice safety information",
       "url": "safety.json",
       "bytes": 2109,
-      "sha256": "d0d4458cbc2e116b84befeaaca3d78ed7ca7a66284f7d99eb25c0cf2072e967c"
+      "sha256": "dfe5e1f5d68a4a25e7f95b383b0446114b294c4dbff46c9e0ae58e3fc9283da0"
     }
   ]
 }

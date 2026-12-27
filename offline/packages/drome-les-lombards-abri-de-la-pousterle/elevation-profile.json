@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-lombards-abri-de-la-pousterle",
+  "distanceKm": 2.8,
+  "ascentM": 197,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 629
+    },
+    {
+      "km": 0.1,
+      "elev": 620
+    },
+    {
+      "km": 0.2,
+      "elev": 626
+    },
+    {
+      "km": 0.4,
+      "elev": 627
+    },
+    {
+      "km": 0.7,
+      "elev": 643
+    },
+    {
+      "km": 0.9,
+      "elev": 708
+    },
+    {
+      "km": 1.1,
+      "elev": 783
+    },
+    {
+      "km": 1.3,
+      "elev": 818
+    },
+    {
+      "km": 1.4,
+      "elev": 827
+    },
+    {
+      "km": 1.5,
+      "elev": 820
+    },
+    {
+      "km": 1.7,
+      "elev": 783
+    },
+    {
+      "km": 1.9,
+      "elev": 712
+    },
+    {
+      "km": 2.1,
+      "elev": 643
+    },
+    {
+      "km": 2.4,
+      "elev": 627
+    },
+    {
+      "km": 2.6,
+      "elev": 629
+    },
+    {
+      "km": 2.8,
+      "elev": 628
+    }
+  ]
+}

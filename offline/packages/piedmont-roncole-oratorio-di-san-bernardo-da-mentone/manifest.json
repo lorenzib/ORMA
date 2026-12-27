@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-roncole-oratorio-di-san-bernardo-da-mentone",
   "name": "Oratorio di San Bernardo da Mentone from Roncole",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:27.378Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.193Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 439353,
+  "packageBytes": 439354,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71839,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oratorio di San Bernardo da Mentone from Roncole safety information",
       "url": "safety.json",
-      "bytes": 1717,
-      "sha256": "e04ee850c81f2d010e399bd708c669d84d18d47037e0077b9e1626a220e9b42a"
+      "bytes": 1718,
+      "sha256": "ec4f8fd4274698ab7890a84d228821e0958e54328a8e40bc5937b200dc17d4b2"
     }
   ]
 }

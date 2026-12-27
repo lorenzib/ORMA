@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-le-fournier-veulla",
   "name": "Veulla from Le Fournier",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:41:28.803Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.003Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 636717,
+  "packageBytes": 636718,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.67512,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Veulla from Le Fournier safety information",
       "url": "safety.json",
-      "bytes": 2603,
-      "sha256": "de234f1419984e9c932c834498bdcc53cd8bb7e471b3d6b52aa9fbdb818420fa"
+      "bytes": 2604,
+      "sha256": "5e9e2c0256e1892eca12a44144369186e3f32f0435feac06315c96f88460b4fd"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-bregazzana-monte-martica",
   "name": "Bregazzana to Monte Martica",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T21:18:10.546Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.681Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1569946,
@@ -233,7 +233,7 @@
       "label": "Bregazzana to Monte Martica safety information",
       "url": "safety.json",
       "bytes": 1566,
-      "sha256": "8cafbcdfb3782c8760d3fd99fcfaf914b4c8dd75384e7966f6967b3a774a4a1b"
+      "sha256": "0ef11e2f4490fa3b91ab21f5a5a21888dfa5a14a847f687885716a25649c8f29"
     }
   ]
 }

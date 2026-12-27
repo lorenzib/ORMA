@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-disdiroli-tre-faggi",
   "name": "Tre Faggi from Disdiroli",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:20.952Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.116Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1071891,
+  "packageBytes": 1071892,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83543,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tre Faggi from Disdiroli safety information",
       "url": "safety.json",
-      "bytes": 2024,
-      "sha256": "2b88212b81aa0583f3e2f4580c901046c669d316809b0b4457b1f0a6cdf939d6"
+      "bytes": 2025,
+      "sha256": "2eb2bd7232f17929f5ea4e86e7c0ae30b65661935be178b74633a60ba5e75ac1"
     }
   ]
 }

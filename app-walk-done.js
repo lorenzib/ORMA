@@ -136,11 +136,11 @@
   }
 
   function detailsHtml(){
-    return DETAILS.map(question => `<label class="app-walk-done-q" for="awd-${question.key}">${esc(tx(question.text, { name: name || tx('your dog') }))} <span>${esc(tx('Optional'))}</span></label>` +
+    return DETAILS.map(question => `<label class="app-walk-done-q" for="awd-${question.key}">${esc(tx(question.text, { name: name || tx('your dog') }))} <span>${esc(tx('(optional)'))}</span></label>` +
       `<select class="app-walk-done-select" id="awd-${question.key}" data-detail="${question.key}"><option value="">${esc(tx('Prefer not to answer'))}</option>` +
       question.options.map(([value, text]) => `<option value="${value}">${esc(tx(text))}</option>`).join('') + '</select>').join('') +
       `<label class="app-walk-done-check"><input type="checkbox" data-missing> ${esc(tx('A posted restriction was missing from ORMA'))}</label>` +
-      `<fieldset class="app-walk-done-hazards"><legend>${esc(tx('Any material hazard we should account for?'))} <span>${esc(tx('Optional'))}</span></legend>` +
+      `<fieldset class="app-walk-done-hazards"><legend>${esc(tx('Any material hazard we should account for?'))} <span>${esc(tx('(optional)'))}</span></legend>` +
       HAZARDS.map(([value, text]) => `<label><input type="checkbox" value="${value}" data-hazard> ${esc(tx(text))}</label>`).join('') + '</fieldset>';
   }
 
@@ -175,7 +175,7 @@
     const km = Number(entry.dist) || 0;
     const minutes = Number(entry.dur) || 0;
     const when = new Date(entry.date);
-    const date = isNaN(when) ? '' : when.toLocaleDateString(document.documentElement.lang || undefined, { day:'numeric', month:'short' });
+    const date = isNaN(when) ? '' : when.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day:'numeric', month:'short' });
     // A trail walk is named by its trail; a recorded one by when it was.
     const sub = entry.trailId
       ? [entry.trail, entry.proof === 'gps' ? tx('GPS confirms the route') : ''].filter(Boolean).join(' · ')

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Foux d'Allos, Allos, where the waymarked path starts": "La Foux d'Allos, Allos, dove parte il sentiero segnato",
   "Route map of Lac des Grenouilles from La Foux d'Allos: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Foux d'Allos al Lac des Grenouilles: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Foux d'Allos (Allos), at about 1,801 m. The yellow waymarks for the waymarked path start here.": "Parti da La Foux d'Allos (Allos), a circa 1.801 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Lac des Grenouilles. The path climbs about 210 m to Lac des Grenouilles, at about 2,006 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Lac des Grenouilles. Si sale di circa 210 m fino al Lac des Grenouilles, a circa 2.006 m. Torna per la stessa via.",
   "The waymarked path signs at La Foux d'Allos; Lac des Grenouilles; back the same way.": "Segnavia del sentiero segnato a La Foux d'Allos; Lac des Grenouilles; ritorno per la stessa via.",

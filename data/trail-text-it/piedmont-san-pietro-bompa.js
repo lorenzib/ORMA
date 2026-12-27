@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "San Pietro, Novalesa, where waymarked path 586A starts": "San Pietro, Novalesa, dove parte il sentiero 586A",
-  "Route map of Bompà from San Pietro: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Pietro a Bompà: il tracciato e la salita, disegnati da ORMA",
+  "An abbey with a stone bell tower among trees, beyond a meadow": "Un’abbazia con campanile in pietra tra gli alberi, oltre un prato",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at San Pietro (Novalesa), at about 790 m. The red and white signs for waymarked path 586A start here.": "Parti da San Pietro (Novalesa), a circa 790 m. Qui partono i segnavia bianco-rossi del sentiero 586A.",
   "Follow the signs for waymarked path 586A past Bompà to Bompà. Come back the same way.": "Segui i segnavia del sentiero 586A passando per Bompà fino a Bompà. Torna per la stessa via.",
   "Waymarked path 586A signs at San Pietro; Bompà; Bompà; back the same way.": "Segnavia del sentiero 586A a San Pietro; Bompà; Bompà; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Novalesa Abbey behind a green meadow, near the walk": "L’abbazia di Novalesa oltre un prato verde, vicino al percorso"
 });

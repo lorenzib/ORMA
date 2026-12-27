@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pretoro-osmcai-e4-chiesa-della-madonna-dela-mazza",
   "name": "Chiesa della Madonna della Mazza from Piana del Calvario",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:13:54.664Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.875Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 451850,
@@ -233,7 +233,7 @@
       "label": "Chiesa della Madonna della Mazza from Piana del Calvario safety information",
       "url": "safety.json",
       "bytes": 2589,
-      "sha256": "5e2546d5969ac00eaa19a6db7b84b39a328ed133a54c70a71d8f9bf497c6e54a"
+      "sha256": "870a97ef9e4cba89d8fb2c661e77136deace1f7b27dda8caf47392aa67d6aeb7"
     }
   ]
 }

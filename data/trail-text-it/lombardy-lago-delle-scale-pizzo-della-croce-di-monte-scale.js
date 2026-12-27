@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Lago delle Scale, Valdidentro, where waymarked path 197 starts": "Lago delle Scale, Valdidentro, dove parte il sentiero 197",
-  "Route map of Pizzo della Croce di Monte Scale from Lago delle Scale: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Lago delle Scale al Pizzo della Croce di Monte Scale: il tracciato e la salita, disegnati da ORMA",
+  "Calm lake with a rocky mountain and woods reflected in the water": "Lago calmo con una montagna rocciosa e boschi riflessi nell’acqua",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lago delle Scale (Valdidentro), at about 1,949 m. The red and white signs for waymarked path 197 start here.": "Parti dal Lago delle Scale (Valdidentro), a circa 1.949 m. Qui partono i segnavia bianco-rossi del sentiero 197.",
   "Follow the signs for waymarked path 197 to Pizzo della Croce di Monte Scale. Come back the same way.": "Segui i segnavia del sentiero 197 fino al Pizzo della Croce di Monte Scale. Torna per la stessa via.",
   "Waymarked path 197 signs at Lago delle Scale; Pizzo della Croce di Monte Scale; back the same way.": "Segnavia del sentiero 197 al Lago delle Scale; Pizzo della Croce di Monte Scale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Fraele with mountains reflected in the water, near the walk": "Il Lago di Fraele con le montagne riflesse nell’acqua, vicino al percorso"
 });

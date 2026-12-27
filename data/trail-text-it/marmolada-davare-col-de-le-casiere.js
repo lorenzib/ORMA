@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The slopes are open and sunny: carry water and avoid the midday heat with your dog": "I versanti sono aperti e soleggiati: porta acqua ed evita con il cane il caldo di mezzogiorno",
   "Farm tracks and mountain path over hay meadows": "Strade rurali e sentiero di montagna tra prati da fieno",
   "The hamlet of Davare, Laste di Rocca Pietore, the published start": "La frazione di Davare, Laste di Rocca Pietore, la partenza indicata",
-  "Route map of Davare to the Col de le Casière by Malga Laste: its line and its climb, drawn by ORMA": "Mappa del percorso Da Davare al Col de le Casière per Malga Laste: il tracciato e la salita, disegnati da ORMA",
+  "A small village with a white church on a steep green slope": "Un piccolo paese con una chiesa bianca su un ripido pendio verde",
   "Mostly open on the meadows and pastures of the Mont da Laste.": "Quasi tutto aperto sui prati e sui pascoli della Mont da Laste.",
   "Leave the car in the hamlet of Davare, Laste di Rocca Pietore (about 1,536 m), the start the Consorzio Turistico Marmolada gives.": "Lascia l’auto nella frazione di Davare, a Laste di Rocca Pietore (circa 1.536 m), la partenza indicata dal Consorzio Turistico Marmolada.",
   "From Davare climb on the farm track to the Rifugio Migòn (1,666 m), then go on up the steep meadows of the Mont da Laste, once mown with crampons and dotted with hay barns, to Malga Laste (1,868 m). A short climb leads on to the Col de le Casière, where crossing the brow suddenly reveals the Marmolada and the gun posts of the Great War look across to the Col di Lana. Come back the same way.": "Da Davare sali sulla strada rurale fino al Rifugio Migòn (1.666 m), poi prosegui sui ripidi prati della Mont da Laste, un tempo falciati con i ramponi e punteggiati di fienili, fino a Malga Laste (1.868 m). Una breve salita porta al Col de le Casière, dove lo scollinamento svela all’improvviso la Marmolada e le postazioni della Grande Guerra guardano verso il Col di Lana. Torna per la stessa via.",
   "Farm track from Davare to the Rifugio Migòn; up the meadows of the Mont da Laste to Malga Laste; on to the Col de le Casière; back the same way.": "Strada rurale da Davare fino al Rifugio Migòn; su per i prati della Mont da Laste fino a Malga Laste; fino al Col de le Casière; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Laste on its green slope, near the walk": "Il paese di Laste sul suo pendio verde, vicino al percorso"
 });

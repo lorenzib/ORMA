@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "san-donato-val-di-comino-osmcai-123-forca-d-acero",
   "name": "Valico Inguagnera from Forca d'Acero",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.769Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.979Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 385977,
+  "packageBytes": 385978,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.7269,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Valico Inguagnera from Forca d'Acero safety information",
       "url": "safety.json",
-      "bytes": 1914,
-      "sha256": "ec5bd726bf4d8562fcef7a2d92e6cd1419dbc6d13ce9fa111cccbca823e61a0b"
+      "bytes": 1915,
+      "sha256": "aab408e69de5f0507f9cea37ac1abb275a4a7f5f84ce2344985e57a280b78bf4"
     }
   ]
 }

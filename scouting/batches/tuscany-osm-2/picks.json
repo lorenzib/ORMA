@@ -35,7 +35,7 @@
    "unpaved": 49,
    "lane": 142
   },
-  "shade": 50,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -56,7 +56,8 @@
   "parkNames": [],
   "pageName": "412B: Bagnolo di Sopra – Figline Pian di Gello",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-cascina-di-spedaletto-culipiana",
@@ -100,7 +101,7 @@
    "T2": 505,
    "lane": 81
   },
-  "shade": 50,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -121,7 +122,8 @@
   "parkNames": [],
   "pageName": "413: Cascina di Spedaletto – Culipiana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pietrabuona-sant-anna",
@@ -176,7 +178,8 @@
   "parkNames": [],
   "pageName": "255: Sant’Anna – Pietrabuona",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe",
@@ -219,7 +222,7 @@
    "track": 1239,
    "unpaved": 669
   },
-  "shade": 50,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -240,7 +243,8 @@
   "parkNames": [],
   "pageName": "427A: Faggio di San Giuseppe – Sasso Bibbio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-acquadalto-loop",
@@ -277,7 +281,7 @@
    "path": 2358,
    "T2": 2358
   },
-  "shade": 50,
+  "shade": 52,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -298,7 +302,8 @@
   "parkNames": [],
   "pageName": "40: Acquadalto – Acquadalto",
   "more": [],
-  "keeperBy": "dal Comune Palazzuolo sul Senio"
+  "keeperBy": "dal Comune Palazzuolo sul Senio",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-casoli-lucchio",
@@ -329,7 +334,7 @@
    "T2": 3891,
    "lane": 198
   },
-  "shade": 50,
+  "shade": 96,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -350,7 +355,8 @@
   "pageName": "386: Casoli – Lucchio",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "casoli-to-lucchio"
+  "slug": "casoli-to-lucchio",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-pontenano-abetina-dei-bardi",
@@ -388,7 +394,7 @@
    "T2": 2317,
    "track": 2290
   },
-  "shade": 50,
+  "shade": 52,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -409,7 +415,8 @@
   "parkNames": [],
   "pageName": "946: Sentiero 900 presso Abetina dei Bardi – Pontenano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-castello-di-valenzano-il-casotto",
@@ -438,7 +445,7 @@
   "ground": {
    "track": 4369
   },
-  "shade": 50,
+  "shade": 55,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -459,7 +466,8 @@
   "pageName": "016: Castello di Valenzano – Sentiero 015 presso Il Casotto",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "castello-di-valenzano-to-il-casotto"
+  "slug": "castello-di-valenzano-to-il-casotto",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-chitignano-sgolo-del-rogai",
@@ -491,7 +499,7 @@
    "track": 340,
    "lane": 270
   },
-  "shade": 50,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -512,7 +520,8 @@
   "parkNames": [],
   "pageName": "028: Sentiero 50 presso Sgolo del Rogai – Chitignano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-fonte-del-baregno-l-imposto",
@@ -544,7 +553,7 @@
    "path": 2273,
    "track": 1101
   },
-  "shade": 50,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -565,7 +574,8 @@
   "parkNames": [],
   "pageName": "013: Fonte del Baregno – Sentiero 012 presso l’Imposto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-giuliano-casa-taverni",
@@ -596,7 +606,7 @@
    "track": 2868,
    "lane": 230
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -617,7 +627,8 @@
   "parkNames": [],
   "pageName": "011: Sentiero 003 presso Casa Taverni – Via Romea nei pressi di Giuliano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "tuscany-osm-casa-magona-casa-giuncaine",
@@ -646,7 +657,7 @@
   "ground": {
    "track": 1621
   },
-  "shade": 50,
+  "shade": 56,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -667,6 +678,7 @@
   "parkNames": [],
   "pageName": "931A: Sentiero 30 presso Casa Giuncaine – Sentiero 31 presso Casa Magona",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

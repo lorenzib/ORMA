@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 6.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Molinaccio, Bagno di Romagna, where waymarked path 213 starts": "Molinaccio, Bagno di Romagna, dove parte il sentiero 213",
-  "Route map of Monte Piano from Molinaccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Molinaccio al Monte Piano: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "A wooden footbridge with railings in fresh spring woodland": "Un ponticello di legno con ringhiere nel bosco primaverile",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Molinaccio (Bagno di Romagna), at about 504 m. The red and white signs for waymarked path 213 start here.": "Parti da Molinaccio (Bagno di Romagna), a circa 504 m. Qui partono i segnavia bianco-rossi del sentiero 213.",
   "Follow the signs for waymarked path 213 to Monte Piano. Come back the same way.": "Segui i segnavia del sentiero 213 fino al Monte Piano. Torna per la stessa via.",
   "Waymarked path 213 signs at Molinaccio; Monte Piano; back the same way.": "Segnavia del sentiero 213 a Molinaccio; Monte Piano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An old footbridge on the mule track to Rio Salso, near the walk": "Un vecchio ponticello sulla mulattiera per Rio Salso, vicino al percorso"
 });

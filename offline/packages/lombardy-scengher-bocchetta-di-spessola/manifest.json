@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-scengher-bocchetta-di-spessola",
   "name": "Bocchetta di Spessola from Scengher",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:46.694Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.220Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 435097,
+  "packageBytes": 435098,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90134,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Spessola from Scengher safety information",
       "url": "safety.json",
-      "bytes": 1670,
-      "sha256": "d8034735e5330f7a34f8181c3fe04a816c9faf6941310da09efba67fc7647270"
+      "bytes": 1671,
+      "sha256": "76e6bcc79e12c02512cc76fb0732546cbecea6748a61576d78d49b046b16d05f"
     }
   ]
 }

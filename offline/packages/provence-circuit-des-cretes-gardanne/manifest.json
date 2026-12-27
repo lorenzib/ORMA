@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-des-cretes-gardanne",
   "name": "Circuit des Crêtes loop from the Route de Mimet, Gardanne",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:12:23.380Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.492Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1636270,
@@ -233,7 +233,7 @@
       "label": "Circuit des Crêtes loop from the Route de Mimet, Gardanne safety information",
       "url": "safety.json",
       "bytes": 3116,
-      "sha256": "575cd3bfbc4f9cff784f83f8519a7d0440eb3e82f80cf00f9e2c1fc4e1b60ba0"
+      "sha256": "1d0a674d05e89cd498b171af27ed476482f5fbac06f54b0e16a35aec713d6f20"
     }
   ]
 }

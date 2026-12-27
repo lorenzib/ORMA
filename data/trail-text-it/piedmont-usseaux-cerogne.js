@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Usseaux, where waymarked path SI starts": "Usseaux, dove parte il sentiero SI",
-  "Route map of Cerogne from Usseaux: its line and its climb, drawn by ORMA": "Mappa del percorso Da Usseaux a Cerogne: il tracciato e la salita, disegnati da ORMA",
+  "A green mountain valley with a small lake, woods and scattered houses": "Una verde valle di montagna con un piccolo lago, boschi e case sparse",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Usseaux, at about 1,460 m. The red and white signs for waymarked path SI start here.": "Parti da Usseaux, a circa 1.460 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Chiesa Parrocchiale di San Pietro to Cerogne. Come back the same way.": "Segui i segnavia del sentiero SI passando per Chiesa Parrocchiale di San Pietro fino a Cerogne. Torna per la stessa via.",
   "Waymarked path SI signs at Usseaux; Chiesa Parrocchiale di San Pietro; Cerogne; back the same way.": "Segnavia del sentiero SI a Usseaux; Chiesa Parrocchiale di San Pietro; Cerogne; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley at Pourrières seen from the Pian dell’Alpe road, near the walk": "La valle di Pourrières vista dalla strada per il Pian dell’Alpe, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-de-la-magdeleine-volonne",
   "name": "Magdeleine loop from Volonne",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:22:47.548Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.627Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 658114,
@@ -233,7 +233,7 @@
       "label": "Magdeleine loop from Volonne safety information",
       "url": "safety.json",
       "bytes": 2828,
-      "sha256": "7e460502307dea3aaccdcb0758427dee0274063d49d5702776dc517f5ba39382"
+      "sha256": "c2b35b4e16b10d6ec0fcb810e714a22d179c8618c0a6cc4cf5e76d6eaf2c5d4f"
     }
   ]
 }

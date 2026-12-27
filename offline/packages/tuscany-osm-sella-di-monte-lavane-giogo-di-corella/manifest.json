@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-sella-di-monte-lavane-giogo-di-corella",
   "name": "Sella di Monte Lavane to Giogo di Corella",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:52.692Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.595Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 496658,
+  "packageBytes": 496965,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.97058,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sella di Monte Lavane to Giogo di Corella safety information",
       "url": "safety.json",
-      "bytes": 1823,
-      "sha256": "4d28df840496b03032cc98b488414f299df5474c499bd90ccb7a790f5968fdc1"
+      "bytes": 2130,
+      "sha256": "53be6d6ebf3ac946b581fe72db29b175c96780f8fffa0aad1548ea3769cc23a2"
     }
   ]
 }

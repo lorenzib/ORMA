@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-ravezza-monte-torletto",
   "name": "Ravezza to Monte Torletto",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:21:50.895Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.502Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 430122,
@@ -233,7 +233,7 @@
       "label": "Ravezza to Monte Torletto safety information",
       "url": "safety.json",
       "bytes": 1556,
-      "sha256": "d2018b932ec2ca45e6aef3717b1f78f85b1e462990537510c0a2cb871ecbd7b2"
+      "sha256": "710b042c02935be2a292127fb1454b4bd088fe73d6a6a97f85d1797162afc205"
     }
   ]
 }

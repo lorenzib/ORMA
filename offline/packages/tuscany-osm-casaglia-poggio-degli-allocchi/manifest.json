@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-casaglia-poggio-degli-allocchi",
   "name": "Casaglia to Poggio degli Allocchi",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:45.299Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.671Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 559949,
@@ -233,7 +233,7 @@
       "label": "Casaglia to Poggio degli Allocchi safety information",
       "url": "safety.json",
       "bytes": 1601,
-      "sha256": "c16762b4d28a02c9903be44ac117dc8512ab236c444503fa0ef02093d59fa701"
+      "sha256": "e0949eeac4a28dab4c505130de58b59c4bb4913e2bdaff277faad84274cd4bca"
     }
   ]
 }

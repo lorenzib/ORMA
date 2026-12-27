@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-chateau-d-escanin-from-fontvieille-routo",
   "name": "Château d’Escanin from Fontvieille",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:14:55.177Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.361Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1696839,
@@ -233,7 +233,7 @@
       "label": "Château d’Escanin from Fontvieille safety information",
       "url": "safety.json",
       "bytes": 2707,
-      "sha256": "3948a72a93a69c31ecf0847ecec5434298aa79ae40fe28c350e3b832d133886a"
+      "sha256": "071065124a9d25080d50f0868f699b18836f160502b50a525fe2224e1d7dc585"
     }
   ]
 }

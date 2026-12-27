@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-lardiers-l-hospitalet",
   "name": "Lardiers from L’Hospitalet",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:23:56.746Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.561Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 405795,
@@ -233,7 +233,7 @@
       "label": "Lardiers from L’Hospitalet safety information",
       "url": "safety.json",
       "bytes": 3058,
-      "sha256": "c9114a3e2e5ca3dd32c6c6227dab738f6f1ffae85ccf2ef391cb332dde922f46"
+      "sha256": "a45b68933f2c512d845528eae6af8493853747c9a6b9ecb96d965b5ff51f1f20"
     }
   ]
 }

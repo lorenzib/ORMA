@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-grosse-thule-rond-perrin",
   "name": "Rond Perrin from Grosse Thule",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:48:11.430Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.060Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 280463,
+  "packageBytes": 280464,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.67542,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rond Perrin from Grosse Thule safety information",
       "url": "safety.json",
-      "bytes": 2684,
-      "sha256": "5311d12cd78c20fcdb525e4370c81ede78a6840c9a2a9b8ab67d46ccd590ebde"
+      "bytes": 2685,
+      "sha256": "587a4b086254ef352f01aae989f92b5fa9fd768041abaa7a27ac67bcd8dba436"
     }
   ]
 }

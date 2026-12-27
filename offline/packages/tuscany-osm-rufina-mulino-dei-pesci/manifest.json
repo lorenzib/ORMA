@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-rufina-mulino-dei-pesci",
   "name": "Rufina to Mulino dei Pesci",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:37.952Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.022Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 613527,
@@ -233,7 +233,7 @@
       "label": "Rufina to Mulino dei Pesci safety information",
       "url": "safety.json",
       "bytes": 1872,
-      "sha256": "4b8c3493801053895ca0983d4893b1dd791d960d69a6df3e3722d1f43f5e23a0"
+      "sha256": "ceb6523c7bab2a06d37ee71864c11a8bd473fc2114496dfce0feafe09007af9e"
     }
   ]
 }

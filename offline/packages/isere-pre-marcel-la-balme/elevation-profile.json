@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-pre-marcel-la-balme",
+  "distanceKm": 3.7,
+  "ascentM": 197,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1309
+    },
+    {
+      "km": 0.3,
+      "elev": 1349
+    },
+    {
+      "km": 0.6,
+      "elev": 1396
+    },
+    {
+      "km": 0.9,
+      "elev": 1407
+    },
+    {
+      "km": 1.1,
+      "elev": 1433
+    },
+    {
+      "km": 1.4,
+      "elev": 1447
+    },
+    {
+      "km": 1.7,
+      "elev": 1494
+    },
+    {
+      "km": 1.8,
+      "elev": 1512
+    },
+    {
+      "km": 2,
+      "elev": 1494
+    },
+    {
+      "km": 2.3,
+      "elev": 1447
+    },
+    {
+      "km": 2.5,
+      "elev": 1433
+    },
+    {
+      "km": 2.9,
+      "elev": 1409
+    },
+    {
+      "km": 3.1,
+      "elev": 1399
+    },
+    {
+      "km": 3.4,
+      "elev": 1353
+    },
+    {
+      "km": 3.6,
+      "elev": 1311
+    },
+    {
+      "km": 3.7,
+      "elev": 1309
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hermagor-pressegger-see-path-72-micheldorf",
+  "distanceKm": 4.4,
+  "ascentM": 101,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 608
+    },
+    {
+      "km": 0.3,
+      "elev": 597
+    },
+    {
+      "km": 0.7,
+      "elev": 611
+    },
+    {
+      "km": 1,
+      "elev": 635
+    },
+    {
+      "km": 1.4,
+      "elev": 655
+    },
+    {
+      "km": 1.5,
+      "elev": 661
+    },
+    {
+      "km": 1.7,
+      "elev": 646
+    },
+    {
+      "km": 2,
+      "elev": 634
+    },
+    {
+      "km": 2.4,
+      "elev": 632
+    },
+    {
+      "km": 2.7,
+      "elev": 647
+    },
+    {
+      "km": 3.1,
+      "elev": 655
+    },
+    {
+      "km": 3.4,
+      "elev": 636
+    },
+    {
+      "km": 3.7,
+      "elev": 614
+    },
+    {
+      "km": 3.9,
+      "elev": 594
+    },
+    {
+      "km": 4.1,
+      "elev": 597
+    },
+    {
+      "km": 4.4,
+      "elev": 607
+    }
+  ]
+}

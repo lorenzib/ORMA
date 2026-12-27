@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-col-des-cloches-barles",
   "name": "Col des Cloches from the Route du Forest near Barles",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:07:32.786Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.890Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 384192,
+  "packageBytes": 384193,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.23459,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Col des Cloches from the Route du Forest near Barles safety information",
       "url": "safety.json",
-      "bytes": 2843,
-      "sha256": "0daf965fb9553651df9d1705f7416b353c7b9289c7fcb6e2609971ef4567dfb9"
+      "bytes": 2844,
+      "sha256": "eebc640f00fb27d0744fd15d5d18ab9bfa549d3e13d85fb02304a132660b438e"
     }
   ]
 }

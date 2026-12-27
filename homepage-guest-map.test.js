@@ -62,7 +62,7 @@ describe('guest homepage: ideas first', () => {
   // White is for what can be tapped (owner, 5 Dec 2026): the collection is
   // the first tile, twice as wide, not a white panel of its own.
   test('this week\'s collection is the first, wide tile and there is no featured block', () => {
-    expect(controller).toContain("lead = { wide: true, kicker: tx('This week’s collection'), title: featuredCollection.title, image: featuredCollection.coverImage,");
+    expect(controller).toContain("lead = { wide: true, kicker: tx('In season now'), title: featuredCollection.title, image: featuredCollection.coverImage,");
     expect(controller).toContain("href: 'collections.html?collection=' + encodeURIComponent(featuredCollection.id), collection: featuredCollection };");
     expect(controller).toContain('return lead ? [lead].concat(tiles) : tiles;');
     expect(controller).toContain('el.content.innerHTML = ideasHtml + previewHtml(feat);');

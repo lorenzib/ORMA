@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-corsiglia-passo-di-stre-biurche",
   "name": "Corsiglia to Passo di Stre Biurche",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:48:11.184Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.852Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 662960,
@@ -233,7 +233,7 @@
       "label": "Corsiglia to Passo di Stre Biurche safety information",
       "url": "safety.json",
       "bytes": 2044,
-      "sha256": "18dbd6413db2afa99b0e28db274b9e16b2be4852f7c14857c2f7d7bd0518b376"
+      "sha256": "c5deff5c1300ed5019552eb18b672d881b10b5e28b25cf4564ccf79122a7b557"
     }
   ]
 }

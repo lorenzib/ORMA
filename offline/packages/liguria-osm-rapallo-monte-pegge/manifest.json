@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-rapallo-monte-pegge",
   "name": "Rapallo to Monte Pegge",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:36:49.146Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.183Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1743930,
@@ -233,7 +233,7 @@
       "label": "Rapallo to Monte Pegge safety information",
       "url": "safety.json",
       "bytes": 2009,
-      "sha256": "cbb162bb2f91535a1159eb99502ea69acfc1e742faa90a6566fbd480f3065efe"
+      "sha256": "503ed5c3fdfcccdb26a3e7c3372abd57f5e9525d081933a8eb6b0169e5f95971"
     }
   ]
 }

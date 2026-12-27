@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-valle-delle-tombe-rifugio-gombo-alto",
   "name": "Rifugio Gombo Alto from Valle delle Tombe",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:32:46.969Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.777Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 407394,
+  "packageBytes": 407395,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70832,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Gombo Alto from Valle delle Tombe safety information",
       "url": "safety.json",
-      "bytes": 1688,
-      "sha256": "4f407d94adc1019bd83f5fbcd149e42465e22ddb382acff32b2a3a6de98c8fed"
+      "bytes": 1689,
+      "sha256": "0c694a780533291183036e41f17141025b46c671eab71e33f500b0e3dfad30fa"
     }
   ]
 }

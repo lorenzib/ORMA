@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pigra-alpe-di-colonno",
   "name": "Alpe di Colonno from Pigra",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:35.495Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.661Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1323020,
+  "packageBytes": 1323021,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.95335,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe di Colonno from Pigra safety information",
       "url": "safety.json",
-      "bytes": 1659,
-      "sha256": "1c5c3808b82a2ef2f10cced8cb8d8e3032d6e82d0ceea66adb311f4434a17491"
+      "bytes": 1660,
+      "sha256": "9ab973ae76b670f4780f79db405ca83f0b8404bec412516ff54f9d7211e3b79b"
     }
   ]
 }

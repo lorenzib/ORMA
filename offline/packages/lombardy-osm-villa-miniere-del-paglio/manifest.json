@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-villa-miniere-del-paglio",
   "name": "Miniere del Paglio to Villa",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.742Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.299Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 669548,
+  "packageBytes": 669855,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87948,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Miniere del Paglio to Villa safety information",
       "url": "safety.json",
-      "bytes": 1603,
-      "sha256": "8bbb76f5a783898a07e5388011786e586a62f4d578bd3a87328fe88e79c0f259"
+      "bytes": 1910,
+      "sha256": "b3c665548157c9d358169f2b654a21703fe2612535a59db3828c648e4406b9f8"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine",
   "name": "Pozzetto presso la Grotta delle Trine from Canaie",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:21:52.075Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.283Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 448499,
@@ -233,7 +233,7 @@
       "label": "Pozzetto presso la Grotta delle Trine from Canaie safety information",
       "url": "safety.json",
       "bytes": 2291,
-      "sha256": "0211de1736a9937af20169ed9c9a6d69213ae7b704583991d9b978d23ce1d942"
+      "sha256": "3bad1f12e497b5c3e7466543aff945588b3dbca3735eba2d3cc6bf93f491677b"
     }
   ]
 }

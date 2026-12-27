@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-quaratica-porcale-superiore",
   "name": "Quaratica to Porcale Superiore",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:13:52.012Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.511Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 396806,
@@ -233,7 +233,7 @@
       "label": "Quaratica to Porcale Superiore safety information",
       "url": "safety.json",
       "bytes": 2063,
-      "sha256": "d6674703a3a19ee2509eac76e9eedc76f28f1d9f3ddd638269a68844327d0ffd"
+      "sha256": "f548a1b403b80de3ded458fa6e5582d938a27f439e850e8af7cec7dddf109d5f"
     }
   ]
 }

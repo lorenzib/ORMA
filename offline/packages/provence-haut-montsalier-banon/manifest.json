@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-haut-montsalier-banon",
   "name": "Haut Montsalier from Banon",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:06.559Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.751Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 432798,
@@ -233,7 +233,7 @@
       "label": "Haut Montsalier from Banon safety information",
       "url": "safety.json",
       "bytes": 3044,
-      "sha256": "620ed63a89d03b68da3b059269eaab13792d47dcc838d30b3f148affca181cb2"
+      "sha256": "c1d0698ee42fd3c9c18e402fdf9e321d6b341175e82a5f2658af228d031b80f5"
     }
   ]
 }

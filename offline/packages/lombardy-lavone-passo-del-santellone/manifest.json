@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lavone-passo-del-santellone",
   "name": "Passo del Santellone from Lavone",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T05:47:20.179Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.891Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 717466,
+  "packageBytes": 717393,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75129,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo del Santellone from Lavone safety information",
       "url": "safety.json",
-      "bytes": 1653,
-      "sha256": "7c3210ac1f3f8786272d178fe69dd85c4c18e765e76b9507e51ce8542287b47d"
+      "bytes": 1580,
+      "sha256": "b2d63a8c64d3563719fe2de1a4a1148c248756ad1cc031b9502421c141dcdd53"
     }
   ]
 }

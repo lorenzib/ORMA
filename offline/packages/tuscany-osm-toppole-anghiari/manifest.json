@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-toppole-anghiari",
   "name": "Toppole to Casello di San Lorenzo",
-  "version": "2026.12.25-beta.2",
-  "generatedAt": "2026-12-25T18:21:23.806Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.387Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 604582,
+  "packageBytes": 604935,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.49193,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Toppole to Casello di San Lorenzo safety information",
       "url": "safety.json",
-      "bytes": 1883,
-      "sha256": "9a55d4f6ef95fc8a9723bf2ddb8e24a4055c6186a07a0f2f18fff423219d0d3c"
+      "bytes": 2236,
+      "sha256": "dc3e9553a73f95717b8c6e920d97cdc60b2670917ddd861a2c7fa5516b890235"
     }
   ]
 }

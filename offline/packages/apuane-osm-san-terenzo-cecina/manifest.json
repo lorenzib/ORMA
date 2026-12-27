@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-san-terenzo-cecina",
   "name": "San Terenzo to Cecina",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:30:27.424Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.820Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 579786,
@@ -233,7 +233,7 @@
       "label": "San Terenzo to Cecina safety information",
       "url": "safety.json",
       "bytes": 1579,
-      "sha256": "afd13d20e759691555fe5198956cbf5598dd6095440ddc11e38d9a4c2c7624d6"
+      "sha256": "5526a06ee8225c9847f25d00177e8bb2b392aaeb0225baf1ccc43b5d7c8e83b3"
     }
   ]
 }

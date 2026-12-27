@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-sella-cerena",
   "name": "Cerena from La Sella",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:52.455Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.562Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 442367,
+  "packageBytes": 442368,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.40138,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cerena from La Sella safety information",
       "url": "safety.json",
-      "bytes": 1680,
-      "sha256": "8f037a053a2eefd2960e52ae094d4aa157b8374ba93bb44b53e34e3c8de668e7"
+      "bytes": 1681,
+      "sha256": "93f1727df49f9270c667abc3a98dc61f8df763f3e0921fcf4b7356e38e5c15bc"
     }
   ]
 }

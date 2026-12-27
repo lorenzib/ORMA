@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-teppe-mouton-montgoutoux",
+  "distanceKm": 3.2,
+  "ascentM": 301,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 557
+    },
+    {
+      "km": 0.3,
+      "elev": 617
+    },
+    {
+      "km": 0.5,
+      "elev": 677
+    },
+    {
+      "km": 0.7,
+      "elev": 691
+    },
+    {
+      "km": 1,
+      "elev": 741
+    },
+    {
+      "km": 1.2,
+      "elev": 805
+    },
+    {
+      "km": 1.5,
+      "elev": 831
+    },
+    {
+      "km": 1.6,
+      "elev": 861
+    },
+    {
+      "km": 1.7,
+      "elev": 839
+    },
+    {
+      "km": 1.9,
+      "elev": 804
+    },
+    {
+      "km": 2.2,
+      "elev": 758
+    },
+    {
+      "km": 2.5,
+      "elev": 691
+    },
+    {
+      "km": 2.7,
+      "elev": 686
+    },
+    {
+      "km": 2.9,
+      "elev": 634
+    },
+    {
+      "km": 3.2,
+      "elev": 565
+    }
+  ]
+}
