@@ -25,6 +25,7 @@
     'strong-option': { label:'Strong option', tone:'strong' },
     'possible-with-cautions': { label:'Good with care', tone:'caution' },
     'not-recommended': { label:'Low match', tone:'stop' },
+    'not-recommended-today': { label:'Not recommended today', tone:'stop' },
   });
 
   // A recorded caution quoted from the trail's own text, in the reader's
@@ -155,6 +156,11 @@
     'trail.shade.low': () => tx('There isn’t much shade.'),
     'trail.water.none-reviewed': () => tx('We know of no water on the way. Bring all {name} needs.'),
     'trail.season.outside': () => tx('It’s not the season for this walk.'),
+    'trail.mountain.demanding': () => tx('The ground is demanding: drops, very steep stretches or rough steep paths.'),
+    'trail.mountain.moderate': () => tx('The ground is moderate: steeper stretches or some rough ground.'),
+    'conditions.ice': () => tx('Freezing rain is forecast, so the path may be icy.'),
+    'conditions.snow': () => tx('The forecast shows about {cm} cm of snow in this area. Check the path before you go.'),
+    'conditions.wind': () => tx('Strong wind is forecast, with gusts up to {kmh} km/h.'),
     'evidence.critical.capped': () => tx('We haven’t checked this trail’s safety details yet.'),
     'trail.dog-access.unknown': () => tx('We haven’t found this area’s dog rules yet. Ask the local tourist office before you go.'),
     'trail.terrain.unknown': () => tx('We don’t know how steep the path is.'),
@@ -253,6 +259,7 @@
     ['trail.ascent.', () => tx('Climb')],
     ['trail.descent.', () => tx('Way down')],
     ['trail.terrain.', () => tx('Steepness')],
+    ['trail.mountain.', () => tx('Trail level')],
     ['trail.exposure.', () => tx('Drops')],
     // Not "Underfoot" or "Ground": the factor counts every recorded caution
     // on the walk (an icy lane, a road stretch, a pond to keep off), 4 points
@@ -575,12 +582,18 @@
     const verdictLead = recommendation.category === 'strong-option'
       ? tr('recommendation.verdict.lead.strong', tx('Good for {name}'), extra)
       : tr('recommendation.verdict.lead.caution', tx('Mostly fine for {name}'), extra);
-    const cardVerdict = recommendation.category !== 'not-recommended' && verdictPhrases.length
+    const cardVerdict = !/^not-recommended/.test(recommendation.category || '') && verdictPhrases.length
       ? { lead:verdictLead, facts:verdictPhrases.length <= 1 ? verdictPhrases.join('') : tr('recommendation.list.and', '{first} and {last}', {
           first:verdictPhrases.slice(0, -1).join(', '), last:verdictPhrases[verdictPhrases.length - 1] }) }
       : null;
 
+    const shared = root && root.OrmaMatchVerdict;
+    const conclusion = recommendation.category === 'not-recommended-today' && shared
+      ? shared.categoryLabel(recommendation.category, translate)
+      : tr(`recommendation.category.${recommendation.category || 'unavailable'}`, category.label);
+
     return {
+      usualLine:shared && shared.usualLine ? shared.usualLine(recommendation, translate) : '',
       factorRows,
       notChecked,
       shortReasons,
@@ -589,7 +602,7 @@
       confidenceLabel:confidenceWords(recommendation.confidence, translate) || null,
       dogGapFields,
       trailUnknownCount:rawUnknowns.length - dogGapFields.length,
-      conclusion:tr(`recommendation.category.${recommendation.category || 'unavailable'}`, category.label),
+      conclusion,
       tone:category.tone,
       score:Number.isFinite(recommendation.score) ? recommendation.score : null,
       confidence:recommendation.confidence || 'unknown',
@@ -622,11 +635,11 @@
       additionalUnknowns:Math.max(0, unknowns.length - 5),
       heroSummary:dogName
         ? tr('recommendation.hero.dog', '{conclusion} for {name}.', {
-          conclusion:tr(`recommendation.category.${recommendation.category || 'unavailable'}`, category.label),
+          conclusion,
           name:dogName,
         })
         : tr('recommendation.hero.guest', '{conclusion} for a typical dog. Add your dog for a personal match.', {
-          conclusion:tr(`recommendation.category.${recommendation.category || 'unavailable'}`, category.label),
+          conclusion,
         }),
     };
   }

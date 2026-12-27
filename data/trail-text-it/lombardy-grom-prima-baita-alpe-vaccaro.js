@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Prima Baita Alpe Vaccaro, Parre, where CAI path 240A starts": "Prima Baita Alpe Vaccaro, Parre, dove parte il sentiero CAI 240A",
-  "Route map of Prima Baita Alpe Vaccaro to the path 240 junction: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Prima Baita Alpe Vaccaro al bivio col sentiero 240: il tracciato e la salita, disegnati da ORMA",
+  "A mountain hut with a red roof inside a ring of low stones on open pasture": "Un rifugio dal tetto rosso in un anello di basse pietre su un pascolo aperto",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prima Baita Alpe Vaccaro (Parre), at about 1,397 m. The red and white signs for CAI path 240A start here.": "Parti dalla Prima Baita Alpe Vaccaro (Parre), a circa 1.397 m. Qui partono i segnavia bianco-rossi del sentiero CAI 240A.",
   "Follow the signs for CAI path 240A to the path 240 junction. Come back the same way.": "Segui i segnavia del sentiero CAI 240A fino al bivio col sentiero 240. Torna per la stessa via.",
   "CAI path 240A signs at Prima Baita Alpe Vaccaro; the path 240 junction; back the same way.": "Segnavia del sentiero CAI 240A alla Prima Baita Alpe Vaccaro; bivio col sentiero 240; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rifugio Vaccaro, near the walk": "Il Rifugio Vaccaro, vicino al percorso"
 });

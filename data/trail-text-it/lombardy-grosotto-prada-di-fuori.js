@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 80 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Grosotto, where waymarked path 236 starts": "Grosotto, dove parte il sentiero 236",
-  "Route map of Prada di fuori from Grosotto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Grosotto a Prada di fuori: il tracciato e la salita, disegnati da ORMA",
+  "A village on the valley floor between meadows, below steep wooded mountains": "Un paese sul fondovalle tra i prati, sotto ripide montagne boscose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Grosotto, at about 590 m. The red and white signs for waymarked path 236 start here.": "Parti da Grosotto, a circa 590 m. Qui partono i segnavia bianco-rossi del sentiero 236.",
   "Follow the signs for waymarked path 236 past San Rochus, Oratorio SS. Crocifisso, San Martino and Ombria to Prada di fuori. Come back the same way.": "Segui i segnavia del sentiero 236 passando per San Rochus, Oratorio SS. Crocifisso, San Martino e Ombria fino a Prada di fuori. Torna per la stessa via.",
   "Waymarked path 236 signs at Grosotto; San Rochus; Oratorio SS. Crocifisso; San Martino; Ombria; Prada di fuori; back the same way.": "Segnavia del sentiero 236 a Grosotto; San Rochus; Oratorio SS. Crocifisso; San Martino; Ombria; Prada di fuori; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Grosotto seen from the slope opposite, near the walk": "Grosotto vista dal versante opposto, vicino al percorso"
 });

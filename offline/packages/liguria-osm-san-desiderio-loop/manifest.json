@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-desiderio-loop",
   "name": "San Desiderio loop",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.291Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:49:39.609Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 720196,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "San Desiderio loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 242522,
-      "sha256": "4a84eb20b832e00b80246277bf93e9122ca5a5c04ccc9284bf1a45debc6ec382"
+      "sha256": "540fd662e68e087d7ffd727fcbabfec200095bb1665f2074971d084848e090f0"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Desiderio loop safety information",
       "url": "safety.json",
       "bytes": 2328,
-      "sha256": "7b4c2bec2c9f1145f3b77d0fb5653f0d2d0f935c957b15ec9de19eb8ed4342f0"
+      "sha256": "04f576156628a3d101f0f4a5a9844ed61dfe16a01ecf81b6107edd08e9f2fdfa"
     }
   ]
 }

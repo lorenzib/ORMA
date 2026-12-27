@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "La Chalp, Saint-Véran, where the waymarked path starts": "La Chalp, Saint-Véran, dove parte il sentiero segnato",
-  "Route map of Pont du Moulin from La Chalp: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Chalp al Pont du Moulin: il tracciato e la salita, disegnati da ORMA",
+  "A round wooden fountain in front of a small chapel, with mountains behind": "Una fontana rotonda in legno davanti a una piccola cappella, con montagne dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Chalp (Saint-Véran), at about 1,761 m. The yellow waymarks for the waymarked path start here.": "Parti da La Chalp (Saint-Véran), a circa 1.761 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pont du Moulin. The path climbs about 100 m to Pont du Moulin, at about 1,858 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Pont du Moulin. Si sale di circa 100 m fino al Pont du Moulin, a circa 1.858 m. Torna per la stessa via.",
   "The waymarked path signs at La Chalp; Pont du Moulin; back the same way.": "Segnavia del sentiero segnato a La Chalp; Pont du Moulin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The fountain and chapel of La Chalp, near the walk": "La fontana e la cappella di La Chalp, vicino al percorso"
 });

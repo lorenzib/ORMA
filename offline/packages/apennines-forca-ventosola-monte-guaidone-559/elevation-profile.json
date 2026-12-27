@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-forca-ventosola-monte-guaidone-559",
+  "distanceKm": 9.7,
+  "ascentM": 304,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1508
+    },
+    {
+      "km": 0.8,
+      "elev": 1488
+    },
+    {
+      "km": 1.5,
+      "elev": 1434
+    },
+    {
+      "km": 2,
+      "elev": 1404
+    },
+    {
+      "km": 2.2,
+      "elev": 1409
+    },
+    {
+      "km": 3,
+      "elev": 1437
+    },
+    {
+      "km": 3.7,
+      "elev": 1475
+    },
+    {
+      "km": 4.5,
+      "elev": 1564
+    },
+    {
+      "km": 5.1,
+      "elev": 1592
+    },
+    {
+      "km": 5.2,
+      "elev": 1578
+    },
+    {
+      "km": 5.9,
+      "elev": 1480
+    },
+    {
+      "km": 6.7,
+      "elev": 1443
+    },
+    {
+      "km": 7.4,
+      "elev": 1414
+    },
+    {
+      "km": 8.2,
+      "elev": 1434
+    },
+    {
+      "km": 8.9,
+      "elev": 1485
+    },
+    {
+      "km": 9.7,
+      "elev": 1504
+    }
+  ]
+}

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-lago-di-giacopiane-loop",
   "name": "Lago di Giacopiane loop",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.754Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:49:51.378Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 377353,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Lago di Giacopiane loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 59147,
-      "sha256": "40d624599e93dd1cdc4337e78b870560e4a1242a01d6207fd1e4f92886f76969"
+      "sha256": "d302af47f19b5ac53f0d72a6de6af66ba253f290e097c5a9994885487977a7f7"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Lago di Giacopiane loop safety information",
       "url": "safety.json",
       "bytes": 1900,
-      "sha256": "e2258cbb97081690d69bd6591066e093b6daec95de4a1efd096bc9ec2e875ce3"
+      "sha256": "279aecf1e3b04d0d5835cc390f203e401568fd316938d315ff31c94e55393c70"
     }
   ]
 }

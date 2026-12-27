@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "San Lorenzo, Trontano, where waymarked path A17 starts": "San Lorenzo, Trontano, dove parte il sentiero A17",
-  "Route map of Prà la Varda from San Lorenzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Lorenzo a Prà la Varda: il tracciato e la salita, disegnati da ORMA",
+  "Old stone houses on a grassy slope, with snowy mountains beyond": "Vecchie case in pietra su un pendio erboso, con montagne innevate oltre",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at San Lorenzo (Trontano), at about 259 m. The red and white signs for waymarked path A17 start here.": "Parti da San Lorenzo (Trontano), a circa 259 m. Qui partono i segnavia bianco-rossi del sentiero A17.",
   "Follow the signs for waymarked path A17 past Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce and Casài da l'Ovi to Prà la Varda. Come back the same way.": "Segui i segnavia del sentiero A17 passando per Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce e Casài da l'Ovi fino a Prà la Varda. Torna per la stessa via.",
   "Waymarked path A17 signs at San Lorenzo; Oratorio di San Lorenzo; San Defendente; Santuario della Madonna delle Grucce; Casài da l'Ovi; Prà la Varda; back the same way.": "Segnavia del sentiero A17 a San Lorenzo; Oratorio di San Lorenzo; San Defendente; Santuario della Madonna delle Grucce; Casài da l'Ovi; Prà la Varda; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "La Selva above Cosasca, near the walk": "La Selva sopra Cosasca, vicino al percorso"
 });

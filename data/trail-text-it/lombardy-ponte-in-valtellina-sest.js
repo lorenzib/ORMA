@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponte in Valtellina, where waymarked path 377 starts": "Ponte in Valtellina, dove parte il sentiero 377",
-  "Route map of Sest from Ponte in Valtellina: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte in Valtellina a Sest: il tracciato e la salita, disegnati da ORMA",
+  "A town on a gentle slope with vineyards and orchards, with blue mountains behind": "Una cittadina su un dolce pendio con vigneti e frutteti, con montagne azzurre dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Ponte in Valtellina, at about 491 m; there is a car park. The red and white signs for waymarked path 377 start here.": "Parti dal Ponte in Valtellina, a circa 491 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 377.",
   "Follow the signs for waymarked path 377 past Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula and Pradàsc to Sest. Come back the same way.": "Segui i segnavia del sentiero 377 passando per Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula e Pradàsc fino a Sest. Torna per la stessa via.",
   "Waymarked path 377 signs at Ponte in Valtellina; Chiesa parrocchiale di San Maurizio; Berola; Cà di Macula; Pradàsc; Sest; back the same way.": "Segnavia del sentiero 377 al Ponte in Valtellina; Chiesa parrocchiale di San Maurizio; Berola; Cà di Macula; Pradàsc; Sest; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ponte in Valtellina among its vineyards, near the walk": "Ponte in Valtellina tra i suoi vigneti, vicino al percorso"
 });

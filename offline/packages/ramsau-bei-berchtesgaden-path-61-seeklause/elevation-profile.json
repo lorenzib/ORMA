@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-61-seeklause",
+  "distanceKm": 14.6,
+  "ascentM": 742,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 637
+    },
+    {
+      "km": 1.1,
+      "elev": 770
+    },
+    {
+      "km": 2.2,
+      "elev": 945
+    },
+    {
+      "km": 3.3,
+      "elev": 980
+    },
+    {
+      "km": 3.5,
+      "elev": 1007
+    },
+    {
+      "km": 4.5,
+      "elev": 970
+    },
+    {
+      "km": 5.6,
+      "elev": 991
+    },
+    {
+      "km": 6.7,
+      "elev": 873
+    },
+    {
+      "km": 7.8,
+      "elev": 857
+    },
+    {
+      "km": 8.9,
+      "elev": 990
+    },
+    {
+      "km": 10.1,
+      "elev": 951
+    },
+    {
+      "km": 11.1,
+      "elev": 1007
+    },
+    {
+      "km": 12.2,
+      "elev": 959
+    },
+    {
+      "km": 13.4,
+      "elev": 777
+    },
+    {
+      "km": 14.5,
+      "elev": 650
+    },
+    {
+      "km": 14.6,
+      "elev": 637
+    }
+  ]
+}

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 27% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 27% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Prato delle Monache, Borgo di Terzo, where CAI path 622 starts": "Prato delle Monache, Borgo di Terzo, dove parte il sentiero CAI 622",
-  "Route map of Chiesa di San Giovanni Battista loop from Prato delle Monache: its line and its climb, drawn by ORMA": "Mappa del percorso Anello da Prato delle Monache per Chiesa di San Giovanni Battista: il tracciato e la salita, disegnati da ORMA",
+  "A long row of village houses below green terraces and woods": "Una lunga fila di case di paese sotto terrazzamenti verdi e boschi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prato delle Monache (Borgo di Terzo), at about 642 m. The red and white signs for CAI path 622 start here.": "Parti dal Prato delle Monache (Borgo di Terzo), a circa 642 m. Qui partono i segnavia bianco-rossi del sentiero CAI 622.",
   "Follow the signs for CAI path 622 through the woods, past Chiesa di San Giovanni Battista and Vigano San Martino, and round back to Prato delle Monache.": "Segui i segnavia del sentiero CAI 622 nel bosco, passando per Chiesa di San Giovanni Battista e Vigano San Martino, e torna al Prato delle Monache.",
   "CAI path 622 signs at Prato delle Monache; Chiesa di San Giovanni Battista; Vigano San Martino; back to Prato delle Monache.": "Segnavia del sentiero CAI 622 al Prato delle Monache; Chiesa di San Giovanni Battista; Vigano San Martino; ritorno al Prato delle Monache.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vigano San Martino on its slope, near the walk": "Vigano San Martino sul suo versante, vicino al percorso"
 });

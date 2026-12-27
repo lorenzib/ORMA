@@ -1,0 +1,1506 @@
+[
+ {
+  "id": "swiss-turtmanntal-gruben-holustei-loop",
+  "slug": "swiss-turtmanntal-gruben-holustei-loop",
+  "rel": "13237405",
+  "ref": "185",
+  "osmName": "Turtmanntaler Aussichtsweg",
+  "op": "Wanderland Schweiz",
+  "network": "lwn",
+  "from": "Gruben/Meiden",
+  "to": "Gruben/Meiden",
+  "loop": true,
+  "km1": 11.45,
+  "km": 11.45,
+  "up1": 725,
+  "up": 725,
+  "e0": 1829,
+  "e1": 1829,
+  "emin": 1820,
+  "emax": 2364,
+  "timeMin": 318,
+  "lanePct": 1,
+  "trackPct": 15,
+  "mainm": 63,
+  "t2m": 1866,
+  "t3m": 31,
+  "cover": 99,
+  "gap": 0,
+  "communes": [
+   "Oberems",
+   "Ergisch",
+   "Turtmann-Unterems"
+  ],
+  "start": {
+   "name": "Gruben",
+   "parking": false
+  },
+  "dest": null,
+  "valley": "Turtmanntal",
+  "valleyIt": "Turtmanntal",
+  "via": [
+   {
+    "name": "Vorders Sänntum"
+   },
+   {
+    "name": "Holustei"
+   },
+   {
+    "name": "Grüobu"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Turtmanntal",
+  "overlap": 0,
+  "shade": 28,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "loopName": "Turtmanntal high path from Gruben",
+  "nameIt": "Sentiero alto del Turtmanntal da Gruben",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "2342-Turtmanntal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2342-Turtmanntal.jpg",
+   "creator": "FkMohr, Fotografin Supakon Mohr",
+   "licence": "CC BY-SA 3.0 de",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "Taken on 29 July 2020, 11:38:00",
+   "distance": 17,
+   "credit": "The Turtmann glacier and its lake, seen from the high path above Holustei",
+   "creditIt": "Il ghiacciaio di Turtmann e il suo lago, visti dal sentiero alto sopra Holustei",
+   "alt": "A narrow path along a grassy slope above a valley, with a glacier, a lake and snowy peaks ahead",
+   "altIt": "Uno stretto sentiero su un pendio erboso sopra una valle, con un ghiacciaio, un lago e cime innevate davanti"
+  }
+ },
+ {
+  "id": "swiss-giw-gibidum-lake-loop",
+  "slug": "swiss-giw-gibidum-lake-loop",
+  "rel": "14589546",
+  "ref": null,
+  "osmName": "Panoramaweg Gebidem",
+  "op": "Heidadorf Vispaterminen",
+  "network": "lwn",
+  "from": "Giw Seilbahn",
+  "to": null,
+  "loop": true,
+  "km1": 8.57,
+  "km": 8.57,
+  "up1": 450,
+  "up": 450,
+  "e0": 1962,
+  "e1": 1962,
+  "emin": 1960,
+  "emax": 2316,
+  "timeMin": 208,
+  "lanePct": 1,
+  "trackPct": 16,
+  "mainm": 0,
+  "t2m": 5773,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Visperterminen"
+  ],
+  "start": {
+   "name": "Giw",
+   "parking": true
+  },
+  "dest": null,
+  "valley": "Vispertal",
+  "valleyIt": "Vispertal",
+  "via": [
+   {
+    "name": "Gibidumpass"
+   },
+   {
+    "name": "Gibidum"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Visperterminen – Gibidum",
+  "overlap": 0,
+  "shade": 25,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "loopName": "Gibidum lake loop from Giw",
+  "nameIt": "Anello del lago di Gibidum da Giw",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Gibidumsee August 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gibidumsee_August_2022.jpg",
+   "creator": "Gestumblindi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-08-14 10:24:32",
+   "distance": 17,
+   "credit": "The lake at the Gibidum pass",
+   "creditIt": "Il lago al passo del Gibidum",
+   "alt": "A calm mountain lake among dry grass slopes, with a pointed peak on the horizon under a grey sky",
+   "altIt": "Un lago di montagna calmo tra pendii d’erba secca, con una cima appuntita all’orizzonte sotto un cielo grigio"
+  }
+ },
+ {
+  "id": "swiss-ardeve-from-grugnay",
+  "slug": "swiss-ardeve-from-grugnay",
+  "rel": "15446866",
+  "ref": null,
+  "osmName": "Mayens de l'Ardève - L'Ardève",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Mayens de l'Ardève",
+  "to": "Ardève",
+  "loop": false,
+  "km1": 5.03,
+  "km": 10.06,
+  "up1": 723,
+  "up": 736,
+  "e0": 768,
+  "e1": 1476,
+  "emin": 768,
+  "emax": 1491,
+  "timeMin": 311,
+  "lanePct": 0,
+  "trackPct": 74,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1399,
+  "communes": [
+   "Chamoson",
+   "Leytron"
+  ],
+  "start": {
+   "name": "Grugnay",
+   "parking": false
+  },
+  "dest": {
+   "name": "L’Ardève"
+  },
+  "valley": "Rhône valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [
+   {
+    "name": "Mayens de l’Ardève"
+   }
+  ],
+  "water": [],
+  "area": "Chamoson – Ardève",
+  "overlap": 0,
+  "shade": 73,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Mayens de l'Ardèves's sight toward \"Chaîne du Muveran\" Panorama on spring - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mayens_de_l%27Ard%C3%A8ves%27s_sight_toward_%22Cha%C3%AEne_du_Muveran%22_Panorama_on_spring_-_panoramio.jpg",
+   "creator": "Picea Abies",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 6 June 2014",
+   "distance": 4,
+   "credit": "The Muveran range seen from the Mayens de l’Ardève",
+   "creditIt": "La catena del Muveran vista dai Mayens de l’Ardève",
+   "alt": "A long grey wall of rock above dark forest, seen from a meadow with a gravel track",
+   "altIt": "Una lunga parete di roccia grigia sopra il bosco scuro, vista da un prato con una strada sterrata"
+  }
+ },
+ {
+  "id": "swiss-champex-ladray-champex-den-bas",
+  "slug": "swiss-champex-ladray-champex-den-bas",
+  "rel": "19564400",
+  "ref": null,
+  "osmName": "Champex d'en Bas > L'Adray",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Champex d'en Bas",
+  "to": "L'Adray",
+  "loop": false,
+  "km1": 3.79,
+  "km": 7.58,
+  "up1": 85,
+  "up": 353,
+  "e0": 1519,
+  "e1": 1336,
+  "emin": 1336,
+  "emax": 1593,
+  "timeMin": 174,
+  "lanePct": 40,
+  "trackPct": 3,
+  "mainm": 19,
+  "t2m": 1834,
+  "t3m": 0,
+  "cover": 99,
+  "gap": 2517,
+  "communes": [
+   "Orsières"
+  ],
+  "start": {
+   "name": "L’Adray",
+   "parking": true
+  },
+  "dest": {
+   "name": "Champex d’en-Bas"
+  },
+  "valley": "Champex",
+  "valleyIt": "Champex",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Champex-Lac",
+  "overlap": 0,
+  "shade": 54,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Lac de Champex 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_de_Champex_02.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-29 13:58:51",
+   "distance": 334,
+   "credit": "The lake at Champex, a short way from the start",
+   "creditIt": "Il lago di Champex, a poca distanza dalla partenza",
+   "alt": "A dark green mountain lake with wooden chalets and forest on the far shore, under wooded slopes",
+   "altIt": "Un lago di montagna verde scuro con chalet di legno e bosco sulla riva opposta, sotto pendii boscosi"
+  }
+ },
+ {
+  "id": "swiss-champex-le-signal-from-chez-les-reuses",
+  "slug": "swiss-champex-le-signal-from-chez-les-reuses",
+  "rel": "13932347",
+  "ref": null,
+  "osmName": "Chez les Reuses > Le Signal",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Chez les Reuses",
+  "to": "Le Signal",
+  "loop": false,
+  "km1": 1.31,
+  "km": 2.61,
+  "up1": 280,
+  "up": 280,
+  "e0": 1195,
+  "e1": 1477,
+  "emin": 1195,
+  "emax": 1477,
+  "timeMin": 109,
+  "lanePct": 0,
+  "trackPct": 76,
+  "mainm": 0,
+  "t2m": 784,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1191,
+  "communes": [
+   "Orsières"
+  ],
+  "start": {
+   "name": "Chez les Reuses",
+   "parking": true
+  },
+  "dest": {
+   "name": "Le Signal"
+  },
+  "valley": "Val d’Entremont",
+  "valleyIt": "Val d’Entremont",
+  "via": [],
+  "water": [],
+  "area": "Orsières – Champex-Lac",
+  "overlap": 0,
+  "shade": 77,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Lac de Champex 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lac_de_Champex_01.jpg",
+   "creator": "Rémih",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-29 13:53:23",
+   "distance": 306,
+   "credit": "The lake at Champex, near the top of the walk",
+   "creditIt": "Il lago di Champex, vicino al punto più alto della camminata",
+   "alt": "A mountain lake with a large white hotel and pine trees on the right shore and wooded mountains behind",
+   "altIt": "Un lago di montagna con un grande albergo bianco e pini sulla riva destra e montagne boscose dietro"
+  }
+ },
+ {
+  "id": "swiss-sarine-chateau-doex-gerignoz",
+  "slug": "swiss-sarine-chateau-doex-gerignoz",
+  "rel": "13350455",
+  "ref": "131",
+  "osmName": "Chemin de la Sarine au Pays-d'Enhaut",
+  "op": "Suisse Mobile",
+  "network": "lwn",
+  "from": "Rougemont",
+  "to": "Rossinière",
+  "loop": false,
+  "km1": 3.28,
+  "km": 6.55,
+  "up1": 98,
+  "up": 194,
+  "e0": 957,
+  "e1": 958,
+  "emin": 901,
+  "emax": 981,
+  "timeMin": 129,
+  "lanePct": 21,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 99,
+  "gap": 2419,
+  "communes": [
+   "Château-d’Oex"
+  ],
+  "start": {
+   "name": "Château-d’Oex",
+   "parking": false
+  },
+  "dest": {
+   "name": "Gérignoz"
+  },
+  "valley": "Pays-d’Enhaut",
+  "valleyIt": "Pays-d’Enhaut",
+  "via": [
+   {
+    "name": "Pont Turrian"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Pays-d’Enhaut – Sarine",
+  "overlap": 0,
+  "shade": 49,
+  "shadeProvisional": false,
+  "region": "CH-VD",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Scenic view in Gérignoz (12831426275).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scenic_view_in_G%C3%A9rignoz_(12831426275).jpg",
+   "creator": "Björn S...",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-07-27 15:07",
+   "distance": 4,
+   "credit": "The view from Gérignoz, at the turning point",
+   "creditIt": "La vista da Gérignoz, al punto in cui si torna indietro",
+   "alt": "A green valley with forest and wooden houses, and a row of jagged grey peaks behind under a blue sky",
+   "altIt": "Una valle verde con bosco e case di legno, e dietro una fila di cime grigie frastagliate sotto un cielo azzurro"
+  }
+ },
+ {
+  "id": "swiss-salvan-from-vernayaz",
+  "slug": "swiss-salvan-from-vernayaz",
+  "rel": "14328159",
+  "ref": null,
+  "osmName": "Vernayaz -> Salvan, gare",
+  "op": "ValRando",
+  "network": "lwn",
+  "from": "Vernayaz",
+  "to": "Salvan, gare",
+  "loop": false,
+  "km1": 4.61,
+  "km": 9.23,
+  "up1": 481,
+  "up": 488,
+  "e0": 456,
+  "e1": 930,
+  "emin": 452,
+  "emax": 934,
+  "timeMin": 230,
+  "lanePct": 9,
+  "trackPct": 23,
+  "mainm": 135,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1983,
+  "communes": [
+   "Vernayaz",
+   "Salvan"
+  ],
+  "start": {
+   "name": "Vernayaz",
+   "parking": true
+  },
+  "dest": {
+   "name": "Salvan"
+  },
+  "valley": "Vallée du Trient",
+  "valleyIt": "Valle del Trient",
+  "via": [],
+  "water": [],
+  "area": "Vernayaz – Salvan",
+  "overlap": 0,
+  "shade": 71,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Unterer Holzsteg in der Trientschlucht über den Trient, Vernayaz VS 20241019-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unterer_Holzsteg_in_der_Trientschlucht_%C3%BCber_den_Trient,_Vernayaz_VS_20241019-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-10-19 10:52:56",
+   "distance": 278,
+   "credit": "A footbridge in the Trient gorge at Vernayaz, near the start; the walk does not go through the gorge",
+   "creditIt": "Una passerella nelle gole del Trient a Vernayaz, vicino alla partenza; la camminata non attraversa le gole",
+   "alt": "A wooden footbridge across a narrow rock gorge with a fast grey-green river below",
+   "altIt": "Una passerella di legno su una stretta gola di roccia con un fiume veloce grigio-verde sotto"
+  }
+ },
+ {
+  "id": "swiss-coude-du-rhone-from-dorenaz",
+  "slug": "swiss-coude-du-rhone-from-dorenaz",
+  "rel": "17292039",
+  "ref": null,
+  "osmName": "Coude du Rhône - Dorénaz",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Coude du Rhône",
+  "to": "Dorénaz",
+  "loop": false,
+  "km1": 4.29,
+  "km": 8.58,
+  "up1": 16,
+  "up": 20,
+  "e0": 449,
+  "e1": 461,
+  "emin": 448,
+  "emax": 461,
+  "timeMin": 132,
+  "lanePct": 37,
+  "trackPct": 25,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 3860,
+  "communes": [
+   "Dorénaz",
+   "Martigny",
+   "Vernayaz"
+  ],
+  "start": {
+   "name": "Dorénaz",
+   "parking": true
+  },
+  "dest": {
+   "name": "Coude du Rhône"
+  },
+  "valley": "Rhône valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Dorénaz – Coude du Rhône",
+  "overlap": 0,
+  "shade": 49,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "View into the Rhône Valley (13920990099).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_into_the_Rh%C3%B4ne_Valley_(13920990099).jpg",
+   "creator": "Björn S...",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-05-04 12:46",
+   "distance": 214,
+   "credit": "The Rhône valley near the bend of the river at Martigny",
+   "creditIt": "La valle del Rodano vicino all’ansa del fiume a Martigny",
+   "alt": "A straight river in a flat green valley with a motorway, orchards and blue ponds, between steep mountains",
+   "altIt": "Un fiume dritto in una valle piatta e verde con un’autostrada, frutteti e laghetti blu, tra montagne ripide"
+  }
+ },
+ {
+  "id": "swiss-passerelle-a-farinet-from-saillon",
+  "slug": "swiss-passerelle-a-farinet-from-saillon",
+  "rel": "15428080",
+  "ref": null,
+  "osmName": "Saillon - Passerelle à Farinet",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Saillon",
+  "to": "Passerelle à Farinet",
+  "loop": false,
+  "km1": 2.58,
+  "km": 5.17,
+  "up1": 442,
+  "up": 574,
+  "e0": 509,
+  "e1": 819,
+  "emin": 509,
+  "emax": 819,
+  "timeMin": 222,
+  "lanePct": 44,
+  "trackPct": 40,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1300,
+  "communes": [
+   "Saillon",
+   "Leytron"
+  ],
+  "start": {
+   "name": "Saillon",
+   "parking": true
+  },
+  "dest": {
+   "name": "Passerelle à Farinet"
+  },
+  "valley": "Rhône valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Saillon",
+  "overlap": 0,
+  "shade": 33,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "ground": [
+   "through vineyards, then woods",
+   "tra i vigneti e poi nel bosco"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Tours du Château de Saillon, Valais.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tours_du_Ch%C3%A2teau_de_Saillon,_Valais.jpg",
+   "creator": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "20 September 2026, 13:39",
+   "distance": 133,
+   "credit": "The towers of Saillon castle above the vineyards, near the start",
+   "creditIt": "Le torri del castello di Saillon sopra i vigneti, vicino alla partenza",
+   "alt": "Ruined stone towers on a wooded knoll, with a few houses and rows of vines below and mountains behind",
+   "altIt": "Torri di pietra in rovina su un colle boscoso, con alcune case e filari di viti sotto e montagne dietro"
+  }
+ },
+ {
+  "id": "swiss-saillon-from-la-cleusette",
+  "slug": "swiss-saillon-from-la-cleusette",
+  "rel": "15453126",
+  "ref": null,
+  "osmName": "La Cleusette - Saillon",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "La Cleusette",
+  "to": "Saillon",
+  "loop": false,
+  "km1": 1.35,
+  "km": 2.71,
+  "up1": 66,
+  "up": 87,
+  "e0": 465,
+  "e1": 509,
+  "emin": 465,
+  "emax": 521,
+  "timeMin": 55,
+  "lanePct": 50,
+  "trackPct": 2,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1118,
+  "communes": [
+   "Saillon"
+  ],
+  "start": {
+   "name": "La Cleusette",
+   "parking": true
+  },
+  "dest": {
+   "name": "Saillon"
+  },
+  "valley": "Rhône valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Saillon",
+  "overlap": 0,
+  "shade": 2,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "ground": [
+   "through the vineyards",
+   "tra i vigneti"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Tour Bayard, Saillon, Valais.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tour_Bayard,_Saillon,_Valais.jpg",
+   "creator": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "20 September 2026, 12:28",
+   "distance": 47,
+   "credit": "The Tour Bayart above the vineyards of Saillon",
+   "creditIt": "La Tour Bayart sopra i vigneti di Saillon",
+   "alt": "A round stone tower with a flag above trees and rows of vines, with a wide valley and mountains behind",
+   "altIt": "Una torre rotonda di pietra con una bandiera sopra alberi e filari di viti, con un’ampia valle e montagne dietro"
+  }
+ },
+ {
+  "id": "swiss-durnand-bemont-from-le-borgeaud",
+  "slug": "swiss-durnand-bemont-from-le-borgeaud",
+  "rel": "13918493",
+  "ref": null,
+  "osmName": "Le Borgeaud > Bémont",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Le Borgeaud",
+  "to": "Bémont",
+  "loop": false,
+  "km1": 2.11,
+  "km": 4.23,
+  "up1": 264,
+  "up": 307,
+  "e0": 634,
+  "e1": 855,
+  "emin": 594,
+  "emax": 855,
+  "timeMin": 130,
+  "lanePct": 36,
+  "trackPct": 11,
+  "mainm": 68,
+  "t2m": 413,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 840,
+  "communes": [
+   "Bovernier",
+   "Martigny-Combe"
+  ],
+  "start": {
+   "name": "Le Borgeaud",
+   "parking": true
+  },
+  "dest": {
+   "name": "Bémont"
+  },
+  "valley": "Val d’Entremont",
+  "valleyIt": "Val d’Entremont",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Bovernier – Durnand",
+  "overlap": 0,
+  "shade": 48,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Embouchure du Durnand dans la Dranse.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Embouchure_du_Durnand_dans_la_Dranse.jpg",
+   "creator": "Arkelin",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2019-10-10",
+   "distance": 199,
+   "credit": "The Durnand stream where it joins the Dranse, below the walk",
+   "creditIt": "Il torrente Durnand dove si unisce alla Dranse, sotto la camminata",
+   "alt": "A stony riverbed where two streams meet, with trees on the banks and a rocky mountain behind",
+   "altIt": "Un letto di fiume sassoso dove si uniscono due torrenti, con alberi sulle rive e una montagna rocciosa dietro"
+  }
+ },
+ {
+  "id": "swiss-bemont-from-bovernier",
+  "slug": "swiss-bemont-from-bovernier",
+  "rel": "13938703",
+  "ref": null,
+  "osmName": "Bovernier - Village > Bémont",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Bovernier - Village",
+  "to": "Bémont",
+  "loop": false,
+  "km1": 2.01,
+  "km": 4.02,
+  "up1": 238,
+  "up": 238,
+  "e0": 617,
+  "e1": 855,
+  "emin": 617,
+  "emax": 855,
+  "timeMin": 107,
+  "lanePct": 33,
+  "trackPct": 51,
+  "mainm": 0,
+  "t2m": 334,
+  "t3m": 0,
+  "cover": 99,
+  "gap": 1536,
+  "communes": [
+   "Bovernier"
+  ],
+  "start": {
+   "name": "Bovernier",
+   "parking": true
+  },
+  "dest": {
+   "name": "Bémont"
+  },
+  "valley": "Val d’Entremont",
+  "valleyIt": "Val d’Entremont",
+  "via": [],
+  "water": [
+   {}
+  ],
+  "area": "Bovernier",
+  "overlap": 0,
+  "shade": 47,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Gorges du Durnand Switzerland.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorges_du_Durnand_Switzerland.JPG",
+   "creator": "Gzzz",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-10 15:27:06",
+   "distance": 337,
+   "credit": "The Durnand gorge, near the walk; the path does not go through the gorge",
+   "creditIt": "Le gole del Durnand, vicino alla camminata; il sentiero non attraversa le gole",
+   "alt": "A narrow rock gorge with small waterfalls, green plants and wooden walkways on the rock wall",
+   "altIt": "Una stretta gola di roccia con piccole cascate, piante verdi e passerelle di legno sulla parete"
+  }
+ },
+ {
+  "id": "swiss-les-moulins-from-etiez",
+  "slug": "swiss-les-moulins-from-etiez",
+  "rel": "13747425",
+  "ref": null,
+  "osmName": "Etiez > Les Moulins",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Etiez",
+  "to": "Les Moulins",
+  "loop": false,
+  "km1": 1.31,
+  "km": 2.63,
+  "up1": 12,
+  "up": 59,
+  "e0": 763,
+  "e1": 727,
+  "emin": 721,
+  "emax": 763,
+  "timeMin": 49,
+  "lanePct": 47,
+  "trackPct": 52,
+  "mainm": 36,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 97,
+  "gap": 810,
+  "communes": [
+   "Val de Bagnes",
+   "Sembrancher"
+  ],
+  "start": {
+   "name": "Etiez",
+   "parking": true
+  },
+  "dest": {
+   "name": "Les Moulins"
+  },
+  "valley": "Val de Bagnes",
+  "valleyIt": "Val de Bagnes",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Sembrancher – Etiez",
+  "overlap": 0,
+  "shade": 4,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "ground": [
+   "through fields and meadows",
+   "tra campi e prati"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Die Dranse, Sembrancher VS– Vollèges VS 20241028-jag9889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Die_Dranse,_Sembrancher_VS%E2%80%93_Voll%C3%A8ges_VS_20241028-jag9889.jpg",
+   "creator": "Jag9889",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-10-28 12:41:36",
+   "distance": 165,
+   "credit": "The Dranse river between Sembrancher and Vollèges",
+   "creditIt": "Il fiume Dranse tra Sembrancher e Vollèges",
+   "alt": "A wide grey river with a gravel bank and a small footbridge, below a wooded mountain with autumn colours",
+   "altIt": "Un largo fiume grigio con un banco di ghiaia e un piccolo ponte, sotto una montagna boscosa con i colori dell’autunno"
+  }
+ },
+ {
+  "id": "swiss-bovine-from-plan-de-lau",
+  "slug": "swiss-bovine-from-plan-de-lau",
+  "rel": "19539374",
+  "ref": null,
+  "osmName": "Plan de l'Au > Bovine",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Plan de l'Au",
+  "to": "Bovine",
+  "loop": false,
+  "km1": 4.8,
+  "km": 9.61,
+  "up1": 682,
+  "up": 708,
+  "e0": 1320,
+  "e1": 1975,
+  "emin": 1320,
+  "emax": 1975,
+  "timeMin": 299,
+  "lanePct": 3,
+  "trackPct": 30,
+  "mainm": 0,
+  "t2m": 872,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 2505,
+  "communes": [
+   "Martigny-Combe",
+   "Bovernier"
+  ],
+  "start": {
+   "name": "Plan de l’Au",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bovine"
+  },
+  "valley": "Vallée du Trient",
+  "valleyIt": "Valle del Trient",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Martigny-Combe – Bovine",
+  "overlap": 0,
+  "shade": 50,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "marks": [
+   "white-red-white",
+   "bianco-rosso-bianchi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Bovine high mountain pasture - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bovine_high_mountain_pasture_-_panoramio.jpg",
+   "creator": "PBérod",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "date": "30 March 2007 (original upload date)",
+   "distance": 14,
+   "credit": "The mountain farm at Bovine, at the turning point",
+   "creditIt": "L’alpeggio di Bovine, al punto in cui si torna indietro",
+   "alt": "A low stone farm building with a wooden fence on a green mountain pasture, with peaks in the distance",
+   "altIt": "Una bassa costruzione d’alpeggio in pietra con uno steccato di legno su un pascolo verde, con cime in lontananza"
+  }
+ },
+ {
+  "id": "swiss-les-shlerondes-from-sarreyer",
+  "slug": "swiss-les-shlerondes-from-sarreyer",
+  "rel": "20971662",
+  "ref": null,
+  "osmName": null,
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Sarreyer p1238",
+  "to": "Les Shlerondes p1962",
+  "loop": false,
+  "km1": 3.23,
+  "km": 6.45,
+  "up1": 722,
+  "up": 722,
+  "e0": 1240,
+  "e1": 1962,
+  "emin": 1240,
+  "emax": 1962,
+  "timeMin": 279,
+  "lanePct": 9,
+  "trackPct": 16,
+  "mainm": 0,
+  "t2m": 2190,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1511,
+  "communes": [
+   "Val de Bagnes"
+  ],
+  "start": {
+   "name": "Sarreyer",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Shlérondes"
+  },
+  "valley": "Val de Bagnes",
+  "valleyIt": "Val de Bagnes",
+  "via": [
+   {
+    "name": "Les Creux"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {},
+   {}
+  ],
+  "area": "Val de Bagnes – Sarreyer",
+  "overlap": 0,
+  "shade": 17,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Sarreyer 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sarreyer_1.jpg",
+   "creator": "Gleb Zajarski",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-06-05",
+   "distance": 5,
+   "credit": "The village of Sarreyer, at the start",
+   "creditIt": "Il villaggio di Sarreyer, alla partenza",
+   "alt": "A village of stone-roofed wooden houses below a meadow, with wide green forested slopes across the valley",
+   "altIt": "Un villaggio di case di legno con tetti di pietra sotto un prato, con ampi pendii verdi e boscosi oltre la valle"
+  }
+ },
+ {
+  "id": "swiss-planajeur-from-les-granges",
+  "slug": "swiss-planajeur-from-les-granges",
+  "rel": "21736567",
+  "ref": null,
+  "osmName": "Les Granges -> Planajeur",
+  "op": "ValRando",
+  "network": "lwn",
+  "from": "Les Granges",
+  "to": "Planajeur",
+  "loop": false,
+  "km1": 2.24,
+  "km": 4.47,
+  "up1": 219,
+  "up": 226,
+  "e0": 1058,
+  "e1": 1270,
+  "emin": 1057,
+  "emax": 1275,
+  "timeMin": 109,
+  "lanePct": 23,
+  "trackPct": 4,
+  "mainm": 0,
+  "t2m": 676,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 2106,
+  "communes": [
+   "Salvan"
+  ],
+  "start": {
+   "name": "Les Granges",
+   "parking": true
+  },
+  "dest": {
+   "name": "Planajeur"
+  },
+  "valley": "Vallée du Trient",
+  "valleyIt": "Valle del Trient",
+  "via": [],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Salvan – Les Granges",
+  "overlap": 0,
+  "shade": 59,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Salvan's area on fall - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salvan%27s_area_on_fall_-_panoramio.jpg",
+   "creator": "Picea Abies",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "Taken on 13 October 2014",
+   "distance": 47,
+   "credit": "The forest above Salvan in autumn",
+   "creditIt": "Il bosco sopra Salvan in autunno",
+   "alt": "A misty forest slope with fallen red leaves, mossy stones and dark tree trunks",
+   "altIt": "Un pendio di bosco nella nebbia con foglie rosse cadute, sassi coperti di muschio e tronchi scuri"
+  }
+ },
+ {
+  "id": "swiss-sommet-des-vignes-from-la-batiaz",
+  "slug": "swiss-sommet-des-vignes-from-la-batiaz",
+  "rel": "13453116",
+  "ref": null,
+  "osmName": null,
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "La Bâtiaz",
+  "to": "Sommet des Vignes",
+  "loop": false,
+  "km1": 2.08,
+  "km": 4.17,
+  "up1": 291,
+  "up": 308,
+  "e0": 467,
+  "e1": 742,
+  "emin": 467,
+  "emax": 742,
+  "timeMin": 130,
+  "lanePct": 47,
+  "trackPct": 9,
+  "mainm": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1203,
+  "communes": [
+   "Martigny",
+   "Martigny-Combe"
+  ],
+  "start": {
+   "name": "La Bâtiaz",
+   "parking": true
+  },
+  "dest": {
+   "name": "Sommet des Vignes"
+  },
+  "valley": "Rhône valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [
+   {
+    "name": "Plan Cerisier"
+   }
+  ],
+  "water": [
+   {}
+  ],
+  "area": "Martigny",
+  "overlap": 0,
+  "shade": 8,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "ground": [
+   "through the vineyards",
+   "tra i vigneti"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Sex Carro from Martigny (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sex_Carro_from_Martigny_(1).jpg",
+   "creator": "Tournasol7",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-10-04 10:52:24",
+   "distance": 181,
+   "credit": "The Sex Carro seen from Martigny",
+   "creditIt": "Il Sex Carro visto da Martigny",
+   "alt": "A wooded mountain with a rocky top under a blue sky with a few white clouds",
+   "altIt": "Una montagna boscosa con la cima rocciosa sotto un cielo azzurro con qualche nuvola bianca"
+  }
+ },
+ {
+  "id": "swiss-chemin-dessous-from-martigny",
+  "slug": "swiss-chemin-dessous-from-martigny",
+  "rel": "13902909",
+  "ref": null,
+  "osmName": "Chemin-Dessous > Amphithéâtre",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Chemin-Dessous",
+  "to": "Amphithéâtre",
+  "loop": false,
+  "km1": 1.68,
+  "km": 3.36,
+  "up1": 311,
+  "up": 324,
+  "e0": 477,
+  "e1": 775,
+  "emin": 477,
+  "emax": 791,
+  "timeMin": 129,
+  "lanePct": 6,
+  "trackPct": 0,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 504,
+  "communes": [
+   "Martigny"
+  ],
+  "start": {
+   "name": "Amphithéâtre de Martigny",
+   "it": "Anfiteatro di Martigny",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chemin-Dessous"
+  },
+  "valley": "Rhône valley",
+  "valleyIt": "Valle del Rodano",
+  "via": [
+   {
+    "name": "Bisse du Guercet"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Martigny – Chemin-Dessous",
+  "overlap": 0,
+  "shade": 90,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Grand Chavalard depuis Chemin-Dessous.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Chavalard_depuis_Chemin-Dessous.jpg",
+   "creator": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-06-22 11:42:17",
+   "distance": 17,
+   "credit": "The Grand Chavalard seen from Chemin-Dessous, at the turning point",
+   "creditIt": "Il Grand Chavalard visto da Chemin-Dessous, al punto in cui si torna indietro",
+   "alt": "A steep pyramid-shaped rock mountain above forested slopes under a deep blue sky",
+   "altIt": "Una ripida montagna di roccia a forma di piramide sopra pendii boscosi sotto un cielo blu intenso"
+  }
+ },
+ {
+  "id": "swiss-wysswasser-path-from-fiesch",
+  "slug": "swiss-wysswasser-path-from-fiesch",
+  "rel": "19729973",
+  "ref": "257",
+  "osmName": "Wysswasser Weg",
+  "op": "Wanderland Schweiz",
+  "network": "lwn",
+  "from": "Fiesch Bahnhof",
+  "to": "Fieschertal (Dorfplatz Bushaltestelle)",
+  "loop": false,
+  "km1": 2.74,
+  "km": 5.47,
+  "up1": 63,
+  "up": 75,
+  "e0": 1057,
+  "e1": 1109,
+  "emin": 1051,
+  "emax": 1110,
+  "timeMin": 94,
+  "lanePct": 20,
+  "trackPct": 64,
+  "mainm": 23,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 2192,
+  "communes": [
+   "Fiesch",
+   "Fieschertal"
+  ],
+  "start": {
+   "name": "Fiesch",
+   "parking": true
+  },
+  "dest": {
+   "name": "Fieschertal"
+  },
+  "valley": "Fieschertal",
+  "valleyIt": "Fieschertal",
+  "via": [],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Fiesch – Fieschertal",
+  "overlap": 0,
+  "shade": 27,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "ground": [
+   "through meadows and beside the river",
+   "tra i prati e lungo il fiume"
+  ],
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "mapillary",
+   "file": "497975898012766",
+   "page": null,
+   "creator": "beat",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-07-25",
+   "distance": 26,
+   "credit": "The track between Fiesch and Fieschertal",
+   "creditIt": "La strada sterrata tra Fiesch e Fieschertal",
+   "alt": "A grassy farm track beside trees and green meadows with a small wooden barn, and mountains ahead",
+   "altIt": "Una strada di campagna erbosa accanto ad alberi e prati verdi con un piccolo fienile di legno, e montagne davanti"
+  }
+ },
+ {
+  "id": "swiss-la-garde-from-la-douay",
+  "slug": "swiss-la-garde-from-la-douay",
+  "rel": "13907273",
+  "ref": null,
+  "osmName": "La Garde > La Douay",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "La Garde",
+  "to": "La Douay",
+  "loop": false,
+  "km1": 1.98,
+  "km": 3.97,
+  "up1": 125,
+  "up": 149,
+  "e0": 800,
+  "e1": 900,
+  "emin": 799,
+  "emax": 900,
+  "timeMin": 83,
+  "lanePct": 13,
+  "trackPct": 68,
+  "mainm": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1404,
+  "communes": [
+   "Orsières",
+   "Sembrancher"
+  ],
+  "start": {
+   "name": "La Douay",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Garde"
+  },
+  "valley": "Val d’Entremont",
+  "valleyIt": "Val d’Entremont",
+  "via": [
+   {
+    "name": "La Ravenna"
+   }
+  ],
+  "water": [
+   {},
+   {}
+  ],
+  "area": "Sembrancher – La Garde",
+  "overlap": 0,
+  "shade": 46,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "mapillary",
+   "file": "1432220010558343",
+   "page": null,
+   "creator": "randalf",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-04-24",
+   "distance": 8,
+   "credit": "The track between La Douay and La Garde",
+   "creditIt": "La strada sterrata tra La Douay e La Garde",
+   "alt": "A gravel track that bends between a grassy bank and tall trees",
+   "altIt": "Una strada sterrata che curva tra un pendio erboso e alberi alti"
+  }
+ },
+ {
+  "id": "swiss-les-avants-narcissus-path",
+  "slug": "swiss-les-avants-narcissus-path",
+  "rel": "1179776",
+  "ref": "133",
+  "osmName": "Chemin des Narcisses",
+  "op": "Narcisses Riviera",
+  "network": "lwn",
+  "from": "Les Avants",
+  "to": "Les Avants",
+  "loop": true,
+  "km1": 5.6,
+  "km": 5.6,
+  "up1": 333,
+  "up": 333,
+  "e0": 971,
+  "e1": 971,
+  "emin": 966,
+  "emax": 1191,
+  "timeMin": 149,
+  "lanePct": 25,
+  "trackPct": 5,
+  "mainm": 268,
+  "t2m": 0,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 0,
+  "communes": [
+   "Montreux"
+  ],
+  "start": {
+   "name": "Les Avants",
+   "parking": true
+  },
+  "dest": null,
+  "valley": "Riviera – Pays-d’Enhaut",
+  "valleyIt": "Riviera – Pays-d’Enhaut",
+  "via": [
+   {
+    "name": "Sonloup"
+   },
+   {
+    "name": "Le Cubly"
+   },
+   {
+    "name": "Azot"
+   }
+  ],
+  "water": [
+   {},
+   {},
+   {}
+  ],
+  "area": "Les Avants – Montreux",
+  "overlap": 0,
+  "shade": 53,
+  "shadeProvisional": false,
+  "region": "CH-VD",
+  "loopName": "Narcissus path from Les Avants",
+  "nameIt": "Sentiero dei narcisi da Les Avants",
+  "marks": [
+   "green",
+   "verdi"
+  ],
+  "photo": {
+   "platform": "commons",
+   "file": "Les Avants depuis la dent de Jaman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_Avants_depuis_la_dent_de_Jaman.jpg",
+   "creator": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-05-31 07:45:43",
+   "distance": 23,
+   "credit": "Les Avants and the wooded hill of Le Cubly, with Lake Geneva behind",
+   "creditIt": "Les Avants e la collina boscosa del Cubly, con il lago di Ginevra dietro",
+   "alt": "A small village among green meadows and forest seen from high above, with a large lake and towns behind",
+   "altIt": "Un piccolo villaggio tra prati verdi e boschi visto dall’alto, con un grande lago e centri abitati dietro"
+  }
+ },
+ {
+  "id": "swiss-la-crevasse-from-col-des-planches",
+  "slug": "swiss-la-crevasse-from-col-des-planches",
+  "rel": "14000020",
+  "ref": null,
+  "osmName": "Col des Planches > La Crevasse",
+  "op": "Valrando",
+  "network": "lwn",
+  "from": "Col des Planches",
+  "to": "La Crevasses",
+  "loop": false,
+  "km1": 1.99,
+  "km": 3.97,
+  "up1": 398,
+  "up": 398,
+  "e0": 1408,
+  "e1": 1806,
+  "emin": 1408,
+  "emax": 1807,
+  "timeMin": 157,
+  "lanePct": 17,
+  "trackPct": 3,
+  "mainm": 0,
+  "t2m": 1551,
+  "t3m": 0,
+  "cover": 100,
+  "gap": 1063,
+  "communes": [
+   "Val de Bagnes"
+  ],
+  "start": {
+   "name": "Col des Planches",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Crevasse"
+  },
+  "valley": "Val de Bagnes",
+  "valleyIt": "Val de Bagnes",
+  "via": [],
+  "water": [],
+  "area": "Val de Bagnes – Col des Planches",
+  "overlap": 0,
+  "shade": 59,
+  "shadeProvisional": false,
+  "region": "CH-VS",
+  "photo": {
+   "platform": "commons",
+   "file": "Kanton Wallis 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kanton_Wallis_01.jpg",
+   "creator": "Paweł Kuźniar (Jojo_1, Jojo)",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "12.08.2006",
+   "distance": 3,
+   "credit": "The view over the Rhône valley and Martigny from La Crevasse",
+   "creditIt": "La vista sulla valle del Rodano e Martigny da La Crevasse",
+   "alt": "A wide valley with a town far below between dark forested mountains, under a blue sky with white clouds",
+   "altIt": "Un’ampia valle con una città in basso tra montagne scure e boscose, sotto un cielo azzurro con nuvole bianche"
+  }
+ }
+]

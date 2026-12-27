@@ -123,6 +123,7 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
   - a mandatory lead.
 - Never write "Dogs allowed", or that no rule was found.
 - A real ban on the route (e.g. national park core zones) means the walk isn't built. Flag it.
+- **The rule goes on the page (owner, 27 Dec 2026):** `dogNotes` is never shown. A walk whose note names a lead or muzzle rule needs a line in `data/trail-lead-lines.json` (`leadRule` in the batch spec; `node scripts/lead-lines.js` lists what is missing): short, no articles or quotes, and only as wide as the rule (whole walk, inside the park, on the pastures, a season). Advice for a stretch with no rule behind it is `none`.
 - **Reserve decrees win (owner, 3 Dec 2026):** a nature reserve decree that bans dogs holds the walk even when tourist pages say dogs on a lead are fine (Le Frenalay, Réserve naturelle de Sixt-Fer-à-Cheval).
 - A seasonal ban on the route does not hold the walk: build it with that season ban as a `dogRules` entry in `data/road-seasons.json`, so the months with no allowed day show as not for dogs (owner, 2 Dec 2026: Lago di Tret).
 - Check these for every walk: the commune's police or animal regulation, park rules, and Natura 2000 measures. Give a source for each.

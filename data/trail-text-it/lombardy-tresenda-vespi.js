@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tresenda, Teglio, where waymarked path 322 starts": "Tresenda, Teglio, dove parte il sentiero 322",
-  "Route map of Vespi from Tresenda: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tresenda a Vespi: il tracciato e la salita, disegnati da ORMA",
+  "A village at the foot of a steep slope covered with terraced vineyards": "Un paese ai piedi di un ripido versante coperto di vigneti terrazzati",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Tresenda (Teglio), at about 373 m. The red and white signs for waymarked path 322 start here.": "Parti da Tresenda (Teglio), a circa 373 m. Qui partono i segnavia bianco-rossi del sentiero 322.",
   "Follow the signs for waymarked path 322 past Budin to Vespi. Come back the same way.": "Segui i segnavia del sentiero 322 passando per Budin fino a Vespi. Torna per la stessa via.",
   "Waymarked path 322 signs at Tresenda; Budin; Vespi; back the same way.": "Segnavia del sentiero 322 a Tresenda; Budin; Vespi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tresenda below its vineyards, near the walk": "Tresenda sotto i suoi vigneti, vicino al percorso"
 });

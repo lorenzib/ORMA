@@ -92,13 +92,13 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
       const declared = rec.category === 'recommended' ? 'strong-option' : rec.category;
       // verdictFor already says it in the reader's language.
       const verdict = verdicts ? verdicts.verdictFor({ score:rec.score, category:declared }) : { category:declared, label:'', color:'inherit' };
-      const row = { trail, score:rec.score };
+      const row = { trail, score:rec.score, usual:rec.usual ? rec.usual.score : 0 };
       if(words && trail.season && words.outOfSeason(trail.season, month)){
         const best = words.bestTime(trail.season);
         row.why = best ? tx('Out of season. {best}.', { best }) : tx('Out of season this month.');
         notToday.push(row);
-      } else if(verdict.category === 'not-recommended'){
-        const item = (rec.cautions || [])[0] || (rec.unknowns || [])[0];
+      } else if(/^not-recommended/.test(verdict.category)){
+        const item = (rec.hardStops || [])[0] || (rec.cautions || [])[0] || (rec.unknowns || [])[0];
         // The reasons say "{name}"; who that is, as Explore says it.
         // A sentence with no dictionary entry comes back as the engine wrote it.
         row.why = item
@@ -111,7 +111,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
         good.push(row);
       }
     });
-    const byScore = (a, b) => b.score - a.score;
+    const byScore = (a, b) => b.score - a.score || b.usual - a.usual;
     return { good:good.sort(byScore), notToday:notToday.sort(byScore) };
   }
 

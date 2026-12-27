@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ferndorf-path-1901-neugartenhutte",
+  "distanceKm": 4,
+  "ascentM": 448,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1176
+    },
+    {
+      "km": 0.3,
+      "elev": 1205
+    },
+    {
+      "km": 0.6,
+      "elev": 1265
+    },
+    {
+      "km": 0.9,
+      "elev": 1318
+    },
+    {
+      "km": 1.2,
+      "elev": 1397
+    },
+    {
+      "km": 1.5,
+      "elev": 1470
+    },
+    {
+      "km": 1.8,
+      "elev": 1555
+    },
+    {
+      "km": 2,
+      "elev": 1618
+    },
+    {
+      "km": 2.1,
+      "elev": 1590
+    },
+    {
+      "km": 2.4,
+      "elev": 1493
+    },
+    {
+      "km": 2.7,
+      "elev": 1418
+    },
+    {
+      "km": 3,
+      "elev": 1333
+    },
+    {
+      "km": 3.3,
+      "elev": 1264
+    },
+    {
+      "km": 3.6,
+      "elev": 1211
+    },
+    {
+      "km": 3.9,
+      "elev": 1185
+    },
+    {
+      "km": 4,
+      "elev": 1176
+    }
+  ]
+}

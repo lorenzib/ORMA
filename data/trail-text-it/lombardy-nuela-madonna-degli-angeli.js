@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Nuela, Como, where waymarked path SI starts": "Nuela, Como, dove parte il sentiero SI",
-  "Route map of Madonna degli Angeli from Nuela: its line and its climb, drawn by ORMA": "Mappa del percorso Da Nuela alla Madonna degli Angeli: il tracciato e la salita, disegnati da ORMA",
+  "A lakeside villa among trees below a green mountain with houses": "Una villa sul lago tra gli alberi sotto una montagna verde con case",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Nuela (Como), at about 196 m. The red and white signs for waymarked path SI start here.": "Parti da Nuela (Como), a circa 196 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Cappella della villa del Grumello, San Giuseppe and Piazzola to Madonna degli Angeli. Come back the same way.": "Segui i segnavia del sentiero SI passando per Cappella della villa del Grumello, San Giuseppe e Piazzola fino alla Madonna degli Angeli. Torna per la stessa via.",
   "Waymarked path SI signs at Nuela; Cappella della villa del Grumello; San Giuseppe; Piazzola; Madonna degli Angeli; back the same way.": "Segnavia del sentiero SI a Nuela; Cappella della villa del Grumello; San Giuseppe; Piazzola; Madonna degli Angeli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tavernola and Cernobbio seen from Lake Como, near the walk": "Tavernola e Cernobbio viste dal Lago di Como, vicino al percorso"
 });

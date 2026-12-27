@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Zogno, where CAI path 505B starts": "Zogno, dove parte il sentiero CAI 505B",
-  "Route map of Passo di Sant'Antonio from Zogno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Zogno al Passo di Sant'Antonio: il tracciato e la salita, disegnati da ORMA",
+  "A small town and a church on a rise between hazy wooded hills": "Una cittadina e una chiesa su un’altura tra colline boscose nella foschia",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Zogno, at about 327 m. The red and white signs for CAI path 505B start here.": "Parti da Zogno, a circa 327 m. Qui partono i segnavia bianco-rossi del sentiero CAI 505B.",
   "Follow the signs for CAI path 505B past Casarielli to Passo di Sant'Antonio. Come back the same way.": "Segui i segnavia del sentiero CAI 505B passando per Casarielli fino al Passo di Sant'Antonio. Torna per la stessa via.",
   "CAI path 505B signs at Zogno; Casarielli; Passo di Sant'Antonio; back the same way.": "Segnavia del sentiero CAI 505B a Zogno; Casarielli; Passo di Sant'Antonio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Zogno in the Val Brembana, near the walk": "Zogno in Val Brembana, vicino al percorso"
 });

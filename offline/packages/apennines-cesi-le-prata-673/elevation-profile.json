@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cesi-le-prata-673",
+  "distanceKm": 10.4,
+  "ascentM": 440,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 403
+    },
+    {
+      "km": 0.1,
+      "elev": 403
+    },
+    {
+      "km": 0.8,
+      "elev": 502
+    },
+    {
+      "km": 1.6,
+      "elev": 591
+    },
+    {
+      "km": 2.4,
+      "elev": 710
+    },
+    {
+      "km": 3.2,
+      "elev": 759
+    },
+    {
+      "km": 4,
+      "elev": 822
+    },
+    {
+      "km": 4.8,
+      "elev": 810
+    },
+    {
+      "km": 5.4,
+      "elev": 806
+    },
+    {
+      "km": 6.2,
+      "elev": 812
+    },
+    {
+      "km": 7,
+      "elev": 760
+    },
+    {
+      "km": 7.8,
+      "elev": 702
+    },
+    {
+      "km": 8.6,
+      "elev": 628
+    },
+    {
+      "km": 9.4,
+      "elev": 532
+    },
+    {
+      "km": 10.2,
+      "elev": 429
+    },
+    {
+      "km": 10.4,
+      "elev": 403
+    }
+  ]
+}

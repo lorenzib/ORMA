@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hermagor-pressegger-see-path-27-kirche-st-leonhard",
+  "distanceKm": 1.9,
+  "ascentM": 97,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 602
+    },
+    {
+      "km": 0.2,
+      "elev": 607
+    },
+    {
+      "km": 0.3,
+      "elev": 608
+    },
+    {
+      "km": 0.5,
+      "elev": 614
+    },
+    {
+      "km": 0.6,
+      "elev": 634
+    },
+    {
+      "km": 0.7,
+      "elev": 663
+    },
+    {
+      "km": 0.9,
+      "elev": 697
+    },
+    {
+      "km": 1,
+      "elev": 700
+    },
+    {
+      "km": 1.2,
+      "elev": 663
+    },
+    {
+      "km": 1.4,
+      "elev": 617
+    },
+    {
+      "km": 1.6,
+      "elev": 607
+    },
+    {
+      "km": 1.8,
+      "elev": 604
+    },
+    {
+      "km": 1.9,
+      "elev": 602
+    }
+  ]
+}

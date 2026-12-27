@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-bonnetiere-collaron",
+  "distanceKm": 5.5,
+  "ascentM": 354,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1042
+    },
+    {
+      "km": 0.4,
+      "elev": 1131
+    },
+    {
+      "km": 0.9,
+      "elev": 1193
+    },
+    {
+      "km": 1.3,
+      "elev": 1219
+    },
+    {
+      "km": 1.4,
+      "elev": 1223
+    },
+    {
+      "km": 1.7,
+      "elev": 1211
+    },
+    {
+      "km": 2.2,
+      "elev": 1203
+    },
+    {
+      "km": 2.5,
+      "elev": 1127
+    },
+    {
+      "km": 3,
+      "elev": 1120
+    },
+    {
+      "km": 3.4,
+      "elev": 1203
+    },
+    {
+      "km": 3.8,
+      "elev": 1207
+    },
+    {
+      "km": 4.2,
+      "elev": 1220
+    },
+    {
+      "km": 4.6,
+      "elev": 1198
+    },
+    {
+      "km": 5.1,
+      "elev": 1125
+    },
+    {
+      "km": 5.5,
+      "elev": 1060
+    }
+  ]
+}

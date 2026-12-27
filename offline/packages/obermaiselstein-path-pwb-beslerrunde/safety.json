@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "obermaiselstein-path-pwb-beslerrunde",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 472,
+    "highestPointM": 1652,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 47.433947,
+    "lng": 10.200813,
+    "label": "The car park at Abzweig Wannenkopfhütte"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk.",
+    "About 4.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "A short via ferrata is a shortcut to the top of the Besler: do not take it with a dog, stay on the normal path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Beslerrunde from Abzweig Wannenkopfhütte": "Anello Beslerrunde da Abzweig Wannenkopfhütte",
+    "The car park at Abzweig Wannenkopfhütte": "Il parcheggio di Abzweig Wannenkopfhütte",
+    "Keep your dog on a lead for the whole walk.": "Tieni il cane al guinzaglio per tutto il percorso.",
+    "About 4.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "A short via ferrata is a shortcut to the top of the Besler: do not take it with a dog, stay on the normal path.": "Una breve via ferrata è una scorciatoia per la cima del Besler: non prenderla con il cane, resta sul sentiero normale."
+  }
+}

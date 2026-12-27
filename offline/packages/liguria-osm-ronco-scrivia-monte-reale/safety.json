@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-ronco-scrivia-monte-reale",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-27T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 5.73,
-    "ascentM": 542,
+    "ascentM": 572,
     "highestPointM": 849,
-    "expectedDuration": "3 h 35 min",
+    "expectedDuration": "3 h 45 min",
     "difficulty": "Hard",
     "shadePercent": 67
   },
@@ -36,7 +36,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-27",
       "licence": "ODbL"
     }
   ],

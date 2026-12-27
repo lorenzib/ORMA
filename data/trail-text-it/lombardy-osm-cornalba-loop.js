@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km of the loop is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Cornalba, where path 503 starts": "Cornalba, dove parte il sentiero 503",
-  "Route map of Cornalba loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Cornalba: il tracciato e la salita, disegnati da ORMA",
+  "A village and scattered trees on a wide green slope below pale rock faces": "Un paese e alberi sparsi su un ampio pendio verde sotto chiare pareti rocciose",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cornalba. Path 503 starts here: follow its red and white waymarks.": "Parti da Cornalba. Il sentiero 503 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 503 round the loop and back to Cornalba. The last 630 m or so go back to the start along the same way you set out on.": "Segui i segnavia del sentiero 503 lungo tutto l’anello fino a tornare a Cornalba. Gli ultimi 630 m circa tornano alla partenza per la stessa via percorsa all’andata.",
   "Path 503 waymarks from Cornalba; back to Cornalba.": "Segnavia del sentiero 503 da Cornalba; ritorno a Cornalba.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cornalba below its cliffs, near the walk": "Cornalba sotto le sue pareti, vicino al percorso"
 });

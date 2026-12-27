@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casale-di-scopoli-collelungo-370a",
+  "distanceKm": 8.2,
+  "ascentM": 292,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 821
+    },
+    {
+      "km": 0.6,
+      "elev": 884
+    },
+    {
+      "km": 0.9,
+      "elev": 912
+    },
+    {
+      "km": 1.2,
+      "elev": 882
+    },
+    {
+      "km": 1.9,
+      "elev": 815
+    },
+    {
+      "km": 2.5,
+      "elev": 799
+    },
+    {
+      "km": 3.1,
+      "elev": 773
+    },
+    {
+      "km": 3.8,
+      "elev": 752
+    },
+    {
+      "km": 4,
+      "elev": 730
+    },
+    {
+      "km": 4.3,
+      "elev": 749
+    },
+    {
+      "km": 4.9,
+      "elev": 740
+    },
+    {
+      "km": 5.5,
+      "elev": 759
+    },
+    {
+      "km": 6.2,
+      "elev": 820
+    },
+    {
+      "km": 6.7,
+      "elev": 878
+    },
+    {
+      "km": 7.4,
+      "elev": 911
+    },
+    {
+      "km": 8,
+      "elev": 829
+    },
+    {
+      "km": 8.2,
+      "elev": 821
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-montese-molino-del-paiarolo-440",
+  "distanceKm": 11.6,
+  "ascentM": 523,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 714
+    },
+    {
+      "km": 0.9,
+      "elev": 767
+    },
+    {
+      "km": 1.8,
+      "elev": 683
+    },
+    {
+      "km": 2.6,
+      "elev": 767
+    },
+    {
+      "km": 2.8,
+      "elev": 789
+    },
+    {
+      "km": 3.5,
+      "elev": 764
+    },
+    {
+      "km": 4.4,
+      "elev": 724
+    },
+    {
+      "km": 5.3,
+      "elev": 638
+    },
+    {
+      "km": 5.6,
+      "elev": 619
+    },
+    {
+      "km": 6,
+      "elev": 619
+    },
+    {
+      "km": 6.9,
+      "elev": 700
+    },
+    {
+      "km": 7.8,
+      "elev": 755
+    },
+    {
+      "km": 8.6,
+      "elev": 774
+    },
+    {
+      "km": 9.6,
+      "elev": 725
+    },
+    {
+      "km": 10.4,
+      "elev": 721
+    },
+    {
+      "km": 11.3,
+      "elev": 745
+    },
+    {
+      "km": 11.6,
+      "elev": 714
+    }
+  ]
+}

@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 20 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Petites Seignières, Saint-Martin-d'Arc, where the waymarked path starts": "Les Petites Seignières, Saint-Martin-d'Arc, dove parte il sentiero segnato",
-  "Route map of Combe Richard from Les Petites Seignières: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Petites Seignières alla Combe Richard: il tracciato e la salita, disegnati da ORMA",
+  "A village below wooded slopes and a wide grey cliff": "Un paese sotto versanti boscosi e un’ampia parete grigia",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Petites Seignières (Saint-Martin-d'Arc), at about 901 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Petites Seignières (Saint-Martin-d'Arc), a circa 901 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past La Tour to Combe Richard. Come back the same way.": "Segui i segnavia del sentiero segnato passando per La Tour fino alla Combe Richard. Torna per la stessa via.",
   "The waymarked path signs at Les Petites Seignières; La Tour; Combe Richard; back the same way.": "Segnavia del sentiero segnato a Les Petites Seignières; La Tour; Combe Richard; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saint-Martin-d’Arc in summer, near the walk": "Saint-Martin-d’Arc in estate, vicino al percorso"
 });

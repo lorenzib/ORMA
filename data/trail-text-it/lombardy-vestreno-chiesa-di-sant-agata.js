@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 38% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 38% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Vestreno, Valvarrone, where waymarked path 623 starts": "Vestreno, Valvarrone, dove parte il sentiero 623",
-  "Route map of Chiesa di Sant'Agata from Vestreno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vestreno alla Chiesa di Sant'Agata: il tracciato e la salita, disegnati da ORMA",
+  "Old stone houses with vines beside a grassy path, with a steep green valley behind": "Vecchie case in pietra con viti accanto a un sentiero erboso, con una ripida valle verde dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Vestreno (Valvarrone), at about 605 m. The red and white signs for waymarked path 623 start here.": "Parti da Vestreno (Valvarrone), a circa 605 m. Qui partono i segnavia bianco-rossi del sentiero 623.",
   "Follow the signs for waymarked path 623 past Santi Paolo e Giacomo, San Martino, Sant' Antonio Abate and Tremenico to Chiesa di Sant'Agata. Come back the same way.": "Segui i segnavia del sentiero 623 passando per Santi Paolo e Giacomo, San Martino, Sant' Antonio Abate e Tremenico fino alla Chiesa di Sant'Agata. Torna per la stessa via.",
   "Waymarked path 623 signs at Vestreno; Santi Paolo e Giacomo; San Martino; Sant' Antonio Abate; Tremenico; Chiesa di Sant'Agata; back the same way.": "Segnavia del sentiero 623 a Vestreno; Santi Paolo e Giacomo; San Martino; Sant' Antonio Abate; Tremenico; Chiesa di Sant'Agata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stone hamlet of Fenile, near the walk": "La borgata in pietra di Fenile, vicino al percorso"
 });

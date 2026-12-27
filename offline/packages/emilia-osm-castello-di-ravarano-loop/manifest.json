@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-castello-di-ravarano-loop",
   "name": "Castello di Ravarano loop",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.376Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:50:31.921Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 482627,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Castello di Ravarano loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68288,
-      "sha256": "b29c5b898ac8f123d42cc2accc16b092fe2bf4f6eb460bf594cf558faf13c00e"
+      "sha256": "b224bab5c0bedca9987ec930833e7a1bfca0f0e3e4a12521fce1c481d060e83d"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Castello di Ravarano loop safety information",
       "url": "safety.json",
       "bytes": 1616,
-      "sha256": "b52cfa797ea8cf8fae923cad519a8d0ff2e4080e3bd639edfa26e207ec1638ed"
+      "sha256": "0d99de8768febdeebd4e9ab9a5dd94e8116a2a4dec4883ca471badecd336e816"
     }
   ]
 }

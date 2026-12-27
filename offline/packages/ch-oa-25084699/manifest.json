@@ -4,7 +4,7 @@
   "name": "Panorama path from Saanenmöser to Gstaad",
   "version": "2026.12.18-beta.1",
   "generatedAt": "2026-12-18T04:44:38.220Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1775944,
   "packageBudgetBytes": 5242880,

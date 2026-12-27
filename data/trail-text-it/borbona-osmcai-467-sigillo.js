@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
   "Sigillo, where CAI path 467 begins": "Sigillo, dove inizia il sentiero CAI 467",
-  "Route map of Vallemare from Sigillo: its line and its climb, drawn by ORMA": "Mappa del percorso Vallemare da Sigillo: il tracciato e la salita, disegnati da ORMA",
+  "A small stone church tower among trees, with high bare mountains behind": "Un piccolo campanile di pietra tra gli alberi, con alte montagne spoglie dietro",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Sigillo (about 654 m), where CAI path 467 begins by the road; park with care where parking is allowed.": "Parti da Sigillo (circa 654 m), dove il sentiero CAI 467 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 467 towards Vallemare. It reaches Vallemare (about 1,019 m) after 3.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 467 in direzione Vallemare. Arriva a Vallemare (circa 1.019 m) dopo 3,3 km. Torna per la stessa via.",
   "CAI 467 signs from Sigillo; on to Vallemare; back the same way.": "Segnavia CAI 467 da Sigillo; fino a Vallemare; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Pietro at Laculo, near the walk": "La chiesa di San Pietro a Laculo, vicino al percorso"
 });

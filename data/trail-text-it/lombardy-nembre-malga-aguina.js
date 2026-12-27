@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Nembre, Zone, where CAI path 228 starts": "Nembre, Zone, dove parte il sentiero CAI 228",
-  "Route map of Malga Aguina from Nembre: its line and its climb, drawn by ORMA": "Mappa del percorso Da Nembre alla Malga Aguina: il tracciato e la salita, disegnati da ORMA",
+  "Brown and golden horses grazing on a green meadow by a wire fence": "Cavalli bruni e dorati al pascolo su un prato verde vicino a una rete",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Nembre (Zone), at about 707 m. The red and white signs for CAI path 228 start here.": "Parti da Nembre (Zone), a circa 707 m. Qui partono i segnavia bianco-rossi del sentiero CAI 228.",
   "Follow the signs for CAI path 228 past Pozza del Prefond to Malga Aguina. Come back the same way.": "Segui i segnavia del sentiero CAI 228 passando per Pozza del Prefond fino alla Malga Aguina. Torna per la stessa via.",
   "CAI path 228 signs at Nembre; Pozza del Prefond; Malga Aguina; back the same way.": "Segnavia del sentiero CAI 228 a Nembre; Pozza del Prefond; Malga Aguina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Horses on Monte Aguina, near the walk": "Cavalli sul Monte Aguina, vicino al percorso"
 });

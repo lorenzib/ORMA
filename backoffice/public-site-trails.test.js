@@ -1145,11 +1145,30 @@ describe('the existing-site verification boundary',()=>{
     // Then 5061 and 5059 with 60 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 12).
-    // Then 5084 and 5082 with 23 walks on waymarked paths in the Lungau,
+    // Then 5072 and 5070 with 11 walks on waymarked FFRandonnée and
+    // département paths in Savoie and Isère (OSM French Alps lane, batch
+    // 13).
+    // Then 5086 and 5084 with 14 walks on waymarked paths in the Bavarian
+    // Alps, measured by ORMA on the OpenStreetMap line
+    // Then 5108 and 5106 with 22 waymarked walks in Valais and Vaud (Swiss
+    // batch 1).
+    // Then 5141 and 5139 with 33 walks on waymarked paths in Carinthia,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 5159 and 5157 with 18 walks on waymarked paths in the Tyrol,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 5184 and 5182 with 25 walks on waymarked OSM/CAI paths in the
+    // Umbrian Apennines (Apennines OSM batch 5).
+    // Then 5205 and 5203 with 21 walks on waymarked OSM/CAI paths in the
+    // northern and central Apennines (Apennines OSM batch 7).
+    // Then 5220 and 5218 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 5223 and 5221 with walks on the CAI paths of the Tuscan
+    // mountains.
+    // Then 5246 and 5244 with 23 walks on waymarked paths in the Lungau,
     // the Pongau and at St. Gilgen, measured by ORMA on the OpenStreetMap
     // line
-    expect(catalogue).toHaveLength(5084);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5082);
+    expect(catalogue).toHaveLength(5246);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5244);
   });
 
   test('requires the artwork the public trail page needs',()=>{
