@@ -138402,6 +138402,7 @@
       desc: "A demanding climb from Schwefelbergbad along the Lauigrat to the summit of the Ochsen, the highest peak of the Gantrisch park, and back the same way; the last ridge is fairly exposed. 7.9 km, about 3 h 25."
     },
     'gantrisch-guggersbach-senseauen-duetschbachfall': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "About 410 m of the line, between Im Stindli and Füllmattli, is officially closed for landslide danger with no end date (geo.admin.ch hiking closures, read 27 December 2026). A detour is signed. Paused until the path is reported open again." },
       // Hand audit: 11 December 2026, verified on arrival (Naturpark Gantrisch on Outdooractive, queue row 44, screened 11 December 2026; Bern dog law Art. 7, the Schüpfenfluh wildlife protection area and the Fribourg Sensegraben reserve).
       // the Naturpark Gantrisch on Outdooractive: “Spaziergang durchs Auenparadies Guggersbach”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
       // A loop with a stem walked both ways, as the board draws it (lollipop, 52% walked twice; the page says the way back leads "zurück ins Reich der Biber"): 4.5 km, 82 m up and down, 1:30 h, Leicht. Drawn 4.45 km on 32 OSM ways, guide on the line 99.8%, line on the guide 100%. Up the Sense through floodplain woods with new beaver ponds and boardwalks, up to the 13 m Dütschbach waterfall and back by the Füllmattli campsite: a nature walk at the foot of the Fribourg pre-Alps (765–840 m). Commune: Plaffeien (FR; the old communes of Zumholz and Oberschrot). Roads: the Guggersbachstrasse (tertiary) at the start, about 4 m; lanes 16% (campsite and farm lanes). OSM: no T2. Protected areas: the Sensegraben nature reserve (canton of Fribourg; Reglement of 25 February 2003, art. 3 lit. i: no unsupervised dogs, lead from 1 April to 15 July); Senseauen floodplain (federal inventory no. 55), Sense- und Schwarzwassergraben amphibian site and BLN 1320 (no dog rules of their own); Naturpark Gantrisch. Fribourg dog regulation art. 26 and the Plaffeien dog regulation art. 8 also ask for a lead in forest from 1 April to 15 July. Board months January to December. Map picture.
@@ -205161,6 +205162,7 @@
       desc: "Waymarked path B36 from Staffa up through the woods past Alpe Meccia to Alpe Sonobierg, and back the same way: 6.5 km there and back with 660 m of climb, about 4 h 20."
     },
     'piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "Path T14 is reported as abandoned, poorly marked and destroyed at one point by a new road (OpenStreetMap relation 12905202, CAI Sezioni Est Monterosa, survey of 12 February 2023). Paused until the path is reported open again." },
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
       // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network on OpenStreetMap (CAI and regional path registers): “T14 - Montebuglio - Alpe Rusa”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
@@ -227119,6 +227121,7 @@
       desc: "Waymarked path 835B from Casa Donnini up through the woods to Casa Findone, and back the same way: 4.1 km there and back with 208 m of climb, about 1 h 40."
     },
     'apennines-castello-di-castelcorniglio-round-810c': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "The whole loop is on path 810C, which a CAI Parma mapper’s relation (OpenStreetMap 3154793) marks as closed by the landowner since December 2021. Paused until the path is reported open again." },
       // Hand audit: 14 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 1).
       // the waymarked path network on OpenStreetMap (CAI paths of the Emilia-Romagna Apennines): “Castel Corniglio - Specchio - Filippi - Castel Corniglio”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
       // Communes: Solignano (national rule; no commune dog rule used). No park or reserve on the line (Emilia-Romagna WFS). No Natura 2000 site. Roads: none tertiary or bigger; lanes 18%; no T2. The line is OSM hiking route 810C (relation 3154793, operator Comune di Solignano, cai_scale E), 7.6 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 411–693 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 71% judged on official aerial photos (25 December 2026).
@@ -264709,6 +264712,7 @@
       desc: "Path 721 from Cerreta to Monte Coloreta, through the woods and open slopes of the Alto Mugello: 8.4 km there and back with 598 m of climb, about 4 h 15."
     },
     'tuscany-osm-casaglia-poggio-degli-allocchi': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "The whole walk is on path 535A, which CAI Faenza’s relation (OpenStreetMap 9891042) marks as closed and not passable because of a landslide since 26 March 2025. Paused until the path is reported open again." },
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “535A: Casaglia – Percorso CAI 00 (Poggio degli Allocchi)”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
@@ -354224,6 +354228,7 @@
       desc: "Path 505 from Montemaggio to Martellona, through the woods and open slopes of the Valle Scrivia: 10.4 km there and back with 576 m of climb, about 4 h 20."
     },
     'liguria-osm-pietralavezzara-passo-della-bocchetta': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "The path above Pietralavezzara is reported as abandoned for years and not passable because of the vegetation (OpenStreetMap relation 7372701, survey of December 2024). That is the whole climb. Paused until the path is reported open again." },
       // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
       // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “258C: Pietralavezzara – Passo della Bocchetta”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
@@ -392051,6 +392056,7 @@
       desc: "The waymarked path from Chez les Reuses up through the woods to Le Signal, and back the same way: 2.6 km there and back with 280 m of climb, about 1 h 50."
     },
     'swiss-sarine-chateau-doex-gerignoz': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "Two stretches of the line are officially closed (geo.admin.ch hiking closures, read 27 December 2026): 264 m by the Sarine for storm damage, with no end date, and 477 m near the Gérignoz waterfall for falling trees, 31 October 2026 to 14 January 2027. Paused until the path is reported open again." },
       // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
       // the Swiss signposted hiking network on OpenStreetMap: “Chemin de la Sarine au Pays-d'Enhaut”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
