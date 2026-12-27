@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Seiglières, Saint-Martin-d'Uriage, where the waymarked path starts": "Les Seiglières, Saint-Martin-d'Uriage, dove parte il sentiero segnato",
-  "Route map of Chamrousse 1400 from Les Seiglières: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Seiglières a Chamrousse 1400: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and scattered villages, with a long mountain wall on the horizon": "Colline boscose e paesi sparsi, con una lunga muraglia di montagne all’orizzonte",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Seiglières (Saint-Martin-d'Uriage), at about 1,075 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Seiglières (Saint-Martin-d'Uriage), a circa 1.075 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Cabane A. Bonnet to Chamrousse 1400. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Cabane A. Bonnet fino a Chamrousse 1400. Torna per la stessa via.",
   "The waymarked path signs at Les Seiglières; Cabane A. Bonnet; Chamrousse 1400; back the same way.": "Segnavia del sentiero segnato a Les Seiglières; Cabane A. Bonnet; Chamrousse 1400; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from Les Seiglières, near the walk": "La vista da Les Seiglières, vicino al percorso"
 });

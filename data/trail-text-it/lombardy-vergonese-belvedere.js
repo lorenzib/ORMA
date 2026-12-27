@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Vergonese, Bellagio, where waymarked path 439 starts": "Vergonese, Bellagio, dove parte il sentiero 439",
-  "Route map of Belvedere from Vergonese: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vergonese al Belvedere: il tracciato e la salita, disegnati da ORMA",
+  "A blue lake with a village and cypresses on the shore, with mountains behind": "Un lago blu con un paese e cipressi sulla riva, con montagne dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vergonese (Bellagio), at about 302 m. The red and white signs for waymarked path 439 start here.": "Parti da Vergonese (Bellagio), a circa 302 m. Qui partono i segnavia bianco-rossi del sentiero 439.",
   "Follow the signs for waymarked path 439 past Cappelletta Madonna di Caravaggio, Brogno and C.ne Pelo to Belvedere. Come back the same way.": "Segui i segnavia del sentiero 439 passando per Cappelletta Madonna di Caravaggio, Brogno e C.ne Pelo fino al Belvedere. Torna per la stessa via.",
   "Waymarked path 439 signs at Vergonese; Cappelletta Madonna di Caravaggio; Brogno; C.ne Pelo; Belvedere; back the same way.": "Segnavia del sentiero 439 a Vergonese; Cappelletta Madonna di Caravaggio; Brogno; C.ne Pelo; Belvedere; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como and Bellagio seen from Vergonese, near the walk": "Il Lago di Como e Bellagio visti da Vergonese, vicino al percorso"
 });

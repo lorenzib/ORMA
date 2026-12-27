@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-biscaccia-pre-di-mele-loop",
   "name": "Prè di Mele loop from Biscaccia",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.340Z",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:50:15.712Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 631139,
@@ -217,7 +217,7 @@
       "label": "Prè di Mele loop from Biscaccia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 135815,
-      "sha256": "9308a77d102b7e0905a289b218e2a842feee37829d3e5cc3913a5d862b1dea1e"
+      "sha256": "d21951a68700d1e36002594338e8cfcda10dc42ddc29717e146df4da586f54a9"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Prè di Mele loop from Biscaccia safety information",
       "url": "safety.json",
       "bytes": 2051,
-      "sha256": "7a8abad4a3f2cc0077924dbc6d0c53fb6c1955a36c94719b75c9ddfe60563665"
+      "sha256": "f215d30f166f75f2614ca37af4d5dc33718376b87269facee62c1cf13b8b299d"
     }
   ]
 }

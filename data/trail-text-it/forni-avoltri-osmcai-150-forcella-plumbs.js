@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Località Edelweiss": "Il parcheggio della Località Edelweiss",
-  "Route map of Forcella Plumbs from Località Edelweiss: its line and its climb, drawn by ORMA": "Mappa del percorso Forcella Plumbs da Località Edelweiss: il tracciato e la salita, disegnati da ORMA",
+  "A few houses of a mountain hamlet below high rocky peaks dusted with snow": "Alcune case di una frazione di montagna sotto alte cime rocciose spolverate di neve",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Località Edelweiss (about 1,255 m), where CAI path 150 begins.": "Parti dal parcheggio della Località Edelweiss (circa 1.255 m), dove inizia il sentiero CAI 150.",
   "Follow the red and white signs for CAI path 150 towards Forcella Plumbs. On the way the path passes San Leonardo after about 0.9 km and Casera Plumbs after about 3.0 km. It reaches Forcella Plumbs (about 1,956 m) after 4.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 150 in direzione della Forcella Plumbs. Lungo il percorso il sentiero passa per San Leonardo dopo circa 0,9 km e per la Casera Plumbs dopo circa 3,0 km. Arriva alla Forcella Plumbs (circa 1.956 m) dopo 4,3 km. Torna per la stessa via.",
   "CAI 150 signs from Località Edelweiss; past San Leonardo; past Casera Plumbs; on to Forcella Plumbs; back the same way.": "Segnavia CAI 150 dalla Località Edelweiss; oltre San Leonardo; oltre la Casera Plumbs; fino alla Forcella Plumbs; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Collina and Monte Coglians, near the walk": "Collina e il Monte Coglians, vicino al percorso"
 });

@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Tonezza": "Il parcheggio di Tonezza",
-  "Route map of Monte Cimone from Tonezza: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Cimone da Tonezza: il tracciato e la salita, disegnati da ORMA",
+  "Pale rock towers above a steep slope covered in green woods": "Torri di roccia chiara sopra un ripido versante coperto di boschi verdi",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Tonezza (about 986 m), where CAI path 547 begins.": "Parti dal parcheggio di Tonezza (circa 986 m), dove inizia il sentiero CAI 547.",
   "Follow the red and white signs for CAI path 547 towards Monte Cimone. On the way the path passes Cimitero Militare Austro-Ungarico dei Crosati after about 1.9 km and Osservatorio Valeda after about 4.8 km. It reaches Monte Cimone (about 1,182 m) after 5.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 547 in direzione del Monte Cimone. Lungo il percorso il sentiero passa per il Cimitero Militare Austro-Ungarico dei Crosati dopo circa 1,9 km e per l'Osservatorio Valeda dopo circa 4,8 km. Arriva al Monte Cimone (circa 1.182 m) dopo 5,7 km. Torna per la stessa via.",
   "CAI 547 signs from Tonezza; past Cimitero Militare Austro-Ungarico dei Crosati; past Osservatorio Valeda; on to Monte Cimone; back the same way.": "Segnavia CAI 547 da Tonezza; oltre il Cimitero Militare Austro-Ungarico dei Crosati; oltre l'Osservatorio Valeda; fino al Monte Cimone; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Cimone di Tonezza seen from the Covolo della Pria, near the walk": "Il Monte Cimone di Tonezza visto dal Covolo della Pria, vicino al percorso"
 });

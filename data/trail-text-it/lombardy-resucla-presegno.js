@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Resucla, Lavenone, where the waymarked path starts": "Resucla, Lavenone, dove parte il sentiero segnato",
-  "Route map of Presegno from Resucla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Resucla a Presegno: il tracciato e la salita, disegnati da ORMA",
+  "A long row of stone houses above trees, with rocky mountains behind": "Una lunga fila di case in pietra sopra gli alberi, con montagne rocciose dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Resucla (Lavenone), at about 687 m. The red and white signs for the waymarked path start here.": "Parti da Resucla (Lavenone), a circa 687 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path to Presegno. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Presegno. Torna per la stessa via.",
   "The waymarked path signs at Resucla; Presegno; back the same way.": "Segnavia del sentiero segnato a Resucla; Presegno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Presegno above its wooded valley, near the walk": "Presegno sopra la sua valle boscosa, vicino al percorso"
 });

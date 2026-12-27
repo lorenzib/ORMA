@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ponte Teia, Valle Cannobina, where waymarked path S00E starts": "Ponte Teia, Valle Cannobina, dove parte il sentiero S00E",
-  "Route map of Casa San Carlo from Ponte Teia: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte Teia alla Casa San Carlo: il tracciato e la salita, disegnati da ORMA",
+  "A large stone-slab roof with chimneys, with steep green mountains behind": "Un grande tetto in lastre di pietra con camini, con ripide montagne verdi dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ponte Teia (Valle Cannobina), at about 726 m. The red and white signs for waymarked path S00E start here.": "Parti dal Ponte Teia (Valle Cannobina), a circa 726 m. Qui partono i segnavia bianco-rossi del sentiero S00E.",
   "Follow the signs for waymarked path S00E past Gurro to Casa San Carlo. Come back the same way.": "Segui i segnavia del sentiero S00E passando per Gurro fino alla Casa San Carlo. Torna per la stessa via.",
   "Waymarked path S00E signs at Ponte Teia; Gurro; Casa San Carlo; back the same way.": "Segnavia del sentiero S00E al Ponte Teia; Gurro; Casa San Carlo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stone roofs of Gurro, near the walk": "I tetti in pietra di Gurro, vicino al percorso"
 });

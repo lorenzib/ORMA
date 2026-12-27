@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Gabbio o Gabbia, Bognanco, where waymarked path D04 starts": "Gabbio o Gabbia, Bognanco, dove parte il sentiero D04",
-  "Route map of Chiesa di San Gottardo from Gabbio o Gabbia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gabbio o Gabbia alla Chiesa di San Gottardo: il tracciato e la salita, disegnati da ORMA",
+  "A village with a pointed bell tower on a spur below misty snowy slopes": "Un paese con un campanile a punta su uno sperone sotto versanti innevati nella foschia",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Gabbio o Gabbia (Bognanco), at about 479 m. The red and white signs for waymarked path D04 start here.": "Parti da Gabbio o Gabbia (Bognanco), a circa 479 m. Qui partono i segnavia bianco-rossi del sentiero D04.",
   "Follow the signs for waymarked path D04 past Comparione and Monteossolano to Chiesa di San Gottardo. Come back the same way.": "Segui i segnavia del sentiero D04 passando per Comparione e Monteossolano fino alla Chiesa di San Gottardo. Torna per la stessa via.",
   "Waymarked path D04 signs at Gabbio o Gabbia; Comparione; Monteossolano; Chiesa di San Gottardo; back the same way.": "Segnavia del sentiero D04 a Gabbio o Gabbia; Comparione; Monteossolano; Chiesa di San Gottardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monteossolano seen from Pregliasca, near the walk": "Monteossolano visto da Pregliasca, vicino al percorso"
 });

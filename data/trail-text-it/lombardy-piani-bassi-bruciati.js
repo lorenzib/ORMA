@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Piani Bassi, Valtorta, where waymarked path 103A starts": "Piani Bassi, Valtorta, dove parte il sentiero 103A",
-  "Route map of Bruciati from Piani Bassi: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Piani Bassi a Bruciati: il tracciato e la salita, disegnati da ORMA",
+  "Colourful houses stacked on a steep green slope": "Case colorate disposte su un ripido pendio verde",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piani Bassi (Valtorta), at about 958 m; there is a car park. The red and white signs for waymarked path 103A start here.": "Parti dai Piani Bassi (Valtorta), a circa 958 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 103A.",
   "Follow the signs for waymarked path 103A to Bruciati. Come back the same way.": "Segui i segnavia del sentiero 103A fino a Bruciati. Torna per la stessa via.",
   "Waymarked path 103A signs at Piani Bassi; Bruciati; back the same way.": "Segnavia del sentiero 103A ai Piani Bassi; Bruciati; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rava in Valtorta, near the walk": "Rava a Valtorta, vicino al percorso"
 });
