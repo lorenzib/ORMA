@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Calvaire, Autrans-Méaudre en Vercors, where the waymarked path starts": "Le Calvaire, Autrans-Méaudre en Vercors, dove parte il sentiero segnato",
-  "Route map of Le Souillet from Le Calvaire: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Calvaire a Le Souillet: il tracciato e la salita, disegnati da ORMA",
+  "Houses and a church in a wide green valley below a wooded ridge": "Case e una chiesa in un’ampia valle verde sotto una cresta boscosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Calvaire (Autrans-Méaudre en Vercors), at about 1,036 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Calvaire (Autrans-Méaudre en Vercors), a circa 1.036 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Souillet. The path climbs about 190 m to Le Souillet, at about 1,228 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Souillet. Si sale di circa 190 m fino a Le Souillet, a circa 1.228 m. Torna per la stessa via.",
   "The waymarked path signs at Le Calvaire; Le Souillet; back the same way.": "Segnavia del sentiero segnato a Le Calvaire; Le Souillet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Méaudre in autumn, near the walk": "Il paese di Méaudre in autunno, vicino al percorso"
 });

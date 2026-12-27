@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track": "Strada forestale",
   "Civitella Alfedena, where CAI path I6 begins": "Civitella Alfedena, dove inizia il sentiero CAI I6",
-  "Route map of Colle Pizzuto from Civitella Alfedena: its line and its climb, drawn by ORMA": "Mappa del percorso Colle Pizzuto da Civitella Alfedena: il tracciato e la salita, disegnati da ORMA",
+  "Pale stone houses rising to a church tower, with a wooded mountain behind": "Case di pietra chiara che salgono verso un campanile, con una montagna boscosa dietro",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Civitella Alfedena (about 1,084 m), where CAI path I6 begins by the road; park with care where parking is allowed.": "Parti da Civitella Alfedena (circa 1.084 m), dove il sentiero CAI I6 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path I6 towards Colle Pizzuto. It reaches Colle Pizzuto (about 1,098 m) after 0.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI I6 in direzione del Colle Pizzuto. Arriva al Colle Pizzuto (circa 1.098 m) dopo 0,9 km. Torna per la stessa via.",
   "CAI I6 signs from Civitella Alfedena; on to Colle Pizzuto; back the same way.": "Segnavia CAI I6 da Civitella Alfedena; fino al Colle Pizzuto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Civitella Alfedena, near the walk": "Civitella Alfedena, vicino al percorso"
 });

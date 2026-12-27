@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 290 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 290 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Teglio, where waymarked path 392A starts": "Teglio, dove parte il sentiero 392A",
-  "Route map of Teglio to the path 388 junction above San Pietro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Teglio al bivio col sentiero 388 sopra San Pietro: il tracciato e la salita, disegnati da ORMA",
+  "Grey village roofs around a dark wooded hill, with sunbeams on the mountains behind": "Tetti grigi del paese attorno a una scura collina boscosa, con raggi di sole sulle montagne dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Teglio, at about 859 m; there is a car park. The red and white signs for waymarked path 392A start here.": "Parti da Teglio, a circa 859 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 392A.",
   "Follow the signs for waymarked path 392A past San Pietro, Palama, Ravarola and Masoni to the path 388 junction above San Pietro. Come back the same way.": "Segui i segnavia del sentiero 392A passando per San Pietro, Palama, Ravarola e Masoni fino al bivio col sentiero 388 sopra San Pietro. Torna per la stessa via.",
   "Waymarked path 392A signs at Teglio; San Pietro; Palama; Ravarola; Masoni; the path 388 junction above San Pietro; back the same way.": "Segnavia del sentiero 392A a Teglio; San Pietro; Palama; Ravarola; Masoni; bivio col sentiero 388 sopra San Pietro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Teglio below the wooded tower hill, near the walk": "Teglio sotto la collina boscosa della torre, vicino al percorso"
 });

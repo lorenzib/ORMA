@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "La Croix Blanche, Allevard, where the waymarked path starts": "La Croix Blanche, Allevard, dove parte il sentiero segnato",
-  "Route map of Montouvrard from La Croix Blanche: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Croix Blanche a Montouvrard: il tracciato e la salita, disegnati da ORMA",
+  "A rushing stream between leafy trees, with houses and a church spire behind": "Un torrente impetuoso tra alberi frondosi, con case e la guglia di una chiesa dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Croix Blanche (Allevard), at about 510 m. The yellow waymarks for the waymarked path start here.": "Parti da La Croix Blanche (Allevard), a circa 510 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Montouvrard. The path climbs about 370 m to Montouvrard, at about 878 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Montouvrard. Si sale di circa 370 m fino a Montouvrard, a circa 878 m. Torna per la stessa via.",
   "The waymarked path signs at La Croix Blanche; Montouvrard; back the same way.": "Segnavia del sentiero segnato a La Croix Blanche; Montouvrard; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Bréda river in Allevard, near the walk": "Il fiume Bréda ad Allevard, vicino al percorso"
 });

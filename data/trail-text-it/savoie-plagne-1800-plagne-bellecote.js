@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Plagne 1800, La Plagne-Tarentaise, where the waymarked path starts": "Plagne 1800, La Plagne-Tarentaise, dove parte il sentiero segnato",
-  "Route map of Plagne Bellecôte from Plagne 1800: its line and its climb, drawn by ORMA": "Mappa del percorso Da Plagne 1800 a Plagne Bellecôte: il tracciato e la salita, disegnati da ORMA",
+  "A steep wooded mountain under a blue sky": "Una ripida montagna boscosa sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Plagne 1800 (La Plagne-Tarentaise), at about 1,809 m. The yellow waymarks for the waymarked path start here.": "Parti da Plagne 1800 (La Plagne-Tarentaise), a circa 1.809 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Plagne Bellecôte. The path climbs about 90 m to Plagne Bellecôte, at about 1,894 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Plagne Bellecôte. Si sale di circa 90 m fino a Plagne Bellecôte, a circa 1.894 m. Torna per la stessa via.",
   "The waymarked path signs at Plagne 1800; Plagne Bellecôte; back the same way.": "Segnavia del sentiero segnato a Plagne 1800; Plagne Bellecôte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Saint-Jacques seen from Plagne Bellecôte, near the walk": "Il Mont Saint-Jacques visto da Plagne Bellecôte, vicino al percorso"
 });

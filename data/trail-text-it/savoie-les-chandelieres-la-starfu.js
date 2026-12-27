@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Chandelières, Cohennoz, where the waymarked path starts": "Les Chandelières, Cohennoz, dove parte il sentiero segnato",
-  "Route map of La Starfu from Les Chandelières: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Chandelières a La Starfu: il tracciato e la salita, disegnati da ORMA",
+  "Scattered chalets in a snowy clearing on a forested slope, with low cloud above": "Chalet sparsi in una radura innevata su un versante boscoso, con nubi basse sopra",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Chandelières (Cohennoz), at about 1,159 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Chandelières (Cohennoz), a circa 1.159 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Starfu. The path climbs about 530 m to La Starfu, at about 1,687 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Starfu. Si sale di circa 530 m fino a La Starfu, a circa 1.687 m. Torna per la stessa via.",
   "The waymarked path signs at Les Chandelières; La Starfu; back the same way.": "Segnavia del sentiero segnato a Les Chandelières; La Starfu; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Les Panissats in snow, near the walk": "Les Panissats sotto la neve, vicino al percorso"
 });

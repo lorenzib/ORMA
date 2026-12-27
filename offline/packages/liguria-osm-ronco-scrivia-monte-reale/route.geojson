@@ -7,8 +7,8 @@
       "properties": {
         "name": "Ronco Scrivia to Monte Reale",
         "distanceKm": 5.73,
-        "ascentM": 542,
-        "durationHours": 3.58,
+        "ascentM": 572,
+        "durationHours": 3.75,
         "source": "ORMA repository route geometry",
         "verificationStatus": "source-verified"
       },

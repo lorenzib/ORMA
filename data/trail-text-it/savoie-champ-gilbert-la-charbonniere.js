@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Champ Gilbert, Queige, where the waymarked path starts": "Champ Gilbert, Queige, dove parte il sentiero segnato",
-  "Route map of La Charbonnière from Champ Gilbert: its line and its climb, drawn by ORMA": "Mappa del percorso Da Champ Gilbert a La Charbonnière: il tracciato e la salita, disegnati da ORMA",
+  "A few farmhouses in a green clearing surrounded by forest": "Alcune case rurali in una radura verde circondata dal bosco",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Champ Gilbert (Queige), at about 902 m. The yellow waymarks for the waymarked path start here.": "Parti da Champ Gilbert (Queige), a circa 902 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Charbonnière. The path climbs about 410 m to La Charbonnière, at about 1,314 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Charbonnière. Si sale di circa 410 m fino a La Charbonnière, a circa 1.314 m. Torna per la stessa via.",
   "The waymarked path signs at Champ Gilbert; La Charbonnière; back the same way.": "Segnavia del sentiero segnato a Champ Gilbert; La Charbonnière; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Col de la Forclaz seen from Le Raffort, near the walk": "Il Col de la Forclaz visto da Le Raffort, vicino al percorso"
 });

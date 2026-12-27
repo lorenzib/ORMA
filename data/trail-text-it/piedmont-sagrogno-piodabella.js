@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Sagrogno, Druogno, where waymarked path M07 starts": "Sagrogno, Druogno, dove parte il sentiero M07",
-  "Route map of Piodabella from Sagrogno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sagrogno a Piodabella: il tracciato e la salita, disegnati da ORMA",
+  "Stone roofs and a pointed bell tower above a valley of meadows and dark woods": "Tetti in pietra e un campanile a punta sopra una valle di prati e boschi scuri",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Sagrogno (Druogno), at about 999 m. The red and white signs for waymarked path M07 start here.": "Parti da Sagrogno (Druogno), a circa 999 m. Qui partono i segnavia bianco-rossi del sentiero M07.",
   "Follow the signs for waymarked path M07 past Oratorio di San Rocco, Casa Feminis, Casa de' Matheis and Albogno to Piodabella. Come back the same way.": "Segui i segnavia del sentiero M07 passando per Oratorio di San Rocco, Casa Feminis, Casa de' Matheis e Albogno fino a Piodabella. Torna per la stessa via.",
   "Waymarked path M07 signs at Sagrogno; Oratorio di San Rocco; Casa Feminis; Casa de' Matheis; Albogno; Piodabella; back the same way.": "Segnavia del sentiero M07 a Sagrogno; Oratorio di San Rocco; Casa Feminis; Casa de' Matheis; Albogno; Piodabella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Albogno and the Valle Vigezzo, near the walk": "Albogno e la Valle Vigezzo, vicino al percorso"
 });

@@ -106,4 +106,24 @@ describe('trail gallery photos', () => {
     expect(caption.textContent).toBe('Photo: Jane Photographer · CC BY-SA 4.0');
     expect(links).toEqual([photo.sourcePage, photo.licenceUrl]);
   });
+
+  // Owner, 27 Dec 2026: the photos ORMA shows sit with the main picture on
+  // the map; Reviews keeps the ones walkers shared.
+  test('with the picture tile on the page, ORMA’s photos go beside it and not in Reviews', async () => {
+    document.querySelectorAll('.trail-photo-viewer').forEach(el => el.remove());
+    document.body.insertAdjacentHTML('afterbegin', '<img id="tdHeroPhoto" src="images/hero.webp"><span id="tdHeroCreditText">Photo: ORMA</span><div><button class="tl-phototile"></button><p class="tl-photo-credit">Photo: ORMA</p></div>');
+    window.__initTrailReports(null, { id:'test-trail', name:'Test trail', path:[], licensedPhotos:[photo] });
+    await new Promise(resolve => setTimeout(resolve, 0));
+
+    const shared = document.querySelectorAll('.community-photo img');
+    expect([...shared].map(img => img.getAttribute('src'))).toEqual(['data:image/jpeg;base64,ONE']);
+    expect(document.querySelectorAll('.tl-thumb')).toHaveLength(2);
+    expect(window.ORMATrailGallery.open(0, null)).toBe(true);
+    const caption = document.querySelector('[data-gallery-caption]');
+    expect(caption.textContent).toBe('Photo: ORMA');
+    expect(document.querySelector('[data-gallery-count]').textContent).toBe('1 of 3');
+    document.querySelector('[data-gallery-next]').click();
+    document.querySelector('[data-gallery-next]').click();
+    expect(caption.textContent).toBe('Photo: Jane Photographer · CC BY-SA 4.0');
+  });
 });

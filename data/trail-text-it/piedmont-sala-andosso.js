@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Sala, Domodossola, where waymarked path D03A starts": "Sala, Domodossola, dove parte il sentiero D03A",
-  "Route map of Andosso from Sala: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sala ad Andosso: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses and a tall palm above green terraces, with dark mountains behind": "Case in pietra e un’alta palma sopra terrazzamenti verdi, con montagne scure dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Sala (Domodossola), at about 466 m. The red and white signs for waymarked path D03A start here.": "Parti da Sala (Domodossola), a circa 466 m. Qui partono i segnavia bianco-rossi del sentiero D03A.",
   "Follow the signs for waymarked path D03A past Prata, Oratorio di San Rocco and Andosso to Andosso. Come back the same way.": "Segui i segnavia del sentiero D03A passando per Prata, Oratorio di San Rocco e Andosso fino ad Andosso. Torna per la stessa via.",
   "Waymarked path D03A signs at Sala; Prata; Oratorio di San Rocco; Andosso; Andosso; back the same way.": "Segnavia del sentiero D03A a Sala; Prata; Oratorio di San Rocco; Andosso; Andosso; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old houses at Prata above Vagna, near the walk": "Vecchie case a Prata sopra Vagna, vicino al percorso"
 });

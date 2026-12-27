@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chabottonnes, Saint-Jean-Saint-Nicolas, where the waymarked path starts": "Chabottonnes, Saint-Jean-Saint-Nicolas, dove parte il sentiero segnato",
-  "Route map of Chapelle du Moulin from Chabottonnes: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chabottonnes alla Chapelle du Moulin: il tracciato e la salita, disegnati da ORMA",
+  "A village behind orchards in blossom, on a green valley floor": "Un paese dietro frutteti in fiore, su un fondovalle verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Chabottonnes (Saint-Jean-Saint-Nicolas), at about 1,097 m. The yellow waymarks for the waymarked path start here.": "Parti da Chabottonnes (Saint-Jean-Saint-Nicolas), a circa 1.097 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Chapelle du Moulin. The path keeps roughly level to Chapelle du Moulin, at about 1,120 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Chapelle du Moulin. Il percorso resta più o meno in quota fino alla Chapelle du Moulin, a circa 1.120 m. Torna per la stessa via.",
   "The waymarked path signs at Chabottonnes; Chapelle du Moulin; back the same way.": "Segnavia del sentiero segnato a Chabottonnes; Chapelle du Moulin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pont-du-Fossé seen from the Frustelle hill, near the walk": "Pont-du-Fossé vista dalla collina di Frustelle, vicino al percorso"
 });

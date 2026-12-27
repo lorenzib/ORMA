@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Poscante, Zogno, where CAI path 531B starts": "Poscante, Zogno, dove parte il sentiero CAI 531B",
-  "Route map of Forcella Monte di Nese from Poscante: its line and its climb, drawn by ORMA": "Mappa del percorso Da Poscante alla Forcella Monte di Nese: il tracciato e la salita, disegnati da ORMA",
+  "A church with a tall bell tower among houses and green wooded slopes": "Una chiesa con un alto campanile tra case e versanti verdi e boscosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Poscante (Zogno), at about 412 m. The red and white signs for CAI path 531B start here.": "Parti da Poscante (Zogno), a circa 412 m. Qui partono i segnavia bianco-rossi del sentiero CAI 531B.",
   "Follow the signs for CAI path 531B to Forcella Monte di Nese. Come back the same way.": "Segui i segnavia del sentiero CAI 531B fino alla Forcella Monte di Nese. Torna per la stessa via.",
   "CAI path 531B signs at Poscante; Forcella Monte di Nese; back the same way.": "Segnavia del sentiero CAI 531B a Poscante; Forcella Monte di Nese; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Giovanni Battista at Poscante, near the walk": "La chiesa di San Giovanni Battista a Poscante, vicino al percorso"
 });

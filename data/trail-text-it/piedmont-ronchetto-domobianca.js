@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 230 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 230 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Ronchetto, Domodossola, where waymarked path D03 starts": "Ronchetto, Domodossola, dove parte il sentiero D03",
-  "Route map of Domobianca from Ronchetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronchetto a Domobianca: il tracciato e la salita, disegnati da ORMA",
+  "A few old houses at the top of a green meadow, with a rocky mountain behind": "Alcune vecchie case in cima a un prato verde, con una montagna rocciosa dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Ronchetto (Domodossola), at about 315 m. The red and white signs for waymarked path D03 start here.": "Parti da Ronchetto (Domodossola), a circa 315 m. Qui partono i segnavia bianco-rossi del sentiero D03.",
   "Follow the signs for waymarked path D03 past Chiesa parrocchiale di San Brizio, Maggianigo, Oratorio di San Giuseppe and Alpe Ciupata to Domobianca. Come back the same way.": "Segui i segnavia del sentiero D03 passando per Chiesa parrocchiale di San Brizio, Maggianigo, Oratorio di San Giuseppe e Alpe Ciupata fino a Domobianca. Torna per la stessa via.",
   "Waymarked path D03 signs at Ronchetto; Chiesa parrocchiale di San Brizio; Maggianigo; Oratorio di San Giuseppe; Alpe Ciupata; Domobianca; back the same way.": "Segnavia del sentiero D03 a Ronchetto; Chiesa parrocchiale di San Brizio; Maggianigo; Oratorio di San Giuseppe; Alpe Ciupata; Domobianca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Prata above Vagna, near the walk": "Prata sopra Vagna, vicino al percorso"
 });

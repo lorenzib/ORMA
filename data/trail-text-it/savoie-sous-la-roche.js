@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The first part is on village lanes past the cemetery: keep your dog on a short lead there": "La prima parte è su stradine del paese oltre il cimitero: lì tieni il cane al guinzaglio corto",
   "Village lanes, a track and a path below the crags": "Stradine del paese, una pista e un sentiero sotto le pareti",
   "The church car park, Saint-Martin-la-Porte, the published start": "Il parcheggio della chiesa, Saint-Martin-la-Porte, la partenza ufficiale",
-  "Route map of Sous la Roche loop from Saint-Martin-la-Porte: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Sous la Roche da Saint-Martin-la-Porte: il tracciato e la salita, disegnati da ORMA",
+  "A huge grey rock mountain above villages, meadows and green bushes": "Un’enorme montagna di roccia grigia sopra paesi, prati e cespugli verdi",
   "Some shade from scattered trees; the slope below the crags is sunny.": "Un po’ d’ombra da alberi sparsi; il pendio sotto le pareti è soleggiato.",
   "Park at the church car park in Saint-Martin-la-Porte, in the Maurienne valley.": "Parcheggia al parcheggio della chiesa di Saint-Martin-la-Porte, nella valle della Maurienne.",
   "From the church take the road towards the cemetery, then on towards the Sous la Roche climbing site. From there take the track on the left to the other climbing site. At that site take the path on the left back towards La Grande Gerce, then Saint-Martin-la-Porte.": "Dalla chiesa prendi la strada verso il cimitero, poi avanti verso il sito d’arrampicata di Sous la Roche. Da lì prendi a sinistra la pista che porta all’altro sito d’arrampicata. Arrivato lì prendi a sinistra il sentiero che torna verso la Grande Gerce, poi Saint-Martin-la-Porte.",
   "Road from the church past the cemetery towards the Sous la Roche climbing site; left on the track to the other climbing site; left on the path past La Grande Gerce back to the village.": "Strada dalla chiesa oltre il cimitero verso il sito d’arrampicata di Sous la Roche; a sinistra sulla pista fino all’altro sito d’arrampicata; a sinistra sul sentiero oltre la Grande Gerce fino al paese.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saint-Martin-de-la-Porte and the Croix des Têtes in spring, near the walk": "Saint-Martin-de-la-Porte e la Croix des Têtes in primavera, vicino al percorso"
 });

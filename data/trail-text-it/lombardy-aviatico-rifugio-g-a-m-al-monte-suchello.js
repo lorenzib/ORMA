@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Aviatico, where CAI path 519 starts": "Aviatico, dove parte il sentiero CAI 519",
-  "Route map of Rifugio G.A.M. al monte Suchello from Aviatico: its line and its climb, drawn by ORMA": "Mappa del percorso Da Aviatico al Rifugio G.A.M. al monte Suchello: il tracciato e la salita, disegnati da ORMA",
+  "A rocky wooded knoll beyond a grassy slope, with blue hills behind": "Un dosso roccioso e boscoso oltre un pendio erboso, con colline azzurre dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Aviatico, at about 1,010 m. The red and white signs for CAI path 519 start here.": "Parti da Aviatico, a circa 1.010 m. Qui partono i segnavia bianco-rossi del sentiero CAI 519.",
   "Follow the signs for CAI path 519 past Chiesa di San Giovanni Battista, La Forca, La Forcella and Forcellino to Rifugio G.A.M. al monte Suchello. Come back the same way.": "Segui i segnavia del sentiero CAI 519 passando per Chiesa di San Giovanni Battista, La Forca, La Forcella e Forcellino fino al Rifugio G.A.M. al monte Suchello. Torna per la stessa via.",
   "CAI path 519 signs at Aviatico; Chiesa di San Giovanni Battista; La Forca; La Forcella; Forcellino; Rifugio G.A.M. al monte Suchello; back the same way.": "Segnavia del sentiero CAI 519 ad Aviatico; Chiesa di San Giovanni Battista; La Forca; La Forcella; Forcellino; Rifugio G.A.M. al monte Suchello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lower summit of Monte Suchello, near the walk": "L’anticima del Monte Suchello, vicino al percorso"
 });

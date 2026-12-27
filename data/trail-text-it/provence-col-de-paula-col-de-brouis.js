@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi",
   "Gravel track and short path": "Pista in ghiaia e breve sentiero",
   "The car park at the Col de Brouis (879 m, Breil-sur-Roya), where the GR 52A passes": "Il parcheggio al Col de Brouis (879 m, Breil-sur-Roya), dove passa il GR 52A",
-  "Route map of Col de Paula from the Col de Brouis: its line and its climb, drawn by ORMA": "Mappa del percorso Col de Paula dal Col de Brouis: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow with low terraces below a wooded hill": "Un prato verde con basse terrazze sotto una collina boscosa",
   "Little shade (about 20%): a few stretches run through woodland, most of the way is open.": "Poca ombra (circa il 20%): qualche tratto passa nel bosco, gran parte del percorso è allo scoperto.",
   "Start at the car park at the Col de Brouis, on the road above Breil-sur-Roya.": "Parti dal parcheggio al Col de Brouis, sulla strada sopra Breil-sur-Roya.",
   "From the Col de Brouis follow the red-and-white waymarks of the GR 52A along a gravel track for about 2.85 km, past the Croce Celtica, a wayside cross (1.4 km). At about 2.85 km a path leads on for about 440 m, then a short gravel track brings you to the Col de Paula, about 3.45 km from the start. Turn round at the Col de Paula and walk back the same way.": "Dal Col de Brouis segui i segnavia bianco-rossi del GR 52A lungo una pista in ghiaia per circa 2,85 km, oltre la Croce Celtica, una croce votiva (1,4 km). A circa 2,85 km un sentiero prosegue per circa 440 m, poi una breve pista in ghiaia ti porta al Col de Paula, a circa 3,45 km dalla partenza. Torna indietro dal Col de Paula per la stessa strada.",
   "Gravel track past the Croce Celtica (1.4 km); path (2.85–3.3 km); short track to the Col de Paula (3.45 km); back the same way.": "Pista in ghiaia oltre la Croce Celtica (1,4 km); sentiero (2,85–3,3 km); breve pista fino al Col de Paula (3,45 km); ritorno per la stessa strada.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows at the Col de Brouis, near the walk": "Prati al Col de Brouis, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto",
   "Forest track": "Strada forestale",
   "Palazzo del Pero, where path 156 starts": "Palazzo del Pero, dove parte il sentiero 156",
-  "Route map of Palazzo del Pero to Crocina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Palazzo del Pero a Crocina: il tracciato e la salita, disegnati da ORMA",
+  "A village with red roofs at the foot of a wooded hill, beyond a green field": "Un paese con tetti rossi ai piedi di una collina boscosa, oltre un campo verde",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Palazzo del Pero. Path 156 starts here: follow its red and white waymarks.": "Parti da Palazzo del Pero. Il sentiero 156 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 156 to Crocina. Come back the same way.": "Segui i segnavia del sentiero 156 fino a Crocina. Torna per la stessa via.",
   "Path 156 waymarks from Palazzo del Pero; Crocina; back the same way.": "Segnavia del sentiero 156 da Palazzo del Pero; Crocina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Palazzo del Pero, near the walk": "Palazzo del Pero, vicino al percorso"
 });
