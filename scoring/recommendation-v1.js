@@ -128,8 +128,9 @@
   // Caution notes are free text. A note that says there is none ("no steps
   // or scree") or names a lift ("cable car") is not rough ground.
   const NOT_A_HAZARD = /\bno (steps|scree|rock)|cable[- ]car/i;
-  const DROPS = /drop|exposed|ledge|cliff|precip|unprotected|vertig|steep (side|slope|bank|edge)s?\b(?! path)/i;
-  const ROUGH = /scree|rock(y)? step|rocky|loose (rock|gravel|stone|scree)|boulder|scrambl|chains?\b|fixed cable|ladder|\bT2\b|need a hand/i;
+  // "Exposed to the weather" is about the sky, not a drop beside the path.
+  const DROPS = /drop|exposed(?! to (?:the |strong |high |full )*(?:weather|winds?|sun|sunshine|storms?|heat|elements)\b)|ledge|cliff|precip|unprotected|vertig|steep (side|slope|bank|edge)s?\b(?! path)/i;
+  const ROUGH = /scree|rock(y)? step|rocky|loose (rock|gravel|stone|scree)|boulder|scrambl|chains?\b|fixed cable|ladder|\bT[23]\b|need a hand/i;
 
   function noteText(note){
     if(typeof note === 'string') return note;
