@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 31% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Paiada, Bianzone, where waymarked path 395 starts": "Paiada, Bianzone, dove parte il sentiero 395",
-  "Route map of Campei from Paiada: its line and its climb, drawn by ORMA": "Mappa del percorso Da Paiada a Campei: il tracciato e la salita, disegnati da ORMA",
+  "A pale church and village houses below green terraced vineyards": "Una chiesa chiara e case di paese sotto verdi vigneti terrazzati",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Paiada (Bianzone), at about 525 m. The red and white signs for waymarked path 395 start here.": "Parti da Paiada (Bianzone), a circa 525 m. Qui partono i segnavia bianco-rossi del sentiero 395.",
   "Follow the signs for waymarked path 395 past Prada and La Volta to Campei. Come back the same way.": "Segui i segnavia del sentiero 395 passando per Prada e La Volta fino a Campei. Torna per la stessa via.",
   "Waymarked path 395 signs at Paiada; Prada; La Volta; Campei; back the same way.": "Segnavia del sentiero 395 a Paiada; Prada; La Volta; Campei; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bianzone and its vineyards, near the walk": "Bianzone e i suoi vigneti, vicino al percorso"
 });

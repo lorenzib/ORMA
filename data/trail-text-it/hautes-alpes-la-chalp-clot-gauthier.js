@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Clot Gauthier, Molines-en-Queyras, where the waymarked path starts": "Clot Gauthier, Molines-en-Queyras, dove parte il sentiero segnato",
-  "Route map of Pont de Chanterane from Clot Gauthier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Clot Gauthier al Pont de Chanterane: il tracciato e la salita, disegnati da ORMA",
+  "Two hamlets of wooden roofs among green meadows and larch woods": "Due frazioni dai tetti in legno tra prati verdi e boschi di larici",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Clot Gauthier (Molines-en-Queyras), at about 1,845 m. The yellow waymarks for the waymarked path start here.": "Parti da Clot Gauthier (Molines-en-Queyras), a circa 1.845 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pont de Chanterane. The path climbs about 60 m to Pont de Chanterane, at about 1,909 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Pont de Chanterane. Si sale di circa 60 m fino al Pont de Chanterane, a circa 1.909 m. Torna per la stessa via.",
   "The waymarked path signs at Clot Gauthier; Pont de Chanterane; back the same way.": "Segnavia del sentiero segnato a Clot Gauthier; Pont de Chanterane; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Le Coin and Pierre-Grosse, seen from the old Rouchas canal, near the walk": "Le Coin e Pierre-Grosse, visti dal vecchio canale di Rouchas, vicino al percorso"
 });

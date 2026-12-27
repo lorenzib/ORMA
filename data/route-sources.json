@@ -41570,6 +41570,214 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-26T12:00:00.000Z"
     },
+    "tuscany-osm-petrognano-monte-quercia-del-papa": {
+      "url": "https://www.openstreetmap.org/relation/5923243",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "06: Petrognano – Monte Quercia del Papa",
+      "quote": "06 · Petrognano – Monte Quercia del Papa · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "apuane-osm-monzone-alto-il-campaccio": {
+      "url": "https://www.openstreetmap.org/relation/7280834",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "194: Monzone Alto – Il Campaccio",
+      "quote": "194 · Monzone Alto – Il Campaccio · difficoltà E · 2.8 km · salita 632 m · codice LMSA1940",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "apuane-osm-torsana-foce-di-torsana": {
+      "url": "https://www.openstreetmap.org/relation/10548120",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "108: Torsana – Foce di Torsana",
+      "quote": "108 · Torsana – Foce di Torsana · difficoltà E · codice LMSN1080",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "thomatal-path-69-blochlkapelle": {
+      "url": "https://www.openstreetmap.org/relation/10100425",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gruben – Blöchlkapelle",
+      "quote": "TVB Thomatal · Weg 69 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-39-neusess-begoriach-runde": {
+      "url": "https://www.openstreetmap.org/relation/10108940",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Neuseß",
+      "quote": "TVB Mauterndorf · Weg 39 · Neuseß-Begöriach-Runde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-41-trogalm-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/13219289",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schizentrum",
+      "quote": "TVB Mauterndorf · Weg 41 · Trogalm-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-40-traning-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/13219290",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schizentrum",
+      "quote": "TVB Mauterndorf · Weg 40 · Traning-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "huttschlag-path-20a-rindereben-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/13234310",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hüttschlag",
+      "quote": "Tourismusverband Großarltal · Weg 20a · Rindereben-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "muhlbach-am-hochkonig-path-knigsweg-konigsweg": {
+      "url": "https://www.openstreetmap.org/relation/17648470",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mühlbach am Hochkönig",
+      "quote": "Salzburger Land Tourismus · Weg Königsweg · Königsweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-gilgen-path-17-steinklufte": {
+      "url": "https://www.openstreetmap.org/relation/17931868",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mozartplatz",
+      "quote": "Wolfgangsee Tourismus · Weg 17 · Steinklüfte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "grossarl-path-65b-saukaralm": {
+      "url": "https://www.openstreetmap.org/relation/1842879",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Saukaralmweg – Saukaralm",
+      "quote": "TVB Großarltal · Weg 65b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "grossarl-path-16-waldhof": {
+      "url": "https://www.openstreetmap.org/relation/1850441",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Großarl – Waldhof",
+      "quote": "TVB Großarl · Weg 16 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "goldegg-path-3-hohenrundweg-um-goldegg": {
+      "url": "https://www.openstreetmap.org/relation/1855451",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hofmark",
+      "quote": "TVB Goldegg · Weg 3 · Höhenrundweg um Goldegg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "goldegg-path-5-oberhofrundweg": {
+      "url": "https://www.openstreetmap.org/relation/1855453",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hofmark",
+      "quote": "TVB Goldegg · Weg 5 · Oberhofrundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "werfenweng-path-52a-steinberghof": {
+      "url": "https://www.openstreetmap.org/relation/164249",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Werfenweng – Steinberghof",
+      "quote": "Tourismusverband Werfenweng · Weg 52a ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-23b-kinderalm": {
+      "url": "https://www.openstreetmap.org/relation/1880167",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Landesklinik St. Veit – Kinderalm",
+      "quote": "TVB St. Veit - Schwarzach · Weg 23b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-23c-hochglockerweg": {
+      "url": "https://www.openstreetmap.org/relation/1895287",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pichl – Hochglockerweg",
+      "quote": "TVB St. Veit - Schwarzach · Weg 23c ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "goldegg-path-60-haus-eckinger": {
+      "url": "https://www.openstreetmap.org/relation/1895517",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Stegfeld – Haus Eckinger",
+      "quote": "TVB Goldegg · Weg 60 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-22a-larchenwaldrundweg": {
+      "url": "https://www.openstreetmap.org/relation/1895518",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wimm",
+      "quote": "TVB St. Veit - Schwarzach · Weg 22a · Lärchenwaldrundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-43-oberuntersberg": {
+      "url": "https://www.openstreetmap.org/relation/1903224",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Niederuntersberg – Oberuntersberg",
+      "quote": "TVB St. Veit - Schwarzach · Weg 43 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "huttschlag-path-naturkundlicherlehrweg-schodersee": {
+      "url": "https://www.openstreetmap.org/relation/1958329",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Talwirt – Schödersee",
+      "quote": "Nationalpark Hohe Tauern · Weg Naturkundlicher Lehrweg · Naturkundlicher Lehrweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "muhlbach-am-hochkonig-path-430-mitterfeldalm": {
+      "url": "https://www.openstreetmap.org/relation/2061534",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Arthurhaus – Mitterfeldalm",
+      "quote": "DAV · Weg 430 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "muhlbach-am-hochkonig-path-77-karbachalm": {
+      "url": "https://www.openstreetmap.org/relation/2345180",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Dientalm – Karbachalm",
+      "quote": "TVB Hochkönig · Weg 77 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mariapfarr-path-37-kojetsattel": {
+      "url": "https://www.openstreetmap.org/relation/10088746",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schloss Moosham – Kojetsattel",
+      "quote": "TVB Mariapfarr · Weg 37 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-38-rundweg-mitterberg": {
+      "url": "https://www.openstreetmap.org/relation/10090219",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sportplatz Mauterndorf",
+      "quote": "TVB Mauterndorf · Weg 38 · Rundweg Mitterberg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-23d-hochglocker": {
+      "url": "https://www.openstreetmap.org/relation/1895288",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hubertuskapelle – Hochglocker",
+      "quote": "TVB St. Veit - Schwarzach · Weg 23d ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
     "swiss-ober-murtschen-from-merlen": {
       "url": "https://www.openstreetmap.org/relation/943054",
       "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",

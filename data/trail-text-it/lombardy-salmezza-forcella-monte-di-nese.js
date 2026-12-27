@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Nese, Alzano Lombardo, where CAI path 531 starts": "Nese, Alzano Lombardo, dove parte il sentiero CAI 531",
-  "Route map of Forcella Monte di Nese from Nese: its line and its climb, drawn by ORMA": "Mappa del percorso Da Nese alla Forcella Monte di Nese: il tracciato e la salita, disegnati da ORMA",
+  "Old farmhouses on a round green meadow, with wooded hills behind": "Vecchie cascine su un prato verde tondeggiante, con colline boscose dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Nese (Alzano Lombardo), at about 339 m. The red and white signs for CAI path 531 start here.": "Parti da Nese (Alzano Lombardo), a circa 339 m. Qui partono i segnavia bianco-rossi del sentiero CAI 531.",
   "Follow the signs for CAI path 531 past Chiesa della Natività di Maria Vergine and Chiesa della Forcella to Forcella Monte di Nese. Come back the same way.": "Segui i segnavia del sentiero CAI 531 passando per Chiesa della Natività di Maria Vergine e Chiesa della Forcella fino alla Forcella Monte di Nese. Torna per la stessa via.",
   "CAI path 531 signs at Nese; Chiesa della Natività di Maria Vergine; Chiesa della Forcella; Forcella Monte di Nese; back the same way.": "Segnavia del sentiero CAI 531 a Nese; Chiesa della Natività di Maria Vergine; Chiesa della Forcella; Forcella Monte di Nese; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte di Nese and the hills beyond, near the walk": "Monte di Nese e le colline alle spalle, vicino al percorso"
 });

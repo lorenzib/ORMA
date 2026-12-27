@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sankt-gilgen-path-17-steinklufte",
+  "distanceKm": 4,
+  "ascentM": 263,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 555
+    },
+    {
+      "km": 0.4,
+      "elev": 550
+    },
+    {
+      "km": 0.6,
+      "elev": 569
+    },
+    {
+      "km": 0.9,
+      "elev": 631
+    },
+    {
+      "km": 1.2,
+      "elev": 692
+    },
+    {
+      "km": 1.5,
+      "elev": 767
+    },
+    {
+      "km": 1.8,
+      "elev": 783
+    },
+    {
+      "km": 1.9,
+      "elev": 798
+    },
+    {
+      "km": 2.1,
+      "elev": 782
+    },
+    {
+      "km": 2.4,
+      "elev": 710
+    },
+    {
+      "km": 2.7,
+      "elev": 679
+    },
+    {
+      "km": 3,
+      "elev": 632
+    },
+    {
+      "km": 3.3,
+      "elev": 580
+    },
+    {
+      "km": 3.6,
+      "elev": 552
+    },
+    {
+      "km": 3.7,
+      "elev": 548
+    },
+    {
+      "km": 3.9,
+      "elev": 553
+    },
+    {
+      "km": 4,
+      "elev": 555
+    }
+  ]
+}

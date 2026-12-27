@@ -9,12 +9,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 3,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Quinzano": "Il parcheggio di Quinzano",
-  "Route map of Contrada Maso from Quinzano: its line and its climb, drawn by ORMA": "Mappa del percorso Contrada Maso da Quinzano: il tracciato e la salita, disegnati da ORMA",
+  "A village with tiled roofs and a pale church, below terraces of vines and olive trees": "Un paese con tetti di tegole e una chiesa chiara, sotto terrazze di viti e ulivi",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Quinzano (about 116 m), where CAI path 268 begins.": "Parti dal parcheggio di Quinzano (circa 116 m), dove inizia il sentiero CAI 268.",
   "Follow the red and white signs for CAI path 268 towards Contrada Maso. On the way the path passes Casetta Maso after about 2.4 km. It reaches Contrada Maso (about 455 m) after 5.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 268 in direzione Contrada Maso. Lungo il percorso il sentiero passa per Casetta Maso dopo circa 2,4 km. Arriva a Contrada Maso (circa 455 m) dopo 5,9 km. Torna per la stessa via.",
   "CAI 268 signs from Quinzano; past Casetta Maso; on to Contrada Maso; back the same way.": "Segnavia CAI 268 da Quinzano; oltre Casetta Maso; fino a Contrada Maso; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
   "Lavatoio e Fontanella": "Lavatoio e Fontanella",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Quinzano seen from above, near the walk": "Quinzano vista dall’alto, vicino al percorso"
 });

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Campo dell'Osso": "Il parcheggio di Campo dell'Osso",
-  "Route map of Monte Autore from Campo dell'Osso: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Autore da Campo dell'Osso: il tracciato e la salita, disegnati da ORMA",
+  "A wooden cross among pale rocks, above hills covered in autumn beech woods": "Una croce di legno tra rocce chiare, sopra colline coperte di faggete autunnali",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Campo dell'Osso (about 1,546 m), where CAI path 673D begins.": "Parti dal parcheggio di Campo dell'Osso (circa 1.546 m), dove inizia il sentiero CAI 673D.",
   "Follow the red and white signs for CAI path 673D towards Monte Autore. On the way the path passes Le Vedute after about 6.6 km. It reaches Monte Autore (about 1,826 m) after 7.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 673D in direzione del Monte Autore. Lungo il percorso il sentiero passa per Le Vedute dopo circa 6,6 km. Arriva al Monte Autore (circa 1.826 m) dopo 7,2 km. Torna per la stessa via.",
   "CAI 673D signs from Campo dell'Osso; past Le Vedute; on to Monte Autore; back the same way.": "Segnavia CAI 673D da Campo dell'Osso; oltre Le Vedute; fino al Monte Autore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The cross on the top of Monte Autore, near the walk": "La croce sulla vetta del Monte Autore, vicino al percorso"
 });

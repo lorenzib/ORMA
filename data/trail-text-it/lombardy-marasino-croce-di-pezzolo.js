@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Marasino, Sale Marasino, where waymarked path 237A starts": "Marasino, Sale Marasino, dove parte il sentiero 237A",
-  "Route map of Croce di Pezzolo from Marasino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Marasino alla Croce di Pezzolo: il tracciato e la salita, disegnati da ORMA",
+  "A village on a lake shore below mountains, seen through autumn branches": "Un paese sulla riva di un lago sotto le montagne, visto tra rami autunnali",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Marasino (Sale Marasino), at about 256 m. The red and white signs for waymarked path 237A start here.": "Parti da Marasino (Sale Marasino), a circa 256 m. Qui partono i segnavia bianco-rossi del sentiero 237A.",
   "Follow the signs for waymarked path 237A past Pezzòlo to Croce di Pezzolo. Come back the same way.": "Segui i segnavia del sentiero 237A passando per Pezzòlo fino alla Croce di Pezzolo. Torna per la stessa via.",
   "Waymarked path 237A signs at Marasino; Pezzòlo; Croce di Pezzolo; back the same way.": "Segnavia del sentiero 237A a Marasino; Pezzòlo; Croce di Pezzolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sale Marasino and Lake Iseo seen from Marone, near the walk": "Sale Marasino e il Lago d’Iseo visti da Marone, vicino al percorso"
 });

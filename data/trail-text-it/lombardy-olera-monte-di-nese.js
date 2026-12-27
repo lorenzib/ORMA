@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Olera, Alzano Lombardo, where waymarked path 540 starts": "Olera, Alzano Lombardo, dove parte il sentiero 540",
-  "Route map of Monte di Nese from Olera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Olera al Monte di Nese: il tracciato e la salita, disegnati da ORMA",
+  "Houses scattered over green meadows below a dark wooded hill": "Case sparse su prati verdi sotto una scura collina boscosa",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Olera (Alzano Lombardo), at about 536 m. The red and white signs for waymarked path 540 start here.": "Parti da Olera (Alzano Lombardo), a circa 536 m. Qui partono i segnavia bianco-rossi del sentiero 540.",
   "Follow the signs for waymarked path 540 past Fontanèi to Monte di Nese. Come back the same way.": "Segui i segnavia del sentiero 540 passando per Fontanèi fino al Monte di Nese. Torna per la stessa via.",
   "Waymarked path 540 signs at Olera; Fontanèi; Monte di Nese; back the same way.": "Segnavia del sentiero 540 a Olera; Fontanèi; Monte di Nese; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte di Nese on its green slope, near the walk": "Monte di Nese sul suo versante verde, vicino al percorso"
 });

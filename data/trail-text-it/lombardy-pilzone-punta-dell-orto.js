@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Pilzone, Iseo, where CAI path 242 starts": "Pilzone, Iseo, dove parte il sentiero CAI 242",
-  "Route map of Punta dell'Orto from Pilzone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pilzone alla Punta dell'Orto: il tracciato e la salita, disegnati da ORMA",
+  "A village on the shore of a blue lake with a mountainous island": "Un paese sulla riva di un lago blu con un’isola montuosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pilzone (Iseo), at about 203 m. The red and white signs for CAI path 242 start here.": "Parti da Pilzone (Iseo), a circa 203 m. Qui partono i segnavia bianco-rossi del sentiero CAI 242.",
   "Follow the signs for CAI path 242 past Chiesa Di San Fermo and Parlo to Punta dell'Orto. Come back the same way.": "Segui i segnavia del sentiero CAI 242 passando per Chiesa Di San Fermo e Parlo fino alla Punta dell'Orto. Torna per la stessa via.",
   "CAI path 242 signs at Pilzone; Chiesa Di San Fermo; Parlo; Punta dell'Orto; back the same way.": "Segnavia del sentiero CAI 242 a Pilzone; Chiesa Di San Fermo; Parlo; Punta dell'Orto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pilzone and Lake Iseo seen from San Fermo, near the walk": "Pilzone e il Lago d’Iseo visti da San Fermo, vicino al percorso"
 });

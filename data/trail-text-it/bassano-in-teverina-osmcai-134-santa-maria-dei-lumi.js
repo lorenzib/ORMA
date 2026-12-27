@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 850 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 850 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Mugnano, where CAI path 134 begins": "Mugnano, dove inizia il sentiero CAI 134",
-  "Route map of Santa Maria dei Lumi from Mugnano: its line and its climb, drawn by ORMA": "Mappa del percorso Santa Maria dei Lumi da Mugnano: il tracciato e la salita, disegnati da ORMA",
+  "A stone village along the top of a wooded hill, above a field with hay bales": "Un paese di pietra lungo la cima di una collina boscosa, sopra un campo con balle di fieno",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Mugnano (about 124 m), where CAI path 134 begins by the road; park with care where parking is allowed.": "Parti da Mugnano (circa 124 m), dove il sentiero CAI 134 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 134 towards Santa Maria dei Lumi. It reaches Santa Maria dei Lumi (about 293 m) after 6.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 134 in direzione Santa Maria dei Lumi. Arriva a Santa Maria dei Lumi (circa 293 m) dopo 6,7 km. Torna per la stessa via.",
   "CAI 134 signs from Mugnano; on to Santa Maria dei Lumi; back the same way.": "Segnavia CAI 134 da Mugnano; fino a Santa Maria dei Lumi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mugnano in Teverina, near the walk": "Mugnano in Teverina, vicino al percorso"
 });

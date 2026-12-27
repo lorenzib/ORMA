@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Casette, Dossena, where waymarked path 599D starts": "Casette, Dossena, dove parte il sentiero 599D",
-  "Route map of Dossena from Casette: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casette a Dossena: il tracciato e la salita, disegnati da ORMA",
+  "Village houses and a bell tower seen past green trees, with a wooded hill behind": "Case di paese e un campanile visti oltre alberi verdi, con una collina boscosa dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Casette (Dossena), at about 993 m. The red and white signs for waymarked path 599D start here.": "Parti da Casette (Dossena), a circa 993 m. Qui partono i segnavia bianco-rossi del sentiero 599D.",
   "Follow the signs for waymarked path 599D past Chiesa della SS. Trinità to Dossena. Come back the same way.": "Segui i segnavia del sentiero 599D passando per Chiesa della SS. Trinità fino a Dossena. Torna per la stessa via.",
   "Waymarked path 599D signs at Casette; Chiesa della SS. Trinità; Dossena; back the same way.": "Segnavia del sentiero 599D a Casette; Chiesa della SS. Trinità; Dossena; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Dossena among its trees, near the walk": "Dossena tra i suoi alberi, vicino al percorso"
 });

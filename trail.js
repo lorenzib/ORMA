@@ -480,6 +480,7 @@ function nearbyWalkMatch(trail){
       approx: trail.curated === false,
       colour: detailRouteColorForScore(rec.score),
       label: verdict.label || '',
+      usual: window.OrmaMatchVerdict && window.OrmaMatchVerdict.usualLine ? window.OrmaMatchVerdict.usualLine(rec, window.t) : '',
       tone: verdict.tone || '',
     };
   }catch(error){ return null; }
@@ -499,6 +500,7 @@ function escapeNearbyHtml(value){
 // "92% · Strong option", or nothing when no score could be made.
 function nearbyMatchText(match){
   if(!match) return '';
+  if(match.usual) return `${match.label} · ${match.usual}`;
   const pct = `${match.approx ? '≈' : ''}${match.score}%`;
   return match.label ? `${pct} · ${match.label}` : pct;
 }
@@ -755,6 +757,8 @@ document.addEventListener('click', event => {
   // Before the tile's own handler, which opened the photo in a new tab.
   event.stopPropagation();
   event.preventDefault();
+  // With more photos the page's viewer opens on this one (trail-reports.js).
+  if(window.ORMATrailGallery && window.ORMATrailGallery.open(0, target)) return;
   const credit = document.getElementById('tdHeroCreditText');
   openPhotoPopup(src, photo.alt, credit && credit.textContent.trim() ? credit : null);
 }, true);
@@ -838,7 +842,7 @@ function addAlongTheWayMarks(map, t, beforeId){
       const frame = rectOf(box);
       if(!frame.width || !frame.height) return;
       const inside = { left:frame.left + GAP, top:frame.top + GAP, right:frame.right - GAP, bottom:frame.bottom - GAP };
-      const taken = Array.from(box.querySelectorAll('.tl-back, .tl-phototile, .tl-photo-credit, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
+      const taken = Array.from(box.querySelectorAll('.tl-thumbs, .tl-back, .tl-phototile, .tl-photo-credit, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
         .map(rectOf).filter(r => r.width && r.height);
       // Where each dot is drawn, read from the dot itself: the map's own
       // arithmetic can differ from where the marker sits by tens of pixels.
@@ -1823,7 +1827,8 @@ function renderTrail(t){
         }else if(credit.url){
           creditText.appendChild(quiet(credit.url,credit.label,'noopener nofollow'));
         }else creditText.appendChild(document.createTextNode(credit.label));
-        if(t.imageLicence && !credit.notAPhoto){
+        // "Photo: ORMA" is enough for ORMA's own photos: there is no licence to name.
+        if(t.imageLicence && t.imageLicence !== 'ORMA-owned' && !credit.notAPhoto){
           creditText.appendChild(document.createTextNode(' · '));
           if(t.imageLicenceUrl){
             const licence=quiet(t.imageLicenceUrl,t.imageLicence,'license noopener');

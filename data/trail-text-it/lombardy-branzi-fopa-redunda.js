@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Branzi, where waymarked path 117A starts": "Branzi, dove parte il sentiero 117A",
-  "Route map of Fopa Redunda from Branzi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Branzi a Fopa Redunda: il tracciato e la salita, disegnati da ORMA",
+  "A mountain village along a river between steep wooded slopes": "Un paese di montagna lungo un fiume tra ripidi versanti boscosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Branzi, at about 842 m. The red and white signs for waymarked path 117A start here.": "Parti da Branzi, a circa 842 m. Qui partono i segnavia bianco-rossi del sentiero 117A.",
   "Follow the signs for waymarked path 117A past Prati to Fopa Redunda. Come back the same way.": "Segui i segnavia del sentiero 117A passando per Prati fino a Fopa Redunda. Torna per la stessa via.",
   "Waymarked path 117A signs at Branzi; Prati; Fopa Redunda; back the same way.": "Segnavia del sentiero 117A a Branzi; Prati; Fopa Redunda; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Branzi in the Val Brembana, near the walk": "Branzi in Val Brembana, vicino al percorso"
 });

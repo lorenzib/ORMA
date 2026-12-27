@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Finero, Malesco, where waymarked path S31 starts": "Finero, Malesco, dove parte il sentiero S31",
-  "Route map of Cappella del Group from Finero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Finero alla Cappella del Group: il tracciato e la salita, disegnati da ORMA",
+  "A small white church with a stone roof on a grassy rise, with wooded hills behind": "Una piccola chiesa bianca con il tetto in pietra su un’altura erbosa, con colline boscose dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Finero (Malesco), at about 918 m. The red and white signs for waymarked path S31 start here.": "Parti da Finero (Malesco), a circa 918 m. Qui partono i segnavia bianco-rossi del sentiero S31.",
   "Follow the signs for waymarked path S31 past Casa Cavalli, Orsera and Monte Ör to Cappella del Group. Come back the same way.": "Segui i segnavia del sentiero S31 passando per Casa Cavalli, Orsera e Monte Ör fino alla Cappella del Group. Torna per la stessa via.",
   "Waymarked path S31 signs at Finero; Casa Cavalli; Orsera; Monte Ör; Cappella del Group; back the same way.": "Segnavia del sentiero S31 a Finero; Casa Cavalli; Orsera; Monte Ör; Cappella del Group; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of the Madonna del Sasso at Finero, near the walk": "La chiesa della Madonna del Sasso a Finero, vicino al percorso"
 });

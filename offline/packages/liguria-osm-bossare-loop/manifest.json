@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bossare-loop",
   "name": "Bossarè loop",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:10.916Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:50:17.976Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 283374,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Bossarè loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 45980,
-      "sha256": "5b64a90ef4c0d35807cbb053ecd718f5fea7e54c0c8bf8ded7d69b8ffe1d11f7"
+      "sha256": "2fc19f5e330aa4966062a4f4b904644079fd11f42cb2e43b4e6144a30c84a3bb"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bossarè loop safety information",
       "url": "safety.json",
       "bytes": 1705,
-      "sha256": "8ad8f9a84629633c469926a172cfe4463ab46e7a718b67c47062d6055c585ebd"
+      "sha256": "5e29c10cabad7480cc82d24d10a8ad17be5e035ab4365b5c83f898ef0c2a9552"
     }
   ]
 }

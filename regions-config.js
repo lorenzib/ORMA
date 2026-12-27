@@ -475,6 +475,23 @@
     ['Finkau (Wildgerlostal)', 47.2040, 12.1058, 'Wildgerlostal – Finkau', 'tyrol', 'zell-am-see'],
     ['Rauris', 47.2286, 12.9941, 'Raurisertal – Rauris', 'tyrol', 'zell-am-see'],
     ['Bucheben (Rauris)', 47.1598, 12.9725, 'Raurisertal – Bucheben', 'tyrol', 'zell-am-see'],
+    // Eastern Salzburg batch 1 (OSM lane, 26 Dec 2026)
+    ['Thomatal – Gruben', 47.0771, 13.7313, 'Lungau – Thomatal', 'tyrol', 'tamsweg'],
+    ['Mauterndorf', 47.1339, 13.6783, 'Lungau – Mauterndorf', 'tyrol', 'tamsweg'],
+    ['Mauterndorf – Neuseß', 47.1111, 13.6924, 'Lungau – Mauterndorf', 'tyrol', 'tamsweg'],
+    ['Schloss Moosham', 47.1025, 13.7057, 'Lungau – Moosham', 'tyrol', 'tamsweg'],
+    ['Großarl', 47.2467, 13.1996, 'Großarltal', 'tyrol', 'st-johann-im-pongau'],
+    ['Hüttschlag', 47.1755, 13.2326, 'Großarltal', 'tyrol', 'st-johann-im-pongau'],
+    ['Hüttschlag – Talwirt', 47.1484, 13.2872, 'Großarltal', 'tyrol', 'st-johann-im-pongau'],
+    ['Mühlbach am Hochkönig', 47.3770, 13.1253, 'Hochkönig – Mühlbach', 'tyrol', 'st-johann-im-pongau'],
+    ['Arthurhaus', 47.4105, 13.1287, 'Hochkönig – Mühlbach', 'tyrol', 'st-johann-im-pongau'],
+    ['Dientalm', 47.3901, 13.0567, 'Hochkönig – Mühlbach', 'tyrol', 'st-johann-im-pongau'],
+    ['St. Veit im Pongau', 47.3290, 13.1610, 'Pongau – St. Veit', 'tyrol', 'st-johann-im-pongau'],
+    ['St. Veit – Hubertuskapelle', 47.3521, 13.1167, 'Pongau – St. Veit', 'tyrol', 'st-johann-im-pongau'],
+    ['Goldegg', 47.3159, 13.0974, 'Pongau – Goldegg', 'tyrol', 'st-johann-im-pongau'],
+    ['Schwarzach – Stegfeld', 47.3179, 13.1354, 'Pongau – Schwarzach', 'tyrol', 'st-johann-im-pongau'],
+    ['Werfenweng', 47.4615, 13.2586, 'Tennengebirge – Werfenweng', 'tyrol', 'st-johann-im-pongau'],
+    ['St. Gilgen', 47.7670, 13.3639, 'Wolfgangsee – St. Gilgen', 'tyrol', 'salzburg-umgebung'],
 
     // ---- Bavarian Alps (Germany) ----
     // In scope from 4 Dec 2026 (owner: "Yes, Bavarian Alps"). The places of the
@@ -900,6 +917,8 @@
     ['Taviano (Sambuca Pistoiese)', 44.1038, 10.9997, 'Montagna Pistoiese', 'apennines', 'pistoia'],
     ['Pistoia', 43.9336, 10.9174, 'Montagna Pistoiese', 'apennines', 'pistoia'],
     ['Pescia', 43.9017, 10.6898, 'Valdinievole – Svizzera Pesciatina', 'apennines', 'pistoia'],
+    ['Petrognano (Capannori)', 43.9037, 10.6322, 'Pizzorne', 'apennines', 'lucca'],
+    ['Matraia (Capannori)', 43.9126, 10.5716, 'Pizzorne', 'apennines', 'lucca'],
     ['Sovicille', 43.2797, 11.2286, 'Montagnola Senese', 'apennines', 'siena'],
     ['Rosia', 43.2464, 11.2244, 'Montagnola Senese', 'apennines', 'siena'],
     ['Monteriggioni', 43.3897, 11.2235, 'Montagnola Senese', 'apennines', 'siena'],

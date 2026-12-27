@@ -83,12 +83,12 @@ describe('trail page layout D', () => {
     expect(css).toMatch(/min-width:981px[\s\S]*\.td2-title-row #detailSaveBtn\{display:none;\}/);
   });
 
-  test('dog points show a short lead; the rest and the guide open on a tap', () => {
+  test('dog points show a short lead; an arrow only where there is more to read', () => {
     load();
     const rows = document.getElementById('dogSafetyRows') || document.getElementById('td2SafetyCard');
     rows.insertAdjacentHTML('beforeend',
       '<div class="safety-row" id="tRowLong"><span class="safety-row-copy"><b>Ground</b><small>Woodland and ridge paths and old forest tracks. Check paws at breaks. Just past the summit a short traverse below the west sub-summit is slightly exposed: keep your dog close.</small><a class="safety-row-guide" href="guides/paw-protection.html">Paws</a></span></div>' +
-      '<div class="safety-row" id="tRowShort"><span class="safety-row-copy"><b>Cold day</b><small>Up to 3 °C today.</small></span></div>' +
+      '<div class="safety-row" id="tRowShort"><span class="safety-row-copy"><b>Cold day</b><small>Up to 3 °C today.</small><a class="safety-row-guide" href="guides/heat-overheating.html">Heat</a></span></div>' +
       '<div class="safety-row" id="tRowWater"><span class="safety-row-copy"><b>Water</b><small>Carry about 0.5 l per 10 kg of dog.</small></span></div>');
     return Promise.resolve().then(() => {
       const long = document.getElementById('tRowLong');

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-schia-monte-caio",
   "name": "Strada Monte Caio to Monte Caio",
-  "version": "2026.12.26-beta.3",
-  "generatedAt": "2026-12-26T13:25:11.990Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.4",
+  "generatedAt": "2026-12-27T17:50:34.319Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 283717,
   "packageBudgetBytes": 5242880,
@@ -37,7 +37,7 @@
     "strategy": "route-profile-v1",
     "pointCount": 15,
     "distanceKm": 5.7,
-    "ascentM": 277,
+    "ascentM": 300,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -209,7 +209,7 @@
       "label": "Strada Monte Caio to Monte Caio route",
       "url": "route.geojson",
       "bytes": 16699,
-      "sha256": "bbf33a0031a9f670cc9948c8321ec6339909c15e1c2aba74916c8c7a9ee0c57d"
+      "sha256": "0c14c20b152986592bd835d2554a9379ccefc89033193f269ba313705e2bdd42"
     },
     {
       "role": "footpath-network",
@@ -217,7 +217,7 @@
       "label": "Strada Monte Caio to Monte Caio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 55630,
-      "sha256": "cd4b72689c863992c15351763a2864a709fae3f44672556b830cffab56667f21"
+      "sha256": "a7e752a58cd05277f884ddf97cd53e97370eb3e9eb7a9c1034b249de3b02aac3"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Strada Monte Caio to Monte Caio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 891,
-      "sha256": "a828bba118f26a5089cdeff642440b07e97ba446562ee2bfe26d68197f2d1b80"
+      "sha256": "e3c39f93702ef7074d93e24390e15af53ac08e3fb5b090931ad78a1b5edf2d32"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Strada Monte Caio to Monte Caio safety information",
       "url": "safety.json",
       "bytes": 1609,
-      "sha256": "3acfb17e848e749d4ea64f65bbc7aa5d85adf1300be9b140cde775eea70869c2"
+      "sha256": "ab6ae5b238716f86e15762c70149669b77d1832c554ffc68c20bfe48d4ffa914"
     }
   ]
 }

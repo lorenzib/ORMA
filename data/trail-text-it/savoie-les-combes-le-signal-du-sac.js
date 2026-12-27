@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Les Combes, Flumet, where the waymarked path starts": "Les Combes, Flumet, dove parte il sentiero segnato",
-  "Route map of Le Signal du Sac from Les Combes: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Combes a Le Signal du Sac: il tracciato e la salita, disegnati da ORMA",
+  "A wooded ridge above a snowy rock face, with sunlit slopes behind": "Una cresta boscosa sopra una parete innevata, con pendii al sole dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Combes (Flumet), at about 1,602 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Combes (Flumet), a circa 1.602 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Signal du Sac. The path climbs about 50 m to Le Signal du Sac, at about 1,648 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Signal du Sac. Si sale di circa 50 m fino a Le Signal du Sac, a circa 1.648 m. Torna per la stessa via.",
   "The waymarked path signs at Les Combes; Le Signal du Sac; back the same way.": "Segnavia del sentiero segnato a Les Combes; Le Signal du Sac; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Signal du Sac seen from the Signal de Bisanne, near the walk": "Il Signal du Sac visto dal Signal de Bisanne, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Monumento ai Caduti, Pioraco, where CAI path 220A starts": "Monumento ai Caduti, Pioraco, dove parte il sentiero CAI 220A",
-  "Route map of Valle di Campolungo from Monumento ai Caduti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Monumento ai Caduti alla Valle di Campolungo: il tracciato e la salita, disegnati da ORMA",
+  "A grassy river bank leading to a village between steep rocky slopes": "Una sponda erbosa del fiume che porta a un paese tra ripidi versanti rocciosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Monumento ai Caduti (Pioraco), at about 452 m. The red and white signs for CAI path 220A start here.": "Parti da Monumento ai Caduti (Pioraco), a circa 452 m. Qui partono i segnavia bianco-rossi del sentiero CAI 220A.",
   "Follow the signs for CAI path 220A to Valle di Campolungo. Come back the same way.": "Segui i segnavia del sentiero CAI 220A fino alla Valle di Campolungo. Torna per la stessa via.",
   "CAI path 220A signs at Monumento ai Caduti; Valle di Campolungo; back the same way.": "Segnavia del sentiero CAI 220A a Monumento ai Caduti; Valle di Campolungo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pioraco seen from the west, near the walk": "Pioraco vista da ovest, vicino al percorso"
 });

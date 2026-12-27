@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-matraia-marlia",
   "name": "Matraia to Marlia",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:10.906Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:50:29.227Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1011125,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Matraia to Marlia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 242567,
-      "sha256": "5f53594c438a3cfb47261ef978a13e26760c2b2ed4903bdee214c92e102b1132"
+      "sha256": "333350b8b760b9ee971c8801b20d58f925ae47d9697eca8f97c6627630b6560c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Matraia to Marlia safety information",
       "url": "safety.json",
       "bytes": 1882,
-      "sha256": "872b6520c2ffc65dfff9b38ea24ca863a98771a1bc75ae997b2733b956dc8d83"
+      "sha256": "f089f9e4aea7deb87a0a5e306c52cd8d800288ace4b1d64e7be3140a3b59ac8c"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "name": "Canal de la Cime loop from Puy-Chalvin",
   "version": "2026.12.16-beta.1",
   "generatedAt": "2026-12-16T06:25:44.987Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 527113,
   "packageBudgetBytes": 5242880,
