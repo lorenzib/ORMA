@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Chanteloube, Chorges, where the waymarked path starts": "Chanteloube, Chorges, dove parte il sentiero segnato",
-  "Route map of Devandines from Chanteloube: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chanteloube a Devandines: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise bay with moored sailing boats below pale, eroded hills": "Una baia turchese con barche a vela ormeggiate sotto colline chiare ed erose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Chanteloube (Chorges), at about 827 m. The yellow waymarks for the waymarked path start here.": "Parti da Chanteloube (Chorges), a circa 827 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Devandines. The path climbs about 100 m to Devandines, at about 928 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Devandines. Si sale di circa 100 m fino a Devandines, a circa 928 m. Torna per la stessa via.",
   "The waymarked path signs at Chanteloube; Devandines; back the same way.": "Segnavia del sentiero segnato a Chanteloube; Devandines; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lac de Serre-Ponçon at Chanteloube, near the walk": "Il lago di Serre-Ponçon a Chanteloube, vicino al percorso"
 });

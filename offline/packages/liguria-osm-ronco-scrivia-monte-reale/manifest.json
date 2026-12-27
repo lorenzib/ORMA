@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ronco-scrivia-monte-reale",
   "name": "Ronco Scrivia to Monte Reale",
-  "version": "2026.12.26-beta.3",
-  "generatedAt": "2026-12-26T13:25:13.418Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.4",
+  "generatedAt": "2026-12-27T17:49:36.388Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 504533,
   "packageBudgetBytes": 5242880,
@@ -37,7 +37,7 @@
     "strategy": "route-profile-v1",
     "pointCount": 15,
     "distanceKm": 5.7,
-    "ascentM": 542,
+    "ascentM": 572,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -209,7 +209,7 @@
       "label": "Ronco Scrivia to Monte Reale route",
       "url": "route.geojson",
       "bytes": 33005,
-      "sha256": "b4c453741b13ee35e76565abaeebd4ba2ce2167ad111e101d165535cf3e004b8"
+      "sha256": "a25b473dc75d6bc55696f39f85c29af6494ee3068e34246f9456fa8ca3ded541"
     },
     {
       "role": "footpath-network",
@@ -217,7 +217,7 @@
       "label": "Ronco Scrivia to Monte Reale routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86825,
-      "sha256": "c6025d69d26df385c327f63b287c252913cddbc5223d31a79b85d21faad6a3de"
+      "sha256": "1a4caaa0e4bddfa9693285b3892cb4d6edee97e2055a9332194c0867f5859a79"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Ronco Scrivia to Monte Reale stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 886,
-      "sha256": "c0151a7ca70b286a2f39808efbb4f99c9b48f720d665e1007ef126f9fd3b0ad5"
+      "sha256": "1e3d85bd9920b6bec24b2035a8c671fe5bac33345fd01210b779a64200ddb0d2"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Ronco Scrivia to Monte Reale safety information",
       "url": "safety.json",
       "bytes": 2044,
-      "sha256": "dbf270cc5fda506c3dac91c8ddf20782156bc3db12f43c5c444055103aff13e6"
+      "sha256": "74b39e4320864962ba3174ba66d8fb0571c093e6fa54a434c52a8678c04342f3"
     }
   ]
 }

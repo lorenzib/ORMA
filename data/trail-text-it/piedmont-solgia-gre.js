@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Solgia, Valle Cannobina, where waymarked path S01D starts": "Solgia, Valle Cannobina, dove parte il sentiero S01D",
-  "Route map of Grè from Solgia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Solgia a Grè: il tracciato e la salita, disegnati da ORMA",
+  "Two small villages on steep wooded slopes below a long mountain ridge": "Due piccoli paesi su ripidi versanti boscosi sotto una lunga cresta",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Solgia (Valle Cannobina), at about 497 m. The red and white signs for waymarked path S01D start here.": "Parti da Solgia (Valle Cannobina), a circa 497 m. Qui partono i segnavia bianco-rossi del sentiero S01D.",
   "Follow the signs for waymarked path S01D past Chiesa della Natività di Maria Vergine, La Valle and Chiesa di San Giuseppe to Grè. Come back the same way.": "Segui i segnavia del sentiero S01D passando per Chiesa della Natività di Maria Vergine, La Valle e Chiesa di San Giuseppe fino a Grè. Torna per la stessa via.",
   "Waymarked path S01D signs at Solgia; Chiesa della Natività di Maria Vergine; La Valle; Chiesa di San Giuseppe; Grè; back the same way.": "Segnavia del sentiero S01D a Solgia; Chiesa della Natività di Maria Vergine; La Valle; Chiesa di San Giuseppe; Grè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Falmenta and Crealla in the Valle Cannobina, near the walk": "Falmenta e Crealla in Valle Cannobina, vicino al percorso"
 });

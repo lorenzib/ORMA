@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-castellaro-monte-sette-fontane-loop",
   "name": "Monte Sette Fontane loop from Castellaro",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:10.727Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:49:54.025Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 399424,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Monte Sette Fontane loop from Castellaro routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 90544,
-      "sha256": "b76daaa642b606ab91f58f7f8900cc11e78f2e2162d315bd2231a5949a1fd4fb"
+      "sha256": "6a4c462b2c5b8591e5bbc1bfd2faee7a2c730d94810322147ee3ea58d05242c8"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Monte Sette Fontane loop from Castellaro safety information",
       "url": "safety.json",
       "bytes": 1988,
-      "sha256": "084d22e4111e1a414d1859974aa5e34b7517f6b28827516cb0838934bc19a6b3"
+      "sha256": "f74e4a64629ad6a998ed02e519b01717054a474faa58a2abd03a93387fa1d5b8"
     }
   ]
 }

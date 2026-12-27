@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Selvino, where path 536 starts": "Selvino, dove parte il sentiero 536",
-  "Route map of Selvino to Trevasco (Nembro): its line and its climb, drawn by ORMA": "Mappa del percorso Da Selvino a Trevasco (Nembro): il tracciato e la salita, disegnati da ORMA",
+  "Rows of houses among woods and a meadow below a long mountain": "File di case tra boschi e un prato sotto una lunga montagna",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Selvino. Path 536 starts here: follow its red and white waymarks.": "Parti da Selvino. Il sentiero 536 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 536 to Trevasco (Nembro). Come back the same way.": "Segui i segnavia del sentiero 536 fino a Trevasco (Nembro). Torna per la stessa via.",
   "Path 536 waymarks from Selvino; Trevasco (Nembro); back the same way.": "Segnavia del sentiero 536 da Selvino; Trevasco (Nembro); ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Selvino below Monte Poieto, near the walk": "Selvino sotto il Monte Poieto, vicino al percorso"
 });

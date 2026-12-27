@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Villetta Barrea": "Il parcheggio di Villetta Barrea",
-  "Route map of Pian del Molino from Villetta Barrea: its line and its climb, drawn by ORMA": "Mappa del percorso Pian del Molino da Villetta Barrea: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise lake with wooded banks below a bare grey mountain": "Un lago turchese con rive boscose sotto una montagna grigia e spoglia",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Villetta Barrea (about 986 m), where CAI path H3 begins.": "Parti dal parcheggio di Villetta Barrea (circa 986 m), dove inizia il sentiero CAI H3.",
   "Follow the red and white signs for CAI path H3 towards Pian del Molino. It reaches Pian del Molino (about 1,043 m) after 2.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI H3 in direzione del Pian del Molino. Arriva al Pian del Molino (circa 1.043 m) dopo 2,2 km. Torna per la stessa via.",
   "CAI H3 signs from Villetta Barrea; on to Pian del Molino; back the same way.": "Segnavia CAI H3 da Villetta Barrea; fino al Pian del Molino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Barrea at Villetta Barrea, near the walk": "Il Lago di Barrea a Villetta Barrea, vicino al percorso"
 });

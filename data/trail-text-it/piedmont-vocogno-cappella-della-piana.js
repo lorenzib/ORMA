@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Vocogno, Craveggia, where waymarked path M27 starts": "Vocogno, Craveggia, dove parte il sentiero M27",
-  "Route map of Cappella della Piana from Vocogno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vocogno alla Cappella della Piana: il tracciato e la salita, disegnati da ORMA",
+  "A mountain village with a bell tower under an orange sky, with a snowy ridge behind": "Un paese di montagna con un campanile sotto un cielo arancione, con una cresta innevata dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vocogno (Craveggia), at about 900 m; there is a car park. The red and white signs for waymarked path M27 start here.": "Parti da Vocogno (Craveggia), a circa 900 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero M27.",
   "Follow the signs for waymarked path M27 to Cappella della Piana. Come back the same way.": "Segui i segnavia del sentiero M27 fino alla Cappella della Piana. Torna per la stessa via.",
   "Waymarked path M27 signs at Vocogno; Cappella della Piana; back the same way.": "Segnavia del sentiero M27 a Vocogno; Cappella della Piana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vocogno and its church at dusk, near the walk": "Vocogno e la sua chiesa al tramonto, vicino al percorso"
 });

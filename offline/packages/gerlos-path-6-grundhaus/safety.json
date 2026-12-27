@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gerlos-path-6-grundhaus",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.6,
+    "ascentM": 475,
+    "highestPointM": 1686,
+    "expectedDuration": "4 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 47.210784,
+    "lng": 12.003388,
+    "label": "Tagesparkplatz Jausenstation Wimmertal at Wimmertal"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "Cows may graze around Wimmertalalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grundhaus from Wimmertal": "Grundhaus da Wimmertal",
+    "Tagesparkplatz Jausenstation Wimmertal at Wimmertal": "Tagesparkplatz Jausenstation Wimmertal a Wimmertal",
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Cows may graze around Wimmertalalm in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno a Wimmertalalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

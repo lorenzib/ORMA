@@ -4,7 +4,7 @@
   "name": "CAI path 449 along the Boite from the Lago de Pianozes to Socol",
   "version": "2026.12.15-beta.1",
   "generatedAt": "2026-12-15T18:14:02.333Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 390312,
   "packageBudgetBytes": 5242880,

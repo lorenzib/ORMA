@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 514 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 514 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Campitella, where CAI path 125A begins": "Campitella, dove inizia il sentiero CAI 125A",
-  "Route map of Sant'Amanzio from Campitella: its line and its climb, drawn by ORMA": "Mappa del percorso Sant'Amanzio da Campitella: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses on the edge of tall rounded rocks, above a green ravine": "Case di pietra sul bordo di alte rocce arrotondate, sopra un vallone verde",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Campitella (about 270 m), where CAI path 125A begins by the road; park with care where parking is allowed.": "Parti da Campitella (circa 270 m), dove il sentiero CAI 125A inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 125A towards Sant'Amanzio. On the way the path passes San Michele Arcangelo after about 0.3 km and Cimitero comunale di Vitorchiano after about 1.6 km. It reaches Sant'Amanzio (about 293 m) after 2.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 125A in direzione Sant'Amanzio. Lungo il percorso il sentiero passa per San Michele Arcangelo dopo circa 0,3 km e per il Cimitero comunale di Vitorchiano dopo circa 1,6 km. Arriva a Sant'Amanzio (circa 293 m) dopo 2,2 km. Torna per la stessa via.",
   "CAI 125A signs from Campitella; past San Michele Arcangelo; past Cimitero comunale di Vitorchiano; on to Sant'Amanzio; back the same way.": "Segnavia CAI 125A da Campitella; oltre San Michele Arcangelo; oltre il Cimitero comunale di Vitorchiano; fino a Sant'Amanzio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vitorchiano, near the walk": "Vitorchiano, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Mornico, Bellano, where waymarked path 679C starts": "Mornico, Bellano, dove parte il sentiero 679C",
-  "Route map of Alpe Set from Mornico: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mornico all’Alpe Set: il tracciato e la salita, disegnati da ORMA",
+  "A small village with a bell tower in the middle of wide bare woods": "Un piccolo paese con un campanile in mezzo ad ampi boschi spogli",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Mornico (Bellano), at about 981 m. The red and white signs for waymarked path 679C start here.": "Parti da Mornico (Bellano), a circa 981 m. Qui partono i segnavia bianco-rossi del sentiero 679C.",
   "Follow the signs for waymarked path 679C past Monte Tedoldo Vecchio to Alpe Set. Come back the same way.": "Segui i segnavia del sentiero 679C passando per Monte Tedoldo Vecchio fino all’Alpe Set. Torna per la stessa via.",
   "Waymarked path 679C signs at Mornico; Monte Tedoldo Vecchio; Alpe Set; back the same way.": "Segnavia del sentiero 679C a Mornico; Monte Tedoldo Vecchio; Alpe Set; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sanico on its wooded slope, near the walk": "Sanico sul suo versante boscoso, vicino al percorso"
 });

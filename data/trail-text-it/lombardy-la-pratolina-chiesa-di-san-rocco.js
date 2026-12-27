@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 170 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 170 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "La Pratolina, Mezzoldo, where the waymarked path starts": "La Pratolina, Mezzoldo, dove parte il sentiero segnato",
-  "Route map of Chiesa di San Rocco from La Pratolina: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Pratolina alla Chiesa di San Rocco: il tracciato e la salita, disegnati da ORMA",
+  "A small village with grey roofs beside green orchards, below wooded slopes": "Un piccolo paese dai tetti grigi accanto a frutteti verdi, sotto versanti boscosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Pratolina (Mezzoldo), at about 768 m. The red and white signs for the waymarked path start here.": "Parti da La Pratolina (Mezzoldo), a circa 768 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path to Chiesa di San Rocco. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Chiesa di San Rocco. Torna per la stessa via.",
   "The waymarked path signs at La Pratolina; Chiesa di San Rocco; back the same way.": "Segnavia del sentiero segnato a La Pratolina; Chiesa di San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Piazzolo among orchards and woods, near the walk": "Piazzolo tra frutteti e boschi, vicino al percorso"
 });

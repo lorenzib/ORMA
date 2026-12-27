@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Pra' Baster, Introbio, where CAI path 25 starts": "Pra' Baster, Introbio, dove parte il sentiero CAI 25",
-  "Route map of Alpe Tee from Pra' Baster: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pra' Baster all’Alpe Tee: il tracciato e la salita, disegnati da ORMA",
+  "Houses and dark trees beside a green meadow, with wooded mountains behind": "Case e alberi scuri accanto a un prato verde, con montagne boscose dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pra' Baster (Introbio), at about 618 m; there is a car park. The red and white signs for CAI path 25 start here.": "Parti dal Pra' Baster (Introbio), a circa 618 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 25.",
   "Follow the signs for CAI path 25 past Costa di San Martino, Baite Serra and Pineta di Mezzacca to Alpe Tee. Come back the same way.": "Segui i segnavia del sentiero CAI 25 passando per Costa di San Martino, Baite Serra e Pineta di Mezzacca fino all’Alpe Tee. Torna per la stessa via.",
   "CAI path 25 signs at Pra' Baster; Costa di San Martino; Baite Serra; Pineta di Mezzacca; Alpe Tee; back the same way.": "Segnavia del sentiero CAI 25 al Pra' Baster; Costa di San Martino; Baite Serra; Pineta di Mezzacca; Alpe Tee; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Introbio in spring, near the walk": "Introbio in primavera, vicino al percorso"
 });

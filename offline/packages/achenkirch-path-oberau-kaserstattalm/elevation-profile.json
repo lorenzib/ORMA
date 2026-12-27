@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "achenkirch-path-oberau-kaserstattalm",
+  "distanceKm": 10.6,
+  "ascentM": 454,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 973
+    },
+    {
+      "km": 0.8,
+      "elev": 986
+    },
+    {
+      "km": 1.6,
+      "elev": 1020
+    },
+    {
+      "km": 2.5,
+      "elev": 1064
+    },
+    {
+      "km": 3.2,
+      "elev": 1169
+    },
+    {
+      "km": 4,
+      "elev": 1274
+    },
+    {
+      "km": 4.9,
+      "elev": 1387
+    },
+    {
+      "km": 5.3,
+      "elev": 1437
+    },
+    {
+      "km": 5.5,
+      "elev": 1411
+    },
+    {
+      "km": 6.3,
+      "elev": 1294
+    },
+    {
+      "km": 7.1,
+      "elev": 1211
+    },
+    {
+      "km": 8,
+      "elev": 1079
+    },
+    {
+      "km": 8.8,
+      "elev": 1022
+    },
+    {
+      "km": 9.5,
+      "elev": 993
+    },
+    {
+      "km": 10.4,
+      "elev": 984
+    },
+    {
+      "km": 10.6,
+      "elev": 973
+    }
+  ]
+}

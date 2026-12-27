@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-63-halsalm",
+  "distanceKm": 6.4,
+  "ascentM": 430,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 799
+    },
+    {
+      "km": 0.5,
+      "elev": 809
+    },
+    {
+      "km": 1,
+      "elev": 855
+    },
+    {
+      "km": 1.5,
+      "elev": 956
+    },
+    {
+      "km": 1.9,
+      "elev": 1050
+    },
+    {
+      "km": 2.4,
+      "elev": 1127
+    },
+    {
+      "km": 2.9,
+      "elev": 1210
+    },
+    {
+      "km": 3.1,
+      "elev": 1228
+    },
+    {
+      "km": 3.4,
+      "elev": 1209
+    },
+    {
+      "km": 3.9,
+      "elev": 1135
+    },
+    {
+      "km": 4.4,
+      "elev": 1042
+    },
+    {
+      "km": 4.8,
+      "elev": 935
+    },
+    {
+      "km": 5.3,
+      "elev": 828
+    },
+    {
+      "km": 5.7,
+      "elev": 790
+    },
+    {
+      "km": 5.8,
+      "elev": 793
+    },
+    {
+      "km": 6.3,
+      "elev": 800
+    },
+    {
+      "km": 6.4,
+      "elev": 799
+    }
+  ]
+}

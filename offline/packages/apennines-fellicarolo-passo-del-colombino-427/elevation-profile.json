@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-fellicarolo-passo-del-colombino-427",
+  "distanceKm": 9.4,
+  "ascentM": 671,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 915
+    },
+    {
+      "km": 0.4,
+      "elev": 907
+    },
+    {
+      "km": 0.7,
+      "elev": 929
+    },
+    {
+      "km": 1.5,
+      "elev": 1036
+    },
+    {
+      "km": 2.2,
+      "elev": 1122
+    },
+    {
+      "km": 2.9,
+      "elev": 1257
+    },
+    {
+      "km": 3.6,
+      "elev": 1377
+    },
+    {
+      "km": 4.3,
+      "elev": 1443
+    },
+    {
+      "km": 4.7,
+      "elev": 1511
+    },
+    {
+      "km": 5,
+      "elev": 1457
+    },
+    {
+      "km": 5.7,
+      "elev": 1387
+    },
+    {
+      "km": 6.4,
+      "elev": 1283
+    },
+    {
+      "km": 7.2,
+      "elev": 1131
+    },
+    {
+      "km": 7.9,
+      "elev": 1052
+    },
+    {
+      "km": 8.6,
+      "elev": 936
+    },
+    {
+      "km": 9.3,
+      "elev": 911
+    },
+    {
+      "km": 9.4,
+      "elev": 915
+    }
+  ]
+}

@@ -12,5 +12,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Alpe Loro Inf. (Antrona Schieranco), at about 1,350 m. The red and white signs for waymarked path C34 start here.": "Parti dall’Alpe Loro Inf. (Antrona Schieranco), a circa 1.350 m. Qui partono i segnavia bianco-rossi del sentiero C34.",
   "Follow the signs for waymarked path C34 past Cascata di Banella, Alpe Curzùt and Alpe Banella to Alpe Scarone. Come back the same way.": "Segui i segnavia del sentiero C34 passando per Cascata di Banella, Alpe Curzùt e Alpe Banella fino all’Alpe Scarone. Torna per la stessa via.",
   "Waymarked path C34 signs at Alpe Loro Inf.; Cascata di Banella; Alpe Curzùt; Alpe Banella; Alpe Scarone; back the same way.": "Segnavia del sentiero C34 all’Alpe Loro Inf.; Cascata di Banella; Alpe Curzùt; Alpe Banella; Alpe Scarone; ritorno per la stessa via.",
-  "The Lago di Antrona seen from the Campliccioli dam, near the walk": "Il lago di Antrona visto dalla diga di Campliccioli, vicino al percorso"
+  "The Lago di Antrona seen from the Campliccioli dam, near the walk": "Il Lago di Antrona visto dalla diga di Campliccioli, vicino al percorso"
 });

@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 190 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 190 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Prabernardo, Antrona Schieranco, where waymarked path SI starts": "Prabernardo, Antrona Schieranco, dove parte il sentiero SI",
-  "Route map of Rifugio Città di Novara from Prabernardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prabernardo al Rifugio Città di Novara: il tracciato e la salita, disegnati da ORMA",
+  "A thick, gnarled old trunk with fresh green leaves in a light wood": "Un vecchio tronco grosso e nodoso con foglie verdi in un bosco luminoso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Prabernardo (Antrona Schieranco), at about 700 m; there is a car park. The red and white signs for waymarked path SI start here.": "Parti da Prabernardo (Antrona Schieranco), a circa 700 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Prabernardo, Cappella di San Giovanni Battista, Chiesa parrocchiale di San Lorenzo and Alpi di Campo to Rifugio Città di Novara. Come back the same way.": "Segui i segnavia del sentiero SI passando per Prabernardo, Cappella di San Giovanni Battista, Chiesa parrocchiale di San Lorenzo e Alpi di Campo fino al Rifugio Città di Novara. Torna per la stessa via.",
   "Waymarked path SI signs at Prabernardo; Prabernardo; Cappella di San Giovanni Battista; Chiesa parrocchiale di San Lorenzo; Alpi di Campo; Rifugio Città di Novara; back the same way.": "Segnavia del sentiero SI a Prabernardo; Prabernardo; Cappella di San Giovanni Battista; Chiesa parrocchiale di San Lorenzo; Alpi di Campo; Rifugio Città di Novara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An ancient chestnut tree at Rovesca, near the walk": "Un castagno secolare a Rovesca, vicino al percorso"
 });

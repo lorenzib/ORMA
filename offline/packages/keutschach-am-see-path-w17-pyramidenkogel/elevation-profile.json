@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "keutschach-am-see-path-w17-pyramidenkogel",
+  "distanceKm": 10.7,
+  "ascentM": 424,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 444
+    },
+    {
+      "km": 0.8,
+      "elev": 503
+    },
+    {
+      "km": 1.6,
+      "elev": 544
+    },
+    {
+      "km": 2.5,
+      "elev": 621
+    },
+    {
+      "km": 3.3,
+      "elev": 676
+    },
+    {
+      "km": 4.1,
+      "elev": 738
+    },
+    {
+      "km": 4.7,
+      "elev": 795
+    },
+    {
+      "km": 5.4,
+      "elev": 847
+    },
+    {
+      "km": 5.6,
+      "elev": 835
+    },
+    {
+      "km": 6.4,
+      "elev": 760
+    },
+    {
+      "km": 7.2,
+      "elev": 692
+    },
+    {
+      "km": 8,
+      "elev": 645
+    },
+    {
+      "km": 8.8,
+      "elev": 563
+    },
+    {
+      "km": 9.6,
+      "elev": 521
+    },
+    {
+      "km": 10.5,
+      "elev": 448
+    },
+    {
+      "km": 10.7,
+      "elev": 444
+    }
+  ]
+}

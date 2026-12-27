@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rimbocchi-la-verna-053",
+  "distanceKm": 11.2,
+  "ascentM": 713,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 541
+    },
+    {
+      "km": 0.9,
+      "elev": 673
+    },
+    {
+      "km": 1.7,
+      "elev": 893
+    },
+    {
+      "km": 2.6,
+      "elev": 1010
+    },
+    {
+      "km": 3.4,
+      "elev": 986
+    },
+    {
+      "km": 4.3,
+      "elev": 1089
+    },
+    {
+      "km": 5.1,
+      "elev": 1141
+    },
+    {
+      "km": 5.8,
+      "elev": 1122
+    },
+    {
+      "km": 6.1,
+      "elev": 1144
+    },
+    {
+      "km": 6.7,
+      "elev": 1077
+    },
+    {
+      "km": 7.5,
+      "elev": 1014
+    },
+    {
+      "km": 8.4,
+      "elev": 1003
+    },
+    {
+      "km": 9.2,
+      "elev": 916
+    },
+    {
+      "km": 10.1,
+      "elev": 769
+    },
+    {
+      "km": 10.9,
+      "elev": 573
+    },
+    {
+      "km": 11.2,
+      "elev": 541
+    }
+  ]
+}

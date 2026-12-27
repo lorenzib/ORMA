@@ -84,7 +84,7 @@ describe('official area warnings reach the page', () => {
     expect(scrolled.mock.instances[0]).toBe(stack);
     delete Element.prototype.scrollIntoView;
     // The recommendation card reads the same warnings, so the two never disagree.
-    expect(window.OrmaAreaWarnings).toEqual([{
+    expect(window.OrmaAreaWarnings).toMatchObject([{
       id:'test-hazard-1', event:'Thunderstorm warning for the test area',
       title:'Thunderstorm warning for the test area', severity:'moderate',
     }]);

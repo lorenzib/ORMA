@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 20 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ca' Fracia, Teglio, where waymarked path 391 starts": "Ca' Fracia, Teglio, dove parte il sentiero 391",
-  "Route map of Teglio from Ca' Fracia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ca' Fracia a Teglio: il tracciato e la salita, disegnati da ORMA",
+  "A village below a wooded hill with a tower, in front of high blue mountains": "Un paese sotto una collina boscosa con una torre, davanti ad alte montagne azzurre",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ca' Fracia (Teglio), at about 543 m. The red and white signs for waymarked path 391 start here.": "Parti da Ca' Fracia (Teglio), a circa 543 m. Qui partono i segnavia bianco-rossi del sentiero 391.",
   "Follow the signs for waymarked path 391 past San Giovanni, Chiesa di San Giovanni and Scranzi to Teglio. Come back the same way.": "Segui i segnavia del sentiero 391 passando per San Giovanni, Chiesa di San Giovanni e Scranzi fino a Teglio. Torna per la stessa via.",
   "Waymarked path 391 signs at Ca' Fracia; San Giovanni; Chiesa di San Giovanni; Scranzi; Teglio; back the same way.": "Segnavia del sentiero 391 a Ca' Fracia; San Giovanni; Chiesa di San Giovanni; Scranzi; Teglio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Teglio and its tower by day, near the walk": "Teglio e la sua torre di giorno, vicino al percorso"
 });

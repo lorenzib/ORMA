@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Cornale, Pradalunga, where waymarked path 539 starts": "Cornale, Pradalunga, dove parte il sentiero 539",
-  "Route map of Mesolt from Cornale: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cornale a Mesolt: il tracciato e la salita, disegnati da ORMA",
+  "A grassy hollow with a wooden fence between wooded hills, with mountains behind": "Una conca erbosa con una staccionata in legno tra colline boscose, con montagne dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Cornale (Pradalunga), at about 336 m. The red and white signs for waymarked path 539 start here.": "Parti da Cornale (Pradalunga), a circa 336 m. Qui partono i segnavia bianco-rossi del sentiero 539.",
   "Follow the signs for waymarked path 539 past Chiesa dei Santi Fermo e Rustico and Prati alti to Mesolt. Come back the same way.": "Segui i segnavia del sentiero 539 passando per Chiesa dei Santi Fermo e Rustico e Prati alti fino a Mesolt. Torna per la stessa via.",
   "Waymarked path 539 signs at Cornale; Chiesa dei Santi Fermo e Rustico; Prati alti; Mesolt; back the same way.": "Segnavia del sentiero 539 a Cornale; Chiesa dei Santi Fermo e Rustico; Prati alti; Mesolt; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Val d’Opel in Pradalunga, near the walk": "La Val d’Opel a Pradalunga, vicino al percorso"
 });

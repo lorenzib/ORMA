@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brannenburg-path-7-kirchbach",
+  "distanceKm": 5.1,
+  "ascentM": 380,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 643
+    },
+    {
+      "km": 0.4,
+      "elev": 696
+    },
+    {
+      "km": 0.8,
+      "elev": 779
+    },
+    {
+      "km": 0.9,
+      "elev": 800
+    },
+    {
+      "km": 1.2,
+      "elev": 760
+    },
+    {
+      "km": 1.6,
+      "elev": 697
+    },
+    {
+      "km": 2,
+      "elev": 628
+    },
+    {
+      "km": 2.3,
+      "elev": 584
+    },
+    {
+      "km": 2.5,
+      "elev": 570
+    },
+    {
+      "km": 2.7,
+      "elev": 575
+    },
+    {
+      "km": 3,
+      "elev": 620
+    },
+    {
+      "km": 3.4,
+      "elev": 680
+    },
+    {
+      "km": 3.8,
+      "elev": 742
+    },
+    {
+      "km": 4.2,
+      "elev": 793
+    },
+    {
+      "km": 4.6,
+      "elev": 711
+    },
+    {
+      "km": 5,
+      "elev": 653
+    },
+    {
+      "km": 5.1,
+      "elev": 643
+    }
+  ]
+}

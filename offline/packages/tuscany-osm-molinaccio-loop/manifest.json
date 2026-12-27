@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-molinaccio-loop",
   "name": "Molinaccio loop",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:11.445Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.27-beta.3",
+  "generatedAt": "2026-12-27T17:50:23.402Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 586821,
   "packageBudgetBytes": 5242880,
@@ -217,7 +217,7 @@
       "label": "Molinaccio loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 150647,
-      "sha256": "f0219ee0ab9409012763492a3948f2569cac9731a4bd8cf8485d0e5f2cc96123"
+      "sha256": "b76ed3a16323522d57702ee2bf173e546eb72537073cfd1cff346d2e545ff2bc"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Molinaccio loop safety information",
       "url": "safety.json",
       "bytes": 2008,
-      "sha256": "5ae40ec1db8fd75eff2e1fb87c06ccb3315e0f52168b6d629ebc39aa3327ad82"
+      "sha256": "84f3952b5ebc0fe697e09378c34ac3a9369f47fe1a24afe008f088b1ab263ed3"
     }
   ]
 }

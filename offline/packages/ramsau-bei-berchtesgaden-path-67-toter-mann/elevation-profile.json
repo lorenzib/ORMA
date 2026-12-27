@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-67-toter-mann",
+  "distanceKm": 12.9,
+  "ascentM": 758,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 637
+    },
+    {
+      "km": 1,
+      "elev": 759
+    },
+    {
+      "km": 2,
+      "elev": 847
+    },
+    {
+      "km": 2.9,
+      "elev": 1047
+    },
+    {
+      "km": 3.9,
+      "elev": 1132
+    },
+    {
+      "km": 4.9,
+      "elev": 1207
+    },
+    {
+      "km": 6,
+      "elev": 1340
+    },
+    {
+      "km": 6.4,
+      "elev": 1372
+    },
+    {
+      "km": 6.7,
+      "elev": 1354
+    },
+    {
+      "km": 7.7,
+      "elev": 1239
+    },
+    {
+      "km": 8.6,
+      "elev": 1167
+    },
+    {
+      "km": 9.6,
+      "elev": 1095
+    },
+    {
+      "km": 10.6,
+      "elev": 940
+    },
+    {
+      "km": 11.6,
+      "elev": 752
+    },
+    {
+      "km": 12.6,
+      "elev": 652
+    },
+    {
+      "km": 12.9,
+      "elev": 637
+    }
+  ]
+}

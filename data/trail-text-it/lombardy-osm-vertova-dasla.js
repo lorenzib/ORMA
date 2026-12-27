@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Madonnina di Filanda, where path 528 starts": "Madonnina di Filanda, dove parte il sentiero 528",
-  "Route map of Madonnina di Filanda to Dasla: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Madonnina di Filanda a Dasla: il tracciato e la salita, disegnati da ORMA",
+  "Clear water beside a cobbled track through a green wood": "Acqua limpida accanto a una strada acciottolata in un bosco verde",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Madonnina di Filanda. Path 528 starts here: follow its red and white waymarks.": "Parti da Madonnina di Filanda. Il sentiero 528 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 528 to Dasla. Come back the same way.": "Segui i segnavia del sentiero 528 fino a Dasla. Torna per la stessa via.",
   "Path 528 waymarks from Madonnina di Filanda; Dasla; back the same way.": "Segnavia del sentiero 528 da Madonnina di Filanda; Dasla; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stream in the Val Vertova, near the walk": "Il torrente in Val Vertova, vicino al percorso"
 });

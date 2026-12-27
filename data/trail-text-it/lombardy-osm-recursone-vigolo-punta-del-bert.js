@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Recursone (Vigolo), where path 724 starts": "Recursone (Vigolo), dove parte il sentiero 724",
-  "Route map of Recursone (Vigolo) to Punta del Bert: its line and its climb, drawn by ORMA": "Mappa del percorso Da Recursone (Vigolo) alla Punta del Bert: il tracciato e la salita, disegnati da ORMA",
+  "A yellow church with a bell tower on a wooded rise under a blue sky": "Una chiesa gialla con campanile su un’altura boscosa sotto un cielo azzurro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Recursone (Vigolo). Path 724 starts here: follow its red and white waymarks.": "Parti da Recursone (Vigolo). Il sentiero 724 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 724 to Punta del Bert. Come back the same way.": "Segui i segnavia del sentiero 724 fino alla Punta del Bert. Torna per la stessa via.",
   "Path 724 waymarks from Recursone (Vigolo); Punta del Bert; back the same way.": "Segnavia del sentiero 724 da Recursone (Vigolo); Punta del Bert; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of the Madonna di Loreto in Vigolo, near the walk": "La chiesa della Madonna di Loreto a Vigolo, vicino al percorso"
 });

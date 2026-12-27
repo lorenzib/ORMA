@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 10 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 10 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Spinone al Lago, where CAI path 605 starts": "Spinone al Lago, dove parte il sentiero CAI 605",
-  "Route map of Santuario di Santa Maria Assunta loop from Spinone al Lago: its line and its climb, drawn by ORMA": "Mappa del percorso Anello da Spinone al Lago per Santuario di Santa Maria Assunta: il tracciato e la salita, disegnati da ORMA",
+  "A calm green lake between two tree trunks, with a village on the far shore": "Un lago verde e calmo tra due tronchi, con un paese sulla riva opposta",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Spinone al Lago, at about 357 m. The red and white signs for CAI path 605 start here.": "Parti da Spinone al Lago, a circa 357 m. Qui partono i segnavia bianco-rossi del sentiero CAI 605.",
   "Follow the signs for CAI path 605 across open slopes and pastures, past Santuario di Santa Maria Assunta and Chiesa di San Rocco, and round back to Spinone al Lago.": "Segui i segnavia del sentiero CAI 605 su pendii aperti e pascoli, passando per Santuario di Santa Maria Assunta e Chiesa di San Rocco, e torna a Spinone al Lago.",
   "CAI path 605 signs at Spinone al Lago; Santuario di Santa Maria Assunta; Chiesa di San Rocco; back to Spinone al Lago.": "Segnavia del sentiero CAI 605 a Spinone al Lago; Santuario di Santa Maria Assunta; Chiesa di San Rocco; ritorno a Spinone al Lago.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago d’Endine seen from Spinone al Lago, near the walk": "Il Lago d’Endine visto da Spinone al Lago, vicino al percorso"
 });

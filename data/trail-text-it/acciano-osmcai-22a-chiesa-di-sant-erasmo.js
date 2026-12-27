@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
   "Roccapreturo, where CAI path 22A begins": "Roccapreturo, dove inizia il sentiero CAI 22A",
-  "Route map of Chiesa di Sant'Erasmo from Roccapreturo: its line and its climb, drawn by ORMA": "Mappa del percorso Chiesa di Sant'Erasmo da Roccapreturo: il tracciato e la salita, disegnati da ORMA",
+  "A square stone tower on a rocky slope with dry grass": "Una torre quadrata di pietra su un pendio roccioso con erba secca",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at Roccapreturo (about 740 m), where CAI path 22A begins by the road; park with care where parking is allowed.": "Parti da Roccapreturo (circa 740 m), dove il sentiero CAI 22A inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 22A towards Chiesa di Sant'Erasmo. It reaches Chiesa di Sant'Erasmo (about 1,153 m) after 2.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 22A in direzione della Chiesa di Sant'Erasmo. Arriva alla Chiesa di Sant'Erasmo (circa 1.153 m) dopo 2,8 km. Torna per la stessa via.",
   "CAI 22A signs from Roccapreturo; on to Chiesa di Sant'Erasmo; back the same way.": "Segnavia CAI 22A da Roccapreturo; fino alla Chiesa di Sant'Erasmo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The medieval tower of Roccapreturo, near the walk": "La torre medievale di Roccapreturo, vicino al percorso"
 });

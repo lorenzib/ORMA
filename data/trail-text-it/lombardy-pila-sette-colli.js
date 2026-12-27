@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Pila, Bossico, where waymarked path Q05 starts": "Pila, Bossico, dove parte il sentiero Q05",
-  "Route map of Sette Colli from Pila: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pila a Sette Colli: il tracciato e la salita, disegnati da ORMA",
+  "A long blue lake between steep mountains, seen over green meadows": "Un lungo lago blu tra montagne ripide, visto oltre prati verdi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pila (Bossico), at about 899 m; there is a car park. The red and white signs for waymarked path Q05 start here.": "Parti da Pila (Bossico), a circa 899 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero Q05.",
   "Follow the signs for waymarked path Q05 to Sette Colli. Come back the same way.": "Segui i segnavia del sentiero Q05 fino a Sette Colli. Torna per la stessa via.",
   "Waymarked path Q05 signs at Pila; Sette Colli; back the same way.": "Segnavia del sentiero Q05 a Pila; Sette Colli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Iseo seen from Bossico, near the walk": "Il Lago d’Iseo visto da Bossico, vicino al percorso"
 });

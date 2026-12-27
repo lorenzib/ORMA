@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-minceto-monte-reale",
+  "distanceKm": 3.7,
+  "ascentM": 236,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 654
+    },
+    {
+      "km": 0.3,
+      "elev": 677
+    },
+    {
+      "km": 0.6,
+      "elev": 665
+    },
+    {
+      "km": 0.9,
+      "elev": 671
+    },
+    {
+      "km": 1.1,
+      "elev": 713
+    },
+    {
+      "km": 1.4,
+      "elev": 790
+    },
+    {
+      "km": 1.7,
+      "elev": 853
+    },
+    {
+      "km": 1.9,
+      "elev": 845
+    },
+    {
+      "km": 2.2,
+      "elev": 819
+    },
+    {
+      "km": 2.5,
+      "elev": 722
+    },
+    {
+      "km": 2.8,
+      "elev": 669
+    },
+    {
+      "km": 3,
+      "elev": 668
+    },
+    {
+      "km": 3.3,
+      "elev": 690
+    },
+    {
+      "km": 3.4,
+      "elev": 653
+    },
+    {
+      "km": 3.6,
+      "elev": 666
+    },
+    {
+      "km": 3.7,
+      "elev": 654
+    }
+  ]
+}

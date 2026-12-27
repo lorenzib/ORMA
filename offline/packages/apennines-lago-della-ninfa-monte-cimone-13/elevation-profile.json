@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-lago-della-ninfa-monte-cimone-13",
+  "distanceKm": 7.5,
+  "ascentM": 655,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1518
+    },
+    {
+      "km": 0.6,
+      "elev": 1570
+    },
+    {
+      "km": 1.2,
+      "elev": 1613
+    },
+    {
+      "km": 1.7,
+      "elev": 1640
+    },
+    {
+      "km": 2.3,
+      "elev": 1747
+    },
+    {
+      "km": 2.8,
+      "elev": 1873
+    },
+    {
+      "km": 3.4,
+      "elev": 2051
+    },
+    {
+      "km": 3.7,
+      "elev": 2134
+    },
+    {
+      "km": 3.9,
+      "elev": 2112
+    },
+    {
+      "km": 4.5,
+      "elev": 1937
+    },
+    {
+      "km": 5,
+      "elev": 1777
+    },
+    {
+      "km": 5.6,
+      "elev": 1659
+    },
+    {
+      "km": 6.2,
+      "elev": 1640
+    },
+    {
+      "km": 6.8,
+      "elev": 1581
+    },
+    {
+      "km": 7.3,
+      "elev": 1537
+    },
+    {
+      "km": 7.5,
+      "elev": 1518
+    }
+  ]
+}

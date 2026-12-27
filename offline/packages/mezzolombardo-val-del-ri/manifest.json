@@ -4,7 +4,7 @@
   "name": "SAT 602B up the Val del Ri, from Mezzolombardo towards Fai della Paganella",
   "version": "2026.12.09-beta.2",
   "generatedAt": "2026-12-09T04:49:26.933Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 762002,
   "packageBudgetBytes": 5242880,

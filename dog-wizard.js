@@ -168,12 +168,15 @@
     ['overweight', tx('Overweight')],
     ['heat', tx('Struggles in heat, flat-nosed')],
     ['vision', tx('Poor sight or hearing')],
+    ['breathing', tx('Breathing condition')],
+    ['underweight', tx('Underweight')],
   ];
   var CONDITION_LABELS = {
     joints: tx('Joints or hips'), back: tx('Back or discs'),
     heat: tx('Struggles in heat, flat-nosed'), cardiac: tx('Heart condition'),
     recovering: tx('Recovering from injury or surgery'), vision: tx('Poor sight or hearing'),
     overweight: tx('Overweight'),
+    breathing: tx('Breathing condition'), underweight: tx('Underweight'),
   };
 
   function esc(str) {
