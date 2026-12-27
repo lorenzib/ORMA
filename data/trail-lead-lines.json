@@ -113,6 +113,10 @@
    "title": "On a lead",
    "text": "On any pasture where animals are grazing: Bern law."
   },
+  "barme-moor-all-year-villages-near-livestock": {
+   "title": "On a lead",
+   "text": "Across the Barme moor, all year; elsewhere beside busy roads and near livestock: reserve rule and Valais law."
+  },
   "built-up-areas-commune": {
    "title": "On a lead",
    "text": "In the built-up areas: commune rule."
@@ -165,6 +169,14 @@
    "title": "On a lead",
    "text": "In the Estérel park, which is most of the walk: park rule, all year."
   },
+  "forest-from-1-april-15-july-fribourg-law": {
+   "title": "On a lead",
+   "text": "In the forest from 1 April to 15 July: Fribourg law."
+  },
+  "forest-from-1-april-15-july-gypsera-all-year": {
+   "title": "On a lead",
+   "text": "In the forest from 1 April to 15 July: Fribourg law. At the Gypsera bathing area, all year."
+  },
   "forest-pastures-near-any-herd-commune": {
    "title": "On a lead",
    "text": "In the forest, on the pastures and near any herd: commune rule."
@@ -181,9 +193,17 @@
    "title": "On a lead",
    "text": "In the Gorges du Caramy: park rule."
   },
+  "grand-muveran-bex-all-year-forest-from-1-april-15-july": {
+   "title": "On a lead",
+   "text": "In the Grand Muveran reserve and the commune of Bex, all year; in and along other forest from 1 April to 15 July, and near livestock all year: federal, commune and Vaud rules."
+  },
   "haldimattstock-zones": {
    "title": "On a lead",
    "text": "In the nature protection zones and near people and herds all year; in the wildlife zones from 1 December to 15 July; in and along the forest from mid-March to the end of June."
+  },
+  "hopschusee-visperterminen-all-year-near-livestock": {
+   "title": "On a lead",
+   "text": "By the Hopschusee moor and in the commune of Visperterminen, all year; elsewhere near livestock: local rules and Valais law."
   },
   "inside-esterel-park-park-all-year": {
    "title": "On a lead",
@@ -200,6 +220,10 @@
   "lawns-by-lake-no-swimming-commune": {
    "title": "On a lead",
    "text": "On the lawns by the lake, and no swimming: commune rule."
+  },
+  "mauvoisin-reserve-all-year-near-livestock": {
+   "title": "On a lead",
+   "text": "In the Mauvoisin reserve, most of the walk, all year; elsewhere near livestock: federal reserve rule and Valais law."
   },
   "muzzle-all-public-places-commune": {
    "title": "Muzzle on",
@@ -293,9 +317,17 @@
    "title": "On a lead",
    "text": "In the villages: commune rule. From 15 May to 30 September dogs stay off the meadows."
   },
+  "villages-near-public-roads-near-livestock": {
+   "title": "On a lead",
+   "text": "In villages, near public roads and near livestock: commune rules and Valais law."
+  },
   "villages-stops-beside-busy-roads-near-livestock-valais-law": {
    "title": "On a lead",
    "text": "In villages, at stops, beside busy roads and near livestock: Valais law."
+  },
+  "villeneuve-all-year-forest-from-1-april-15-july": {
+   "title": "On a lead",
+   "text": "In the commune of Villeneuve, all year; in and along other forest from 1 April to 15 July, and near livestock all year: commune rule and Vaud law."
   },
   "wherever-beigua-park-all-year-park": {
    "title": "On a lead",
