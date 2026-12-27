@@ -635,6 +635,18 @@ function directionsSection(t) {
     : `<p><b>${escapeHtml(guidanceLabelText(label))}:</b> ${escapeHtml(text)}</p>`).join('\n    ')}${steps}`;
 }
 
+const ABOUT_ROWS_STYLE = '<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>';
+
+/** The lead or muzzle rule as the first dog row (data/trail-lead-lines.json). */
+function leadRuleRow(t) {
+  return t.leadRule ? `<li>${ormaIcons.print('lead')}<span><b>${escapeHtml(L(t.leadRule.title))}</b> ${escapeHtml(L(t.leadRule.text))}</span></li>` : '';
+}
+
+/** The same row on a walk that has no written guide yet. */
+function leadRuleHtml(t) {
+  return t.leadRule ? `\n  ${ABOUT_ROWS_STYLE}<h3>${L('Important for your dog')}</h3>\n  <ul class="sp-about-rows">${leadRuleRow(t)}</ul>` : '';
+}
+
 /**
  * About this walk and Your walk, step by step (owner's layout B, 9 Dec 2026),
  * for a walk written for that layout (data/trail-about.json). The app page
@@ -651,11 +663,11 @@ function aboutHtml(t) {
   // then the route's own rows. Snow and ice lines are in "When to go".
   const dogLines = alongTheWay.lines(t, t.about.dog || [], { words: tr, num, phrase: L });
   const placed = dogLines.some(row => row.ranges);
-  const dogRows = dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+  const dogRows = leadRuleRow(t) + dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
     + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmShort(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
   const routeRows = (t.about.rows || []).map(li).join('');
   const section = (title, items) => (items ? `\n  <h3>${L(title)}</h3>\n  <ul class="sp-about-rows">${items}</ul>` : '');
-  return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
+  return `${ABOUT_ROWS_STYLE}\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
     + section(placed ? 'For your dog, along the way' : 'Important for your dog', dogRows)
     + section('Route details', routeRows);
 }
@@ -1297,7 +1309,7 @@ function renderTrailPage(t, slug, all) {
   // huts and notes. The month grid and the route-view switch need this page's
   // own styles, so they stay out; the app draws both once it loads.
   PREFILL.set(`${LANG}:${slug}`, [
-    t.about ? aboutHtml(t) : paragraphs(pageDesc),
+    t.about ? aboutHtml(t) : paragraphs(pageDesc) + leadRuleHtml(t),
     startHtml, directionsHtml, waterHtml, rifugiHtml, tipsHtml,
   ].filter(Boolean).join('\n'));
   const nearbyHtml = nearbySection(t, slug, all);
@@ -1443,7 +1455,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
   ${openChairlift ? `<p class="sp-lift-warning">${L('<strong>This route depends on an open chairlift{lift}.</strong> A dog that is not used to one can panic and fall, which can be fatal. ORMA recommends it only for a dog of 8 kg or under that rides calmly held on a lap, harnessed and on a lead; for every other dog it is graded as not recommended.', { lift: t.liftAccess.name ? ` (${escapeHtml(t.liftAccess.name)})` : '' })}</p>` : ''}
   ${t.imageIcon ? `<figure class="sp-photo">${photoHtml(t)}${photoCreditHtml(t)}</figure>` : routeHtml}
   ${!t.imageIcon && t.imagePlaceholder ? `<p class="sp-src" style="display:flex;align-items:center;gap:8px;margin:-6px 0 14px;"><img src="${up}logo.svg" alt="" width="22" height="22" style="flex:none;"> ${L('We\'re working on adding photos of this trail.')}</p>` : ''}
-  ${t.about ? aboutHtml(t) : paragraphs(pageDesc)}
+  ${t.about ? aboutHtml(t) : paragraphs(pageDesc) + leadRuleHtml(t)}
 
   ${facts}
 

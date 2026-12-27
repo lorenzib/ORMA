@@ -943,6 +943,9 @@
     // order, each stretch with a place on the line showing its km, which
     // also shows it on the map (trail-along-the-way.js).
     const along = window.ORMAAlongTheWay;
+    // The lead or muzzle rule comes first (owner, 27 Dec 2026), on any walk
+    // whose written lines do not already give it (data/trail-lead-lines.json).
+    if (t.leadRule) rows.push({ title: tx(t.leadRule.title), sub: tx(t.leadRule.text), guideId: null, items: [], icon: 'lead', plain: true });
     if (card) {
       const GUIDE = { livestock: 'livestock', water: 'water', heat: 'heat', shade: 'heat', drops: 'exposure', paws: 'paws', steepness: 'steepness' };
       const ordered = along ? along.lines(t, card, { words: trailWords, num }) : card.map(row => ({ ...row, title: trailWords(row.title), text: trailWords(row.text) }));
