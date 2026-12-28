@@ -2,8 +2,8 @@
 
 const fs = require('fs');
 const path = require('path');
-const { loadTrails } = require('./scripts/trail-text-it.js');
-const { storedPlain, plainTable } = require('./scripts/plain-wording.js');
+const { loadTrails, readTable } = require('./scripts/trail-text-it.js');
+const { storedPlain, plainTable, plainFor, sourceMark } = require('./scripts/plain-wording.js');
 const { problems } = require('./scripts/check-trail-wording.js');
 
 // docs/editorial/trail-wording.md. The plain words are only ever shown; the
@@ -24,6 +24,16 @@ describe('plain trail wording', () => {
       const missing = Object.keys(plainTable(trails.get(id)).en).filter(key => !text.includes(JSON.stringify(key)));
       expect({ id, missing }).toEqual({ id, missing: [] });
     }
+  });
+
+  // Run `node scripts/plain-wording.js <region> --write`, or read the
+  // hand-written text again and update its `from`, when a record has changed.
+  test('no rewritten walk is older than its record', () => {
+    const stale = Object.entries(plain).filter(([id, words]) => {
+      const trail = trails.get(id);
+      return words.from ? words.from !== sourceMark(trail) : JSON.stringify(plainFor(trail, readTable(id)).plain) !== JSON.stringify(words);
+    }).map(([id]) => id);
+    expect(stale).toEqual([]);
   });
 
   test('the plain words never enter the record', () => {

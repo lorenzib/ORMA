@@ -204,6 +204,13 @@ function storedPlain(){
   return stored;
 }
 
+// The words a hand-written text was made from. Kept with it as `from`, so an
+// edited record cannot go on showing the old text (its warnings go by position).
+function sourceMark(trail){
+  const words = [trail.desc, trail.tips, trail.surfaceHazards || [], trail.routeNumberGuidance || null, trail.about || null, trail.walkSteps || null];
+  return require('crypto').createHash('sha1').update(JSON.stringify(words)).digest('hex').slice(0, 12);
+}
+
 // What the pages look up: the record's own sentence -> the words shown for it.
 // The start has a line of its own on every page, so the directions leave it out.
 function plainTable(trail, all = storedPlain()){
@@ -260,5 +267,5 @@ function main(args){
   if(args.includes('--write')) fs.writeFileSync(path.join(OUT, `${region}.json`), `${JSON.stringify(out, null, 1)}\n`);
 }
 
-module.exports = { plainFor, plainTable, storedPlain, hazard, SHARES, fold, regionOf, OUT };
+module.exports = { plainFor, plainTable, storedPlain, sourceMark, hazard, SHARES, fold, regionOf, OUT };
 if(require.main === module) main(process.argv.slice(2));
