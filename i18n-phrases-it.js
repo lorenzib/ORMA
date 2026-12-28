@@ -1349,6 +1349,7 @@ window.ORMA_PHRASES_IT = {
   "Typical": "Nella norma",
   "Austrian Alps": "Alpi austriache",
   "Upper Engadin": "Alta Engadina",
+  "Upper Emmental": "Alto Emmental",
   "Lower Engadin – Val Müstair": "Bassa Engadina – Val Monastero",
   "Lake Como": "Lago di Como",
   "Lake Como – Grigne": "Lago di Como – Grigne",
