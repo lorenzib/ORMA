@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Biforco, where path 525 starts": "Biforco, dove parte il sentiero 525",
-  "Route map of Biforco to Ponte di Camurano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Biforco al Ponte di Camurano: il tracciato e la salita, disegnati da ORMA",
+  "A shallow river beside houses and a bridge, with wooded hills behind": "Un fiume poco profondo accanto a case e a un ponte, con colline boscose dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Biforco. Path 525 starts here: follow its red and white waymarks.": "Parti da Biforco. Il sentiero 525 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 525 to Ponte di Camurano. Come back the same way.": "Segui i segnavia del sentiero 525 fino al Ponte di Camurano. Torna per la stessa via.",
   "Path 525 waymarks from Biforco; Ponte di Camurano; back the same way.": "Segnavia del sentiero 525 da Biforco; Ponte di Camurano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lamone river in Biforco, near the walk": "Il fiume Lamone a Biforco, vicino al percorso"
 });

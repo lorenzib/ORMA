@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Due Ponti, where path 225 starts": "Due Ponti, dove parte il sentiero 225",
-  "Route map of Due Ponti to Passo della Rocca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Due Ponti al Passo della Rocca: il tracciato e la salita, disegnati da ORMA",
+  "A village with a bell tower above autumn woods": "Un paese con un campanile sopra i boschi autunnali",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Due Ponti. Path 225 starts here: follow its red and white waymarks.": "Parti dai Due Ponti. Il sentiero 225 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 225 to Passo della Rocca. Come back the same way.": "Segui i segnavia del sentiero 225 fino al Passo della Rocca. Torna per la stessa via.",
   "Path 225 waymarks from Due Ponti; Passo della Rocca; back the same way.": "Segnavia del sentiero 225 dai Due Ponti; Passo della Rocca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Canale, near the walk": "Canale, vicino al percorso"
 });

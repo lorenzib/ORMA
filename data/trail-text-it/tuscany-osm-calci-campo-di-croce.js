@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Calci, where path 131 starts": "Calci, dove parte il sentiero 131",
-  "Route map of Calci to Campo di Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Da Calci al Campo di Croce: il tracciato e la salita, disegnati da ORMA",
+  "A village at the edge of a wide plain, with a dark wooded slope beside it": "Un paese al margine di un’ampia pianura, con un versante boscoso scuro accanto",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Calci. Path 131 starts here: follow its red and white waymarks.": "Parti da Calci. Il sentiero 131 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 131 to Campo di Croce. Come back the same way.": "Segui i segnavia del sentiero 131 fino al Campo di Croce. Torna per la stessa via.",
   "Path 131 waymarks from Calci; Campo di Croce; back the same way.": "Segnavia del sentiero 131 da Calci; Campo di Croce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Calci seen from above, near the walk": "Calci vista dall’alto, vicino al percorso"
 });

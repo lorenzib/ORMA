@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.0 km of path 425 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,0 km del sentiero 425 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Alpe di Cavarzano, where path 425 starts": "Alpe di Cavarzano, dove parte il sentiero 425",
-  "Route map of Alpe di Cavarzano to Fonte al Romito: its line and its climb, drawn by ORMA": "Mappa del percorso Da Alpe di Cavarzano alla Fonte al Romito: il tracciato e la salita, disegnati da ORMA",
+  "Steep wooded ridges in evening light, seen over the treetops": "Ripide creste boscose nella luce della sera, viste sopra le cime degli alberi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Alpe di Cavarzano. Path 425 starts here: follow its red and white waymarks.": "Parti dall’Alpe di Cavarzano. Il sentiero 425 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 425 to Fonte al Romito. Come back the same way.": "Segui i segnavia del sentiero 425 fino alla Fonte al Romito. Torna per la stessa via.",
   "Path 425 waymarks from Alpe di Cavarzano; Fonte al Romito; back the same way.": "Segnavia del sentiero 425 dall’Alpe di Cavarzano; Fonte al Romito; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Alpe di Cavarzano, near the walk": "L’Alpe di Cavarzano, vicino al percorso"
 });

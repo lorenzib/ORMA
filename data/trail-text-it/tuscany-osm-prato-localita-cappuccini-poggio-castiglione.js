@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Prato (località Cappuccini), where path 422 starts": "Prato (località Cappuccini), dove parte il sentiero 422",
-  "Route map of Prato (località Cappuccini) to poggio Castiglione: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prato (località Cappuccini) a poggio Castiglione: il tracciato e la salita, disegnati da ORMA",
+  "Olive trees, cypresses and pines on a hillside under a blue sky": "Ulivi, cipressi e pini su una collina sotto un cielo azzurro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Prato (località Cappuccini). Path 422 starts here: follow its red and white waymarks.": "Parti dal Prato (località Cappuccini). Il sentiero 422 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 422 to poggio Castiglione. Come back the same way.": "Segui i segnavia del sentiero 422 fino a poggio Castiglione. Torna per la stessa via.",
   "Path 422 waymarks from Prato (località Cappuccini); poggio Castiglione; back the same way.": "Segnavia del sentiero 422 dal Prato (località Cappuccini); poggio Castiglione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "La Rimpolla, near the walk": "La Rimpolla, vicino al percorso"
 });

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cabanne, where path 350C starts": "Cabanne, dove parte il sentiero 350C",
   "Route map of Cabanne to Passo del Bozale: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cabanne al Passo del Bozale: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Cabanne. Path 350C starts here: follow its red and white waymarks.": "Parti da Cabanne. Il sentiero 350C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Cabanne. Path 350C starts here: look for its waymark, two yellow dots and a yellow line.": "Parti da Cabanne. Il sentiero 350C parte da qui: cerca il suo segnavia, due punti e una linea gialli.",
   "Follow the waymarks of path 350C to Passo del Bozale. Come back the same way.": "Segui i segnavia del sentiero 350C fino al Passo del Bozale. Torna per la stessa via.",
   "Path 350C waymarks from Cabanne; Passo del Bozale; back the same way.": "Segnavia del sentiero 350C da Cabanne; Passo del Bozale; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

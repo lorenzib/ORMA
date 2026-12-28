@@ -9,8 +9,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Torpiana, where path 132 starts": "Torpiana, dove parte il sentiero 132",
   "Route map of Torpiana to Foce di Cavagina by Costa Cavallara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Torpiana alla Foce di Cavagina per Costa Cavallara: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Torpiana. Path 132 starts here: follow its red and white waymarks.": "Parti da Torpiana. Il sentiero 132 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 132 to Foce di Cavagina. Come back the same way.": "Segui i segnavia del sentiero 132 fino alla Foce di Cavagina. Torna per la stessa via.",
-  "Path 132 waymarks from Torpiana; Foce di Cavagina; back the same way.": "Segnavia del sentiero 132 da Torpiana; Foce di Cavagina; ritorno per la stessa via.",
+  "Start at Torpiana. Path 132 starts here. It is not waymarked: follow the line on the map.": "Parti da Torpiana. Il sentiero 132 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 132 on the map to Foce di Cavagina. Come back the same way.": "Segui sulla mappa il sentiero 132 fino alla Foce di Cavagina. Torna per la stessa via.",
+  "Path 132 from Torpiana; Foce di Cavagina; back the same way.": "Sentiero 132 da Torpiana; Foce di Cavagina; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

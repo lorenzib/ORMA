@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Corsiglia, where path 213 starts": "Corsiglia, dove parte il sentiero 213",
   "Route map of Corsiglia to Passo di Stre Biurche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Corsiglia al Passo di Stre Biurche: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Corsiglia. Path 213 starts here: follow its red and white waymarks.": "Parti da Corsiglia. Il sentiero 213 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Corsiglia. Path 213 starts here: look for its waymark, a red square.": "Parti da Corsiglia. Il sentiero 213 parte da qui: cerca il suo segnavia, un quadrato rosso.",
   "Follow the waymarks of path 213 to Passo di Stre Biurche. Come back the same way.": "Segui i segnavia del sentiero 213 fino al Passo di Stre Biurche. Torna per la stessa via.",
   "Path 213 waymarks from Corsiglia; Passo di Stre Biurche; back the same way.": "Segnavia del sentiero 213 da Corsiglia; Passo di Stre Biurche; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

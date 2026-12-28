@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Campori, where path 302 starts": "Campori, dove parte il sentiero 302",
   "A clear green-blue lake in the foreground, a dam on the far shore and snow-capped hills beyond": "Un lago verde-azzurro limpido in primo piano, una diga sulla riva opposta e colline innevate oltre",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Campori. Path 302 starts here: follow its red and white waymarks.": "Parti da Campori. Il sentiero 302 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Campori. Path 302 starts here: look for its waymark, an empty red square.": "Parti da Campori. Il sentiero 302 parte da qui: cerca il suo segnavia, un quadrato rosso vuoto.",
   "Follow the waymarks of path 302 to Monte Bregaceto. Come back the same way.": "Segui i segnavia del sentiero 302 fino al Monte Bregaceto. Torna per la stessa via.",
   "Path 302 waymarks from Campori; Monte Bregaceto; back the same way.": "Segnavia del sentiero 302 da Campori; Monte Bregaceto; ritorno per la stessa via.",
   "Lago di Giacopiane and its dam, with Monte Aiona behind, near the walk": "Il lago di Giacopiane con la sua diga e il Monte Aiona sullo sfondo, vicino alla passeggiata"

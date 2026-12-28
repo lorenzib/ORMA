@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Dosso, where path 675 starts": "Dosso, dove parte il sentiero 675",
   "Route map of Dosso to Foce di Dosso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dosso alla Foce di Dosso: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Dosso. Path 675 starts here: follow its red and white waymarks.": "Parti da Dosso. Il sentiero 675 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 675 to Foce di Dosso. Come back the same way.": "Segui i segnavia del sentiero 675 fino alla Foce di Dosso. Torna per la stessa via.",
-  "Path 675 waymarks from Dosso; Foce di Dosso; back the same way.": "Segnavia del sentiero 675 da Dosso; Foce di Dosso; ritorno per la stessa via.",
+  "Start at Dosso. Path 675 starts here. It is probably not waymarked: follow the line on the map.": "Parti da Dosso. Il sentiero 675 parte da qui. Probabilmente non è segnalato: segui la linea sulla mappa.",
+  "Follow path 675 on the map to Foce di Dosso. Come back the same way.": "Segui sulla mappa il sentiero 675 fino alla Foce di Dosso. Torna per la stessa via.",
+  "Path 675 from Dosso; Foce di Dosso; back the same way.": "Sentiero 675 da Dosso; Foce di Dosso; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

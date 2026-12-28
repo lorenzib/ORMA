@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The south slope is dry and open: in summer start early and carry plenty of water for your dog, remembering the climb back to the col": "Il versante sud è arido e aperto: d’estate parti presto e porta molta acqua per il cane, pensando alla risalita verso il colle",
   "Forest tracks and paths, an open south slope": "Piste e sentieri nel bosco, un versante sud aperto",
   "The Col des Lèques (Castellane), the published start": "Il Col des Lèques (Castellane), la partenza ufficiale",
-  "Route map of Brandis from the Col des Lèques: its line and its climb, drawn by ORMA": "Mappa del percorso Brandis dal Col des Lèques: il tracciato e la salita, disegnati da ORMA",
+  "A rounded limestone mountain above pine woods and a meadow": "Una montagna di calcare arrotondata sopra pinete e un prato",
   "Partly shaded (about 35%): the pine forest near the col; the south slope towards Villars and Brandis is open.": "In parte all’ombra (circa il 35%): la pineta vicino al colle; il versante sud verso Villars e Brandis è aperto.",
   "Start at the Col des Lèques on the D4085 between Barrême and Castellane, the board’s start.": "Parti dal Col des Lèques sulla D4085 tra Barrême e Castellane, la partenza indicata dal Département.",
   "From the Col des Lèques, climb on a track through a pine forest. The route then crosses to the drier south side and goes down to the edge of Villars. Carry on across the slope to the hamlet of Brandis and its view of the Cadières de Brandis. Come back the same way.": "Dal Col des Lèques sali su una pista in una pineta. Il percorso passa poi sul versante sud più arido e scende fino all’ingresso di Villars. Prosegui in traverso fino alla frazione di Brandis e alla sua vista sulle Cadières de Brandis. Torna per la stessa strada.",
   "Track up through the pine forest from the Col des Lèques; over to the south side; down to the edge of Villars; across to the hamlet of Brandis; back the same way.": "Pista su nella pineta dal Col des Lèques; passaggio sul versante sud; giù fino all’ingresso di Villars; in traverso fino alla frazione di Brandis; ritorno per la stessa strada.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountain at Col des Lèques, near the walk": "Montagna al Col des Lèques, vicino al percorso"
 });

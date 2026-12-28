@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Terrinca, where path SAV T05 starts": "Terrinca, dove parte il sentiero SAV T05",
-  "Route map of Terrinca to Levigliani: its line and its climb, drawn by ORMA": "Mappa del percorso Da Terrinca a Levigliani: il tracciato e la salita, disegnati da ORMA",
+  "A compact mountain village surrounded by orange autumn woods": "Un paese di montagna raccolto, circondato da boschi autunnali arancioni",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Terrinca. Path SAV T05 starts here: follow its red and white waymarks.": "Parti da Terrinca. Il sentiero SAV T05 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path SAV T05 to Levigliani. Come back the same way.": "Segui i segnavia del sentiero SAV T05 fino a Levigliani. Torna per la stessa via.",
   "Path SAV T05 waymarks from Terrinca; Levigliani; back the same way.": "Segnavia del sentiero SAV T05 da Terrinca; Levigliani; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Terrinca, near the walk": "Terrinca, vicino al percorso"
 });

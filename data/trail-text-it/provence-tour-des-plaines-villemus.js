@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi",
   "Tracks, paths and quiet lanes": "Piste, sentieri e stradine tranquille",
   "The village of Villemus (Villemus), the published start": "Il paese di Villemus (Villemus), la partenza ufficiale",
-  "Route map of Ravin des Plaines loop from Villemus: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Ravin des Plaines da Villemus: il tracciato e la salita, disegnati da ORMA",
+  "Green fields with bands of yellow flowers below a wooded hill": "Campi verdi con fasce di fiori gialli sotto una collina boscosa",
   "Partly shaded (about 35%): the shade is in the woods; the fields are open.": "In parte all’ombra (circa il 35%): l’ombra è nei boschi; i campi sono aperti.",
   "Start in the village of Villemus, the board’s start.": "Parti dal paese di Villemus, la partenza indicata dal Département.",
   "From Villemus, take the Route du Ravin des Plaines and the Route de l’Amphitryon, then tracks past the locality of Le Plan (about km 1) along the Ravin des Plaines, through woods and across fields in turn, with views back to the village and the foothills of the Montagne de Lure. Come back by the hamlet of Le Teyron to Villemus.": "Da Villemus prendi la Route du Ravin des Plaines e la Route de l’Amphitryon, poi le piste oltre la località Le Plan (km 1 circa) lungo il Ravin des Plaines, alternando boschi e campi, con vista sul paese e sulle pendici della Montagne de Lure. Torna a Villemus passando per la frazione di Le Teyron.",
   "From Villemus along the Ravin des Plaines through woods and fields; back by the hamlet of Le Teyron to Villemus.": "Da Villemus lungo il Ravin des Plaines tra boschi e campi; ritorno per la frazione di Le Teyron fino a Villemus.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The plain below Villemus, near the walk": "La pianura sotto Villemus, vicino al percorso"
 });

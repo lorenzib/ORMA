@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 260 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 260 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Stazzema, where path SAV T09 starts": "Stazzema, dove parte il sentiero SAV T09",
-  "Route map of Stazzema to Farnocchia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stazzema a Farnocchia: il tracciato e la salita, disegnati da ORMA",
+  "A mountain with a bare rocky side above green woods": "Una montagna con un fianco di roccia nuda sopra boschi verdi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Stazzema. Path SAV T09 starts here: follow its red and white waymarks.": "Parti da Stazzema. Il sentiero SAV T09 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path SAV T09 to Farnocchia. Come back the same way.": "Segui i segnavia del sentiero SAV T09 fino a Farnocchia. Torna per la stessa via.",
   "Path SAV T09 waymarks from Stazzema; Farnocchia; back the same way.": "Segnavia del sentiero SAV T09 da Stazzema; Farnocchia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Montalto seen from Stazzema, near the walk": "Il Monte Montalto visto da Stazzema, vicino al percorso"
 });

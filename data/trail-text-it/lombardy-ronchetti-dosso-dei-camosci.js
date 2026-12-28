@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Ronchetti, Villa Carcina, where waymarked path 13 starts": "Ronchetti, Villa Carcina, dove parte il sentiero 13",
   "Route map of Dosso dei Camosci from Ronchetti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronchetti al Dosso dei Camosci: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
-  "Start at Ronchetti (Villa Carcina), at about 281 m. The red and white signs for waymarked path 13 start here.": "Parti da Ronchetti (Villa Carcina), a circa 281 m. Qui partono i segnavia bianco-rossi del sentiero 13.",
+  "Start at Ronchetti (Villa Carcina), at about 281 m. Waymarked path 13 starts here: look for its waymark, the number 13 on yellow and white stripes.": "Parti da Ronchetti (Villa Carcina), a circa 281 m. Qui parte il sentiero 13: cerca il suo segnavia, il numero 13 su strisce gialle e bianche.",
   "Follow the signs for waymarked path 13 past Fontanino and Piano dei Torcoli to Dosso dei Camosci. Come back the same way.": "Segui i segnavia del sentiero 13 passando per Fontanino e Piano dei Torcoli fino al Dosso dei Camosci. Torna per la stessa via.",
   "Waymarked path 13 signs at Ronchetti; Fontanino; Piano dei Torcoli; Dosso dei Camosci; back the same way.": "Segnavia del sentiero 13 a Ronchetti; Fontanino; Piano dei Torcoli; Dosso dei Camosci; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

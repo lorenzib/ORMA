@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steady climb of about 450 m: go at your dog’s pace": "Una salita costante di circa 450 m: segui il ritmo del cane",
   "Woodland path and track": "Sentiero nel bosco e pista",
   "Via Valbura in Premilcuore, where park path 323 starts": "Via Valbura a Premilcuore, dove parte il sentiero 323 del Parco",
-  "Route map of From Premilcuore up park path 323 through the woods of the Rabbi valley to Piansegni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Premilcuore a Piansegni nei boschi della valle del Rabbi, sentiero 323: il tracciato e la salita, disegnati da ORMA",
+  "A clear green river below a rocky bank and a fenced footpath": "Un fiume verde e limpido sotto una riva rocciosa e un sentiero con staccionata",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start in Premilcuore, a village in the Rabbi valley on the Romagna side of the park, on Via Valbura near the old Rocchetta, where park path 323 leaves the village.": "Parti da Premilcuore, paese della valle del Rabbi sul versante romagnolo del parco, in Via Valbura vicino all’antica Rocchetta, dove il sentiero 323 del Parco lascia il paese.",
   "Path 323 climbs out of Premilcuore on a woodland path past the old farmsteads of Riseccoli and Vetreta, then on a track and a path through the woods up the side of the Val della Rocca to Piansegni, at about 830 m, where it meets the Valbura road and path 401. Come back the same way.": "Il sentiero 323 sale da Premilcuore su un sentiero nel bosco oltre i vecchi poderi di Riseccoli e Vetreta, poi su una carrareccia e un sentiero nel bosco lungo il fianco della Val della Rocca fino a Piansegni, a circa 830 m, dove incontra la strada di Valbura e il sentiero 401. Torna per la stessa via.",
   "Park path 323 signs on Via Valbura in Premilcuore; the woodland path past Riseccoli and Vetreta; the track up the Val della Rocca; Piansegni and the 401 junction; back the same way.": "Cartelli del sentiero 323 in Via Valbura a Premilcuore; il sentiero nel bosco oltre Riseccoli e Vetreta; la carrareccia lungo la Val della Rocca; Piansegni e il bivio con il 401; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rabbi river at Premilcuore, near the walk": "Il fiume Rabbi a Premilcuore, vicino al percorso"
 });
