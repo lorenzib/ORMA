@@ -2949,7 +2949,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "patrica-osmcai-726-monte-cacume": "Monte Cacume da Patrica",
   "paularo-osmcai-454-passo-pecol-di-chiaula": "Passo Pecol di Chiaula da Casera Ramaz",
   "paularo-cai-449-sella-meledis": "Sella Meledis da Casera Valbertad Bassa",
-  "paularo-cai-449a-casera-meledis-alta-1085-m": "Casera Meledis Alta: 1085 M da .",
+  "paularo-cai-449a-casera-meledis-alta-1085-m": "Casera Meledis Alta dalla Casera Meledis Bassa",
   "paularo-cai-451-sella-cordin": "Sella Cordin da Casera Lanza",
   "paularo-cai-454a-casera-lodin": "Casera Lodin da Casera Ramaz",
   "pecol-cai-556-rifugio-coldai": "Rifugio Coldai sotto la Civetta da Pecol",

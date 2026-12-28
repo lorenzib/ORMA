@@ -145,6 +145,54 @@
    ]
   }
  },
+ "liguria-albisola-stele-rampon": {
+  "en": {
+   "summary": "A loop on dirt tracks over the wooded hills above Albisola Superiore, from the Passo del Pian di Grano by Monte Castellazzo to the stele of General Rampon. You come back by Bric Colletta.",
+   "tips": "Drive up Via Banco from Albisola Superiore and park at the Passo del Pian di Grano. Below 600 m: a good walk in winter.",
+   "care": [
+    "About 1.7 km of the walk is on quiet lanes (Via Priocco Superiore and Via Ranco) with the odd car: keep your dog close.",
+    "Mountain bikes use the tracks on these hills: keep your dog close and give way."
+   ]
+  },
+  "it": {
+   "summary": "Un anello su strade sterrate tra le colline boscose sopra Albisola Superiore, dal Passo del Pian di Grano per il Monte Castellazzo fino alla stele del Generale Rampon. Torni per il Bric Colletta.",
+   "tips": "Sali in auto da Albisola Superiore per via Banco e parcheggia al Passo del Pian di Grano. Sotto i 600 m: ottimo anche d’inverno.",
+   "care": [
+    "Circa 1,7 km del percorso sono su stradine tranquille (via Priocco Superiore e via Ranco) con qualche auto: tieni il cane vicino.",
+    "Le sterrate di queste colline sono frequentate dalle mountain bike: tieni il cane vicino e dai la precedenza."
+   ]
+  }
+ },
+ "liguria-anello-colla-di-creto": {
+  "en": {
+   "summary": "A loop from the Colla di Creto behind Genoa over Monte Mezzano and Monte Sella to the Cappelletta dell’Assunta. You come back over Monte Carossino and Monte Alpe.",
+   "tips": "Take the bus from Genoa to Creto, or park there. Good all year in mild weather; the Cappelletta dell’Assunta has tables for a picnic."
+  },
+  "it": {
+   "summary": "Un anello dalla Colla di Creto alle spalle di Genova per il Monte Mezzano e il Monte Sella fino alla Cappelletta dell’Assunta. Torni per il Monte Carossino e il Monte Alpe.",
+   "tips": "Prendi l’autobus da Genova per Creto, o parcheggia lì. Buono tutto l’anno con il tempo mite; alla Cappelletta dell’Assunta ci sono tavoli per il picnic."
+  }
+ },
+ "liguria-avml-giogo-toirano-monte-carmo": {
+  "en": {
+   "summary": "Stage 13 of the Alta Via dei Monti Liguri from the Giogo di Toirano over Bric Pagliarina and Monte Carmo di Loano to the Giogo di Giustenice. Come back the same way.",
+   "tips": "Park at the Giogo di Toirano. Best from spring to autumn; avoid hot summer middays on the open ridge."
+  },
+  "it": {
+   "summary": "La tappa 13 dell’Alta Via dei Monti Liguri dal Giogo di Toirano per il Bric Pagliarina e il Monte Carmo di Loano fino al Giogo di Giustenice. Ritorno per la stessa via.",
+   "tips": "Parcheggia al Giogo di Toirano. Meglio dalla primavera all’autunno; evita le ore calde d’estate sul crinale aperto."
+  }
+ },
+ "liguria-beigua-maddalena-passo-fruia": {
+  "en": {
+   "summary": "A Beigua park path from Santa Maria Maddalena in the Valle Stura up through chestnut woods to the Passo Fruia. Come back the same way.",
+   "tips": "Start at Santa Maria Maddalena between Masone and Campo Ligure. A good walk from spring to autumn, and in mild winter weather."
+  },
+  "it": {
+   "summary": "Un sentiero del Parco del Beigua da Santa Maria Maddalena in Valle Stura tra i castagneti fino al Passo Fruia. Ritorno per la stessa via.",
+   "tips": "Parti da Santa Maria Maddalena tra Masone e Campo Ligure. Ottimo dalla primavera all’autunno, e d’inverno con il tempo mite."
+  }
+ },
  "liguria-osm-acquabianca-ca-batin": {
   "en": {
    "summary": "A short walk through the woods and open slopes of the hills to Ca’ Batin. Come back the same way.",

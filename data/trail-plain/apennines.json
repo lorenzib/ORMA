@@ -1369,6 +1369,26 @@
    ]
   }
  },
+ "apennines-cerreto-laghi-round-15917036": {
+  "en": {
+   "summary": "A signed loop from Cerreto Laghi through the woods past Passo Crocetta, Monte Zuccalone and Lago Vivaio, back to the start.",
+   "tips": "Start at Cerreto Laghi. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About 0.3 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 250 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Cerreto Laghi nel bosco passando per Passo Crocetta, Monte Zuccalone e Lago Vivaio, fino al punto di partenza.",
+   "tips": "Parti da Cerreto Laghi. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa 0,3 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 250 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
  "apennines-cesana-bassa-san-lazzaro-342": {
   "en": {
    "summary": "A walk through the woods to San Lazzaro. Come back the same way.",
@@ -2761,6 +2781,24 @@
    ]
   }
  },
+ "apennines-lago-cerretano-round-15916940": {
+  "en": {
+   "summary": "A signed loop from Lago Cerretano through the woods, back to the start.",
+   "tips": "Start at Lago Cerretano. Go in summer or early autumn: the highest point is at about 1,646 m, where snow stays late.",
+   "care": [
+    "About 4.8 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato dal Lago Cerretano nel bosco, fino al punto di partenza.",
+   "tips": "Parti dal Lago Cerretano. Vai d’estate o a inizio autunno: il punto più alto è a circa 1.646 m, dove la neve resta a lungo.",
+   "care": [
+    "Circa 4,8 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
  "apennines-lago-della-ninfa-le-polle-475": {
   "en": {
    "summary": "A walk through the woods to Le Polle. Come back the same way.",
@@ -3641,6 +3679,22 @@
    ]
   }
  },
+ "apennines-piastra-di-varsi-round-813": {
+  "en": {
+   "summary": "A walk from Città d'Umbria down through the woods to Tosca. Come back the same way.",
+   "tips": "Start at Città d'Umbria. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About 18% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Città d'Umbria nel bosco fino a Tosca. Ritorno per la stessa via.",
+   "tips": "Parti da Città d'Umbria. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa il 18% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
  "apennines-poggio-croce-di-san-valentino-646": {
   "en": {
    "summary": "A climb through the woods to Croce di San Valentino. Come back the same way.",
@@ -4218,6 +4272,24 @@
    "start": "Parti da San Giovanni Battista (Ferriere), a circa 627 m.",
    "care": [
     "Circa 4,9 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "apennines-san-lorenzo-round-181": {
+  "en": {
+   "summary": "A signed loop from San Lorenzo through woods and clearings past Monte Osero, back to the start.",
+   "tips": "Start at San Lorenzo. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About 1.2 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da San Lorenzo tra boschi e radure passando per Monte Osero, fino al punto di partenza.",
+   "tips": "Parti da San Lorenzo. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa 1,2 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa un decimo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
    ]
   }
  },
@@ -5837,6 +5909,24 @@
    ]
   }
  },
+ "bassano-in-teverina-osmcai-195-santa-maria-dei-lumi": {
+  "en": {
+   "summary": "A walk from Chia through woods and open meadows to Santa Maria dei Lumi at about 293 m. Come back the same way.",
+   "tips": "Start at Chia.",
+   "care": [
+    "Soriano nel Cimino asks for dogs on a lead on all its hiking trails.",
+    "About 3.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Chia tra boschi e prati aperti fino a Santa Maria dei Lumi a circa 293 m. Ritorno per la stessa via.",
+   "tips": "Parti da Chia.",
+   "care": [
+    "Soriano nel Cimino chiede i cani al guinzaglio su tutti i suoi sentieri escursionistici.",
+    "Circa 3,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
  "bisegna-osmcai-w5-vicenna": {
   "en": {
    "summary": "A climb through woods and open meadows to Vicenna. Come back the same way.",
@@ -6242,6 +6332,260 @@
    "care": [
     "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "casentino-177-gualchiere-passo-di-serra": {
+  "en": {
+   "summary": "path 177, the Mulattiera del Granduca, from Gualchiere through the forest to the Passo di Serra. Come back the same way.",
+   "tips": "Start at the Gualchiere car park. The Nasseto bivouac makes a good halfway stop.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 600 m: go at your dog’s pace and carry water."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 177, la Mulattiera del Granduca, da Gualchiere nella foresta fino al Passo di Serra. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio di Gualchiere. Il bivacco di Nasseto è una buona sosta a metà strada.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita costante di circa 600 m: segui il ritmo del cane e porta acqua."
+   ]
+  }
+ },
+ "casentino-211-molinaccio-casanova-dell-alpe": {
+  "en": {
+   "summary": "A walk from Molinaccio through the forest to the mountain hamlet of Casanova dell’Alpe. Come back the same way.",
+   "tips": "Start at Molinaccio. Water for your dog at the spring and in the hamlet.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A long climb of about 560 m: go at your dog’s pace."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Molinaccio nella foresta fino al borgo di montagna di Casanova dell’Alpe. Ritorno per la stessa via.",
+   "tips": "Parti da Molinaccio. Acqua per il cane alla fonte e nel borgo.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una lunga salita di circa 560 m: segui il ritmo del cane."
+   ]
+  }
+ },
+ "casentino-243-campigna-rifugio-villaneta": {
+  "en": {
+   "summary": "A walk from Campigna through the old forest past the Villaneta and Ballatoio huts to Le Cullacce. Come back the same way.",
+   "tips": "Start in Campigna. For a short walk, turn back at the Rifugio Villaneta.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "One short rough step (about 25 m) on the path: help your dog over it."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Campigna nell’antica foresta oltre i rifugi Villaneta e Ballatoio fino alle Cullacce. Ritorno per la stessa via.",
+   "tips": "Parti da Campigna. Per una camminata breve, torna indietro al Rifugio Villaneta.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Un breve passaggio accidentato (circa 25 m) sul sentiero: aiuta il cane a superarlo."
+   ]
+  }
+ },
+ "casentino-255-fiumari-san-paolo-in-alpe": {
+  "en": {
+   "summary": "A walk from Fiumari up to the abandoned mountain village of San Paolo in Alpe. Come back the same way.",
+   "tips": "Start at the Fiumari car park. The meadow at the top is a lovely picnic stop.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 370 m in under 3 km: go at your dog’s pace."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Fiumari fino al borgo di montagna abbandonato di San Paolo in Alpe. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio di Fiumari. Il prato in cima è una bella sosta per il picnic.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita costante di circa 370 m in meno di 3 km: segui il ritmo del cane."
+   ]
+  }
+ },
+ "casentino-271-gorgomaggio-poggio-montironi": {
+  "en": {
+   "summary": "Path 271 from Gorgomaggio near Spescia through the woods to the viewpoint at the Poggio Montironi. Come back the same way.",
+   "tips": "Start at Gorgomaggio near Spescia. Turn back at the chapel for a shorter walk.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A long climb of about 550 m: carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 271 da Gorgomaggio presso Spescia nel bosco fino al belvedere del Poggio Montironi. Ritorno per la stessa via.",
+   "tips": "Parti da Gorgomaggio presso Spescia. Per una camminata più breve torna indietro alla cappella.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una lunga salita di circa 550 m: porta acqua per il cane."
+   ]
+  }
+ },
+ "casentino-289-tre-faggi-poggio-palaio": {
+  "en": {
+   "summary": "A walk from the Passo dei Tre Faggi past old farmsteads to the Poggio Palaio. Come back the same way.",
+   "tips": "Start at the Passo dei Tre Faggi.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The start is on the SP4 at the pass: keep your dog on a short lead at the road."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal Passo dei Tre Faggi oltre vecchi poderi fino al Poggio Palaio. Ritorno per la stessa via.",
+   "tips": "Parti dal Passo dei Tre Faggi.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "La partenza è sulla SP4 al passo: alla strada tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "casentino-303-fiumicello-poggio-coloreto": {
+  "en": {
+   "summary": "A walk from Fiumicello along the ridge over Monte Pozzone to the Poggio di Coloreto. Come back the same way.",
+   "tips": "Start at the fountain in Fiumicello.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A long ridge climb of about 470 m: carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Fiumicello lungo il crinale oltre il Monte Pozzone fino al Poggio di Coloreto. Ritorno per la stessa via.",
+   "tips": "Parti dalla fontana di Fiumicello.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una lunga salita di crinale di circa 470 m: porta acqua per il cane."
+   ]
+  }
+ },
+ "casentino-307-fiumicello-colla-pian-di-mezzano": {
+  "en": {
+   "summary": "A walk from Fiumicello past the Mengozzi mill to the Colla di Pian di Mezzano. Come back the same way.",
+   "tips": "Start at the Fiumicello car park. The mill is a nice short outing on its own.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "Keep your dog away from the mill race and the rocks at the waterfall."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Fiumicello oltre il Mulino Mengozzi fino alla Colla di Pian di Mezzano. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio di Fiumicello. Il mulino da solo è una bella breve uscita.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Tieni il cane lontano dal canale del mulino e dalle rocce della cascata."
+   ]
+  }
+ },
+ "casentino-323-premilcuore-piansegni": {
+  "en": {
+   "summary": "A walk from Premilcuore through the woods of the Rabbi valley to Piansegni. Come back the same way.",
+   "tips": "Start in Premilcuore.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 450 m: go at your dog’s pace."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Premilcuore nei boschi della valle del Rabbi fino a Piansegni. Ritorno per la stessa via.",
+   "tips": "Parti da Premilcuore.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita costante di circa 450 m: segui il ritmo del cane."
+   ]
+  }
+ },
+ "casentino-405-osteria-nuova-crocione": {
+  "en": {
+   "summary": "A walk from Osteria Nuova up through the woods to Il Crocione. Come back the same way.",
+   "tips": "Start at Osteria Nuova.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The path starts on the SS67, a main road: keep your dog on a short lead until you are on the path."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Osteria Nuova nel bosco fino al Crocione. Ritorno per la stessa via.",
+   "tips": "Parti da Osteria Nuova.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Il sentiero parte dalla SS67, una strada principale: tieni il cane al guinzaglio corto finché non sei sul sentiero."
+   ]
+  }
+ },
+ "casentino-407-san-benedetto-acquacheta": {
+  "en": {
+   "summary": "A walk from San Benedetto in Alpe up the wooded Acquacheta valley to the Acquacheta waterfall. Come back the same way.",
+   "tips": "Start at the visitor centre in San Benedetto in Alpe. Busy on summer weekends: go early.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The path runs above the stream in places: keep your dog close where the bank is steep, and away from the rocks at the waterfall."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da San Benedetto in Alpe su per la valle boscosa dell’Acquacheta fino alla cascata. Ritorno per la stessa via.",
+   "tips": "Parti dal centro visita di San Benedetto in Alpe. Molto frequentato nei fine settimana d’estate: parti presto.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "In alcuni tratti il sentiero corre sopra il torrente: tieni il cane vicino dove la sponda è ripida e lontano dalle rocce della cascata."
+   ]
+  }
+ },
+ "casentino-421-bocconi-monte-mandria": {
+  "en": {
+   "summary": "A walk from Bocconi past the Brusia waterfall through the woods to Monte Mandria. Come back the same way.",
+   "tips": "Start at the Brusia waterfall in Bocconi. For a short outing, the waterfall is a few minutes from the car park.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A long climb of about 650 m: go at your dog’s pace.",
+    "Keep your dog away from the rocks at the Brusia waterfall."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Bocconi oltre la cascata della Brusia nel bosco fino al Monte Mandria. Ritorno per la stessa via.",
+   "tips": "Parti dalla cascata della Brusia a Bocconi. Per una breve uscita, la cascata è a pochi minuti dal parcheggio.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una lunga salita di circa 650 m: segui il ritmo del cane.",
+    "Tieni il cane lontano dalle rocce della cascata della Brusia."
+   ]
+  }
+ },
+ "casentino-917-borbotto-sorgente-arno": {
+  "en": {
+   "summary": "A walk from the Fonte del Borbotto through the beech woods of Monte Falterona to the spring of the Arno. Come back the same way.",
+   "tips": "Start at the Fonte del Borbotto. Water for your dog at both ends.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The start is by the road at the Borbotto car park: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dalla Fonte del Borbotto nelle faggete del Monte Falterona fino alla sorgente dell’Arno. Ritorno per la stessa via.",
+   "tips": "Parti dalla Fonte del Borbotto. Acqua per il cane a entrambe le estremità.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "La partenza è sulla strada presso il parcheggio del Borbotto: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "casentino-920-gamberali-colla-del-pretagnolo": {
+  "en": {
+   "summary": "A walk from Gamberali above San Godenzo past Casale to the Colla del Pretagnolo. Come back the same way.",
+   "tips": "Start at Gamberali.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 560 m: carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Gamberali sopra San Godenzo oltre Casale fino alla Colla del Pretagnolo. Ritorno per la stessa via.",
+   "tips": "Parti da Gamberali.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita costante di circa 560 m: porta acqua per il cane."
    ]
   }
  },
@@ -6671,6 +7015,470 @@
    "directions": "Parti dalla Piedi di Serra e segui i segnavia bianco-rossi del sentiero 974 fino alla Colle Vallicella. Torna per la stessa via.",
    "start": "Parti dalla Piedi di Serra, a circa 73 m, vicino alla strada. Parcheggia solo dove è consentito.",
    "care": []
+  }
+ },
+ "emilia-017-selva-cascate-pertuso": {
+  "en": {
+   "summary": "A walk from Selva past the Selva waterfalls through the woods to Pertuso. Come back the same way.",
+   "tips": "Start in Selva. The way back climbs a little more than the way out.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The path by the waterfalls can be slippery when wet: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Selva oltre le cascate di Selva nel bosco fino a Pertuso. Ritorno per la stessa via.",
+   "tips": "Parti da Selva. Il ritorno sale un po’ più dell’andata.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Il sentiero presso le cascate può essere scivoloso quando è bagnato: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-045-gambaro-monte-carevolo": {
+  "en": {
+   "summary": "A walk from Gambaro below its Malaspina castle up to Monte Carevolo and the Pian del Lupo. Come back the same way.",
+   "tips": "Start in Gambaro.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Parts of the path are a rougher mountain path: steady footing needed, and turn back in mist, snow or storms.",
+    "The first stretch out of Gambaro is on the road: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Gambaro sotto il castello Malaspina fino al Monte Carevolo e al Pian del Lupo. Ritorno per la stessa via.",
+   "tips": "Parti da Gambaro.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Alcuni tratti sono un sentiero di montagna più accidentato: serve passo sicuro; torna indietro con nebbia, neve o temporali.",
+    "Il primo tratto fuori da Gambaro è su strada: tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-123-segavecchia-sboccata-dei-bagnadori": {
+  "en": {
+   "summary": "A walk from the Rifugio Segavecchia through the beech woods to the Sboccata dei Bagnadori hut. Come back the same way.",
+   "tips": "Start at the Rifugio Segavecchia.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Several streams cross the track: keep your dog close where the banks are steep."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal Rifugio Segavecchia nelle faggete fino al rifugio della Sboccata dei Bagnadori. Ritorno per la stessa via.",
+   "tips": "Parti dal Rifugio Segavecchia.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Diversi torrenti attraversano la pista: tieni il cane vicino dove le sponde sono ripide."
+   ]
+  }
+ },
+ "emilia-129a-vidiciatico-croce-dei-colli": {
+  "en": {
+   "summary": "A walk from Vidiciatico past the Fontana d’Affrico through the beech woods to the Croce dei Colli. Come back the same way.",
+   "tips": "Start in Vidiciatico. A good short hill walk.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "A steep climb of about 360 m in 2 km: go at your dog’s pace."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Vidiciatico oltre la Fontana d’Affrico nelle faggete fino alla Croce dei Colli. Ritorno per la stessa via.",
+   "tips": "Parti da Vidiciatico. Una bella salita breve.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita ripida di circa 360 m in 2 km: segui il ritmo del cane."
+   ]
+  }
+ },
+ "emilia-133-granaglione-monte-granaglione": {
+  "en": {
+   "summary": "A walk from Granaglione past an old lime kiln up the woods of Monte di Granaglione. Come back the same way.",
+   "tips": "Start in Granaglione.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "A steep climb of about 400 m in under 2.5 km: go at your dog’s pace."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Granaglione oltre un’antica fornace da calce nei boschi del Monte di Granaglione. Ritorno per la stessa via.",
+   "tips": "Parti da Granaglione.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita ripida di circa 400 m in meno di 2,5 km: segui il ritmo del cane."
+   ]
+  }
+ },
+ "emilia-151-pianaccio-bocca-delle-tese": {
+  "en": {
+   "summary": "A walk from Pianaccio through the beech woods to the Bocca delle Tese. Come back the same way.",
+   "tips": "Start in Pianaccio. Steep but short and all in the shade.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "A steep climb of about 450 m in under 3 km: go at your dog’s pace."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Pianaccio nelle faggete fino alla Bocca delle Tese. Ritorno per la stessa via.",
+   "tips": "Parti da Pianaccio. Ripido ma breve e tutto all’ombra.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita ripida di circa 450 m in meno di 3 km: segui il ritmo del cane."
+   ]
+  }
+ },
+ "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": {
+  "en": {
+   "summary": "A walk from Pian d’Ivo through the beech woods of the Corno alle Scale park to the Sboccata dei Bagnadori hut. Come back the same way.",
+   "tips": "Start at the Pian d’Ivo visitor centre. Water at both ends.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Other paths branch off towards the ridge: stay on the 323 tracks."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Pian d’Ivo nelle faggete del Parco del Corno alle Scale fino al rifugio della Sboccata dei Bagnadori. Ritorno per la stessa via.",
+   "tips": "Parti dal centro visita di Pian d’Ivo. Acqua a entrambe le estremità.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Altri sentieri si staccano verso il crinale: resta sulle piste del 323."
+   ]
+  }
+ },
+ "emilia-413-ospitale-croce-arcana": {
+  "en": {
+   "summary": "A walk from Ospitale through beech woods and over the Schiena dell’Asino to the Passo della Croce Arcana. Come back the same way.",
+   "tips": "Start in Ospitale. Fill up at the Budale spring on the way.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "A steady climb of about 740 m: turn back in mist, snow or storms on the open ridge.",
+    "The first stretch out of Ospitale is on the road: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Ospitale nelle faggete e per la Schiena dell’Asino fino al Passo della Croce Arcana. Ritorno per la stessa via.",
+   "tips": "Parti da Ospitale. Riempi la borraccia alla fonte del Budale lungo la salita.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Una salita regolare di circa 740 m: torna indietro con nebbia, neve o temporali sul crinale aperto.",
+    "Il primo tratto fuori da Ospitale è su strada: tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-419-ospitale-passo-del-colombino": {
+  "en": {
+   "summary": "A walk from Ospitale through the beech woods to the Passo del Colombino below Monte Lancio. Come back the same way.",
+   "tips": "Start in Ospitale. Almost all in the shade: good on hot days.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "A steady climb of about 600 m: allow time and turn back in snow or storms."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Ospitale nelle faggete fino al Passo del Colombino sotto il Monte Lancio. Ritorno per la stessa via.",
+   "tips": "Parti da Ospitale. Quasi tutto all’ombra: ottimo nelle giornate calde.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita regolare di circa 600 m: prenditi il tempo e torna indietro con neve o temporali."
+   ]
+  }
+ },
+ "emilia-583-barigazzo-monte-cantiere": {
+  "en": {
+   "summary": "Path 583 from Barigazzo through the beech woods to Monte Cantiere. Come back the same way.",
+   "tips": "Start by the fountain in Barigazzo. Mostly in the shade.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 583 da Barigazzo nelle faggete fino al Monte Cantiere. Ritorno per la stessa via.",
+   "tips": "Parti dalla fontana di Barigazzo. Per lo più all’ombra.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi."
+   ]
+  }
+ },
+ "emilia-667a-borra-scura-lago-calamone": {
+  "en": {
+   "summary": "A walk from Borra Scura through the beech woods of Monte Ventasso to the Lago Calamone. Come back the same way.",
+   "tips": "Start at Borra Scura on the road to the lake. Lovely in autumn colours.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The Lago Calamone has a road and a hut and is busy on summer weekends: keep your dog close at the lake."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Borra Scura nelle faggete del Monte Ventasso fino al Lago Calamone. Ritorno per la stessa via.",
+   "tips": "Parti da Borra Scura sulla strada per il lago. Bellissimo con i colori d’autunno.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Al Lago Calamone arrivano una strada e un rifugio e nei fine settimana d’estate c’è gente: tieni il cane vicino al lago."
+   ]
+  }
+ },
+ "emilia-677a-ramiseto-monte-segalari": {
+  "en": {
+   "summary": "A walk from Ramiseto up to Monte Segalari and the Bandita. Come back the same way.",
+   "tips": "Start in Ramiseto. Mostly open: go early on hot days.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The first stretch out of Ramiseto is on a village lane: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Ramiseto al Monte Segalari e alla Bandita. Ritorno per la stessa via.",
+   "tips": "Parti da Ramiseto. Quasi tutto allo scoperto: nelle giornate calde parti presto.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Il primo tratto fuori da Ramiseto è su una strada del paese: tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-723b-cancelli-lago-santo": {
+  "en": {
+   "summary": "path 723B, the Sentiero delle Carbonaie, from the Cancelli above Lagdei to the Lago Santo Parmense. Come back the same way.",
+   "tips": "Start at the Cancelli car park. Go on a weekday in summer for a quieter lake.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Parts of the path are a rougher mountain path: steady footing needed, and turn back in mist, snow or storms.",
+    "The shore of the Lago Santo is busy on summer weekends and the Rifugio Mariotti stands by the lake: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 723B, il Sentiero delle Carbonaie, dai Cancelli sopra Lagdei al Lago Santo Parmense. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio dei Cancelli. D’estate scegli un giorno feriale per trovare il lago più tranquillo.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Alcuni tratti sono un sentiero di montagna più accidentato: serve passo sicuro; torna indietro con nebbia, neve o temporali.",
+    "La riva del Lago Santo è affollata nei fine settimana d’estate e accanto al lago c’è il Rifugio Mariotti: tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-725-lagdei-bocchetta-del-tavola": {
+  "en": {
+   "summary": "A walk from the Rifugio Lagdei past mountain springs to the Bocchetta del Tavola. Come back the same way.",
+   "tips": "Start at the Rifugio Lagdei. Springs on the way for your dog.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Parts of the path are a rougher mountain path: steady footing needed, and turn back in mist, snow or storms."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal Rifugio Lagdei oltre le sorgenti di montagna fino alla Bocchetta del Tavola. Ritorno per la stessa via.",
+   "tips": "Parti dal Rifugio Lagdei. Lungo la via ci sono sorgenti per il cane.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Alcuni tratti sono un sentiero di montagna più accidentato: serve passo sicuro; torna indietro con nebbia, neve o temporali."
+   ]
+  }
+ },
+ "emilia-727-lagdei-sella-del-braiola": {
+  "en": {
+   "summary": "A walk from the Rifugio Lagdei up to the Capanna and Sella del Braiola below Monte Orsaro. Come back the same way.",
+   "tips": "Start at the Rifugio Lagdei. A short but steep climb.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Parts of the path are a rougher mountain path: steady footing needed, and turn back in mist, snow or storms."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal Rifugio Lagdei alla Capanna e alla Sella del Braiola sotto il Monte Orsaro. Ritorno per la stessa via.",
+   "tips": "Parti dal Rifugio Lagdei. Una salita breve ma ripida.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Alcuni tratti sono un sentiero di montagna più accidentato: serve passo sicuro; torna indietro con nebbia, neve o temporali."
+   ]
+  }
+ },
+ "emilia-730-schia-monte-nocellara": {
+  "en": {
+   "summary": "Path 730 from Schia along the wooded slopes of Monte Caio to Monte Nocellara. Come back the same way.",
+   "tips": "Start in Schia by the Rifugio Noè. A long but gentle walk.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Schia is a small ski area: in the snow season keep off the slopes by the start."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 730 da Schia lungo le pendici boscose del Monte Caio fino al Monte Nocellara. Ritorno per la stessa via.",
+   "tips": "Parti da Schia presso il Rifugio Noè. Una camminata lunga ma dolce.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Schia è un piccolo comprensorio sciistico: nella stagione della neve stai lontano dalle piste vicino alla partenza."
+   ]
+  }
+ },
+ "emilia-736-capriglio-monte-di-botta": {
+  "en": {
+   "summary": "Path 736 from Capriglio over Monte Lasarino to the Croce del Cardinale and Monte di Botta. Come back the same way.",
+   "tips": "Start in Capriglio. Mostly in the woods.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The first stretch out of Capriglio is on the road: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 736 da Capriglio sul Monte Lasarino fino alla Croce del Cardinale e al Monte di Botta. Ritorno per la stessa via.",
+   "tips": "Parti da Capriglio. Quasi tutto nel bosco.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Il primo tratto fuori da Capriglio è su strada: tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-804a-careno-monte-santa-cristina": {
+  "en": {
+   "summary": "A walk from Careno through the woods to Monte Santa Cristina and its hermitage. Come back the same way.",
+   "tips": "Start by the sanctuary in Careno. Mostly in the shade.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "The first stretch out of Careno is on a lane: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Careno nel bosco fino al Monte Santa Cristina e al suo eremo. Ritorno per la stessa via.",
+   "tips": "Parti dal santuario di Careno. Per lo più all’ombra.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Il primo tratto fuori da Careno è su strada: tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-831-passo-del-chiodo-sella-del-penna": {
+  "en": {
+   "summary": "Path 831 from the Passo del Chiodo through the beech forest of Monte Penna to the Sella del Penna. Come back the same way.",
+   "tips": "Start at the Passo del Chiodo. An easy walk, cool in summer.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "The start is on the road over the pass: keep your dog close at the car park."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 831 dal Passo del Chiodo nella faggeta del Monte Penna fino alla Sella del Penna. Ritorno per la stessa via.",
+   "tips": "Parti dal Passo del Chiodo. Una camminata facile e fresca d’estate.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "La partenza è sulla strada del valico: tieni il cane vicino al parcheggio."
+   ]
+  }
+ },
+ "emilia-835-corchia-termine-del-gatto": {
+  "en": {
+   "summary": "Path 835 from the stone village of Corchia over the Groppo dell’Asino to the Termine del Gatto. Come back the same way.",
+   "tips": "Start in Corchia. A full day: start early.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Parts of the path are a rougher mountain path: steady footing needed, and turn back in mist, snow or storms.",
+    "A long climb of about 700 m: allow the whole day and turn back in mist, snow or storms."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 835 dal borgo in pietra di Corchia per il Groppo dell’Asino fino al Termine del Gatto. Ritorno per la stessa via.",
+   "tips": "Parti da Corchia. Una giornata intera: parti presto.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Alcuni tratti sono un sentiero di montagna più accidentato: serve passo sicuro; torna indietro con nebbia, neve o temporali.",
+    "Una lunga salita di circa 700 m: calcola l’intera giornata e torna indietro con nebbia, neve o temporali."
+   ]
+  }
+ },
+ "emilia-839b-molinatico-monte-borraccia": {
+  "en": {
+   "summary": "A walk from the Chalet Molinatico on almost level forest tracks to Monte Borraccia. Come back the same way.",
+   "tips": "Start at the Chalet Molinatico. Water at the start.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The start is by the road at the chalet: keep your dog close at the car park."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dallo Chalet Molinatico su piste forestali quasi in piano fino al Monte Borraccia. Ritorno per la stessa via.",
+   "tips": "Parti dallo Chalet Molinatico. Acqua alla partenza.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "La partenza è sulla strada presso lo chalet: al parcheggio tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-907-pelizzone-monte-lama": {
+  "en": {
+   "summary": "A walk from the Passo del Pelizzone along the ridge over the Groppo di Gora to Monte Lama. Come back the same way.",
+   "tips": "Start at the Passo del Pelizzone. A long day: turn back earlier at the Groppo di Gora for a shorter walk.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "A long ridge walk: carry water for your dog and turn back in mist or storms."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal Passo del Pelizzone lungo il crinale oltre il Groppo di Gora fino al Monte Lama. Ritorno per la stessa via.",
+   "tips": "Parti dal Passo del Pelizzone. Una giornata lunga: per una camminata più breve torna indietro al Groppo di Gora.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Una lunga camminata di crinale: porta acqua per il cane e torna indietro con nebbia o temporali."
+   ]
+  }
+ },
+ "emilia-917-monte-moria-fontana-delle-croci": {
+  "en": {
+   "summary": "A walk from the Rifugio Monte Moria on forest tracks to the Fontana delle Croci. Come back the same way.",
+   "tips": "Start at the Rifugio Monte Moria. Water for your dog at the spring.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "The start is by the road at the hut: keep your dog close at the car park."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal Rifugio Monte Moria su piste forestali fino alla Fontana delle Croci. Ritorno per la stessa via.",
+   "tips": "Parti dal Rifugio Monte Moria. Acqua per il cane alla fontana.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "La partenza è sulla strada presso il rifugio: al parcheggio tieni il cane vicino."
+   ]
+  }
+ },
+ "emilia-925-dadomo-monte-lucchi-luneto": {
+  "en": {
+   "summary": "A walk from Dadomo through the woods over Monte Lucchi to Case Luneto. Come back the same way.",
+   "tips": "Start in Dadomo. Almost all in the shade.",
+   "care": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "About 200 m is on a minor road near Luneto: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Dadomo nel bosco oltre il Monte Lucchi fino a Case Luneto. Ritorno per la stessa via.",
+   "tips": "Parti da Dadomo. Quasi tutto all’ombra.",
+   "care": [
+    "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Circa 200 m sono su una strada secondaria vicino a Luneto: lì tieni il cane vicino."
+   ]
   }
  },
  "emilia-osm-agna-monte-caio": {
@@ -7663,6 +8471,22 @@
    ]
   }
  },
+ "fiamignano-osmcai-491-c-le-pacilli": {
+  "en": {
+   "summary": "A walk from Settefonti through woods and clearings to Colle Pacilli. Come back the same way.",
+   "tips": "Start at Settefonti. It is a long day: turn round earlier if your dog tires.",
+   "care": [
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Settefonti tra boschi e radure fino al Colle Pacilli. Ritorno per la stessa via.",
+   "tips": "Parti da Settefonti. È una giornata lunga: torna indietro prima se il cane è stanco.",
+   "care": [
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
  "fiamignano-osmcai-496-lago-del-salto": {
   "en": {
    "summary": "A climb through woods and clearings to a lake, Lago del Salto. Come back the same way.",
@@ -8166,6 +8990,46 @@
    "start": "Parti dal parcheggio di Magliano Romano, a circa 256 m.",
    "care": [
     "Circa 470 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "majella-a3-bolognano-musellaro": {
+  "en": {
+   "summary": "Majella park path A3 from Bolognano on an old mule track through mixed woods, olive groves and vineyards to Musellaro. Come back the same way.",
+   "tips": "Start at the end of Via Neviera in Bolognano. A gentle walk for spring and autumn; broom flowers along the way in May.",
+   "care": [
+    "Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "Low and open among fields and olive groves: hot in summer, so walk it early or in spring and autumn.",
+    "The last stretch into Musellaro is a short road: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero A3 del Parco della Majella da Bolognano su una vecchia mulattiera tra bosco misto, oliveti e vigneti fino a Musellaro. Ritorno per la stessa via.",
+   "tips": "Parti dalla fine di Via Neviera a Bolognano. Una camminata dolce per la primavera e l’autunno; a maggio fioriscono le ginestre lungo il percorso.",
+   "care": [
+    "Nel Parco vivono lupi, orsi marsicani, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Basso e scoperto tra campi e oliveti: caldo d’estate, quindi percorrilo presto o in primavera e autunno.",
+    "L’ultimo tratto verso Musellaro è una breve strada: tieni il cane vicino."
+   ]
+  }
+ },
+ "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+  "en": {
+   "summary": "Majella park path O2 from the Rifugio Il Majo through a great beech wood and across a long meadow to the Valico di Sant’Antonio. Come back the same way.",
+   "tips": "Start at the Rifugio Il Majo above Cansano. Shady, with water at both ends: good from summer to late autumn.",
+   "care": [
+    "Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Near the pass the trail runs beside the SP55: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero O2 del Parco della Majella dal Rifugio Il Majo in una grande faggeta e attraverso un lungo pascolo fino al Valico di Sant’Antonio. Ritorno per la stessa via.",
+   "tips": "Parti dal Rifugio Il Majo sopra Cansano. All’ombra e con acqua a entrambe le estremità: bello dall’estate al tardo autunno.",
+   "care": [
+    "Nel Parco vivono lupi, orsi marsicani, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Vicino al valico la traccia corre accanto alla SP55: lì tieni il cane al guinzaglio corto."
    ]
   }
  },
@@ -8795,6 +9659,106 @@
    ]
   }
  },
+ "pnalm-a9-pescasseroli-valle-di-prato-rosso": {
+  "en": {
+   "summary": "A walk from Pescasseroli into the woods of the Valle di Prato Rosso. Come back the same way.",
+   "tips": "Start at the top of Via Cessaro in Pescasseroli. An easy first walk in the park."
+  },
+  "it": {
+   "summary": "Una camminata da Pescasseroli nei boschi della Valle di Prato Rosso. Ritorno per la stessa via.",
+   "tips": "Parti dalla cima di Via Cessaro a Pescasseroli. Una prima camminata facile nel Parco."
+  }
+ },
+ "pnalm-d3-pescasseroli-macchiarvana": {
+  "en": {
+   "summary": "A walk from Pescasseroli through the woods to the open plateau of Macchiarvana. Come back the same way.",
+   "tips": "Start on Via San Donato on the southern edge of Pescasseroli."
+  },
+  "it": {
+   "summary": "Una camminata da Pescasseroli nel bosco fino all’altopiano aperto di Macchiarvana. Ritorno per la stessa via.",
+   "tips": "Parti da Via San Donato, sul margine sud di Pescasseroli."
+  }
+ },
+ "pnalm-d6-pescasseroli-bellaveduta-colli-alti": {
+  "en": {
+   "summary": "A walk from Pescasseroli over the open meadows of Bellaveduta to the Colli Alti. Come back the same way.",
+   "tips": "Start by Benedetto Croce’s birthplace in the centre of Pescasseroli. Best in spring and autumn: the walk is open and hot in summer."
+  },
+  "it": {
+   "summary": "Una camminata da Pescasseroli attraverso i prati aperti di Bellaveduta fino ai Colli Alti. Ritorno per la stessa via.",
+   "tips": "Parti dalla casa natale di Benedetto Croce, nel centro di Pescasseroli. Meglio in primavera e in autunno: d’estate la camminata è scoperta e calda."
+  }
+ },
+ "pnalm-i3-civitella-alfedena-barrea": {
+  "en": {
+   "summary": "A walk from Civitella Alfedena over the Colle Ciglio and above the Lago di Barrea to Barrea. Come back the same way.",
+   "tips": "Start at the top of Civitella Alfedena by the Belvedere di Santa Lucia. An easy, open walk with lake views."
+  },
+  "it": {
+   "summary": "Una camminata da Civitella Alfedena oltre il Colle Ciglio e sopra il Lago di Barrea fino a Barrea. Ritorno per la stessa via.",
+   "tips": "Parti dalla parte alta di Civitella Alfedena presso il Belvedere di Santa Lucia. Una camminata facile e aperta con viste sul lago."
+  }
+ },
+ "pnalm-i4-civitella-alfedena-sorgente-iannanghera": {
+  "en": {
+   "summary": "A walk from Civitella Alfedena through the woods to the Sorgente Iannanghera. Come back the same way.",
+   "tips": "Start on Via Nazionale in Civitella Alfedena. A short walk that suits young or older dogs."
+  },
+  "it": {
+   "summary": "Una camminata da Civitella Alfedena nel bosco fino alla Sorgente Iannanghera. Ritorno per la stessa via.",
+   "tips": "Parti da Via Nazionale a Civitella Alfedena. Una camminata breve, adatta a cani giovani o anziani."
+  }
+ },
+ "pnalm-q7-ponte-del-nibbio-valle-lattara": {
+  "en": {
+   "summary": "A walk from the Ponte del Nibbio up a long forest track to the Valle Lattara and its shelter. Come back the same way.",
+   "tips": "Start at the Ponte del Nibbio on the SR666. The wide track is easy underfoot all the way."
+  },
+  "it": {
+   "summary": "Una camminata dal Ponte del Nibbio su per una lunga strada forestale fino alla Valle Lattara e al suo rifugio. Ritorno per la stessa via.",
+   "tips": "Parti dal Ponte del Nibbio sulla SR666. La strada forestale è larga e comoda per tutto il percorso."
+  }
+ },
+ "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": {
+  "en": {
+   "summary": "A walk from Villavallelonga up a forest track past the springs and shelter of Fonte Astuni into the Vallone Fossate. Come back the same way.",
+   "tips": "Start at the edge of Villavallelonga. Shady and with water on the way: a good summer walk."
+  },
+  "it": {
+   "summary": "Una camminata da Villavallelonga su per una strada forestale oltre le sorgenti e il rifugio di Fonte Astuni fino al Vallone Fossate. Ritorno per la stessa via.",
+   "tips": "Parti dal margine di Villavallelonga. All’ombra e con acqua lungo il percorso: una buona camminata estiva."
+  }
+ },
+ "pnalm-s4-il-campo-monna-della-rapanella": {
+  "en": {
+   "summary": "A walk from Il Campo above Lecce nei Marsi through the woods to the Monna della Rapanella pass. Come back the same way.",
+   "tips": "Start at the fountain at Il Campo, on the road from Lecce nei Marsi to La Guardia. The woods keep it cool in summer."
+  },
+  "it": {
+   "summary": "Una camminata da Il Campo sopra Lecce nei Marsi nel bosco fino al valico della Monna della Rapanella. Ritorno per la stessa via.",
+   "tips": "Parti dalla fontanella di Il Campo, sulla strada da Lecce nei Marsi a La Guardia. Il bosco la rende fresca d’estate."
+  }
+ },
+ "pnalm-v2-gioia-dei-marsi-torre-di-sperone": {
+  "en": {
+   "summary": "A walk from Gioia dei Marsi over open hillsides to the medieval Torre di Sperone and the high pastures. Come back the same way.",
+   "tips": "Start on the upper edge of Gioia dei Marsi. Best on a cool day in spring or autumn: there is no shade."
+  },
+  "it": {
+   "summary": "Una camminata da Gioia dei Marsi su per pendii aperti fino alla Torre medievale di Sperone e ai pascoli alti. Ritorno per la stessa via.",
+   "tips": "Parti dal margine alto di Gioia dei Marsi. Meglio in una giornata fresca di primavera o d’autunno: non c’è ombra."
+  }
+ },
+ "pnalm-y8-masseria-parenti-serra-del-campitello": {
+  "en": {
+   "summary": "A walk from Masseria Parenti near Scanno up the Vallone di Capra Morta to the Serra del Campitello. Come back the same way.",
+   "tips": "Start at Masseria Parenti on the SR479 south of Scanno. Turn back at the top: Y9 is closed to dogs."
+  },
+  "it": {
+   "summary": "Una camminata da Masseria Parenti vicino a Scanno su per il Vallone di Capra Morta fino alla Serra del Campitello. Ritorno per la stessa via.",
+   "tips": "Parti da Masseria Parenti sulla SR479 a sud di Scanno. Torna indietro in cima: il sentiero Y9 è chiuso ai cani."
+  }
+ },
  "poggio-bustone-osmcai-421-cima-d-arme": {
   "en": {
    "summary": "A long climb through woods and clearings to Cima d'Arme. Come back the same way.",
@@ -8815,6 +9779,24 @@
    "care": [
     "Circa 1,7 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Circa 778 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "poggio-bustone-osmcai-441-monte-ceresa": {
+  "en": {
+   "summary": "A walk from Poggio Bustone through woods and open meadows, past Colle la Forca, to Monte Ceresa at about 1,508 m. Come back the same way.",
+   "tips": "Start at Poggio Bustone.",
+   "care": [
+    "About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Poggio Bustone tra boschi e prati aperti, oltre il Colle la Forca, fino al Monte Ceresa a circa 1.508 m. Ritorno per la stessa via.",
+   "tips": "Parti da Poggio Bustone.",
+   "care": [
+    "Circa 1,3 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
   }
@@ -9153,6 +10135,114 @@
    ]
   }
  },
+ "romagna-119a-falera-balze": {
+  "en": {
+   "summary": "Path 119A from Falera under Monte Fumaiolo down through the woods to path 119 and back.",
+   "tips": "Start in Falera. The climb comes at the end.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The way out is downhill and the way back climbs about 340 m: keep some energy for the return."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 119A da Falera sotto il Monte Fumaiolo giù nel bosco fino al sentiero 119 e ritorno.",
+   "tips": "Parti da Falera. La salita è alla fine.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "L’andata è in discesa e il ritorno sale di circa 340 m: tieni energie per il rientro."
+   ]
+  }
+ },
+ "romagna-153-lago-pontini-monte-comero": {
+  "en": {
+   "summary": "A walk from the Lago Pontini through the forest to the top of Monte Comero. Come back the same way.",
+   "tips": "Start at the Lago Pontini.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A long climb of about 600 m: carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dal Lago Pontini nel bosco fino alla cima del Monte Comero. Ritorno per la stessa via.",
+   "tips": "Parti dal Lago Pontini.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una lunga salita di circa 600 m: porta acqua per il cane."
+   ]
+  }
+ },
+ "romagna-179-la-strada-metato": {
+  "en": {
+   "summary": "Path 179 from La Strada past Poggio Castellaccio down the forest tracks to Metato and the 169 junction. Come back the same way.",
+   "tips": "Start at La Strada. The climb comes at the end.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The way out is downhill and the way back climbs about 320 m: keep some energy for the return."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 179 da La Strada oltre Poggio Castellaccio giù per piste forestali fino a Metato e al bivio con il 169. Ritorno per la stessa via.",
+   "tips": "Parti da La Strada. La salita è alla fine.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "L’andata è in discesa e il ritorno sale di circa 320 m: tieni energie per il rientro."
+   ]
+  }
+ },
+ "romagna-179a-riti-villa-di-sant-alessio": {
+  "en": {
+   "summary": "Path 179A from Riti di Sotto up forest tracks towards Villa di Sant’Alessio. Come back the same way.",
+   "tips": "Start below Riti di Sotto.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The start is by the road: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 179A da Riti di Sotto su piste forestali verso Villa di Sant’Alessio. Ritorno per la stessa via.",
+   "tips": "Parti sotto Riti di Sotto.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "La partenza è sulla strada: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "romagna-299-strabatenza-sentiero-del-partigiano-janosik": {
+  "en": {
+   "summary": "The Sentiero del Partigiano Janosik, path 299, a loop from Strabatenza through the woods of the Foreste Casentinesi past springs and a waterfall.",
+   "tips": "Start at Strabatenza. The spring at the Fonte di Guido is a good first stop for your dog.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A short scree slope and about 50 m of rougher path: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Il Sentiero del Partigiano Janosik, sentiero 299, un anello da Strabatenza nei boschi delle Foreste Casentinesi oltre fonti e una cascata.",
+   "tips": "Parti da Strabatenza. La Fonte di Guido è una buona prima sosta per il cane.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Un breve ghiaione e circa 50 m di sentiero più impegnativo: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "romagna-565-scarzana-gigante-del-tramazzo": {
+  "en": {
+   "summary": "A walk from Scarzana in the Tramazzo valley past the Gigante del Tramazzo to the ridge. Come back the same way.",
+   "tips": "Start at Scarzana. The giant tree is a good halfway goal.",
+   "care": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 390 m: go at your dog’s pace."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Scarzana in valle del Tramazzo oltre il Gigante del Tramazzo fino al crinale. Ritorno per la stessa via.",
+   "tips": "Parti da Scarzana. L’albero monumentale è una buona meta a metà strada.",
+   "care": [
+    "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Una salita costante di circa 390 m: segui il ritmo del cane."
+   ]
+  }
+ },
  "salle-osmcai-a1-salle": {
   "en": {
    "summary": "A walk through woods and clearings to Salle. Come back the same way.",
@@ -9275,6 +10365,24 @@
    "directions": "Parti dal parcheggio di Sant'Oreste e segui i segnavia bianco-rossi del sentiero 203 fino a Santa Romana. Torna per la stessa via.",
    "start": "Parti dal parcheggio di Sant'Oreste, a circa 415 m.",
    "care": []
+  }
+ },
+ "sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova": {
+  "en": {
+   "summary": "A walk from Via delle Dolomiti through woods and clearings, past Chiesetta di San Quirico, to Tremonti at about 1,084 m. Come back the same way.",
+   "tips": "Start at Via delle Dolomiti.",
+   "care": [
+    "About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Via delle Dolomiti tra boschi e radure, oltre la Chiesetta di San Quirico, fino a Tremonti a circa 1.084 m. Ritorno per la stessa via.",
+   "tips": "Parti da Via delle Dolomiti.",
+   "care": [
+    "Circa 1,3 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
   }
  },
  "sante-marie-osmcai-518a-tremonti": {
@@ -9524,6 +10632,104 @@
    "start": "Parti dal parcheggio della Chiesa Madonna de Viano, a circa 389 m.",
    "care": [
     "Circa 3,2 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto."
+   ]
+  }
+ },
+ "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+  "en": {
+   "summary": "The park’s Sentiero Natura N11 from Nocelleto (Castelsantangelo sul Nera), a short loop through the woods above the Nera valley.",
+   "tips": "Start on Via Valle di Corveto in Nocelleto and walk the loop clockwise. A short, shady loop.",
+   "care": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).",
+    "A short stretch on the hamlet lane: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Il Sentiero Natura N11 del Parco da Nocelleto (Castelsantangelo sul Nera), un breve anello nel bosco sopra la valle del Nera.",
+   "tips": "Parti da Via Valle di Corveto a Nocelleto e percorri l’anello in senso orario. Un anello breve e ombroso.",
+   "care": [
+    "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515).",
+    "Un breve tratto sulla strada della frazione: tieni il cane vicino."
+   ]
+  }
+ },
+ "sibillini-n15-san-ginesio-san-liberato-faggio": {
+  "en": {
+   "summary": "The park’s Sentiero Natura N15 at San Liberato (San Ginesio), a short loop through coppice woods.",
+   "tips": "Start by San Liberato on the SP 4/7. A short stroll in the woods.",
+   "care": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).",
+    "The loop starts and ends by the SP 4/7: keep your dog close at the road."
+   ]
+  },
+  "it": {
+   "summary": "Il Sentiero Natura N15 del Parco a San Liberato (San Ginesio), un breve anello nel bosco ceduo.",
+   "tips": "Parti da San Liberato sulla SP 4/7. Una breve passeggiata nel bosco.",
+   "care": [
+    "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515).",
+    "L’anello parte e arriva presso la SP 4/7: tieni il cane vicino sulla strada."
+   ]
+  }
+ },
+ "sibillini-n16-cessapalombo-tribbio-antico-bosco": {
+  "en": {
+   "summary": "The park’s Sentiero Natura N16 from Tribbio (Cessapalombo), a loop through woods of downy oak and hornbeam.",
+   "tips": "Start at Tribbio (Cessapalombo) and walk the loop clockwise. A low, easy loop for spring and autumn.",
+   "care": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).",
+    "The end of the loop is on the hamlet lane: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Il Sentiero Natura N16 del Parco da Tribbio (Cessapalombo), un anello tra boschi di roverella e carpino.",
+   "tips": "Parti da Tribbio (Cessapalombo) e percorri l’anello in senso orario. Un anello basso e facile per la primavera e l’autunno.",
+   "care": [
+    "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515).",
+    "La fine dell’anello è sulla strada della frazione: tieni il cane vicino."
+   ]
+  }
+ },
+ "sibillini-n4-amandola-garulla-fragili-equilibri": {
+  "en": {
+   "summary": "The park’s Sentiero Natura N4 from Garulla Superiore above Amandola, a loop through coppice woods past the hamlets of the hills.",
+   "tips": "Start at the park’s board in Garulla Superiore and walk the loop anticlockwise. Mostly in the woods: a good walk for warm days.",
+   "care": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515)."
+   ]
+  },
+  "it": {
+   "summary": "Il Sentiero Natura N4 del Parco da Garulla Superiore sopra Amandola, un anello tra i boschi cedui e le frazioni delle colline.",
+   "tips": "Parti dalla bacheca del Parco a Garulla Superiore e percorri l’anello in senso antiorario. Quasi tutto nel bosco: adatto alle giornate calde.",
+   "care": [
+    "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515)."
+   ]
+  }
+ },
+ "sibillini-n5-montefortino-colori-del-vento": {
+  "en": {
+   "summary": "The park’s Sentiero Natura N5 near Isola San Biagio (Montefortino), a loop on tracks through holm oak and beech woods.",
+   "tips": "Start by the SP148 near Isola San Biagio and walk the loop clockwise. Best in autumn for the colours.",
+   "care": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).",
+    "Mostly open: on hot days start early and bring water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Il Sentiero Natura N5 del Parco presso Isola San Biagio (Montefortino), un anello su carrarecce tra lecci e faggi.",
+   "tips": "Parti dalla SP148 presso Isola San Biagio e percorri l’anello in senso orario. Il periodo migliore è l’autunno, per i colori.",
+   "care": [
+    "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515).",
+    "Per lo più scoperto: nelle giornate calde parti presto e porta acqua per il cane."
    ]
   }
  },

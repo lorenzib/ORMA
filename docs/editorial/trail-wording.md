@@ -85,3 +85,7 @@ and `--against before.json` after it make that comparison. In the browser the
 words are looked up in `window.ORMA_TRAIL_PLAIN` by the record's own sentence
 (`trailText` in `i18n.js`); a record edited later stops matching and shows its
 own text until its plain wording is written again.
+
+## Walks written freely
+
+A walk whose text follows none of the usual patterns keeps its own sentences. `plainFree` in `scripts/plain-wording.js` takes out the figures the page already shows and the names of the sources, and splits long sentences. What it can't do in both languages goes in `data/trail-plain/hand.json`. Read a sample against the record each time the rules change.

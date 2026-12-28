@@ -1,4 +1,886 @@
 {
+ "anniviers-chandolin-botanical-yellow": {
+  "en": {
+   "summary": "A short botanical loop above Chandolin, past the Old Larch and up through the forest to the alp of Plan Losier. You come back by the pastures and the Tsapé forest road.",
+   "tips": "Start at the tourist office in Chandolin, by postbus from Sierre. Around 2,000 m, it is a summer and early-autumn walk; the Illhorn hut and the Tsapé restaurant are a short way above the trail.",
+   "care": [
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The first stretch is the Sierre–Zinal race path, busy on race day in August and with walkers in summer: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello botanico sopra Chandolin, oltre il Vecchio Larice e su nel bosco fino all’alpe di Plan Losier. Torni per i pascoli e la strada forestale del Tsapé.",
+   "tips": "Parti dall’ufficio turistico di Chandolin, in autopostale da Sierre. Intorno ai 2.000 m, è un percorso d’estate e d’inizio autunno; la Cabane Illhorn e il ristorante del Tsapé sono poco sopra il sentiero.",
+   "care": [
+    "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "Il primo tratto è il sentiero della gara Sierre–Zinal, affollato il giorno della corsa ad agosto e d’estate dagli escursionisti: tieni il cane vicino."
+   ]
+  }
+ },
+ "belalp-kugelbahnenweg-rischinerwald": {
+  "en": {
+   "summary": "A short family loop through the forest above Blatten past six marble runs made from fallen trees.",
+   "tips": "Start in Blatten bei Naters. Wooden marbles are sold at the tourist office.",
+   "care": [
+    "Children play with wooden marbles at the runs: keep your dog close and on a lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello per famiglie nel bosco sopra Blatten oltre sei piste per biglie fatte con alberi caduti.",
+   "tips": "Parti da Blatten bei Naters. Le biglie di legno si comprano all’ufficio turistico.",
+   "care": [
+    "Alle piste i bambini giocano con biglie di legno: lì tieni il cane vicino e al guinzaglio."
+   ]
+  }
+ },
+ "belalp-mund-finnen": {
+  "en": {
+   "summary": "A loop from Mund through meadows and old hamlets to the larch pastures of Finnen and an old gallows viewpoint over the Rhône valley, and back.",
+   "tips": "Start in Mund. Most beautiful in autumn, when the larches turn gold."
+  },
+  "it": {
+   "summary": "Un anello da Mund tra prati e vecchie frazioni fino ai pascoli di larici di Finnen e a un vecchio patibolo panoramico sulla valle del Rodano, e ritorno.",
+   "tips": "Parti da Mund. Il più bello in autunno, quando i larici diventano d’oro."
+  }
+ },
+ "belalp-mund-kapelle-gstein": {
+  "en": {
+   "summary": "A loop from the saffron village of Mund down to a pilgrimage chapel hidden under a huge boulder, and back up through old hamlets.",
+   "tips": "Start in Mund. Best in spring and autumn."
+  },
+  "it": {
+   "summary": "Un anello dal paese dello zafferano di Mund giù fino a una cappella di pellegrinaggio nascosta sotto un enorme masso, e ritorno tra vecchie frazioni.",
+   "tips": "Parti da Mund. Il periodo migliore è primavera e autunno."
+  }
+ },
+ "belalp-salwald-brischeru": {
+  "en": {
+   "summary": "A steep loop from the Salwald above Mund to the Brischeru alp at 2,000 m, with a view from the Dents du Midi to the Matterhorn, and back down.",
+   "tips": "Start at the Salwald above Mund."
+  },
+  "it": {
+   "summary": "Un anello ripido dal Salwald sopra Mund fino all’alpe Brischeru a 2.000 m, con una vista dai Dents du Midi al Cervino, e ritorno.",
+   "tips": "Parti dal Salwald sopra Mund."
+  }
+ },
+ "belalp-veronikas-urwald": {
+  "en": {
+   "summary": "A short loop from Blatten through a wild old-growth forest with fallen trees and small bogs to the Burgen viewpoint.",
+   "tips": "Start in Blatten bei Naters."
+  },
+  "it": {
+   "summary": "Un breve anello da Blatten in una foresta vergine selvaggia con alberi caduti e piccole torbiere fino al belvedere di Burgen.",
+   "tips": "Parti da Blatten bei Naters."
+  }
+ },
+ "bellinzona-selvasecca-lucomagno": {
+  "en": {
+   "summary": "A loop from Acquacalda on the Lucomagno through the Selvasecca reserve, Ticino’s only large stone-pine forest, to the Alpe Stabbio Nuovo and back along the Brenno.",
+   "tips": "Start at the Pro Natura centre at Acquacalda, by car or postbus over the Lucomagno road. At about 1,800 m it is a summer and autumn walk; the pass road and the reserve lie under snow in winter."
+  },
+  "it": {
+   "summary": "Un anello da Acquacalda sul Lucomagno attraverso la riserva della Selvasecca, l’unico esteso bosco di cembri del Ticino, fino all’Alpe Stabbio Nuovo e ritorno lungo il Brenno.",
+   "tips": "Parti dal Centro Pro Natura di Acquacalda, in auto o in autopostale sulla strada del Lucomagno. A circa 1.800 m è un percorso d’estate e d’autunno; d’inverno la strada del passo e la riserva sono sotto la neve."
+  }
+ },
+ "bellwald-egga-fieschertal-st-anna": {
+  "en": {
+   "summary": "A mountain loop from Bellwald over meadows by Ried and Egga, down into the Fieschertal and back up by the St. Anna chapel.",
+   "tips": "Start in Bellwald. Wear boots with a good grip for the steep stretches."
+  },
+  "it": {
+   "summary": "Un anello di montagna da Bellwald sui prati per Ried ed Egga, giù nel Fieschertal e di nuovo su per la cappella di Sant’Anna.",
+   "tips": "Parti da Bellwald. Usa scarponi con una buona suola per i tratti ripidi."
+  }
+ },
+ "ch-oa-11807480": {
+  "en": {
+   "summary": "A loop in the Beverin nature park from Mathon up to the Libi lake below the Piz Beverin and back by Lohn and its sound forest.",
+   "tips": "Start in Mathon. The fire place at the Libi lake is a good lunch stop; ask for the nature-park menu at the Muntsulej in Mathon.",
+   "care": [
+    "The first climb from Mathon to Mursenas is a steep mountain path, about 1 km: wear proper shoes and take it slowly with your dog.",
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The line crosses the Ambanida – Closiras wildlife rest zone: from 20 December to 30 April stay on the marked path."
+   ]
+  },
+  "it": {
+   "summary": "Un anello nel parco naturale Beverin da Mathon fino al lago Libi sotto il Piz Beverin e ritorno per Lohn e la sua foresta sonora.",
+   "tips": "Parti da Mathon. Il focolare al lago Libi è una buona sosta per il pranzo; al Muntsulej di Mathon chiedi il menù del parco naturale.",
+   "care": [
+    "La prima salita da Mathon a Mursenas è un sentiero di montagna ripido, circa 1 km: porta scarpe adatte e procedi con calma con il cane.",
+    "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "Il percorso attraversa la zona di tranquillità per la fauna Ambanida – Closiras: dal 20 dicembre al 30 aprile resta sul sentiero segnalato."
+   ]
+  }
+ },
+ "ch-oa-15655904": {
+  "en": {
+   "summary": "A forest and pasture loop from Heiligenschwendi to the Blueme viewing tower and back by Ringoldswil, with Lake Thun and the Bernese Alps in view.",
+   "tips": "Start at the Alpenblick bus stop in Heiligenschwendi. Climb the Blueme tower for the widest view.",
+   "care": [
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "Short stretches on quiet village and farm roads near Heiligenschwendi and Ringoldswil: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello tra boschi e pascoli da Heiligenschwendi alla torre panoramica della Blueme e ritorno per Ringoldswil, con vista sul lago di Thun e sulle Alpi bernesi.",
+   "tips": "Parti dalla fermata Alpenblick a Heiligenschwendi. Sali sulla torre della Blueme per la vista più ampia.",
+   "care": [
+    "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "Brevi tratti su tranquille strade di paese e agricole vicino a Heiligenschwendi e Ringoldswil: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "ch-oa-25084699": {
+  "en": {
+   "summary": "A gentle panorama walk from Saanenmöser by Schönried and Saali down to Gstaad, on gravel paths above the Saanenland meadows. Come back the same way.",
+   "tips": "Start at Saanenmöser station. Gstaad has a train back to Saanenmöser if you would rather not walk both ways.",
+   "care": [
+    "Almost no shade on the whole walk: on a hot day start early and carry plenty of water for your dog.",
+    "About a third of the walk is on quiet lanes and service roads between the chalets: keep your dog close there.",
+    "Saanenmöser station is the start: keep your dog on a lead on the platform and while crossing the railway."
+   ]
+  },
+  "it": {
+   "summary": "Una tranquilla passeggiata panoramica da Saanenmöser per Schönried e Saali fino a Gstaad, su sentieri sterrati sopra i prati del Saanenland. Ritorno per la stessa via.",
+   "tips": "Parti dalla stazione di Saanenmöser. Da Gstaad c’è il treno per Saanenmöser se preferisci non camminare in entrambe le direzioni.",
+   "care": [
+    "Quasi nessuna ombra su tutto il percorso: nelle giornate calde parti presto e porta molta acqua per il cane.",
+    "Circa un terzo del percorso è su tranquille stradine e strade di servizio tra gli chalet: lì tieni il cane vicino.",
+    "La partenza è alla stazione di Saanenmöser: tieni il cane al guinzaglio sul marciapiede e quando attraversi la ferrovia."
+   ]
+  }
+ },
+ "ch-oa-25219509": {
+  "en": {
+   "summary": "A short, flat art path by the Vorderrhein at Trun, past more than fifty sculptures. Come back the same way.",
+   "tips": "Start at the Ustria Ogna by the Trun campsite, about ten minutes from the station. Guided tours are offered on request.",
+   "care": [
+    "The Vorderrhein is fast and cold: keep your dog out of the water and on a lead by the bank.",
+    "The path is shared with families and visitors to the campsite: keep your dog close and away from the artworks."
+   ]
+  },
+  "it": {
+   "summary": "Un breve percorso d’arte pianeggiante lungo il Reno anteriore a Trun, tra più di cinquanta sculture. Ritorno per la stessa via.",
+   "tips": "Parti dall’Ustria Ogna presso il campeggio di Trun, a una decina di minuti dalla stazione. Su richiesta si organizzano visite guidate.",
+   "care": [
+    "Il Reno anteriore è veloce e freddo: tieni il cane fuori dall’acqua e al guinzaglio sulla riva.",
+    "Il sentiero è frequentato da famiglie e ospiti del campeggio: tieni il cane vicino e lontano dalle opere d’arte."
+   ]
+  }
+ },
+ "ch-oa-256314233": {
+  "en": {
+   "summary": "An easy loop from Schwanden over the commons above Lake Thun to the Niesenbänkli, facing the Niesen, and back by the Äschlen common.",
+   "tips": "Start at the Schwanden, Dorf bus stop. The Niesenbänkli has a simple fire place; gather your own wood in the forest.",
+   "care": [
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "About 180 m on the road through Schwanden at the start and end: keep your dog on a lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un facile anello da Schwanden sui pascoli comuni sopra il lago di Thun fino al Niesenbänkli, di fronte al Niesen, e ritorno per l’alpe di Äschlen.",
+   "tips": "Parti dalla fermata Schwanden, Dorf. Al Niesenbänkli c’è un semplice punto fuoco; la legna va raccolta da sé nel bosco.",
+   "care": [
+    "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "Circa 180 m sulla strada che attraversa Schwanden all’inizio e alla fine: lì tieni il cane al guinzaglio."
+   ]
+  }
+ },
+ "ch-oa-256315297": {
+  "en": {
+   "summary": "A sporty loop from Oberhofen on Lake Thun up the Riderbach gorge to the Niesenbänkli, facing the Niesen, and back down by the Blochhütte.",
+   "tips": "Start at the Oberhofen, Wichterheer bus stop. The Niesenbänkli has a fire place for a cervelat; gather your own wood.",
+   "care": [
+    "The climb up the Gass and the Riderbach gorge is steep, with steps: take it slowly with an older dog.",
+    "The walk starts by the lakeside main road in Oberhofen: keep your dog on a lead while crossing it and on the village lanes.",
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly."
+   ]
+  },
+  "it": {
+   "summary": "Un anello sportivo da Oberhofen sul lago di Thun su per la gola del Riderbach fino al Niesenbänkli, di fronte al Niesen, e ritorno per la Blochhütte.",
+   "tips": "Parti dalla fermata Oberhofen, Wichterheer. Al Niesenbänkli c’è un punto fuoco per arrostire il cervelat; la legna va raccolta da sé.",
+   "care": [
+    "La salita per la Gass e la gola del Riderbach è ripida, con gradini: procedi con calma con un cane anziano.",
+    "Il percorso parte accanto alla strada principale lungo il lago a Oberhofen: tieni il cane al guinzaglio quando la attraversi e sulle stradine del paese.",
+    "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+   ]
+  }
+ },
+ "ch-oa-45783155": {
+  "en": {
+   "summary": "A short, almost level walk from Vella across the Val Lumnezia meadows, past the history milestones, to the Davos Munts bathing lake. Come back the same way.",
+   "tips": "Start at the Vella, Sumsiaras post bus stop. Bring a swimsuit in summer.",
+   "care": [
+    "No shade on the way: on a hot day carry water for your dog.",
+    "The walk starts by the valley road at Vella: keep your dog on a lead while crossing it."
+   ]
+  },
+  "it": {
+   "summary": "Una breve passeggiata quasi pianeggiante da Vella attraverso i prati della Val Lumnezia, oltre le pietre miliari della storia, fino al lago balneabile di Davos Munts. Ritorno per la stessa via.",
+   "tips": "Parti dalla fermata postale Vella, Sumsiaras. D’estate porta il costume.",
+   "care": [
+    "Nessuna ombra lungo il percorso: nelle giornate calde porta acqua per il cane.",
+    "Il percorso parte accanto alla strada della valle a Vella: tieni il cane al guinzaglio quando la attraversi."
+   ]
+  }
+ },
+ "ch-oa-59558787": {
+  "en": {
+   "summary": "A loop in the lower Blenio valley from Malvaglia through Ludiano and the chestnut woods to the old hamlet of Selvapiana, down to Semione and past Serravalle castle.",
+   "tips": "Start at Malvaglia Rongie. Good in every season at this low height; in summer walk early.",
+   "care": [
+    "About 950 m is a mountain path through the chestnut woods: wear proper shoes and take it slowly with your dog.",
+    "The walk passes through the villages of Malvaglia, Ludiano and Semione and crosses the valley road: keep your dog on a lead there.",
+    "The lower Blenio valley is hot in summer: walk early, and carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Un anello nella bassa Valle di Blenio da Malvaglia per Ludiano e i boschi di castagni fino all’antico nucleo di Selvapiana, giù a Semione e oltre il Castello di Serravalle.",
+   "tips": "Parti da Malvaglia Rongie. A questa quota è adatto in ogni stagione; d’estate cammina presto.",
+   "care": [
+    "Circa 950 m sono un sentiero di montagna nei boschi di castagni: porta scarpe adatte e procedi con calma con il cane.",
+    "Il percorso attraversa i paesi di Malvaglia, Ludiano e Semione e la strada della valle: lì tieni il cane al guinzaglio.",
+    "D’estate la bassa Valle di Blenio è calda: cammina presto e porta acqua per il cane."
+   ]
+  }
+ },
+ "ch-oa-65360968": {
+  "en": {
+   "summary": "A gentle winter loop on forest tracks from Nante above Airolo by Segna to the Alpe Nuova and Ravina, sheltered from the wind.",
+   "tips": "Start at Nante above Airolo. A prepared winter path from November to April; stop at the Chalet Ravina."
+  },
+  "it": {
+   "summary": "Un tranquillo anello invernale su strade forestali da Nante sopra Airolo per Segna fino all’Alpe Nuova e a Ravina, al riparo dal vento.",
+   "tips": "Parti da Nante sopra Airolo. Un sentiero invernale battuto da novembre ad aprile; fermati allo Chalet Ravina."
+  }
+ },
+ "ch-oa-66883919": {
+  "en": {
+   "summary": "A varied loop from Bönigen on Lake Brienz to the Erschwanden waterfall in the forest and the Oberallmi lookout, and back by Acherhubel.",
+   "tips": "Start at the Bönigen tourist office. The Oberallmi barbecue place is a good stop; the farm shop at Acherhubel keeps opening hours. Not advised after heavy rain."
+  },
+  "it": {
+   "summary": "Un anello vario da Bönigen sul lago di Brienz fino alla cascata di Erschwanden nel bosco e al belvedere di Oberallmi, e ritorno per Acherhubel.",
+   "tips": "Parti dall’ufficio del turismo di Bönigen. L’area barbecue di Oberallmi è una buona sosta; il negozio della fattoria di Acherhubel ha i suoi orari. Sconsigliato dopo forti piogge."
+  }
+ },
+ "ch-oa-67530344": {
+  "en": {
+   "summary": "A short family loop above Surcuolm, where the woodpecker Hilarius leads you past fifteen talking wooden figures, with views over the Surselva.",
+   "tips": "Start at the top of Surcuolm. Bring a phone for the stories, and something to grill at the Pradual fire place.",
+   "care": [
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "About a third of the loop is on quiet lanes above the village, used by the odd car: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello per famiglie sopra Surcuolm, dove il picchio Hilarius ti guida oltre quindici figure di legno parlanti, con vista sulla Surselva.",
+   "tips": "Parti dalla parte alta di Surcuolm. Porta il telefono per ascoltare le storie, e qualcosa da grigliare al punto fuoco di Pradual.",
+   "care": [
+    "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "Circa un terzo dell’anello è su tranquille stradine sopra il paese, percorse da qualche auto: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "ch-oa-802066398": {
+  "en": {
+   "summary": "A short theme loop from Kandersteg station into the wild forest above the village, with nine stations about wilderness.",
+   "tips": "Start at Kandersteg station. Bring a phone for the QR codes at the stations.",
+   "care": [
+    "About 2.1 km is a mountain path through the forest: wear proper shoes and take it slowly with your dog.",
+    "The walk starts at a station and on the Bahnhofstrasse: keep your dog on a lead on the platform and on the road."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello tematico dalla stazione di Kandersteg nel bosco selvaggio sopra il paese, con nove tappe sulla natura selvaggia.",
+   "tips": "Parti dalla stazione di Kandersteg. Porta il telefono per i codici QR alle tappe.",
+   "care": [
+    "Circa 2,1 km sono un sentiero di montagna nel bosco: porta scarpe adatte e procedi con calma con il cane.",
+    "Il percorso parte da una stazione e sulla Bahnhofstrasse: tieni il cane al guinzaglio sul marciapiede e sulla strada."
+   ]
+  }
+ },
+ "diemtigtal-grimmialp-round-walk": {
+  "en": {
+   "summary": "An easy loop at the head of the Diemtigtal, along the Senggibach and the Grimmimutz trail, by the Blauseeli and over the slope to Schwenden and back.",
+   "tips": "Start at Senggiweid, by postbus from Oey-Diemtigen to Grimmialp (paid parking at the start). The park calls it a stroller walk; in winter part of it is a signed winter path, but snow lies late at 1,200 m.",
+   "care": [
+    "About a third of the loop is on quiet hamlet lanes, with a short stretch beside the valley road at Schwenden: keep your dog close there.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The first stretch is a children’s play trail and busy with families at weekends: keep your dog close by the play stations."
+   ]
+  },
+  "it": {
+   "summary": "Un anello facile in fondo al Diemtigtal, lungo il Senggibach e il percorso Grimmimutz, accanto al Blauseeli e sul pendio fino a Schwenden e ritorno.",
+   "tips": "Parti da Senggiweid, in autopostale da Oey-Diemtigen fino a Grimmialp (parcheggio a pagamento alla partenza). Il parco lo indica come percorso per passeggini; d’inverno una parte è un sentiero invernale segnalato, ma a 1.200 m la neve resta a lungo.",
+   "care": [
+    "Circa un terzo dell’anello è su stradine tranquille tra le frazioni, con un breve tratto accanto alla strada della valle a Schwenden: lì tieni il cane vicino.",
+    "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "Il primo tratto è un percorso gioco per bambini, affollato di famiglie nel fine settimana: tieni il cane vicino presso le postazioni."
+   ]
+  }
+ },
+ "diemtigtal-grimmimutz-adventure-trail": {
+  "en": {
+   "summary": "A short forest loop at Grimmialp, up the Senggibach and round by the Mutzenstube and the Türli, on the play trail of Grimmimutz the forest goblin.",
+   "tips": "Start at Senggiweid, by postbus from Oey-Diemtigen to Grimmialp (paid parking at the start). The park asks an entry fee for the play trail (CHF 5 per person); a stroller can go as far as the Mutzenstube, where a shortcut leads back.",
+   "care": [
+    "A children’s play trail, busy with families at weekends and in the holidays: keep your dog close and on a lead by the play stations and the barbecue places.",
+    "The path runs beside the Senggibach: keep your dog out of the stream where the banks are steep."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello nel bosco alla Grimmialp, su lungo il Senggibach e intorno per la Mutzenstube e il Türli, sul percorso gioco del folletto Grimmimutz.",
+   "tips": "Parti da Senggiweid, in autopostale da Oey-Diemtigen fino a Grimmialp (parcheggio a pagamento alla partenza). Il parco chiede un biglietto d’ingresso per il percorso gioco (CHF 5 a persona). Con il passeggino si arriva fino alla Mutzenstube, da dove una scorciatoia riporta alla partenza.",
+   "care": [
+    "Un percorso gioco per bambini, affollato di famiglie nei fine settimana e nelle vacanze: tieni il cane vicino e al guinzaglio presso le postazioni gioco e le aree per grigliare.",
+    "Il sentiero corre accanto al Senggibach: tieni il cane fuori dal torrente dove le sponde sono ripide."
+   ]
+  }
+ },
+ "diemtigtal-riedli-wiriehorn": {
+  "en": {
+   "summary": "From the Wiriehorn valley station at Riedli past the carpenters’ houses of Entschwil and up through the forest and over the alp to the Wiriehorn mountain hotel. Come back the same way.",
+   "tips": "Start at Riedli, by postbus from Oey-Diemtigen (about 100 paid spaces at the valley station). For a shorter day, walk up and ride the chairlift down when it runs. Bring a sausage for the fire place at Röschtenschwend.",
+   "care": [
+    "Downhill bikers use the path between Röschtenschwend and the mountain hotel on their way to the start of the bike run: keep your dog on a short lead there.",
+    "About two fifths of the walk is on quiet lanes through the Riedli holiday centre and Entschwil: keep your dog close for the odd car.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly."
+   ]
+  },
+  "it": {
+   "summary": "Dalla stazione a valle del Wiriehorn a Riedli oltre le case dei falegnami di Entschwil, su per il bosco e l’alpe fino all’hotel di montagna Wiriehorn. Ritorno per la stessa via.",
+   "tips": "Parti da Riedli, in autopostale da Oey-Diemtigen (circa 100 posti a pagamento alla stazione a valle). Per una giornata più corta, sali a piedi e scendi in seggiovia quando funziona. Porta una salsiccia per il punto fuoco di Röschtenschwend.",
+   "care": [
+    "Tra Röschtenschwend e l’hotel di montagna i biker della discesa usano il sentiero per raggiungere la partenza della pista: lì tieni il cane al guinzaglio corto.",
+    "Circa due quinti del percorso sono su stradine tranquille nel centro vacanze di Riedli e a Entschwil: tieni il cane vicino per qualche auto.",
+    "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+   ]
+  }
+ },
+ "engadin-gravatscha-innauen": {
+  "en": {
+   "summary": "A level loop on the revitalised Inn floodplain at Bever, past the Lej Gravatscha pond to the Gravatscha campsite and back along the river.",
+   "tips": "Start at the Isellas car park at Bever. Bring binoculars for the birds on the Lej Gravatscha.",
+   "care": [
+    "From 15 May to 30 September dogs may not enter the meadows and pastures of Bever and Samedan: keep your dog on the path across the floodplain.",
+    "The Inn and its side channels run fast after rain and in the snowmelt: keep your dog out of the river.",
+    "The loop passes the lane by the Samedan airfield and the Via Isellas back to the car park: keep your dog on a lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello pianeggiante nella piana alluvionale rivitalizzata dell’Inn a Bever, oltre lo stagno di Lej Gravatscha fino al campeggio di Gravatscha e ritorno lungo il fiume.",
+   "tips": "Parti dal parcheggio Isellas a Bever. Porta un binocolo per gli uccelli sul Lej Gravatscha.",
+   "care": [
+    "Dal 15 maggio al 30 settembre i cani non possono entrare nei prati e nei pascoli di Bever e Samedan: tieni il cane sul sentiero attraverso la piana.",
+    "L’Inn e i suoi bracci laterali scorrono veloci dopo la pioggia e durante il disgelo: tieni il cane fuori dal fiume.",
+    "L’anello passa sulla stradina presso l’aerodromo di Samedan e sulla Via Isellas fino al parcheggio: lì tieni il cane al guinzaglio."
+   ]
+  }
+ },
+ "engadin-la-punt-forest-route": {
+  "en": {
+   "summary": "A short forest nature trail between La Punt Chamues-ch and Madulain, past labelled plants and carved wooden animals, with a picnic area and fountain.",
+   "tips": "Start at the forest edge on the Madulain side of La Punt. Let children look for the eleven carved wooden animals.",
+   "care": [
+    "The loop runs in the wildlife rest zone God Ars, God sur Sassella, closed to walkers from 20 December to 30 April: walk it only from May to October.",
+    "Forestry vehicles may use the forest roads: keep your dog close when one comes."
+   ]
+  },
+  "it": {
+   "summary": "Un breve sentiero didattico nel bosco tra La Punt Chamues-ch e Madulain, tra piante con il loro cartellino e animali scolpiti nel legno, con un’area picnic e una fontana.",
+   "tips": "Parti dal margine del bosco sul lato di Madulain di La Punt. Fai cercare ai bambini gli undici animali scolpiti nel legno.",
+   "care": [
+    "L’anello attraversa la zona di tranquillità per la fauna God Ars, God sur Sassella, chiusa agli escursionisti dal 20 dicembre al 30 aprile: percorrilo solo da maggio a ottobre.",
+    "Sulle strade forestali possono passare mezzi forestali: tieni il cane vicino quando ne arriva uno."
+   ]
+  }
+ },
+ "entlebuch-bramboden-napf": {
+  "en": {
+   "summary": "A long ridge walk from Bramboden through the forested Napf hills to the Napf summit, with views into deep ravines, and back.",
+   "tips": "Start in Bramboden. Clear autumn days give the widest view from the Napf.",
+   "care": [
+    "A long walk with many short climbs and no water on the ridges: carry enough for your dog.",
+    "The ridges drop steeply into deep ravines such as the Änziloch: keep your dog close at the viewpoints.",
+    "The first 1.2 km out of Bramboden is a quiet asphalt lane with farm traffic: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata in cresta da Bramboden tra le colline boscose del Napf fino alla cima, con vista su profondi burroni, e ritorno.",
+   "tips": "Parti da Bramboden. Le limpide giornate d’autunno regalano la vista più ampia dal Napf.",
+   "care": [
+    "Un percorso lungo con molte brevi salite e senz’acqua sulle creste: porta abbastanza acqua per il cane.",
+    "Le creste scendono ripide in profondi burroni come l’Änziloch: ai punti panoramici tieni il cane vicino.",
+    "Il primo 1,2 km da Bramboden è una stradina asfaltata tranquilla con traffico agricolo: tieni il cane vicino."
+   ]
+  }
+ },
+ "entlebuch-chaes-chessi-weg-tannigsboden": {
+  "en": {
+   "summary": "A steady climb through flowering alp meadows to the Tannigsboden alp, with boards on cheese-making on the way, and back.",
+   "tips": "Start at the Mürebach bridge. The toll road to the bridge starts at Kemmeriboden-Bad."
+  },
+  "it": {
+   "summary": "Una salita regolare tra pascoli fioriti fino all’alpe Tannigsboden, con pannelli sulla produzione del formaggio, e ritorno.",
+   "tips": "Parti dal ponte sul Mürebach. La strada a pedaggio per il ponte parte da Kemmeriboden-Bad."
+  }
+ },
+ "entlebuch-eremitenweg-gfellen-bruedere": {
+  "en": {
+   "summary": "A short, easy loop from Gfellen along a forest river to an old hermits’ alp with a tiny chapel, with a side path to a waterfall.",
+   "tips": "Start at Gfellen. Good with a pram, with a picnic and barbecue place just before the waterfall.",
+   "care": [
+    "The first stretch out of Gfellen follows the Glaubenberg road: keep your dog on a short lead there.",
+    "The Grosse Entle can run fast after rain: keep your dog out of the river.",
+    "On the third weekend of August the hunters’ shooting contest is held at Gfellen: the path stays open, but the gunfire may upset a nervous dog."
+   ]
+  },
+  "it": {
+   "summary": "Un anello breve e facile da Gfellen lungo un fiume nel bosco fino a un antico alpeggio di eremiti con una piccola cappella, con una deviazione verso una cascata.",
+   "tips": "Parti da Gfellen. Adatto al passeggino, con un’area picnic e grill poco prima della cascata.",
+   "care": [
+    "Il primo tratto da Gfellen segue la strada del Glaubenberg: lì tieni il cane al guinzaglio corto.",
+    "Dopo la pioggia la Grosse Entle può scorrere impetuosa: tieni il cane fuori dal fiume.",
+    "Nel terzo fine settimana di agosto a Gfellen si tiene la gara di tiro dei cacciatori: il sentiero resta aperto, ma gli spari possono spaventare un cane ansioso."
+   ]
+  }
+ },
+ "entlebuch-fluehli-chessiloch": {
+  "en": {
+   "summary": "A loop from Flühli past the Schwandalp Kneipp pond and through a wooded gorge to the Chessiloch waterfall and a long suspension bridge. You come back along the Waldemme.",
+   "tips": "Start in Flühli. The waterfall is at its fullest after rain or snowmelt in spring.",
+   "care": [
+    "The path up the gorge to the Chessiloch is rough and rocky, with steps by the waterfall: keep your dog on a short lead there.",
+    "The Chessimätteli suspension bridge sways over a deep gorge: lead your dog across calmly, and carry a nervous small dog.",
+    "At Hüttlenen the walk crosses the main road through the valley: lead on and cross with care.",
+    "The Kneipp pools at the Schwandalpweiher are a bathing facility: keep your dog out of them."
+   ]
+  },
+  "it": {
+   "summary": "Un anello da Flühli oltre lo stagno Kneipp della Schwandalp e attraverso una gola boscosa fino alla cascata del Chessiloch e a un lungo ponte sospeso. Torni lungo la Waldemme.",
+   "tips": "Parti da Flühli. La cascata è più impetuosa dopo la pioggia o con lo scioglimento della neve in primavera.",
+   "care": [
+    "Il sentiero su per la gola verso il Chessiloch è accidentato e roccioso, con gradini presso la cascata: lì tieni il cane al guinzaglio corto.",
+    "Il ponte sospeso Chessimätteli oscilla sopra una gola profonda: fai attraversare il cane al guinzaglio con calma, e porta in braccio un cane piccolo che ha paura.",
+    "A Hüttlenen il percorso attraversa la strada principale della valle: guinzaglio e attraversa con prudenza.",
+    "Le vasche Kneipp dello Schwandalpweiher sono un impianto per bagni: tieni il cane fuori dall’acqua."
+   ]
+  }
+ },
+ "entlebuch-heiligkreuz-farneren-first": {
+  "en": {
+   "summary": "A loop from Heiligkreuz through forest to the Farneren summit and along an open ridge to the Berghaus First, with wide views over the Entlebuch.",
+   "tips": "Start at Heiligkreuz. The sun terrace of the Berghaus First looks out to the Schimbrig."
+  },
+  "it": {
+   "summary": "Un anello da Heiligkreuz nel bosco fino alla cima della Farneren e lungo una cresta aperta fino al Berghaus First, con ampie vedute sull’Entlebuch.",
+   "tips": "Parti da Heiligkreuz. Dalla terrazza del Berghaus First si vede lo Schimbrig."
+  }
+ },
+ "entlebuch-hirsegg-bodenhuetten": {
+  "en": {
+   "summary": "A loop from Hirsegg through pastures and open forest at the foot of the Schrattenflue to the Bodenhütten alp, with views to the Brienzer Rothorn.",
+   "tips": "Start at Hirsegg. The PostBus stops at the start."
+  },
+  "it": {
+   "summary": "Un anello da Hirsegg tra pascoli e bosco rado ai piedi della Schrattenflue fino all’alpe Bodenhütten, con vista sul Brienzer Rothorn.",
+   "tips": "Parti da Hirsegg. L’AutoPostale ferma proprio alla partenza."
+  }
+ },
+ "entlebuch-soerenberg-rossweid": {
+  "en": {
+   "summary": "A loop from Sörenberg up through forest and protected moorland to the Rossweid and back down over the alps.",
+   "tips": "Start in Sörenberg. The Rossweid gondola can shorten it, and the loop can be walked either way."
+  },
+  "it": {
+   "summary": "Un anello da Sörenberg su per il bosco e le torbiere protette fino alla Rossweid, con discesa sugli alpeggi.",
+   "tips": "Parti da Sörenberg. La cabinovia della Rossweid permette di accorciarlo, e l’anello si può percorrere in entrambi i sensi."
+  }
+ },
+ "gantrisch-alp-selibuehl-stierenhuette": {
+  "en": {
+   "summary": "A short, easy alp track from the Gurnigel pass to the Alp Selibühl and back, with views over Lake Thun and the Gantrisch chain; crocuses in spring.",
+   "tips": "Start at the Stierenhütte on the Gurnigel. Come in late spring for the crocuses, but keep your dog on a lead until the end of June."
+  },
+  "it": {
+   "summary": "Una breve e facile strada d’alpeggio dal passo del Gurnigel all’alpe Selibühl e ritorno, con vista sul lago di Thun e sulla catena del Gantrisch; crochi in primavera.",
+   "tips": "Parti dalla Stierenhütte sul Gurnigel. Vieni a fine primavera per i crochi, ma tieni il cane al guinzaglio fino alla fine di giugno."
+  }
+ },
+ "gantrisch-guerbequelle-wasserscheide": {
+  "en": {
+   "summary": "A varied loop from the Gurnigel pass over alp pastures and through a stone-pine wood under limestone walls, past the source and the waterfall of the Gürbe. There is a view to Lake Thun.",
+   "tips": "Start at the Wasserscheide on the Gurnigel. Check the opening times of the alp buvettes before you go."
+  },
+  "it": {
+   "summary": "Un anello vario dal passo del Gurnigel tra pascoli d’alpeggio e in una cembreta sotto pareti calcaree, oltre la sorgente e la cascata della Gürbe. C’è vista sul lago di Thun.",
+   "tips": "Parti dalla Wasserscheide sul Gurnigel. Controlla prima gli orari dei buvette d’alpeggio."
+  }
+ },
+ "glarnerland-braunwald-nussbuel": {
+  "en": {
+   "summary": "An easy, almost level walk from car-free Braunwald through spruce woods and alp meadows, over small streams, to the Nussbüel inn and back, facing the Ortstock.",
+   "tips": "Take the train to Linthal and the Braunwaldbahn up to Braunwald. The Nussbüel inn at the turning point has a sunny terrace.",
+   "care": [
+    "Glarus law asks for a lead in the woods and along forest edges all year, which covers much of this walk: keep your dog on a lead there.",
+    "Keep your dog on a lead on the funicular and at its stations, as Glarus law asks.",
+    "Horse-drawn carriages and the odd service vehicle use the way to the Nussbüel: keep your dog close when they pass.",
+    "Cows may graze the Bräch alp and the meadows beside the path in summer: walk round the herds calmly with your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata facile, quasi in piano, da Braunwald senza auto tra boschi di abeti e prati d’alpeggio, oltre piccoli ruscelli, fino alla locanda del Nussbüel e ritorno, di fronte all’Ortstock.",
+   "tips": "Prendi il treno fino a Linthal e la Braunwaldbahn fino a Braunwald. La locanda del Nussbüel, dove si torna indietro, ha una terrazza al sole.",
+   "care": [
+    "La legge glaronese chiede il guinzaglio nei boschi e lungo i margini del bosco tutto l’anno, cosa che riguarda buona parte di questo percorso: lì tieni il cane al guinzaglio.",
+    "Tieni il cane al guinzaglio sulla funicolare e nelle sue stazioni, come chiede la legge glaronese.",
+    "Carrozze a cavalli e qualche veicolo di servizio percorrono la via del Nussbüel: tieni il cane vicino quando passano.",
+    "D’estate le mucche possono pascolare sull’alpe Bräch e sui prati accanto al sentiero: aggira le mandrie con calma tenendo il cane vicino."
+   ]
+  }
+ },
+ "heidiland-bad-ragaz-guschachopf": {
+  "en": {
+   "summary": "A short loop from the centre of Bad Ragaz up through the Chrinnenwald, past St. Anne’s chapel, to the Guschachopf viewpoint over the Sarganserland. You come back down a forest path.",
+   "tips": "Start at the Bad Ragaz Post bus stop, by train and bus 451. Low and mostly in the woods, it is a walk for every season; in autumn the woods are full of mushrooms.",
+   "care": [
+    "The last bit up to the viewpoint is a short, steep flight of steps: take it slowly and keep your dog close.",
+    "The start and finish cross the busy village centre of Bad Ragaz: keep your dog on a lead there and at the bus stop.",
+    "A short stretch of the way down follows the asphalt Valenserstrasse: keep your dog close for cars."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello dal centro di Bad Ragaz su per il Chrinnenwald, oltre la cappella di Sant’Anna, fino al punto panoramico del Guschachopf sul Sarganserland. Torni giù per un sentiero nel bosco.",
+   "tips": "Parti dalla fermata Bad Ragaz Post, in treno e con l’autobus 451. Basso e quasi tutto nel bosco, è un percorso per ogni stagione; in autunno il bosco è pieno di funghi.",
+   "care": [
+    "L’ultimo pezzo fino al punto panoramico è una breve e ripida scalinata: affrontala con calma e tieni il cane vicino.",
+    "La partenza e l’arrivo attraversano il trafficato centro di Bad Ragaz: lì e alla fermata tieni il cane al guinzaglio.",
+    "Un breve tratto della discesa segue la Valenserstrasse asfaltata: tieni il cane vicino per le auto."
+   ]
+  }
+ },
+ "heidiland-mels-chapfensee": {
+  "en": {
+   "summary": "An easy loop from Vermol above Mels, down through the woods and round the Chapfensee in its protected moorland, and back.",
+   "tips": "Start at the Vermol car park above Mels. Bring a sausage for the fire places by the lake; on summer weekends go early, as the lake is a popular picnic spot.",
+   "care": [
+    "Round the Chapfensee Mels forbids letting dogs off the lead: keep your dog on a lead there, and out of the protected bog and the lake shore.",
+    "The lake is popular with mountain bikers: keep your dog close on the shared paths."
+   ]
+  },
+  "it": {
+   "summary": "Un anello facile da Vermol sopra Mels, giù nel bosco e intorno al Chapfensee nella sua torbiera protetta, e ritorno.",
+   "tips": "Parti dal parcheggio di Vermol sopra Mels. Porta una salsiccia per i punti fuoco sul lago; nei fine settimana d’estate parti presto, perché il lago è un posto molto amato per i picnic.",
+   "care": [
+    "Intorno al Chapfensee Mels vieta di slegare i cani: lì tieni il cane al guinzaglio e fuori dalla torbiera protetta e dalla riva del lago.",
+    "Il lago è molto frequentato dai biker: tieni il cane vicino sui sentieri condivisi."
+   ]
+  }
+ },
+ "lotschental-alte-suon-buerchen-brandalp": {
+  "en": {
+   "summary": "An easy, shady path from Bürchen through larch forest beside an old irrigation channel to the Brandalp, and back; golden in autumn.",
+   "tips": "Start in Bürchen. Most beautiful in October, when the larches turn gold.",
+   "care": [
+    "Cattle may graze round the Ronalpe and the Waldstafel in summer: Valais law asks for a lead near livestock.",
+    "The Alte Suon is a working irrigation channel: keep your dog from digging at its banks."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero facile e ombroso da Bürchen nel lariceto accanto a un antico canale d’irrigazione fino alla Brandalp, e ritorno; dorato in autunno.",
+   "tips": "Parti da Bürchen. Il più bello in ottobre, quando i larici diventano d’oro.",
+   "care": [
+    "D’estate le mucche possono pascolare attorno alla Ronalpe e al Waldstafel: la legge vallesana chiede il guinzaglio vicino al bestiame.",
+    "La Alte Suon è un canale d’irrigazione in uso: non lasciare che il cane scavi sulle sue sponde."
+   ]
+  }
+ },
+ "lotschental-haengebruecke-haltsuon-unterbaech": {
+  "en": {
+   "summary": "A short loop from Unterbäch over a suspension bridge and back along a babbling irrigation channel through forest and meadows.",
+   "tips": "Start in Unterbäch."
+  },
+  "it": {
+   "summary": "Un breve anello da Unterbäch su un ponte sospeso e ritorno lungo un canale d’irrigazione che gorgoglia tra bosco e prati.",
+   "tips": "Parti da Unterbäch."
+  }
+ },
+ "lotschental-planetenweg-visp-stalden": {
+  "en": {
+   "summary": "A gentle valley path from Visp up the Vispa to Stalden past the planets of a model solar system, through vineyards and pine woods, and back.",
+   "tips": "Start in Visp. Walk it one way and take the train or bus back from Stalden if you prefer a short day."
+  },
+  "it": {
+   "summary": "Un tranquillo sentiero di valle da Visp su lungo la Vispa fino a Stalden oltre i pianeti di un modello del sistema solare, tra vigneti e pinete, e ritorno.",
+   "tips": "Parti da Visp. Se preferisci una giornata breve, percorrilo in un senso e torna da Stalden in treno o in autobus."
+  }
+ },
+ "lugano-montecenerino-strada-storica": {
+  "en": {
+   "summary": "From Rivera over the Monte Ceneri pass and down the restored medieval cobbled road to Quartino, through chestnut woods. Come back the same way.",
+   "tips": "Start at Rivera-Bironico station. For a shorter day, walk it one way and take the train back from Quartino. Low and in the woods, it can be walked all year."
+  },
+  "it": {
+   "summary": "Da Rivera oltre il passo del Monte Ceneri e giù per l’antico selciato medievale restaurato fino a Quartino, tra i boschi di castagni. Ritorno per la stessa via.",
+   "tips": "Parti dalla stazione di Rivera-Bironico. Per una giornata più corta, falla solo andata e torna in treno da Quartino. Bassa e nel bosco, si percorre tutto l’anno."
+  }
+ },
+ "lugano-san-zeno-nature-trail": {
+  "en": {
+   "summary": "From Lamone over the wooded hill of San Zeno, past ten nature stations and a view over the lake of Origlio, to Taverne station. Come back the same way.",
+   "tips": "Start at Lamone-Cadempino station, a few minutes by train from Lugano. For a shorter day, walk it one way and take the train back from Taverne. Low and in the woods, it can be walked all year."
+  },
+  "it": {
+   "summary": "Da Lamone sulla collina boscosa di San Zeno, oltre dieci stazioni naturalistiche e una vista sul laghetto di Origlio, fino alla stazione di Taverne. Ritorno per la stessa via.",
+   "tips": "Parti dalla stazione di Lamone-Cadempino, a pochi minuti di treno da Lugano. Per una giornata più corta, falla solo andata e torna in treno da Taverne. Bassa e nel bosco, si percorre tutto l’anno."
+  }
+ },
+ "saastal-alpentour-saas-balen": {
+  "en": {
+   "summary": "A demanding loop from Saas-Balen up to quiet alps and summer meadows far from the crowds, on a high path, and back down.",
+   "tips": "Start at the Saas-Balen car park. A long mountain day."
+  },
+  "it": {
+   "summary": "Un anello impegnativo da Saas-Balen su fino a tranquilli alpeggi e prati estivi lontani dalla folla, su un sentiero in quota, e ritorno.",
+   "tips": "Parti dal parcheggio di Saas-Balen. Una lunga giornata in montagna."
+  }
+ },
+ "saastal-carl-zuckmayer-weg": {
+  "en": {
+   "summary": "A loop above Saas-Fee through the larch forest to the Alpenblick restaurant, on the writer Carl Zuckmayer’s favourite walk, with the glaciers in view.",
+   "tips": "Start in Saas-Fee."
+  },
+  "it": {
+   "summary": "Un anello sopra Saas-Fee nel bosco di larici fino al ristorante Alpenblick, sulla passeggiata preferita dello scrittore Carl Zuckmayer, con vista sui ghiacciai.",
+   "tips": "Parti da Saas-Fee."
+  }
+ },
+ "saastal-dorfrundweg-saas-fee": {
+  "en": {
+   "summary": "A loop round Saas-Fee on the slopes above the village, through larch forest and meadows with the glaciers in front. You come back by the old water mill.",
+   "tips": "Start at the Saas-Fee bus terminal.",
+   "care": [
+    "Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello attorno a Saas-Fee sui pendii sopra il paese, tra boschi di larici e prati con i ghiacciai di fronte. Torni oltre il vecchio mulino ad acqua.",
+   "tips": "Parti dal terminal degli autobus di Saas-Fee.",
+   "care": [
+    "Saas-Fee è senza auto, ma sulle stradine del paese passano veicoli elettrici: tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "saastal-familienweg-hannig": {
+  "en": {
+   "summary": "A steady climb from Saas-Fee on the wide sledge-run track through the larch forest to the Hannig, facing the glaciers, and back down.",
+   "tips": "Start at the Wildi in Saas-Fee. Go between June and October.",
+   "care": [
+    "Mountain bikes and the gondola service vehicles use the track: keep your dog close.",
+    "Cattle or sheep may graze the meadows near the Hannig in summer: keep your dog on a lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita regolare da Saas-Fee sull’ampia strada della pista da slittino nel bosco di larici fino all’Hannig, di fronte ai ghiacciai, e ritorno.",
+   "tips": "Parti dalla Wildi a Saas-Fee. Vai da giugno a ottobre.",
+   "care": [
+    "Mountain bike e mezzi di servizio della cabinovia usano la strada: tieni il cane vicino.",
+    "D’estate mucche o pecore possono pascolare sui prati vicino all’Hannig: tieni il cane al guinzaglio."
+   ]
+  }
+ },
+ "saastal-im-sengg": {
+  "en": {
+   "summary": "A climb from Bidermatten through the larch forest to the old hamlet of Sengg and on to Saas-Fee, and back down.",
+   "tips": "Start at the Bidermatten bus stop."
+  },
+  "it": {
+   "summary": "Una salita da Bidermatten nel bosco di larici fino alla vecchia frazione di Sengg e avanti fino a Saas-Fee, e ritorno.",
+   "tips": "Parti dalla fermata Bidermatten."
+  }
+ },
+ "saastal-kapellenweg-saas-fee": {
+  "en": {
+   "summary": "The historic chapel path from below Saas-Fee up through the forest past fifteen small chapels to the Hohe Stiege, and back.",
+   "tips": "Start at the Zenlauinen bus stop.",
+   "care": [
+    "The old path has stone steps and is slippery when wet: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Lo storico sentiero delle cappelle da sotto Saas-Fee su nel bosco oltre quindici piccole cappelle fino alla Hohe Stiege, e ritorno.",
+   "tips": "Parti dalla fermata Zenlauinen.",
+   "care": [
+    "Il vecchio sentiero ha gradini di pietra ed è scivoloso col bagnato: tieni il cane vicino."
+   ]
+  }
+ },
+ "saastal-mattmark-rundgang": {
+  "en": {
+   "summary": "An almost flat high-alpine loop round the Mattmark lake at 2,200 m, below glaciers and peaks, from the dam to the Distelalp and back.",
+   "tips": "Start at the Mattmark dam car park. Go between June and October.",
+   "care": [
+    "The walk is at 2,200 m with no shade: watch your dog for heat and sun on clear days.",
+    "Sheep or cattle may graze round the Distelalp in summer: Valais law asks for a lead near livestock.",
+    "Mountain bikes and joggers use the shore track: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Un anello d’alta montagna quasi pianeggiante attorno al lago di Mattmark a 2.200 m, sotto ghiacciai e cime, dalla diga alla Distelalp e ritorno.",
+   "tips": "Parti dal parcheggio della diga di Mattmark. Vai da giugno a ottobre.",
+   "care": [
+    "Il giro è a 2.200 m senza ombra: controlla il cane per caldo e sole nelle giornate limpide.",
+    "D’estate pecore o mucche possono pascolare attorno alla Distelalp: la legge vallesana chiede il guinzaglio vicino al bestiame.",
+    "Mountain bike e chi corre usano la strada lungo la riva: tieni il cane vicino."
+   ]
+  }
+ },
+ "saastal-saumweg-saas-grund-saas-fee": {
+  "en": {
+   "summary": "The old mule path from Saas-Grund up through the forest past the St. Joseph chapel to Saas-Fee, and back down.",
+   "tips": "Start at the Saas-Grund Post bus stop."
+  },
+  "it": {
+   "summary": "La vecchia mulattiera da Saas-Grund su nel bosco oltre la cappella di San Giuseppe fino a Saas-Fee, e ritorno.",
+   "tips": "Parti dalla fermata Post di Saas-Grund."
+  }
+ },
+ "saastal-schluchtrundweg-saas-fee": {
+  "en": {
+   "summary": "A short loop from Saas-Fee down to the gorge, past the chapel of the Hohe Stiege and Bodmen, and back over a suspension bridge high above the gorge.",
+   "tips": "Start at the Saas-Fee bus terminal. It can be walked either way round."
+  },
+  "it": {
+   "summary": "Un breve anello da Saas-Fee giù fino alla gola, oltre la cappella della Hohe Stiege e Bodmen, e ritorno su un ponte sospeso alto sopra la gola.",
+   "tips": "Parti dal terminal degli autobus di Saas-Fee. Si può percorrere nei due sensi."
+  }
+ },
+ "saastal-suone-rittmal-saas-balen": {
+  "en": {
+   "summary": "A mountain loop from Saas-Balen up to the old Rittmal irrigation channel, along it through the forest to Matt, and back down past a waterfall.",
+   "tips": "Start at the Saas-Balen car park. Go between June and October."
+  },
+  "it": {
+   "summary": "Un anello di montagna da Saas-Balen su fino all’antica suone di Rittmal, lungo di essa nel bosco fino a Matt, e ritorno oltre una cascata.",
+   "tips": "Parti dal parcheggio di Saas-Balen. Vai da giugno a ottobre."
+  }
+ },
+ "saastal-suone-unnerwasser": {
+  "en": {
+   "summary": "An easy walk along a restored irrigation channel on the slope above Saas-Fee, with the glaciers in view, and back.",
+   "tips": "Start at the Wildi in Saas-Fee.",
+   "care": [
+    "Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un facile giro lungo un canale irriguo restaurato sul pendio sopra Saas-Fee, con vista sui ghiacciai, e ritorno.",
+   "tips": "Parti dalla Wildi a Saas-Fee.",
+   "care": [
+    "Saas-Fee è senza auto, ma sulle stradine del paese passano veicoli elettrici: tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "saastal-suonenrundweg-saas-fee": {
+  "en": {
+   "summary": "A gentle loop round Saas-Fee along its old irrigation channels, with the glaciers in front.",
+   "tips": "Start at the Saas-Fee Postrondell.",
+   "care": [
+    "Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there.",
+    "A short stretch beside a channel is narrow: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Un tranquillo anello attorno a Saas-Fee lungo i suoi antichi canali irrigui, con i ghiacciai di fronte.",
+   "tips": "Parti dal Postrondell di Saas-Fee.",
+   "care": [
+    "Saas-Fee è senza auto, ma sulle stradine del paese passano veicoli elettrici: tieni il cane al guinzaglio corto.",
+    "Un breve tratto accanto a un canale è stretto: tieni il cane vicino."
+   ]
+  }
+ },
+ "saastal-waldweg-bodmen": {
+  "en": {
+   "summary": "An easy forest track through the larch forest from Saas-Fee past the Waldhaus Bodmen to Saas-Almagell, and back.",
+   "tips": "Start at the Panoramabrücke in Saas-Fee.",
+   "care": [
+    "The Waldhaus Bodmen keeps small animals in an open zoo: keep your dog on a short lead there.",
+    "The Panoramabrücke is a suspension bridge high over the gorge: keep your dog close on it."
+   ]
+  },
+  "it": {
+   "summary": "Una facile strada forestale nel bosco di larici da Saas-Fee oltre il Waldhaus Bodmen fino a Saas-Almagell, e ritorno.",
+   "tips": "Parti dal Panoramabrücke a Saas-Fee.",
+   "care": [
+    "Il Waldhaus Bodmen tiene piccoli animali in uno zoo all’aperto: tieni il cane al guinzaglio corto.",
+    "Il Panoramabrücke è un ponte sospeso alto sopra la gola: tieni il cane vicino."
+   ]
+  }
+ },
+ "saastal-weg-der-stille-saas-grund": {
+  "en": {
+   "summary": "A quiet meditation path above Saas-Grund through the larch forest to the St. Antonius chapel, and back.",
+   "tips": "Start at the Hohsaas valley station in Saas-Grund.",
+   "care": [
+    "The start and the end at Bidermatten are on short stretches of lane: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un tranquillo sentiero di meditazione sopra Saas-Grund nel bosco di larici fino alla cappella di Sant’Antonio, e ritorno.",
+   "tips": "Parti dalla stazione a valle di Hohsaas a Saas-Grund.",
+   "care": [
+    "La partenza e l’arrivo a Bidermatten sono su brevi tratti di stradina: tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "swiss-alphutte-tritt-from-grund": {
+  "en": {
+   "summary": "A walk from Grund up through woods and clearings past Unterst Hütte to Alphütte Tritt. Come back the same way.",
+   "tips": "Start at Grund. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una camminata da Grund tra boschi e radure passando per Unterst Hütte fino ad Alphütte Tritt. Ritorno per la stessa via.",
+   "tips": "Parti da Grund. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-altstafelruns-from-grund": {
+  "en": {
+   "summary": "A climb through woods and clearings to Altstafelruns. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Grund and follow the yellow signs. You pass Fittereneggli, then reach Altstafelruns. Come back the same way.",
+   "start": "Start at Grund (Glarus Süd), at about 819 m. The bus stop “Engi, Dorf” is about 250 m away.",
+   "care": [
+    "There are about 440 m between the lowest and highest point: take the way down slowly to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e radure fino ad Altstafelruns. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Grund e segui i segnavia gialli. Passi per Fittereneggli, poi arrivi ad Altstafelruns. Torna per la stessa via.",
+   "start": "Parti da Grund (Glarus Süd), a circa 819 m. La fermata dell’autobus “Engi, Dorf” è a circa 250 m.",
+   "care": [
+    "Tra il punto più basso e il più alto ci sono circa 440 m: scendi con calma per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-anzegg-from-luthern-bad": {
+  "en": {
+   "summary": "A walk from Luthern Bad up through woods and clearings past Ober-Niespel to Änzegg. Come back the same way.",
+   "tips": "Start at Luthern Bad. Some of the walk is in the shade and some is open.",
+   "care": [
+    "There are about 150 m between the lowest and highest point: take the way down slowly to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Luthern Bad tra boschi e radure passando per Ober-Niespel fino a Änzegg. Ritorno per la stessa via.",
+   "tips": "Parti da Luthern Bad. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Tra il punto più basso e il più alto ci sono circa 150 m: scendi con calma per proteggere le zampe del cane."
+   ]
+  }
+ },
  "swiss-ardeve-from-grugnay": {
   "en": {
    "summary": "A long climb through the woods to L’Ardève. Come back the same way.",
@@ -16,6 +898,138 @@
    "start": "Parti da Grugnay (Chamoson), a circa 768 m.",
    "care": [
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-arosa-and-ochsenalp-loop": {
+  "en": {
+   "summary": "A signed loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start.",
+   "tips": "Start at Arosa. Go in summer or early autumn: the highest point is at about 2,142 m, where snow stays late.",
+   "care": [
+    "Part of the walk is an official mountain trail (white-red-white signs), so it can be steep or narrow: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Arosa su pendii aperti e pascoli passando per Maran, Prätschalp, Rot Tritt, Ochsenalp e Scheidegg, fino al punto di partenza.",
+   "tips": "Parti da Arosa. Vai d’estate o a inizio autunno: il punto più alto è a circa 2.142 m, dove la neve resta a lungo.",
+   "care": [
+    "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-bemont-from-bovernier": {
+  "en": {
+   "summary": "A short climb through woods and clearings to Bémont. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Bovernier and follow the yellow and white-red-white signs to Bémont. Come back the same way.",
+   "start": "Start at Bovernier, at about 617 m; there is a car park.",
+   "care": [
+    "About 0.7 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita tra boschi e radure fino a Bémont. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Bovernier e segui i segnavia gialli e bianco-rosso-bianchi fino a Bémont. Torna per la stessa via.",
+   "start": "Parti da Bovernier, a circa 617 m; c’è un parcheggio.",
+   "care": [
+    "Circa 0,7 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-bergli-unter-stafel-from-chnu": {
+  "en": {
+   "summary": "A walk from Chnü up through woods and clearings past Stutz to Bergli Unter Stafel. Come back the same way.",
+   "tips": "Start at Chnü. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una camminata da Chnü tra boschi e radure passando per Stutz fino a Bergli Unter Stafel. Ritorno per la stessa via.",
+   "tips": "Parti da Chnü. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-bovine-from-plan-de-lau": {
+  "en": {
+   "summary": "A long climb through woods and clearings to Bovine. Come back the same way.",
+   "tips": "Go in summer or early autumn: snow stays late near the top. About half of the walk is in the shade.",
+   "directions": "Start at Plan de l’Au and follow the white-red-white signs to Bovine. Come back the same way.",
+   "start": "Start at Plan de l’Au (Martigny-Combe), at about 1,320 m.",
+   "care": [
+    "About 1.7 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita tra boschi e radure fino a Bovine. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o a inizio autunno: in alto la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "directions": "Parti dal Plan de l’Au e segui i segnavia bianco-rosso-bianchi fino a Bovine. Torna per la stessa via.",
+   "start": "Parti dal Plan de l’Au (Martigny-Combe), a circa 1.320 m.",
+   "care": [
+    "Circa 1,7 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-champex-ladray-champex-den-bas": {
+  "en": {
+   "summary": "A walk from L’Adray down through woods and clearings to Champex d’en-Bas. Come back the same way.",
+   "tips": "Start at L’Adray. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About 3.7 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 40% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 38 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da L’Adray tra boschi e radure fino a Champex d’en-Bas. Ritorno per la stessa via.",
+   "tips": "Parti da L’Adray. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa 3,7 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 40% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 38 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-champex-le-signal-from-chez-les-reuses": {
+  "en": {
+   "summary": "A climb through the woods to Le Signal. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at Chez les Reuses and follow the yellow and white-red-white signs to Le Signal. Come back the same way.",
+   "start": "Start at Chez les Reuses (Orsières), at about 1,195 m; there is a car park.",
+   "care": [
+    "About 1.6 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Le Signal. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Chez les Reuses e segui i segnavia gialli e bianco-rosso-bianchi fino a Le Signal. Torna per la stessa via.",
+   "start": "Parti da Chez les Reuses (Orsières), a circa 1.195 m; c’è un parcheggio.",
+   "care": [
+    "Circa 1,6 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-chanzelsagen-from-hubeli": {
+  "en": {
+   "summary": "A walk from Hübeli across open slopes and pastures past Opfersei, Seeblenschür and Ober-Fluh to Chanzelsagen. Come back the same way.",
+   "tips": "Start at Hübeli. There is little shade: start early on hot days.",
+   "care": [
+    "About 16% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Hübeli su pendii aperti e pascoli passando per Opfersei, Seeblenschür e Ober-Fluh fino a Chanzelsagen. Ritorno per la stessa via.",
+   "tips": "Parti da Hübeli. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa il 16% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
    ]
   }
  },
@@ -39,6 +1053,74 @@
    ]
   }
  },
+ "swiss-chlustalden-from-richisau": {
+  "en": {
+   "summary": "A walk from Richisau through the woods to Chlüstalden. Come back the same way.",
+   "tips": "Start at Richisau. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una camminata da Richisau nel bosco fino a Chlüstalden. Ritorno per la stessa via.",
+   "tips": "Parti da Richisau. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-chlustalden-from-steppelbrucke": {
+  "en": {
+   "summary": "A climb through the woods to Chlüstalden. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Steppelbrücke and follow the yellow signs. You pass Chlüstaldenstutz, then reach Chlüstalden. Come back the same way.",
+   "start": "Start at Steppelbrücke (Glarus), at about 855 m; there is a car park nearby. The bus stop “Klöntal, Plätz” is about 150 m away.",
+   "care": [
+    "Almost half of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Chlüstalden. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Steppelbrücke e segui i segnavia gialli. Passi per Chlüstaldenstutz, poi arrivi a Chlüstalden. Torna per la stessa via.",
+   "start": "Parti da Steppelbrücke (Glarus), a circa 855 m; c’è un parcheggio vicino. La fermata dell’autobus “Klöntal, Plätz” è a circa 150 m.",
+   "care": [
+    "Quasi metà del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-chraje-from-eigenthal": {
+  "en": {
+   "summary": "A walk from Eigenthal down through the woods past Guberwald to Chräje. Come back the same way.",
+   "tips": "Start at Eigenthal. Some of the walk is in the shade and some is open.",
+   "care": [
+    "There are about 150 m between the lowest and highest point: take the way down slowly to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Eigenthal nel bosco passando per Guberwald fino a Chräje. Ritorno per la stessa via.",
+   "tips": "Parti da Eigenthal. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Tra il punto più basso e il più alto ci sono circa 150 m: scendi con calma per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-chreuelberg-from-mattlaui": {
+  "en": {
+   "summary": "A climb through the woods to Chreuelberg. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Mattlaui and follow the yellow and white-red-white signs. You pass Alten Ächer, then reach Chreuelberg. Come back the same way.",
+   "start": "Start at Mattlaui (Glarus Süd), at about 802 m; there is a car park nearby. The bus stop “Engi, Landesplattenberg” is about 100 m away.",
+   "care": [
+    "Part of the walk is an official mountain trail (white-red-white signs), so it can be steep or narrow: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Chreuelberg. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Mattlaui e segui i segnavia gialli e bianco-rosso-bianchi. Passi per Alten Ächer, poi arrivi a Chreuelberg. Torna per la stessa via.",
+   "start": "Parti da Mattlaui (Glarus Süd), a circa 802 m; c’è un parcheggio vicino. La fermata dell’autobus “Engi, Landesplattenberg” è a circa 100 m.",
+   "care": [
+    "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
  "swiss-coude-du-rhone-from-dorenaz": {
   "en": {
    "summary": "A walk through woods and clearings to Coude du Rhône. Come back the same way.",
@@ -56,6 +1138,200 @@
    "start": "Parti da Dorénaz, a circa 449 m; c’è un parcheggio.",
    "care": [
     "Circa il 37% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-crestasee-conn-and-caumasee-loop": {
+  "en": {
+   "summary": "A signed loop from Flims Waldhaus through the woods past Lag Prau Pulté, Crestasee, Conn and Caumasee, back to the start.",
+   "tips": "Start at Flims Waldhaus. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Un anello segnalato da Flims Waldhaus nel bosco passando per Lag Prau Pulté, Crestasee, Conn e Caumasee, fino al punto di partenza.",
+   "tips": "Parti da Flims Waldhaus. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-dachli-from-krabel": {
+  "en": {
+   "summary": "A walk from Kräbel up through the woods to Dächli. Come back the same way.",
+   "tips": "Start at Kräbel. Most of the walk is in the shade, so it suits warm days."
+  },
+  "it": {
+   "summary": "Una camminata da Kräbel nel bosco fino a Dächli. Ritorno per la stessa via.",
+   "tips": "Parti da Kräbel. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "swiss-durnand-bemont-from-le-borgeaud": {
+  "en": {
+   "summary": "A climb through woods and clearings to Bémont. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Le Borgeaud and follow the yellow and white-red-white signs to Bémont. Come back the same way.",
+   "start": "Start at Le Borgeaud (Bovernier), at about 634 m; there is a car park.",
+   "care": [
+    "About 0.8 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 36% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 136 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra boschi e radure fino a Bémont. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Le Borgeaud e segui i segnavia gialli e bianco-rosso-bianchi fino a Bémont. Torna per la stessa via.",
+   "start": "Parti da Le Borgeaud (Bovernier), a circa 634 m; c’è un parcheggio.",
+   "care": [
+    "Circa 0,8 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 36% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 136 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-euschblanggen-from-chnu": {
+  "en": {
+   "summary": "A walk from Chnü up through the woods to Euschblanggen. Come back the same way.",
+   "tips": "Start at Chnü. Most of the walk is in the shade, so it suits warm days."
+  },
+  "it": {
+   "summary": "Una camminata da Chnü nel bosco fino a Euschblanggen. Ritorno per la stessa via.",
+   "tips": "Parti da Chnü. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "swiss-giw-gibidum-lake-loop": {
+  "en": {
+   "summary": "A signed loop from Giw across open slopes and pastures past Gibidumpass and Gibidum, back to the start.",
+   "tips": "Start at Giw. Go in summer or early autumn: the highest point is at about 2,316 m, where snow stays late.",
+   "care": [
+    "About 5.8 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Giw su pendii aperti e pascoli passando per Gibidumpass e Gibidum, fino al punto di partenza.",
+   "tips": "Parti da Giw. Vai d’estate o a inizio autunno: il punto più alto è a circa 2.316 m, dove la neve resta a lungo.",
+   "care": [
+    "Circa 5,8 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-gmeinalp-from-holl": {
+  "en": {
+   "summary": "A climb through the woods to Gmeinalp. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Höll and follow the yellow signs to Gmeinalp. Come back the same way.",
+   "start": "Start at Höll (Hergiswil bei Willisau), at about 775 m; there is a car park nearby.",
+   "care": [
+    "There are about 240 m between the lowest and highest point: take the way down slowly to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Gmeinalp. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Höll e segui i segnavia gialli fino a Gmeinalp. Torna per la stessa via.",
+   "start": "Parti da Höll (Hergiswil bei Willisau), a circa 775 m; c’è un parcheggio vicino.",
+   "care": [
+    "Tra il punto più basso e il più alto ci sono circa 240 m: scendi con calma per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-grappli-from-obersee": {
+  "en": {
+   "summary": "A walk from Obersee up through the woods to Grappli. Come back the same way.",
+   "tips": "Start at Obersee. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una camminata da Obersee nel bosco fino a Grappli. Ritorno per la stessa via.",
+   "tips": "Parti da Obersee. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-gubel-from-brulaui": {
+  "en": {
+   "summary": "A walk from Brulaui through the woods past Rietboden to Gubel. Come back the same way.",
+   "tips": "Start at Brulaui. Most of the walk is in the shade, so it suits warm days."
+  },
+  "it": {
+   "summary": "Una camminata da Brulaui nel bosco passando per Rietboden fino a Gubel. Ritorno per la stessa via.",
+   "tips": "Parti da Brulaui. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "swiss-habergschwand-from-fronalp": {
+  "en": {
+   "summary": "A long walk through woods and clearings to Habergschwänd. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Fronalp and follow the yellow signs. You pass Mullern, Sattelboden and Mittlere Nüenalp, then reach Habergschwänd. Come back the same way.",
+   "start": "Start at Fronalp (Glarus Nord), at about 1,388 m; there is a car park nearby.",
+   "care": [
+    "About 22% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga camminata tra boschi e radure fino a Habergschwänd. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Fronalp e segui i segnavia gialli. Passi per Mullern, Sattelboden e Mittlere Nüenalp, poi arrivi a Habergschwänd. Torna per la stessa via.",
+   "start": "Parti da Fronalp (Glarus Nord), a circa 1.388 m; c’è un parcheggio vicino.",
+   "care": [
+    "Circa il 22% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-hinter-saggberg-from-weiden": {
+  "en": {
+   "summary": "A short climb through the woods to Hinter Saggberg. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at Weiden and follow the yellow signs to Hinter Saggberg. Come back the same way.",
+   "start": "Start at Weiden (Glarus), at about 853 m; there is a car park nearby. The bus stop “Klöntal, Rhodannenberg” is about 250 m away.",
+   "care": [
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita nel bosco fino a Hinter Saggberg. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Weiden e segui i segnavia gialli fino a Hinter Saggberg. Torna per la stessa via.",
+   "start": "Parti da Weiden (Glarus), a circa 853 m; c’è un parcheggio vicino. La fermata dell’autobus “Klöntal, Rhodannenberg” è a circa 250 m.",
+   "care": [
+    "Circa un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-huttenberge-from-walenguflen": {
+  "en": {
+   "summary": "A walk from Walenguflen up across open slopes and pastures past Hüttlachen to Hüttenberge. Come back the same way.",
+   "tips": "Start at Walenguflen. There is little shade: start early on hot days.",
+   "care": [
+    "There are about 350 m between the lowest and highest point: take the way down slowly to spare your dog’s paws."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Walenguflen su pendii aperti e pascoli passando per Hüttlachen fino a Hüttenberge. Ritorno per la stessa via.",
+   "tips": "Parti da Walenguflen. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Tra il punto più basso e il più alto ci sono circa 350 m: scendi con calma per proteggere le zampe del cane."
+   ]
+  }
+ },
+ "swiss-la-crevasse-from-col-des-planches": {
+  "en": {
+   "summary": "A climb through the woods to La Crevasse. Come back the same way.",
+   "tips": "Go in summer or early autumn: snow stays late near the top. About half of the walk is in the shade.",
+   "directions": "Start at Col des Planches and follow the yellow and white-red-white signs to La Crevasse. Come back the same way.",
+   "start": "Start at Col des Planches (Val de Bagnes), at about 1,408 m; there is a car park.",
+   "care": [
+    "About 3.1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 17% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a La Crevasse. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o a inizio autunno: in alto la neve resta a lungo. Circa metà del percorso è all’ombra.",
+   "directions": "Parti dal Col des Planches e segui i segnavia gialli e bianco-rosso-bianchi fino a La Crevasse. Torna per la stessa via.",
+   "start": "Parti dal Col des Planches (Val de Bagnes), a circa 1.408 m; c’è un parcheggio.",
+   "care": [
+    "Circa 3,1 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 17% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
    ]
   }
  },
@@ -79,6 +1355,220 @@
    ]
   }
  },
+ "swiss-landwasserviadukt-from-alvaneu-bad": {
+  "en": {
+   "summary": "A walk from Alvaneu Bad across open slopes and pastures to Landwasserviadukt. Come back the same way.",
+   "tips": "Start at Alvaneu Bad. There is little shade: start early on hot days.",
+   "care": [
+    "Part of the walk is an official mountain trail (white-red-white signs), so it can be steep or narrow: you and your dog need to be sure-footed.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Alvaneu Bad su pendii aperti e pascoli fino a Landwasserviadukt. Ritorno per la stessa via.",
+   "tips": "Parti da Alvaneu Bad. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane.",
+    "Circa un decimo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-leidboden-from-davos-wiesen": {
+  "en": {
+   "summary": "A walk from Davos Wiesen through the woods to Leidboden. Come back the same way.",
+   "tips": "Start at Davos Wiesen. Most of the walk is in the shade, so it suits warm days."
+  },
+  "it": {
+   "summary": "Una camminata da Davos Wiesen nel bosco fino a Leidboden. Ritorno per la stessa via.",
+   "tips": "Parti da Davos Wiesen. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "swiss-les-avants-narcissus-path": {
+  "en": {
+   "summary": "A signed loop from Les Avants through woods and clearings past Sonloup, Le Cubly and Azot, back to the start.",
+   "tips": "Start at Les Avants. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 268 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Les Avants tra boschi e radure passando per Sonloup, Le Cubly e Azot, fino al punto di partenza.",
+   "tips": "Parti da Les Avants. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa un quarto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 268 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-les-moulins-from-etiez": {
+  "en": {
+   "summary": "A walk from Etiez through fields and meadows to Les Moulins. Come back the same way.",
+   "tips": "Start at Etiez. There is little shade: start early on hot days.",
+   "care": [
+    "Almost half of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 72 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Etiez tra campi e prati fino a Les Moulins. Ritorno per la stessa via.",
+   "tips": "Parti da Etiez. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Quasi metà del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 72 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-les-shlerondes-from-sarreyer": {
+  "en": {
+   "summary": "A long climb across open slopes and pastures to Les Shlérondes. Come back the same way.",
+   "tips": "Go in summer or early autumn: snow stays late near the top. There is little shade, so start early on hot days.",
+   "directions": "Start at Sarreyer and follow the yellow and white-red-white signs. You pass Les Creux, then reach Les Shlérondes. Come back the same way.",
+   "start": "Start at Sarreyer (Val de Bagnes), at about 1,240 m.",
+   "care": [
+    "About 4.4 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita su pendii aperti e pascoli fino a Les Shlérondes. Ritorno per la stessa via.",
+   "tips": "Vai d’estate o a inizio autunno: in alto la neve resta a lungo. C’è poca ombra: nelle giornate calde parti presto.",
+   "directions": "Parti da Sarreyer e segui i segnavia gialli e bianco-rosso-bianchi. Passi per Les Creux, poi arrivi a Les Shlérondes. Torna per la stessa via.",
+   "start": "Parti da Sarreyer (Val de Bagnes), a circa 1.240 m.",
+   "care": [
+    "Circa 4,4 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-menzberg-from-gutenegg": {
+  "en": {
+   "summary": "A walk from Gutenegg across open slopes and pastures past Chorb and Ankeschwändi to Menzberg. Come back the same way.",
+   "tips": "Start at Gutenegg. There is little shade: start early on hot days.",
+   "care": [
+    "About 18% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 300 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Gutenegg su pendii aperti e pascoli passando per Chorb e Ankeschwändi fino a Menzberg. Ritorno per la stessa via.",
+   "tips": "Parti da Gutenegg. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa il 18% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 300 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-ober-murtschen-from-merlen": {
+  "en": {
+   "summary": "A walk from Merlen up through woods and clearings past Gsponbachfall and Mürtschenalp to Ober Mürtschen. Come back the same way.",
+   "tips": "Start at Merlen. Go in summer or early autumn: the highest point is at about 1,722 m, where snow stays late."
+  },
+  "it": {
+   "summary": "Una camminata da Merlen tra boschi e radure passando per Gsponbachfall e Mürtschenalp fino a Ober Mürtschen. Ritorno per la stessa via.",
+   "tips": "Parti da Merlen. Vai d’estate o a inizio autunno: il punto più alto è a circa 1.722 m, dove la neve resta a lungo."
+  }
+ },
+ "swiss-obersee-and-nafels-berg-loop": {
+  "en": {
+   "summary": "A signed loop from Obersee through woods and clearings past Näfels Berg, Vorderahornen, Ällenboden and Stafelbrücke, back to the start.",
+   "tips": "Start at Obersee. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Un anello segnalato da Obersee tra boschi e radure passando per Näfels Berg, Vorderahornen, Ällenboden e Stafelbrücke, fino al punto di partenza.",
+   "tips": "Parti da Obersee. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-obstock-from-facht": {
+  "en": {
+   "summary": "A walk from Facht up through the woods past Wändenwald to Obstock. Come back the same way.",
+   "tips": "Start at Facht. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una camminata da Facht nel bosco passando per Wändenwald fino a Obstock. Ritorno per la stessa via.",
+   "tips": "Parti da Facht. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-passerelle-a-farinet-from-saillon": {
+  "en": {
+   "summary": "A walk from Saillon up through vineyards, then woods to Passerelle à Farinet. Come back the same way.",
+   "tips": "Start at Saillon. There is little shade: start early on hot days.",
+   "care": [
+    "About 44% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Saillon tra i vigneti e poi nel bosco fino a Passerelle à Farinet. Ritorno per la stessa via.",
+   "tips": "Parti da Saillon. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa il 44% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-planajeur-from-les-granges": {
+  "en": {
+   "summary": "A climb through the woods to Planajeur. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Les Granges and follow the yellow and white-red-white signs to Planajeur. Come back the same way.",
+   "start": "Start at Les Granges (Salvan), at about 1,058 m; there is a car park.",
+   "care": [
+    "About 1.4 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 23% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Planajeur. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Les Granges e segui i segnavia gialli e bianco-rosso-bianchi fino a Planajeur. Torna per la stessa via.",
+   "start": "Parti da Les Granges (Salvan), a circa 1.058 m; c’è un parcheggio.",
+   "care": [
+    "Circa 1,4 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 23% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-plaun-sulla-sesa-from-alvaneu-dorf": {
+  "en": {
+   "summary": "A walk from Alvaneu Dorf up through woods and clearings to Plaun sulla Sesa. Come back the same way.",
+   "tips": "Start at Alvaneu Dorf. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una camminata da Alvaneu Dorf tra boschi e radure fino a Plaun sulla Sesa. Ritorno per la stessa via.",
+   "tips": "Parti da Alvaneu Dorf. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "swiss-riom-from-lai-barnagn": {
+  "en": {
+   "summary": "A walk from Lai Barnagn across open slopes and pastures past Crap Barnagn to Riom. Come back the same way.",
+   "tips": "Start at Lai Barnagn. There is little shade: start early on hot days.",
+   "care": [
+    "About 12% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Lai Barnagn su pendii aperti e pascoli passando per Crap Barnagn fino a Riom. Ritorno per la stessa via.",
+   "tips": "Parti da Lai Barnagn. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa il 12% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-saillon-from-la-cleusette": {
+  "en": {
+   "summary": "A walk from La Cleusette through the vineyards to Saillon. Come back the same way.",
+   "tips": "Start at La Cleusette. There is little shade: start early on hot days.",
+   "care": [
+    "About half of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da La Cleusette tra i vigneti fino a Saillon. Ritorno per la stessa via.",
+   "tips": "Parti da La Cleusette. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa metà del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
  "swiss-salvan-from-vernayaz": {
   "en": {
    "summary": "A climb through the woods to Salvan. Come back the same way.",
@@ -96,6 +1586,190 @@
    "start": "Parti da Vernayaz, a circa 456 m; c’è un parcheggio.",
    "care": [
     "Attraversi o segui una strada per circa 270 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-sarine-chateau-doex-gerignoz": {
+  "en": {
+   "summary": "A walk from Château-d’Oex through woods and clearings past Pont Turrian to Gérignoz. Come back the same way.",
+   "tips": "Start at Château-d’Oex. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About a fifth of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Château-d’Oex tra boschi e radure passando per Pont Turrian fino a Gérignoz. Ritorno per la stessa via.",
+   "tips": "Parti da Château-d’Oex. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa un quinto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-schonboden-from-davos-wiesen": {
+  "en": {
+   "summary": "A walk from Davos Wiesen through the woods past Wiesner Viadukt to Schönboden. Come back the same way.",
+   "tips": "Start at Davos Wiesen. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "Part of the walk is an official mountain trail (white-red-white signs), so it can be steep or narrow: you and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Davos Wiesen nel bosco passando per Wiesner Viadukt fino a Schönboden. Ritorno per la stessa via.",
+   "tips": "Parti da Davos Wiesen. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
+ "swiss-schwandi-from-matt": {
+  "en": {
+   "summary": "A walk from Matt across open slopes and pastures past Brittern to Schwändi. Come back the same way.",
+   "tips": "Start at Matt. There is little shade: start early on hot days.",
+   "care": [
+    "About a fifth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 150 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Matt su pendii aperti e pascoli passando per Brittern fino a Schwändi. Ritorno per la stessa via.",
+   "tips": "Parti da Matt. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa un quinto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 150 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-schwandi-from-rigi-staffel": {
+  "en": {
+   "summary": "A walk from Rigi Staffel down across open slopes and pastures to Schwändi. Come back the same way.",
+   "tips": "Start at Rigi Staffel. Go in summer or early autumn: the highest point is at about 1,653 m, where snow stays late."
+  },
+  "it": {
+   "summary": "Una camminata da Rigi Staffel su pendii aperti e pascoli fino a Schwändi. Ritorno per la stessa via.",
+   "tips": "Parti da Rigi Staffel. Vai d’estate o a inizio autunno: il punto più alto è a circa 1.653 m, dove la neve resta a lungo."
+  }
+ },
+ "swiss-sommet-des-vignes-from-la-batiaz": {
+  "en": {
+   "summary": "A walk from La Bâtiaz up through the vineyards past Plan Cerisier to Sommet des Vignes. Come back the same way.",
+   "tips": "Start at La Bâtiaz. There is little shade: start early on hot days.",
+   "care": [
+    "At about 1.2 km, don’t take the direct path up to Sommet des Vignes: it’s closed for safety until further notice. Stay on the lane, then follow the signed detour.",
+    "Almost half of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 18 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da La Bâtiaz tra i vigneti passando per Plan Cerisier fino al Sommet des Vignes. Ritorno per la stessa via.",
+   "tips": "Parti da La Bâtiaz. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "A circa 1,2 km non prendere il sentiero diretto per Sommet des Vignes: è chiuso per sicurezza fino a nuovo avviso. Resta sulla stradina, poi segui la deviazione segnalata.",
+    "Quasi metà del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 18 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-turliboden-from-moos": {
+  "en": {
+   "summary": "A walk from Moos up across open slopes and pastures past Ratlis and Chängel to Türliboden. Come back the same way.",
+   "tips": "Start at Moos. There is little shade: start early on hot days.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Moos su pendii aperti e pascoli passando per Ratlis e Chängel fino a Türliboden. Ritorno per la stessa via.",
+   "tips": "Parti da Moos. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-turtmanntal-gruben-holustei-loop": {
+  "en": {
+   "summary": "A signed loop from Gruben across open slopes and pastures past Vorders Sänntum, Holustei and Grüobu, back to the start.",
+   "tips": "Start at Gruben. Go in summer or early autumn: the highest point is at about 2,364 m, where snow stays late.",
+   "care": [
+    "One short pitch, about 31 m, is steeper and harder than the rest: take it slowly and keep your dog close.",
+    "About 1.9 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 63 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Gruben su pendii aperti e pascoli passando per Vorders Sänntum, Holustei e Grüobu, fino al punto di partenza.",
+   "tips": "Parti da Gruben. Vai d’estate o a inizio autunno: il punto più alto è a circa 2.364 m, dove la neve resta a lungo.",
+   "care": [
+    "Un breve tratto di circa 31 m è più ripido e difficile del resto: affrontalo con calma e tieni il cane vicino.",
+    "Circa 1,9 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 63 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-wildspitz-from-halsegg": {
+  "en": {
+   "summary": "A walk from Halsegg up through woods and clearings past Langmatt to Wildspitz. Come back the same way.",
+   "tips": "Start at Halsegg. There is little shade: start early on hot days."
+  },
+  "it": {
+   "summary": "Una camminata da Halsegg tra boschi e radure passando per Langmatt fino a Wildspitz. Ritorno per la stessa via.",
+   "tips": "Parti da Halsegg. C’è poca ombra: nelle giornate calde parti presto."
+  }
+ },
+ "swiss-wysswasser-path-from-fiesch": {
+  "en": {
+   "summary": "A walk from Fiesch through meadows and beside the river to Fieschertal. Come back the same way.",
+   "tips": "Start at Fiesch. There is little shade: start early on hot days.",
+   "care": [
+    "About a fifth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 46 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Fiesch tra i prati e lungo il fiume fino a Fieschertal. Ritorno per la stessa via.",
+   "tips": "Parti da Fiesch. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa un quinto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 46 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "swiss-zinols-from-surava": {
+  "en": {
+   "summary": "A walk from Surava through woods and clearings past Plan la Rezgia to Zinols. Come back the same way.",
+   "tips": "Start at Surava. Some of the walk is in the shade and some is open.",
+   "care": [
+    "Part of the walk is an official mountain trail (white-red-white signs), so it can be steep or narrow: you and your dog need to be sure-footed.",
+    "You cross or follow a road for about 90 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Surava tra boschi e radure passando per Plan la Rezgia fino a Zinols. Ritorno per la stessa via.",
+   "tips": "Parti da Surava. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane.",
+    "Attraversi o segui una strada per circa 90 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "ticino-melano-cascata-del-botto": {
+  "en": {
+   "summary": "From Melano up through chestnut woods to the 68 m Cascata del Botto and the village of Rovio, above Lake Lugano. Come back the same way.",
+   "tips": "Start in Melano, by train or bus. After rain the waterfall is at its best but the path is slippery; wear shoes with a good grip. Low and in the woods, it can be walked all year.",
+   "care": [
+    "After the clearing the path narrows and runs along a steeper slope, more exposed: keep your dog close and on a short lead there.",
+    "Swimming is banned at the Cascata del Botto: keep your dog out of the pool and the stream, which can run fast after rain.",
+    "The Via Carbonera out of Melano is an asphalt lane with some traffic: keep your dog close on it."
+   ]
+  },
+  "it": {
+   "summary": "Da Melano tra i boschi di castagni fino alla Cascata del Botto, alta 68 m, e al paese di Rovio, sopra il Lago di Lugano. Ritorno per la stessa via.",
+   "tips": "Parti da Melano, in treno o in autobus. Dopo la pioggia la cascata dà il meglio ma il sentiero è scivoloso; servono scarpe con una buona suola. Bassa e nel bosco, si percorre tutto l’anno.",
+   "care": [
+    "Dopo la radura il sentiero si restringe e corre su un pendio più ripido, più esposto: lì tieni il cane vicino e al guinzaglio corto.",
+    "Alla Cascata del Botto è vietato fare il bagno: tieni il cane fuori dalla pozza e dal torrente, che dopo la pioggia può essere impetuoso.",
+    "La Via Carbonera in uscita da Melano è una stradina asfaltata con un po’ di traffico: lì tieni il cane vicino."
    ]
   }
  }

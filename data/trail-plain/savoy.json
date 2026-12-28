@@ -1,4 +1,82 @@
 {
+ "geotrek-61193": {
+  "en": {
+   "summary": "A gentle forest walk from Notre-Dame-du-Pré to Hauteville, an old hamlet reached only on foot. Come back the same way.",
+   "tips": "Park below the church of Notre-Dame-du-Pré. A shady walk for a warm day.",
+   "care": [
+    "The first part, out and back, is on the Route de la Scie and service lanes (about 650 m each way): keep your dog on a lead there.",
+    "Hauteville is a hamlet with houses still in use: keep your dog close and quiet there."
+   ]
+  },
+  "it": {
+   "summary": "Un tranquillo percorso nel bosco da Notre-Dame-du-Pré a Hauteville, un’antica frazione raggiungibile solo a piedi. Ritorno per la stessa via.",
+   "tips": "Parcheggia sotto la chiesa di Notre-Dame-du-Pré. Un percorso all’ombra per una giornata calda.",
+   "care": [
+    "Il primo tratto, all’andata e al ritorno, è sulla Route de la Scie e su stradine di servizio (circa 650 m per verso): lì tieni il cane al guinzaglio.",
+    "Hauteville è una frazione con case ancora abitate: lì tieni il cane vicino e tranquillo."
+   ]
+  }
+ },
+ "geotrek-62226": {
+  "en": {
+   "summary": "From the village of Saint-Marcel up a stony farm track and through the Pérouse wood to a prehistoric cup-marked stone. Come back the same way.",
+   "tips": "Park by the old school in Saint-Marcel. A good short walk for a hot day, mostly in the woods.",
+   "care": [
+    "The start crosses the bridge over the busy N90: keep your dog on a short lead until you are on the track."
+   ]
+  },
+  "it": {
+   "summary": "Dal paese di Saint-Marcel su per una pista agricola sassosa e nel bosco della Pérouse fino a una pietra preistorica a coppelle. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino alla vecchia scuola di Saint-Marcel. Una buona passeggiata breve per le giornate calde, quasi tutta nel bosco.",
+   "care": [
+    "La partenza attraversa il ponte sopra la trafficata N90: tieni il cane al guinzaglio corto finché non sei sulla pista."
+   ]
+  }
+ },
+ "geotrek-66760": {
+  "en": {
+   "summary": "An easy loop in the quiet Nâves valley from the hamlet of Ronchat across apple-tree meadows to La Cudraz and the Saint-Roch oratory. You come back on a wide track between meadow and forest.",
+   "tips": "Start in the hamlet of Ronchat above La Léchère. A gentle walk for active families with children.",
+   "care": [
+    "Cows may graze the meadows round Ronchat and La Cudraz: keep your dog on a short lead near them and close any gates."
+   ]
+  },
+  "it": {
+   "summary": "Un facile anello nella tranquilla valle di Nâves dalla frazione di Ronchat tra prati con meli fino a La Cudraz e all’oratorio di Saint-Roch. Torni su un’ampia pista tra prati e bosco.",
+   "tips": "Parti dalla frazione di Ronchat sopra La Léchère. Un percorso facile per famiglie attive con bambini.",
+   "care": [
+    "Nei prati intorno a Ronchat e La Cudraz possono pascolare le mucche: tieni il cane al guinzaglio corto vicino a loro e richiudi i cancelli."
+   ]
+  }
+ },
+ "geotrek-66877": {
+  "en": {
+   "summary": "A long loop from Valmorel through forest and flowery meadows to Plan Parc, down to Fey-Dessus and back up through the old villages of Les Avanchers.",
+   "tips": "Start at the tree-top adventure park in Valmorel. Go on a clear day for the view of the Lauzière."
+  },
+  "it": {
+   "summary": "Un lungo anello da Valmorel tra boschi e prati fioriti fino a Plan Parc, giù a Fey-Dessus e ritorno in salita attraverso i vecchi villaggi di Les Avanchers.",
+   "tips": "Parti dal parco avventura sugli alberi di Valmorel. Vai in una giornata limpida per la vista sulla Lauzière."
+  }
+ },
+ "geotrek-67656": {
+  "en": {
+   "summary": "A short family loop from the village of Pussy through meadows and a little woodland over the Pussy torrent, back through the hamlet of Les Pierres.",
+   "tips": "Park after the bridge at the end of Pussy. A short walk for families and older dogs.",
+   "care": [
+    "About a third of the loop is on village and hamlet lanes in Pussy, La Croix and Les Pierres, with a few metres of the D213A by the bridge. Keep your dog on a lead there.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello per famiglie dal paese di Pussy tra prati e un piccolo bosco oltre il torrente di Pussy, con ritorno attraverso la frazione di Les Pierres.",
+   "tips": "Parcheggia dopo il ponte in fondo a Pussy. Un percorso breve per famiglie e cani anziani.",
+   "care": [
+    "Circa un terzo dell’anello è su stradine di paese e di frazione a Pussy, La Croix e Les Pierres, con pochi metri della D213A vicino al ponte. Lì tieni il cane al guinzaglio.",
+    "D’estate sui pascoli ci sono mucche: tieni il cane al guinzaglio corto vicino alle mandrie, aggirale con calma e richiudi i cancelli."
+   ]
+  }
+ },
  "haute-savoie-alpage-de-cenise-col-de-cenise": {
   "en": {
    "summary": "A short walk across open slopes and pastures to a mountain pass, Col de Cenise. Come back the same way.",
@@ -16,6 +94,22 @@
    "start": "Parti dall’Alpage de Cenise (Glières-Val-de-Borne), a circa 1.636 m.",
    "care": [
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "haute-savoie-araches-la-frasse-boucle-des-alpages": {
+  "en": {
+   "summary": "A signed loop from Arâches-la-Frasse through woods and clearings past Église Saint-Michel, back to the start.",
+   "tips": "Start at Arâches-la-Frasse. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About 23% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Arâches-la-Frasse tra boschi e radure passando per Église Saint-Michel, fino al punto di partenza.",
+   "tips": "Parti da Arâches-la-Frasse. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa il 23% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
    ]
   }
  },
@@ -74,6 +168,22 @@
    "tips": "Vai d’estate o a inizio autunno: il punto più alto è a circa 1.624 m, dove la neve resta a lungo. C’è poca ombra: nelle giornate calde parti presto.",
    "directions": "Parti da Communal du Croz d'En-Haut e segui i segnavia gialli fino a La Mouille aux Bois. Torna per la stessa via.",
    "start": "Parti da Communal du Croz d'En-Haut (Verchaix), a circa 1.619 m.",
+   "care": [
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "haute-savoie-flaine-forum-boucle-l-alpage-et-son-histoire": {
+  "en": {
+   "summary": "A signed loop from Flaine Forum across open slopes and pastures, back to the start.",
+   "tips": "Start at Flaine Forum. Go in summer or early autumn: the highest point is at about 1,898 m, where snow stays late.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Flaine Forum su pendii aperti e pascoli, fino al punto di partenza.",
+   "tips": "Parti da Flaine Forum. Vai d’estate o a inizio autunno: il punto più alto è a circa 1.898 m, dove la neve resta a lungo.",
    "care": [
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
    ]
@@ -795,6 +905,16 @@
    ]
   }
  },
+ "savoie-boucle-du-replat": {
+  "en": {
+   "summary": "A short signed loop above Valmeinier 1500 to the hamlet of La Ville Dessus and along the balcony path to Le Replat. You come back on a stony track.",
+   "tips": "Start at the tourist office in Valmeinier 1500. A short leg-stretch; open mid-May to mid-October, snow permitting."
+  },
+  "it": {
+   "summary": "Un breve anello segnalato sopra Valmeinier 1500 fino alla frazione di La Ville Dessus e lungo il sentiero a balcone fino a Le Replat. Torni su una pista sassosa.",
+   "tips": "Parti dall’ufficio turistico di Valmeinier 1500. Una breve sgambata; aperto da metà maggio a metà ottobre, neve permettendo."
+  }
+ },
  "savoie-calypso-la-conduite-forcee": {
   "en": {
    "summary": "A climb through the woods to La Conduite Forcée. Come back the same way.",
@@ -974,6 +1094,24 @@
    "start": "Parti da Chanaz (Barberaz), a circa 422 m.",
    "care": [
     "Alcuni tratti sono ripidi o sassosi: in discesa controlla le zampe del cane."
+   ]
+  }
+ },
+ "savoie-charaville-a-la-decouverte-de-mercury": {
+  "en": {
+   "summary": "A signed loop from Charaville through woods and clearings past Le Pont de l'Etanche, Le Cruet, Chevron and Église de la Chaire-de-Saint-Pierre, back to the start.",
+   "tips": "Start at Charaville. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 140 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Charaville tra boschi e radure passando per Le Pont de l'Etanche, Le Cruet, Chevron e Église de la Chaire-de-Saint-Pierre, fino al punto di partenza.",
+   "tips": "Parti da Charaville. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 140 m in tutto: lì metti il guinzaglio al cane."
    ]
   }
  },
@@ -1402,6 +1540,24 @@
    "start": "Parti da Goutin (Valmeinier), a circa 1.522 m.",
    "care": [
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "savoie-grande-boucle-villarembert": {
+  "en": {
+   "summary": "A loop from the resort of Le Corbier down through woods and hamlets to the Lac de Tigny and the village of Villarembert. You come back up by the Pont du Garney.",
+   "tips": "Start in the centre of Le Corbier. Open May to November, snow permitting.",
+   "care": [
+    "About 1.6 km is on resort and hamlet lanes, with a road crossing in Villarembert: keep your dog on a short lead there.",
+    "The track from Les Courts towards Le Corbier is steep: take it slowly."
+   ]
+  },
+  "it": {
+   "summary": "Un anello dalla stazione di Le Corbier giù tra boschi e frazioni fino al lago di Tigny e al paese di Villarembert. Torni dal Pont du Garney.",
+   "tips": "Parti dal centro di Le Corbier. Aperto da maggio a novembre, neve permettendo.",
+   "care": [
+    "Circa 1,6 km sono su stradine della stazione e delle frazioni, con un attraversamento a Villarembert: lì tieni il cane al guinzaglio corto.",
+    "Il sentiero da Les Courts verso Le Corbier è ripido: affrontalo con calma."
    ]
   }
  },
@@ -1978,6 +2134,24 @@
    "care": [
     "Circa 5,6 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "savoie-la-ramaz-vallon-de-tamie": {
+  "en": {
+   "summary": "A signed loop from La Ramaz through the woods past Collet de Tamié, back to the start.",
+   "tips": "Start at La Ramaz. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About 17% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 290 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da La Ramaz nel bosco passando per Collet de Tamié, fino al punto di partenza.",
+   "tips": "Parti da La Ramaz. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa il 17% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 290 m in tutto: lì metti il guinzaglio al cane."
    ]
   }
  },
@@ -3187,6 +3361,24 @@
    ]
   }
  },
+ "savoie-les-drains": {
+  "en": {
+   "summary": "A loop above the Sainte-Foy-Tarentaise resort from the Bonconseil chapel past the hamlet of Le Planay Dessus to the old drains built against landslides, and back to the chapel.",
+   "tips": "Park at Les Noyers (P4) and walk up to the Bonconseil chapel. Open May to November, snow permitting.",
+   "care": [
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs. Keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "The start runs on the road behind the chapel and through the hamlet of Le Planay Dessus: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello sopra la stazione di Sainte-Foy-Tarentaise dalla cappella di Bonconseil oltre la frazione di Le Planay Dessus fino agli antichi drenaggi costruiti contro le frane, e ritorno alla cappella.",
+   "tips": "Parcheggia a Les Noyers (P4) e sali alla cappella di Bonconseil. Aperto da maggio a novembre, neve permettendo.",
+   "care": [
+    "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou. Tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "L’inizio è sulla strada dietro la cappella e attraverso la frazione di Le Planay Dessus: lì tieni il cane vicino."
+   ]
+  }
+ },
  "savoie-les-fontaines-sous-les-combes": {
   "en": {
    "summary": "A climb through the woods to Sous les Combes. Come back the same way.",
@@ -3763,6 +3955,26 @@
    ]
   }
  },
+ "savoie-les-teppes-boucle-de-la-maison-blanche": {
+  "en": {
+   "summary": "A signed loop from Les Teppes through the woods, back to the start.",
+   "tips": "Start at Les Teppes. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About 1.1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Les Teppes nel bosco, fino al punto di partenza.",
+   "tips": "Parti da Les Teppes. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa 1,1 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa un decimo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
  "savoie-les-teppes-mont-dessus": {
   "en": {
    "summary": "A climb through the woods to Mont-Dessus. Come back the same way.",
@@ -4191,6 +4403,24 @@
    ]
   }
  },
+ "savoie-pont-d-albertin-l-oratoire": {
+  "en": {
+   "summary": "A signed loop from Pont d'Albertin through the woods past L'Oratoire, back to the start.",
+   "tips": "Start at Pont d'Albertin. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 170 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato dal Pont d'Albertin nel bosco passando per L'Oratoire, fino al punto di partenza.",
+   "tips": "Parti dal Pont d'Albertin. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 170 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
  "savoie-pragondran-l-allier": {
   "en": {
    "summary": "A short walk through the woods to L'Allier. Come back the same way.",
@@ -4371,6 +4601,24 @@
    ]
   }
  },
+ "savoie-sous-la-roche": {
+  "en": {
+   "summary": "A short loop for everyone from the church of Saint-Martin-la-Porte up past the climbing crags and back by La Grande Gerce, a great ravine below the Bec de l’Aigle.",
+   "tips": "Start at the church car park in Saint-Martin-la-Porte. Low and sunny, it is a walk for most of the year; avoid hot summer afternoons.",
+   "care": [
+    "Climbers may be on the crags above the path: don’t let your dog wander below the climbing routes, where stones can fall.",
+    "The first part is on village lanes past the cemetery: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello per tutti dalla chiesa di Saint-Martin-la-Porte su oltre le pareti d’arrampicata e ritorno lungo la Grande Gerce, un grande burrone sotto il Bec de l’Aigle.",
+   "tips": "Parti dal parcheggio della chiesa di Saint-Martin-la-Porte. Basso e soleggiato, è un percorso per gran parte dell’anno; evita i pomeriggi caldi d’estate.",
+   "care": [
+    "Sulle pareti sopra il sentiero possono esserci arrampicatori: non lasciare che il cane giri sotto le vie, dove possono cadere sassi.",
+    "La prima parte è su stradine del paese oltre il cimitero: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
  "savoie-sous-le-col-les-soufflets": {
   "en": {
    "summary": "A climb through the woods to Les Soufflets. Come back the same way.",
@@ -4510,6 +4758,24 @@
    "start": "Parti da Teurret (Orelle), a circa 1.040 m.",
    "care": [
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "savoie-tour-villages-montvernier": {
+  "en": {
+   "summary": "A loop round the perched plateau of Montvernier above the Maurienne, linking its hamlets by forest tracks and lanes. There are views over the valley, the Aiguilles d’Arves and the Grand Coin.",
+   "tips": "Park opposite the Ô P’tits Lacets restaurant in Montvernier. Open all year, weather permitting.",
+   "care": [
+    "The walk crosses the D77, the Lacets de Montvernier road popular with cyclists, three times and walks a few metres on it: keep your dog on a short lead there.",
+    "Hamlet lanes in Montvernier, Le Noirey and Montbrunal: keep your dog close where cars can pass."
+   ]
+  },
+  "it": {
+   "summary": "Un anello intorno all’altopiano sospeso di Montvernier sopra la Maurienne, che collega le sue frazioni con piste nel bosco e stradine. C’è vista sulla valle, sulle Aiguilles d’Arves e sul Grand Coin.",
+   "tips": "Parcheggia di fronte al ristorante Ô P’tits Lacets a Montvernier. Aperto tutto l’anno, meteo permettendo.",
+   "care": [
+    "Il percorso attraversa tre volte la D77, la strada dei Lacets de Montvernier molto frequentata dai ciclisti, e ne percorre pochi metri: lì tieni il cane al guinzaglio corto.",
+    "Stradine delle frazioni a Montvernier, Le Noirey e Montbrunal: tieni il cane vicino dove possono passare auto."
    ]
   }
  },

@@ -8163,6 +8163,26 @@
    ]
   }
  },
+ "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+  "en": {
+   "summary": "A climb through the woods and open slopes of the Lecco pre-Alps to a mountain pass, Bocchetta di Palio. Come back the same way.",
+   "tips": "Go between late spring and autumn: in winter there is likely to be snow at the top. Most of the walk is in the shade.",
+   "directions": "Start at the Brumano–Fuipiano road and follow the red and white signs for path 578 to Bocchetta di Palio. Come back the same way.",
+   "start": "Start at the Brumano–Fuipiano road.",
+   "care": [
+    "About 0.9 km is mountain path: rough, steep in places and slippery when wet. You and your dog need to be sure-footed."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tra i boschi e i pendii aperti delle Prealpi lecchesi fino alla Bocchetta di Palio. Ritorno per la stessa via.",
+   "tips": "Vai tra la tarda primavera e l’autunno: d’inverno in cima è probabile la neve. La maggior parte del percorso è all’ombra.",
+   "directions": "Parti dalla strada Brumano–Fuipiano e segui i segnavia bianco-rossi del sentiero 578 fino alla Bocchetta di Palio. Torna per la stessa via.",
+   "start": "Parti dalla strada Brumano–Fuipiano.",
+   "care": [
+    "Circa 0,9 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane."
+   ]
+  }
+ },
  "lombardy-osm-brumano-passo-del-palio": {
   "en": {
    "summary": "A climb through the woods and open slopes of the Lecco pre-Alps to a mountain pass, Passo del Palio. Come back the same way.",

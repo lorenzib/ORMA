@@ -103,6 +103,8 @@ function warning(en, it){
 
 function hazard(en){
   let m;
+  if(/^Part of the route is an official mountain trail \(white-red-white marks\), so it can be steep or narrow: sure feet needed$/.test(en))
+    return ['Part of the walk is an official mountain trail (white-red-white signs), so it can be steep or narrow: you and your dog need to be sure-footed.', 'Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro, per te e per il cane.'];
   if((m = en.match(/^About ([\d.]+) km of .+? is mountain path \(T2 on OpenStreetMap\): rough, steep in places and slippery when wet, so sure feet are needed$/)))
     return [`About ${m[1]} km is mountain path: rough, steep in places and slippery when wet. You and your dog need to be sure-footed.`, `Circa ${m[1].replace('.', ',')} km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.`];
   if((m = en.match(/^About ([\d.]+) (km|m) of the walk is mountain path \(T2\): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down$/)))
@@ -150,6 +152,13 @@ function summarise({ start, dest, setting, places, itTo, itStart, loop, climb, t
 
 // Returns { plain } or { why } when the walk has to be written by hand.
 function plainFor(trail, table){
+  const usual = plainUsual(trail, table);
+  if(usual.plain || (trail.about && trail.about.summary) || (trail.walkSteps && trail.walkSteps.length)) return usual;
+  const free = plainFree(trail, text => table[text]);
+  return free.plain ? free : usual.why === 'summary not a usual pattern' ? free : { why: `${usual.why}; ${free.why}` };
+}
+
+function plainUsual(trail, table){
   if(trail.about && trail.about.summary) return { why: 'written page (About card)' };
   if(trail.walkSteps && trail.walkSteps.length) return { why: 'written steps' };
   const guide = trail.routeNumberGuidance || {};
@@ -171,17 +180,20 @@ function plainFor(trail, table){
   if(!loop && !itTo) return { why: 'Italian destination not found' };
   const places = dedupe(enNames.map((en, i) => ({ en, it: itNames[i] })), start, dest || start);
 
-  // Start, signs, parking.
-  const s = String(guide.start || '').match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\. The (red and white|yellow and green|yellow|red-white-red) (?:signs|waymarks) for (?:the )?(?:waymarked path|CAI path|path)(?: (.+?))? start here\.$/)
-    || String(guide.start || '').match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\.()(?: Path (.+?)| The (?:waymarked )?path) starts here\. It is not waymarked: follow the line on the map\.$/)
-    || String(guide.start || '').match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\.()(?: (?:Waymarked|CAI) path (.+?)) starts here: look for its waymark, (.+?)\.$/);
+  // Start, signs, parking. A bus stop near the start keeps its own sentence.
+  const bus = (String(guide.start || '').match(/ The bus stop “[^”]+” is about \d+ m away\./) || [''])[0], itBus = bus && (String(tr(guide.start) || '').match(/ La fermata (?:dell’autobus |del bus )?“[^”]+” [^.]+\./) || [''])[0];
+  if(bus && !itBus) return { why: 'bus stop without Italian' };
+  const startText = String(guide.start || '').replace(bus, '').replace('; there is a car park nearby.', '; there is a car park.').replace(/ The (yellow|red and white|white-red-white|yellow and white-red-white) waymarks start here\.$/, ' The $1 waymarks for the waymarked path start here.');
+  const s = startText.match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\. The (red and white|yellow and green|yellow and white-red-white|white-red-white|yellow|red-white-red) (?:signs|waymarks) for (?:the )?(?:waymarked path|CAI path|path)(?: (.+?))? start here\.$/)
+    || startText.match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\.()(?: Path (.+?)| The (?:waymarked )?path) starts here\. It is not waymarked: follow the line on the map\.$/)
+    || startText.match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\.()(?: (?:Waymarked|CAI) path (.+?)) starts here: look for its waymark, (.+?)\.$/);
   if(!s) return { why: 'start not a usual pattern' };
   const seq = String(guide.sequence || '');
-  if(!(loop ? /^Follow the signs for .+ and round back to [^.]+\.(?: The waymarks run on past the start: the loop ends where you began\.| The last [\d,]+ m or so go back to the start along the same way you set out on\.)?$/ : /^Follow (?:the signs for .+?|path \S+ on the map(?: past .+?)?) to .+\. (?:The path (?:climbs|drops|runs) .+? m\. )?Come back the same way\.$/).test(seq)) return { why: 'directions not a usual pattern' };
+  if(!(loop ? /^Follow the (?:signs for|waymarks).* (?:and )?round back to [^.]+\.(?: The waymarks run on past the start: the loop ends where you began\.| The last [\d,]+ m or so go back to the start along the same way you set out on\.)?$/ : /^Follow (?:the signs for .+?|the waymarks(?: past .+?)?|path \S+ on the map(?: past .+?)?) to .+\. (?:The path (?:climbs|drops|runs) .+? m\. )?Come back the same way\.$/).test(seq)) return { why: 'directions not a usual pattern' };
   const itStart = String(tr(guide.start) || '').match(/^Parti da(.+?)(?: \([^()]+\))?, a circa /);
   if(!itStart) return { why: 'no Italian for the start' };
   const [, , , , , colour, ref] = s;
-  const itColour = { 'red and white': 'bianco-rossi', yellow: 'gialli', 'yellow and green': 'giallo-verdi', 'red-white-red': 'rosso-bianco-rossi' }[colour];
+  const itColour = { 'red and white': 'bianco-rossi', yellow: 'gialli', 'yellow and green': 'giallo-verdi', 'red-white-red': 'rosso-bianco-rossi', 'white-red-white': 'bianco-rosso-bianchi', 'yellow and white-red-white': 'gialli e bianco-rosso-bianchi' }[colour];
 
   // Good to know: every sentence of the tips has to be recognised.
   let rest = String(trail.tips || ''), upWord = '', top = '', lead = null;
@@ -238,9 +250,9 @@ function plainFor(trail, table){
     `Start at ${start} and follow ${way[0]}${goal ? ` to ${dest}` : ''}.${note[0]}${enWay}${end[0]}${loop ? (past ? ' The signs carry on past the start, so stop when you are back where you began.' : '') : ' Come back the same way.'}`,
     `Parti ${itFrom} e segui ${way[1]}${goal ? ` ${itTo}` : ''}.${note[1]}${itWay}${end[1]}${loop ? (past ? ' I segnavia proseguono oltre la partenza: fermati quando sei di nuovo al punto di inizio.' : '') : ' Torna per la stessa via.'}`,
   ];
-  const itStartLine = String(tr(guide.start)).match(/^Parti da.+?, a circa [\d.]+ m(?:; c’è un parcheggio)?/);
+  const itStartLine = String(tr(guide.start)).match(/^Parti da.+?, a circa [\d.]+ m(?:; c’è un parcheggio(?: (?:vicino|nelle vicinanze|qui vicino))?)?/);
   if(!itStartLine) return { why: 'no Italian for the start line' };
-  const starts = [`${guide.start.match(/^Start at .+?, at about [\d,]+ m(?:; there is a car park)?/)[0]}.`, `${itStartLine[0]}.`];
+  const starts = [`${guide.start.match(/^Start at .+?, at about [\d,]+ m(?:; there is a car park(?: nearby)?)?/)[0]}.${bus}`, `${itStartLine[0]}.${itBus}`];
   const side = i => ({ summary: summary[i], tips: tips[i].join(' '), directions: directions[i], start: starts[i], care: care.map(c => c[i]) });
   return { plain: { en: side(0), it: side(1) } };
 }
@@ -265,6 +277,96 @@ const join = (...parts) => parts.filter(Boolean).join(' ');
 const sidesOf = parts => i => ({ summary: parts.summary[i], tips: parts.tips[i], directions: parts.directions[i], start: parts.start[i], care: parts.care.map(c => c[i]) });
 // Names the map gives to signposts and their numbers are not places to pass.
 const noise = name => /[|]|^\d|^(?:Bivio|Incrocio|Junction)\b/i.test(name);
+
+// A walk written freely keeps its own sentences, without the figures and the
+// sources; the usual patterns come first.
+// "3 km with 100 m of climb, 1 h 30 as the tourist office lists, Facile": all
+// of it is already on the page. Anything else in the clause means it stays.
+const NUM = '[\\d.,:½¼¾]*[\\d½¼¾]';
+const PIECES = {
+  en: [/ ?\((?:the (?:page|board)|it) (?:gives|lists|says) [^)]*\)/g, /,? (?:by|from|according to|at) (?:ORMA|the park|the board|the register)’s (?:own )?(?:estimate|measure|time|figures?|pace)/g,
+    /,? (?:all )?as (?:the |an? )?[^,;:]+? (?:lists?|gives?|says?|publish(?:es)?|counts?|rates?|puts?)(?: it| them| the walk)?(?=,|$| \()/g, /,? (?:all |both )?(?:figures )?(?:as )?(?:ORMA )?measure[ds] (?:by ORMA|on (?:the )?[^,;:]+)/g,
+    new RegExp(`(?:about |around |under |over |just over |just under |a little over |a little under |some )?${NUM} ?(?:km|m|h|min|minutes?|hours?)\\b(?: ?\\d+(?: ?min)?\\b)?|an hour(?: and a half)?`, 'g'),
+    /,? ?as Asters, CEN 74 lists/g, /,? by the register(?:’s times)?/g, /\b(?:almost flat|flat|on the level|with hardly any climb|of walking|walking|at walking pace|on the waymarked route|an hour and a quarter|under an hour|level (?:Facile|Moyen|Difficile))\b/g,
+    /\b(?:of (?:climb(?:ing)?|ascent)|there and back|out and back|one way|each way|in all|in total|up|down|round|loop|walk|measured|(?:and )?(?:then )?the same way back|with|and|a|an|about)\b/g],
+  it: [/ ?\((?:la pagina|la scheda|l’ente|il portale) (?:indica|riporta|dà) [^)]*\)/g, /,? secondo (?:la|le|il|i|l’)(?: |(?<=’))?(?:stima|misura|misure|tempo|tempi|dati|Parco|parco|ente|scheda)(?: (?:di ORMA|del parco|del Parco|dell’ente|della scheda))?/g,
+    /,? come (?:l[oae] |li )?(?:indicat?[oa]?|indicano|riporta(?:no)?|dà|pubblica|dice|conta|misurat[oiae]) [^,;:]+?(?=,|$| \()/g, /,? (?:tutti |tutto )?(?:dati )?(?:come )?misurat[oiae] (?:da ORMA|su[^,;:]+)/g,
+    new RegExp(`(?:circa |meno di |poco (?:più|meno) di |oltre )?${NUM} ?(?:km|m|h|min|minuti|or[ae])\\b(?: ?\\d+(?: ?min)?\\b)?`, 'g'),
+    /,? ?come indica Asters, CEN 74/g, /,? secondo (?:i tempi del |il )catasto/g, /(?:quasi )?(?:pianeggiante|in piano)|quasi senza dislivello|di cammino|a passo di camminata|sul percorso segnato|meno di un['’]ora|un['’]ora e un quarto|livello (?:Facile|Moyen|Difficile)/g,
+    /(?<![\p{L}])(?:un’ora|e (?:mezza|un quarto|tre quarti)|di (?:dislivello|salita|discesa)|(?:tra )?andata e ritorno|(?:in|di) sola andata|in tutto|in totale|in salita|in discesa|misurati|un giro ad anello di|un anello di|un giro di|ad anello|anello di|(?:e |poi )?ritorno per la stessa via|con|e|un|circa)(?![\p{L}])/gu],
+};
+const GRADES = /^(?:rated |classed |graded |grado |difficoltà |livello |classificato )?(?:Très facile|Très Facile|Facile|Moyen|Moyenne|Assez difficile|Difficile|Easy|Moderate|Medium|easy|medium|moderate|facile|medio|media|(?:blue|green|red) grade|grade (?:blue|green|red)|grado (?:blu|verde|rosso)|(?:blu|verde|rosso)|grade E|E)$/;
+// What is left of the clause once figures and sources are taken out.
+const leftover = (text, lang) => PIECES[lang].reduce((x, re) => x.replace(re, ' '), text).replace(/[\s,()]+/g, ' ').trim();
+function dropFigures(text, lang, known = ''){
+  text = text.trim();
+  const parts = text.split(/(?<=[.!?])(?: )(?=[\p{Lu}“\d])/u), out = [];
+  for(let part of parts){
+    const end = part.slice(-1), body = part.slice(0, -1), at = body.search(/(?:^|: )(?:an? |about |circa |un )?(?:(?:anello|giro) di (?:circa )?)?[\d.,]+ km\b/);
+    if(at < 0){ out.push(part); continue; }
+    const cut = body.slice(at).replace(/^: /, '');
+    const left = leftover(cut, lang);
+    // "3.2 km and about 400 m up to Capo d’Arno, then the same way back": the
+    // summary and the directions name the place already.
+    const named = /^(?:to|the|up|past|on|over|along|across|through|downhill|fino|lungo|oltre|su|sul|sulla|per|nella|nel|giù|sulle|sul)\b/.test(left) && /same way back|there and back|stessa via|andata e ritorno|back up the same/.test(cut) && !/\blead|muzzle|guinzaglio|museruola|clos|chius|dogs?\b|\bcan[ei]\b/i.test(left)
+      && (lang === 'it' || (left.match(/\p{Lu}[\p{L}’'-]+/gu) || []).every(w => known.includes(w)));
+    if(left && !named && !GRADES.test(left)) return null;
+    if(at > 0) out.push(body.slice(0, at) + end);
+  }
+  return out.join(' ');
+}
+
+const BOARD = '(?:the (?:board|page|park|Département|tourist office|portal|commune|description)|CAI Sampierdarena)';
+const ENTE = '(?:l’ente(?: turistico)?|la scheda|la pagina|il parco|il Parco|il Département|l’ufficio del turismo|il portale|l’APT|il comune|la descrizione|il CAI Sampierdarena)';
+// `given` holds a summary written by hand; the tips and warnings are still worked out.
+function plainFree(trail, tr, given){
+  const why = text => ({ why: text });
+  const words = [[given ? given.en : trail.desc, 'en'], [given ? given.it : tr(trail.desc), 'it'], [trail.tips, 'en'], [tr(trail.tips), 'it']];
+  if(words.some(([text]) => !text)) return why('summary not a usual pattern');
+  const cut = words.map(([text, lang]) => dropFigures(text, lang, `${trail.desc} ${(trail.routeNumberGuidance || {}).sequence || ''}`));
+  if(cut.some(text => !text)) return why('summary not a usual pattern: figures');
+  let [en, it, enTips, itTips] = cut;
+  const both = (a, b, x, y) => { const p = en.replace(a, x), q = it.replace(b, y); if(p !== en && q !== it){ en = p; it = q; } };
+  // The way back is a sentence of its own.
+  if(/^An? (?:[a-z-]+,? )*there-and-back (?:from|on|in|above|along|through|to|up)/.test(en)){ en = en.replace('there-and-back', 'walk'); it = it.replace(/^(?:Un[a’]? ?)?((?:breve |lung[oa] |facile |tranquill[oa] |bell[oa] )?)(?:(?:percorso|escursione|camminata|passeggiata) (?:di |in )?)?andata e ritorno/i, (m, how) => `Una ${how.replace(/o $/, 'a ')}camminata`).replace(/^(Una (?:\S+ )?camminata) (estiv|ombreggiat|tranquill|panoramic|invernal)o /, '$1 $2a '); }
+  if(/^(?:The )?(?:[Ww]aymarked|CAI|SAT|Alpenverein|Park) path/.test(en) || /^The path /.test(en)){ en = en.replace(/^(?:The )?(?:(?:[Ww]aymarked|CAI|SAT|Alpenverein|Park) )?path(?: [A-Z]*\d\S*)? from /, 'A walk from '); it = it.replace(/^Il sentiero(?: (?:segnato|segnalato|CAI|SAT))?(?: [A-Z]*\d\S*)?(?: del Parco)? (?=da)/, 'Una camminata '); }
+  if(/^(?:Waymarked |CAI |SAT |The )?[Pp]ath \S+, a (?:signed |waymarked )?loop /.test(en)){ en = en.replace(/^.+?, a (?:signed |waymarked )?loop /, 'A signed loop '); it = it.replace(/^Il sentiero \S+, un anello(?: segna(?:la)?to)? /, 'Un anello segnalato '); }
+  en = en.replace(/\b(?:CAI|SAT) (path|route)/g, '$1'); it = it.replace(/\b(sentiero|itinerario) (?:CAI|SAT)\b/g, '$1'); itTips = itTips.replace(/\b(sentiero|itinerario) (?:CAI|SAT)\b/g, '$1').replace(/, come consiglia il sito\b/g, ''); enTips = enTips.replace(/\b(?:CAI|SAT) (path|route)/g, '$1').replace(/\bwaymarked\b/g, 'signed'); en = en.replace(/\b(blue|red|yellow)-waymarked\b/g, '$1-signed').replace(/\bwaymarked (?=Kreuzweg)/g, 'signed ');
+  en = en.replace(/\bwaymarked (loop|path|trail|track|route|walk|round)/g, 'signed $1'); it = it.replace(/\bsegnat([oa])(?= )/g, 'segnalat$1');
+  both(/,? (?:and|then) (?:back|return)(?: down| up)? (?:the same way|on the same path|by the same (?:way|path|road))\./, /[,;] (?:e |poi |con |si |e si )?(?:ritorno|torna)(?: in salita| in discesa)? (?:per|sulla|dalla|lungo) (?:la stessa (?:via|strada)|lo stesso (?:sentiero|percorso))\./, '. Come back the same way.', '. Ritorno per la stessa via.');
+  // The figures said "there and back"; the reader still needs to know.
+  if(!given && / km(?: \S+){0,6}? there and back|there-and-back/.test(trail.desc) && !/same way|same path|same track|same road|and back\b|, back\b/.test(en)){ en += ' Come back the same way.'; it += ' Ritorno per la stessa via.'; }
+  const long = text => text.split(/(?<=[.!?]) /).some(x => x.trim().split(/\s+/).length > 28);
+  if(!given && (long(en) || long(it))) both(/, (?:and )?(?:then )?back (?=(?:by|down|past|along|through|over|on|across|up|beside|under|via)\b)(?!the same)/, /, (?:e |poi |con )?ritorno (?=(?:per|oltre|lungo|da|dal|dalla|dai|dalle|dall’|tra|su|sul|sulla|giù|in|nel|nei|attraverso|accanto|sotto|passando|costeggiando)(?: |(?<=’)))/, '. You come back ', '. Torni ');
+  if(long(en) || long(it)) both(/, with ((?:[a-z]+ ){0,2})(views? (?:(?!,? (?:and |then )?back\b)[^.])+)\./, /, con ((?:[a-z]+ )?)((?:vist[ae]|vedut[ae]|panoram[ai]) (?:(?!,? (?:e |con )?ritorno\b)[^.])+)\./, (m, how, view) => /^views/.test(view) ? `. There are ${how}${view}.` : `. There is ${how.replace(/^an? /, '').replace(/^/, 'a ')}${view}.`, (m, how, view) => /^(?:viste|vedute|panorami)/.test(view) ? `. Ci sono ${how}${view}.` : `. C’è ${how.replace(/^un[ao]? /, '')}${view}.`);
+  // A long tip breaks at its colon or semicolon.
+  const halve = text => text.split(/(?<=[.!?]) (?=[\p{Lu}“\d])/u).map(x => x.split(/\s+/).length > 28 ? x.replace(/(?:; |: )(\p{Ll})/u, (m, c) => `. ${c.toUpperCase()}`) : x).join(' ');
+  enTips = halve(enTips); itTips = halve(itTips);
+  const tidy = (text, rows) => rows.reduce((x, [a, b]) => x.replace(a, b), text);
+  const MONTH = '((?:(?:early|late|mid) )?[A-Z][a-z]+)', MESE = '(d[a-z]+(?:’| )(?:(?:inizio|fine|metà) )?[a-z]+)';
+  [en, enTips] = [en, enTips].map(x => tidy(x, [[new RegExp(`,? as ${BOARD} (?:suggests|advises|says|asks|warns|notes|recommends)(?=[,.;:])`, 'g'), ''],
+    [new RegExp(`(^|[.] )The board (?:lists it|recommends it|recommends|suggests|advises) (?:from )?${MONTH} to ${MONTH}\\.`, 'g'), '$1Go between $2 and $3.'], [new RegExp(`(^|[.] )The Département advises ${MONTH} to ${MONTH}\\.`, 'g'), '$1Go between $2 and $3.'],
+    [new RegExp(`(^|[.] )The board’s best season is ${MONTH} to ${MONTH}\\.`, 'g'), '$1Best between $2 and $3.'], [/(^|[.] )The Département gives it for the whole year\./, '$1Good all year.']]));
+  [it, itTips] = [it, itTips].map(x => tidy(x, [[new RegExp(`,? come (?:suggerisc|consigli|dic|chied|avvert|ricord|raccomand|indic|segnal)(?:e|a|ono|ano) ${ENTE}(?=[,.;:])`, 'g'), ''],
+    [new RegExp(`(^|[.] )(?:L’ente(?: turistico)?|L’APT|Il portale|La scheda|Il Département) (?:l[oa] )?(?:indica|consiglia) (?:di andare )?${MESE} (ad? [a-z ]+)\\.`, 'g'), '$1Vai $2 $3.'],
+    [new RegExp(`(^|[.] )La stagione migliore secondo (?:l’ente(?: turistico)?|la scheda|il portale|l’APT) va ${MESE} (ad? [a-z ]+)\\.`, 'g'), '$1Meglio $2 $3.'], [/(^|[.] )Il Département l[oa] indica per tutto l’anno\./, '$1Va bene tutto l’anno.']]));
+  const usual = [['Part shaded, part open.', 'Some of the walk is in the shade and some is open.', 'In parte all’ombra, in parte scoperto.', 'Il percorso è in parte all’ombra e in parte scoperto.'],
+    ['Mostly shaded, so it suits warm days.', 'Most of the walk is in the shade, so it suits warm days.', 'Per lo più all’ombra, quindi va bene nelle giornate calde.', 'Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.'],
+    ['The slopes are open: start early on hot days.', 'There is little shade, so start early on hot days.', 'I pendii sono aperti: nelle giornate calde parti presto.', 'C’è poca ombra: nelle giornate calde parti presto.'],
+    [/The top is at about ([\d,]+) m, where snow lies late: a walk for summer and early autumn\./, 'Go in summer or early autumn: the highest point is at about $1 m, where snow stays late.', /Il punto più alto è a circa ([\d.]+) m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno\./, 'Vai d’estate o a inizio autunno: il punto più alto è a circa $1 m, dove la neve resta a lungo.']];
+  for(const [a, x, b, y] of usual){ const p = enTips.replace(a, x), q = itTips.replace(b, y); if(p !== enTips && q !== itTips){ enTips = p; itTips = q; } }
+  const plain = { en: { summary: en, tips: enTips }, it: { summary: it, tips: itTips } };
+  // The warnings go plain too when every one of them can.
+  const { care } = warnings(trail, tr);
+  if(care) ['en', 'it'].forEach((lang, i) => { plain[lang].care = care.map(c => c[i]); });
+  const bad = require('./check-trail-wording.js').problems(trail, plain);
+  if(bad.length && care){
+    for(const lang of ['en', 'it']) delete plain[lang].care;
+    const again = require('./check-trail-wording.js').problems(trail, plain);
+    return again.length ? why(`free text: ${again[0].slice(0, 110)}`) : { plain };
+  }
+  return bad.length ? why(`free text: ${bad[0].slice(0, 110)}`) : { plain };
+}
 
 // "Path 142 from Azzano to Foce del Giardino, through the woods and open slopes
 // of the Alta Versilia: ..." and "A loop on path 242 from Biscaccia, ...".
@@ -487,5 +589,5 @@ function main(args){
   if(args.includes('--write')) fs.writeFileSync(path.join(OUT, `${region}.json`), `${JSON.stringify(out, null, 1)}\n`);
 }
 
-module.exports = { gradesOnly, plainFor, plainTable, storedPlain, sourceMark, hazard, SHARES, fold, regionOf, OUT };
+module.exports = { plainFree, leftover, GRADES, gradesOnly, plainFor, plainTable, storedPlain, sourceMark, hazard, SHARES, fold, regionOf, OUT };
 if(require.main === module) main(process.argv.slice(2));

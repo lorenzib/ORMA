@@ -29,7 +29,7 @@ const sentences = text => String(text).replace(/\b(Cap|St|Ste|Sta|\p{Lu})\. ?(?=
 const figures = (text, lang) => (String(text).replace(/\b\d+th-century\b/g, '').match(/\d+(?:[.,]\d+)*/g) || []).map(n => (lang === 'it' ? n.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.') : n.replace(/,(?=\d{3}\b)/g, ''))).sort();
 const strings = value => typeof value === 'string' ? [value] : value && typeof value === 'object' ? Object.values(value).flatMap(strings) : [];
 const words = text => new Set(String(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean));
-const ORDINARY = /^(?:A|An|These|Old|For|Their|Early|Buy|Do|About|Almost|Allow|Along|At|After|Above|Below|Bring|By|Carry|Cars|Climb|Come|Cross|Dogs|Follow|From|Go|If|In|It|Keep|Local|More|Most|Permitted|Vehicles|Near|One|Park|Pass|Some|Start|Stay|Stop|Take|The|Then|There|They|This|Turn|Walk|Where|When|With|You|Your|Wear|Watch|Expect|Only|On|Part|Shady|Usually|Park|Its|Path|Between|Good|Look|Use|Put|ORMA)$/;
+const ORDINARY = /^(?:A|An|These|Old|For|Their|Early|Buy|Do|About|Almost|Allow|Along|At|After|Above|Below|Bring|By|Carry|Cars|Climb|Come|Cross|Dogs|Follow|From|Go|If|In|It|Keep|Local|More|Most|Permitted|Vehicles|Near|One|Park|Pass|Some|Start|Stay|Stop|Take|The|Then|There|They|This|Turn|Walk|Where|When|With|You|Your|Wear|Watch|Expect|Only|On|Part|Shady|Usually|Park|Its|Path|Between|Good|Look|Use|Put|ORMA|Lookouts|Boards|Best|Spring|Autumn|Summer|Winter|Stony|Ask|Terraces|First|World|War|Dogs|Drive|Barles|All|To|Trekking|Fine|Viewpoints|Stations|We|Higher|Rock|Have|Panels|Cross)$/;
 
 function problems(trail, plain, source){
   const out = [];

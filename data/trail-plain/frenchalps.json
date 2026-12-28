@@ -1,4 +1,20 @@
 {
+ "alpes-de-haute-provence-chasse-panoramique-de-chasse": {
+  "en": {
+   "summary": "A signed loop from Chasse through the woods past Chapelle Saint-Raphaël, back to the start.",
+   "tips": "Start at Chasse. Go in summer or early autumn: the highest point is at about 1,659 m, where snow stays late.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Chasse nel bosco passando per Chapelle Saint-Raphaël, fino al punto di partenza.",
+   "tips": "Parti da Chasse. Vai d’estate o a inizio autunno: il punto più alto è a circa 1.659 m, dove la neve resta a lungo.",
+   "care": [
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
  "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles": {
   "en": {
    "summary": "A climb through woods and clearings to a lake, Lac des Grenouilles. Come back the same way.",
@@ -560,6 +576,310 @@
    "start": "Parti da Rousset (Saint-Agnan-en-Vercors), a circa 919 m; c’è un parcheggio.",
    "care": [
     "Alcuni tratti sono ripidi o sassosi: in discesa controlla le zampe del cane."
+   ]
+  }
+ },
+ "geotrek-17593": {
+  "en": {
+   "summary": "A loop from the old village of Serres up past the Molend tower, a chapel and a Jewish tomb onto the Fontarache crest to the Col de Saumane. You come back by the Saumane chapel and the vaulted lanes.",
+   "tips": "Start at the Serres tourist office. Leave time afterwards for the vaulted passages (soustets) of the old village.",
+   "care": [
+    "About 2.2 km on the crest is a mountain path among limestone blocks: watch your dog’s footing.",
+    "The start and end run through the lanes of the old village, with a crossing of the D994: keep your dog on a short lead there.",
+    "A sunny Pre-Alpine crest that gets hot in summer: carry water for your dog."
+   ]
+  },
+  "it": {
+   "summary": "Un anello dal borgo antico di Serres su oltre la torre di Molend, una cappella e una tomba ebraica fino alla cresta di Fontarache e al Col de Saumane. Torni dalla cappella di Saumane e dai vicoli a volta.",
+   "tips": "Parti dall’ufficio turistico di Serres. Lascia poi del tempo per i passaggi a volta (soustets) del borgo antico.",
+   "care": [
+    "Circa 2,2 km sulla cresta sono un sentiero di montagna tra blocchi calcarei: attenzione all’appoggio del cane.",
+    "L’inizio e la fine passano per i vicoli del borgo antico, con l’attraversamento della D994: lì tieni il cane al guinzaglio corto.",
+    "Una cresta prealpina soleggiata che d’estate scalda: porta acqua per il cane."
+   ]
+  }
+ },
+ "geotrek-19266": {
+  "en": {
+   "summary": "A short walk from the hamlet of Les Gourniers past a giant’s kettle to a platform over the Pissarotte waterfall. You come back on a little forest nature trail.",
+   "tips": "Park in Les Gourniers. A cool walk for a hot day; go in the afternoon for the rainbow in the spray."
+  },
+  "it": {
+   "summary": "Un breve percorso dalla frazione di Les Gourniers, oltre una marmitta dei giganti, fino a una piattaforma sulla cascata della Pissarotte. Torni su un piccolo sentiero natura nel bosco.",
+   "tips": "Parcheggia a Les Gourniers. Un percorso fresco per le giornate calde; vai nel pomeriggio per l’arcobaleno negli spruzzi."
+  }
+ },
+ "geotrek-19595": {
+  "en": {
+   "summary": "An easy riverside walk along the Clarée from Le Rosier past the church and bread oven of Val-des-Prés to the Pont de la Draye. Come back the same way.",
+   "tips": "Start at the Parking du Rosier in Val-des-Prés. A good walk with young children and older dogs.",
+   "care": [
+    "The Clarée runs fast and cold beside the track: keep your dog out of the current, especially in the snowmelt.",
+    "At the Pont de la Draye the track meets the departmental road: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un facile percorso lungo la Clarée da Le Rosier oltre la chiesa e il forno del pane di Val-des-Prés fino al Pont de la Draye. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio di Le Rosier a Val-des-Prés. Ideale con bambini piccoli e cani anziani.",
+   "care": [
+    "La Clarée scorre veloce e fredda accanto alla pista: tieni il cane fuori dalla corrente, soprattutto durante il disgelo.",
+    "Al Pont de la Draye la pista incontra la strada dipartimentale: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "geotrek-19703": {
+  "en": {
+   "summary": "From the Centre Montagne above Briançon along the Route des Ayes and up through the larch forest to the Lauzin clearing, the Saint-Augustin oratory and the Mélézin chalets. Come back the same way.",
+   "tips": "Park at the Centre Montagne in Villard-Saint-Pancrace. A shady climb for a summer day, with a big view at the top.",
+   "care": [
+    "The first kilometre, out and back, is on the asphalt Route des Ayes (D236t), a narrow mountain road with traffic to Les Ayes and the Orceyrette lake. Keep your dog on a short lead there.",
+    "About 5.3 km of the walk, out and back, is a mountain path that climbs more steeply above the forest track: watch your footing, especially on the way down.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs. Keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "The Saint-Augustin oratory stands on a rocky spur: keep your dog close at the edge."
+   ]
+  },
+  "it": {
+   "summary": "Dal Centre Montagne sopra Briançon lungo la Route des Ayes e su nella foresta di larici fino alla radura del Lauzin, all’oratorio di Saint-Augustin e agli alpeggi del Mélézin. Ritorno per la stessa via.",
+   "tips": "Parcheggia al Centre Montagne di Villard-Saint-Pancrace. Una salita all’ombra per una giornata d’estate, con un grande panorama in cima.",
+   "care": [
+    "Il primo chilometro, all’andata e al ritorno, è sulla Route des Ayes asfaltata (D236t), una stretta strada di montagna con traffico verso Les Ayes e il lago dell’Orceyrette. Lì tieni il cane al guinzaglio corto.",
+    "Circa 5,3 km del percorso, tra andata e ritorno, sono un sentiero di montagna che sale più ripido sopra la pista forestale. Fai attenzione a dove metti i piedi, soprattutto in discesa.",
+    "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou. Tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "L’oratorio di Saint-Augustin sorge su uno sperone roccioso: vicino al bordo tieni il cane vicino."
+   ]
+  }
+ },
+ "geotrek-19711": {
+  "en": {
+   "summary": "A balcony walk from the hamlet of Puy-Chalvin along the old Canal de la Cime, under larches and cherry trees, to the chalets of Les Combes. You come back down the Combes track.",
+   "tips": "Park at the entrance of Puy-Chalvin. The village goat farm sells its cheese."
+  },
+  "it": {
+   "summary": "Un percorso a mezza costa dalla frazione di Puy-Chalvin lungo l’antico Canal de la Cime, tra larici e ciliegi, fino agli chalet di Les Combes. Torni sulla pista delle Combes.",
+   "tips": "Parcheggia all’ingresso di Puy-Chalvin. La capreria del paese vende il suo formaggio."
+  }
+ },
+ "geotrek-19728": {
+  "en": {
+   "summary": "A short loop from the Maison de la géologie in Puy-Saint-André on woodland paths and a canal track past the open-air works of the Transhumances Artistiques art trail.",
+   "tips": "Start at the Maison de la géologie in Puy-Saint-André. A short outing for a hot afternoon, and a good one with children.",
+   "care": [
+    "The artworks are fragile: keep your dog from climbing on them or marking them."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello dalla Maison de la géologie a Puy-Saint-André su sentieri nel bosco e una pista lungo un canale, tra le opere all’aperto del sentiero d’arte delle Transhumances Artistiques.",
+   "tips": "Parti dalla Maison de la géologie a Puy-Saint-André. Una breve uscita per un pomeriggio caldo, ideale con i bambini.",
+   "care": [
+    "Le opere sono fragili: non lasciare che il cane ci salga sopra o le marchi."
+   ]
+  }
+ },
+ "geotrek-19741": {
+  "en": {
+   "summary": "From the Chalets de l’Izoard up a wide, wild valley full of marmots to the Col des Ourdeis, with a view over the Queyras. Come back the same way.",
+   "tips": "Park near the Chalets de l’Izoard. The Izoard road opens in early summer: go from July, early in the day.",
+   "care": [
+    "About 620 m of the walk, out and back, is a mountain path at over 2,300 m: turn back in thunderstorms or mist.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs. Keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "Marmots and chamois live in the valley: keep your dog on its lead and quiet."
+   ]
+  },
+  "it": {
+   "summary": "Dagli Chalets de l’Izoard su per un ampio vallone selvaggio pieno di marmotte fino al Col des Ourdeis, con vista sul Queyras. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino agli Chalets de l’Izoard. La strada dell’Izoard apre a inizio estate: vai da luglio, presto al mattino.",
+   "care": [
+    "Circa 620 m del percorso, tra andata e ritorno, sono un sentiero di montagna oltre i 2.300 m: torna indietro in caso di temporale o nebbia.",
+    "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou. Tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "Nel vallone vivono marmotte e camosci: tieni il cane al guinzaglio e tranquillo."
+   ]
+  }
+ },
+ "geotrek-19790": {
+  "en": {
+   "summary": "A quiet loop from La Vachette up a zigzag forest path round the Vallon ravine to the Chalets du Vallon. There is a view over the Clarée valley, and down through the larches.",
+   "tips": "Park beside the N94 at La Vachette. A quiet walk with a view over the Clarée; take a hat and plenty of water."
+  },
+  "it": {
+   "summary": "Un anello tranquillo da La Vachette su un sentiero a tornanti nel bosco intorno al burrone del Vallon fino agli Chalets du Vallon. C’è vista sulla valle della Clarée, e discesa tra i larici.",
+   "tips": "Parcheggia accanto alla N94 a La Vachette. Un percorso tranquillo con vista sulla Clarée; porta un cappello e molta acqua."
+  }
+ },
+ "geotrek-19890": {
+  "en": {
+   "summary": "A short, flat, shady loop along both banks of the Onde near Vallouise, with a few minutes’ detour to the Pissette waterfall.",
+   "tips": "Park just before the Pont de Gérendoine near Vallouise. A cool walk for a hot afternoon.",
+   "care": [
+    "The Onde runs fast below the paths and the rocks at the waterfall are slippery with spray: keep your dog on a lead there.",
+    "About 100 m is on the D504 at the Pont de Gérendoine: keep your dog on a short lead on the road."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello pianeggiante e ombreggiato lungo le due rive dell’Onde vicino a Vallouise, con una deviazione di pochi minuti alla cascata della Pissette.",
+   "tips": "Parcheggia subito prima del Pont de Gérendoine vicino a Vallouise. Un percorso fresco per un pomeriggio caldo.",
+   "care": [
+    "L’Onde scorre veloce sotto i sentieri e le rocce alla cascata sono scivolose per gli spruzzi: lì tieni il cane al guinzaglio.",
+    "Circa 100 m sono sulla D504 al Pont de Gérendoine: sulla strada tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "geotrek-20039": {
+  "en": {
+   "summary": "From below the hamlets of Le Bourget and Cabot in Cervières up beside mountain streams to the Col de Chabaud on the Italian border. Come back the same way.",
+   "tips": "Park below Le Bourget in the upper Cerveyrette valley. Take walking poles, sun protection and plenty of water.",
+   "care": [
+    "About 3 km of the walk, out and back, is a mountain path up to 2,200 m: turn back in thunderstorms or mist.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs. Keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "The col is on the Italian border: stay on the path and don’t carry on down the far side."
+   ]
+  },
+  "it": {
+   "summary": "Da sotto le frazioni di Le Bourget e Cabot a Cervières su lungo i ruscelli di montagna fino al Col de Chabaud sul confine italiano. Ritorno per la stessa via.",
+   "tips": "Parcheggia sotto Le Bourget nell’alta valle della Cerveyrette. Porta bastoncini, protezione solare e molta acqua.",
+   "care": [
+    "Circa 3 km del percorso, tra andata e ritorno, sono un sentiero di montagna fino a 2.200 m: torna indietro in caso di temporale o nebbia.",
+    "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou. Tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "Il colle è sul confine italiano: resta sul sentiero e non scendere dall’altro versante."
+   ]
+  }
+ },
+ "geotrek-20063": {
+  "en": {
+   "summary": "From the hamlet of Bramousse up the forest track and the GR 58 to the old summer chalets and a larch more than 400 years old. Come back the same way.",
+   "tips": "Park at the start of the forest track in Bramousse. Summer and autumn: the access is closed by snow in winter."
+  },
+  "it": {
+   "summary": "Dalla frazione di Bramousse su per la pista forestale e il GR 58 fino ai vecchi alpeggi estivi e a un larice di oltre 400 anni. Ritorno per la stessa via.",
+   "tips": "Parcheggia all’inizio della pista forestale a Bramousse. Estate e autunno: d’inverno l’accesso è chiuso per la neve."
+  }
+ },
+ "geotrek-44142": {
+  "en": {
+   "summary": "A short, level walk from Saint-Julien-en-Vercors along the old school path between dry-stone walls and hedges, past the art works of Causes aux Balcons, and back.",
+   "tips": "Start at the church in Saint-Julien-en-Vercors. An easy outing with young or older dogs."
+  },
+  "it": {
+   "summary": "Una breve passeggiata in piano da Saint-Julien-en-Vercors lungo l’antico sentiero degli scolari tra muretti a secco e siepi, accanto alle opere d’arte di Causes aux Balcons, e ritorno.",
+   "tips": "Parti dalla chiesa di Saint-Julien-en-Vercors. Un’uscita facile con cani giovani o anziani."
+  }
+ },
+ "geotrek-45499": {
+  "en": {
+   "summary": "A short themed loop through the Vercors forest from the Pied Frais car park above La Rivière, past boards on the tree species to the little Pied Frais refuge.",
+   "tips": "Park at Pied Frais above La Rivière. A cool forest walk for a hot day."
+  },
+  "it": {
+   "summary": "Un breve anello tematico nella foresta del Vercors dal parcheggio di Pied Frais sopra La Rivière, tra pannelli sulle specie di alberi, fino al piccolo rifugio di Pied Frais.",
+   "tips": "Parcheggia a Pied Frais sopra La Rivière. Un fresco percorso nel bosco per le giornate calde."
+  }
+ },
+ "geotrek-45961": {
+  "en": {
+   "summary": "A family loop behind the keep of Crest along the rocky ridge of Les Roches to a high point with a view of the Vercors. You come back through the fields of Les Sétérées.",
+   "tips": "Park at the Tour de Crest. Low and sunny: a good walk in winter and spring, too hot on summer afternoons."
+  },
+  "it": {
+   "summary": "Un anello per famiglie dietro il torrione di Crest lungo la cresta rocciosa di Les Roches fino a un punto panoramico con vista sul Vercors. Torni tra i campi di Les Sétérées.",
+   "tips": "Parcheggia alla Tour de Crest. Basso e soleggiato: buono d’inverno e in primavera, troppo caldo nei pomeriggi d’estate."
+  }
+ },
+ "geotrek-937542": {
+  "en": {
+   "summary": "From the high village of Villard-Reymond across combes and flowery pastures, over the Grand Riou torrent and up to the Col de Corbière and the Tête de Louis XVI. Come back the same way.",
+   "tips": "Park just before Villard-Reymond. Go in July for the flowering pastures.",
+   "care": [
+    "Most of the walk is a mountain path, about 6 km out and back, with a slight descent to cross the Grand Riou torrent above its potholes. Keep your dog on a lead at the crossing.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs. Keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "About 120 m at the start, walked out and back, is on the D210: keep your dog on a short lead on the road."
+   ]
+  },
+  "it": {
+   "summary": "Dall’alto paese di Villard-Reymond tra conche e pascoli fioriti, oltre il torrente Grand Riou e su fino al Col de Corbière e alla Tête de Louis XVI. Ritorno per la stessa via.",
+   "tips": "Parcheggia subito prima di Villard-Reymond. Vai a luglio per i pascoli in fiore.",
+   "care": [
+    "Gran parte del percorso è un sentiero di montagna, circa 6 km tra andata e ritorno, con una breve discesa per attraversare il torrente Grand Riou sopra le sue marmitte. All’attraversamento tieni il cane al guinzaglio.",
+    "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou. Tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "Circa 120 m all’inizio, all’andata e al ritorno, sono sulla D210: sulla strada tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "hauteprovence-328270": {
+  "en": {
+   "summary": "From the Pont de la Serre above Colmars through larches along the Lance torrent to the rock pools and little falls it has carved, and back.",
+   "tips": "Drive the forest road from Colmars to the Pont de la Serre. A cool walk for a hot summer day."
+  },
+  "it": {
+   "summary": "Dal Pont de la Serre sopra Colmars tra i larici lungo il torrente Lance fino alle pozze e alle piccole cascate che ha scavato, e ritorno.",
+   "tips": "Percorri la strada forestale da Colmars fino al Pont de la Serre. Un percorso fresco per una calda giornata d’estate."
+  }
+ },
+ "hauteprovence-328424": {
+  "en": {
+   "summary": "A gentle loop in the Ubaye valley on a fire track and the old balcony mule path between Faucon and Jausiers. You come back by the lanes of Les Sanières and L’Argile.",
+   "tips": "Start at the Le Bourget fire track on the D900 between Faucon and Jausiers. A walk for any season, snow permitting.",
+   "care": [
+    "The last 300 m run on a path right beside the busy D900: keep your dog on a short lead there.",
+    "Quiet lanes by Les Sanières and L’Argile: keep your dog close where cars can pass.",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you."
+   ]
+  },
+  "it": {
+   "summary": "Un anello tranquillo nella valle dell’Ubaye su una pista antincendio e l’antica mulattiera a balcone tra Faucon e Jausiers. Torni per le stradine di Les Sanières e L’Argile.",
+   "tips": "Parti dalla pista antincendio del Bourget sulla D900 tra Faucon e Jausiers. Un percorso per ogni stagione, neve permettendo.",
+   "care": [
+    "Gli ultimi 300 m sono su un sentiero proprio accanto alla trafficata D900: lì tieni il cane al guinzaglio corto.",
+    "Stradine tranquille verso Les Sanières e L’Argile: tieni il cane vicino dove possono passare auto.",
+    "Sui pascoli estivi le greggi sono protette da cani da guardiania (patou). Tieni il cane al guinzaglio, aggira il gregge e fermati con calma se un patou si avvicina a controllarti."
+   ]
+  }
+ },
+ "hauteprovence-328614": {
+  "en": {
+   "summary": "From the fortified village of Colmars-les-Alpes up the Lance ravine on a track and a path to its waterfall, and back.",
+   "tips": "Start at the tourist office in Colmars-les-Alpes. Combine it with a walk round the ramparts.",
+   "care": [
+    "The start crosses the D908 and runs through the lanes of Colmars: keep your dog on a short lead until you are on the track."
+   ]
+  },
+  "it": {
+   "summary": "Dal paese fortificato di Colmars-les-Alpes su per il vallone della Lance su una pista e un sentiero fino alla sua cascata, e ritorno.",
+   "tips": "Parti dall’ufficio turistico di Colmars-les-Alpes. Abbinalo a un giro dei bastioni.",
+   "care": [
+    "La partenza attraversa la D908 e passa per le stradine di Colmars: tieni il cane al guinzaglio corto finché non sei sulla pista."
+   ]
+  }
+ },
+ "hauteprovence-328880": {
+  "en": {
+   "summary": "A loop from the village of Saint-Pons above Barcelonnette up through the Riou-Bourdoux forest to the Crête des Cognetons, back down beside a stream.",
+   "tips": "Start in the village of Saint-Pons, 5 km from Barcelonnette. Go early in summer: the crest faces south.",
+   "care": [
+    "The climb to the crest is steady and the forest track back is also used by forestry vehicles: keep your dog close on it."
+   ]
+  },
+  "it": {
+   "summary": "Un anello dal paese di Saint-Pons sopra Barcelonnette su nella foresta del Riou-Bourdoux fino alla Crête des Cognetons, con ritorno in discesa accanto a un ruscello.",
+   "tips": "Parti dal paese di Saint-Pons, a 5 km da Barcelonnette. D’estate parti presto: la cresta è esposta a sud.",
+   "care": [
+    "La salita alla cresta è costante e la pista forestale del ritorno è usata anche dai mezzi forestali: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "hauteprovence-329119": {
+  "en": {
+   "summary": "A climb without lifts from Pra Loup 1600 through the forest and up past the shepherd’s hut to the Costebelle lake at 2,250 m, and back.",
+   "tips": "Start at the foot of the slopes at Pra Loup 1600. Take a picnic for the lakeshore.",
+   "care": [
+    "The track above the forest is steep and also serves the ski area: keep your dog close where work vehicles may pass.",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you."
+   ]
+  },
+  "it": {
+   "summary": "Una salita senza impianti da Pra Loup 1600 nel bosco e su oltre la capanna del pastore fino al lago di Costebelle a 2.250 m, e ritorno.",
+   "tips": "Parti dalla base delle piste di Pra Loup 1600. Porta un picnic per la riva del lago.",
+   "care": [
+    "La pista sopra il bosco è ripida e serve anche il comprensorio sciistico: tieni il cane vicino dove possono passare mezzi di servizio.",
+    "Sui pascoli estivi le greggi sono protette da cani da guardiania (patou). Tieni il cane al guinzaglio, aggira il gregge e fermati con calma se un patou si avvicina a controllarti."
    ]
   }
  },
@@ -1141,6 +1461,42 @@
    ]
   }
  },
+ "hautes-alpes-espinasses-le-trente-pas": {
+  "en": {
+   "summary": "A signed loop from Espinasses through woods and clearings, back to the start.",
+   "tips": "Start at Espinasses. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 260 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Espinasses tra boschi e radure, fino al punto di partenza.",
+   "tips": "Parti da Espinasses. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa un decimo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 260 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
+ "hautes-alpes-folampelle-boucle-de-la-cabane-de-l-aiguille": {
+  "en": {
+   "summary": "A signed loop from Folampelle through the woods past Refuge des Fontainiers, Les Fontainiers and Refuge de Pré Clos, back to the start.",
+   "tips": "Start at Folampelle. Go in summer or early autumn: the highest point is at about 2,009 m, where snow stays late.",
+   "care": [
+    "About 1.0 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Folampelle nel bosco passando per Refuge des Fontainiers, Les Fontainiers e Refuge de Pré Clos, fino al punto di partenza.",
+   "tips": "Parti da Folampelle. Vai d’estate o a inizio autunno: il punto più alto è a circa 2.009 m, dove la neve resta a lungo.",
+   "care": [
+    "Circa 1,0 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
  "hautes-alpes-folampelle-refuge-des-fontainiers": {
   "en": {
    "summary": "A short walk through the woods to a mountain hut, Refuge des Fontainiers. Come back the same way.",
@@ -1243,6 +1599,22 @@
    ]
   }
  },
+ "hautes-alpes-gap-la-colline-de-saint-mens": {
+  "en": {
+   "summary": "A signed loop from Gap through the woods past Col de Saint-Mens, back to the start.",
+   "tips": "Start at Gap. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About 12% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Gap nel bosco passando per Col de Saint-Mens, fino al punto di partenza.",
+   "tips": "Parti da Gap. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa il 12% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
  "hautes-alpes-gouas-le-ponteil": {
   "en": {
    "summary": "A climb through the woods to Le Ponteil. Come back the same way.",
@@ -1260,6 +1632,26 @@
    "start": "Parti da Gouas (Champcella), a circa 1.150 m.",
    "care": [
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "hautes-alpes-grand-parcher-entre-parapin-et-gyronde": {
+  "en": {
+   "summary": "A signed loop from Grand Parcher through woods and clearings past Chapelle Saint-André et Sainte-Lucie, back to the start.",
+   "tips": "Start at Grand Parcher. Some of the walk is in the shade and some is open.",
+   "care": [
+    "About 2.1 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 36% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 200 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato dal Grand Parcher tra boschi e radure passando per Chapelle Saint-André et Sainte-Lucie, fino al punto di partenza.",
+   "tips": "Parti dal Grand Parcher. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Circa 2,1 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 36% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 200 m in tutto: lì metti il guinzaglio al cane."
    ]
   }
  },
@@ -1404,6 +1796,24 @@
    "start": "Parti da La Chalp (Saint-Véran), a circa 1.761 m.",
    "care": [
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "hautes-alpes-la-justice-le-circuit-de-cote-folle": {
+  "en": {
+   "summary": "A signed loop from La Justice across open slopes and pastures past Table d'orientation, back to the start.",
+   "tips": "Start at La Justice. There is little shade, so start early on hot days.",
+   "care": [
+    "About a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 210 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da La Justice su pendii aperti e pascoli passando per Table d'orientation, fino al punto di partenza.",
+   "tips": "Parti da La Justice. C’è poca ombra: nelle giornate calde parti presto.",
+   "care": [
+    "Circa un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "Attraversi o segui una strada per circa 210 m in tutto: lì metti il guinzaglio al cane."
    ]
   }
  },
@@ -2163,6 +2573,22 @@
    ]
   }
  },
+ "hautes-alpes-les-tancs-merdarel": {
+  "en": {
+   "summary": "A signed loop from Les Tancs through woods and clearings, back to the start.",
+   "tips": "Start at Les Tancs. Some of the walk is in the shade and some is open.",
+   "care": [
+    "You cross or follow a road for about 60 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Les Tancs tra boschi e radure, fino al punto di partenza.",
+   "tips": "Parti da Les Tancs. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "Attraversi o segui una strada per circa 60 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ },
  "hautes-alpes-mazet-lac-artificiel-de-roaffan": {
   "en": {
    "summary": "A short walk through the woods to a lake, Lac artificiel de Roaffan. Come back the same way.",
@@ -2348,6 +2774,28 @@
    "start": "Parti da Lauzet (Guillestre), a circa 1.051 m.",
    "care": [
     "Alcuni tratti sono ripidi o sassosi: in discesa controlla le zampe del cane."
+   ]
+  }
+ },
+ "hautes-alpes-pied-de-chanchore-boucle-de-plat-aiguille": {
+  "en": {
+   "summary": "A signed loop from Pied de Chanchore through the woods past Plat Oreille, Charamaille and L'abri partage, back to the start.",
+   "tips": "Start at Pied de Chanchore. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About 3.2 km is mountain path, steep or rough in places: you and your dog need to be sure-footed.",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 240 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Pied de Chanchore nel bosco passando per Plat Oreille, Charamaille e L'abri partage, fino al punto di partenza.",
+   "tips": "Parti da Pied de Chanchore. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa 3,2 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "Circa il 12% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.",
+    "Attraversi o segui una strada per circa 240 m in tutto: lì metti il guinzaglio al cane."
    ]
   }
  },
@@ -2659,6 +3107,22 @@
    ]
   }
  },
+ "hautes-alpes-reservoir-des-manes-plateau-de-bayard": {
+  "en": {
+   "summary": "A signed loop from Réservoir des Manes through woods and clearings, back to the start.",
+   "tips": "Start at Réservoir des Manes. Some of the walk is in the shade and some is open.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Réservoir des Manes tra boschi e radure, fino al punto di partenza.",
+   "tips": "Parti da Réservoir des Manes. Il percorso è in parte all’ombra e in parte scoperto.",
+   "care": [
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
  "hautes-alpes-riou-des-rousses-notre-dame-du-berceau": {
   "en": {
    "summary": "A walk across open slopes and pastures to Riou des Rousses. Come back the same way.",
@@ -2867,6 +3331,24 @@
    ]
   }
  },
+ "hautes-alpes-theus-demoiselles-coiffees-de-vallauria": {
+  "en": {
+   "summary": "A signed loop from Théus through the woods, back to the start.",
+   "tips": "Start at Théus. Most of the walk is in the shade, so it suits warm days.",
+   "care": [
+    "About 17% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Un anello segnalato da Théus nel bosco, fino al punto di partenza.",
+   "tips": "Parti da Théus. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde.",
+   "care": [
+    "Circa il 17% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto.",
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
  "hautes-alpes-valpreveyre-les-traverses": {
   "en": {
    "summary": "A short walk through the woods to Les Traverses. Come back the same way.",
@@ -2951,6 +3433,26 @@
     "Circa 3,1 km sono su sentiero di montagna, ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
     "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
    ]
+  }
+ },
+ "hautesalpes-17677": {
+  "en": {
+   "summary": "An easy walk from the old station of Châteauroux-les-Alpes through fields and sparse pinewood to the glacier-polished Herbonne plateau and the Saint-Jacques chapel above the Durance, and back.",
+   "tips": "Park at the old station at Les Peschiers. Best in spring and autumn; in summer start early."
+  },
+  "it": {
+   "summary": "Un percorso facile dalla vecchia stazione di Châteauroux-les-Alpes tra campi e pineta rada fino all’altopiano d’Herbonne levigato dal ghiacciaio e alla cappella di Saint-Jacques sopra la Durance, e ritorno.",
+   "tips": "Parcheggia alla vecchia stazione di Les Peschiers. Meglio in primavera e in autunno; d’estate parti presto."
+  }
+ },
+ "hautesalpes-17926": {
+  "en": {
+   "summary": "From the Col de la Haute-Beaume up through beech woods and flowery grassland to the border ridge and the top of Mont Luzet. There is a view from the Vercors to the Écrins. Come back the same way.",
+   "tips": "Start at the Col de la Haute-Beaume. Go in spring for the gentians and wild tulips, carry all your water, and turn back in fog."
+  },
+  "it": {
+   "summary": "Dal Col de la Haute-Beaume su tra faggete e prati fioriti fino al crinale di confine e alla cima del Mont Luzet. C’è vista dal Vercors agli Écrins. Ritorno per la stessa via.",
+   "tips": "Parti dal Col de la Haute-Beaume. Vai in primavera per le genziane e i tulipani selvatici, porta tutta l’acqua e torna indietro se c’è nebbia."
   }
  },
  "isere-au-ronnin-combe-d-huisse": {
@@ -7065,6 +7567,390 @@
    "care": [
     "Circa 2,2 km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane."
    ]
+  }
+ },
+ "mm-91036": {
+  "en": {
+   "summary": "A loop from the Col de l’Espaul above Valberg to the old hamlet of La Colle and up across its pastured terraces to a view over Beuil and Valberg.",
+   "tips": "Drive up from Valberg to the Col de l’Espaul. Bring binoculars for the marmots and birds.",
+   "care": [
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.",
+    "Marmots live on the terraces: keep your dog on a lead so it doesn’t chase them."
+   ]
+  },
+  "it": {
+   "summary": "Un anello dal Col de l’Espaul sopra Valberg fino all’antica frazione di La Colle e su tra i suoi terrazzamenti pascolati fino a una vista su Beuil e Valberg.",
+   "tips": "Sali in auto da Valberg al Col de l’Espaul. Porta il binocolo per le marmotte e gli uccelli.",
+   "care": [
+    "Sui pascoli estivi le greggi sono protette da cani da guardiania (patou). Tieni il cane al guinzaglio, aggira il gregge e fermati con calma se un patou si avvicina a controllarti.",
+    "Sui terrazzamenti vivono le marmotte: tieni il cane al guinzaglio perché non le insegua."
+   ]
+  }
+ },
+ "provence-baisse-de-patronel-piste-de-tardei": {
+  "en": {
+   "summary": "A gentle there-and-back high on the GR 52A from the Piste de Tardei past the Cime de l’Escaillou to the Baisse de Patronel. Come back the same way.",
+   "tips": "Start at the car park at the start of the Piste de Tardei. Late spring to autumn is best; in winter the ground can be under snow."
+  },
+  "it": {
+   "summary": "Un andata e ritorno facile in quota sul GR 52A dalla Piste de Tardei oltre la Cime de l’Escaillou fino alla Baisse de Patronel. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio all’inizio della Piste de Tardei. Da tarda primavera ad autunno è il periodo migliore; d’inverno può esserci neve."
+  }
+ },
+ "provence-baisse-de-peluna-col-de-loubaira": {
+  "en": {
+   "summary": "A walk on the GR 52A from the Col de Loubaïra through La Brigue and up a mountain path to the Baisse de Peluna. Come back the same way.",
+   "tips": "Start at the Col de Loubaïra car park. Spring to autumn is best."
+  },
+  "it": {
+   "summary": "Una camminata sul GR 52A dal Col de Loubaïra attraverso La Brigue e su per un sentiero di montagna fino alla Baisse de Peluna. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio del Col de Loubaïra. Da primavera ad autunno è il periodo migliore."
+  }
+ },
+ "provence-baisse-du-pape-col-de-braus": {
+  "en": {
+   "summary": "A short walk on the GR 510 from the Col de Braus along a hill path and a track past Mont Scardélans to the Baisse du Pape. Come back the same way.",
+   "tips": "Start at the Aire René Vietto car park at the Col de Braus. Gentle and short, with little climbing."
+  },
+  "it": {
+   "summary": "Una breve camminata sul GR 510 dal Col de Braus lungo un sentiero collinare e una pista oltre il Mont Scardélans fino alla Baisse du Pape. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio Aire René Vietto al Col de Braus. Breve e dolce, con poca salita."
+  }
+ },
+ "provence-belvedere-des-chamois-roya": {
+  "en": {
+   "summary": "A walk from Roya on the GR from Saint-Étienne-de-Tinée to Nice, over the Col du Blainon to the Belvédère des Chamois. Come back the same way.",
+   "tips": "Start in the hamlet of Roya by the Chapelle Saint-Roch. At 1,500–2,000 m the path is under snow in winter: go from late spring to autumn."
+  },
+  "it": {
+   "summary": "Una camminata da Roya sul GR da Saint-Étienne-de-Tinée a Nizza, oltre il Col du Blainon fino al Belvédère des Chamois. Ritorno per la stessa via.",
+   "tips": "Parti dalla frazione di Roya, vicino alla Chapelle Saint-Roch. Tra 1.500 e 2.000 m il sentiero d’inverno è coperto di neve: vai da tarda primavera all’autunno."
+  }
+ },
+ "provence-boucle-de-louch-isola": {
+  "en": {
+   "summary": "A short loop from Isola over the Tinée and up through larches and birches to the old barns of the Louch plateau. You come back down through meadows on an old paved way.",
+   "tips": "Start opposite the fire station below the village of Isola (870 m). Go between May and November."
+  },
+  "it": {
+   "summary": "Un breve anello da Isola oltre la Tinée e su tra larici e betulle fino ai vecchi fienili dell’altipiano di Louch. Torni tra i prati su un’antica via lastricata.",
+   "tips": "Parti di fronte alla caserma dei pompieri sotto il paese di Isola (870 m). Vai da maggio a novembre."
+  }
+ },
+ "provence-boucle-de-pelens-saint-martin-dentraunes": {
+  "en": {
+   "summary": "A loop from Saint-Martin-d’Entraunes through the Bramus forest to the chapel of Saint-Barnabé below the Aiguilles de Pelens, back down past the chapel of Saint-Jean.",
+   "tips": "Start at the church in Saint-Martin-d’Entraunes (1,050 m). Go between April and October. The auberge des Aiguilles at Val Pelens is on the way."
+  },
+  "it": {
+   "summary": "Un anello da Saint-Martin-d’Entraunes attraverso la foresta di Bramus fino alla cappella di Saint-Barnabé sotto le Aiguilles de Pelens, ritorno in discesa oltre la cappella di Saint-Jean.",
+   "tips": "Parti dalla chiesa di Saint-Martin-d’Entraunes (1.050 m). Vai da aprile a ottobre. Lungo il percorso trovi l’auberge des Aiguilles a Val Pelens."
+  }
+ },
+ "provence-chateau-des-graves-le-riau-jabron": {
+  "en": {
+   "summary": "A walk from Le Riau along the Jabron valley on the GR de Pays Tour de la Montagne de Lure, through Saint-Vincent-sur-Jabron to the ruins of the Château des Graves. Come back the same way.",
+   "tips": "Start at Le Riau (Noyers-sur-Jabron). A long day: take plenty of water.",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "In Saint-Vincent-sur-Jabron the route crosses the Route Principale, a D-road, and follows it for about 80 m: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Le Riau lungo la valle del Jabron sul GR de Pays Tour de la Montagne de Lure, attraverso Saint-Vincent-sur-Jabron fino alle rovine del Château des Graves. Ritorno per la stessa via.",
+   "tips": "Parti da Le Riau (Noyers-sur-Jabron). Una giornata lunga: porta molta acqua.",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "A Saint-Vincent-sur-Jabron il percorso attraversa la Route Principale, una strada dipartimentale, e la segue per circa 80 m: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "provence-circuit-de-selasse-saint-etienne-de-tinee": {
+  "en": {
+   "summary": "A loop from Saint-Étienne-de-Tinée up through hazel and larch to the Croix de Sélasse, over the Ténibre to the barns of Fournels and down through the old fields of Chaussavillans.",
+   "tips": "Start at the pont Saint-Antoine at the upper end of Saint-Étienne-de-Tinée (1,140 m). Go between May and October. The Croix de Sélasse and the Fournels barn are good places to stop."
+  },
+  "it": {
+   "summary": "Un anello da Saint-Étienne-de-Tinée su tra noccioli e larici fino alla Croix de Sélasse, oltre il Ténibre fino ai fienili di Fournels e giù tra i vecchi campi di Chaussavillans.",
+   "tips": "Parti dal pont Saint-Antoine all’uscita alta di Saint-Étienne-de-Tinée (1.140 m). Vai da maggio a ottobre. La Croix de Sélasse e il fienile di Fournels sono buoni posti per una sosta."
+  }
+ },
+ "provence-col-de-bausson-col-de-la-coupiere": {
+  "en": {
+   "summary": "A walk on the GR from the Col de la Coupière through the village of Gorbio and up a hill path to the Col de Bausson. Come back the same way.",
+   "tips": "Start at the Col de la Coupière car park. Autumn to spring is the best time; summer is hot here."
+  },
+  "it": {
+   "summary": "Una camminata sul GR dal Col de la Coupière attraverso il paese di Gorbio e su per un sentiero collinare fino al Col de Bausson. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio del Col de la Coupière. Da autunno a primavera è il periodo migliore; d’estate qui fa caldo."
+  }
+ },
+ "provence-col-de-brouis-breil-sur-roya": {
+  "en": {
+   "summary": "A walk on the GR 52A from Breil-sur-Roya past the Chapelle Notre-Dame-des-Grâces and up a hill path to the Col de Brouis. Come back the same way.",
+   "tips": "Start in Breil-sur-Roya. Autumn to spring is the best time; summer is hot in the valley."
+  },
+  "it": {
+   "summary": "Una camminata sul GR 52A da Breil-sur-Roya oltre la Chapelle Notre-Dame-des-Grâces e su per un sentiero collinare fino al Col de Brouis. Ritorno per la stessa via.",
+   "tips": "Parti da Breil-sur-Roya. Da autunno a primavera è il periodo migliore; d’estate nella valle fa caldo."
+  }
+ },
+ "provence-col-de-lun-les-omergues": {
+  "en": {
+   "summary": "A loop from Montfroc up through the pines to the Col de Lun and the open Piedblacun plateau, then back past fields and woods by Vieilleville.",
+   "tips": "Start at the Place du Marché in Montfroc, 31 km from Sisteron. A good walk in spring or autumn; summer days are hot on the open plateau.",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The loop crosses the D946 twice and ends on a small paved road for about 1.4 km: keep your dog close there.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac."
+   ]
+  },
+  "it": {
+   "summary": "Un anello da Montfroc su tra i pini fino al Col de Lun e all’altopiano aperto di Piedblacun, poi ritorno tra campi e boschi passando per Vieilleville.",
+   "tips": "Parti dalla Place du Marché a Montfroc, a 31 km da Sisteron. Ideale in primavera o in autunno; d’estate sull’altopiano aperto fa caldo.",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "L’anello attraversa due volte la D946 e finisce su una stradina asfaltata per circa 1,4 km: lì tieni il cane vicino.",
+    "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+   ]
+  }
+ },
+ "provence-col-de-mairola-rigaud": {
+  "en": {
+   "summary": "A walk on the GR 510 from the hill village of Rigaud on a track and a long climbing path to the Col de Mairola. Come back the same way.",
+   "tips": "Start at the car park by Rigaud. Start early on warm days."
+  },
+  "it": {
+   "summary": "Una camminata sul GR 510 dal paese collinare di Rigaud su una pista e un lungo sentiero in salita fino al Col de Mairola. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio vicino a Rigaud. Nelle giornate calde parti presto."
+  }
+ },
+ "provence-col-de-paula-col-de-brouis": {
+  "en": {
+   "summary": "A gentle walk on the GR 52A from the Col de Brouis along a gravel track past the Croce Celtica to the Col de Paula. Come back the same way.",
+   "tips": "Start at the Col de Brouis car park. Good from autumn to spring; in summer go early."
+  },
+  "it": {
+   "summary": "Una camminata facile sul GR 52A dal Col de Brouis lungo una pista in ghiaia oltre la Croce Celtica fino al Col de Paula. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio del Col de Brouis. Bella da autunno a primavera; d’estate parti presto."
+  }
+ },
+ "provence-col-de-saint-vincent-lange": {
+  "en": {
+   "summary": "A walk from the hamlet of Lange up the tracks of the GR de Pays Tour de la Montagne de Lure to the Col de Saint-Vincent. Come back the same way.",
+   "tips": "Start in the hamlet of Lange (Châteauneuf-Miravail).",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata dalla frazione di Lange sulle piste del GR de Pays Tour de la Montagne de Lure fino al Col de Saint-Vincent. Ritorno per la stessa via.",
+   "tips": "Parti dalla frazione di Lange (Châteauneuf-Miravail).",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+   ]
+  }
+ },
+ "provence-col-du-blainon-saint-etienne-de-tinee": {
+  "en": {
+   "summary": "A walk on the GR from Saint-Étienne-de-Tinée to Nice, up the Chemin du Puy and on tracks and paths past the Belvédère des Chamois to the Col du Blainon. Come back the same way.",
+   "tips": "Start at the car park at the foot of the Chemin du Puy. At 1,600–2,000 m the path is under snow in winter: go from late spring to autumn."
+  },
+  "it": {
+   "summary": "Una camminata sul GR da Saint-Étienne-de-Tinée a Nizza, su per il Chemin du Puy e su piste e sentieri passando dal Belvédère des Chamois fino al Col du Blainon. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio ai piedi del Chemin du Puy. Tra 1.600 e 2.000 m il sentiero d’inverno è coperto di neve: vai da tarda primavera all’autunno."
+  }
+ },
+ "provence-col-du-pre-de-thorame-ondres": {
+  "en": {
+   "summary": "A walk on the GR de Pays Tours du Haut Verdon from Ondres in Thorame-Haute, up a long hill path to the Col du Pré de Thorame. Come back the same way.",
+   "tips": "Start at the car park by the Ondres information point in Thorame-Haute. Best from late spring to autumn.",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata sul GR de Pays Tours du Haut Verdon da Ondres a Thorame-Haute, su per un lungo sentiero di collina fino al Col du Pré de Thorame. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio vicino al punto informazioni di Ondres a Thorame-Haute. Meglio da fine primavera all’autunno.",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare."
+   ]
+  }
+ },
+ "provence-escoubaye-la-breole": {
+  "en": {
+   "summary": "A loop from La Bréole over the hill of the old castle and through the pines to the Escoubaye viewpoint over the Serre-Ponçon dam.",
+   "tips": "Start at the Place de la Mairie in La Bréole. A short loop for the whole family.",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The last part of the loop climbs a quiet road for 700 m: keep your dog close and on the verge."
+   ]
+  },
+  "it": {
+   "summary": "Un anello da La Bréole sulla collina dell’antico castello e tra i pini fino al belvedere dell’Escoubaye sopra la diga di Serre-Ponçon.",
+   "tips": "Parti dalla Place de la Mairie a La Bréole. Un anello breve per tutta la famiglia.",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "L’ultima parte dell’anello risale una strada tranquilla per 700 m: tieni il cane vicino e sul bordo."
+   ]
+  }
+ },
+ "provence-hameaux-de-sauze": {
+  "en": {
+   "summary": "A loop from Sauze through woods and over sunny plateaus to the Ravin de la Lare and back past the farming hamlets of Les Selves and Villetalle Basse.",
+   "tips": "Start on the village square of Sauze (1,300 m). Go between April and November."
+  },
+  "it": {
+   "summary": "Un anello da Sauze tra boschi e altipiani soleggiati fino al Ravin de la Lare e ritorno oltre le frazioni contadine di Les Selves e Villetalle Basse.",
+   "tips": "Parti dalla piazza del paese di Sauze (1.300 m). Vai da aprile a novembre."
+  }
+ },
+ "provence-la-salette-montclar": {
+  "en": {
+   "summary": "A short loop from Montclar past a chapel and the clock tower to les Grangeasses, with views over the Blanche valley.",
+   "tips": "Start on the Route de Serre Nauzet at Montclar, 9 km from Seyne-les-Alpes by the D900.",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The last stretch is a path beside the Col Saint-Jean road: keep your dog on the lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello da Montclar oltre una cappella e la torre dell’orologio fino alle Grangeasses, con vista sulla valle della Blanche.",
+   "tips": "Parti dalla Route de Serre Nauzet a Montclar, 9 km da Seyne-les-Alpes per la D900.",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "L’ultimo tratto è un sentiero lungo la strada del Col Saint-Jean: lì tieni il cane al guinzaglio."
+   ]
+  }
+ },
+ "provence-lac-des-sagnes-thorame-haute": {
+  "en": {
+   "summary": "An easy walk from the village of Thorame-Haute across the fields to the Lac des Sagnes, round its shore and back the same way.",
+   "tips": "Start in Thorame-Haute, reached from Saint-André-les-Alpes by the D955 and the D52. An easy walk for a hot afternoon, with a rest by the lake.",
+   "care": [
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The first and last 500 m follow the Route du Lac and the Rue de Font Richasse out of the village. Keep your dog on a short lead there and watch for cars.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go."
+   ]
+  },
+  "it": {
+   "summary": "Un percorso facile dal paese di Thorame-Haute attraverso i campi fino al Lac des Sagnes, intorno alla sua riva e ritorno per la stessa via.",
+   "tips": "Parti da Thorame-Haute, che si raggiunge da Saint-André-les-Alpes per la D955 e la D52. Un percorso facile per un pomeriggio caldo, con una sosta al lago.",
+   "care": [
+    "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "I primi e gli ultimi 500 m seguono la Route du Lac e la Rue de Font Richasse fuori dal paese. Lì tieni il cane al guinzaglio corto e fai attenzione alle auto.",
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+   ]
+  }
+ },
+ "provence-mont-gros-roquebrune-cap-martin": {
+  "en": {
+   "summary": "A walk from a car park above Roquebrune-Cap-Martin, along a track and a path to Mont Gros. Come back the same way.",
+   "tips": "Start at the car park on the GR above Roquebrune-Cap-Martin."
+  },
+  "it": {
+   "summary": "Una camminata da un parcheggio sopra Roquebrune-Cap-Martin, lungo una pista e un sentiero fino al Mont Gros. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio sul GR sopra Roquebrune-Cap-Martin."
+  }
+ },
+ "provence-mont-razet-col-de-castillon": {
+  "en": {
+   "summary": "A mountain loop from the Col de Castillon up past Biatonéa and La Pierre Pointue to the top of Mont Razet and back down past Fontanelle.",
+   "tips": "Start at the Col de Castillon, by the bus stops."
+  },
+  "it": {
+   "summary": "Un anello di montagna dal Col de Castillon oltre Biatonéa e La Pierre Pointue fino in cima al Mont Razet e ritorno giù oltre Fontanelle.",
+   "tips": "Parti dal Col de Castillon, vicino alle fermate del bus."
+  }
+ },
+ "provence-pas-de-la-capelette-moulinet": {
+  "en": {
+   "summary": "A walk on the GR 52A from Moulinet past the Chapelle Saint-Michel and along the Piste de Beccas to the Pas de la Capelette. Come back the same way.",
+   "tips": "Start at the car park in Moulinet. Spring to autumn is best; in high summer go early."
+  },
+  "it": {
+   "summary": "Una camminata sul GR 52A da Moulinet oltre la Chapelle Saint-Michel e lungo la Piste de Beccas fino al Pas de la Capelette. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio di Moulinet. Da primavera ad autunno è il periodo migliore; in piena estate parti presto."
+  }
+ },
+ "provence-piedblacun-montfroc": {
+  "en": {
+   "summary": "A short loop from Montfroc past the church at Les Ricoux, across old fields to the Piedblacun ridge and down through the woods from the Col de Lun.",
+   "tips": "Start at the car park at the entrance to Montfroc, 28 km from Sisteron by the D53 and the D946. A short walk for a cool morning.",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "You cross the RD946 at the start and again on the way back into the village: keep your dog on a short lead and cross with care.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello da Montfroc oltre la chiesa di Les Ricoux, tra vecchi campi fino alla cresta di Piedblacun e giù nel bosco dal Col de Lun.",
+   "tips": "Parti dal parcheggio all’ingresso di Montfroc, a 28 km da Sisteron per la D53 e la D946. Un breve giro per una mattina fresca.",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Attraversi la RD946 all’inizio e di nuovo rientrando in paese: tieni il cane al guinzaglio corto e attraversa con attenzione.",
+    "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+   ]
+  }
+ },
+ "provence-plan-du-lion-monti": {
+  "en": {
+   "summary": "A walk on the GR from Monti, above Menton, up hill paths through Castellar to the Plan du Lion. Come back the same way.",
+   "tips": "Start in Monti. Autumn to spring is the best time; summer is hot here."
+  },
+  "it": {
+   "summary": "Una camminata sul GR da Monti, sopra Menton, su per sentieri collinari attraverso Castellar fino al Plan du Lion. Ritorno per la stessa via.",
+   "tips": "Parti da Monti. Da autunno a primavera è il periodo migliore; d’estate qui fa caldo."
+  }
+ },
+ "provence-ravin-de-la-piche-faucon-du-caire": {
+  "en": {
+   "summary": "A short loop from Faucon-du-Caire through a beech wood and over a scree slope to the ridge, then down the Ravin de la Piche past the Rocher-qui-Parle.",
+   "tips": "Start at the church in Faucon-du-Caire, 30 km from Sisteron by La Motte-du-Caire and the D951. The beech wood keeps it cool in summer.",
+   "care": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "Above the ford a narrow path crosses a scree slope to the ridge, and the descent passes below a rocky chaos. Go slowly and keep your dog close on the loose stones."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello da Faucon-du-Caire in una faggeta e su un ghiaione fino alla cresta, poi giù per il Ravin de la Piche oltre il Rocher-qui-Parle.",
+   "tips": "Parti dalla chiesa di Faucon-du-Caire, a 30 km da Sisteron passando per La Motte-du-Caire e la D951. D’estate la faggeta tiene fresco.",
+   "care": [
+    "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Sopra il guado un sentierino attraversa un ghiaione fino alla cresta, e la discesa passa sotto un caos di rocce: vai piano e tieni il cane vicino sui sassi instabili."
+   ]
+  }
+ },
+ "provence-saint-sebastien-viewpoint-monti": {
+  "en": {
+   "summary": "A walk on the GR from Monti, above Menton, up a long hill path past the Chapelle Saint-Sébastien to a viewpoint. Come back the same way.",
+   "tips": "Start in Monti. Autumn to spring is the best time; summer is hot on this south-facing slope."
+  },
+  "it": {
+   "summary": "Una camminata sul GR da Monti, sopra Menton, su per un lungo sentiero collinare oltre la Chapelle Saint-Sébastien fino a un belvedere. Ritorno per la stessa via.",
+   "tips": "Parti da Monti. Da autunno a primavera è il periodo migliore; d’estate su questo versante a sud fa caldo."
+  }
+ },
+ "provence-tete-de-bassera-saint-antoine": {
+  "en": {
+   "summary": "A walk on the GR 52A from near Saint Antoine, above Sospel, over the Col du Pérus to the Tête de Bassèra. Come back the same way.",
+   "tips": "Start on the Chemin du Vier near Saint Antoine. Autumn to spring is the best time; summer is hot here."
+  },
+  "it": {
+   "summary": "Una camminata sul GR 52A da vicino a Saint Antoine, sopra Sospel, oltre il Col du Pérus fino alla Tête de Bassèra. Ritorno per la stessa via.",
+   "tips": "Parti dal Chemin du Vier vicino a Saint Antoine. Da autunno a primavera è il periodo migliore; d’estate qui fa caldo."
+  }
+ },
+ "provence-tete-du-garnier-beuil": {
+  "en": {
+   "summary": "A loop from Beuil through larch woods and small valleys to the Col de l’Espaul, the half-dry Lac de Beuil and the Tête du Garnier. You come back by Les Launes.",
+   "tips": "Start at the entrance to the village of Beuil (1,450 m). Go between June and November."
+  },
+  "it": {
+   "summary": "Un anello da Beuil tra lariceti e piccoli valloni fino al Col de l’Espaul, al Lac de Beuil mezzo prosciugato e alla Tête du Garnier. Torni da Les Launes.",
+   "tips": "Parti dall’ingresso del paese di Beuil (1.450 m). Vai da giugno a novembre."
   }
  },
  "savoie-l-avalanche-les-bandets": {

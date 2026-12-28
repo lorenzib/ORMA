@@ -45,6 +45,16 @@
    ]
   }
  },
+ "alpbach-farmkehralm": {
+  "en": {
+   "summary": "A round from Inneralpbach up an old hunters’ path to the centuries-old Stettauer Almen and the Farmkehralm below the Großer Galtenberg. You come back down the Greiter Graben.",
+   "tips": "Start at the Inneralpbach car park (bus 620). Check the Farmkehralm’s opening times before you go."
+  },
+  "it": {
+   "summary": "Un giro da Inneralpbach su per un vecchio sentiero dei cacciatori fino alle antiche Stettauer Almen e alla Farmkehralm sotto il Großer Galtenberg. Torni giù per il Greiter Graben.",
+   "tips": "Parti dal parcheggio di Inneralpbach (autobus 620). Controlla gli orari di apertura della Farmkehralm prima di partire."
+  }
+ },
  "assling-path-15-kontriner-kaser": {
   "en": {
    "summary": "A climb through woods and open meadows to Kontriner Kaser. Come back the same way.",
@@ -293,6 +303,16 @@
    ]
   }
  },
+ "emberger-alm-nassfeldriegel": {
+  "en": {
+   "summary": "A short summit walk from the Emberger Alm up a flowery ridge to the Naßfeldriegel, with the Kreuzeck peaks all round. Come back the same way.",
+   "tips": "Drive up from Greifenburg to the Emberger Alm. Best from May to October; sturdy boots and sun protection."
+  },
+  "it": {
+   "summary": "Una breve escursione in vetta dalla Emberger Alm su una dorsale fiorita fino al Naßfeldriegel, con le cime del gruppo del Kreuzeck tutto intorno. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Greifenburg fino alla Emberger Alm. Al meglio da maggio a ottobre; scarponi robusti e protezione dal sole."
+  }
+ },
  "feistritz-im-rosental-path-660-oreinzasattel": {
   "en": {
    "summary": "A climb through woods and clearings to Oreinzasattel. Come back the same way.",
@@ -393,6 +413,36 @@
    ]
   }
  },
+ "fulpmes-path-sunnseitn-weg-gasthof-vergor": {
+  "en": {
+   "summary": "The “Sunnseit'n Weg” trail from Neustift im Stubaital through woods and clearings, past Rückhaltebecken Bachertal and Hängebrücke Sonnenweg, to Gasthof Vergör at about 1,296 m. Come back the same way.",
+   "tips": "Start at Neustift im Stubaital."
+  },
+  "it": {
+   "summary": "Il percorso “Sunnseit'n Weg” da Neustift im Stubaital tra boschi e radure, oltre Rückhaltebecken Bachertal e oltre Hängebrücke Sonnenweg, fino a Gasthof Vergör a circa 1.296 m. Ritorno per la stessa via.",
+   "tips": "Parti da Neustift im Stubaital."
+  }
+ },
+ "gerlos-path-4-seestuberl": {
+  "en": {
+   "summary": "Path 4 from Krummbachtal through woods and open meadows to Seestüberl at about 1,418 m. Come back the same way.",
+   "tips": "Start at Krummbachtal.",
+   "care": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle; where cattle graze, Tyrolean law asks for a short lead.",
+    "About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice."
+   ]
+  },
+  "it": {
+   "summary": "Il sentiero 4 da Krummbachtal tra boschi e prati aperti fino a Seestüberl a circa 1.418 m. Ritorno per la stessa via.",
+   "tips": "Parti da Krummbachtal.",
+   "care": [
+    "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola; dove pascola il bestiame, la legge tirolese chiede il guinzaglio corto.",
+    "Circa 1,3 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
  "gerlos-path-6-grundhaus": {
   "en": {
    "summary": "A long climb across open ground to Grundhaus. Come back the same way.",
@@ -416,6 +466,26 @@
     "D’estate possono pascolare mucche intorno a Wimmertalalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "gmuend-stubeck-frido-kordon-huette": {
+  "en": {
+   "summary": "A summit walk from the Frido-Kordon-Hütte above Gmünd up path 558 along a long open ridge to the Stubeck. There is a view from the Hohe Tauern to the Julian Alps. Come back the same way.",
+   "tips": "Drive the 12 km up from Gmünd to the Frido-Kordon-Hütte. Best when the ridge is free of snow, from June to October; bring food and plenty to drink.",
+   "care": [
+    "About 3.2 km of path 558 is a mountain path, steep in places on the ridge: keep your dog close and take care on the way down.",
+    "Above the tree line there is no shelter: turn back if a storm builds, and bring a layer even in summer.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away."
+   ]
+  },
+  "it": {
+   "summary": "Un’escursione in vetta dalla Frido-Kordon-Hütte sopra Gmünd sul sentiero 558, lungo una lunga dorsale aperta fino allo Stubeck. C’è vista dagli Alti Tauri alle Alpi Giulie. Ritorno per la stessa via.",
+   "tips": "Sali in auto per 12 km da Gmünd fino alla Frido-Kordon-Hütte. Al meglio quando la dorsale è senza neve, da giugno a ottobre; porta da mangiare e molto da bere.",
+   "care": [
+    "Circa 3,2 km del sentiero 558 è sentiero di montagna, ripido in alcuni punti sulla dorsale: tieni il cane vicino e fai attenzione in discesa.",
+    "Sopra il limite del bosco non ci sono ripari: torna indietro se arriva un temporale e porta uno strato in più anche d’estate.",
+    "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
    ]
   }
  },
@@ -539,6 +609,80 @@
    ]
   }
  },
+ "hall-wattens-besinnungsweg-absam-gnadenwald": {
+  "en": {
+   "summary": "A quiet reflection path with nine stations along the forest edge from Absam to the convent of St. Martin in Gnadenwald, and back.",
+   "tips": "Start at the Walderkapelle below the Halltal. Go between March and November."
+  },
+  "it": {
+   "summary": "Un tranquillo percorso di riflessione con nove stazioni lungo il margine del bosco da Absam al convento di St. Martin a Gnadenwald, e ritorno.",
+   "tips": "Parti dalla cappella Walder sotto l’Halltal. Vai da marzo a novembre."
+  }
+ },
+ "hall-wattens-gnadenwald-baumpfad": {
+  "en": {
+   "summary": "An easy themed path along the forest edge in Gnadenwald, with sixteen stations on native trees and shrubs below the Karwendel peaks, and back.",
+   "tips": "Start at the Hinterhornalm toll station car park in Gnadenwald.",
+   "care": [
+    "Short stretches are on service lanes near St. Martin and St. Michael: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un facile sentiero tematico lungo il margine del bosco a Gnadenwald, con sedici stazioni su alberi e arbusti autoctoni sotto le cime del Karwendel, e ritorno.",
+   "tips": "Parti dal parcheggio del casello della strada per la Hinterhornalm a Gnadenwald.",
+   "care": [
+    "Brevi tratti sono su stradine di servizio vicino a St. Martin e St. Michael: tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "hall-wattens-runstboden-runde": {
+  "en": {
+   "summary": "An easy loop from the Absam sports ground up the forest road to a bench on the Runstboden above the Halltal, and back into the valley.",
+   "tips": "Start at the Absam sports ground. Go between April and October.",
+   "care": [
+    "The start and end are on quiet lanes by the sports ground, and the way back runs beside the Halltal road: keep your dog on a short lead there.",
+    "Forestry work may close the forest road for a time: follow the signs."
+   ]
+  },
+  "it": {
+   "summary": "Un facile anello dal campo sportivo di Absam su per la strada forestale fino a una panchina sul Runstboden sopra l’Halltal, e ritorno in valle.",
+   "tips": "Parti dal campo sportivo di Absam. Vai da aprile a ottobre.",
+   "care": [
+    "La partenza e l’arrivo sono su stradine tranquille presso il campo sportivo, e il ritorno corre accanto alla strada dell’Halltal: tieni il cane al guinzaglio corto.",
+    "I lavori forestali possono chiudere per un periodo la strada forestale: segui i cartelli."
+   ]
+  }
+ },
+ "hall-wattens-st-magdalena-halltal": {
+  "en": {
+   "summary": "A mountain walk from the Halltal car park above Absam up the Fluchtsteig to St. Magdalena, under the Bettelwurf walls. Come back the same way.",
+   "tips": "Start at the Halltal car park. The Fluchtsteig is a mountain path: for sure-footed walkers and dogs."
+  },
+  "it": {
+   "summary": "Un giro di montagna dal parcheggio dell’Halltal sopra Absam su per il Fluchtsteig fino a St. Magdalena, sotto le pareti del Bettelwurf. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio dell’Halltal. Il Fluchtsteig è un sentiero di montagna: per escursionisti e cani dal passo sicuro."
+  }
+ },
+ "hall-wattens-walderalm-krokus": {
+  "en": {
+   "summary": "A mountain walk from St. Michael in Gnadenwald up a steep forest path to the Walderalm, with views into the Karwendel. Come back the same way.",
+   "tips": "Start at the St. Michael car park. The meadows are full of crocuses in spring.",
+   "care": [
+    "The climb through the forest is steep, in many hairpins: take your time with your dog on hot days.",
+    "Cattle graze the Walderalm in summer: keep your dog on a short lead there and give the herd room.",
+    "The forest road from the Hinterhornalm is used by alm and forestry vehicles: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Un giro di montagna da St. Michael a Gnadenwald su per un ripido sentiero nel bosco fino alla Walderalm, con vista sul Karwendel. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio di St. Michael. In primavera i prati sono pieni di crochi.",
+   "care": [
+    "La salita nel bosco è ripida, con molti tornanti: prenditela con calma con il cane nelle giornate calde.",
+    "D’estate le mucche pascolano alla Walderalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "La strada forestale dalla Hinterhornalm è usata da mezzi della malga e forestali: tieni il cane vicino."
+   ]
+  }
+ },
  "heiligenblut-am-grossglockner-path-naturlehrweggnitzfallkachlmoor-kachlmoor": {
   "en": {
    "summary": "A short walk through woods and open meadows to Kachlmoor. Come back the same way.",
@@ -558,6 +702,26 @@
    "care": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "heiligenblut-apriach-rundweg": {
+  "en": {
+   "summary": "A round from the hamlet of Apriach above Heiligenblut through larch woods and alp meadows to a viewpoint over Heiligenblut and the Großglockner.",
+   "tips": "Start at the old school in Apriach above Heiligenblut. Best from May to November; a short detour leads to the old water mills.",
+   "care": [
+    "The first stretches follow the Apriach road and hamlet lanes, about 240 m on the L20: keep your dog on a short lead where cars pass.",
+    "The forest roads are farm and forestry access: the odd vehicle may come by.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away."
+   ]
+  },
+  "it": {
+   "summary": "Un giro dalla frazione di Apriach sopra Heiligenblut tra boschi di larici e prati d’alpeggio fino a un belvedere su Heiligenblut e il Großglockner.",
+   "tips": "Parti dalla vecchia scuola di Apriach sopra Heiligenblut. Al meglio da maggio a novembre; una breve deviazione porta ai vecchi mulini ad acqua.",
+   "care": [
+    "I primi tratti seguono la strada di Apriach e le stradine della frazione, circa 240 m sulla L20: tieni il cane al guinzaglio corto dove passano le auto.",
+    "Le strade forestali servono le aziende agricole e il bosco: può passare qualche veicolo.",
+    "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
    ]
   }
  },
@@ -817,6 +981,52 @@
    ]
   }
  },
+ "kirchbach-jochalmrunde": {
+  "en": {
+   "summary": "A short family round from the Jochalm below the Reißkofel, through the forest and across the alp pasture, with the Carnic Alps across the valley.",
+   "tips": "Drive up from Reisach to the Jochalm car park. A short family walk; bring a picnic or stop at the Jochalm.",
+   "care": [
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "The forest road is the alm’s access road: the odd vehicle may come by."
+   ]
+  },
+  "it": {
+   "summary": "Un breve giro per famiglie dalla Jochalm sotto il Reißkofel, nel bosco e attraverso il pascolo, con le Alpi Carniche dall’altra parte della valle.",
+   "tips": "Sali in auto da Reisach al parcheggio della Jochalm. Una breve camminata per famiglie; porta un picnic o fermati alla Jochalm.",
+   "care": [
+    "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati.",
+    "La strada forestale è l’accesso alla malga: può passare qualche veicolo."
+   ]
+  }
+ },
+ "kitzbuehel-lebenberg-runde": {
+  "en": {
+   "summary": "A long round of the valley floor from Kitzbühel past the Hahnenkamm to the Schwarzsee, Schloss Münichau and two ponds, up the Steuerberg and back over the Lebenberg.",
+   "tips": "Start at the walkers’ information point in Kitzbühel. Keep your dog on a lead for the whole round."
+  },
+  "it": {
+   "summary": "Un lungo giro del fondovalle da Kitzbühel oltre l’Hahnenkamm fino allo Schwarzsee, al castello di Münichau e a due stagni, su per lo Steuerberg e ritorno oltre il Lebenberg.",
+   "tips": "Parti dal punto informativo escursionistico di Kitzbühel. Tieni il cane al guinzaglio per tutto il giro."
+  }
+ },
+ "kitzbuehel-schleierwasserfall": {
+  "en": {
+   "summary": "A short round from Kitzbühel up the Köglerbach to the Schleierwasserfall and the Waltenberg farm, and back past the Ebnerkapelle.",
+   "tips": "Start at the Tennisstadion car park in Kitzbühel. Best from May to October; go after rain to see the waterfall at its fullest.",
+   "care": [
+    "After the Köglern farm the path climbs steeply to the waterfall and can be slippery when wet: keep your dog close.",
+    "The first and last stretches follow quiet lanes on the edge of Kitzbühel: keep your dog on a short lead where cars pass."
+   ]
+  },
+  "it": {
+   "summary": "Un breve giro da Kitzbühel su lungo il Köglerbach fino alla cascata Schleierwasserfall e al maso Waltenberg, e ritorno passando per la Ebnerkapelle.",
+   "tips": "Parti dal parcheggio del Tennisstadion di Kitzbühel. Al meglio da maggio a ottobre; dopo la pioggia la cascata è più ricca.",
+   "care": [
+    "Dopo il maso Köglern il sentiero sale ripido verso la cascata e può essere scivoloso col bagnato: tieni il cane vicino.",
+    "Il primo e l’ultimo tratto seguono stradine tranquille al margine di Kitzbühel: tieni il cane al guinzaglio corto dove passano le auto."
+   ]
+  }
+ },
  "klagenfurt-am-worthersee-path-44-predigtstuhl": {
   "en": {
    "summary": "A long walk through woods and clearings to Predigtstuhl. Come back the same way.",
@@ -836,6 +1046,34 @@
    "care": [
     "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
     "Circa 1,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "krimml-finkau-leitenkammerklamm-plattenkogel": {
+  "en": {
+   "summary": "A national-park mountain walk from the Gasthof Finkau through the Leitenkammerklamm to the Trisslalm and up path 542 to the Plattenkogel. Come back the same way.",
+   "tips": "Start at the Gasthof Finkau in the Wildgerlostal. Go between June and September. The Trisslalm makes a shorter turning point."
+  },
+  "it": {
+   "summary": "Un’escursione di montagna nel parco nazionale dal Gasthof Finkau attraverso la Leitenkammerklamm fino alla Trisslalm e su per il sentiero 542 fino al Plattenkogel. Ritorno per la stessa via.",
+   "tips": "Parti dal Gasthof Finkau nella Wildgerlostal. Vai da giugno a settembre. La Trisslalm è un buon punto per tornare indietro prima."
+  }
+ },
+ "lesachtal-obergail-steineckenalm": {
+  "en": {
+   "summary": "An easy, nearly level walk from Obergail in the Lesachtal along a forest road past the bee trail to the Steineckenalm. Come back the same way.",
+   "tips": "Start at the Mühlenstüberl in Obergail. An easy walk for families and pushchairs; the bee trail is on the way.",
+   "care": [
+    "The forest road is the access to the alm: the odd farm vehicle may come by, so keep your dog close.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away."
+   ]
+  },
+  "it": {
+   "summary": "Una facile camminata quasi pianeggiante da Obergail, nella Lesachtal, lungo una strada forestale oltre il sentiero delle api fino alla Steineckenalm. Ritorno per la stessa via.",
+   "tips": "Parti dal Mühlenstüberl a Obergail. Una camminata facile per famiglie e passeggini; lungo la strada c’è il sentiero delle api.",
+   "care": [
+    "La strada forestale è l’accesso alla malga: può passare qualche mezzo agricolo, quindi tieni il cane vicino.",
+    "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
    ]
   }
  },
@@ -1246,6 +1484,128 @@
     "Circa 2,5 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "D’estate possono pascolare mucche intorno a Gaimberger Alm e a Hofalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "oetztal-sattele-runde-ochsengarten": {
+  "en": {
+   "summary": "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm.",
+   "tips": "Start at the Sattele car park above Ochsengarten. The bus to Ochsengarten stops in the village. Go between May and October.",
+   "care": [
+    "About 2 km of the climb to the Grünwasl cross and across the Feldringer Böden is a mountain path: sure-footedness needed, keep your dog close.",
+    "Cows and horses graze the Feldringer Böden in summer. Keep your dog on a short lead and give the herd room; if cattle threaten, let the dog go and move away.",
+    "Keep your dog out of the bogs and small lakes of the Feldringer Böden: they are home to mountain newts and dragonflies.",
+    "Goats and sheep are kept at Marlstein: close the gate behind you and keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un giro estivo sopra Ochsengarten lungo il Kaiser-Franz-Josef-Weg fino a Marlstein, su fino alla croce Grünwasl e attraverso i pascoli e i laghetti delle Feldringer Böden fino alla Feldringalm.",
+   "tips": "Parti dal parcheggio del Sattele sopra Ochsengarten. L’autobus per Ochsengarten ferma in paese. Vai da maggio a ottobre.",
+   "care": [
+    "Circa 2 km della salita alla croce Grünwasl e della traversata delle Feldringer Böden sono un sentiero di montagna: serve passo sicuro, tieni il cane vicino.",
+    "D’estate mucche e cavalli pascolano sulle Feldringer Böden: tieni il cane al guinzaglio corto e lascia spazio alla mandria; se il bestiame minaccia, lascia andare il cane e allontanati.",
+    "Tieni il cane fuori dalle torbiere e dai laghetti delle Feldringer Böden: ci vivono tritoni alpini e libellule.",
+    "A Marlstein ci sono capre e pecore: richiudi il cancello e tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "oetztal-waalweg-mooserstegle-soelden": {
+  "en": {
+   "summary": "An easy summer loop from Sölden into the Windachtal above its gorge, down to the stream and along the rebuilt Mooserstegle irrigation channel. You come back past the Windau mill.",
+   "tips": "Start at the tourist office in Sölden. Go between June and September.",
+   "care": [
+    "The first and last half kilometre is on village lanes and footways in Sölden: keep your dog on a short lead there.",
+    "The path runs above the Windache gorge: keep your dog close where the slope drops to the stream.",
+    "Cattle may graze the meadows above Granbichl in summer: keep your dog on a short lead and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Un facile anello estivo da Sölden nella Windachtal sopra la sua gola, giù fino al torrente e lungo il canale irriguo ricostruito del Mooserstegle. Torni oltre il mulino di Windau.",
+   "tips": "Parti dall’ufficio turistico di Sölden. Vai da giugno a settembre.",
+   "care": [
+    "Il primo e l’ultimo mezzo chilometro sono su stradine e marciapiedi di Sölden: tieni il cane al guinzaglio corto.",
+    "Il sentiero passa sopra la gola della Windache: tieni il cane vicino dove il pendio scende verso il torrente.",
+    "D’estate le mucche possono pascolare sui prati sopra Granbichl: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "osttirol-berghaus-aussergschloess": {
+  "en": {
+   "summary": "An easy walk into the Gschlösstal from the Matreier Tauernhaus up a forest track to the Berghaus Außergschlöß, with the Großvenediger ahead. Come back the same way.",
+   "tips": "Start at the Matreier Tauernhaus off the Felbertauernstraße (bus stop Matreier Tauernhaus). Best between June and October. Innergschlöß is about 40 minutes further up the valley if you want more.",
+   "care": [
+    "The Gschlöss shuttle and hut vehicles use the track: keep your dog close and step aside for them.",
+    "Cattle graze in the Gschlösstal in summer: keep your dog on a short lead near the herd and give it room."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata facile nella Gschlösstal dal Matreier Tauernhaus su una strada nel bosco fino al Berghaus Außergschlöß, con il Großvenediger davanti. Ritorno per la stessa via.",
+   "tips": "Parti dal Matreier Tauernhaus lungo la Felbertauernstraße (fermata dell’autobus Matreier Tauernhaus). Meglio da giugno a ottobre. Innergschlöß è circa 40 minuti più su nella valle, se vuoi allungare.",
+   "care": [
+    "La navetta della Gschlöss e i mezzi dei rifugi usano la strada: tieni il cane vicino e fatti da parte.",
+    "D’estate le mucche pascolano nella Gschlösstal: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali."
+   ]
+  }
+ },
+ "osttirol-familienwanderung-rabantalm": {
+  "en": {
+   "summary": "A family walk from the church at Nörsach near Nikolsdorf up forest tracks through the woods to the Rabantalm. Come back the same way.",
+   "tips": "Start at the St. Chrysanthen church at Nörsach (bus stop Nikolsdorf/Nörsach). Best between May and October.",
+   "care": [
+    "The forest tracks are farm and forestry access roads: the odd vehicle may come by, so keep your dog close.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata per famiglie dalla chiesa di Nörsach vicino a Nikolsdorf su per strade forestali nel bosco fino alla Rabantalm. Ritorno per la stessa via.",
+   "tips": "Parti dalla chiesa di St. Chrysanthen a Nörsach (fermata dell’autobus Nikolsdorf/Nörsach). Meglio da maggio a ottobre.",
+   "care": [
+    "Le strade forestali servono le aziende agricole e il bosco: può passare qualche veicolo, quindi tieni il cane vicino.",
+    "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+   ]
+  }
+ },
+ "osttirol-lucknerhuette-glocknerwinkel": {
+  "en": {
+   "summary": "A short walk up the open Ködnitztal from the Lucknerhaus past old alm huts and a tiny chapel to the Lucknerhütte, with the Großglockner straight ahead. Come back the same way.",
+   "tips": "Drive up the Kalser Glocknerstraße toll road from Kals to the Glocknerwinkel car park by the Lucknerhaus (bus stop Kals a. G. Lucknerhaus). The Lucknerhütte is open in summer and autumn; the walk is at its best from June to early October."
+  },
+  "it": {
+   "summary": "Una breve passeggiata su per l’aperta Ködnitztal dal Lucknerhaus oltre vecchie baite e una piccola cappella fino alla Lucknerhütte, con il Großglockner proprio davanti. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Kals per la strada a pedaggio Kalser Glocknerstraße fino al parcheggio Glocknerwinkel presso il Lucknerhaus (fermata dell’autobus Kals a. G. Lucknerhaus). La Lucknerhütte è aperta d’estate e in autunno; il periodo migliore va da giugno a inizio ottobre."
+  }
+ },
+ "osttirol-porzehuette-klapfsee": {
+  "en": {
+   "summary": "A short family walk from the Klapfsee at the head of the Dorfertal up a gravel hut track through the larches to the Porzehütte under the Carnic ridge. Come back the same way.",
+   "tips": "Start at the Porzehütte car park in front of the Klapfsee, up the Dorfertal from Obertilliach. The hut is open from late June to the end of September.",
+   "care": [
+    "The track is the Porzehütte’s access road: hut vehicles use it, and some guides say cars may drive up at weekends, so keep your dog close.",
+    "Cattle may graze on the pasture round the hut in summer: keep your dog on a short lead there and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Una breve passeggiata per famiglie dal Klapfsee, in fondo alla Dorfertal, su una strada sterrata tra i larici fino alla Porzehütte sotto la cresta carnica. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio della Porzehütte davanti al Klapfsee, salendo la Dorfertal da Obertilliach. Il rifugio è aperto da fine giugno a fine settembre.",
+   "care": [
+    "La strada è l’accesso alla Porzehütte: la usano i mezzi del rifugio e alcune guide dicono che nel fine settimana possono salire anche le auto, quindi tieni il cane vicino.",
+    "D’estate possono pascolare mucche intorno al rifugio: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "osttirol-wuerfelehuette-virgen": {
+  "en": {
+   "summary": "A short family walk from the car park above Virgen up a forest track through the woods to the Würfelehütte and its sun terrace. Come back the same way.",
+   "tips": "Start at the Würfelehütte car park above Virgen (bus stop Virgen Kirche in the village). Best between May and October.",
+   "care": [
+    "The forest track is the hut’s access road: the odd hut vehicle may come by, so keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Una breve passeggiata per famiglie dal parcheggio sopra Virgen su per una strada forestale nel bosco fino alla Würfelehütte e alla sua terrazza al sole. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio della Würfelehütte sopra Virgen (fermata dell’autobus Virgen Kirche in paese). Meglio da maggio a ottobre.",
+   "care": [
+    "La strada forestale è l’accesso al rifugio: può passare qualche veicolo del rifugio, quindi tieni il cane vicino."
    ]
   }
  },
@@ -1733,6 +2093,208 @@
    ]
   }
  },
+ "wilder-kaiser-asten-runde-going": {
+  "en": {
+   "summary": "A mountain loop from Going up past the Hollenauer Kreuz to the Blattlalm and the Astbergsee, round the Astberg pastures and back down over the meadows.",
+   "tips": "Start at the Going Zentrum car park. You walk up and down: the Astbergbahn is only passed. Go between May and October."
+  },
+  "it": {
+   "summary": "Un anello di montagna da Going su oltre l’Hollenauer Kreuz fino alla Blattlalm e al lago Astbergsee, attorno ai pascoli dell’Astberg e ritorno in discesa tra i prati.",
+   "tips": "Parti dal parcheggio Zentrum di Going. Sali e scendi a piedi: l’Astbergbahn la passi soltanto. Vai da maggio a ottobre."
+  }
+ },
+ "wilder-kaiser-ellmauer-steinkreis": {
+  "en": {
+   "summary": "A short shady loop from the Wochenbrunner Alm above Ellmau to the stone circle in a forest clearing, back on a root path along the slope.",
+   "tips": "Start at the Wochenbrunner Alm car park. Go between May and November."
+  },
+  "it": {
+   "summary": "Un breve anello all’ombra dalla Wochenbrunner Alm sopra Ellmau fino al cerchio di pietre in una radura del bosco, ritorno su un sentiero di radici lungo il pendio.",
+   "tips": "Parti dal parcheggio della Wochenbrunner Alm. Vai da maggio a novembre."
+  }
+ },
+ "wilder-kaiser-hintersteiner-see-runde": {
+  "en": {
+   "summary": "An easy loop round the Hintersteiner See below the Wilder Kaiser: a quiet lane along the north shore and a woodland path back along the south shore.",
+   "tips": "Start at the Seestüberl car park. Go between May and October.",
+   "care": [
+    "The north shore is a public lane with local traffic to the farms and inns: keep your dog on a short lead there.",
+    "The south-shore path has steps and roots and runs close to the water in places: keep your dog close and mind swimmers and other dogs at the bathing spots."
+   ]
+  },
+  "it": {
+   "summary": "Un facile anello attorno al lago Hintersteiner See sotto il Wilder Kaiser: una stradina tranquilla lungo la sponda nord e un sentiero nel bosco al ritorno lungo la sponda sud.",
+   "tips": "Parti dal parcheggio del Seestüberl. Vai da maggio a ottobre.",
+   "care": [
+    "La sponda nord è una stradina pubblica con traffico locale verso i masi e le locande: tieni il cane al guinzaglio corto.",
+    "Il sentiero della sponda sud ha gradini e radici e in alcuni punti passa vicino all’acqua. Tieni il cane vicino e fai attenzione a bagnanti e altri cani nei punti di balneazione."
+   ]
+  }
+ },
+ "wilder-kaiser-hochsoell-runde": {
+  "en": {
+   "summary": "A summer loop from Söll up past three alms to Hochsöll, with views to the Wilder Kaiser, and back down past the Stampfanger chapel.",
+   "tips": "Start at the Söll valley station car park. Summer walk: the way down is a sledge run in winter."
+  },
+  "it": {
+   "summary": "Un anello estivo da Söll su oltre tre malghe fino a Hochsöll, con vista sul Wilder Kaiser, e ritorno in discesa oltre la cappella di Stampfanger.",
+   "tips": "Parti dal parcheggio della stazione a valle di Söll. Giro estivo: la discesa d’inverno è una pista da slittino."
+  }
+ },
+ "wilder-kaiser-hollenauer-kreuz-going": {
+  "en": {
+   "summary": "A gentle loop from Going along the Hausbach stream and up across meadows to the Hollenauer Kreuz, in front of the Wilder Kaiser. You come back over meadows and woods.",
+   "tips": "Start at the Going Zentrum car park. Go between May and October.",
+   "care": [
+    "The first stretch goes through the village of Going on lanes and footways, and the walk crosses the Söllner Straße: keep your dog on a short lead there.",
+    "Cattle may graze the meadows round Nottenberg and the Hollenauer Kreuz in summer: keep your dog on a short lead and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Un comodo anello da Going lungo il torrente Hausbach e su tra i prati fino all’Hollenauer Kreuz, davanti al Wilder Kaiser. Torni tra prati e boschi.",
+   "tips": "Parti dal parcheggio Zentrum di Going. Vai da maggio a ottobre.",
+   "care": [
+    "Il primo tratto passa per il paese di Going su stradine e marciapiedi, e il giro attraversa la Söllner Straße: tieni il cane al guinzaglio corto.",
+    "D’estate le mucche possono pascolare sui prati attorno a Nottenberg e all’Hollenauer Kreuz: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "wilder-kaiser-kaiseralm-runde": {
+  "en": {
+   "summary": "An easy loop from the Jägerwirt above Scheffau through the pasture to the Kaiseralm, under the rock walls of the Wilder Kaiser. You come back by forest road and field path.",
+   "tips": "Start at the Wegscheid car park. Go between May and October."
+  },
+  "it": {
+   "summary": "Un facile anello dal Jägerwirt sopra Scheffau attraverso il pascolo fino alla Kaiseralm, sotto le pareti del Wilder Kaiser. Torni per strada forestale e sentiero campestre.",
+   "tips": "Parti dal parcheggio Wegscheid. Vai da maggio a ottobre."
+  }
+ },
+ "wilder-kaiser-moor-and-more-rocky": {
+  "en": {
+   "summary": "A themed family trail from Hüttling above Going through the moor and the Kaiser forest to a clearing with a valley view. Come back the same way.",
+   "tips": "Start at the Hüttling trailhead. The tourist office gives children a puzzle map for the trail."
+  },
+  "it": {
+   "summary": "Un percorso tematico per famiglie da Hüttling sopra Going attraverso la palude e la foresta del Kaiser fino a una radura con vista sulla valle. Ritorno per la stessa via.",
+   "tips": "Parti dal punto di partenza Hüttling. L’ufficio turistico dà ai bambini una mappa con gli enigmi del percorso."
+  }
+ },
+ "wilder-kaiser-schleierwasserfall-runde": {
+  "en": {
+   "summary": "A mountain loop from Hüttling above Going to the Schleierwasserfall under overhanging rock walls, back through alpine meadows by the Graspoint-Niederalm.",
+   "tips": "Start at the Hüttling trailhead above Going. The path to the falls is narrow: for sure-footed walkers and dogs."
+  },
+  "it": {
+   "summary": "Un anello di montagna da Hüttling sopra Going fino allo Schleierwasserfall sotto pareti strapiombanti, ritorno per i prati alpini oltre la Graspoint-Niederalm.",
+   "tips": "Parti dal punto di partenza Hüttling sopra Going. Il sentiero verso la cascata è stretto: per escursionisti e cani dal passo sicuro."
+  }
+ },
+ "wilder-kaiser-sonnbichl-runde": {
+  "en": {
+   "summary": "A short gentle loop above Söll over the Sonnbichl meadows with a view of the Hohe Salve, down to the Moorsee and back.",
+   "tips": "Start at the Franzlhof car park. Go between April and November.",
+   "care": [
+    "About a third of the walk is on quiet lanes round the Sonnbichl hamlet: keep your dog on a short lead there.",
+    "The path down to the Moorsee is a root path: watch your step when it is wet."
+   ]
+  },
+  "it": {
+   "summary": "Un breve e comodo anello sopra Söll sui prati del Sonnbichl con vista sulla Hohe Salve, giù fino al Moorsee e ritorno.",
+   "tips": "Parti dal parcheggio del Franzlhof. Vai da aprile a novembre.",
+   "care": [
+    "Circa un terzo del giro è su stradine tranquille attorno alla frazione Sonnbichl: tieni il cane al guinzaglio corto.",
+    "Il sentiero verso il Moorsee è un sentiero di radici: fai attenzione quando è bagnato."
+   ]
+  }
+ },
+ "wilder-kaiser-sunnseitweg-soell": {
+  "en": {
+   "summary": "A long loop on the sunny side above Söll, along the Sonnseitweg past old farms and up to the Lengau chapel and the Stallhäusl inn. You come back down through the wood.",
+   "tips": "Start at the Franzlhof above Söll. Go between April and November.",
+   "care": [
+    "About a quarter of the walk is on quiet farm lanes, with the lane by the Stallhäusl the busiest: keep your dog on a short lead there.",
+    "Two short stretches, below the Lengau chapel and on the way down through the wood, are steep: take them slowly.",
+    "Cattle may graze the meadows by the farms in summer: keep your dog on a short lead and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Un lungo anello sul versante soleggiato sopra Söll, lungo il Sonnseitweg oltre antichi masi e su fino alla cappella di Lengau e alla locanda Stallhäusl. Torni in discesa nel bosco.",
+   "tips": "Parti dal Franzlhof sopra Söll. Vai da aprile a novembre.",
+   "care": [
+    "Circa un quarto del giro è su tranquille stradine di campagna, la più trafficata è quella dello Stallhäusl: tieni il cane al guinzaglio corto.",
+    "Due brevi tratti, sotto la cappella di Lengau e in discesa nel bosco, sono ripidi: affrontali con calma.",
+    "D’estate le mucche possono pascolare sui prati dei masi: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "wilder-kaiser-wegscheid-hochalm-runde": {
+  "en": {
+   "summary": "A short alm loop from the Jägerwirt above Scheffau up over the meadows to the unstaffed Wegscheid-Hochalm under the Wilder Kaiser, back down beside the Wegscheidbach.",
+   "tips": "Start at the Jägerwirt above Scheffau. No hut at the top: bring a picnic. Go between May and October."
+  },
+  "it": {
+   "summary": "Un breve anello d’alpeggio dal Jägerwirt sopra Scheffau su tra i prati fino alla Wegscheid-Hochalm non gestita sotto il Wilder Kaiser, ritorno lungo il Wegscheidbach.",
+   "tips": "Parti dal Jägerwirt sopra Scheffau. In cima non c’è una baita: porta il pranzo al sacco. Vai da maggio a ottobre."
+  }
+ },
+ "wildschoenau-eisstein-sonnberg-runde": {
+  "en": {
+   "summary": "A round of the Niederauer Sonnberg: through the shady wood on its north side and up the Himmelsleiter to the Eisstein rock. You come back across sunny meadows past old mountain farms.",
+   "tips": "Start at the museum z’Bach. Good in spring and summer, when the north side gives shade.",
+   "care": [
+    "The Hauserweg and the farm lanes round the Sonnberg carry local traffic to the farms: keep your dog on a short lead there.",
+    "The “Himmelsleiter” is a steep stepped climb up to the Eisstein: take it slowly and keep your dog close.",
+    "Cows may graze the meadows round the farms on the east side: keep your dog on a short lead and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Un giro del Niederauer Sonnberg: nel bosco ombroso del versante nord e su per la Himmelsleiter fino alla roccia dell’Eisstein. Torni tra prati soleggiati oltre antichi masi di montagna.",
+   "tips": "Parti dal museo z’Bach. Ideale in primavera e d’estate, quando il versante nord dà ombra.",
+   "care": [
+    "Lo Hauserweg e le stradine attorno al Sonnberg hanno traffico locale verso i masi: lì tieni il cane al guinzaglio corto.",
+    "La «Himmelsleiter» è una ripida salita a gradini fino all’Eisstein: sali con calma e tieni il cane vicino.",
+    "Le mucche possono pascolare sui prati attorno ai masi del versante est: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "wildschoenau-franziskusweg-niederau-oberau": {
+  "en": {
+   "summary": "An easy walk on the Franziskusweg across the meadows from Niederau to Oberau, past nine bronze stations of the Canticle of the Sun. Come back the same way.",
+   "tips": "Start in Niederau. Open all year; the path is lit at night and cleared in winter.",
+   "care": [
+    "Short stretches use farm lanes and the Maurerweg with local traffic: keep your dog on a short lead there.",
+    "Cows may graze the meadows beside the path in summer: keep your dog on a short lead and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata facile sul Franziskusweg tra i prati da Niederau a Oberau, oltre nove stazioni in bronzo del Cantico delle creature. Ritorno per la stessa via.",
+   "tips": "Parti da Niederau. Percorribile tutto l’anno; di notte il sentiero è illuminato e d’inverno viene sgomberato.",
+   "care": [
+    "Brevi tratti usano stradine dei masi e il Maurerweg con traffico locale: lì tieni il cane al guinzaglio corto.",
+    "D’estate le mucche possono pascolare sui prati accanto al sentiero: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "wildschoenau-kragenjoch-runde": {
+  "en": {
+   "summary": "A round from Oberau up past the Achentalalm and the Georgkapelle to the alm pastures and the cross above the Kragenjoch, with views to the Wilder Kaiser. You come back down through the wood.",
+   "tips": "Start in the centre of Oberau. Steep at the chapel and at the end of the descent.",
+   "care": [
+    "The climb to the Georgkapelle and the end of the way down are steep: take them slowly and keep your dog close.",
+    "Cows graze the alm pastures round the Achentalalm and the top in summer: keep your dog on a short lead and give the herd room.",
+    "The first stretch uses village and farm lanes with local traffic: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un giro da Oberau su oltre l’Achentalalm e la Georgkapelle fino ai pascoli e alla croce sopra il Kragenjoch, con vista sul Wilder Kaiser. Torni nel bosco.",
+   "tips": "Parti dal centro di Oberau. Ripido alla cappella e alla fine della discesa.",
+   "care": [
+    "La salita alla Georgkapelle e la fine della discesa sono ripide: vai con calma e tieni il cane vicino.",
+    "D’estate le mucche pascolano attorno all’Achentalalm e in cima: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "Il primo tratto usa stradine di paese e dei masi con traffico locale: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
  "wildschonau-path-19-rosskopfhutte": {
   "en": {
    "summary": "A climb through woods and clearings to Rosskopfhütte. Come back the same way.",
@@ -1755,6 +2317,26 @@
     "Circa 1,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "winter-sautens-forchetrunde-411": {
+  "en": {
+   "summary": "An easy round from Sautens through the Forchet pine wood, a nature reserve on the old Tschirgant rockfall, to the Tschirgantblick viewpoint.",
+   "tips": "Start at the Kreuzkapelle by the Sautens sports ground. A cleared winter path that works all year."
+  },
+  "it": {
+   "summary": "Un facile anello da Sautens nella pineta del Forchet, una riserva naturale sulla vecchia frana del Tschirgant, fino al belvedere Tschirgantblick.",
+   "tips": "Parti dalla Kreuzkapelle presso il campo sportivo di Sautens. Un sentiero invernale sgomberato che va bene tutto l’anno."
+  }
+ },
+ "winter-wipptal-waldraster-joechl": {
+  "en": {
+   "summary": "A sunny prepared winter path from the Maria Waldrast monastery inn below the Serles round the Waldraster Jöchl, over high meadows with wide mountain views.",
+   "tips": "Take the minibus from Matrei station or drive up the toll road with snow chains to Maria Waldrast. A prepared winter path from December to April; keep off the cross-country track beside it."
+  },
+  "it": {
+   "summary": "Un soleggiato sentiero invernale battuto dalla locanda del monastero di Maria Waldrast, sotto la Serles, intorno al Waldraster Jöchl, su prati in quota con ampie viste sulle montagne.",
+   "tips": "Prendi il minibus dalla stazione di Matrei oppure sali in auto con le catene sulla strada a pedaggio fino a Maria Waldrast. Un sentiero invernale battuto da dicembre ad aprile; resta fuori dalla pista di fondo accanto."
   }
  },
  "wolfsberg-path-334-wolfsberger-hutte": {

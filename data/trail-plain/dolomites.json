@@ -19,6 +19,42 @@
    ]
   }
  },
+ "ahrntal-raschtl-waterfall": {
+  "en": {
+   "summary": "An easy walk from the Lago di Selva dei Molini into the Mühlwald valley and up through the wood to the Raschtl waterfall, falling over rock steps in the forest. Come back the same way.",
+   "tips": "Start at the Lago di Selva dei Molini. From May to October; best on a sunny day, when the spray of the falls glitters.",
+   "care": [
+    "Keep your dog on the lead at the waterfall: the rocks are wet and slippery and the water below the falls is fast.",
+    "The forest road is used by forestry vehicles: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Una facile passeggiata dal Lago di Selva dei Molini nella valle e su nel bosco fino alla cascata di Raschtl, che scende per gradinate rocciose nella foresta. Ritorno per la stessa via.",
+   "tips": "Parti dal Lago di Selva dei Molini. Da maggio a ottobre; meglio in una giornata di sole, quando la nebbiolina della cascata luccica.",
+   "care": [
+    "Alla cascata tieni il cane al guinzaglio: le rocce sono bagnate e scivolose e l’acqua sotto la cascata è veloce.",
+    "La strada forestale è percorsa da mezzi forestali: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "albiano-biotopo-monte-barco": {
+  "en": {
+   "summary": "An easy loop through the Monte Barco biotope above Albiano, a rolling landscape of glacial hollows with 21 bogs and marshes in a pinewood of Scots pine and heather.",
+   "tips": "Park by the Montebarco works area. Best in spring and autumn, when the frogs croak in the pools, Palù Gross above all; avoid high summer for the mosquitoes.",
+   "care": [
+    "The start is in a porphyry-working area with lorries on the service roads: keep your dog on a short lead there.",
+    "Keep your dog out of the bogs and pools, home to rare amphibians."
+   ]
+  },
+  "it": {
+   "summary": "Un facile anello nel biotopo del Monte Barco sopra Albiano, un paesaggio ondulato di conche glaciali con 21 paludi e torbiere in una pineta di pino silvestre ed erica.",
+   "tips": "Parcheggia presso la zona artigianale Montebarco. Il momento migliore è la primavera o l’autunno, quando nelle pozze gracidano le rane, soprattutto a Palù Gross; evita la piena estate per le zanzare.",
+   "care": [
+    "La partenza è in una zona di lavorazione del porfido, con camion sulle strade di servizio: lì tieni il cane al guinzaglio corto.",
+    "Tieni il cane fuori dalle torbiere e dalle pozze, habitat di anfibi rari."
+   ]
+  }
+ },
  "altopiano-della-vigolana-sat-e429-rifugio-maranza": {
   "en": {
    "summary": "A climb through the woods to a mountain hut, Rifugio Maranza. Come back the same way.",
@@ -119,6 +155,46 @@
    ]
   }
  },
+ "antholz-rasun-bagni-di-salomone": {
+  "en": {
+   "summary": "An almost level walk from Rasun di Sopra up the Antholz valley beside the Rio Anterselva, past meadows, to the old spa of Bagni di Salomone. Come back the same way.",
+   "tips": "Park by the House of Culture in Rasun di Sopra, or come by bus 431. If you only want to walk one way, bus 431 runs back along the valley from near Bagni di Salomone.",
+   "care": [
+    "The track runs between farmed meadows, where Rasen-Antholz does not allow dogs: keep your dog on the lead and on the track.",
+    "Cyclists and walkers share the valley track: keep your dog close and on a short lead when they pass.",
+    "Bagni di Salomone lies close to the valley road: keep your dog on a short lead near the end."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata quasi pianeggiante da Rasun di Sopra su per la Valle di Anterselva accanto al Rio Anterselva, tra i prati, fino all’antico bagno di Bagni di Salomone. Ritorno per la stessa via.",
+   "tips": "Parcheggia presso la casa della cultura di Rasun di Sopra, oppure arriva con l’autobus 431. Se vuoi camminare solo all’andata, l’autobus 431 torna lungo la valle da vicino a Bagni di Salomone.",
+   "care": [
+    "La strada passa tra prati coltivati, dove Rasun-Anterselva non ammette i cani: tieni il cane al guinzaglio e sulla strada.",
+    "Ciclisti ed escursionisti condividono la strada della valle: tieni il cane vicino e al guinzaglio corto quando passano.",
+    "Bagni di Salomone è vicino alla strada della valle: verso la fine tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "antholz-rovina-altrasen": {
+  "en": {
+   "summary": "A woodland loop above Rasun di Sotto, up a steep path to the ruin of Altrasen castle, on to the Obergoste farms and back down through the farmland.",
+   "tips": "Park by the cemetery at Rasun di Sotto. Take a short break at the Altrasen ruin."
+  },
+  "it": {
+   "summary": "Un anello nel bosco sopra Rasun di Sotto, su per un sentiero ripido fino alla rovina di Castel Rasun (Altrasen), poi ai masi Obergoste e ritorno tra i campi.",
+   "tips": "Parcheggia presso il cimitero di Rasun di Sotto. Fai una breve sosta alla rovina di Altrasen."
+  }
+ },
+ "arabba-passo-campolongo-cherz": {
+  "en": {
+   "summary": "A short panoramic walk from Passo Campolongo by a path and a gravel road up to the wide pastures of the Cherz plateau above Arabba. Come back the same way.",
+   "tips": "Start at Passo Campolongo. On the plateau the Roda de Cherz loop and other circular walks start, for a longer day."
+  },
+  "it": {
+   "summary": "Una breve passeggiata panoramica dal Passo Campolongo per un sentiero e una strada sterrata fino agli ampi pascoli dell’altipiano del Cherz sopra Arabba. Ritorno per la stessa via.",
+   "tips": "Parti dal Passo Campolongo. Sull’altipiano iniziano il giro della Roda de Cherz e altri itinerari circolari, per una giornata più lunga."
+  }
+ },
  "arco-sat-o609-monte-velo": {
   "en": {
    "summary": "A climb through the woods to Monte Velo. Come back the same way.",
@@ -141,6 +217,34 @@
     "Circa 276 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "auronzo-bersaglio": {
+  "en": {
+   "summary": "A forest path above Auronzo from the Pais quarter of Villagrande past the Bersaglio. There are open views of the Marmarole and the Tre Cime di Lavaredo, to the fork above Reane. Come back the same way.",
+   "tips": "Start at the end of Via Aiarnola in Villagrande. From May to October.",
+   "care": [
+    "The CAI 125 road at the start and the descent to the fork are steep: take them slowly with an older dog, and carefully on the way back.",
+    "The CAI 125 road at the start is open to residents’ and forestry vehicles: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero nel bosco sopra Auronzo dalla borgata Pais di Villagrande oltre il Bersaglio. Ci sono viste aperte sulle Marmarole e sulle Tre Cime di Lavaredo, fino al bivio sopra Reane. Ritorno per la stessa via.",
+   "tips": "Parti dal fondo di via Aiarnola a Villagrande. Da maggio a ottobre.",
+   "care": [
+    "La strada del CAI 125 alla partenza e la discesa verso il bivio sono ripide: procedi con calma con un cane anziano, e con attenzione al ritorno.",
+    "La strada del CAI 125 alla partenza è aperta ai mezzi dei residenti e forestali: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "auronzo-costa-davante": {
+  "en": {
+   "summary": "A steep woodland climb from the Ponte Malon in Auronzo by path 5 on the Costa Davante to the meadow of Malon Basso. There are views of the Tre Cime. Come back the same way.",
+   "tips": "Park at the car park beside the SR48 at the foot of Monte Agudo and walk to the Ponte Malon. From May to October; fit legs can go on along CAI 271 to Monte Agudo."
+  },
+  "it": {
+   "summary": "Una ripida salita nel bosco dal Ponte Malon ad Auronzo per il sentiero 5 della Costa Davante fino al prato di Malon Basso. Ci sono viste sulle Tre Cime. Ritorno per la stessa via.",
+   "tips": "Parcheggia nel piazzale lungo la SR48 ai piedi del Monte Agudo e raggiungi a piedi il Ponte Malon. Da maggio a ottobre; con buone gambe puoi proseguire sul CAI 271 fino al Monte Agudo."
   }
  },
  "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
@@ -189,6 +293,64 @@
    ]
   }
  },
+ "auronzo-larieto": {
+  "en": {
+   "summary": "A woodland climb from Villagrande in Auronzo past old haybarns and through a beech wood to the meadow of Larieto, with views of Monte Tudaio. Come back the same way.",
+   "tips": "Start at the end of Via Tarin in Villagrande. From May to October; on a hot day go early, the valley floor is open."
+  },
+  "it": {
+   "summary": "Una salita nel bosco da Villagrande di Auronzo oltre vecchi fienili e attraverso una faggeta fino al prato di Larieto, con viste sul Monte Tudaio. Ritorno per la stessa via.",
+   "tips": "Parti dal fondo di via Tarin a Villagrande. Da maggio a ottobre; nelle giornate calde parti presto, il fondovalle è aperto."
+  }
+ },
+ "auronzo-piates": {
+  "en": {
+   "summary": "A short forest path above Auronzo from the Pais quarter of Villagrande past the Piates clearings to the Tarin quarter, with views of the Marmarole. Come back the same way.",
+   "tips": "Start at the end of Via Aiarnola in Villagrande. From May to October.",
+   "care": [
+    "Both ends of path 10 are steep, the descent to the Tarin quarter especially: take it slowly with an older dog, and carefully on the way back.",
+    "The CAI 125 road at the start is open to residents’ and forestry vehicles: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve sentiero nel bosco sopra Auronzo dalla borgata Pais di Villagrande oltre le radure di Piates fino alla borgata Tarin, con viste sulle Marmarole. Ritorno per la stessa via.",
+   "tips": "Parti dal fondo di via Aiarnola a Villagrande. Da maggio a ottobre.",
+   "care": [
+    "Entrambe le estremità del sentiero 10 sono ripide, soprattutto la discesa verso la borgata Tarin: procedi con calma con un cane anziano, e con attenzione al ritorno.",
+    "La strada del CAI 125 alla partenza è aperta ai mezzi dei residenti e forestali: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "auronzo-pospiza": {
+  "en": {
+   "summary": "A short, almost level path above Reane in Auronzo, from Ambata along the edge of the wood to Pospiza. There are views of Monte Tudaio and the Tre Cime di Lavaredo. Come back the same way.",
+   "tips": "Start at the end of Via Ambata in Reane. From May to October; a gentle walk for an older dog or a short evening outing."
+  },
+  "it": {
+   "summary": "Un breve sentiero quasi pianeggiante sopra Reane ad Auronzo, da Ambata al limite del bosco fino a Pospiza. Ci sono viste sul Monte Tudaio e sulle Tre Cime di Lavaredo. Ritorno per la stessa via.",
+   "tips": "Parti dal fondo di via Ambata a Reane. Da maggio a ottobre; una passeggiata tranquilla per un cane anziano o una breve uscita serale."
+  }
+ },
+ "auronzo-stabin": {
+  "en": {
+   "summary": "An easy old forest road from Somprade above Auronzo up through mixed woods to the Stabin reservoir below the Croda alta di Somprade. There are views of the Croda dei Toni. Come back the same way.",
+   "tips": "Start at Somprade on the SR48. From May to October; the slope gets sun even on cold days, so it is pleasant early and late in the season.",
+   "care": [
+    "The start is beside the SR48 at Somprade: keep your dog on a short lead until you are on the forest road.",
+    "The reservoir at Stabin is fenced concrete: keep your dog away from the fence and out of the water.",
+    "The old road is used by owners of the huts and forestry vehicles: keep your dog close if one comes."
+   ]
+  },
+  "it": {
+   "summary": "Una facile vecchia strada forestale da Somprade sopra Auronzo su tra boschi misti fino al bacino di Stabin sotto la Croda alta di Somprade. Ci sono viste sulla Croda dei Toni. Ritorno per la stessa via.",
+   "tips": "Parti da Somprade sulla SR48. Da maggio a ottobre; il versante prende il sole anche nelle giornate fredde, quindi è piacevole all’inizio e alla fine della stagione.",
+   "care": [
+    "La partenza è accanto alla SR48 a Somprade: tieni il cane al guinzaglio corto finché non sei sulla strada forestale.",
+    "Il bacino di Stabin è in cemento e recintato: tieni il cane lontano dalla recinzione e fuori dall’acqua.",
+    "La vecchia strada è percorsa dai proprietari delle baite e da mezzi forestali: tieni il cane vicino se ne arriva uno."
+   ]
+  }
+ },
  "aviano-cai-971-casera-montelonga": {
   "en": {
    "summary": "A long climb through the woods to Casera Montelonga. Come back the same way.",
@@ -211,6 +373,16 @@
     "D’estate possono pascolare mucche intorno a Ricovero Casera Montelonga e alla Casera Montelonga: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "avio-patriarca-del-baldo": {
+  "en": {
+   "summary": "A short climb on Monte Baldo from the meadows of the Pian della Cenere to the Patriarca del Baldo, a monumental silver fir. Come back the same way.",
+   "tips": "Start at the Pian della Cenere. Bring everything you need. Take time to enjoy the meadows of the Pian della Cenere before or after the climb."
+  },
+  "it": {
+   "summary": "Una breve salita sul Monte Baldo dai prati del Pian della Cenere al Patriarca del Baldo, un abete bianco monumentale. Ritorno per la stessa via.",
+   "tips": "Parti dal Pian della Cenere. Porta con te tutto l’occorrente. Prenditi il tempo di godere i prati del Pian della Cenere prima o dopo la salita."
   }
  },
  "barcis-cai-974a-san-daniele-del-monte": {
@@ -278,6 +450,24 @@
     "Circa 2,4 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "D’estate possono pascolare mucche intorno a Rudere ex malga Regnana - ASUC di Faida e alla Malga Regnana. Tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "bezzecca-belvedere-val-dei-molini": {
+  "en": {
+   "summary": "A walk from Bezzecca in the Valle di Ledro up the shady Val dei Molini beside the Rio Sacher to a belvedere over the Lago di Ledro, and back.",
+   "tips": "Park by the church of Santo Stefano. Bezzecca is where Garibaldi answered “Obbedisco!” in 1866; the Museo Garibaldino in the village tells the story.",
+   "care": [
+    "About 3 km of the walk is on quiet village lanes in and above Bezzecca, which cars may use: keep your dog on a short lead there.",
+    "The belvedere is a natural terrace above the Bezzecca plain: keep your dog on its lead by the fence."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata da Bezzecca in Valle di Ledro su per l’ombrosa Val dei Molini lungo il Rio Sacher fino a un belvedere sul Lago di Ledro, e ritorno.",
+   "tips": "Parcheggia vicino alla chiesa di Santo Stefano. A Bezzecca nel 1866 Garibaldi pronunciò il suo «Obbedisco!»: il Museo Garibaldino in paese racconta la storia.",
+   "care": [
+    "Circa 3 km del percorso sono su stradine tranquille dentro e sopra Bezzecca, aperte alle auto: lì tieni il cane al guinzaglio corto.",
+    "Il belvedere è una terrazza naturale sopra la piana di Bezzecca: vicino alla staccionata tieni il cane al guinzaglio."
    ]
   }
  },
@@ -379,6 +569,36 @@
    ]
   }
  },
+ "breguzzo-rifugio-trivena": {
+  "en": {
+   "summary": "A steady climb in the Valle di Breguzzo on an old paved mule track past the fountain of Malga Acquaforte to the Rifugio Trivena under the Adamello peaks. Come back the same way.",
+   "tips": "Park at Ponte Pianone. Start early on summer days."
+  },
+  "it": {
+   "summary": "Una salita costante in Valle di Breguzzo su un’antica mulattiera lastricata, oltre la fontanella di Malga Acquaforte fino al Rifugio Trivena sotto le cime dell’Adamello. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Ponte Pianone. Nelle giornate estive parti presto."
+  }
+ },
+ "brentonico-graziani-malga-campo": {
+  "en": {
+   "summary": "An easy, almost level walk on Monte Baldo from the Rifugio Graziani along the panoramic E650 dirt road under Monte Altissimo to Malga Campo. Come back the same way.",
+   "tips": "Park by the Rifugio Graziani. Go early or late to see the chamois and marmots.",
+   "care": [
+    "The dirt road is open and sunny all the way: carry water and avoid the hottest hours with your dog.",
+    "Chamois and marmots live along the road: keep your dog on its lead so it doesn’t chase them.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata facile e quasi pianeggiante sul Monte Baldo dal Rifugio Graziani lungo la panoramica sterrata E650 sotto il Monte Altissimo fino a Malga Campo. Ritorno per la stessa via.",
+   "tips": "Parcheggia presso il Rifugio Graziani. Vai presto o tardi per vedere camosci e marmotte.",
+   "care": [
+    "La sterrata è sempre scoperta e soleggiata: porta acqua ed evita le ore più calde con il cane.",
+    "Lungo la strada vivono camosci e marmotte: tieni il cane al guinzaglio perché non li insegua.",
+    "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie."
+   ]
+  }
+ },
  "bresimo-sat-o112-passo-di-val-clapa": {
   "en": {
    "summary": "A climb across open pastures and slopes to a mountain pass, Passo di Val Clapa. Come back the same way.",
@@ -431,6 +651,72 @@
    ]
   }
  },
+ "brixen-fane-alm": {
+  "en": {
+   "summary": "A steady climb from the head of the Valser Tal on the Milk Path beside the Valser Bach gorge to the Fane Alm, a village of alpine huts. Come back the same way.",
+   "tips": "Park at Berg am Boden at the head of the Valser Tal. Pick up the Adventure Book in Vals to stamp it on the way, and go on a weekday in high summer, when the car park fills early.",
+   "care": [
+    "The first stretch to the Kurzkofel hut is on the valley road, which shuttles and cars use: keep your dog on a short lead there.",
+    "Cows graze around the Fane Alm in summer and the Mühlbach rule keeps dogs off meadows in the growing season. Keep your dog on a short lead and on the path.",
+    "The path climbs beside a deep gorge: keep your dog close where the edge is near."
+   ]
+  },
+  "it": {
+   "summary": "Una salita costante dal fondo della Val di Valles lungo il Sentiero del latte accanto alla gola del Rio di Valles fino alla Malga Fane, un villaggio di baite. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Berg am Boden in fondo alla Val di Valles. Ritira a Valles l’Adventure Book da timbrare lungo il percorso, e in piena estate scegli un giorno feriale: il parcheggio si riempie presto.",
+   "care": [
+    "Il primo tratto fino alla Malga Kurzkofel è sulla strada della valle, percorsa da navette e auto: lì tieni il cane al guinzaglio corto.",
+    "D’estate intorno alla Malga Fane pascolano le vacche, e il regolamento di Rio di Pusteria vieta i cani sui prati nella stagione vegetativa. Tieni il cane al guinzaglio corto e sul sentiero.",
+    "Il sentiero sale accanto a una gola profonda: tieni il cane vicino dove il bordo è vicino."
+   ]
+  }
+ },
+ "brixen-pertinger": {
+  "en": {
+   "summary": "An easy walk in the wood above Terenten past the Devil’s Stone to the Pertinger Alm, with a wide view over the Pustertal. Come back the same way.",
+   "tips": "Start at the Schneeberg car park above Terenten. Check the hut’s opening times before you go.",
+   "care": [
+    "Terenten asks for dogs on a lead on meadows and in woods as well as on busy paths, and allows no dogs on farmland. Keep your dog on the lead the whole way.",
+    "The forest road of path 5 is shared with farm vehicles going up to the Alm: keep your dog close there."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata facile nel bosco sopra Terento oltre il Sasso del Diavolo fino alla malga Pertinger, con un’ampia vista sulla Val Pusteria. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio Schneeberg sopra Terento. Verifica prima gli orari di apertura della malga.",
+   "care": [
+    "Terento chiede il guinzaglio su prati e boschi oltre che sui sentieri frequentati, e non ammette cani sui terreni agricoli: tieni il cane al guinzaglio per tutto il percorso.",
+    "La strada forestale del sentiero 5 è percorsa anche dai mezzi agricoli diretti alla malga: lì tieni il cane vicino."
+   ]
+  }
+ },
+ "brixen-tschiffernaun": {
+  "en": {
+   "summary": "A mountain walk from the Fane Alm car park above Vals through the wood and across alpine pastures to the Tschiffernaun Alm, with views of the surrounding peaks. Come back the same way.",
+   "tips": "Park at the Fane Alm car park above Vals (paid; a shuttle from Berg am Boden when it is full). From June to October; check the hut’s opening times before you go."
+  },
+  "it": {
+   "summary": "Un’escursione dal parcheggio di Malga Fane sopra Valles attraverso il bosco e i pascoli alpini fino alla malga Tschiffernaun, con viste sulle cime circostanti. Ritorno per la stessa via.",
+   "tips": "Parcheggia al parcheggio di Malga Fane sopra Valles (a pagamento; navetta da Berg am Boden quando è pieno). Da giugno a ottobre; verifica prima gli orari di apertura della malga."
+  }
+ },
+ "cadini": {
+  "en": {
+   "summary": "A short but steep out-and-back to a jagged, fantasy-film viewpoint. Narrow sections with real drop-offs near the top.",
+   "tips": "This viewpoint uses the opening section of equipped trail 117. Treat it as an exposed mountain route: skip wet, icy or snowy conditions and do not take a dog that is uncertain on narrow terrain.",
+   "care": [
+    "Sharp limestone.",
+    "Narrow ledges with drop-offs."
+   ]
+  },
+  "it": {
+   "summary": "Un breve ma ripido andata e ritorno verso un punto panoramico frastagliato, da film fantasy. Tratti stretti con veri strapiombi vicino alla cima.",
+   "tips": "Questo punto panoramico si raggiunge con il tratto iniziale del sentiero attrezzato 117. Consideralo un percorso di montagna esposto: evitalo con bagnato, ghiaccio o neve e non portare un cane insicuro su terreno stretto.",
+   "care": [
+    "Calcare tagliente.",
+    "Cenge strette con strapiombi."
+   ]
+  }
+ },
  "caldonazzo-sat-e220-monte-cimone": {
   "en": {
    "summary": "A climb through the woods to Monte Cimone. Come back the same way.",
@@ -454,6 +740,40 @@
     "Circa 2,6 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Il percorso attraversa o segue per breve tratto una strada principale (circa 116 m in tutto): lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "campiglio-lago-delle-malghette-zeledria": {
+  "en": {
+   "summary": "An easy walk from the Malga Zeledria car park through the woods to the Lago delle Malghette and its hut, round the north shore to the Malga Piano. Come back the same way.",
+   "tips": "Park at the Malga Zeledria. Go between June and September; the walk suits children from about 8. The fit can go on for about 45 minutes to the Lago Alto.",
+   "care": [
+    "About 1.3 km round the lake to the Malga Piano is mountain path, with roots and uneven ground: keep your dog close.",
+    "The Rifugio delle Malghette is busy in summer and cows graze at the Malga Piano: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una facile escursione dal parcheggio di Malga Zeledria nel bosco fino al lago delle Malghette e al suo rifugio, intorno alla sponda nord fino a Malga Piano. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Malga Zeledria. Vai tra giugno e settembre; il percorso è adatto ai bambini dagli 8 anni. I più allenati possono proseguire per circa 45 minuti fino al Lago Alto.",
+   "care": [
+    "Circa 1,3 km intorno al lago fino a Malga Piano sono sentiero di montagna, con radici e fondo irregolare: tieni il cane vicino.",
+    "D’estate il Rifugio delle Malghette è frequentato e a Malga Piano pascolano le vacche: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "campiglio-masi-di-clemp": {
+  "en": {
+   "summary": "A quiet, panoramic woodland path from Madonna di Campiglio along the mountainside to the Masi di Clemp and its First World War fort. There are views of the Brenta Dolomites. Come back the same way.",
+   "tips": "Park at the end of Via Adamello. A good walk for families and for anyone interested in the Great War.",
+   "care": [
+    "The ruins of the Clemp fort are old masonry: keep your dog away from the walls and the trench edges."
+   ]
+  },
+  "it": {
+   "summary": "Un tranquillo sentiero panoramico nel bosco da Madonna di Campiglio lungo il versante fino ai Masi di Clemp e al loro forte della Grande Guerra. C’è vista sulle Dolomiti di Brenta. Ritorno per la stessa via.",
+   "tips": "Parcheggia in fondo a via Adamello. Ideale per famiglie e appassionati di resti della Grande Guerra.",
+   "care": [
+    "I ruderi del forte di Clemp sono vecchie murature: tieni il cane lontano dai muri e dai bordi della trincea."
    ]
   }
  },
@@ -583,6 +903,62 @@
    ]
   }
  },
+ "carano-passeggiata-dei-pini": {
+  "en": {
+   "summary": "A short loop from the centre of Carano in the Val di Fiemme, up a cobbled old way and through birches, larches and pines across the pastures above the village.",
+   "tips": "Park near the primary school in Carano. Rest on one of the benches along the way.",
+   "care": [
+    "The walk crosses two paved roads and starts on village lanes: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello dal centro di Carano in Val di Fiemme, su per un’antica via ciottolata e tra betulle, larici e pini attraverso i pascoli sopra il paese.",
+   "tips": "Parcheggia vicino alla scuola elementare di Carano. Rilassati su una delle panchine lungo il percorso.",
+   "care": [
+    "Il percorso attraversa due strade asfaltate e parte su stradine di paese: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "carbonare-giro-del-diaol": {
+  "en": {
+   "summary": "An easy loop from Carbonare through beech woods to the site of the “devil’s house” at Còti and the terraced hamlet of Pra’ di Sopra. There are views over the Val d’Astico.",
+   "tips": "Start at the Carbonare sports area. Stop at Pra’ di Sopra to look at its long row of terraced houses, typical of the Alpe Cimbra.",
+   "care": []
+  },
+  "it": {
+   "summary": "Un facile anello da Carbonare tra boschi di faggi fino ai Còti, dove sorgeva la “casa del diavolo”, e al villaggio a schiera di Pra’ di Sopra. C’è vista sulla Val d’Astico.",
+   "tips": "Parti dalla zona sportiva di Carbonare. Fermati a Pra’ di Sopra a guardare la lunga fila di case a schiera, tipiche dell’Alpe Cimbra.",
+   "care": []
+  }
+ },
+ "carisolo-cascata-amola-nambrone": {
+  "en": {
+   "summary": "A walk from Ponte di Pimont above Carisolo up a steep forest road and on path B03 over little bridges to the Cascata Amola and the Nambrone restaurant. Come back the same way.",
+   "tips": "Park at Ponte di Pimont. Whoever drives can instead meet you at Nambrone and walk the easy AmolAcqua loop from the restaurant while waiting."
+  },
+  "it": {
+   "summary": "Una camminata da Ponte di Pimont sopra Carisolo su per una ripida strada forestale e sul sentiero B03 tra i ponticelli fino alla Cascata Amola e al ristorante Nambrone. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Ponte di Pimont. Chi guida può anche aspettarti a Nambrone e fare intanto la facile passeggiata AmolAcqua dal ristorante."
+  }
+ },
+ "castelfondo-lez-di-dovena": {
+  "en": {
+   "summary": "A level, shady walk in the upper Val di Non along the old irrigation channel above Dovena to the reservoir on the edge of the Canyon del Mondino. Come back the same way.",
+   "tips": "Park at the Rifugio Arnica. The hut serves local dishes and pizza from March to November; there are benches all along the path.",
+   "care": [
+    "The walk follows the paved commune road from the Rifugio Arnica for about 1 km each way: keep your dog on a short lead there.",
+    "The Dovena reservoir is fenced and stands on the edge of the high rock wall of the Canyon del Mondino. Keep your dog on its lead and away from the edge."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata pianeggiante e ombreggiata in Alta Val di Non lungo il vecchio canale irriguo sopra Dovena fino al bacino sul bordo del Canyon del Mondino. Ritorno per la stessa via.",
+   "tips": "Parcheggia presso il Rifugio Arnica. Il rifugio, aperto da marzo a novembre, propone piatti tipici e pizza; lungo il sentiero si trovano spesso delle panchine.",
+   "care": [
+    "Il percorso segue la strada comunale asfaltata dal Rifugio Arnica per circa 1 km all’andata e al ritorno: lì tieni il cane al guinzaglio corto.",
+    "Il bacino di Dovena è recintato e sorge sul bordo dell’alta parete rocciosa del Canyon del Mondino: tieni il cane al guinzaglio e lontano dal bordo."
+   ]
+  }
+ },
  "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
   "en": {
    "summary": "A climb across open pastures and slopes to Pian delle Fave. Come back the same way.",
@@ -609,6 +985,22 @@
    ]
   }
  },
+ "castello-tesino-percorso-fradea": {
+  "en": {
+   "summary": "A loop on the Tesino plateau from Fradea, up an old cattle track through the spruce woods and down through the pastures and mountain houses of Fradea.",
+   "tips": "Park at the Hotel Kapriol or the Chalet Abete Rosso at Fradea. A cool walk for summer.",
+   "care": [
+    "The loop crosses pastures where cattle may graze in summer: keep your dog on a lead and away from the herds."
+   ]
+  },
+  "it": {
+   "summary": "Un anello sull’altopiano del Tesino da Fradea, su per un’antica via del bestiame tra i boschi di abete rosso e giù tra i pascoli e le baite di Fradea.",
+   "tips": "Parcheggia presso l’Hotel Kapriol o lo Chalet Abete Rosso a Fradea. Una passeggiata fresca per l’estate.",
+   "care": [
+    "L’anello attraversa pascoli dove d’estate può pascolare il bestiame: tieni il cane al guinzaglio e lontano dalle mandrie."
+   ]
+  }
+ },
  "cavareno-sat-o527-passo-mendola": {
   "en": {
    "summary": "A long climb through the woods to a mountain pass, Passo Mendola. Come back the same way.",
@@ -630,6 +1022,42 @@
     "Il percorso attraversa o segue per breve tratto una strada principale (circa 278 m in tutto): lì tieni il cane al guinzaglio corto.",
     "Circa 1,8 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "cei-malga-cimana": {
+  "en": {
+   "summary": "A walk from the Lago di Cei along the Costole ridge, through woods and meadows to Malga Cimana. Come back the same way.",
+   "tips": "Park by the north shore of the Lago di Cei. Malga Cimana is known for its homemade cakes; check its opening days out of season. The lake’s visitor centre runs activities in summer.",
+   "care": [
+    "The walk crosses the SP20 at the start and follows it for about 50 m towards Cimone, each way: keep your dog on a short lead on the road.",
+    "The meadows near Malga Cimana may have grazing cattle in summer: keep your dog on its lead and give the animals room."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata dal lago di Cei lungo la dorsale di Costole, tra boschi e prati, fino a Malga Cimana. Ritorno per la stessa via.",
+   "tips": "Parcheggia presso la sponda nord del lago di Cei. Malga Cimana è nota per i dolci della casa; fuori stagione controlla i giorni di apertura. D’estate il centro visitatori del lago organizza numerose attività.",
+   "care": [
+    "Il percorso attraversa la SP20 alla partenza e la segue per circa 50 m verso Cimone, all’andata e al ritorno: sulla strada tieni il cane al guinzaglio corto.",
+    "D’estate nei prati vicino a Malga Cimana può esserci bestiame al pascolo: tieni il cane al guinzaglio e lascia spazio agli animali."
+   ]
+  }
+ },
+ "cembra-roccolo-del-sauch-loop": {
+  "en": {
+   "summary": "A loop through the broadleaf woods above Cembra to the Roccolo del Sauch, an old bird-catching maze of trees, and the Rifugio Sauch.",
+   "tips": "Park on the Lago Santo road above Cembra. Go between April and November; the Rifugio Sauch makes a good stop.",
+   "care": [
+    "About 220 m near the Rifugio Sauch is mountain path on the Dürerweg: keep your dog close there.",
+    "The Roccolo del Sauch is a living hedge structure: keep your dog on a short lead inside it and don’t let it dig or mark the trees."
+   ]
+  },
+  "it": {
+   "summary": "Un anello nei boschi di latifoglie sopra Cembra fino al Roccolo del Sauch, un antico labirinto di alberi per la cattura degli uccelli, e al Rifugio Sauch.",
+   "tips": "Parcheggia sulla strada del Lago Santo sopra Cembra. Vai tra aprile e novembre; il Rifugio Sauch è un’ottima sosta.",
+   "care": [
+    "Circa 220 m vicino al Rifugio Sauch sono sentiero di montagna sul Dürerweg: lì tieni il cane vicino.",
+    "Il Roccolo del Sauch è una struttura di siepi vive: al suo interno tieni il cane al guinzaglio corto e non lasciarlo scavare o marcare gli alberi."
    ]
   }
  },
@@ -734,6 +1162,22 @@
     "Vodo di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "Circa 7,0 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "cimana-cimarte-land-art": {
+  "en": {
+   "summary": "A very short, level stroll from Malga Cimana dei Presani above the Lago di Cei along a forest road lined with land-art installations. Come back the same way.",
+   "tips": "Park just below Malga Cimana dei Presani. Short enough to add to a day at the Lago di Cei.",
+   "care": [
+    "The forest road is open to farm and forestry vehicles going to the pastures: keep your dog close if one comes."
+   ]
+  },
+  "it": {
+   "summary": "Una brevissima passeggiata in piano da Malga Cimana dei Presani sopra il Lago di Cei lungo una strada forestale con installazioni di land art. Ritorno per la stessa via.",
+   "tips": "Parcheggia appena sotto Malga Cimana dei Presani. Abbastanza breve da aggiungerla a una giornata al Lago di Cei.",
+   "care": [
+    "La strada forestale è percorsa dai mezzi agricoli e forestali diretti ai pascoli: se ne arriva uno tieni il cane vicino."
    ]
   }
  },
@@ -900,6 +1344,24 @@
     "Circa 5,1 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Circa 754 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "cortina-cai-449-pianozes-socol": {
+  "en": {
+   "summary": "An easy, shady walk on path 449 through the woods above the Boite, from the Lago de Pianozes south of Cortina to the hamlet of Socol. Come back the same way.",
+   "tips": "Start by the Lago de Pianozes south of Cortina. A shady, easy walk for a hot day or a short outing.",
+   "care": [
+    "Forestry vehicles and mountain bikes may use the track: keep your dog close and step aside when one comes.",
+    "The Boite runs below the path: keep your dog out of the river after heavy rain or when the water is high."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata facile e ombreggiata sul sentiero 449 nei boschi sopra il Boite, dal lago de Pianozes a sud di Cortina fino alla frazione di Socol. Ritorno per la stessa via.",
+   "tips": "Parti vicino al lago de Pianozes a sud di Cortina. Una passeggiata facile e all’ombra per una giornata calda o una breve uscita.",
+   "care": [
+    "Sulla strada forestale possono passare mezzi forestali e mountain bike: tieni il cane vicino e fatti da parte quando ne arriva uno.",
+    "Il Boite scorre sotto il sentiero: dopo forti piogge o con acqua alta tieni il cane fuori dal torrente."
    ]
   }
  },
@@ -1101,6 +1563,158 @@
    ]
   }
  },
+ "dambel-lez-di-dambel": {
+  "en": {
+   "summary": "A level walk in the upper Val di Non along the old irrigation channel of Dambel, through woods and meadows and over little bridges towards Fondo. Come back the same way.",
+   "tips": "Park in the square of Dambel. Turn round sooner for a shorter walk. Good for children.",
+   "care": [
+    "The path is shared with mountain bikers: keep your dog close and let them pass."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata in piano in Alta Val di Non lungo il vecchio canale irriguo di Dambel, tra boschi e prati e su piccoli ponti verso Fondo. Ritorno per la stessa via.",
+   "tips": "Parcheggia nella piazza di Dambel. Per una camminata più corta torna indietro prima. Adatta anche ai bambini.",
+   "care": [
+    "Il sentiero è percorso anche in mountain bike: tieni il cane vicino e lascia passare i ciclisti."
+   ]
+  }
+ },
+ "daone-val-danerba": {
+  "en": {
+   "summary": "A walk from the Malga Boazzo dam in the Valle di Daone up a stepped path past waterfalls into the wild, open Val Danerba to Malga Danerba. Come back the same way.",
+   "tips": "Park by the Enel power station at the Malga Boazzo dam. Bring a picnic blanket for the meadows round Malga Danerba."
+  },
+  "it": {
+   "summary": "Una camminata dalla diga di Malga Boazzo in Valle di Daone su per un sentiero selciato tra le cascate fino alla selvaggia e ariosa Val Danerba e a Malga Danerba. Ritorno per la stessa via.",
+   "tips": "Parcheggia presso la centrale Enel alla diga di Malga Boazzo. Porta un telo per un pic-nic sui prati di Malga Danerba."
+  }
+ },
+ "dmo-belluno-sentiero-delle-creste": {
+  "en": {
+   "summary": "An open ridge walk on the Nevegal above Belluno, past the Faverghèra balcony and the Rifugio Bristòt to the Col Visentin. Come back the same way.",
+   "tips": "Start at the La Casera car park on the Nevegal. Go on a clear day for the view of the Dolomites and the Piave valley.",
+   "care": [
+    "Nearly all of the ridge is open grass with little shade: bring plenty of water for your dog and avoid the hottest hours.",
+    "The walk crosses the Brigata Cadore ski run and passes the Nevegal ski lifts: in summer mountain bikers may come down the runs, so keep your dog close.",
+    "About 190 m each way is on the Via del Col Visentin road: keep your dog on a short lead for cars."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata sulla cresta aperta del Nevegal sopra Belluno, oltre il balcone di Faverghèra e il Rifugio Bristòt fino al Col Visentin. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio de La Casera sul Nevegal. Scegli una giornata limpida per la vista sulle Dolomiti e sulla valle del Piave.",
+   "care": [
+    "Quasi tutta la cresta è un prato aperto con poca ombra: porta molta acqua per il cane ed evita le ore più calde.",
+    "Il percorso attraversa la pista Brigata Cadore e passa vicino agli impianti del Nevegal: d’estate i ciclisti possono scendere lungo le piste, quindi tieni il cane vicino.",
+    "Circa 190 m all’andata e al ritorno sono sulla strada Via del Col Visentin: tieni il cane al guinzaglio corto per le auto."
+   ]
+  }
+ },
+ "eggental-koesertal-malghe-loop": {
+  "en": {
+   "summary": "A loop from the sanctuary of Maria Weißenstein through woods and pastures into the quiet Köser valley, past the Lahner Alm, the Schmieder Alm and the Schönrast. You come back over the Pichlwiese.",
+   "tips": "Park at Maria Weißenstein (Pietralba). Go between May and October, when the alps are open.",
+   "care": [
+    "The alps serve food and drink and keep animals in summer: keep your dog on a short lead around the huts and the grazing cattle.",
+    "The paths cross farmed meadows, where Aldein and Deutschnofen do not allow dogs: keep your dog on the path."
+   ]
+  },
+  "it": {
+   "summary": "Un giro dal santuario di Pietralba tra boschi e pascoli nella tranquilla Valle Köser, oltre la Malga Lahner, la Malga Schmieder e il Bel Riposo. Torni per la Pichlwiese.",
+   "tips": "Parcheggia a Pietralba. Vai tra maggio e ottobre, quando le malghe sono aperte.",
+   "care": [
+    "D’estate le malghe servono da mangiare e da bere e tengono animali: intorno alle malghe e vicino al bestiame al pascolo tieni il cane al guinzaglio corto.",
+    "I sentieri attraversano prati coltivati, dove Aldino e Nova Ponente non ammettono i cani: tieni il cane sul sentiero."
+   ]
+  }
+ },
+ "eggental-malga-costa-winter": {
+  "en": {
+   "summary": "A winter walk from Deutschnofen on forest road 9 through snowy woods and clearings to the Malga Costa (Liegalm). Come back the same way.",
+   "tips": "Park below the Hotel Ganischgerhof in Deutschnofen, or come by bus 181. Wear good winter boots.",
+   "care": [
+    "Icy patches on the forest road after a frost: wear good winter boots.",
+    "Forestry vehicles may use the forest road: keep your dog close and step aside when one comes.",
+    "Deutschnofen keeps dogs off farmed meadows: keep your dog on the path at the clearings."
+   ]
+  },
+  "it": {
+   "summary": "Un’escursione invernale da Nova Ponente lungo la strada forestale 9 tra boschi innevati e radure fino alla Malga Costa (malga Lieg). Ritorno per la stessa via.",
+   "tips": "Parcheggia sotto l’Hotel Ganischgerhof a Nova Ponente, o arriva con l’autobus 181. Indossa buoni scarponi invernali.",
+   "care": [
+    "Tratti ghiacciati sulla strada forestale dopo una gelata: indossa buoni scarponi invernali.",
+    "Sulla strada forestale possono passare mezzi forestali: tieni il cane vicino e fatti da parte quando ne arriva uno.",
+    "Nova Ponente vieta i cani sui prati coltivati: nelle radure tieni il cane sul sentiero."
+   ]
+  }
+ },
+ "eggental-malga-laab-loop": {
+  "en": {
+   "summary": "A quiet loop through woods and meadows above Deutschnofen to the Laab Alm and the Petersberger Leger Alm, back by the Neuhütt Alm.",
+   "tips": "Start at the car park by the Bar Arche. From April to November; check the huts’ opening times before you go.",
+   "care": [
+    "Cattle may graze around the Alms in summer: keep your dog on a short lead near the herds and go round them calmly.",
+    "Deutschnofen and Aldein allow no dogs on farmed meadows: keep your dog on the path where it crosses the meadows.",
+    "Mountain bikers use the forest tracks to the Alms: keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Un tranquillo anello tra boschi e prati sopra Nova Ponente fino alla malga Laab e alla malga Monte San Pietro, con ritorno per la malga Capanna Nuova.",
+   "tips": "Parti dal parcheggio presso il Bar Arche. Da aprile a novembre; verifica prima gli orari di apertura delle malghe.",
+   "care": [
+    "In estate intorno alle malghe possono pascolare i bovini: vicino alle mandrie tieni il cane al guinzaglio corto e aggirale con calma.",
+    "Nova Ponente e Aldino non ammettono cani sui prati coltivati: dove il percorso attraversa i prati tieni il cane sul sentiero.",
+    "Sulle strade forestali verso le malghe passano ciclisti in mountain bike: tieni il cane vicino."
+   ]
+  }
+ },
+ "eggental-obergummer-schillerhof-winter": {
+  "en": {
+   "summary": "A long winter walk from San Valentino di Sopra on a well-prepared forest road, path 1, through a quiet snowy landscape to the Schillerhof, now closed. Come back the same way.",
+   "tips": "Park by the Lärchenwald inn at San Valentino di Sopra. The Schillerhof at the end is closed for good, so take a picnic and water; wear winter boots with spikes, as some stretches can be very icy."
+  },
+  "it": {
+   "summary": "Una lunga escursione invernale da San Valentino di Sopra su una strada forestale ben preparata, il sentiero 1, in un tranquillo paesaggio innevato fino allo Schillerhof, ora chiuso. Ritorno per la stessa via.",
+   "tips": "Parcheggia presso l’albergo Lärchenwald a San Valentino di Sopra. Lo Schillerhof alla meta è chiuso per sempre, quindi porta il pranzo al sacco e l’acqua. Indossa scarponi invernali con i ramponcini, perché alcuni tratti possono essere molto ghiacciati."
+  }
+ },
+ "eggental-woelflhof-winter": {
+  "en": {
+   "summary": "A winter walk from Deutschnofen on path E5 over snowy slopes past the Gattererhof to the Wölflhof farm inn. Come back the same way.",
+   "tips": "Park at the Gibitz square in Deutschnofen. Wear good winter boots; the Wölflhof makes a good lunch stop.",
+   "care": [
+    "The first and last few hundred metres follow the village street and lanes of Deutschnofen: keep your dog on a short lead there.",
+    "Icy patches on the path and the farm roads after a frost: wear good winter boots.",
+    "Deutschnofen keeps dogs off farmed meadows: keep your dog on the path, also on the open slopes."
+   ]
+  },
+  "it": {
+   "summary": "Un’escursione invernale da Nova Ponente lungo il sentiero E5 su pendii innevati oltre il Gattererhof fino al maso Lupicino. Ritorno per la stessa via.",
+   "tips": "Parcheggia in piazza Gibitz a Nova Ponente. Indossa buoni scarponi invernali; il maso Lupicino è un’ottima sosta per il pranzo.",
+   "care": [
+    "Le prime e le ultime centinaia di metri seguono la strada e le stradine del paese di Nova Ponente: lì tieni il cane al guinzaglio corto.",
+    "Tratti ghiacciati sul sentiero e sulle strade poderali dopo una gelata: indossa buoni scarponi invernali.",
+    "Nova Ponente vieta i cani sui prati coltivati: tieni il cane sul sentiero, anche sui pendii aperti."
+   ]
+  }
+ },
+ "fassa-sat-e579-paradores": {
+  "en": {
+   "summary": "A short walk above the Val di Fassa on path 579 from the hamlet of Ronch through the woods to Paradores, at the entrance of the Val de Udai. Come back the same way.",
+   "tips": "Start at Ronch above the Val di Fassa. Go in summer, once the snow has gone.",
+   "care": [
+    "The first and last stretch follows the Strada de Cuch past the houses of Ronch: keep your dog on a short lead there.",
+    "Forestry and farm vehicles may use the track: keep your dog close and step aside when one comes."
+   ]
+  },
+  "it": {
+   "summary": "Una breve escursione sopra la Val di Fassa sul sentiero 579 dalla frazione di Ronch nel bosco fino a Paradores, all’imbocco della Val de Udai. Ritorno per la stessa via.",
+   "tips": "Parti da Ronch sopra la Val di Fassa. Vai d’estate, quando la neve se n’è andata.",
+   "care": [
+    "Il primo e l’ultimo tratto seguono la Strada de Cuch tra le case di Ronch: lì tieni il cane al guinzaglio corto.",
+    "Sulla strada forestale possono passare mezzi forestali e agricoli: tieni il cane vicino e fatti da parte quando ne arriva uno."
+   ]
+  }
+ },
  "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
   "en": {
    "summary": "A short climb across open ground to Baito Novezza. Come back the same way.",
@@ -1124,6 +1738,22 @@
     "Circa 250 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "ferrari-biotopo-laghestel": {
+  "en": {
+   "summary": "An easy, almost level loop round the Laghestel biotope on the Altopiano di Piné, an old lake turned to peat bog round a small pool and a wide reed bed.",
+   "tips": "Park at località Ferrari. Wear comfortable clothes and proper shoes; the walk can go on towards Montagnaga along the cycle path.",
+   "care": [
+    "The path runs beside the bog and the reed bed: keep your dog on the path and out of the water."
+   ]
+  },
+  "it": {
+   "summary": "Un facile anello quasi pianeggiante attorno al biotopo del Laghestel sull’Altopiano di Piné, un antico lago trasformato in torbiera attorno a un piccolo specchio d’acqua e a un ampio canneto.",
+   "tips": "Parcheggia in località Ferrari. Indossa un abbigliamento comodo e calzature adeguate; la passeggiata può proseguire verso Montagnaga lungo la ciclabile.",
+   "care": [
+    "Il sentiero costeggia la torbiera e il canneto: tieni il cane sul sentiero e fuori dall’acqua."
    ]
   }
  },
@@ -1153,6 +1783,110 @@
    ]
   }
  },
+ "fiemme-baite-di-canvere-castelir": {
+  "en": {
+   "summary": "A walk from Castelir above Bellamonte up a forest road through a bright larch wood to the meadows and huts of Canvere. There is a view of the Pale di San Martino. Come back the same way.",
+   "tips": "Park at Castelir above Bellamonte. Go between June and October; the fit can go on for 3.5 km, almost level, to the Malga Bocche.",
+   "care": [
+    "Cows may graze around Canvere in summer: keep your dog on a short lead near them.",
+    "The El Zirmo hut and the car park at Castelir are busy in summer: keep your dog close at the start."
+   ]
+  },
+  "it": {
+   "summary": "Un’escursione da Castelir sopra Bellamonte su per una strada forestale in un luminoso bosco di larici fino ai prati e alle baite di Canvere. C’è vista sulle Pale di San Martino. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Castelir sopra Bellamonte. Vai tra giugno e ottobre; i più allenati possono proseguire per 3,5 km quasi pianeggianti fino a Malga Bocche.",
+   "care": [
+    "D’estate intorno a Canvere possono pascolare le vacche: vicino a loro tieni il cane al guinzaglio corto.",
+    "D’estate il rifugio El Zirmo e il parcheggio di Castelir sono frequentati: alla partenza tieni il cane vicino."
+   ]
+  }
+ },
+ "fiemme-dossi-bassi-bellamonte": {
+  "en": {
+   "summary": "A short loop from Bellamonte through the quiet spruce wood on the Dossi Bassi path to the Belvedere Andreola, facing the Pale di San Martino.",
+   "tips": "Start at the playground in Bellamonte. A short winter stroll; carry microspikes after fresh snow."
+  },
+  "it": {
+   "summary": "Un breve giro da Bellamonte nel silenzioso bosco di abeti lungo il sentiero Dossi Bassi fino al Belvedere Andreola, di fronte alle Pale di San Martino.",
+   "tips": "Parti dal parco giochi di Bellamonte. Una breve passeggiata invernale; con neve fresca porta i ramponcini."
+  }
+ },
+ "fiemme-sat-tresca-casera-vecia": {
+  "en": {
+   "summary": "A long walk from Pampeago on path E514, the Troso de Cornon, across the high pastures and larch woods of the Monte Cornon to the Casèra Vecia. Come back the same way.",
+   "tips": "Park at the Tresca car park at Pampeago. Go in summer, once the snow has gone; start early and carry plenty of water.",
+   "care": [
+    "The first and last 230 m follow the Pampeago road (SP215): keep your dog on a short lead there.",
+    "Cows graze the pastures along the Troso de Cornon in summer: keep your dog on a short lead near them.",
+    "A long walk at over 1,800 m with little shade on the open slopes: carry plenty of water and turn back if the weather changes."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga escursione da Pampeago sul sentiero E514, il Troso de Cornon, tra i pascoli alti e i lariceti del Monte Cornon fino alla Casèra Vecia. Ritorno per la stessa via.",
+   "tips": "Parcheggia al parcheggio Tresca a Pampeago. Vai d’estate, quando la neve se n’è andata; parti presto e porta molta acqua.",
+   "care": [
+    "I primi e gli ultimi 230 m seguono la strada di Pampeago (SP215): lì tieni il cane al guinzaglio corto.",
+    "D’estate le vacche pascolano lungo il Troso de Cornon: vicino a loro tieni il cane al guinzaglio corto.",
+    "Una lunga escursione sopra i 1800 m con poca ombra sui pendii aperti: porta molta acqua e torna indietro se il tempo cambia."
+   ]
+  }
+ },
+ "fiemme-scritte-dei-pastori-ziano": {
+  "en": {
+   "summary": "A short loop above Ziano di Fiemme up through the woods to the cliffs where the old shepherds painted their initials and dates in red ochre. There are views over the valley to the Lagorai.",
+   "tips": "Park in the clearing on the road to the Valaverta farm above Ziano. Go between April and October, or in a dry December."
+  },
+  "it": {
+   "summary": "Un breve anello sopra Ziano di Fiemme su nel bosco fino alle pareti dove gli antichi pastori dipinsero con l’ocra rossa le loro iniziali e le date. C’è vista sulla valle fino al Lagorai.",
+   "tips": "Parcheggia nello slargo sulla strada per l’agritur Valaverta sopra Ziano. Vai tra aprile e ottobre, o in un dicembre asciutto."
+  }
+ },
+ "fiemme-stava-guagiola-winter": {
+  "en": {
+   "summary": "A short winter walk from the El Zerilo ranch above Stava through a wood of tall larches to the Guagiola meadow, with its view of the Lagorai. Come back the same way.",
+   "tips": "Park by the El Zerilo ranch above Stava. The way may not be cleared after snow: bring microspikes."
+  },
+  "it": {
+   "summary": "Una breve passeggiata invernale dal ranch El Zerilo sopra Stava in un bosco di grandi larici fino al prato della Guagiola, con la sua vista sul Lagorai. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino al ranch El Zerilo sopra Stava. Dopo una nevicata il percorso potrebbe non essere sgombero: porta i ramponcini."
+  }
+ },
+ "fiemme-tesero-tagliafuoco-cornon": {
+  "en": {
+   "summary": "A sunny walk from Propian above Tesero along the firebreak forest road below the Monte Cornon, with views of Tesero and the Lagorai. Come back the same way.",
+   "tips": "Start at Propian above Tesero. Sunny all winter; carry microspikes after fresh snow."
+  },
+  "it": {
+   "summary": "Una passeggiata soleggiata da Propian sopra Tesero lungo la strada forestale tagliafuoco ai piedi del Monte Cornon, con vista su Tesero e sul Lagorai. Ritorno per la stessa via.",
+   "tips": "Parti da Propian sopra Tesero. Soleggiata tutto l’inverno; con neve fresca porta i ramponcini."
+  }
+ },
+ "folgaria-giro-dell-orrido": {
+  "en": {
+   "summary": "A short loop from the edge of Folgaria through mixed woods to a viewpoint over the wild Val di Gola, back past First World War trenches.",
+   "tips": "Start at the end of Via del Parco in Folgaria. Stop at the viewpoint over the Val di Gola; chamois are often about."
+  },
+  "it": {
+   "summary": "Un breve anello dal margine di Folgaria nel bosco misto fino a un punto panoramico sulla selvaggia Val di Gola, con ritorno oltre le trincee della Grande Guerra.",
+   "tips": "Parti dalla fine di Via del Parco a Folgaria. Fermati al punto panoramico sulla Val di Gola; non sono rari i camosci."
+  }
+ },
+ "folgaria-guardia-paese-dipinto": {
+  "en": {
+   "summary": "A forest walk from Folgaria through the Gon forest, past a viewpoint and the Ofentol waterfall, to Guardia, the village painted with murals. Come back the same way.",
+   "tips": "Park by the military cemetery in Folgaria. Guardia lies lower, so most of the climb is on the way back. The murals are worth a slow look before you turn.",
+   "care": [
+    "The walk crosses the SS350 in Folgaria and follows it round one hairpin below the Longanorbait, about 190 m in all there and back. Keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata nel bosco da Folgaria attraverso la foresta della Gon, oltre un punto panoramico e la cascata dell’Ofentol, fino a Guardia, il paese dei murales. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino al cimitero militare di Folgaria. Guardia è più in basso, quindi gran parte della salita è al ritorno. Prima di tornare vale la pena guardare con calma i murales.",
+   "care": [
+    "Il percorso attraversa la statale 350 a Folgaria e la segue per un tornante sotto la Longanorbait, circa 190 m in tutto tra andata e ritorno. Lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
  "folgaria-osmsat-295-baiti-dei-sordi": {
   "en": {
    "summary": "A climb through the woods to Baiti dei Sordi. Come back the same way.",
@@ -1179,6 +1913,16 @@
     "Circa 1,8 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "folgaria-salt-dela-volp": {
+  "en": {
+   "summary": "A steady climb from the centre of Folgaria up the shady Val and through the spruce forest to the Fontanelle fountain and the Salt dela Volp viewpoint. Come back the same way.",
+   "tips": "Start on Via Roma in Folgaria. The climb is steady: stop often for a rest."
+  },
+  "it": {
+   "summary": "Una salita costante dal centro di Folgaria su per l’ombrosa Val e nel bosco di abeti fino alla fontana delle Fontanelle e al punto panoramico del Salt dela volp. Ritorno per la stessa via.",
+   "tips": "Parti da Via Roma a Folgaria. La salita è progressiva: fai frequenti soste di riposo."
   }
  },
  "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
@@ -1235,6 +1979,32 @@
    ]
   }
  },
+ "folgaria-sentiero-dei-faggi": {
+  "en": {
+   "summary": "A short, easy loop from the west end of Folgaria across the meadows and through a beech wood, good in every season.",
+   "tips": "Park at the Osteria del Gufo. Where you meet the Percorso nel Verde, a short climb to the left leads in about 10 minutes to a viewpoint over the deep Val di Gola."
+  },
+  "it": {
+   "summary": "Un breve e facile anello dall’estremità ovest di Folgaria attraverso i prati e in un bosco di faggi, bello in tutte le stagioni.",
+   "tips": "Parcheggia davanti all’Osteria del Gufo. Dove incontri il Percorso nel Verde, una breve salita a sinistra porta in circa 10 minuti a un punto panoramico sulla profonda Val di Gola."
+  }
+ },
+ "fondo-sentiero-erica-lago-smeraldo": {
+  "en": {
+   "summary": "A short loop through the heather and ferns of the wood above Lago Smeraldo at Fondo, past the SAT botanical garden. There are views of the lake and the Brenta Dolomites.",
+   "tips": "Park by Lago Smeraldo. Best in spring with the heather in flower, and in autumn. There are picnic tables by the lake, and the short gorge walk leads into the centre of Fondo.",
+   "care": [
+    "The walk starts with about 60 m along the SS238 by the lake to the wooden steps: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello tra l’erica e le felci del bosco sopra il lago Smeraldo di Fondo, oltre l’orto botanico della SAT. C’è vista sul lago e sulle Dolomiti di Brenta.",
+   "tips": "Parcheggia presso il lago Smeraldo. Al meglio in primavera con l’erica in fiore, e in autunno. Al lago ci sono tavoli da picnic, e la breve passeggiata del burrone porta in centro a Fondo.",
+   "care": [
+    "Il giro inizia con circa 60 m lungo la SS238 presso il lago fino alla scalinata in legno: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
  "fregona-osmcai-982a-passo-crosetta": {
   "en": {
    "summary": "A climb through woods and clearings to a mountain pass, Passo Crosetta. Come back the same way.",
@@ -1283,6 +2053,26 @@
     "Circa 400 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "giudicarie-val-di-bondone-stabol-fresc-avalina": {
+  "en": {
+   "summary": "A loop up the quiet Val di Bondone above Roncone to the high pastures of the Malga Stabol Fresc and the Malga Avalina. You come back down the old military road.",
+   "tips": "Drive up from Roncone to Bondone di Sopra. Go between June and early September; in July the alpenrose is in flower. The fit can add the Doss dei Morti summit from Stabol Fresc."
+  },
+  "it": {
+   "summary": "Un anello nella tranquilla Val di Bondone sopra Roncone fino ai pascoli alti di Malga Stabol Fresc e Malga Avalina. Torni per la vecchia strada militare.",
+   "tips": "Sali in auto da Roncone a Bondone di Sopra. Vai tra giugno e inizio settembre; a luglio fioriscono i rododendri. I più allenati possono aggiungere la cima del Doss dei Morti da Stabol Fresc."
+  }
+ },
+ "guardia-monte-finonchio": {
+  "en": {
+   "summary": "A steep forest climb from Guardia, the painted village, on an old mule track past a spring to the military road of Monte Finonchio. Come back the same way.",
+   "tips": "Park at the lay-by above Guardia. Strong walkers can carry on up the military road to the Rifugio Fratelli Filzi on the top."
+  },
+  "it": {
+   "summary": "Una ripida salita nel bosco da Guardia, il paese dipinto, su una vecchia mulattiera oltre una sorgente fino alla strada militare del Monte Finonchio. Ritorno per la stessa via.",
+   "tips": "Parcheggia nella piazzola sopra Guardia. Chi è allenato può proseguire sulla strada militare fino al Rifugio Fratelli Filzi in cima."
   }
  },
  "imer-sat-e346-chiesa-di-san-gottardo": {
@@ -1361,6 +2151,16 @@
     "Circa 3,1 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "lavis-punto-panoramico-zambel": {
+  "en": {
+   "summary": "A short climb from Piazza Loreto in Lavis past the Giardino dei Ciucioi to the Zambel viewpoint over the Adige plain and the mouth of the Val di Cembra. Come back the same way.",
+   "tips": "Park at Piazza Loreto. Check the opening days of the Giardino dei Ciucioi before you go."
+  },
+  "it": {
+   "summary": "Una breve salita da Piazza Loreto a Lavis oltre il Giardino dei Ciucioi fino al punto panoramico Zambel sulla piana dell’Adige e sullo sbocco della Val di Cembra. Ritorno per la stessa via.",
+   "tips": "Parcheggia in Piazza Loreto. Controlla prima i giorni di apertura del Giardino dei Ciucioi."
   }
  },
  "ledro-sat-o403-bocca-di-trat": {
@@ -1585,6 +2385,82 @@
    ]
   }
  },
+ "marmolada-malga-ciapela-franzedaz": {
+  "en": {
+   "summary": "A path on the Alta Via n. 2 from Malga Ciapela under the Marmolada, up through the wood to the remote Franzedaz pasture between Monte Fop and the Cime d’Auta. Come back the same way.",
+   "tips": "Start at Malga Ciapela. From Franzedaz the path goes on to the Passo Forca Rossa for a longer day.",
+   "care": [
+    "About 4.4 km is mountain path, a steady climb of about 550 m: wear proper boots and keep your dog close on the way down.",
+    "The forest road is used by farm and forestry vehicles: keep your dog close when one passes.",
+    "Cows may graze at Franzedaz in summer: keep your dog on the lead and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero sull’Alta Via n. 2 da Malga Ciapela sotto la Marmolada, su nel bosco fino al remoto alpeggio di Franzedaz tra il Monte Fop e le Cime d’Auta. Ritorno per la stessa via.",
+   "tips": "Parti da Malga Ciapela. Da Franzedaz il sentiero prosegue fino al Passo Forca Rossa per una giornata più lunga.",
+   "care": [
+    "Circa 4,4 km sono sentiero di montagna, una salita costante di circa 550 m: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "La pista forestale è percorsa da mezzi agricoli e forestali: tieni il cane vicino quando ne passa uno.",
+    "D’estate le mucche possono pascolare a Franzedaz: tieni il cane al guinzaglio e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "marmolada-sottoguda-val-franzei": {
+  "en": {
+   "summary": "A comfortable woodland path from Sottoguda, below the Marmolada, up to the quiet meadows and hay barns of the Val Franzei under the Cime d’Auta. Come back the same way.",
+   "tips": "Start at the lay-by on the SP641 at Sottoguda. Fitter walkers can go on towards the Forcella Pianezze or the Forcella Franzei.",
+   "care": [
+    "The start is a lay-by on the SP641: keep your dog on a short lead until you are on the path.",
+    "A steady climb of about 370 m: keep your dog close on the way back down."
+   ]
+  },
+  "it": {
+   "summary": "Un comodo sentiero nel bosco da Sottoguda, sotto la Marmolada, fino ai prati tranquilli e ai fienili della Val Franzei sotto le Cime d’Auta. Ritorno per la stessa via.",
+   "tips": "Parti dallo spiazzo lungo la SP641 a Sottoguda. Chi è allenato può proseguire verso la Forcella Pianezze o la Forcella Franzei.",
+   "care": [
+    "La partenza è uno spiazzo lungo la SP641: tieni il cane al guinzaglio corto finché non sei sul sentiero.",
+    "Una salita costante di circa 370 m: tieni il cane vicino nella discesa."
+   ]
+  }
+ },
+ "marmolada-troi-ronch": {
+  "en": {
+   "summary": "A woodland path from Troi in Rocca Pietore by the Col dei Pioge to the panoramic village of Ronch di Laste, facing the Civetta and the Pelmo. Come back the same way.",
+   "tips": "Start in Troi. Pause at the Col dei Pioge for the view down the Val Cordevole.",
+   "care": [
+    "About 4.3 km is mountain path, steady through the wood, with a short flight of steps: wear proper boots and keep your dog close on the way down.",
+    "The walk starts and ends on village lanes in Troi and Ronch: keep your dog on a short lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un sentiero nel bosco da Troi a Rocca Pietore per il Col dei Pioge fino al villaggio panoramico di Ronch di Laste, di fronte al Civetta e al Pelmo. Ritorno per la stessa via.",
+   "tips": "Parti da Troi. Fermati al Col dei Pioge per la vista sulla Val Cordevole.",
+   "care": [
+    "Circa 4,3 km sono sentiero di montagna, costante nel bosco, con una breve scalinata: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "Il percorso inizia e finisce su strade di paese a Troi e a Ronch: lì tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "mavignola-valchestria": {
+  "en": {
+   "summary": "A quiet climb from Sant’Antonio di Mavignola up a wooded path past the Masi di Clemp and its First World War fort to Malga Valchestria. There are views of the Brenta Dolomites. Come back the same way.",
+   "tips": "Park at Mistrin by the last houses of Sant’Antonio di Mavignola. The stamp of the Via delle Valli is on the wall of Malga Valchestria.",
+   "care": [
+    "The start crosses the SS239, a busy main road: keep your dog on a short lead there.",
+    "The small ladder to the Clemp fort is not on the walk: if you visit the fort, keep your dog off the ladder.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room."
+   ]
+  },
+  "it": {
+   "summary": "Una salita tranquilla da Sant’Antonio di Mavignola su un sentiero nel bosco oltre i Masi di Clemp e il loro forte della Grande Guerra fino a Malga Valchestria. C’è vista sulle Dolomiti di Brenta. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Mistrin, alle ultime case di Sant’Antonio di Mavignola. Il timbro della Via delle Valli è affisso alla parete di Malga Valchestria.",
+   "care": [
+    "La partenza attraversa la SS239, una strada statale trafficata: lì tieni il cane al guinzaglio corto.",
+    "La scaletta per il forte di Clemp non fa parte della camminata: se visiti il forte, tieni il cane lontano dalla scaletta.",
+    "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie."
+   ]
+  }
+ },
  "mezzano-sat-e358b-capitello-di-sant-antonio": {
   "en": {
    "summary": "A short climb through the woods to Capitello di Sant'Antonio. Come back the same way.",
@@ -1723,6 +2599,24 @@
    ]
   }
  },
+ "paluat-malga-valmaggiore": {
+  "en": {
+   "summary": "A short, almost level stroll above Predazzo on a smooth forest road across the pastures of the Valmaggiore to its malga, with the Lagorai ahead and the Latemar behind. Come back the same way.",
+   "tips": "Park at Paluat. A walk for small children and buggies.",
+   "care": [
+    "Horses, llamas, sheep and cows graze round the malga in summer: keep your dog on a lead and give them room.",
+    "The Rio di Valmaggiore runs close to the pastures: keep your dog away from the water when it is high."
+   ]
+  },
+  "it": {
+   "summary": "Una breve passeggiata quasi in piano sopra Predazzo su una comoda strada forestale tra i pascoli della Valmaggiore fino alla malga, con il Lagorai davanti e il Latemar alle spalle. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Paluat. Una passeggiata per bambini piccoli e passeggini.",
+   "care": [
+    "D’estate attorno alla malga pascolano cavalli, lama, pecore e mucche: tieni il cane al guinzaglio e lascia loro spazio.",
+    "Il rio di Valmaggiore scorre vicino ai pascoli: quando è in piena tieni il cane lontano dall’acqua."
+   ]
+  }
+ },
  "pedemonte-osmcai-595-baiti-dei-sordi": {
   "en": {
    "summary": "A short climb through woods and clearings to Baiti dei Sordi. Come back the same way.",
@@ -1793,6 +2687,16 @@
     "Circa 792 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "pieve-tesino-lago-dei-aseni": {
+  "en": {
+   "summary": "A long climb from the Val Malene above Pieve Tesino by a forest road and a steep stepped mule track to the small Lago dei Aseni among the bilberries. Come back the same way.",
+   "tips": "Park 1 km past the Val Malene campsite. Best in June or in October."
+  },
+  "it": {
+   "summary": "Una lunga salita dalla Val Malene sopra Pieve Tesino per strada sterrata e una ripida mulattiera a gradini fino al piccolo Lago dei Aseni tra i mirtilli. Ritorno per la stessa via.",
+   "tips": "Parcheggia 1 km dopo il campeggio della Val Malene. Bellissimo in giugno o in ottobre."
   }
  },
  "pieve-tesino-sat-e330-monte-lefre": {
@@ -1893,6 +2797,58 @@
    ]
   }
  },
+ "pine-bedollo-cros-del-cuc": {
+  "en": {
+   "summary": "From the upper part of Bedollo up a gentle forest road to the white cross on the Cròs del Cuc, a viewpoint over the lakes of the Altopiano di Piné. Come back the same way.",
+   "tips": "Park by the playground above the Baita Alpina in Bedollo. Bring a picnic for the view from the cross.",
+   "care": [
+    "Forestry vehicles may use the forest road: keep your dog close and step aside when one comes."
+   ]
+  },
+  "it": {
+   "summary": "Dalla parte alta di Bedollo su per una dolce strada forestale fino alla croce bianca sulla Cròs del Cuc, un punto panoramico sui laghi dell’Altopiano di Piné. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino al parco giochi sopra la Baita Alpina a Bedollo. Porta un picnic per goderti la vista dalla croce.",
+   "care": [
+    "Sulla strada forestale possono passare mezzi forestali: tieni il cane vicino e fatti da parte quando ne arriva uno."
+   ]
+  }
+ },
+ "pine-ferrari-montagnaga-ciclabile": {
+  "en": {
+   "summary": "An easy, almost level walk on the Altopiano di Piné from località Ferrari along the cycle path beside the Laghestel biotope to Montagnaga and its sanctuary. Come back the same way.",
+   "tips": "Park at località Ferrari. Stop at the sanctuary of Montagnaga.",
+   "care": [
+    "The cycle path is shared with bicycles, and the village lanes in Montagnaga with cars: keep your dog on a short lead."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata facile e quasi pianeggiante sull’Altopiano di Piné dalla località Ferrari lungo la ciclabile che costeggia il biotopo del Laghestel fino a Montagnaga e al suo santuario. Ritorno per la stessa via.",
+   "tips": "Parcheggia in località Ferrari. Concediti una sosta al santuario di Montagnaga.",
+   "care": [
+    "La ciclabile è condivisa con le biciclette e le stradine di Montagnaga con le auto: tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "pine-giro-del-ceramont": {
+  "en": {
+   "summary": "A quiet loop on forest roads through the woods of Monte Ceramont above Rizzolaga on the Piné plateau, past the capitello of Sant’Antonio. There are views to the Brenta and the Lagorai.",
+   "tips": "Park at the Rifugio Ceramont. Bring food and drink."
+  },
+  "it": {
+   "summary": "Un tranquillo anello su strade forestali nei boschi del Monte Ceramont sopra Rizzolaga, sull’Altopiano di Piné, oltre il capitello di Sant’Antonio. Ci sono vedute sul Brenta e sul Lagorai.",
+   "tips": "Parcheggia al rifugio Ceramont. Porta con te bevande e alimenti."
+  }
+ },
+ "pine-malga-stramaiolo-rifugio-tonini": {
+  "en": {
+   "summary": "From the Malga Stramaiolo above Bedollo up the pasture and through the wood to the Passo del Campivel, then along path 443 to the old Rifugio Tonini. Come back the same way.",
+   "tips": "Park at the Malga Stramaiolo car park above Bedollo. Most of the climb comes in the first half. Go once the snow has gone."
+  },
+  "it": {
+   "summary": "Dalla Malga Stramaiolo sopra Bedollo su per il pascolo e nel bosco fino al Passo del Campivel, poi lungo il sentiero 443 fino all’ex Rifugio Tonini. Ritorno per la stessa via.",
+   "tips": "Parcheggia alla Malga Stramaiolo sopra Bedollo. Gran parte della salita è nella prima metà. Vai quando la neve se n’è andata."
+  }
+ },
  "pinzolo-osmsat-307b-malga-bandalors": {
   "en": {
    "summary": "A climb through woods and clearings to Malga Bandalors. Come back the same way.",
@@ -1921,6 +2877,16 @@
    ]
   }
  },
+ "pinzolo-pra-rodont": {
+  "en": {
+   "summary": "A long, steady climb from Pinzolo through the wood to the meadows and rifugio of Prà Rodont, with a spectacular view of the Adamello and Presanella. Come back the same way.",
+   "tips": "Park at the Doss del Sabion car park. If the legs give out, the gondola from Prà Rodont is an option down."
+  },
+  "it": {
+   "summary": "Una lunga salita costante da Pinzolo nel bosco fino ai prati e al rifugio di Prà Rodont, con una vista spettacolare sull’Adamello e la Presanella. Ritorno per la stessa via.",
+   "tips": "Parcheggia al parcheggio del Doss del Sabion. Se le gambe non reggono, da Prà Rodont si può scendere con la telecabina."
+  }
+ },
  "pinzolo-sat-o355-malga-scale-ruderi": {
   "en": {
    "summary": "A climb through the woods to Malga Scale - Ruderi. Come back the same way.",
@@ -1944,6 +2910,22 @@
     "Il Parco Naturale Adamello Brenta chiede i cani sempre al guinzaglio in tutto il parco.",
     "D’estate possono pascolare mucche intorno alla Malga Scale e alla Malga Scale - Ruderi: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "ponciach-giro-monte-pincaldo": {
+  "en": {
+   "summary": "A loop through the mixed woods of the Val di Cembra round Monte Pincaldo, from the meadows and small lakes of Ponciach above Faver.",
+   "tips": "Park by the lakes at Ponciach. A short walk, well suited to Nordic walking.",
+   "care": [
+    "The forest roads are used by forestry and farm vehicles: keep your dog close if one comes."
+   ]
+  },
+  "it": {
+   "summary": "Un anello nei boschi misti della Val di Cembra attorno al Monte Pincaldo, dalla conca prativa e dai laghetti di Ponciach sopra Faver.",
+   "tips": "Parcheggia vicino ai laghetti di Ponciach. Un’escursione breve, adatta anche al Nordic Walking.",
+   "care": [
+    "Le strade forestali sono percorse da mezzi forestali e agricoli: se ne arriva uno tieni il cane vicino."
    ]
   }
  },
@@ -2011,6 +2993,32 @@
     "Circa 1,6 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "primiero-abeti-giganti-giro-breve": {
+  "en": {
+   "summary": "A short loop through a wild forest of centuries-old firs, beeches and yews in the Val Noana above Mezzano, past a clearing of giant spruces and a monumental yew.",
+   "tips": "Park at the Casina Forestale di Valpiana in the Val Noana. Wear walking shoes and bring water and insect repellent in summer; not for pushchairs.",
+   "care": [
+    "About 1.4 km of the loop is a mountain path with roots and short steep bits: watch your footing and keep your dog close."
+   ]
+  },
+  "it": {
+   "summary": "Un breve giro in una foresta selvaggia di abeti, faggi e tassi secolari in Val Noana sopra Mezzano, oltre una radura di abeti giganti e un tasso monumentale.",
+   "tips": "Parcheggia alla Casina Forestale di Valpiana in Val Noana. Indossa scarpe da trekking e d’estate porta acqua e repellente per le zanzare; non adatto ai passeggini.",
+   "care": [
+    "Circa 1,4 km del giro è un sentiero di montagna con radici e brevi tratti ripidi: fai attenzione a dove metti i piedi e tieni il cane vicino."
+   ]
+  }
+ },
+ "primiero-navoi-oltra-madonna-del-sass": {
+  "en": {
+   "summary": "A loop from Transacqua up to the Pinedi path and through the woods to Oltra. You come back past the Madonna del Sass chapel and over the meadows of Osne facing the Pale di San Martino.",
+   "tips": "Start in Via Navoi in Transacqua. The first climb is the hardest part; go in the afternoon for the best sun."
+  },
+  "it": {
+   "summary": "Un giro da Transacqua su fino al sentiero dei Pinedi e nel bosco fino a Oltra. Torni oltre il capitello della Madonna del Sass e sui prati di Osne di fronte alle Pale di San Martino.",
+   "tips": "Parti da via Navoi a Transacqua. La prima salita è la parte più dura; vai nel pomeriggio per il sole migliore."
   }
  },
  "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
@@ -2381,6 +3389,34 @@
    ]
   }
  },
+ "san-sebastiano-giro-del-mulpoch": {
+  "en": {
+   "summary": "A short loop from San Sebastiano on an old panoramic path and through a thick spruce wood down to the Mülpoch stream. You come back on a panoramic road.",
+   "tips": "Start at the church of San Sebastiano. Take the first climb slowly, with frequent stops."
+  },
+  "it": {
+   "summary": "Un breve anello da San Sebastiano su un antico sentiero panoramico e in un fitto bosco di abeti giù fino al torrente Mülpoch. Torni su una strada panoramica.",
+   "tips": "Parti dalla chiesa di San Sebastiano. Affronta il primo tratto in salita con calma, facendo soste frequenti."
+  }
+ },
+ "santa-colomba-sentiero-delle-canope": {
+  "en": {
+   "summary": "A short loop through the woods of the Argentario from the Lago di Santa Colomba, past medieval silver-mine shafts and the Dos dei Brusadi viewpoint, and back to the lake.",
+   "tips": "Park at the Lago di Santa Colomba. One of the mines, the Canopa delle Acque, opens on certain dates for a guided caving visit (www.ecoargentario.it).",
+   "care": [
+    "About 260 m of the walk follows the SP225 by the lake: keep your dog on a short lead there.",
+    "Old mine openings lie beside the path: keep your dog on the path and away from them."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello nei boschi dell’Argentario dal Lago di Santa Colomba, tra antiche miniere d’argento e il punto panoramico del Dos dei Brusadi, e ritorno al lago.",
+   "tips": "Parcheggia al Lago di Santa Colomba. Una delle miniere, la Canopa delle Acque, è visitabile in alcune date con una visita speleologica guidata (www.ecoargentario.it).",
+   "care": [
+    "Circa 260 m del percorso seguono la SP225 presso il lago: lì tieni il cane al guinzaglio corto.",
+    "Accanto al sentiero ci sono antiche aperture di miniera: tieni il cane sul sentiero, lontano da esse."
+   ]
+  }
+ },
  "sarmede-osmcai-982b-pian-della-loc": {
   "en": {
    "summary": "A climb through woods and clearings to Pian della Loc. Come back the same way.",
@@ -2598,6 +3634,26 @@
    "care": [
     "Circa 1,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "steinegg-kreuzweg": {
+  "en": {
+   "summary": "The Stations of the Cross path above Steinegg, a forest track past wayside crosses and a quiet lane up to the Kaserer Bild chapel. Come back the same way.",
+   "tips": "Park in Steinegg and walk up to where the Kreuzweg leaves the Steinegg road. The climb is steady all the way to the Kaserer Bild chapel; the way back is all downhill.",
+   "care": [
+    "The start is on the Steinegg road (LS/SP132): keep your dog on a short lead along the road and while you cross.",
+    "The last 450 m to the chapel follow the quiet Riedl lane, open to farm traffic: keep your dog close.",
+    "The track passes farmed meadows, where Karneid does not allow dogs: keep your dog on the path."
+   ]
+  },
+  "it": {
+   "summary": "La Via Crucis sopra Collepietra, una strada forestale tra croci e stazioni e una tranquilla stradina fino alla cappella Kaserer Bild. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Collepietra e sali a piedi fino al punto in cui la Via Crucis lascia la strada di Collepietra. La salita è costante fino alla cappella Kaserer Bild; il ritorno è tutto in discesa.",
+   "care": [
+    "La partenza è sulla strada di Collepietra (LS/SP132): tieni il cane al guinzaglio corto lungo la strada e mentre attraversi.",
+    "Gli ultimi 450 m fino alla cappella seguono la tranquilla stradina del Riedl, aperta ai mezzi agricoli: tieni il cane vicino.",
+    "Il percorso passa accanto a prati coltivati, dove Cornedo non ammette i cani: tieni il cane sul sentiero."
    ]
   }
  },
@@ -3079,6 +4135,24 @@
    ]
   }
  },
+ "val-campelle-sentiero-dell-acqua": {
+  "en": {
+   "summary": "An easy stroll from the Rifugio Carlettini in the Val Campelle along the Torrente Maso on the Sentiero dell’acqua, with picnic areas along the way. Come back the same way.",
+   "tips": "Park at the Rifugio Carlettini. A stroll for families, with picnic places along the stream.",
+   "care": [
+    "Almost half the walk is on the quiet paved road of the Val Campelle, which cars use to reach the rifugi: keep your dog on a short lead there.",
+    "The path runs beside the Torrente Maso: keep your dog away from the water when the stream is high."
+   ]
+  },
+  "it": {
+   "summary": "Una facile passeggiata dal rifugio Carlettini in Val Campelle lungo il Torrente Maso sul Sentiero dell’acqua, con aree pic-nic lungo il percorso. Ritorno per la stessa via.",
+   "tips": "Parcheggia al rifugio Carlettini. Una passeggiata per famiglie, con punti pic-nic lungo il torrente.",
+   "care": [
+    "Quasi metà del percorso segue la tranquilla strada asfaltata della Val Campelle, percorsa dalle auto dirette ai rifugi: lì tieni il cane al guinzaglio corto.",
+    "Il sentiero costeggia il Torrente Maso: quando il torrente è in piena tieni il cane lontano dall’acqua."
+   ]
+  }
+ },
  "val-di-zoldo-cai-bl491-casera-del-mugon": {
   "en": {
    "summary": "A climb through the woods to Casera del Mugòn. Come back the same way.",
@@ -3125,6 +4199,92 @@
    ]
   }
  },
+ "valdisole-malga-mondent-alta": {
+  "en": {
+   "summary": "A climb from the Masi di Zora above Pracorno on the white road across the pastures to Malga Mondent Alta, a dairy alp with a view of the Brenta Dolomites. Come back the same way.",
+   "tips": "Park at the Masi di Zora above Pracorno. If you plan to eat at the malga, check that it is open and book ahead.",
+   "care": [
+    "Cows graze the Mondent pastures in summer: keep your dog on a short lead near the herd and give the animals room.",
+    "The white road is used by the malga’s vehicles: keep your dog close when one comes."
+   ]
+  },
+  "it": {
+   "summary": "Una salita dai Masi di Zora sopra Pracorno lungo la strada bianca tra i pascoli fino a Malga Mondent Alta, malga con caseificio e vista sulle Dolomiti di Brenta. Ritorno per la stessa via.",
+   "tips": "Parcheggia ai Masi di Zora sopra Pracorno. Se vuoi mangiare in malga, verifica che sia aperta e prenota.",
+   "care": [
+    "D’estate le vacche pascolano a Mondent: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali.",
+    "La strada bianca è percorsa dai mezzi della malga: tieni il cane vicino quando ne arriva uno."
+   ]
+  }
+ },
+ "valdisole-malga-presson-bassa": {
+  "en": {
+   "summary": "A long, shaded climb from the Venetian sawmill at Dimaro up the wild Val Meledrio past the Cascata del Pison to Malga Presson Bassa. Come back the same way.",
+   "tips": "Park by the Segheria Veneziana at Dimaro. A shaded walk for a warm day."
+  },
+  "it": {
+   "summary": "Una lunga salita all’ombra dalla Segheria Veneziana di Dimaro su per la selvaggia Val Meledrio oltre la Cascata del Pison fino a Malga Presson Bassa. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino alla Segheria Veneziana di Dimaro. Una passeggiata all’ombra per le giornate calde."
+  }
+ },
+ "valdisole-malga-stableti": {
+  "en": {
+   "summary": "A shaded climb from Rabbi Bagni on a forest road along the Ragaiolo stream to Malga Stableti, a traditional dairy alp on the edge of the Stelvio National Park. Come back the same way.",
+   "tips": "Park near the Terme di Rabbi, or in July and August at Plazze dei Forni and walk along the Rabbies to the start. The suspension bridge over the Cascate del Ragaiolo is worth the short detour on the way back.",
+   "care": [
+    "The walk follows the edge of the Stelvio National Park, where dogs are allowed only on a lead and only on roads and paths. Keep your dog on the lead and on the road.",
+    "Cows graze around Malga Stableti, and the malga keeps pigs, hens and ponies: keep your dog on a short lead near the animals.",
+    "Vehicles with a permit drive up to the malga: keep your dog close on the forest road."
+   ]
+  },
+  "it": {
+   "summary": "Una salita all’ombra da Rabbi Bagni su strada forestale lungo il torrente Ragaiolo fino a Malga Stableti, malga tradizionale ai margini del Parco Nazionale dello Stelvio. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino alle Terme di Rabbi, oppure a luglio e agosto alle Plazze dei Forni e prosegui a piedi lungo il Rabbies fino alla partenza. Al ritorno vale la breve deviazione al ponte sospeso sulle Cascate del Ragaiolo.",
+   "care": [
+    "Il percorso segue il margine del Parco Nazionale dello Stelvio, dove i cani sono ammessi solo al guinzaglio e solo su strade e sentieri. Tieni il cane al guinzaglio e sulla strada.",
+    "Intorno a Malga Stableti pascolano le vacche, e la malga ha maiali, galline e pony: tieni il cane al guinzaglio corto vicino agli animali.",
+    "I mezzi con permesso salgono fino alla malga: tieni il cane vicino sulla strada forestale."
+   ]
+  }
+ },
+ "valdisole-malga-tremenesca": {
+  "en": {
+   "summary": "A climb from the Fontanon car park above Rabbi Bagni past Malga Tremenesca Bassa and up through the wood to Malga Tremenesca, a balcony over the Val di Rabbi. Come back the same way.",
+   "tips": "Start at the Fontanon car park above Rabbi Bagni. From late June to early September the valley road is closed to cars. Take the Stelviobus Rabbi shuttle to the Fontanon stop, or add about an hour’s walk each way from Rabbi Bagni.",
+   "care": [
+    "Cows graze the Tremenesca pastures in summer: keep your dog on a short lead near the herd and give the animals room.",
+    "The upper part crosses open pasture at about 2,000 m: carry water and turn back if a storm builds.",
+    "From late June to early September cars cannot reach the Fontanon car park: plan the shuttle or the hour’s walk up from Rabbi Bagni."
+   ]
+  },
+  "it": {
+   "summary": "Una salita dal parcheggio del Fontanon sopra Rabbi Bagni oltre Malga Tremenesca Bassa e su nel bosco fino a Malga Tremenesca, balcone sulla Val di Rabbi. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio del Fontanon sopra Rabbi Bagni. Da fine giugno a inizio settembre la strada della valle è chiusa alle auto. Prendi il bus navetta Stelviobus Rabbi fino alla fermata Fontanon, oppure aggiungi circa un’ora a piedi per tratta da Rabbi Bagni.",
+   "care": [
+    "D’estate le mucche pascolano a Tremenesca: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali.",
+    "La parte alta attraversa pascoli aperti a circa 2000 m: porta acqua e torna indietro se si prepara un temporale.",
+    "Da fine giugno a inizio settembre le auto non possono raggiungere il parcheggio del Fontanon: organizzati con la navetta o con l’ora di cammino da Rabbi Bagni."
+   ]
+  }
+ },
+ "valdisole-ortise-malga-pozze": {
+  "en": {
+   "summary": "A climb from the road end above Ortisè up the Rio Pozze valley and across the open pastures under Cima Vegaia to Malga Pozze, a balcony over the Presanella. Come back the same way.",
+   "tips": "Drive up through Ortisè to the no-through-traffic sign at the Pozze/Bronzolo fork. The upper half is open: go on a clear, cool day for the view of the Presanella.",
+   "care": [
+    "Above the Baita Pozze the road crosses open alpine pasture: carry water and sun cover for your dog, and turn back if a storm builds.",
+    "Cows graze the Pozze pastures in summer: keep your dog on a short lead near the herd and give the animals room."
+   ]
+  },
+  "it": {
+   "summary": "Una salita dalla fine della strada sopra Ortisè su per la valle del Rio Pozze e tra i pascoli aperti sotto Cima Vegaia fino a Malga Pozze, balcone sulla Presanella. Ritorno per la stessa via.",
+   "tips": "Sali in auto oltre Ortisè fino al divieto di transito al bivio Pozze/Bronzolo. La metà alta è aperta: scegli una giornata limpida e fresca per la vista sulla Presanella.",
+   "care": [
+    "Sopra la Baita Pozze la strada attraversa pascoli alpini aperti: porta acqua e protezione dal sole per il cane, e torna indietro se si prepara un temporale.",
+    "D’estate le vacche pascolano a Pozze: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali."
+   ]
+  }
+ },
  "valdobbiadene-osmcai-1011-malga-mariech": {
   "en": {
    "summary": "A loop from Malga Mariech through woods and clearings.",
@@ -3147,6 +4307,26 @@
     "D’estate possono pascolare mucche intorno alla Malga Mariech: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "vallagarina-lila-magia-del-bosco": {
+  "en": {
+   "summary": "A short shaded path at Calliano up the Rio Cavallo, past Lila’s story panels and land-art pieces, to the Zambel waterfall. Come back the same way.",
+   "tips": "Park by the covered tennis courts at the playground in Calliano. Good for children, and a cool, shaded walk on hot days."
+  },
+  "it": {
+   "summary": "Un breve sentiero all’ombra a Calliano lungo il Rio Cavallo, tra i pannelli con la storia di Lila e le opere di land art, fino alla cascata del Zambel. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino ai campi da tennis coperti al parco giochi di Calliano. Adatto ai bambini, ed è una passeggiata fresca e ombreggiata nelle giornate calde."
+  }
+ },
+ "vallarsa-arlanch-riva": {
+  "en": {
+   "summary": "An easy walk in the upper Vallarsa from the stone hamlet of Arlanch up through meadows past the Lago della Busa to Riva di Vallarsa. Come back the same way.",
+   "tips": "Start in Arlanch. The Museo della Civiltà Contadina in Riva di Vallarsa is at the turning point."
+  },
+  "it": {
+   "summary": "Una passeggiata facile nell’alta Vallarsa dalla frazione in pietra di Arlanch su tra i prati oltre il Lago della Busa fino a Riva di Vallarsa. Ritorno per la stessa via.",
+   "tips": "Parti da Arlanch. Al punto di arrivo, a Riva di Vallarsa, c’è il Museo della Civiltà Contadina."
   }
  },
  "vallarsa-sat-e117-passo-buole": {
@@ -3249,6 +4429,16 @@
    ]
   }
  },
+ "vallarsa-sentiero-degli-animali": {
+  "en": {
+   "summary": "A short family loop in the wood above Parrocchia in the Vallarsa, round a path lined with wooden animal sculptures.",
+   "tips": "Start opposite the Albergo Aurora in Parrocchia. A good short walk with children."
+  },
+  "it": {
+   "summary": "Un breve anello per famiglie nel bosco sopra Parrocchia in Vallarsa, su un sentiero con sculture di animali in legno.",
+   "tips": "Parti di fronte all’Albergo Aurora a Parrocchia. Una bella passeggiata breve da fare con i bambini."
+  }
+ },
  "valle-di-cadore-osmcai-251-rifugio-antelao": {
   "en": {
    "summary": "A climb through woods and clearings to a mountain hut, Rifugio Antelao. Come back the same way.",
@@ -3268,6 +4458,62 @@
    "care": [
     "Circa 2,9 km sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "valsugana-laghetto-delle-prese": {
+  "en": {
+   "summary": "A short loop from the Pozze above Roncegno up through the meadows to the little emerald Laghetto delle Prese and back down by forest road.",
+   "tips": "Park at the Pozze above Roncegno Terme. Bring binoculars for the view from the belvedere.",
+   "care": [
+    "About 1.1 km of the way back follows the asphalt mountain road to the Pozze: keep your dog on a short lead there.",
+    "Cows may graze the meadows round the Pozze in summer: keep your dog on a short lead near them."
+   ]
+  },
+  "it": {
+   "summary": "Un breve giro dalle Pozze sopra Roncegno su tra i prati fino al piccolo smeraldo del Laghetto delle Prese e ritorno in discesa per strada forestale.",
+   "tips": "Parcheggia alle Pozze sopra Roncegno Terme. Porta un cannocchiale per la vista dal belvedere.",
+   "care": [
+    "Circa 1,1 km del ritorno segue la strada di montagna asfaltata fino alle Pozze: lì tieni il cane al guinzaglio corto.",
+    "D’estate le mucche possono pascolare sui prati intorno alle Pozze: vicino a loro tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "valsugana-vetriolo-malga-masi": {
+  "en": {
+   "summary": "An easy walk from Vetriolo Terme above Levico up a gentle forest road through thick woods, on path E309 and the European path E5, to the Malga Masi. Come back the same way.",
+   "tips": "Start at Vetriolo Terme above Levico. An easy, shady forest road for a warm day.",
+   "care": [
+    "The start is on the SP11 at Vetriolo Terme: keep your dog on a short lead there and while you cross.",
+    "Forestry and farm vehicles may use the forest road: keep your dog close and step aside when one comes.",
+    "Cows may graze at the Malga Masi in summer: keep your dog on a short lead near them."
+   ]
+  },
+  "it": {
+   "summary": "Una facile escursione da Vetriolo Terme sopra Levico su una dolce strada forestale tra boschi fitti, sul sentiero E309 e sul sentiero europeo E5, fino a Malga Masi. Ritorno per la stessa via.",
+   "tips": "Parti da Vetriolo Terme sopra Levico. Una strada forestale facile e ombreggiata per una giornata calda.",
+   "care": [
+    "La partenza è sulla SP11 a Vetriolo Terme: lì e mentre attraversi tieni il cane al guinzaglio corto.",
+    "Sulla strada forestale possono passare mezzi forestali e agricoli: tieni il cane vicino e fatti da parte quando ne arriva uno.",
+    "D’estate a Malga Masi possono pascolare le vacche: vicino a loro tieni il cane al guinzaglio corto."
+   ]
+  }
+ },
+ "veneto-asiago-rifugio-larici-cai-825": {
+  "en": {
+   "summary": "A short path from the Rifugio Larici across the Pontarina pastures and a larch wood to Bocchetta Larici on the ridge of the Asiago plateau. Come back the same way.",
+   "tips": "Start at the Rifugio Larici. Go quietly through the larch wood to see the roe deer.",
+   "care": [
+    "The whole path is mountain path, short but steady: wear proper boots and keep your dog close on the way down.",
+    "Cows graze on the Pontarina pastures in summer and roe deer feed in the clearings: keep your dog on the lead."
+   ]
+  },
+  "it": {
+   "summary": "Un breve sentiero dal Rifugio Larici attraverso i pascoli della Pontarina e un bosco di larici fino alla Bocchetta Larici sulla cresta dell’Altopiano di Asiago. Ritorno per la stessa via.",
+   "tips": "Parti dal Rifugio Larici. Attraversa il lariceto in silenzio per vedere i caprioli.",
+   "care": [
+    "Tutto il sentiero è sentiero di montagna, breve ma costante: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "D’estate le mucche pascolano sulla Pontarina e i caprioli si nutrono nelle radure: tieni il cane al guinzaglio."
    ]
   }
  },
@@ -3294,6 +4540,42 @@
     "Circa 160 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "vigolana-anza-rossa": {
+  "en": {
+   "summary": "A short loop from Campregheri on the Altopiano della Vigolana to the Anza Rossa viewpoint over the Lago di Caldonazzo and the medieval Torre dei Sicconi.",
+   "tips": "Park where the houses of Campregheri begin. Bring a camera for the view over the Lago di Caldonazzo.",
+   "care": [
+    "The woods here were damaged by the Vaia storm of 2018: follow the signs on the ground for any change of route or danger area.",
+    "The Croz dell’Anza Rossa is a viewpoint on the edge of the slope over the Valsugana: keep your dog close and on its lead there."
+   ]
+  },
+  "it": {
+   "summary": "Un breve anello da Campregheri sull’Altopiano della Vigolana al belvedere dell’Anza Rossa sul lago di Caldonazzo e alla medievale Torre dei Sicconi.",
+   "tips": "Parcheggia all’inizio dell’abitato di Campregheri. Non dimenticare la macchina fotografica per la vista sul lago di Caldonazzo.",
+   "care": [
+    "I boschi della zona sono stati danneggiati dalla tempesta Vaia del 2018: segui i cartelli sul posto per eventuali variazioni di percorso o aree pericolose.",
+    "Il Croz dell’Anza Rossa è un belvedere sul bordo del pendio verso la Valsugana: lì tieni il cane vicino e al guinzaglio."
+   ]
+  }
+ },
+ "vigolana-torrente-centa": {
+  "en": {
+   "summary": "An easy walk along the Torrente Centa below the Altopiano della Vigolana, past old mill ruins and the Valampach waterfall to the flat above the Po Alt weir. Come back the same way.",
+   "tips": "Park at the Speck Stube in località Conci. Low and sheltered, good in every season; children like the sand by the stream and the playground on the way back.",
+   "care": [
+    "Beyond the gravel flat above the Po Alt the path has been washed out by the stream: turn there and don’t try to go on.",
+    "The track follows the Torrente Centa past weirs and waterfalls: keep your dog away from the edges and out of the stream when the water is high."
+   ]
+  },
+  "it": {
+   "summary": "Una passeggiata facile lungo il Torrente Centa sotto l’Altopiano della Vigolana, tra ruderi di antichi mulini e la cascata del Valampach fino al pianoro sopra la briglia del Po Alt. Ritorno per la stessa via.",
+   "tips": "Parcheggia alla Speck Stube in località Conci. Basso e riparato, bello in ogni stagione; al ritorno i bambini si fermano volentieri a giocare con la sabbia o nel parco giochi.",
+   "care": [
+    "Oltre il pianoro di ghiaia sopra il Po Alt il sentiero è stato rovinato dal torrente: torna indietro lì e non proseguire.",
+    "Il percorso segue il Torrente Centa tra briglie e cascate: tieni il cane lontano dai bordi e fuori dal torrente quando l’acqua è alta."
    ]
   }
  },
@@ -3375,6 +4657,16 @@
     "D’estate possono pascolare mucche intorno alla Malga Luna: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
    ]
+  }
+ },
+ "zoldo-casera-la-grava-spiz-zuel": {
+  "en": {
+   "summary": "A cobbled First World War military road from Casera della Grava above the Val di Goima to the Spiz Zuel, a balcony over the Civetta and the Pelmo. Come back the same way.",
+   "tips": "Start at Casera della Grava. Bring a torch if you want to look into the posts from the entrance."
+  },
+  "it": {
+   "summary": "Una strada militare acciottolata della Grande Guerra da Casera della Grava sopra la Val di Goima fino allo Spiz Zuel, balcone sul Civetta e sul Pelmo. Ritorno per la stessa via.",
+   "tips": "Parti da Casera della Grava. Porta una torcia se vuoi guardare nelle postazioni dall’ingresso."
   }
  }
 }

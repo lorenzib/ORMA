@@ -803,6 +803,96 @@
    ]
   }
  },
+ "veneto-asiago-monte-zebio-cai-832": {
+  "en": {
+   "summary": "A loop on the Asiago plateau from the Croce di Sant’Antonio past the Mina di Scalambron and the open-air Great War museum over Monte Zebio. You come back by Malga Zebio.",
+   "tips": "Start at the Croce di Sant’Antonio. A short detour climbs to the Crocetta dello Zebio and the best part of the open-air museum.",
+   "care": [
+    "About 2.7 km is mountain path round the summit: wear proper boots and watch your dog’s footing on roots and stones.",
+    "Keep out of the wartime tunnels and the mine crater, and keep your dog close among the trenches.",
+    "Cows graze around Malga Zebio in summer: keep your dog on the lead and give the herd room."
+   ]
+  },
+  "it": {
+   "summary": "Un anello sull’Altopiano di Asiago dalla Croce di Sant’Antonio oltre la Mina di Scalambron e il museo all’aperto della Grande Guerra sul Monte Zebio. Torni per Malga Zebio.",
+   "tips": "Parti dalla Croce di Sant’Antonio. Una breve deviazione sale alla Crocetta dello Zebio e alla parte più suggestiva del museo all’aperto.",
+   "care": [
+    "Circa 2,7 km sono sentiero di montagna attorno alla cima: usa scarponi adatti e fai attenzione all’appoggio del cane su radici e sassi.",
+    "Non entrare nelle gallerie di guerra e nel cratere della mina, e tieni il cane vicino tra le trincee.",
+    "D’estate le mucche pascolano attorno a Malga Zebio: tieni il cane al guinzaglio e lascia spazio alla mandria."
+   ]
+  }
+ },
+ "veneto-percorso-7-santantonio-zauna-tisati": {
+  "en": {
+   "summary": "A half-day loop from Sant’Antonio del Pasubio through the stone hamlets of Bariola, Zauna, Lauga and Tisati, on woodland paths and tracks with views of the Pasubio.",
+   "tips": "Start at the square on Via Monte Pasubio in Sant’Antonio. Early morning or late afternoon light is best and avoids the heat; the farm restaurants in the area may be open."
+  },
+  "it": {
+   "summary": "Un anello di mezza giornata da Sant’Antonio del Pasubio tra le contrade in pietra di Bariola, Zauna, Lauga e Tisati, su sentieri nel bosco e carrarecce con vista sul Pasubio.",
+   "tips": "Parti dal piazzale di via Monte Pasubio a Sant’Antonio. La luce del mattino presto o del tardo pomeriggio è la più bella ed evita il caldo; in zona possono essere aperti ristoranti e agriturismi."
+  }
+ },
+ "veneto-sentiero-del-sentinello": {
+  "en": {
+   "summary": "A Great War mule track from Contrà Retassene above Recoaro Terme, past caverns and gun posts to the top of the Sentinello on the Monte Civillina ridge. Come back the same way.",
+   "tips": "Start at Contrà Retassene. Start early in summer; binoculars are worth bringing for the view from the top."
+  },
+  "it": {
+   "summary": "Una mulattiera della Grande Guerra da Contrà Retassene sopra Recoaro Terme, oltre caverne e postazioni fino alla cima del Sentinello sul crinale del Monte Civillina. Ritorno per la stessa via.",
+   "tips": "Parti da Contrà Retassene. D’estate parti presto; vale la pena portare un binocolo per la vista dalla cima."
+  }
+ },
+ "veneto-sentiero-della-lora": {
+  "en": {
+   "summary": "A panoramic path from the Rifugio Cesare Battisti above Recoaro Terme, in zigzags through the wood and the mountain pines up to the Passo della Lora on the Carega chain. Come back the same way.",
+   "tips": "Start at the Rifugio Cesare Battisti at La Gazza. Check the hut’s opening days before you go."
+  },
+  "it": {
+   "summary": "Un sentiero panoramico dal Rifugio Cesare Battisti sopra Recoaro Terme, a tornanti nel bosco e tra i mughi fino al Passo della Lora sulla catena del Carega. Ritorno per la stessa via.",
+   "tips": "Parti dal Rifugio Cesare Battisti alla Gazza. Verifica i giorni di apertura del rifugio prima di partire."
+  }
+ },
+ "veneto-strada-tagliafuoco": {
+  "en": {
+   "summary": "An old firebreak track through the woods of Monte Summano from the sanctuary of the Madonna dell’Angelo above Piovene Rocchette to the Via Crucis of the Summano. Come back the same way.",
+   "tips": "Start at the Madonna dell’Angelo. Start early in summer; the walk is good in every month the track is clear."
+  },
+  "it": {
+   "summary": "Un’antica strada tagliafuoco nei boschi del Monte Summano dal santuario della Madonna dell’Angelo sopra Piovene Rocchette alla Via Crucis del Summano. Ritorno per la stessa via.",
+   "tips": "Parti dalla Madonna dell’Angelo. D’estate parti presto; il percorso è bello in ogni mese in cui la strada è sgombra."
+  }
+ },
+ "veneto-tre-croci-lovati-malga-prat-cai-212": {
+  "en": {
+   "summary": "A steep woodland path from the hamlet of Lovati above Campodalbero across the torrent and up the Vaio Fontana Fredda to the paths above Malga Prat. Come back the same way.",
+   "tips": "Start at Lovati above Campodalbero. Poles help on the steep descent.",
+   "care": [
+    "About 3.2 km is steep mountain path: wear proper boots and keep your dog close on the way down.",
+    "The path crosses the torrent below Lovati: after heavy rain the crossing can be wet and slippery.",
+    "Keep away from the edge of the old quarry with your dog."
+   ]
+  },
+  "it": {
+   "summary": "Un ripido sentiero nel bosco dalla contrada Lovati sopra Campodalbero oltre il torrente e su per il Vaio Fontana Fredda fino ai sentieri sopra Malga Prat. Ritorno per la stessa via.",
+   "tips": "Parti da Lovati sopra Campodalbero. I bastoncini aiutano nella ripida discesa.",
+   "care": [
+    "Circa 3,2 km sono ripido sentiero di montagna: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "Il sentiero attraversa il torrente sotto Lovati: dopo forti piogge il guado può essere bagnato e scivoloso.",
+    "Stai lontano con il cane dal bordo della vecchia cava."
+   ]
+  }
+ },
+ "veneto-val-brazome-cai-444": {
+  "en": {
+   "summary": "A wild path from Bosco di Tretto above Schio up the narrow Val Brazome past the ruins of Malga Brazome to Passo Campedello on the Novegno. Come back the same way.",
+   "tips": "Start at Bosco di Tretto. Poles help on the descent; the Novegno huts sometimes serve lunch."
+  },
+  "it": {
+   "summary": "Un sentiero selvaggio dal Bosco di Tretto sopra Schio su per la stretta Val Brazome, oltre i ruderi di Malga Brazome, fino al Passo Campedello sul Novegno. Ritorno per la stessa via.",
+   "tips": "Parti dal Bosco di Tretto. I bastoncini aiutano in discesa; le malghe del Novegno a volte servono il pranzo."
+  }
+ },
  "verona-osmcai-268-contrada-maso": {
   "en": {
    "summary": "A walk through woods and clearings to Contrada Maso. Come back the same way.",

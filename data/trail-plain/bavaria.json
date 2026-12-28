@@ -123,6 +123,26 @@
    ]
   }
  },
+ "kreuth-koenigsalm": {
+  "en": {
+   "summary": "A quiet round from Siebenhütten near Wildbad Kreuth through the mountain forest to the ducal Geißalm and Königsalm, and back along the Weißach.",
+   "tips": "Start at the Siebenhütten/Gernberg car park near Wildbad Kreuth (bus stop Gernberg bridge). Best from spring to autumn, while the Königsalm is open; the ducal fish farm and the Altes Bad inn are near the end.",
+   "care": [
+    "Paths 615 and 615a are mountain paths for much of the way, narrow and rooty in places, and it crosses the stream in the Klammgraben. Keep your dog close, and take care when it is wet.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away. The Duchess Helene in Bayern’s horses also graze round the Königsalm.",
+    "The forest road down from the Königsalm is the alm’s access road: the odd vehicle may come by."
+   ]
+  },
+  "it": {
+   "summary": "Un giro tranquillo da Siebenhütten, vicino a Wildbad Kreuth, nel bosco di montagna fino alle malghe ducali Geißalm e Königsalm, e ritorno lungo la Weißach.",
+   "tips": "Parti dal parcheggio Siebenhütten/Gernberg vicino a Wildbad Kreuth (fermata ponte di Gernberg). Al meglio dalla primavera all’autunno, quando la Königsalm è aperta; la pescheria ducale e la locanda Altes Bad sono vicino all’arrivo.",
+   "care": [
+    "I sentieri 615 e 615a sono per buona parte sentieri di montagna, stretti e con radici in alcuni punti, e attraversano il torrente nel Klammgraben. Tieni il cane vicino e fai attenzione col bagnato.",
+    "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati. Intorno alla Königsalm pascolano anche i cavalli della duchessa Helene in Baviera.",
+    "La strada forestale che scende dalla Königsalm è l’accesso alla malga: può passare qualche veicolo."
+   ]
+  }
+ },
  "oberaudorf-path-5c-wildbarren": {
   "en": {
    "summary": "A climb through the woods to Wildbarren. Come back the same way.",
@@ -354,6 +374,34 @@
     "Circa 2,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
     "D’estate possono pascolare mucche intorno a Wimmeralm e a Seitenalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+   ]
+  }
+ },
+ "spitzingsee-stuempfling": {
+  "en": {
+   "summary": "A short summit walk from the Spitzingsee past the Firstalmen to the Stümpfling viewpoint. Come back the same way.",
+   "tips": "Start at the Kurvenlift car park at the Spitzingsee. Lovely at sunrise or sunset: bring a torch."
+  },
+  "it": {
+   "summary": "Una breve escursione in vetta dallo Spitzingsee oltre le Firstalmen fino al belvedere dello Stümpfling. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio del Kurvenlift allo Spitzingsee. Bellissima all’alba o al tramonto: porta una torcia."
+  }
+ },
+ "winter-fischbachau-tregleralm": {
+  "en": {
+   "summary": "A short, steady walk from Hundham up a broad cleared track to the Tregleralm and its terrace over the Alpine foothills. Come back the same way.",
+   "tips": "Start at the walkers’ car park at Hundham (bus 352 to Fischhausen-Neuhaus). A cleared winter walk; good boots help on icy days.",
+   "care": [
+    "The track is the alm’s access road: the odd vehicle may come by, so keep your dog close.",
+    "The track can be icy in winter even when cleared: wear good boots, and take care on the way down."
+   ]
+  },
+  "it": {
+   "summary": "Una breve salita regolare da Hundham su un’ampia strada sgomberata fino alla Tregleralm e alla sua terrazza sulle Prealpi. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio escursionistico di Hundham (autobus 352 fino a Fischhausen-Neuhaus). Una camminata invernale su sentiero sgomberato; nei giorni di ghiaccio servono buoni scarponi.",
+   "care": [
+    "La strada è l’accesso alla malga: può passare qualche veicolo, quindi tieni il cane vicino.",
+    "D’inverno la strada può essere ghiacciata anche se sgomberata: metti buoni scarponi e fai attenzione in discesa."
    ]
   }
  }
