@@ -928,7 +928,6 @@
     ['Rosia', 43.2464, 11.2244, 'Montagnola Senese', 'apennines', 'siena'],
     ['Monteriggioni', 43.3897, 11.2235, 'Montagnola Senese', 'apennines', 'siena'],
     ['Siena', 43.3186, 11.3306, 'Montagnola Senese', 'apennines', 'siena'],
-    ['San Quirico d’Orcia', 43.0580, 11.6060, 'Val d’Orcia', 'apennines', 'siena'],
     ['San Pancrazio (Cavriglia)', 43.5312, 11.4539, 'Chianti', 'apennines', 'arezzo'],
     ['Badia a Coltibuono (Gaiole in Chianti)', 43.4946, 11.4504, 'Chianti', 'apennines', 'siena'],
     ['Radda in Chianti', 43.4870, 11.3740, 'Chianti', 'apennines', 'siena'],

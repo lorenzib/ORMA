@@ -20,7 +20,7 @@ module.exports = {
   at: '2026-12-28T18:00:00.000Z',
   source: {
     portal: 'the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes)',
-    publisher: 'Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): Fiesole, the Chianti, the Val d’Orcia, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap',
+    publisher: 'Waymarked paths of the Tuscan hills (Rete Escursionistica Toscana): the Chianti, Monte Pisano and the hills above Pescia, as mapped on OpenStreetMap',
     operator: 'Club Alpino Italiano (CAI), Tuscan sections',
     authority: 'the CAI sections and communes that number and waymark the Tuscan paths (Rete Escursionistica Toscana)',
     tag: 'waymarked path',

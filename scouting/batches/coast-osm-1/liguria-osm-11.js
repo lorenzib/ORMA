@@ -20,7 +20,7 @@ module.exports = {
   at: '2026-12-28T18:00:00.000Z',
   source: {
     portal: 'the waymarked path network kept by the CAI, the FIE and the other groups that keep the Ligurian path network (Rete Escursionistica Ligure) (OpenStreetMap waymarked routes)',
-    publisher: 'Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Genoa, Noli and Finale and the Val Neva, as mapped on OpenStreetMap',
+    publisher: 'Waymarked paths of the Rete Escursionistica Ligure: the hills above Lerici, Casarza Ligure, Genoa and Finale and the Val Neva, as mapped on OpenStreetMap',
     operator: 'Rete Escursionistica Ligure (Regione Liguria)',
     authority: 'the CAI, FIE and UCAM groups that number and waymark the paths of the Rete Escursionistica Ligure',
     tag: 'waymarked path',

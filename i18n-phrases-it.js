@@ -1355,7 +1355,6 @@ window.ORMA_PHRASES_IT = {
   "Monte Morello – Florentine hills": "Monte Morello – Colline fiorentine",
   "Montagnola Senese": "Montagnola Senese",
   "Monte Pisano": "Monte Pisano",
-  "Val d’Orcia": "Val d’Orcia",
   "Chianti": "Chianti",
   "Gulf of La Spezia": "Golfo della Spezia",
   "Hall-Wattens – Absam and the Halltal": "Hall-Wattens – Absam e l’Halltal",

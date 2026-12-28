@@ -80,11 +80,6 @@
   "name": "Barcola to Redarca"
  },
  {
-  "id": "liguria-osm-la-serra-sella-monte-rocchetta",
-  "rel": 4578409,
-  "name": "La Serra to Sella Monte Rocchetta"
- },
- {
   "id": "liguria-osm-casarza-ligure-venino",
   "rel": 6816633,
   "name": "Casarza Ligure to Venino"
@@ -105,16 +100,6 @@
   "name": "Ponte Cornei to San Lorenzino"
  },
  {
-  "id": "liguria-osm-noli-capo-noli",
-  "rel": 7578908,
-  "name": "Noli to Capo Noli"
- },
- {
-  "id": "tuscany-osm-salviatino-monte-ceceri",
-  "rel": 8039627,
-  "name": "Salviatino to Monte Ceceri"
- },
- {
   "id": "tuscany-osm-lamole-san-michele",
   "rel": 2553510,
   "name": "Lamole to San Michele"
@@ -133,11 +118,6 @@
   "id": "tuscany-osm-badia-a-coltibuono-san-donato-in-perano",
   "rel": 18827646,
   "name": "Badia a Coltibuono to San Donato in Perano"
- },
- {
-  "id": "tuscany-osm-bagno-vignoni-san-quirico-d-orcia",
-  "rel": 6206105,
-  "name": "Bagno Vignoni to San Quirico d’Orcia"
  },
  {
   "id": "tuscany-osm-san-giuliano-terme-loop",
