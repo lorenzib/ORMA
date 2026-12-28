@@ -3,8 +3,8 @@
   "generatedAt": "2026-12-28T09:50:35.390Z",
   "regions": {
     "dolomites": {
-      "trailCount": 757,
-      "trails": "data/regions/dolomites-trails.js?v=a9f765227585",
+      "trailCount": 750,
+      "trails": "data/regions/dolomites-trails.js?v=5f1dd3a07940",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=37d0d38f2aec",
@@ -770,8 +770,8 @@
       "optional": []
     },
     "savoy": {
-      "trailCount": 320,
-      "trails": "data/regions/savoy-trails.js?v=79a2527fcb3c",
+      "trailCount": 318,
+      "trails": "data/regions/savoy-trails.js?v=55d6e0ba4a03",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=f055019adcec",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=54bc2bc4ba7a",
@@ -2622,8 +2622,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 993,
-      "trails": "data/regions/piedmont-trails.js?v=f37afd4ef904",
+      "trailCount": 992,
+      "trails": "data/regions/piedmont-trails.js?v=913122815af7",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=9c4bece43de4",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=b4dc5cdb8adc",
@@ -3688,8 +3688,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 247,
-      "trails": "data/regions/liguria-trails.js?v=34a6ccfc9366",
+      "trailCount": 246,
+      "trails": "data/regions/liguria-trails.js?v=8ef65b881e62",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=fab05922f442",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=3ef0487272a9",
@@ -3945,8 +3945,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 191,
-      "trails": "data/regions/tyrol-trails.js?v=349dbf23857c",
+      "trailCount": 188,
+      "trails": "data/regions/tyrol-trails.js?v=4327f2831cae",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -4183,8 +4183,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 733,
-      "trails": "data/regions/apennines-trails.js?v=5d5e2702ed71",
+      "trailCount": 731,
+      "trails": "data/regions/apennines-trails.js?v=bfc51bd60783",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=929f7438872c",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=438d7944e044",
@@ -5223,8 +5223,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 189,
-      "trails": "data/regions/switzerland-trails.js?v=887377e84527",
+      "trailCount": 187,
+      "trails": "data/regions/switzerland-trails.js?v=144a65697d3b",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",

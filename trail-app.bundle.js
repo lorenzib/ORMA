@@ -25880,7 +25880,9 @@ function init(){
   if(window.DoloPawsRegions && typeof trails !== 'undefined') window.DoloPawsRegions.assign(trails);
   const trail = (typeof trails !== 'undefined') ? trails.find(x => x.id === trailId) : null;
 
-  if(!trail){
+  // A withdrawn walk (closed path, failed rule) is off the site: an old link or
+  // a saved one says so instead of leading somebody onto it.
+  if(!trail || trail.withdrawal){
     document.title = window.t('trail.notFound') + ' | ORMA';
     // The page body is .td2 since the redesign; this looked only for the old
     // .td-wrap, found nothing, and left an empty trail with live Start, Save
