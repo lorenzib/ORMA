@@ -41569,6 +41569,478 @@
       "quote": "362 · Calizzano – Calizzano · difficoltà T · 1.83 km · salita 140 m · tempo 0:35 · codice GSVA362A8PF",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "tuscany-osm-petrognano-monte-quercia-del-papa": {
+      "url": "https://www.openstreetmap.org/relation/5923243",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "06: Petrognano – Monte Quercia del Papa",
+      "quote": "06 · Petrognano – Monte Quercia del Papa · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "apuane-osm-monzone-alto-il-campaccio": {
+      "url": "https://www.openstreetmap.org/relation/7280834",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "194: Monzone Alto – Il Campaccio",
+      "quote": "194 · Monzone Alto – Il Campaccio · difficoltà E · 2.8 km · salita 632 m · codice LMSA1940",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "apuane-osm-torsana-foce-di-torsana": {
+      "url": "https://www.openstreetmap.org/relation/10548120",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "108: Torsana – Foce di Torsana",
+      "quote": "108 · Torsana – Foce di Torsana · difficoltà E · codice LMSN1080",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "thomatal-path-69-blochlkapelle": {
+      "url": "https://www.openstreetmap.org/relation/10100425",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gruben – Blöchlkapelle",
+      "quote": "TVB Thomatal · Weg 69 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-39-neusess-begoriach-runde": {
+      "url": "https://www.openstreetmap.org/relation/10108940",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Neuseß",
+      "quote": "TVB Mauterndorf · Weg 39 · Neuseß-Begöriach-Runde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-41-trogalm-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/13219289",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schizentrum",
+      "quote": "TVB Mauterndorf · Weg 41 · Trogalm-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-40-traning-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/13219290",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schizentrum",
+      "quote": "TVB Mauterndorf · Weg 40 · Traning-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "huttschlag-path-20a-rindereben-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/13234310",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hüttschlag",
+      "quote": "Tourismusverband Großarltal · Weg 20a · Rindereben-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "muhlbach-am-hochkonig-path-knigsweg-konigsweg": {
+      "url": "https://www.openstreetmap.org/relation/17648470",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mühlbach am Hochkönig",
+      "quote": "Salzburger Land Tourismus · Weg Königsweg · Königsweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-gilgen-path-17-steinklufte": {
+      "url": "https://www.openstreetmap.org/relation/17931868",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mozartplatz",
+      "quote": "Wolfgangsee Tourismus · Weg 17 · Steinklüfte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "grossarl-path-65b-saukaralm": {
+      "url": "https://www.openstreetmap.org/relation/1842879",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Saukaralmweg – Saukaralm",
+      "quote": "TVB Großarltal · Weg 65b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "grossarl-path-16-waldhof": {
+      "url": "https://www.openstreetmap.org/relation/1850441",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Großarl – Waldhof",
+      "quote": "TVB Großarl · Weg 16 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "goldegg-path-3-hohenrundweg-um-goldegg": {
+      "url": "https://www.openstreetmap.org/relation/1855451",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hofmark",
+      "quote": "TVB Goldegg · Weg 3 · Höhenrundweg um Goldegg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "goldegg-path-5-oberhofrundweg": {
+      "url": "https://www.openstreetmap.org/relation/1855453",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hofmark",
+      "quote": "TVB Goldegg · Weg 5 · Oberhofrundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "werfenweng-path-52a-steinberghof": {
+      "url": "https://www.openstreetmap.org/relation/164249",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Werfenweng – Steinberghof",
+      "quote": "Tourismusverband Werfenweng · Weg 52a ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-23b-kinderalm": {
+      "url": "https://www.openstreetmap.org/relation/1880167",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Landesklinik St. Veit – Kinderalm",
+      "quote": "TVB St. Veit - Schwarzach · Weg 23b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-23c-hochglockerweg": {
+      "url": "https://www.openstreetmap.org/relation/1895287",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pichl – Hochglockerweg",
+      "quote": "TVB St. Veit - Schwarzach · Weg 23c ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "goldegg-path-60-haus-eckinger": {
+      "url": "https://www.openstreetmap.org/relation/1895517",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Stegfeld – Haus Eckinger",
+      "quote": "TVB Goldegg · Weg 60 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-22a-larchenwaldrundweg": {
+      "url": "https://www.openstreetmap.org/relation/1895518",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wimm",
+      "quote": "TVB St. Veit - Schwarzach · Weg 22a · Lärchenwaldrundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-43-oberuntersberg": {
+      "url": "https://www.openstreetmap.org/relation/1903224",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Niederuntersberg – Oberuntersberg",
+      "quote": "TVB St. Veit - Schwarzach · Weg 43 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "huttschlag-path-naturkundlicherlehrweg-schodersee": {
+      "url": "https://www.openstreetmap.org/relation/1958329",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Talwirt – Schödersee",
+      "quote": "Nationalpark Hohe Tauern · Weg Naturkundlicher Lehrweg · Naturkundlicher Lehrweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "muhlbach-am-hochkonig-path-430-mitterfeldalm": {
+      "url": "https://www.openstreetmap.org/relation/2061534",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Arthurhaus – Mitterfeldalm",
+      "quote": "DAV · Weg 430 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "muhlbach-am-hochkonig-path-77-karbachalm": {
+      "url": "https://www.openstreetmap.org/relation/2345180",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Dientalm – Karbachalm",
+      "quote": "TVB Hochkönig · Weg 77 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mariapfarr-path-37-kojetsattel": {
+      "url": "https://www.openstreetmap.org/relation/10088746",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schloss Moosham – Kojetsattel",
+      "quote": "TVB Mariapfarr · Weg 37 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "mauterndorf-path-38-rundweg-mitterberg": {
+      "url": "https://www.openstreetmap.org/relation/10090219",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sportplatz Mauterndorf",
+      "quote": "TVB Mauterndorf · Weg 38 · Rundweg Mitterberg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "sankt-veit-im-pongau-path-23d-hochglocker": {
+      "url": "https://www.openstreetmap.org/relation/1895288",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hubertuskapelle – Hochglocker",
+      "quote": "TVB St. Veit - Schwarzach · Weg 23d ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T16:00:00.000Z"
+    },
+    "swiss-ober-murtschen-from-merlen": {
+      "url": "https://www.openstreetmap.org/relation/943054",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Merlen – Ober Mürtschen",
+      "quote": "OpenStreetMap hiking route 943054 · from Merlen · to Ober Mürtschen · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-anzegg-from-luthern-bad": {
+      "url": "https://www.openstreetmap.org/relation/3589323",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Luthernbad - Änzegg",
+      "quote": "OpenStreetMap hiking route 3589323 · name Luthernbad - Änzegg · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-gmeinalp-from-holl": {
+      "url": "https://www.openstreetmap.org/relation/3808649",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Hapfig - Paradisli",
+      "quote": "OpenStreetMap hiking route 3808649 · name Hapfig - Paradisli · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-alphutte-tritt-from-grund": {
+      "url": "https://www.openstreetmap.org/relation/3914238",
+      "publisher": "Schwyzer Wanderwege, as mapped on OpenStreetMap",
+      "name": "Tritthütte - Cholstrasse",
+      "quote": "OpenStreetMap hiking route 3914238 · name Tritthütte - Cholstrasse · operator Schwyzer Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-wildspitz-from-halsegg": {
+      "url": "https://www.openstreetmap.org/relation/4835842",
+      "publisher": "Zuger Wanderwege, as mapped on OpenStreetMap",
+      "name": "Halsegg - Wildspitz",
+      "quote": "OpenStreetMap hiking route 4835842 · name Halsegg - Wildspitz · from Halsegg · to Wildspitz · operator Zuger Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-chanzelsagen-from-hubeli": {
+      "url": "https://www.openstreetmap.org/relation/6662205",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Chanzelsagen - Hübeli",
+      "quote": "OpenStreetMap hiking route 6662205 · name Chanzelsagen - Hübeli · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-menzberg-from-gutenegg": {
+      "url": "https://www.openstreetmap.org/relation/7326144",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Menzberg - Gutenegg",
+      "quote": "OpenStreetMap hiking route 7326144 · name Menzberg - Gutenegg · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-schwandi-from-rigi-staffel": {
+      "url": "https://www.openstreetmap.org/relation/7749519",
+      "publisher": "Schwyzer Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schwändi-Rigi Staffel",
+      "quote": "OpenStreetMap hiking route 7749519 · name Schwändi-Rigi Staffel · from Schwändi · to Rigi Staffel · operator Schwyzer Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-dachli-from-krabel": {
+      "url": "https://www.openstreetmap.org/relation/7750813",
+      "publisher": "Schwyzer Wanderwege, as mapped on OpenStreetMap",
+      "name": "Dächli-Kräbel",
+      "quote": "OpenStreetMap hiking route 7750813 · name Dächli-Kräbel · from Dächli · to Kräbel · operator Schwyzer Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-turliboden-from-moos": {
+      "url": "https://www.openstreetmap.org/relation/8300061",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Moos – Türliboden",
+      "quote": "OpenStreetMap hiking route 8300061 · from Moos · to Türliboden · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-hinter-saggberg-from-weiden": {
+      "url": "https://www.openstreetmap.org/relation/8300067",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Weiden – Hinter Saggberg",
+      "quote": "OpenStreetMap hiking route 8300067 · from Weiden · to Hinter Saggberg · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-plaun-sulla-sesa-from-alvaneu-dorf": {
+      "url": "https://www.openstreetmap.org/relation/8335237",
+      "publisher": "BAW Bündner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Alvaneu Dorf – Plaun sulla Sesa",
+      "quote": "OpenStreetMap hiking route 8335237 · from Alvaneu · to Plaun sulla Sesa · operator BAW Bündner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-landwasserviadukt-from-alvaneu-bad": {
+      "url": "https://www.openstreetmap.org/relation/8335331",
+      "publisher": "BAW Bündner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Alvaneu Bad – Landwasserviadukt",
+      "quote": "OpenStreetMap hiking route 8335331 · from Alvaneu Bad · to Landwasserviadukt · operator BAW Bündner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-zinols-from-surava": {
+      "url": "https://www.openstreetmap.org/relation/8336590",
+      "publisher": "BAW Bündner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Surava – Zinols",
+      "quote": "OpenStreetMap hiking route 8336590 · from Surava · to Zinols · operator BAW Bündner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-chraje-from-eigenthal": {
+      "url": "https://www.openstreetmap.org/relation/8601165",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Eigenthal - Chräje",
+      "quote": "OpenStreetMap hiking route 8601165 · name Eigenthal - Chräje · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-chlustalden-from-steppelbrucke": {
+      "url": "https://www.openstreetmap.org/relation/8611377",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Steppelbrücke – Chlüstalden",
+      "quote": "OpenStreetMap hiking route 8611377 · from Steppelbrücke · to Chlüstalden · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-chlustalden-from-richisau": {
+      "url": "https://www.openstreetmap.org/relation/8611438",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Richisau – Chlüstalden",
+      "quote": "OpenStreetMap hiking route 8611438 · from Richisau · to Chlüstalden · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-chreuelberg-from-mattlaui": {
+      "url": "https://www.openstreetmap.org/relation/8646879",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Mattlaui – Chreuelberg",
+      "quote": "OpenStreetMap hiking route 8646879 · from Mattlaui · to Chreuelberg · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-schwandi-from-matt": {
+      "url": "https://www.openstreetmap.org/relation/8646885",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Matt – Schwändi",
+      "quote": "OpenStreetMap hiking route 8646885 · from Matt Station · to Schwändi · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-gubel-from-brulaui": {
+      "url": "https://www.openstreetmap.org/relation/8682698",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Brulaui – Gubel",
+      "quote": "OpenStreetMap hiking route 8682698 · from Gubel · to Brulaui · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-schonboden-from-davos-wiesen": {
+      "url": "https://www.openstreetmap.org/relation/9594181",
+      "publisher": "BAW Bündner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Davos Wiesen – Schönboden",
+      "quote": "OpenStreetMap hiking route 9594181 · from Station Wiesen · to Schönboden · operator BAW Bündner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-leidboden-from-davos-wiesen": {
+      "url": "https://www.openstreetmap.org/relation/9594579",
+      "publisher": "BAW Bündner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Davos Wiesen – Leidboden",
+      "quote": "OpenStreetMap hiking route 9594579 · from Station Wiesen · to Leidboden · operator BAW Bündner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-obersee-and-nafels-berg-loop": {
+      "url": "https://www.openstreetmap.org/relation/9765379",
+      "publisher": "Wanderland Schweiz, as mapped on OpenStreetMap",
+      "name": "Ahornen-Rundweg",
+      "quote": "OpenStreetMap hiking route 9765379 · name Ahornen-Rundweg · from Obersee · to Obersee · operator Wanderland Schweiz",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-obstock-from-facht": {
+      "url": "https://www.openstreetmap.org/relation/11347294",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Facht – Obstock",
+      "quote": "OpenStreetMap hiking route 11347294 · from Facht · to Obstock · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-habergschwand-from-fronalp": {
+      "url": "https://www.openstreetmap.org/relation/11347309",
+      "publisher": "Wanderland Schweiz, as mapped on OpenStreetMap",
+      "name": "Schabziger Höhenweg",
+      "quote": "OpenStreetMap hiking route 11347309 · name Schabziger Höhenweg · from Filzbach, Habergschwänd · to Mollig, Oberruestel · operator Wanderland Schweiz",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-riom-from-lai-barnagn": {
+      "url": "https://www.openstreetmap.org/relation/11696942",
+      "publisher": "BAW, as mapped on OpenStreetMap",
+      "name": "Savognin Lai Barnagn - Riom",
+      "quote": "OpenStreetMap hiking route 11696942 · name Savognin Lai Barnagn - Riom · from Savognin Lai Barnagn · to Riom · operator BAW",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-bergli-unter-stafel-from-chnu": {
+      "url": "https://www.openstreetmap.org/relation/12345287",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Chnü – Bergli Unter Stafel",
+      "quote": "OpenStreetMap hiking route 12345287 · from Chnü · to Bergli Unter Stafel · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-euschblanggen-from-chnu": {
+      "url": "https://www.openstreetmap.org/relation/12345289",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Chnü – Euschblanggen",
+      "quote": "OpenStreetMap hiking route 12345289 · from Chnü · to Loch · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-altstafelruns-from-grund": {
+      "url": "https://www.openstreetmap.org/relation/12360191",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Grund – Altstafelruns",
+      "quote": "OpenStreetMap hiking route 12360191 · from Grund · to Altstafelrus · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-grappli-from-obersee": {
+      "url": "https://www.openstreetmap.org/relation/12427602",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Obersee – Grappli",
+      "quote": "OpenStreetMap hiking route 12427602 · from Obersee · to Grapplialp · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-huttenberge-from-walenguflen": {
+      "url": "https://www.openstreetmap.org/relation/12462101",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Walenguflen – Hüttenberge",
+      "quote": "OpenStreetMap hiking route 12462101 · from Walenguflen · to Hüttenberge · operator Verein Glarner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-crestasee-conn-and-caumasee-loop": {
+      "url": "https://www.openstreetmap.org/relation/17744576",
+      "publisher": "Wanderland Schweiz, as mapped on OpenStreetMap",
+      "name": "Senda quatter lags da Flem",
+      "quote": "OpenStreetMap hiking route 17744576 · name Senda quatter lags da Flem · from Flims · to Flims · operator Wanderland Schweiz",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-arosa-and-ochsenalp-loop": {
+      "url": "https://www.openstreetmap.org/relation/19714646",
+      "publisher": "Wanderland Schweiz, as mapped on OpenStreetMap",
+      "name": "Arosa-Ochsenalp Rundtour",
+      "quote": "OpenStreetMap hiking route 19714646 · name Arosa-Ochsenalp Rundtour · from Arosa, Bahnhof · to Arosa, Bahnhof · operator Wanderland Schweiz",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
     }
   }
 }

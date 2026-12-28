@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "thomatal-path-69-blochlkapelle",
+  "distanceKm": 6.4,
+  "ascentM": 183,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1079
+    },
+    {
+      "km": 0.5,
+      "elev": 1125
+    },
+    {
+      "km": 1,
+      "elev": 1143
+    },
+    {
+      "km": 1.5,
+      "elev": 1185
+    },
+    {
+      "km": 2,
+      "elev": 1203
+    },
+    {
+      "km": 2.5,
+      "elev": 1229
+    },
+    {
+      "km": 2.9,
+      "elev": 1248
+    },
+    {
+      "km": 3.2,
+      "elev": 1261
+    },
+    {
+      "km": 3.3,
+      "elev": 1251
+    },
+    {
+      "km": 3.8,
+      "elev": 1229
+    },
+    {
+      "km": 4.3,
+      "elev": 1203
+    },
+    {
+      "km": 4.8,
+      "elev": 1187
+    },
+    {
+      "km": 5.3,
+      "elev": 1153
+    },
+    {
+      "km": 5.8,
+      "elev": 1131
+    },
+    {
+      "km": 6.3,
+      "elev": 1091
+    },
+    {
+      "km": 6.4,
+      "elev": 1079
+    }
+  ]
+}

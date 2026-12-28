@@ -8662,6 +8662,23 @@
       }
     },
     {
+      "id": "apuane-osm-monzone-alto-il-campaccio",
+      "approvedReviewId": "commons-apuane-osm-monzone-alto-il-campaccio-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7280834.jpg",
+        "heroImage": "images/trails/osm-7280834.jpg",
+        "imageAlt": "A hill village with a stone bell tower above vineyards and olive trees, under large clouds",
+        "imageCredit": "Mezzana on its hill, near the walk",
+        "imageCreditText": "Mezzana on its hill, near the walk by Hans Hagenaars",
+        "imageCreator": "Hans Hagenaars",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mezzana_-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apuane-osm-palagnana-foce-del-pallone",
       "approvedReviewId": "commons-apuane-osm-palagnana-foce-del-pallone-on-route",
       "approvedAt": "2026-12-22T12:00:00.000Z",
@@ -8849,6 +8866,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-torsana-foce-di-torsana",
+      "approvedReviewId": "commons-apuane-osm-torsana-foce-di-torsana-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-10548120.jpg",
+        "heroImage": "images/trails/osm-10548120.jpg",
+        "imageAlt": "Stone houses on a steep hillside beside a wooden fence, with mountain ridges behind under white clouds",
+        "imageCredit": "Torsana, the hamlet where the walk starts",
+        "imageCreditText": "Torsana, the hamlet where the walk starts by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Torsana.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -19068,6 +19102,57 @@
       }
     },
     {
+      "id": "goldegg-path-3-hohenrundweg-um-goldegg",
+      "approvedReviewId": "commons-goldegg-path-3-hohenrundweg-um-goldegg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/goldegg-path-3-hohenrundweg-um-goldegg.jpg",
+        "heroImage": "images/trails/goldegg-path-3-hohenrundweg-um-goldegg.jpg",
+        "imageAlt": "A white church and a castle stand by a dark still lake, with low cloud and snowy hills behind",
+        "imageCredit": "Goldegg and its lake, close to path 3, in October",
+        "imageCreditText": "Goldegg and its lake, close to path 3, in October by Wald1siedel",
+        "imageCreator": "Wald1siedel",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Goldegg_im_Pongau.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "goldegg-path-5-oberhofrundweg",
+      "approvedReviewId": "commons-goldegg-path-5-oberhofrundweg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/goldegg-path-5-oberhofrundweg.jpg",
+        "heroImage": "images/trails/goldegg-path-5-oberhofrundweg.jpg",
+        "imageAlt": "A white church and a castle stand by a dark still lake, with low cloud and snowy hills behind",
+        "imageCredit": "Goldegg and its lake, near path 5, in October",
+        "imageCreditText": "Goldegg and its lake, near path 5, in October by Wald1siedel",
+        "imageCreator": "Wald1siedel",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Goldegg_im_Pongau.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "goldegg-path-60-haus-eckinger",
+      "approvedReviewId": "commons-goldegg-path-60-haus-eckinger-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/goldegg-path-60-haus-eckinger.jpg",
+        "heroImage": "images/trails/goldegg-path-60-haus-eckinger.jpg",
+        "imageAlt": "A white church and a castle stand by a dark still lake, with low cloud and snowy hills behind",
+        "imageCredit": "Goldegg and its lake, about 320 m from path 60, in October",
+        "imageCreditText": "Goldegg and its lake, about 320 m from path 60, in October by Wald1siedel",
+        "imageCreator": "Wald1siedel",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Goldegg_im_Pongau.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "goms-kneippweg-blitzingen",
       "approvedReviewId": "orma-route-map-goms-kneippweg-blitzingen",
       "approvedAt": "2026-12-11T23:30:00.000Z",
@@ -19130,6 +19215,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2025-08-22_-_Grindelwald_-_109.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "grossarl-path-16-waldhof",
+      "approvedReviewId": "commons-grossarl-path-16-waldhof-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/grossarl-path-16-waldhof.jpg",
+        "heroImage": "images/trails/grossarl-path-16-waldhof.jpg",
+        "imageAlt": "A village with a white church fills a valley between green slopes and dark woods",
+        "imageCredit": "Großarl, where path 16 starts, from above",
+        "imageCreditText": "Großarl, where path 16 starts, from above by Arne Müseler",
+        "imageCreator": "Arne Müseler",
+        "imageLicence": "CC BY-SA 3.0 de",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Farl.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "grossarl-path-65b-saukaralm",
+      "approvedReviewId": "commons-grossarl-path-65b-saukaralm-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/grossarl-path-65b-saukaralm.jpg",
+        "heroImage": "images/trails/grossarl-path-65b-saukaralm.jpg",
+        "imageAlt": "A wooden cross stands between pale rocks, with a long line of snowy mountains behind",
+        "imageCredit": "The summit cross of the Saukarkopf, about 300 m from the end of path 65b, in April",
+        "imageCreditText": "The summit cross of the Saukarkopf, about 300 m from the end of path 65b, in April by High Contrast",
+        "imageCreator": "High Contrast",
+        "imageLicence": "CC BY 3.0 de",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/de/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Summit_cross_of_the_%22Saukarkopf%22.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -22751,6 +22870,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Geierkogel_Saualpe_01.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "huttschlag-path-20a-rindereben-rundweg",
+      "approvedReviewId": "commons-huttschlag-path-20a-rindereben-rundweg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/huttschlag-path-20a-rindereben-rundweg.jpg",
+        "heroImage": "images/trails/huttschlag-path-20a-rindereben-rundweg.jpg",
+        "imageAlt": "A small village lies in a green valley with steep meadows, woods and high peaks behind",
+        "imageCredit": "Hüttschlag, where the loop starts, from above",
+        "imageCreditText": "Hüttschlag, where the loop starts, from above by Arne Müseler",
+        "imageCreator": "Arne Müseler",
+        "imageLicence": "CC BY-SA 3.0 de",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%BCttschlag.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "huttschlag-path-naturkundlicherlehrweg-schodersee",
+      "approvedReviewId": "commons-huttschlag-path-naturkundlicherlehrweg-schodersee-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/huttschlag-path-naturkundlicherlehrweg-schodersee.jpg",
+        "heroImage": "images/trails/huttschlag-path-naturkundlicherlehrweg-schodersee.jpg",
+        "imageAlt": "A small dark lake lies among grass and firs, with mist over the slopes behind",
+        "imageCredit": "The Schödersee, where the walk ends, in August",
+        "imageCreditText": "The Schödersee, where the walk ends, in August by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6dersee_(1432_m)_Gro%C3%9Farltal,_Nationalpark_Hohe_Tauern_in_Salzburg_Land.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -43788,6 +43941,23 @@
       }
     },
     {
+      "id": "mariapfarr-path-37-kojetsattel",
+      "approvedReviewId": "commons-mariapfarr-path-37-kojetsattel-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mariapfarr-path-37-kojetsattel.jpg",
+        "heroImage": "images/trails/mariapfarr-path-37-kojetsattel.jpg",
+        "imageAlt": "A broad green valley with fields and woods opens between mountains under white clouds",
+        "imageCredit": "The Mur valley towards Unternberg, about 310 m from path 37, in August",
+        "imageCreditText": "The Mur valley towards Unternberg, about 310 m from path 37, in August by DimiTalen",
+        "imageCreator": "DimiTalen",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_of_the_Muhr_Valley_towards_Unternberg_from_the_B99_at_Staig,_St._Margarethen_im_Lungau,_2023.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "marittime-147596",
       "approvedReviewId": "orma-route-map-marittime-147596",
       "approvedAt": "2026-12-16T18:00:00.000Z",
@@ -43973,6 +44143,74 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCner_See_am_9.8.2025.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mauterndorf-path-38-rundweg-mitterberg",
+      "approvedReviewId": "commons-mauterndorf-path-38-rundweg-mitterberg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mauterndorf-path-38-rundweg-mitterberg.jpg",
+        "heroImage": "images/trails/mauterndorf-path-38-rundweg-mitterberg.jpg",
+        "imageAlt": "Two small chapels, one of dark wood and one pale yellow, stand on a dry grassy hill",
+        "imageCredit": "The Drei Kreuze chapels at Mauterndorf, about 465 m from path 38, in August",
+        "imageCreditText": "The Drei Kreuze chapels at Mauterndorf, about 465 m from path 38, in August by Hubertl",
+        "imageCreator": "Hubertl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:AT-24309_Flur-Wegkapelle_Drei_Kreuze,_Mauterndorf_04.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mauterndorf-path-39-neusess-begoriach-runde",
+      "approvedReviewId": "commons-mauterndorf-path-39-neusess-begoriach-runde-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mauterndorf-path-39-neusess-begoriach-runde.jpg",
+        "heroImage": "images/trails/mauterndorf-path-39-neusess-begoriach-runde.jpg",
+        "imageAlt": "Houses and gardens stand at the edge of a wide green valley between wooded mountains",
+        "imageCredit": "View south from Mauterndorf, about 360 m from path 39, in August",
+        "imageCreditText": "View south from Mauterndorf, about 360 m from path 39, in August by DimiTalen",
+        "imageCreator": "DimiTalen",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_south_from_Chaletgasse,_Mauterndorf,_2023.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mauterndorf-path-40-traning-rundweg",
+      "approvedReviewId": "commons-mauterndorf-path-40-traning-rundweg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mauterndorf-path-40-traning-rundweg.jpg",
+        "heroImage": "images/trails/mauterndorf-path-40-traning-rundweg.jpg",
+        "imageAlt": "A village of dark roofs lies in a green valley between wooded mountains",
+        "imageCredit": "Mauterndorf from the castle tower, about 300 m from path 40, in August",
+        "imageCreditText": "Mauterndorf from the castle tower, about 300 m from path 40, in August by DimiTalen",
+        "imageCreator": "DimiTalen",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Mauterndorf_from_the_Burg_Mauterndorf_tower,_2023.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mauterndorf-path-41-trogalm-rundweg",
+      "approvedReviewId": "commons-mauterndorf-path-41-trogalm-rundweg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mauterndorf-path-41-trogalm-rundweg.jpg",
+        "heroImage": "images/trails/mauterndorf-path-41-trogalm-rundweg.jpg",
+        "imageAlt": "A white castle rises from dark woods, with a village and bright green fields behind it",
+        "imageCredit": "Mauterndorf castle and the Lungau from above, near path 41, in August",
+        "imageCreditText": "Mauterndorf castle and the Lungau from above, near path 41, in August by DimiTalen",
+        "imageCreator": "DimiTalen",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Burg_Mauterndorf_and_surroundings_from_Grosseckbahn,_Mauterndorf,_2023.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -44652,6 +44890,57 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_Sadnighaus_(1880_m_%C3%BC.A),_Richtung_Gro%C3%9Fkirchheim,_K%C3%A4rnten.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "muhlbach-am-hochkonig-path-430-mitterfeldalm",
+      "approvedReviewId": "commons-muhlbach-am-hochkonig-path-430-mitterfeldalm-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/muhlbach-am-hochkonig-path-430-mitterfeldalm.jpg",
+        "heroImage": "images/trails/muhlbach-am-hochkonig-path-430-mitterfeldalm.jpg",
+        "imageAlt": "An old wooden fence crosses a green pasture below a jagged grey rock tower",
+        "imageCredit": "A wooden fence on the Mitterfeldalm, where the walk ends, in August",
+        "imageCreditText": "A wooden fence on the Mitterfeldalm, where the walk ends, in August by Naturpuur",
+        "imageCreator": "Naturpuur",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Holzzaun_Mitterfeldalm_(1670_m_%C3%BC.A.),_M%C3%BChlbach_am_Hochk%C3%B6nig,_Salzburg.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "muhlbach-am-hochkonig-path-77-karbachalm",
+      "approvedReviewId": "commons-muhlbach-am-hochkonig-path-77-karbachalm-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/muhlbach-am-hochkonig-path-77-karbachalm.jpg",
+        "heroImage": "images/trails/muhlbach-am-hochkonig-path-77-karbachalm.jpg",
+        "imageAlt": "A long wooden hut with red parasols stands on a green meadow, with grey rock walls behind",
+        "imageCredit": "The Karbachalm below the Hochkönig, where path 77 ends, in July",
+        "imageCreditText": "The Karbachalm below the Hochkönig, where path 77 ends, in July by mawieser",
+        "imageCreator": "mawieser",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Karbachalm_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "muhlbach-am-hochkonig-path-knigsweg-konigsweg",
+      "approvedReviewId": "commons-muhlbach-am-hochkonig-path-knigsweg-konigsweg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/muhlbach-am-hochkonig-path-knigsweg-konigsweg.jpg",
+        "heroImage": "images/trails/muhlbach-am-hochkonig-path-knigsweg-konigsweg.jpg",
+        "imageAlt": "A village lies among green slopes and autumn woods below a wide pale rock wall",
+        "imageCredit": "Mühlbach below the Hochkönig, close to the trail, in October",
+        "imageCreditText": "Mühlbach below the Hochkönig, close to the trail, in October by mawieser",
+        "imageCreator": "mawieser",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bergdorf_Muehlbach_am_Hochkoenig_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -71979,6 +72268,23 @@
       }
     },
     {
+      "id": "sankt-gilgen-path-17-steinklufte",
+      "approvedReviewId": "commons-sankt-gilgen-path-17-steinklufte-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-gilgen-path-17-steinklufte.jpg",
+        "heroImage": "images/trails/sankt-gilgen-path-17-steinklufte.jpg",
+        "imageAlt": "A turquoise lake lies between wooded mountains, with a village on its shore",
+        "imageCredit": "The Wolfgangsee and St. Gilgen from the Steinklüfte, beside path 17, in August",
+        "imageCreditText": "The Wolfgangsee and St. Gilgen from the Steinklüfte, beside path 17, in August by C.Stadler/Bwag",
+        "imageCreator": "C.Stadler/Bwag",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:St._Gilgen_-_Nordwestansicht_des_Wolfgangsees.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "sankt-paul-im-lavanttal-path-335-eis",
       "approvedReviewId": "commons-sankt-paul-im-lavanttal-path-335-eis-on-route",
       "approvedAt": "2026-12-24T13:30:00.000Z",
@@ -72026,6 +72332,91 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stift_St_Paul_K%C3%A4rnten_220.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-veit-im-pongau-path-22a-larchenwaldrundweg",
+      "approvedReviewId": "commons-sankt-veit-im-pongau-path-22a-larchenwaldrundweg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-veit-im-pongau-path-22a-larchenwaldrundweg.jpg",
+        "heroImage": "images/trails/sankt-veit-im-pongau-path-22a-larchenwaldrundweg.jpg",
+        "imageAlt": "A village with a dark church tower stands behind yellow-green meadows, below wooded mountains",
+        "imageCredit": "St. Veit im Pongau from path 22a, in May",
+        "imageCreditText": "St. Veit im Pongau from path 22a, in May by StVeit Maps",
+        "imageCreator": "StVeit Maps",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_St.Veit_Pg_von_Osten_Fr%C3%BChling_2025.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-veit-im-pongau-path-23b-kinderalm",
+      "approvedReviewId": "commons-sankt-veit-im-pongau-path-23b-kinderalm-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-veit-im-pongau-path-23b-kinderalm.jpg",
+        "heroImage": "images/trails/sankt-veit-im-pongau-path-23b-kinderalm.jpg",
+        "imageAlt": "A lane climbs through snow past a painted shrine towards a wooden building with a small bell tower",
+        "imageCredit": "The Kinderalm monastery, where path 23b ends, in December",
+        "imageCreditText": "The Kinderalm monastery, where path 23b ends, in December by StVeit Maps",
+        "imageCreator": "StVeit Maps",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kinderalm_unterer_Teil_%2225.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-veit-im-pongau-path-23c-hochglockerweg",
+      "approvedReviewId": "commons-sankt-veit-im-pongau-path-23c-hochglockerweg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-veit-im-pongau-path-23c-hochglockerweg.jpg",
+        "heroImage": "images/trails/sankt-veit-im-pongau-path-23c-hochglockerweg.jpg",
+        "imageAlt": "A wooden cross stands behind a fence on a brown slope under a clear blue sky",
+        "imageCredit": "The summit cross of the Hochglocker, about 100 m from path 23c, in December",
+        "imageCreditText": "The summit cross of the Hochglocker, about 100 m from path 23c, in December by StVeit Maps",
+        "imageCreator": "StVeit Maps",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hochglocker_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-veit-im-pongau-path-23d-hochglocker",
+      "approvedReviewId": "commons-sankt-veit-im-pongau-path-23d-hochglocker-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-veit-im-pongau-path-23d-hochglocker.jpg",
+        "heroImage": "images/trails/sankt-veit-im-pongau-path-23d-hochglocker.jpg",
+        "imageAlt": "A wooden cross stands behind a fence on a brown slope under a clear blue sky",
+        "imageCredit": "The summit cross of the Hochglocker, where path 23d ends, in December",
+        "imageCreditText": "The summit cross of the Hochglocker, where path 23d ends, in December by StVeit Maps",
+        "imageCreator": "StVeit Maps",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hochglocker_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-veit-im-pongau-path-43-oberuntersberg",
+      "approvedReviewId": "commons-sankt-veit-im-pongau-path-43-oberuntersberg-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-veit-im-pongau-path-43-oberuntersberg.jpg",
+        "heroImage": "images/trails/sankt-veit-im-pongau-path-43-oberuntersberg.jpg",
+        "imageAlt": "A tall pale rock face leans over a narrow strip of green bushes and trees",
+        "imageCredit": "The St. Veit climbing crag at Oberuntersberg, close to path 43, in August",
+        "imageCreditText": "The St. Veit climbing crag at Oberuntersberg, close to path 43, in August by Jeka pes",
+        "imageCreator": "Jeka pes",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Klettergarten_Sankt_Veit._Oberuntersberg._St._Johann_im_Pongau._Salzburg._AT._Sektor_Links._Seitenansicht_v._rechts.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77420,6 +77811,57 @@
       }
     },
     {
+      "id": "swiss-alphutte-tritt-from-grund",
+      "approvedReviewId": "commons-swiss-alphutte-tritt-from-grund-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alphutte-tritt-from-grund.jpg",
+        "heroImage": "images/trails/alphutte-tritt-from-grund.jpg",
+        "imageAlt": "Green pastures with a farm track and huts, dark conifers and a long grey rock ridge behind",
+        "imageCredit": "Pastures and rock ridges on the Niederbauen side of the Choltal",
+        "imageCreditText": "Pastures and rock ridges on the Niederbauen side of the Choltal by Arkelin",
+        "imageCreator": "Arkelin",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niederbauen_%E2%80%93_Seeliboden_%E2%80%93_Schwalmis.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-altstafelruns-from-grund",
+      "approvedReviewId": "commons-swiss-altstafelruns-from-grund-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/altstafelruns-from-grund.jpg",
+        "heroImage": "images/trails/altstafelruns-from-grund.jpg",
+        "imageAlt": "A narrow wooden footbridge over a river towards green meadows and farmhouses",
+        "imageCredit": "The Eggenblanggen footbridge over the Sernf at Engi, near the start",
+        "imageCreditText": "The Eggenblanggen footbridge over the Sernf at Engi, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Eggenblanggen-Steg_%C3%BCber_den_Sernf,_Engi_GL_20230911-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-anzegg-from-luthern-bad",
+      "approvedReviewId": "commons-swiss-anzegg-from-luthern-bad-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/anzegg-from-luthern-bad.jpg",
+        "heroImage": "images/trails/anzegg-from-luthern-bad.jpg",
+        "imageAlt": "A narrow wooden footbridge with log railings leading through green bushes",
+        "imageCredit": "The wooden footbridge over the Luthern at Badneuhaus, near the start",
+        "imageCreditText": "The wooden footbridge over the Luthern at Badneuhaus, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Badneuhaus-Steg_%C3%BCber_die_Luthere,_Luthern_Bad_LU_20230902-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-ardeve-from-grugnay",
       "approvedReviewId": "commons-swiss-ardeve-from-grugnay-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77437,6 +77879,23 @@
       }
     },
     {
+      "id": "swiss-arosa-and-ochsenalp-loop",
+      "approvedReviewId": "commons-swiss-arosa-and-ochsenalp-loop-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/arosa-and-ochsenalp-loop.jpg",
+        "heroImage": "images/trails/arosa-and-ochsenalp-loop.jpg",
+        "imageAlt": "Green alpine pastures and a few conifers, with a row of grey rocky mountains behind",
+        "imageCredit": "Open pastures above Arosa, on the way round",
+        "imageCreditText": "Open pastures above Arosa, on the way round by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Arosa_-_view_5.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-bemont-from-bovernier",
       "approvedReviewId": "commons-swiss-bemont-from-bovernier-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77450,6 +77909,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gorges_du_Durnand_Switzerland.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-bergli-unter-stafel-from-chnu",
+      "approvedReviewId": "commons-swiss-bergli-unter-stafel-from-chnu-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bergli-unter-stafel-from-chnu.jpg",
+        "heroImage": "images/trails/bergli-unter-stafel-from-chnu.jpg",
+        "imageAlt": "A stream tumbling over grey boulders into a fast river, beside a wood",
+        "imageCredit": "The Berglibach where it meets the Sernf, below the start",
+        "imageCreditText": "The Berglibach where it meets the Sernf, below the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:M%C3%BCndung_des_Berglibachs_in_den_Sernf,_Matt_GL_20230911-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77505,6 +77981,23 @@
       }
     },
     {
+      "id": "swiss-chanzelsagen-from-hubeli",
+      "approvedReviewId": "commons-swiss-chanzelsagen-from-hubeli-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chanzelsagen-from-hubeli.jpg",
+        "heroImage": "images/trails/chanzelsagen-from-hubeli.jpg",
+        "imageAlt": "An arched stone bridge over a small stream, with bushes and conifers behind",
+        "imageCredit": "The Sagiacher bridge over the Enziwigger at Hübeli, by the start",
+        "imageCreditText": "The Sagiacher bridge over the Enziwigger at Hübeli, by the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sagiacher-Br%C3%BCcke_%C3%BCber_die_Enziwigger,_Hergiswil_bei_Willisau_LU_20210811-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-chemin-dessous-from-martigny",
       "approvedReviewId": "commons-swiss-chemin-dessous-from-martigny-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77518,6 +78011,74 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Chavalard_depuis_Chemin-Dessous.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-chlustalden-from-richisau",
+      "approvedReviewId": "commons-swiss-chlustalden-from-richisau-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chlustalden-from-richisau.jpg",
+        "heroImage": "images/trails/chlustalden-from-richisau.jpg",
+        "imageAlt": "A wide flat green meadow between steep wooded slopes, with low clouds over the mountains",
+        "imageCredit": "The open meadows of Richisau, near the start",
+        "imageCreditText": "The open meadows of Richisau, near the start by Patrick Nouhailler's…",
+        "imageCreator": "Patrick Nouhailler's…",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:From_Kl%C3%B6ntal_to_Schwyz_via_Muotathal_-_panoramio_(2).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-chlustalden-from-steppelbrucke",
+      "approvedReviewId": "commons-swiss-chlustalden-from-steppelbrucke-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chlustalden-from-steppelbrucke.jpg",
+        "heroImage": "images/trails/chlustalden-from-steppelbrucke.jpg",
+        "imageAlt": "A gravel lane across a meadow to wooden huts and conifers, with sunlit rock walls above",
+        "imageCredit": "Meadows and huts at the head of the Klöntal, near the Steppelbrücke",
+        "imageCreditText": "Meadows and huts at the head of the Klöntal, near the Steppelbrücke by Patrick Nouhailler's…",
+        "imageCreator": "Patrick Nouhailler's…",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kl%C3%B6ntalersee_-_panoramio_(91).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-chraje-from-eigenthal",
+      "approvedReviewId": "commons-swiss-chraje-from-eigenthal-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chraje-from-eigenthal.jpg",
+        "heroImage": "images/trails/chraje-from-eigenthal.jpg",
+        "imageAlt": "A small stream falling between mossy rocks and fallen leaves into a pool",
+        "imageCredit": "A small waterfall in the woods near Eigenthal",
+        "imageCreditText": "A small waterfall in the woods near Eigenthal by David Lienhard",
+        "imageCreator": "David Lienhard",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Threshold_In_Stream_(254914669).jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-chreuelberg-from-mattlaui",
+      "approvedReviewId": "commons-swiss-chreuelberg-from-mattlaui-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chreuelberg-from-mattlaui.jpg",
+        "heroImage": "images/trails/chreuelberg-from-mattlaui.jpg",
+        "imageAlt": "A gravel lane over a small bridge with metal railings, leading into green woods",
+        "imageCredit": "The Mattlaui bridge over the Sernf, at the start",
+        "imageCreditText": "The Mattlaui bridge over the Sernf, at the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mattlaui-Br%C3%BCcke_%C3%BCber_den_Sernf,_Engi_GL_20230911-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77539,6 +78100,40 @@
       }
     },
     {
+      "id": "swiss-crestasee-conn-and-caumasee-loop",
+      "approvedReviewId": "commons-swiss-crestasee-conn-and-caumasee-loop-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/crestasee-conn-and-caumasee-loop.jpg",
+        "heroImage": "images/trails/crestasee-conn-and-caumasee-loop.jpg",
+        "imageAlt": "A green meadow with conifers, and a long flat-topped rock mountain under a deep blue sky",
+        "imageCredit": "The meadows at Conn, with the Flimserstein behind",
+        "imageCreditText": "The meadows at Conn, with the Flimserstein behind by Daniel Kraft",
+        "imageCreator": "Daniel Kraft",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Flims_Conn_20210614.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-dachli-from-krabel",
+      "approvedReviewId": "commons-swiss-dachli-from-krabel-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/dachli-from-krabel.jpg",
+        "heroImage": "images/trails/dachli-from-krabel.jpg",
+        "imageAlt": "A few white sheep grazing on a green slope below a dense broadleaf wood",
+        "imageCredit": "Sheep on a meadow at the edge of the woods near Kräbel",
+        "imageCreditText": "Sheep on a meadow at the edge of the woods near Kräbel by Bybbisch94",
+        "imageCreator": "Bybbisch94",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20240906.Arth-Rigi-Bahn.-026.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-durnand-bemont-from-le-borgeaud",
       "approvedReviewId": "commons-swiss-durnand-bemont-from-le-borgeaud-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77556,6 +78151,23 @@
       }
     },
     {
+      "id": "swiss-euschblanggen-from-chnu",
+      "approvedReviewId": "commons-swiss-euschblanggen-from-chnu-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/euschblanggen-from-chnu.jpg",
+        "heroImage": "images/trails/euschblanggen-from-chnu.jpg",
+        "imageAlt": "A green metal footbridge with yellow hiking signs beside it and houses behind",
+        "imageCredit": "The Obere Allmeind bridge over the Sernf at Matt, near the start",
+        "imageCreditText": "The Obere Allmeind bridge over the Sernf at Matt, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Obere_Allmeind-Br%C3%BCcke_%C3%BCber_den_Sernf,_Matt_GL_20230911-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-giw-gibidum-lake-loop",
       "approvedReviewId": "commons-swiss-giw-gibidum-lake-loop-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77569,6 +78181,108 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gibidumsee_August_2022.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-gmeinalp-from-holl",
+      "approvedReviewId": "commons-swiss-gmeinalp-from-holl-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gmeinalp-from-holl.jpg",
+        "heroImage": "images/trails/gmeinalp-from-holl.jpg",
+        "imageAlt": "A clear shallow stream running under a low stone bridge at the edge of a wood",
+        "imageCredit": "The Enziwigger stream under the Waldegg bridge, near the start",
+        "imageCreditText": "The Enziwigger stream under the Waldegg bridge, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Waldegg-Br%C3%BCcke_%C3%BCber_die_Enziwigger,_Hergiswil_bei_Willisau_LU_20210811-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-grappli-from-obersee",
+      "approvedReviewId": "commons-swiss-grappli-from-obersee-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/grappli-from-obersee.jpg",
+        "heroImage": "images/trails/grappli-from-obersee.jpg",
+        "imageAlt": "A frozen lake covered in snow, with conifers on the shore and a snowy pointed mountain",
+        "imageCredit": "The frozen Obersee in February, with the Brünnelistock behind",
+        "imageCreditText": "The frozen Obersee in February, with the Brünnelistock behind by Daniel Kraft",
+        "imageCreator": "Daniel Kraft",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frozen_Obersee_Glarus_Br%C3%BCnnelistock_20210225.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-gubel-from-brulaui",
+      "approvedReviewId": "commons-swiss-gubel-from-brulaui-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gubel-from-brulaui.jpg",
+        "heroImage": "images/trails/gubel-from-brulaui.jpg",
+        "imageAlt": "A jagged mountain ridge covered in snow above dark green slopes, under a deep blue sky",
+        "imageCredit": "The Bächi ridge near Linthal, seen from the walk",
+        "imageCreditText": "The Bächi ridge near Linthal, seen from the walk by böhringer friedrich",
+        "imageCreator": "böhringer friedrich",
+        "imageLicence": "CC BY-SA 2.5",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:B%C3%A4chi_Kamm2006.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-habergschwand-from-fronalp",
+      "approvedReviewId": "commons-swiss-habergschwand-from-fronalp-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/habergschwand-from-fronalp.jpg",
+        "heroImage": "images/trails/habergschwand-from-fronalp.jpg",
+        "imageAlt": "Rays of sunlight falling into a dark wooded valley with pointed mountains behind",
+        "imageCredit": "Sun rays over the Oberseetal, seen from the path near Mullern",
+        "imageCreditText": "Sun rays over the Oberseetal, seen from the path near Mullern by Daniel Schwen",
+        "imageCreator": "Daniel Schwen",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CH_Crepuscular_rays_Oberseetal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-hinter-saggberg-from-weiden",
+      "approvedReviewId": "commons-swiss-hinter-saggberg-from-weiden-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hinter-saggberg-from-weiden.jpg",
+        "heroImage": "images/trails/hinter-saggberg-from-weiden.jpg",
+        "imageAlt": "A turquoise lake behind green trees, with a steep wooded mountain on the far shore",
+        "imageCredit": "The Klöntalersee through the trees, on the way up from Weiden",
+        "imageCreditText": "The Klöntalersee through the trees, on the way up from Weiden by Josef Künzli",
+        "imageCreator": "Josef Künzli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kl%C3%B6ntaler_See_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-huttenberge-from-walenguflen",
+      "approvedReviewId": "commons-swiss-huttenberge-from-walenguflen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/huttenberge-from-walenguflen.jpg",
+        "heroImage": "images/trails/huttenberge-from-walenguflen.jpg",
+        "imageAlt": "Green meadows and scattered houses above a wide grey-blue lake, with clouds on the mountains",
+        "imageCredit": "Farmhouses and meadows above the Walensee, near the walk",
+        "imageCreditText": "Farmhouses and meadows above the Walensee, near the walk by tiger rus",
+        "imageCreator": "tiger rus",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F_-_panoramio_(1).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77603,6 +78317,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1432220010558343",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-landwasserviadukt-from-alvaneu-bad",
+      "approvedReviewId": "commons-swiss-landwasserviadukt-from-alvaneu-bad-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/landwasserviadukt-from-alvaneu-bad.jpg",
+        "heroImage": "images/trails/landwasserviadukt-from-alvaneu-bad.jpg",
+        "imageAlt": "A red train crossing a tall curved stone viaduct that runs into a rock wall",
+        "imageCredit": "The Landwasser Viaduct from below, at the turning point",
+        "imageCreditText": "The Landwasser Viaduct from below, at the turning point by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Landwasserviadukt_%C3%BCber_das_Landwasser,_Filisur_GR_%E2%80%93_Schmitten_GR_20230819-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-leidboden-from-davos-wiesen",
+      "approvedReviewId": "commons-swiss-leidboden-from-davos-wiesen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/leidboden-from-davos-wiesen.jpg",
+        "heroImage": "images/trails/leidboden-from-davos-wiesen.jpg",
+        "imageAlt": "A stone railway viaduct with one very wide arch over a deep wooded gorge",
+        "imageCredit": "The Wiesen Viaduct from the north side, near the path",
+        "imageCreditText": "The Wiesen Viaduct from the north side, near the path by Ikiwaner",
+        "imageCreator": "Ikiwaner",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wiesener_Viadukt.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77658,6 +78406,74 @@
       }
     },
     {
+      "id": "swiss-menzberg-from-gutenegg",
+      "approvedReviewId": "commons-swiss-menzberg-from-gutenegg-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/menzberg-from-gutenegg.jpg",
+        "heroImage": "images/trails/menzberg-from-gutenegg.jpg",
+        "imageAlt": "A sea of fog at dusk with one dark hilltop and a few trees showing, and mountains far behind",
+        "imageCredit": "A sea of fog below Menzberg, with the Alps on the horizon",
+        "imageCreditText": "A sea of fog below Menzberg, with the Alps on the horizon by Dario Stalder",
+        "imageCreator": "Dario Stalder",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Nebelmeer_(91450691).jpeg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-ober-murtschen-from-merlen",
+      "approvedReviewId": "commons-swiss-ober-murtschen-from-merlen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ober-murtschen-from-merlen.jpg",
+        "heroImage": "images/trails/ober-murtschen-from-merlen.jpg",
+        "imageAlt": "A steep grey rock mountain under clouds, with a stream, boulders and green alpine slopes in front",
+        "imageCredit": "The Mürtschenstock above the pastures of Mürtschenalp",
+        "imageCreditText": "The Mürtschenstock above the pastures of Mürtschenalp by PantaRhei",
+        "imageCreator": "PantaRhei",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_M%C3%BCrtschenstock_GL.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-obersee-and-nafels-berg-loop",
+      "approvedReviewId": "commons-swiss-obersee-and-nafels-berg-loop-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/obersee-and-nafels-berg-loop.jpg",
+        "heroImage": "images/trails/obersee-and-nafels-berg-loop.jpg",
+        "imageAlt": "A still green lake between autumn woods, with a pointed rocky peak behind",
+        "imageCredit": "The Obersee in autumn, with the Brünnelistock behind",
+        "imageCreditText": "The Obersee in autumn, with the Brünnelistock behind by Shesmax",
+        "imageCreator": "Shesmax",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Obersee._2020-10-19_12-41-55.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-obstock-from-facht",
+      "approvedReviewId": "commons-swiss-obstock-from-facht-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/obstock-from-facht.jpg",
+        "heroImage": "images/trails/obstock-from-facht.jpg",
+        "imageAlt": "A small town on a flat valley floor below steep wooded mountains, under a blue sky",
+        "imageCredit": "Näfels and its mountains, seen from the Mollis side near the walk",
+        "imageCreditText": "Näfels and its mountains, seen from the Mollis side near the walk by Adrian Michael",
+        "imageCreator": "Adrian Michael",
+        "imageLicence": "CC BY-SA 1.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:N%C3%A4fels_Oktober_2021.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-passerelle-a-farinet-from-saillon",
       "approvedReviewId": "commons-swiss-passerelle-a-farinet-from-saillon-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77688,6 +78504,40 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Salvan's_area_on_fall_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-plaun-sulla-sesa-from-alvaneu-dorf",
+      "approvedReviewId": "commons-swiss-plaun-sulla-sesa-from-alvaneu-dorf-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/plaun-sulla-sesa-from-alvaneu-dorf.jpg",
+        "heroImage": "images/trails/plaun-sulla-sesa-from-alvaneu-dorf.jpg",
+        "imageAlt": "A village of white houses around a church with a pointed spire, with steep wooded mountains behind",
+        "imageCredit": "Alvaneu Dorf and its church, seen from the slope above",
+        "imageCreditText": "Alvaneu Dorf and its church, seen from the slope above by Debianux",
+        "imageCreator": "Debianux",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alvaneu-Dorf.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-riom-from-lai-barnagn",
+      "approvedReviewId": "commons-swiss-riom-from-lai-barnagn-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/riom-from-lai-barnagn.jpg",
+        "heroImage": "images/trails/riom-from-lai-barnagn.jpg",
+        "imageAlt": "A wooden bridge over a clear turquoise river, with wild flowers on the bank",
+        "imageCredit": "The wooden Riom bridge over the Gelgia, on the walk",
+        "imageCreditText": "The wooden Riom bridge over the Gelgia, on the walk by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Riom_Br%C3%BCcke_%C3%BCber_die_Julia,_Savognin_GR_20190828-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77743,6 +78593,57 @@
       }
     },
     {
+      "id": "swiss-schonboden-from-davos-wiesen",
+      "approvedReviewId": "commons-swiss-schonboden-from-davos-wiesen-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schonboden-from-davos-wiesen.jpg",
+        "heroImage": "images/trails/schonboden-from-davos-wiesen.jpg",
+        "imageAlt": "A long stone railway viaduct with tall arches, seen from below among trees",
+        "imageCredit": "The stone arches of the Wiesen Viaduct, beside the path",
+        "imageCreditText": "The stone arches of the Wiesen Viaduct, beside the path by Ikiwaner",
+        "imageCreator": "Ikiwaner",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wiesener_Viadukt_nordost.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-schwandi-from-matt",
+      "approvedReviewId": "commons-swiss-schwandi-from-matt-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schwandi-from-matt.jpg",
+        "heroImage": "images/trails/schwandi-from-matt.jpg",
+        "imageAlt": "A narrow hanging footbridge with a wooden gate and frame over a stony river",
+        "imageCredit": "A footbridge over the Sernf on the way from Matt to Schwändi",
+        "imageCreditText": "A footbridge over the Sernf on the way from Matt to Schwändi by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fussg%C3%A4nger-Br%C3%BCcke_%C3%BCber_den_Sernf,_Matt_GL_20230911-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-schwandi-from-rigi-staffel",
+      "approvedReviewId": "commons-swiss-schwandi-from-rigi-staffel-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schwandi-from-rigi-staffel.jpg",
+        "heroImage": "images/trails/schwandi-from-rigi-staffel.jpg",
+        "imageAlt": "Brown autumn slopes with conifers in front of a long chain of snowy mountains",
+        "imageCredit": "The view from Rigi Staffel towards the snowy Alps",
+        "imageCreditText": "The view from Rigi Staffel towards the snowy Alps by pyraniton",
+        "imageCreator": "pyraniton",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aussicht_vom_Staffel_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-sommet-des-vignes-from-la-batiaz",
       "approvedReviewId": "commons-swiss-sommet-des-vignes-from-la-batiaz-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77756,6 +78657,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sex_Carro_from_Martigny_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-turliboden-from-moos",
+      "approvedReviewId": "commons-swiss-turliboden-from-moos-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/turliboden-from-moos.jpg",
+        "heroImage": "images/trails/turliboden-from-moos.jpg",
+        "imageAlt": "A dark mountain lake between snowy slopes, below a high striped rock face",
+        "imageCredit": "The Klöntalersee in winter, seen from the road just below the start",
+        "imageCreditText": "The Klöntalersee in winter, seen from the road just below the start by pyraniton",
+        "imageCreator": "pyraniton",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kl%C3%B6ntalersee_im_Winter_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77777,6 +78695,23 @@
       }
     },
     {
+      "id": "swiss-wildspitz-from-halsegg",
+      "approvedReviewId": "commons-swiss-wildspitz-from-halsegg-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildspitz-from-halsegg.jpg",
+        "heroImage": "images/trails/wildspitz-from-halsegg.jpg",
+        "imageAlt": "A wide view over green meadows and a wooded valley to a lake and a long line of snowy mountains",
+        "imageCredit": "The view south from the slopes of the Wildspitz (part of a wider panorama)",
+        "imageCreditText": "The view south from the slopes of the Wildspitz (part of a wider panorama) by Björn S.",
+        "imageCreator": "Björn S.",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panoramic_view_from_the_Wildspitz_-_panoramio_(3).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-wysswasser-path-from-fiesch",
       "approvedReviewId": "mapillary-swiss-wysswasser-path-from-fiesch-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -77790,6 +78725,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=497975898012766",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-zinols-from-surava",
+      "approvedReviewId": "commons-swiss-zinols-from-surava-on-route",
+      "approvedAt": "2026-12-27T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/zinols-from-surava.jpg",
+        "heroImage": "images/trails/zinols-from-surava.jpg",
+        "imageAlt": "A wooden bridge over a fast blue-green river, with yellow flowers on the bank",
+        "imageCredit": "The Niebel bridge over the Albula at Surava",
+        "imageCreditText": "The Niebel bridge over the Albula at Surava by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Niebel_Br%C3%BCcke_%C3%BCber_die_Albula,_Surava_GR_20190817-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -78218,6 +79170,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vecchia_chiesa_di_Zambana_05.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "thomatal-path-69-blochlkapelle",
+      "approvedReviewId": "commons-thomatal-path-69-blochlkapelle-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/thomatal-path-69-blochlkapelle.jpg",
+        "heroImage": "images/trails/thomatal-path-69-blochlkapelle.jpg",
+        "imageAlt": "A narrow earth path climbs between mossy banks and thin trees",
+        "imageCredit": "The path by the Edenvest ruins, close to path 69, in May",
+        "imageCreditText": "The path by the Edenvest ruins, close to path 69, in May by Niki.L",
+        "imageCreator": "Niki.L",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ruine_Edenvest_09.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -80808,6 +81777,23 @@
           "name": "Monte Spigolino",
           "metresFromLine": 396
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-petrognano-monte-quercia-del-papa",
+      "approvedReviewId": "commons-tuscany-osm-petrognano-monte-quercia-del-papa-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5923243.jpg",
+        "heroImage": "images/trails/osm-5923243.jpg",
+        "imageAlt": "A cobbled lane between grassy banks and stone walls, leading up to a stone church with a bell tower",
+        "imageCredit": "The church of San Pietro in Petrognano, near the start of the walk",
+        "imageCreditText": "The church of San Pietro in Petrognano, near the start of the walk by Fraefe",
+        "imageCreator": "Fraefe",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capannori_-_Chiesa_di_San_Pietro_-_2023-09-17_12-54-04_001.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -85317,6 +86303,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "werfenweng-path-52a-steinberghof",
+      "approvedReviewId": "commons-werfenweng-path-52a-steinberghof-on-route",
+      "approvedAt": "2026-12-26T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/werfenweng-path-52a-steinberghof.jpg",
+        "heroImage": "images/trails/werfenweng-path-52a-steinberghof.jpg",
+        "imageAlt": "A flowering meadow lies below wooded mountains half hidden by cloud",
+        "imageCredit": "Werfenweng, where path 52a starts, in July",
+        "imageCreditText": "Werfenweng, where path 52a starts, in July by Rico Baumgärtel",
+        "imageCreator": "Rico Baumgärtel",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Werfenweng_3_19-07-2013_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
