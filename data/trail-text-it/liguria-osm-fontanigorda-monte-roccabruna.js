@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Fontanigorda, where path 203 starts": "Fontanigorda, dove parte il sentiero 203",
   "A village in a fold of wooded hills with golden trees in the foreground": "Un paese tra colline boscose con alberi dorati in primo piano",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Fontanigorda. Path 203 starts here: follow its red and white waymarks.": "Parti da Fontanigorda. Il sentiero 203 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Fontanigorda. Path 203 starts here: look for its waymark, a yellow circle.": "Parti da Fontanigorda. Il sentiero 203 parte da qui: cerca il suo segnavia, un cerchio giallo.",
   "Follow the waymarks of path 203 to Monte Roccabruna. Come back the same way.": "Segui i segnavia del sentiero 203 fino al Monte Roccabruna. Torna per la stessa via.",
   "Path 203 waymarks from Fontanigorda; Monte Roccabruna; back the same way.": "Segnavia del sentiero 203 da Fontanigorda; Monte Roccabruna; ritorno per la stessa via.",
   "Fontanigorda among its autumn woods, near the walk": "Fontanigorda tra i boschi d’autunno, vicino al percorso"

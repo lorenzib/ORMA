@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "San Pietro di Masone, where path 209C starts": "San Pietro di Masone, dove parte il sentiero 209C",
   "Route map of San Pietro di Masone to Sella ovest del Bric del Terma: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Pietro di Masone alla Sella ovest del Bric del Terma: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at San Pietro di Masone. Path 209C starts here: follow its red and white waymarks.": "Parti da San Pietro di Masone. Il sentiero 209C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at San Pietro di Masone. Path 209C starts here: look for its waymark, three yellow dots in a triangle.": "Parti da San Pietro di Masone. Il sentiero 209C parte da qui: cerca il suo segnavia, tre cerchi gialli disposti a triangolo.",
   "Follow the waymarks of path 209C to Sella ovest del Bric del Terma. Come back the same way.": "Segui i segnavia del sentiero 209C fino alla Sella ovest del Bric del Terma. Torna per la stessa via.",
   "Path 209C waymarks from San Pietro di Masone; Sella ovest del Bric del Terma; back the same way.": "Segnavia del sentiero 209C da San Pietro di Masone; Sella ovest del Bric del Terma; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

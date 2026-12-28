@@ -117454,7 +117454,7 @@
       routeShapeNote: "Path 308 runs one way, from Santo Stefano d’Aveto to Monte Maggiorasca (5.0 km). ORMA walks it there and back on the same path: 10.0 km with 744 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Santo Stefano d’Aveto. Path 308 starts here: follow its red and white waymarks.",
+        "start": "Start at Santo Stefano d’Aveto. Path 308 starts here: look for its waymark, a yellow diamond.",
         "sequence": "Follow the waymarks of path 308 to Monte Maggiorasca. Come back the same way.",
         "switches": "Path 308 waymarks from Santo Stefano d’Aveto; Monte Maggiorasca; back the same way.",
         "sources": [
@@ -117521,7 +117521,7 @@
       routeShapeNote: "Path 315 runs one way, from Villanoce to Re di Coppe (5.8 km). ORMA walks it there and back on the same path: 11.7 km with 638 m of climb, about 4 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Villanoce. Path 315 starts here: follow its red and white waymarks.",
+        "start": "Start at Villanoce. Path 315 starts here: look for its waymark, two yellow squares.",
         "sequence": "Follow the waymarks of path 315 past Passo del Cerighetto to Re di Coppe. Come back the same way.",
         "switches": "Path 315 waymarks from Villanoce; Passo del Cerighetto; Re di Coppe; back the same way.",
         "sources": [
@@ -117590,7 +117590,7 @@
       routeShapeNote: "Path 620 runs one way, from Chiappa to Colletta delle Cianazze (4.0 km). ORMA walks it there and back on the same path: 8.0 km with 530 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Chiappa. Path 620 starts here: follow its red and white waymarks.",
+        "start": "Start at Chiappa. Path 620 starts here: look for its waymark, a yellow cross. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 620 to Colletta delle Cianazze. Come back the same way.",
         "switches": "Path 620 waymarks from Chiappa; Colletta delle Cianazze; back the same way.",
         "sources": [
@@ -117659,7 +117659,7 @@
       routeShapeNote: "Path 615 runs one way, from Bavastri to Passo del Colletto (2.7 km). ORMA walks it there and back on the same path: 5.5 km with 431 m of climb, about 3 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bavastri. Path 615 starts here: follow its red and white waymarks.",
+        "start": "Start at Bavastri. Path 615 starts here: look for its waymark, a yellow line.",
         "sequence": "Follow the waymarks of path 615 to Passo del Colletto. Come back the same way.",
         "switches": "Path 615 waymarks from Bavastri; Passo del Colletto; back the same way.",
         "sources": [
@@ -117729,7 +117729,7 @@
       routeShapeNote: "The waymarked path runs one way, from Case Pincipe to Giogo di Giustenice (6.2 km). ORMA walks it there and back on the same path: 12.5 km with 565 m of climb, about 4 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Case Pincipe. The waymarked path starts here: follow its red and white waymarks.",
+        "start": "Start at Case Pincipe. The waymarked path starts here: look for its waymark, a solid yellow diamond.",
         "sequence": "Follow the waymarks of the waymarked path to Giogo di Giustenice. Come back the same way.",
         "switches": "The waymarked path waymarks from Case Pincipe; Giogo di Giustenice; back the same way.",
         "sources": [
@@ -117937,7 +117937,7 @@
       routeShapeNote: "The waymarked path runs one way, from Bardineto to Casa Forestale (7.7 km). ORMA walks it there and back on the same path: 15.3 km with 640 m of climb, about 5 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bardineto. The waymarked path starts here: follow its red and white waymarks.",
+        "start": "Start at Bardineto. The waymarked path starts here: look for its waymark, a solid yellow circle.",
         "sequence": "Follow the waymarks of the waymarked path to Casa Forestale. Come back the same way.",
         "switches": "The waymarked path waymarks from Bardineto; Casa Forestale; back the same way.",
         "sources": [
@@ -118008,7 +118008,7 @@
       routeShapeNote: "Path 255C runs one way, from Cravasco to Monte Figne (3.9 km). ORMA walks it there and back on the same path: 7.8 km with 649 m of climb, about 4 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Cravasco. Path 255C starts here: follow its red and white waymarks.",
+        "start": "Start at Cravasco. Path 255C starts here: look for its waymark, two red crosses as far as Prato Perseghin, then two yellow crosses. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 255C past Passo Mezzano to Monte Figne. Come back the same way.",
         "switches": "Path 255C waymarks from Cravasco; Passo Mezzano; Monte Figne; back the same way.",
         "sources": [
@@ -118075,7 +118075,7 @@
       routeShapeNote: "Path 360C runs one way, from Bardineto to Bric Schenasso (5.7 km). ORMA walks it there and back on the same path: 11.5 km with 550 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bardineto. Path 360C starts here: follow its red and white waymarks.",
+        "start": "Start at Bardineto. Path 360C starts here: look for its waymark, a solid yellow triangle.",
         "sequence": "Follow the waymarks of path 360C to Bric Schenasso. Come back the same way.",
         "switches": "Path 360C waymarks from Bardineto; Bric Schenasso; back the same way.",
         "sources": [
@@ -118144,7 +118144,7 @@
       routeShapeNote: "Path 213 runs one way, from Corsiglia to Passo di Stre Biurche (4.1 km). ORMA walks it there and back on the same path: 8.3 km with 563 m of climb, about 4 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Corsiglia. Path 213 starts here: follow its red and white waymarks.",
+        "start": "Start at Corsiglia. Path 213 starts here: look for its waymark, a red square.",
         "sequence": "Follow the waymarks of path 213 to Passo di Stre Biurche. Come back the same way.",
         "switches": "Path 213 waymarks from Corsiglia; Passo di Stre Biurche; back the same way.",
         "sources": [
@@ -118211,14 +118211,14 @@
       routeShapeNote: "Path 610 runs one way, from Colli di Valletti to Sella del Monte Porcile (6.4 km). ORMA walks it there and back on the same path: 12.8 km with 512 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Colli di Valletti. Path 610 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 610 to Sella del Monte Porcile. Come back the same way.",
-        "switches": "Path 610 waymarks from Colli di Valletti; Sella del Monte Porcile; back the same way.",
+        "start": "Start at Colli di Valletti. Path 610 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 610 on the map to Sella del Monte Porcile. Come back the same way.",
+        "switches": "Path 610 from Colli di Valletti; Sella del Monte Porcile; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 610 (relation 6901779), the waymarked line",
+            "label": "OpenStreetMap hiking route 610 (relation 6901779), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6901779",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -118230,8 +118230,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 6.4 km from Colli di Valletti, where path 610 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 12.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 610 from Colli di Valletti to Sella del Monte Porcile, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 6.4 km from Colli di Valletti, where path 610 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 12.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 610 on the map from Colli di Valletti to Sella del Monte Porcile, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 610 one way: 6.4 km from Colli di Valletti (about 780 m) to Sella del Monte Porcile (about 990 m), grade E. There and back on the same path: 12.8 km with 512 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.4 km, 415 m of climb, 2:45 h one way."
       },
@@ -118251,14 +118251,14 @@
       surfaceHazards: ["About 1.2 km of path 610 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed", "About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass", "The path crosses or briefly follows a road (about 90 m): keep your dog on a short lead there", "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist"],
       terrainType: "Path, forest track and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path, forest track and quiet lanes on path 610, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Colli di Valletti (about 780 m) to Sella del Monte Porcile (about 990 m), between 770 m and 1060 m.",
+      terrainDescription: "Path, forest track and quiet lanes on path 610, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Colli di Valletti (about 780 m) to Sella del Monte Porcile (about 990 m), between 770 m and 1060 m.",
       waterDescription: "OSM maps water on the way: Fontana Sacrata. Bring a bowl for your dog, and carry water on warm days.",
       dogNotes: "Maissana and Ne publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Colli di Valletti: 6.4 km and about 360 m up to Sella del Monte Porcile, then the same way back, about 4 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 610: 610: Colli di Valletti – AV5T (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6901779" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 610 (relation 6901779), the waymarked line", url: "https://www.openstreetmap.org/relation/6901779" },
+        { label: "OpenStreetMap hiking route 610 (relation 6901779), the mapped line", url: "https://www.openstreetmap.org/relation/6901779" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.370059, lng: 9.539139, label: "Colli di Valletti, where path 610 starts" },
@@ -118278,14 +118278,14 @@
       routeShapeNote: "Path 132 runs one way, from Torpiana to Foce di Cavagina (3.6 km). ORMA walks it there and back on the same path: 7.2 km with 392 m of climb, about 3 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Torpiana. Path 132 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 132 to Foce di Cavagina. Come back the same way.",
-        "switches": "Path 132 waymarks from Torpiana; Foce di Cavagina; back the same way.",
+        "start": "Start at Torpiana. Path 132 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 132 on the map to Foce di Cavagina. Come back the same way.",
+        "switches": "Path 132 from Torpiana; Foce di Cavagina; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 132 (relation 5414008), the waymarked line",
+            "label": "OpenStreetMap hiking route 132 (relation 5414008), the mapped line",
             "url": "https://www.openstreetmap.org/relation/5414008",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -118297,8 +118297,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 3.6 km from Torpiana, where path 132 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 132 from Torpiana to Foce di Cavagina, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 3.6 km from Torpiana, where path 132 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 132 on the map from Torpiana to Foce di Cavagina, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 132 one way: 3.6 km from Torpiana (about 680 m) to Foce di Cavagina (about 1030 m), grade T. There and back on the same path: 7.2 km with 392 m of climb in all, about 3 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -118318,14 +118318,14 @@
       surfaceHazards: ["About 1.8 km each way is on quiet lanes: keep your dog close where cars may pass", "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist"],
       terrainType: "Forest track and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Forest track and quiet lanes on path 132, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Torpiana (about 680 m) to Foce di Cavagina (about 1030 m), between 660 m and 1030 m.",
+      terrainDescription: "Forest track and quiet lanes on path 132, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Torpiana (about 680 m) to Foce di Cavagina (about 1030 m), between 660 m and 1030 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Zignago publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Torpiana: 3.6 km and about 370 m up to Foce di Cavagina, then the same way back, about 3 h in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 132: 132: Torpiana – Foce di Cavagina (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5414008" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 132 (relation 5414008), the waymarked line", url: "https://www.openstreetmap.org/relation/5414008" },
+        { label: "OpenStreetMap hiking route 132 (relation 5414008), the mapped line", url: "https://www.openstreetmap.org/relation/5414008" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.311739, lng: 9.735392, label: "Torpiana, where path 132 starts" },
@@ -118345,7 +118345,7 @@
       routeShapeNote: "The waymarked path runs one way, from Bardineto to Pianfieno (3.2 km). ORMA walks it there and back on the same path: 6.5 km with 299 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bardineto. The waymarked path starts here: follow its red and white waymarks.",
+        "start": "Start at Bardineto. The waymarked path starts here: look for its waymark, a solid yellow circle with a bar through it.",
         "sequence": "Follow the waymarks of the waymarked path to Pianfieno. Come back the same way.",
         "switches": "The waymarked path waymarks from Bardineto; Pianfieno; back the same way.",
         "sources": [
@@ -118480,7 +118480,7 @@
       routeShapeNote: "Path 220 runs one way, from Ventarola to Sella nord del Monte Roncazi (2.9 km). ORMA walks it there and back on the same path: 5.8 km with 195 m of climb, about 2 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ventarola. Path 220 starts here: follow its red and white waymarks.",
+        "start": "Start at Ventarola. Path 220 starts here: look for its waymark, two yellow squares.",
         "sequence": "Follow the waymarks of path 220 to Sella nord del Monte Roncazi. Come back the same way.",
         "switches": "Path 220 waymarks from Ventarola; Sella nord del Monte Roncazi; back the same way.",
         "sources": [
@@ -118547,7 +118547,7 @@
       routeShapeNote: "Path 314 runs one way, from Tre Fontane to Monte Bano (5.9 km). ORMA walks it there and back on the same path: 11.9 km with 653 m of climb, about 5 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Tre Fontane. Path 314 starts here: follow its red and white waymarks.",
+        "start": "Start at Tre Fontane. Path 314 starts here: look for its waymark, a yellow diamond. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 314 to Monte Bano. Come back the same way.",
         "switches": "Path 314 waymarks from Tre Fontane; Monte Bano; back the same way.",
         "sources": [
@@ -118681,7 +118681,7 @@
       routeShapeNote: "Path 203 runs one way, from San Carlo di Cese to Monte Penello (4.6 km). ORMA walks it there and back on the same path: 9.2 km with 787 m of climb, about 5 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Carlo di Cese. Path 203 starts here: follow its red and white waymarks.",
+        "start": "Start at San Carlo di Cese. Path 203 starts here: look for its waymark, a red cross.",
         "sequence": "Follow the waymarks of path 203 to Monte Penello. Come back the same way.",
         "switches": "Path 203 waymarks from San Carlo di Cese; Monte Penello; back the same way.",
         "sources": [
@@ -118748,7 +118748,7 @@
       routeShapeNote: "Path 252C runs one way, from Camposilvano to Monte Penello (4.0 km). ORMA walks it there and back on the same path: 8.0 km with 653 m of climb, about 4 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Camposilvano. Path 252C starts here: follow its red and white waymarks.",
+        "start": "Start at Camposilvano. Path 252C starts here: look for its waymark, two vertical red lines. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 252C to Monte Penello. Come back the same way.",
         "switches": "Path 252C waymarks from Camposilvano; Monte Penello; back the same way.",
         "sources": [
@@ -118949,7 +118949,7 @@
       routeShapeNote: "Path 404 runs one way, from Traso to Monte Croce dei Fo (4.5 km). ORMA walks it there and back on the same path: 8.9 km with 609 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Traso. Path 404 starts here: follow its red and white waymarks.",
+        "start": "Start at Traso. Path 404 starts here: look for its waymark, a red triangle.",
         "sequence": "Follow the waymarks of path 404 to Monte Croce dei Fo. Come back the same way.",
         "switches": "Path 404 waymarks from Traso; Monte Croce dei Fo; back the same way.",
         "sources": [
@@ -119016,7 +119016,7 @@
       routeShapeNote: "Path 601C runs one way, from Caffarena to Lago del Brugneto (1.1 km). ORMA walks it there and back on the same path: 2.3 km with 169 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Caffarena. Path 601C starts here: follow its red and white waymarks.",
+        "start": "Start at Caffarena. Path 601C starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 601C to Lago del Brugneto. Come back the same way.",
         "switches": "Path 601C waymarks from Caffarena; Lago del Brugneto; back the same way.",
         "sources": [
@@ -119152,7 +119152,7 @@
       routeShapeNote: "Path 602 runs one way, from Bavastrelli to Monte Antola (4.8 km). ORMA walks it there and back on the same path: 9.5 km with 666 m of climb, about 4 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bavastrelli. Path 602 starts here: follow its red and white waymarks.",
+        "start": "Start at Bavastrelli. Path 602 starts here: look for its waymark, two empty yellow squares.",
         "sequence": "Follow the waymarks of path 602 to Monte Antola. Come back the same way.",
         "switches": "Path 602 waymarks from Bavastrelli; Monte Antola; back the same way.",
         "sources": [
@@ -119290,7 +119290,7 @@
       routeShapeNote: "Path 205 runs one way, from Casanova di Rovegno to Monte Montarlone (5.9 km). ORMA walks it there and back on the same path: 11.7 km with 599 m of climb, about 4 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Casanova di Rovegno. Path 205 starts here: follow its red and white waymarks.",
+        "start": "Start at Casanova di Rovegno. Path 205 starts here: look for its waymark, a yellow square.",
         "sequence": "Follow the waymarks of path 205 to Monte Montarlone. Come back the same way.",
         "switches": "Path 205 waymarks from Casanova di Rovegno; Monte Montarlone; back the same way.",
         "sources": [
@@ -119357,7 +119357,7 @@
       routeShapeNote: "Path 203 runs one way, from Fontanigorda to Monte Roccabruna (4.4 km). ORMA walks it there and back on the same path: 8.8 km with 568 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Fontanigorda. Path 203 starts here: follow its red and white waymarks.",
+        "start": "Start at Fontanigorda. Path 203 starts here: look for its waymark, a yellow circle.",
         "sequence": "Follow the waymarks of path 203 to Monte Roccabruna. Come back the same way.",
         "switches": "Path 203 waymarks from Fontanigorda; Monte Roccabruna; back the same way.",
         "sources": [
@@ -119424,7 +119424,7 @@
       routeShapeNote: "Path 625 runs one way, from Passo dell’Incisa to Monte Buio (4.2 km). ORMA walks it there and back on the same path: 8.3 km with 353 m of climb, about 3 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Passo dell’Incisa. Path 625 starts here: follow its red and white waymarks.",
+        "start": "Start at Passo dell’Incisa. Path 625 starts here: look for its waymark, two horizontal yellow lines, one above the other. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 625 to Monte Buio. Come back the same way.",
         "switches": "Path 625 waymarks from Passo dell’Incisa; Monte Buio; back the same way.",
         "sources": [
@@ -119495,7 +119495,7 @@
       routeShapeNote: "The waymarked path runs one way, from Bardineto to Bric Agnellino (6.9 km). ORMA walks it there and back on the same path: 13.8 km with 663 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bardineto. The waymarked path starts here: follow its red and white waymarks.",
+        "start": "Start at Bardineto. The waymarked path starts here: look for its waymark, a yellow X.",
         "sequence": "Follow the waymarks of the waymarked path to Bric Agnellino. Come back the same way.",
         "switches": "The waymarked path waymarks from Bardineto; Bric Agnellino; back the same way.",
         "sources": [
@@ -119565,7 +119565,7 @@
       routeShapeNote: "Path 617 runs one way, from Fascia to Pian della Cavalla (1.3 km). ORMA walks it there and back on the same path: 2.6 km with 155 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Fascia. Path 617 starts here: follow its red and white waymarks.",
+        "start": "Start at Fascia. Path 617 starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 617 to Pian della Cavalla. Come back the same way.",
         "switches": "Path 617 waymarks from Fascia; Pian della Cavalla; back the same way.",
         "sources": [
@@ -119699,7 +119699,7 @@
       routeShapeNote: "Path 613 runs one way, from Caffarena to Cappella di San Rocco (2.2 km). ORMA walks it there and back on the same path: 4.4 km with 227 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Caffarena. Path 613 starts here: follow its red and white waymarks.",
+        "start": "Start at Caffarena. Path 613 starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 613 to Cappella di San Rocco. Come back the same way.",
         "switches": "Path 613 waymarks from Caffarena; Cappella di San Rocco; back the same way.",
         "sources": [
@@ -119766,7 +119766,7 @@
       routeShapeNote: "Path 254C runs one way, from Priosa to Monte Pagliaro (3.1 km). ORMA walks it there and back on the same path: 6.1 km with 359 m of climb, about 2 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Priosa. Path 254C starts here: follow its red and white waymarks.",
+        "start": "Start at Priosa. Path 254C starts here: look for its waymark, two yellow Xs.",
         "sequence": "Follow the waymarks of path 254C to Monte Pagliaro. Come back the same way.",
         "switches": "Path 254C waymarks from Priosa; Monte Pagliaro; back the same way.",
         "sources": [
@@ -119833,7 +119833,7 @@
       routeShapeNote: "Path 356C runs one way, from Bardineto to Giogo di Giustenice (4.5 km). ORMA walks it there and back on the same path: 9.0 km with 427 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bardineto. Path 356C starts here: follow its red and white waymarks.",
+        "start": "Start at Bardineto. Path 356C starts here: look for its waymark, an empty yellow triangle.",
         "sequence": "Follow the waymarks of path 356C to Giogo di Giustenice. Come back the same way.",
         "switches": "Path 356C waymarks from Bardineto; Giogo di Giustenice; back the same way.",
         "sources": [
@@ -119901,7 +119901,7 @@
       routeShapeNote: "Path 302 runs one way, from Campori to Monte Bregaceto (4.0 km). ORMA walks it there and back on the same path: 7.9 km with 636 m of climb, about 4 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Campori. Path 302 starts here: follow its red and white waymarks.",
+        "start": "Start at Campori. Path 302 starts here: look for its waymark, an empty red square.",
         "sequence": "Follow the waymarks of path 302 to Monte Bregaceto. Come back the same way.",
         "switches": "Path 302 waymarks from Campori; Monte Bregaceto; back the same way.",
         "sources": [
@@ -119970,7 +119970,7 @@
       routeShapeNote: "Path 628 runs one way, from Rondanina to Fascia (4.0 km). ORMA walks it there and back on the same path: 7.9 km with 330 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Rondanina. Path 628 starts here: follow its red and white waymarks.",
+        "start": "Start at Rondanina. Path 628 starts here: look for its waymark, a solid yellow circle, with the letters AE for the Einstein route.",
         "sequence": "Follow the waymarks of path 628 to Fascia. Come back the same way.",
         "switches": "Path 628 waymarks from Rondanina; Fascia; back the same way.",
         "sources": [
@@ -120039,7 +120039,7 @@
       routeShapeNote: "Path 314 runs one way, from Lago delle Lame to Cascata della Ravezza (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 229 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Lago delle Lame. Path 314 starts here: follow its red and white waymarks.",
+        "start": "Start at Lago delle Lame. Path 314 starts here: look for its waymark, a horizontal yellow line.",
         "sequence": "Follow the waymarks of path 314 to Cascata della Ravezza. Come back the same way.",
         "switches": "Path 314 waymarks from Lago delle Lame; Cascata della Ravezza; back the same way.",
         "sources": [
@@ -120108,7 +120108,7 @@
       routeShapeNote: "Path 618 runs one way, from Tonno to Piancassina (6.2 km). ORMA walks it there and back on the same path: 12.3 km with 597 m of climb, about 4 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Tonno. Path 618 starts here: follow its red and white waymarks.",
+        "start": "Start at Tonno. Path 618 starts here: look for its waymark, a yellow ring with a horizontal line through it. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 618 to Piancassina. Come back the same way.",
         "switches": "Path 618 waymarks from Tonno; Piancassina; back the same way.",
         "sources": [
@@ -120244,14 +120244,14 @@
       routeShapeNote: "Path 609 runs one way, from Torriglia to Cappella di Garaventa (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 177 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Torriglia. Path 609 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 609 to Cappella di Garaventa. Come back the same way.",
-        "switches": "Path 609 waymarks from Torriglia; Cappella di Garaventa; back the same way.",
+        "start": "Start at Torriglia. Path 609 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 609 on the map to Cappella di Garaventa. Come back the same way.",
+        "switches": "Path 609 from Torriglia; Cappella di Garaventa; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 609 (relation 7349640), the waymarked line",
+            "label": "OpenStreetMap hiking route 609 (relation 7349640), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7349640",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -120263,8 +120263,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The green hills around Torriglia, where the walk goes (Stefano Mazzone on Wikimedia Commons, CC BY-SA 3.0), 2011-04-25, geotagged 35 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-22, in place of the route map.",
-        route: "Official one-way walk of 2.3 km from Torriglia, where path 609 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 609 from Torriglia to Cappella di Garaventa, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2.3 km from Torriglia, where path 609 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 609 on the map from Torriglia to Cappella di Garaventa, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 609 one way: 2.3 km from Torriglia (about 870 m) to Cappella di Garaventa (about 1020 m), grade T. There and back on the same path: 4.6 km with 177 m of climb in all, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -120285,7 +120285,7 @@
       surfaceHazards: ["About 2.2 km of path 609 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
       terrainType: "Path",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path on path 609, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Torriglia (about 870 m) to Cappella di Garaventa (about 1020 m), between 870 m and 1020 m.",
+      terrainDescription: "Path on path 609, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Torriglia (about 870 m) to Cappella di Garaventa (about 1020 m), between 870 m and 1020 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale dell’Antola requires a lead in the park, all year.",
       tips: "Start at Torriglia: 2.3 km and about 20 m up to Cappella di Garaventa, then the same way back, about 1 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
@@ -120293,7 +120293,7 @@
         { label: "Path 609: 609: Cappella di Garaventa – Torriglia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7349640" },
         { label: "Parco dell’Antola, Piano Integrato del Parco: Misure regolamentari (Art. 27: dogs on a lead)", url: "https://static.parcoantola.it/PianoIntegrato/REG.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 609 (relation 7349640), the waymarked line", url: "https://www.openstreetmap.org/relation/7349640" },
+        { label: "OpenStreetMap hiking route 609 (relation 7349640), the mapped line", url: "https://www.openstreetmap.org/relation/7349640" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.517048, lng: 9.168967, label: "Torriglia, where path 609 starts" },
@@ -120381,7 +120381,7 @@
       routeShapeNote: "Path 508 runs one way, from Vobbietta to Bric delle Camere (5.3 km). ORMA walks it there and back on the same path: 10.7 km with 717 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Vobbietta. Path 508 starts here: follow its red and white waymarks.",
+        "start": "Start at Vobbietta. Path 508 starts here: look for its waymark, a yellow ring.",
         "sequence": "Follow the waymarks of path 508 to Bric delle Camere. Come back the same way.",
         "switches": "Path 508 waymarks from Vobbietta; Bric delle Camere; back the same way.",
         "sources": [
@@ -125491,17 +125491,17 @@
       elevation: 267,
       hours: '1.75',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 872B runs one way, from Alpe Boggioni to Rifugio Alp de Volt (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 267 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 872B runs one way, from Alpe Boggioni to Rifugio Alp de Volt (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 267 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Alpe Boggioni (Tremezzina), at about 1,563 m; there is a car park. The red and white signs for waymarked path 872B start here.",
-        "sequence": "Follow the signs for waymarked path 872B past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt. Come back the same way.",
-        "switches": "Waymarked path 872B signs at Alpe Boggioni; Selletta del Monte Calbiga; Rifugio Venini; Alpe Bene di Sopra; Rifugio Alp de Volt; back the same way.",
+        "start": "Start at Alpe Boggioni (Tremezzina), at about 1,563 m; there is a car park. Path 872B starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 872B on the map past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt. Come back the same way.",
+        "switches": "Path 872B at Alpe Boggioni; Selletta del Monte Calbiga; Rifugio Venini; Alpe Bene di Sopra; Rifugio Alp de Volt; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 872B (relation 19918231), the waymarked line",
+            "label": "OpenStreetMap hiking route 872B (relation 19918231), the mapped line",
             "url": "https://www.openstreetmap.org/relation/19918231",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -125513,10 +125513,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The grassy ridge above Alpe Boggioni (crami on Mapillary, CC BY-SA 4.0), 2021-10-12, 26 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
-        route: "Official one-way walk of 1.4 km from Alpe Boggioni, Tremezzina, where waymarked path 872B starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 872B from Alpe Boggioni to Rifugio Alp de Volt, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 1.4 km from Alpe Boggioni, Tremezzina, where path 872B starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 872B on the map from Alpe Boggioni to Rifugio Alp de Volt, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 872B one way: 1.4 km from Alpe Boggioni (about 1,563 m) to Rifugio Alp de Volt (about 1,328 m), grade E. There and back on the same path: 2.8 km with 267 m of climb in all, about 1 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 872B one way: 1.4 km from Alpe Boggioni (about 1,563 m) to Rifugio Alp de Volt (about 1,328 m), grade E. There and back on the same path: 2.8 km with 267 m of climb in all, about 1 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -125537,20 +125537,20 @@
       surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Woodland and meadow path",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "A waymarked path (Lake Como): from Alpe Boggioni (about 1,563 m) waymarked path 872B drops across open slopes and pastures past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt (about 1,328 m).",
+      terrainDescription: "A path (Lake Como): from Alpe Boggioni (about 1,563 m) path 872B drops across open slopes and pastures past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt (about 1,328 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "Comune di Tremezzina, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini (delibera 30 of 9 Apr 2014), Art. 27: outside the owner’s home dogs may not roam “se non sono accompagnati al guinzaglio da persona capace di custodirli”, lead at most 1 m for large or aggressive dogs. Bene Lario publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Alpe Boggioni: 1.4 km and about 16 m up to Rifugio Alp de Volt, then the same way back, about 1 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.",
       sourceLinks: [
-        { label: "Waymarked path 872B: Alpe Boggioni – Rifugio Alp de Volt (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19918231" },
+        { label: "Path 872B: Alpe Boggioni – Rifugio Alp de Volt (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19918231" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento Polizia Urbana - Decoro (2014)", url: "https://www.halleyweb.com/c013252/zf/index.php/atti-generali/index/dettaglio-voce/atto/44/voce/49" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 872B (relation 19918231), the waymarked line", url: "https://www.openstreetmap.org/relation/19918231" },
+        { label: "OpenStreetMap hiking route 872B (relation 19918231), the mapped line", url: "https://www.openstreetmap.org/relation/19918231" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 46.00841, lng: 9.167691, label: "Alpe Boggioni, Tremezzina, where waymarked path 872B starts" },
-      desc: "Waymarked path 872B from Alpe Boggioni down across open slopes and pastures past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt, and back the same way: 2.8 km there and back with 267 m of climb, about 1 h 45."
+      startPoint: { lat: 46.00841, lng: 9.167691, label: "Alpe Boggioni, Tremezzina, where path 872B starts" },
+      desc: "Path 872B from Alpe Boggioni down across open slopes and pastures past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt, and back the same way: 2.8 km there and back with 267 m of climb, about 1 h 45."
     },
     'piedmont-mollieres-solomiac': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -126059,17 +126059,17 @@
       elevation: 594,
       hours: '4.08',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 883 runs one way, from el Dryz del Lyn to Chiesa di San Benedetto in Val Perlana (3.7 km). ORMA walks it there and back on the same path: 7.5 km with 594 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 883 runs one way, from el Dryz del Lyn to Chiesa di San Benedetto in Val Perlana (3.7 km). ORMA walks it there and back on the same path: 7.5 km with 594 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at el Dryz del Lyn (Tremezzina), at about 330 m. The red and white signs for waymarked path 883 start here.",
-        "sequence": "Follow the signs for waymarked path 883 past San Benedetto to Chiesa di San Benedetto in Val Perlana. Come back the same way.",
-        "switches": "Waymarked path 883 signs at el Dryz del Lyn; San Benedetto; Chiesa di San Benedetto in Val Perlana; back the same way.",
+        "start": "Start at el Dryz del Lyn (Tremezzina), at about 330 m. Path 883 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 883 on the map past San Benedetto to Chiesa di San Benedetto in Val Perlana. Come back the same way.",
+        "switches": "Path 883 at el Dryz del Lyn; San Benedetto; Chiesa di San Benedetto in Val Perlana; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 883 (relation 18687284), the waymarked line",
+            "label": "OpenStreetMap hiking route 883 (relation 18687284), the mapped line",
             "url": "https://www.openstreetmap.org/relation/18687284",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -126081,10 +126081,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The Romanesque church of San Benedetto in Val Perlana, which the walk reaches (Ottantafame on Wikimedia Commons, CC BY-SA 4.0), 2017-07-23, it shows Chiesa di San Benedetto in Val Perlana, which OpenStreetMap places 15 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-22, in place of the route map.",
-        route: "Official one-way walk of 3.7 km from el Dryz del Lyn, Tremezzina, where waymarked path 883 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 883 from el Dryz del Lyn to Chiesa di San Benedetto in Val Perlana, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.7 km from el Dryz del Lyn, Tremezzina, where path 883 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 883 on the map from el Dryz del Lyn to Chiesa di San Benedetto in Val Perlana, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 883 one way: 3.7 km from el Dryz del Lyn (about 330 m) to Chiesa di San Benedetto in Val Perlana (about 833 m), grade E. There and back on the same path: 7.5 km with 594 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 883 one way: 3.7 km from el Dryz del Lyn (about 330 m) to Chiesa di San Benedetto in Val Perlana (about 833 m), grade E. There and back on the same path: 7.5 km with 594 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -126104,20 +126104,20 @@
       surfaceHazards: ["About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track and mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lake Como): from el Dryz del Lyn (about 330 m) waymarked path 883 climbs through the woods past San Benedetto to Chiesa di San Benedetto in Val Perlana (about 833 m).",
+      terrainDescription: "A path (Lake Como): from el Dryz del Lyn (about 330 m) path 883 climbs through the woods past San Benedetto to Chiesa di San Benedetto in Val Perlana (about 833 m).",
       waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Tremezzina, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini (delibera 30 of 9 Apr 2014), Art. 27: outside the owner’s home dogs may not roam “se non sono accompagnati al guinzaglio da persona capace di custodirli”, lead at most 1 m for large or aggressive dogs.",
       tips: "Start at el Dryz del Lyn: 3.7 km and about 546 m up to Chiesa di San Benedetto in Val Perlana, then the same way back, about 4 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 883: el Dryz del Lyn – Chiesa di San Benedetto in Val Perlana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18687284" },
+        { label: "Path 883: el Dryz del Lyn – Chiesa di San Benedetto in Val Perlana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18687284" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento Polizia Urbana - Decoro (2014)", url: "https://www.halleyweb.com/c013252/zf/index.php/atti-generali/index/dettaglio-voce/atto/44/voce/49" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 883 (relation 18687284), the waymarked line", url: "https://www.openstreetmap.org/relation/18687284" },
+        { label: "OpenStreetMap hiking route 883 (relation 18687284), the mapped line", url: "https://www.openstreetmap.org/relation/18687284" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.977, lng: 9.18765, label: "el Dryz del Lyn, Tremezzina, where waymarked path 883 starts" },
-      desc: "Waymarked path 883 from el Dryz del Lyn up through the woods past San Benedetto to Chiesa di San Benedetto in Val Perlana, and back the same way: 7.5 km there and back with 594 m of climb, about 4 h 05."
+      startPoint: { lat: 45.977, lng: 9.18765, label: "el Dryz del Lyn, Tremezzina, where path 883 starts" },
+      desc: "Path 883 from el Dryz del Lyn up through the woods past San Benedetto to Chiesa di San Benedetto in Val Perlana, and back the same way: 7.5 km there and back with 594 m of climb, about 4 h 05."
     },
     'piedmont-perini-colle-pra-lorenzo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 8).
@@ -129507,17 +129507,17 @@
       elevation: 710,
       hours: '5.67',
       routeShape: 'loop',
-      routeShapeNote: "Waymarked path MiR5 is a waymarked loop of 15.0 km from Val Palot, with 710 m of climb, about 5 h 40, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path MiR5 is a loop of 15.0 km from Val Palot, with 710 m of climb, about 5 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Val Palot (Pisogne), at about 1,050 m. The red and white signs for waymarked path MiR5 start here.",
-        "sequence": "Follow the signs for waymarked path MiR5 through woods and clearings, past Rifugio Medelet and Colle di San Zeno, and round back to Val Palot.",
-        "switches": "Waymarked path MiR5 signs at Val Palot; Rifugio Medelet; Colle di San Zeno; back to Val Palot.",
+        "start": "Start at Val Palot (Pisogne), at about 1,050 m. Path MiR5 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path MiR5 on the map through woods and clearings, past Rifugio Medelet and Colle di San Zeno, and round back to Val Palot.",
+        "switches": "Path MiR5 at Val Palot; Rifugio Medelet; Colle di San Zeno; back to Val Palot.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route MiR5 (relation 6796108), the waymarked line",
+            "label": "OpenStreetMap hiking route MiR5 (relation 6796108), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6796108",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -129529,10 +129529,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The Rifugio Medelet, on the walk (Francesco Zanardini on Wikimedia Commons, CC BY-SA 3.0), 2011-11-12, geotagged 4 m from the line. Added by the photo lane on 2026-12-22, in place of the route map.",
-        route: "Official loop of 15 km from Val Palot, Pisogne, where waymarked path MiR5 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 85 OSM ways along the published line, 15 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path MiR5 from Val Palot, past Rifugio Medelet and Colle di San Zeno, and back to Val Palot, as the waymarks number it.",
+        route: "Official loop of 15 km from Val Palot, Pisogne, where path MiR5 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 85 OSM ways along the published line, 15 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path MiR5 on the map from Val Palot, past Rifugio Medelet and Colle di San Zeno, and back to Val Palot.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path MiR5: 15.0 km round from Val Palot, between about 1,039 m and 1,576 m, grade E, with 710 m of climb, about 5 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path MiR5: 15.0 km round from Val Palot, between about 1,039 m and 1,576 m, grade E, with 710 m of climb, about 5 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -129552,20 +129552,20 @@
       surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Forest track and path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked loop (Lake Iseo): from Val Palot (about 1,050 m) waymarked path MiR5 goes through woods and clearings past Rifugio Medelet and Colle di San Zeno and back to the start, between about 1,039 m and 1,576 m.",
+      terrainDescription: "A loop (Lake Iseo): from Val Palot (about 1,050 m) path MiR5 goes through woods and clearings past Rifugio Medelet and Colle di San Zeno and back to the start, between about 1,039 m and 1,576 m.",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Pisogne, Regolamento di Polizia Urbana (C.C. 36 of 29 Sep 2014, amended C.C. 45 of 21 Dec 2024), Art. 27 c. 2: “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio”, with a muzzle as well for dangerous breeds.",
       tips: "Start at Val Palot: 15.0 km round with about 710 m of climb, about 5 h 40, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path MiR5: Malghe in Rete - Anello 5 - Val Palot (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6796108" },
+        { label: "Path MiR5: Malghe in Rete - Anello 5 - Val Palot (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6796108" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento di polizia urbana (C.C. 36/2014, mod. C.C. 45/2024)", url: "https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcbpsDDLKsHrBKbyqxeMx%2fsykz0qKJDCCQ8d9daY3SeKp8nNACML3r1m" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route MiR5 (relation 6796108), the waymarked line", url: "https://www.openstreetmap.org/relation/6796108" },
+        { label: "OpenStreetMap hiking route MiR5 (relation 6796108), the mapped line", url: "https://www.openstreetmap.org/relation/6796108" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.797815, lng: 10.174316, label: "Val Palot, Pisogne, where waymarked path MiR5 starts" },
-      desc: "Waymarked path MiR5, a waymarked loop from Val Palot through woods and clearings past Rifugio Medelet and Colle di San Zeno, back to the start: 15.0 km round with 710 m of climb, about 5 h 40."
+      startPoint: { lat: 45.797815, lng: 10.174316, label: "Val Palot, Pisogne, where path MiR5 starts" },
+      desc: "Path MiR5, a loop from Val Palot through woods and clearings past Rifugio Medelet and Colle di San Zeno, back to the start: 15.0 km round with 710 m of climb, about 5 h 40."
     },
     'piedmont-tetti-pra-del-soglio-tetto-luchinet': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -129934,17 +129934,17 @@
       elevation: 232,
       hours: '2.42',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path VE2 runs one way, from Casate to Cappella del Vago (3.7 km). ORMA walks it there and back on the same path: 7.3 km with 232 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path VE2 runs one way, from Casate to Cappella del Vago (3.7 km). ORMA walks it there and back on the same path: 7.3 km with 232 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Casate (Colazza), at about 558 m. The red and white signs for waymarked path VE2 start here.",
-        "sequence": "Follow the signs for waymarked path VE2 past Alpe Brasciaut(Alpe Brizzaldi) and Bocchetta Borsaga to Cappella del Vago. Come back the same way.",
-        "switches": "Waymarked path VE2 signs at Casate; Alpe Brasciaut(Alpe Brizzaldi); Bocchetta Borsaga; Cappella del Vago; back the same way.",
+        "start": "Start at Casate (Colazza), at about 558 m. Path VE2 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path VE2 on the map past Alpe Brasciaut(Alpe Brizzaldi) and Bocchetta Borsaga to Cappella del Vago. Come back the same way.",
+        "switches": "Path VE2 at Casate; Alpe Brasciaut(Alpe Brizzaldi); Bocchetta Borsaga; Cappella del Vago; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route VE2 (relation 8788251), the waymarked line",
+            "label": "OpenStreetMap hiking route VE2 (relation 8788251), the mapped line",
             "url": "https://www.openstreetmap.org/relation/8788251",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -129956,10 +129956,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "A painted votive shrine near Casate (Ili5678 on Wikimedia Commons, CC BY-SA 4.0), 2018-06-14, 4 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
-        route: "Official one-way walk of 3.7 km from Casate, Colazza, where waymarked path VE2 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path VE2 from Casate to Cappella del Vago, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.7 km from Casate, Colazza, where path VE2 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path VE2 on the map from Casate to Cappella del Vago, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path VE2 one way: 3.7 km from Casate (about 558 m) to Cappella del Vago (about 692 m), grade E. There and back on the same path: 7.3 km with 232 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path VE2 one way: 3.7 km from Casate (about 558 m) to Cappella del Vago (about 692 m), grade E. There and back on the same path: 7.3 km with 232 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -129980,21 +129980,21 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago d'Orta): from Casate (about 558 m) waymarked path VE2 climbs through the woods past Alpe Brasciaut(Alpe Brizzaldi) and Bocchetta Borsaga to Cappella del Vago (about 692 m).",
+      terrainDescription: "A path (Lago d'Orta): from Casate (about 558 m) path VE2 climbs through the woods past Alpe Brasciaut(Alpe Brizzaldi) and Bocchetta Borsaga to Cappella del Vago (about 692 m).",
       waterDescription: "OSM maps 2 fountains or springs on the way (Fontana di Pizzola and Tre Fontane); check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Colazza, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini, Art. 107: on areas open to the public dogs must always be on a lead except in places set aside for them, large, medium or biting dogs also muzzled (“Sulle aree aperta al pubblico i cani devono sempre essere condotti, salvo nei luoghi espressamente destinati, al guinzaglio”). Comune di Ameno, Regolamento di polizia urbana, Art. 55: in public places or places open to public transit dogs may not go about unless on a lead and wearing a muzzle (“è vietato far circolare cani od altri animali se non assicurati al guinzaglio e muniti di idonea museruola”).",
       tips: "Start at Casate: 3.7 km and about 183 m up to Cappella del Vago, then the same way back, about 2 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path VE2: VE2 - Colazza - Cappella del Vago (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8788251" },
+        { label: "Path VE2: VE2 - Colazza - Cappella del Vago (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8788251" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento di polizia urbana (PDF)", url: "https://comune.colazza.no.it/it-it/download/doc05135920200220185208-pdf-1612-5-29-768262d52d4406d8e01b5dfaf48edf19" },
         { label: "Regolamento di polizia urbana (PDF)", url: "https://www.comune.ameno.no.it/it-it/download/regolamento-di-polizia-urbana-pdf-4935-5-2-09b1bfe125b2ca141fb93d49cfd2d2b4" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route VE2 (relation 8788251), the waymarked line", url: "https://www.openstreetmap.org/relation/8788251" },
+        { label: "OpenStreetMap hiking route VE2 (relation 8788251), the mapped line", url: "https://www.openstreetmap.org/relation/8788251" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.792763, lng: 8.496427, label: "Casate, Colazza, where waymarked path VE2 starts" },
-      desc: "Waymarked path VE2 from Casate up through the woods past Alpe Brasciaut(Alpe Brizzaldi) and Bocchetta Borsaga to Cappella del Vago, and back the same way: 7.3 km there and back with 232 m of climb, about 2 h 25."
+      startPoint: { lat: 45.792763, lng: 8.496427, label: "Casate, Colazza, where path VE2 starts" },
+      desc: "Path VE2 from Casate up through the woods past Alpe Brasciaut(Alpe Brizzaldi) and Bocchetta Borsaga to Cappella del Vago, and back the same way: 7.3 km there and back with 232 m of climb, about 2 h 25."
     },
     'piedmont-fau-sea-di-torre': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 9).
@@ -136325,17 +136325,17 @@
       elevation: 675,
       hours: '4.17',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 887 runs one way, from Mugnano to Ossino (2.2 km). ORMA walks it there and back on the same path: 4.5 km with 675 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 887 runs one way, from Mugnano to Ossino (2.2 km). ORMA walks it there and back on the same path: 4.5 km with 675 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Mugnano (Tremezzina), at about 296 m. The red and white signs for waymarked path 887 start here.",
-        "sequence": "Follow the signs for waymarked path 887 past Eremo to Ossino. Come back the same way.",
-        "switches": "Waymarked path 887 signs at Mugnano; Eremo; Ossino; back the same way.",
+        "start": "Start at Mugnano (Tremezzina), at about 296 m. Path 887 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 887 on the map past Eremo to Ossino. Come back the same way.",
+        "switches": "Path 887 at Mugnano; Eremo; Ossino; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 887 (relation 18667012), the waymarked line",
+            "label": "OpenStreetMap hiking route 887 (relation 18667012), the mapped line",
             "url": "https://www.openstreetmap.org/relation/18667012",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -136347,10 +136347,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The path above Ossino (Kaitu on Wikimedia Commons, CC BY-SA 4.0), 2022-04-25, 11 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
-        route: "Official one-way walk of 2.2 km from Mugnano, Tremezzina, where waymarked path 887 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 887 from Mugnano to Ossino, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 2.2 km from Mugnano, Tremezzina, where path 887 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 887 on the map from Mugnano to Ossino, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 887 one way: 2.2 km from Mugnano (about 296 m) to Ossino (about 973 m), grade E. There and back on the same path: 4.5 km with 675 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 887 one way: 2.2 km from Mugnano (about 296 m) to Ossino (about 973 m), grade E. There and back on the same path: 4.5 km with 675 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -136370,20 +136370,20 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Woodland and meadow path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Como): from Mugnano (about 296 m) waymarked path 887 climbs through the woods past Eremo to Ossino (about 973 m).",
+      terrainDescription: "A path (Lake Como): from Mugnano (about 296 m) path 887 climbs through the woods past Eremo to Ossino (about 973 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Tremezzina, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini (delibera 30 of 9 Apr 2014), Art. 27: outside the owner’s home dogs may not roam “se non sono accompagnati al guinzaglio da persona capace di custodirli”, lead at most 1 m for large or aggressive dogs.",
       tips: "Start at Mugnano: 2.2 km and about 675 m up to Ossino, then the same way back, about 4 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 887: Mugnano – Ossino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18667012" },
+        { label: "Path 887: Mugnano – Ossino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18667012" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento Polizia Urbana - Decoro (2014)", url: "https://www.halleyweb.com/c013252/zf/index.php/atti-generali/index/dettaglio-voce/atto/44/voce/49" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 887 (relation 18667012), the waymarked line", url: "https://www.openstreetmap.org/relation/18667012" },
+        { label: "OpenStreetMap hiking route 887 (relation 18667012), the mapped line", url: "https://www.openstreetmap.org/relation/18667012" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.980215, lng: 9.198997, label: "Mugnano, Tremezzina, where waymarked path 887 starts" },
-      desc: "Waymarked path 887 from Mugnano up through the woods past Eremo to Ossino, and back the same way: 4.5 km there and back with 675 m of climb, about 4 h 10."
+      startPoint: { lat: 45.980215, lng: 9.198997, label: "Mugnano, Tremezzina, where path 887 starts" },
+      desc: "Path 887 from Mugnano up through the woods past Eremo to Ossino, and back the same way: 4.5 km there and back with 675 m of climb, about 4 h 10."
     },
     'piedmont-goletto-orgeri': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 10).
@@ -139954,17 +139954,17 @@
       elevation: 710,
       hours: '4.33',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 886 runs one way, from Mezzegra to Sasso di Piazzo (2.1 km). ORMA walks it there and back on the same path: 4.1 km with 710 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 886 runs one way, from Mezzegra to Sasso di Piazzo (2.1 km). ORMA walks it there and back on the same path: 4.1 km with 710 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Mezzegra (Tremezzina), at about 277 m. The red and white signs for waymarked path 886 start here.",
-        "sequence": "Follow the signs for waymarked path 886 past Chiesa di Sant'Abbondio and Mugnano to Sasso di Piazzo. Come back the same way.",
-        "switches": "Waymarked path 886 signs at Mezzegra; Chiesa di Sant'Abbondio; Mugnano; Sasso di Piazzo; back the same way.",
+        "start": "Start at Mezzegra (Tremezzina), at about 277 m. Path 886 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 886 on the map past Chiesa di Sant'Abbondio and Mugnano to Sasso di Piazzo. Come back the same way.",
+        "switches": "Path 886 at Mezzegra; Chiesa di Sant'Abbondio; Mugnano; Sasso di Piazzo; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 886 (relation 18666992), the waymarked line",
+            "label": "OpenStreetMap hiking route 886 (relation 18666992), the mapped line",
             "url": "https://www.openstreetmap.org/relation/18666992",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -139976,10 +139976,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "Lake Como towards Tremezzo, seen from the churchyard of Sant’Abbondio (Kaitu on Wikimedia Commons, CC BY-SA 4.0), 2014-04-06, geotagged 44 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-22, in place of the route map.",
-        route: "Official one-way walk of 2.1 km from Mezzegra, Tremezzina, where waymarked path 886 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 886 from Mezzegra to Sasso di Piazzo, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 2.1 km from Mezzegra, Tremezzina, where path 886 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 886 on the map from Mezzegra to Sasso di Piazzo, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 886 one way: 2.1 km from Mezzegra (about 277 m) to Sasso di Piazzo (about 986 m), grade E. There and back on the same path: 4.1 km with 710 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 886 one way: 2.1 km from Mezzegra (about 277 m) to Sasso di Piazzo (about 986 m), grade E. There and back on the same path: 4.1 km with 710 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -139999,20 +139999,20 @@
       surfaceHazards: ["About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Como): from Mezzegra (about 277 m) waymarked path 886 climbs through the woods past Chiesa di Sant'Abbondio and Mugnano to Sasso di Piazzo (about 986 m).",
+      terrainDescription: "A path (Lake Como): from Mezzegra (about 277 m) path 886 climbs through the woods past Chiesa di Sant'Abbondio and Mugnano to Sasso di Piazzo (about 986 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Tremezzina, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini (delibera 30 of 9 Apr 2014), Art. 27: outside the owner’s home dogs may not roam “se non sono accompagnati al guinzaglio da persona capace di custodirli”, lead at most 1 m for large or aggressive dogs.",
       tips: "Start at Mezzegra: 2.1 km and about 710 m up to Sasso di Piazzo, then the same way back, about 4 h 20 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path 886: Mezzegra – Sasso di Piazzo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18666992" },
+        { label: "Path 886: Mezzegra – Sasso di Piazzo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18666992" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento Polizia Urbana - Decoro (2014)", url: "https://www.halleyweb.com/c013252/zf/index.php/atti-generali/index/dettaglio-voce/atto/44/voce/49" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 886 (relation 18666992), the waymarked line", url: "https://www.openstreetmap.org/relation/18666992" },
+        { label: "OpenStreetMap hiking route 886 (relation 18666992), the mapped line", url: "https://www.openstreetmap.org/relation/18666992" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.982425, lng: 9.203199, label: "Mezzegra, Tremezzina, where waymarked path 886 starts" },
-      desc: "Waymarked path 886 from Mezzegra up through the woods past Chiesa di Sant'Abbondio and Mugnano to Sasso di Piazzo, and back the same way: 4.1 km there and back with 710 m of climb, about 4 h 20."
+      startPoint: { lat: 45.982425, lng: 9.203199, label: "Mezzegra, Tremezzina, where path 886 starts" },
+      desc: "Path 886 from Mezzegra up through the woods past Chiesa di Sant'Abbondio and Mugnano to Sasso di Piazzo, and back the same way: 4.1 km there and back with 710 m of climb, about 4 h 20."
     },
     'piedmont-vaglio-chiesa-parrocchiale-di-san-defendente': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -141583,7 +141583,7 @@
       routeShapeNote: "Waymarked path 13 runs one way, from Ronchetti to Dosso dei Camosci (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 415 m of climb, about 2 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ronchetti (Villa Carcina), at about 281 m. The red and white signs for waymarked path 13 start here.",
+        "start": "Start at Ronchetti (Villa Carcina), at about 281 m. Waymarked path 13 starts here: look for its waymark, the number 13 on yellow and white stripes.",
         "sequence": "Follow the signs for waymarked path 13 past Fontanino and Piano dei Torcoli to Dosso dei Camosci. Come back the same way.",
         "switches": "Waymarked path 13 signs at Ronchetti; Fontanino; Piano dei Torcoli; Dosso dei Camosci; back the same way.",
         "sources": [
@@ -141603,7 +141603,7 @@
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 2.1 km from Ronchetti, Villa Carcina, where waymarked path 13 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 13 from Ronchetti to Dosso dei Camosci, as the waymarks number it, and come back the same way.",
+        routeNumbers: "Follow the signs for waymarked path 13 from Ronchetti to Dosso dei Camosci, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path 13 one way: 2.1 km from Ronchetti (about 281 m) to Dosso dei Camosci (about 698 m), grade E. There and back on the same path: 4.2 km with 415 m of climb in all, about 2 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -142292,17 +142292,17 @@
       elevation: 322,
       hours: '3.08',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path VH2 runs one way, from Massino Visconti to Alpe Canà (4.4 km). ORMA walks it there and back on the same path: 8.8 km with 322 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path VH2 runs one way, from Massino Visconti to Alpe Canà (4.4 km). ORMA walks it there and back on the same path: 8.8 km with 322 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Massino Visconti, at about 478 m. The red and white signs for waymarked path VH2 start here.",
-        "sequence": "Follow the signs for waymarked path VH2 past Chiesa di San Michele (Sec. XI), Monte and Alpe Airola to Alpe Canà. Come back the same way.",
-        "switches": "Waymarked path VH2 signs at Massino Visconti; Chiesa di San Michele (Sec. XI); Monte; Alpe Airola; Alpe Canà; back the same way.",
+        "start": "Start at Massino Visconti, at about 478 m. Path VH2 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path VH2 on the map past Chiesa di San Michele (Sec. XI), Monte and Alpe Airola to Alpe Canà. Come back the same way.",
+        "switches": "Path VH2 at Massino Visconti; Chiesa di San Michele (Sec. XI); Monte; Alpe Airola; Alpe Canà; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route VH2 (relation 8762418), the waymarked line",
+            "label": "OpenStreetMap hiking route VH2 (relation 8762418), the mapped line",
             "url": "https://www.openstreetmap.org/relation/8762418",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -142314,10 +142314,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The chapel near Alpe Canà (Francoerbi on Wikimedia Commons, CC BY-SA 4.0), 2015-08-02, 9 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
-        route: "Official one-way walk of 4.4 km from Massino Visconti, where waymarked path VH2 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path VH2 from Massino Visconti to Alpe Canà, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 4.4 km from Massino Visconti, where path VH2 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path VH2 on the map from Massino Visconti to Alpe Canà, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path VH2 one way: 4.4 km from Massino Visconti (about 478 m) to Alpe Canà (about 743 m), grade T. There and back on the same path: 8.8 km with 322 m of climb in all, about 3 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path VH2 one way: 4.4 km from Massino Visconti (about 478 m) to Alpe Canà (about 743 m), grade T. There and back on the same path: 8.8 km with 322 m of climb in all, about 3 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -142338,20 +142338,20 @@
       surfaceHazards: ["About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago d'Orta): from Massino Visconti (about 478 m) waymarked path VH2 climbs through the woods past Chiesa di San Michele (Sec. XI), Monte and Alpe Airola to Alpe Canà (about 743 m).",
+      terrainDescription: "A path (Lago d'Orta): from Massino Visconti (about 478 m) path VH2 climbs through the woods past Chiesa di San Michele (Sec. XI), Monte and Alpe Airola to Alpe Canà (about 743 m).",
       waterDescription: "OSM maps 3 fountains or springs on the way (Ex Lavatoio); check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Brovello-Carpugnino, Regolamento comunale sulla tutela degli animali (DCC 37 of 29/11/2022), Art. 10: dogs may enter all public areas and areas of public use but must be on a lead there, biting dogs muzzled; banned only from children's play areas (“In tali luoghi i cani vanno tenuti al guinzaglio”). Massino Visconti publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Massino Visconti: 4.4 km and about 292 m up to Alpe Canà, then the same way back, about 3 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path VH2: VH2 - Massino Visconti - Alpe Canà (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8762418" },
+        { label: "Path VH2: VH2 - Massino Visconti - Alpe Canà (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8762418" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento comunale sulla tutela degli animali (PDF)", url: "https://www.comune.brovellocarpugnino.vb.it/portals/1902/SiscomArchivio/7/Regolamento%20per%20la%20tutela%20degli%20animali%202022.pdf" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route VH2 (relation 8762418), the waymarked line", url: "https://www.openstreetmap.org/relation/8762418" },
+        { label: "OpenStreetMap hiking route VH2 (relation 8762418), the mapped line", url: "https://www.openstreetmap.org/relation/8762418" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.824142, lng: 8.53993, label: "Massino Visconti, where waymarked path VH2 starts" },
-      desc: "Waymarked path VH2 from Massino Visconti up through the woods past Chiesa di San Michele (Sec. XI), Monte and Alpe Airola to Alpe Canà, and back the same way: 8.8 km there and back with 322 m of climb, about 3 h 05."
+      startPoint: { lat: 45.824142, lng: 8.53993, label: "Massino Visconti, where path VH2 starts" },
+      desc: "Path VH2 from Massino Visconti up through the woods past Chiesa di San Michele (Sec. XI), Monte and Alpe Airola to Alpe Canà, and back the same way: 8.8 km there and back with 322 m of climb, about 3 h 05."
     },
     'lombardy-prati-venzuoli-barchi': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -143143,17 +143143,17 @@
       elevation: 322,
       hours: '2.58',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path P02C runs one way, from Alpe Colletta to Grup dal Todum (3.4 km). ORMA walks it there and back on the same path: 6.8 km with 322 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path P02C runs one way, from Alpe Colletta to Grup dal Todum (3.4 km). ORMA walks it there and back on the same path: 6.8 km with 322 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Alpe Colletta (Miazzina), at about 997 m. The red and white signs for waymarked path P02C start here.",
-        "sequence": "Follow the signs for waymarked path P02C to Grup dal Todum. Come back the same way.",
-        "switches": "Waymarked path P02C signs at Alpe Colletta; Grup dal Todum; back the same way.",
+        "start": "Start at Alpe Colletta (Miazzina), at about 997 m. Path P02C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path P02C on the map to Grup dal Todum. Come back the same way.",
+        "switches": "Path P02C at Alpe Colletta; Grup dal Todum; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route P02C (relation 8027804), the waymarked line",
+            "label": "OpenStreetMap hiking route P02C (relation 8027804), the mapped line",
             "url": "https://www.openstreetmap.org/relation/8027804",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -143165,10 +143165,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 3.4 km from Alpe Colletta, Miazzina, where waymarked path P02C starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path P02C from Alpe Colletta to Grup dal Todum, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.4 km from Alpe Colletta, Miazzina, where path P02C starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path P02C on the map from Alpe Colletta to Grup dal Todum, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path P02C one way: 3.4 km from Alpe Colletta (about 997 m) to Grup dal Todum (about 1,068 m), grade T. There and back on the same path: 6.8 km with 322 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path P02C one way: 3.4 km from Alpe Colletta (about 997 m) to Grup dal Todum (about 1,068 m), grade T. There and back on the same path: 6.8 km with 322 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -143189,20 +143189,20 @@
       surfaceHazards: ["About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago di Mergozzo – Lake Maggiore): from Alpe Colletta (about 997 m) waymarked path P02C runs through the woods to Grup dal Todum (about 1,068 m).",
+      terrainDescription: "A path (Lago di Mergozzo – Lake Maggiore): from Alpe Colletta (about 997 m) path P02C runs through the woods to Grup dal Todum (about 1,068 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Cossogno, Regolamento comunale di polizia urbana (DCC n. 25 of 27/10/2026), Art. 28: dogs taken into public spaces must be kept on a lead except in areas set aside for dogs to run free, and must not roam without the owner's actual custody (“I cani condotti negli spazi pubblici devono essere tenuti al guinzaglio”). Miazzina publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Alpe Colletta: 3.4 km and about 197 m up to Grup dal Todum, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path P02C: P02c - Memoriale Alpini - Alpe della Chiesa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8027804" },
+        { label: "Path P02C: P02c - Memoriale Alpini - Alpe della Chiesa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8027804" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento comunale di polizia urbana (PDF)", url: "https://www.comune.cossogno.vb.it/portals/2226/SiscomArchivio/7/regolamento%20di%20polizia%20urbana.pdf" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route P02C (relation 8027804), the waymarked line", url: "https://www.openstreetmap.org/relation/8027804" },
+        { label: "OpenStreetMap hiking route P02C (relation 8027804), the mapped line", url: "https://www.openstreetmap.org/relation/8027804" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.983408, lng: 8.528168, label: "Alpe Colletta, Miazzina, where waymarked path P02C starts" },
-      desc: "Waymarked path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35."
+      startPoint: { lat: 45.983408, lng: 8.528168, label: "Alpe Colletta, Miazzina, where path P02C starts" },
+      desc: "Path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35."
     },
     'piedmont-bouil-damian': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 11).
@@ -145125,7 +145125,7 @@
       routeShapeNote: "Waymarked path 17 runs one way, from Caricatore to Monte Curto (2.2 km). ORMA walks it there and back on the same path: 4.5 km with 382 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Caricatore (Villa Carcina), at about 302 m. The red and white signs for waymarked path 17 start here.",
+        "start": "Start at Caricatore (Villa Carcina), at about 302 m. Waymarked path 17 starts here: look for its waymark, the number 17 on yellow and white stripes.",
         "sequence": "Follow the signs for waymarked path 17 past Sòc to Monte Curto. Come back the same way.",
         "switches": "Waymarked path 17 signs at Caricatore; Sòc; Monte Curto; back the same way.",
         "sources": [
@@ -145145,7 +145145,7 @@
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 2.2 km from Caricatore, Villa Carcina, where waymarked path 17 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 57 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 17 from Caricatore to Monte Curto, as the waymarks number it, and come back the same way.",
+        routeNumbers: "Follow the signs for waymarked path 17 from Caricatore to Monte Curto, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path 17 one way: 2.2 km from Caricatore (about 302 m) to Monte Curto (about 596 m), grade E. There and back on the same path: 4.5 km with 382 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -147177,17 +147177,17 @@
       elevation: 787,
       hours: '5.00',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 895 runs one way, from Tremezzo to Monti di Brente (3.2 km). ORMA walks it there and back on the same path: 6.3 km with 787 m of climb, about 5 h, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 895 runs one way, from Tremezzo to Monti di Brente (3.2 km). ORMA walks it there and back on the same path: 6.3 km with 787 m of climb, about 5 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Tremezzo (Tremezzina), at about 192 m. The red and white signs for waymarked path 895 start here.",
-        "sequence": "Follow the signs for waymarked path 895 past Chiesa di San Rocco to Monti di Brente. Come back the same way.",
-        "switches": "Waymarked path 895 signs at Tremezzo; Chiesa di San Rocco; Monti di Brente; back the same way.",
+        "start": "Start at Tremezzo (Tremezzina), at about 192 m. Path 895 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 895 on the map past Chiesa di San Rocco to Monti di Brente. Come back the same way.",
+        "switches": "Path 895 at Tremezzo; Chiesa di San Rocco; Monti di Brente; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 895 (relation 18681116), the waymarked line",
+            "label": "OpenStreetMap hiking route 895 (relation 18681116), the mapped line",
             "url": "https://www.openstreetmap.org/relation/18681116",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -147199,10 +147199,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "Lake Como from the Monti di Brente (lnfgpp57 on Mapillary, CC BY-SA 4.0), 2023-04-14, 14 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
-        route: "Official one-way walk of 3.2 km from Tremezzo, Tremezzina, where waymarked path 895 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 895 from Tremezzo to Monti di Brente, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.2 km from Tremezzo, Tremezzina, where path 895 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 895 on the map from Tremezzo to Monti di Brente, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 895 one way: 3.2 km from Tremezzo (about 192 m) to Monti di Brente (about 979 m), grade E. There and back on the same path: 6.3 km with 787 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 895 one way: 3.2 km from Tremezzo (about 192 m) to Monti di Brente (about 979 m), grade E. There and back on the same path: 6.3 km with 787 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -147222,20 +147222,20 @@
       surfaceHazards: ["About 4.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Como): from Tremezzo (about 192 m) waymarked path 895 climbs through woods and clearings past Chiesa di San Rocco to Monti di Brente (about 979 m).",
+      terrainDescription: "A path (Lake Como): from Tremezzo (about 192 m) path 895 climbs through woods and clearings past Chiesa di San Rocco to Monti di Brente (about 979 m).",
       waterDescription: "OSM maps 5 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Tremezzina, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini (delibera 30 of 9 Apr 2014), Art. 27: outside the owner’s home dogs may not roam “se non sono accompagnati al guinzaglio da persona capace di custodirli”, lead at most 1 m for large or aggressive dogs.",
       tips: "Start at Tremezzo: 3.2 km and about 787 m up to Monti di Brente, then the same way back, about 5 h in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path 895: Tremezzo – Monti di Brente (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18681116" },
+        { label: "Path 895: Tremezzo – Monti di Brente (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18681116" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento Polizia Urbana - Decoro (2014)", url: "https://www.halleyweb.com/c013252/zf/index.php/atti-generali/index/dettaglio-voce/atto/44/voce/49" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 895 (relation 18681116), the waymarked line", url: "https://www.openstreetmap.org/relation/18681116" },
+        { label: "OpenStreetMap hiking route 895 (relation 18681116), the mapped line", url: "https://www.openstreetmap.org/relation/18681116" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.981648, lng: 9.21403, label: "Tremezzo, Tremezzina, where waymarked path 895 starts" },
-      desc: "Waymarked path 895 from Tremezzo up through woods and clearings past Chiesa di San Rocco to Monti di Brente, and back the same way: 6.3 km there and back with 787 m of climb, about 5 h."
+      startPoint: { lat: 45.981648, lng: 9.21403, label: "Tremezzo, Tremezzina, where path 895 starts" },
+      desc: "Path 895 from Tremezzo up through woods and clearings past Chiesa di San Rocco to Monti di Brente, and back the same way: 6.3 km there and back with 787 m of climb, about 5 h."
     },
     'lombardy-zocche-alpe-canale': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -148244,17 +148244,17 @@
       elevation: 277,
       hours: '2.08',
       routeShape: 'loop',
-      routeShapeNote: "A waymarked loop of 4.6 km from Borno, with 277 m of climb, about 2 h 05, the length, climb and time measured by ORMA.",
+      routeShapeNote: "A loop of 4.6 km from Borno, with 277 m of climb, about 2 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Borno, at about 889 m; there is a car park. The red and white signs for the waymarked path start here.",
-        "sequence": "Follow the signs for the waymarked path across open slopes and pastures, past Navertino and Chiesetta di San Fiorino, and round back to Borno.",
-        "switches": "The waymarked path signs at Borno; Navertino; Chiesetta di San Fiorino; back to Borno.",
+        "start": "Start at Borno, at about 889 m; there is a car park. The path starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow the path on the map across open slopes and pastures, past Navertino and Chiesetta di San Fiorino, and round back to Borno.",
+        "switches": "The path at Borno; Navertino; Chiesetta di San Fiorino; back to Borno.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 7638236 (relation 7638236), the waymarked line",
+            "label": "OpenStreetMap hiking route 7638236 (relation 7638236), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7638236",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -148266,10 +148266,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official loop of 4.6 km from Borno, where the waymarked path starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 54 OSM ways along the published line, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white waymarks of the loop from Borno, past Navertino and Chiesetta di San Fiorino, and back to Borno on the same waymarked path.",
+        route: "Official loop of 4.6 km from Borno, where the path starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 54 OSM ways along the published line, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the line on the map of the loop from Borno, past Navertino and Chiesetta di San Fiorino, and back to Borno on the same path.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "The waymarked path: 4.6 km round from Borno, between about 863 m and 1,027 m, grade E, with 277 m of climb, about 2 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "The path: 4.6 km round from Borno, between about 863 m and 1,027 m, grade E, with 277 m of climb, about 2 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -148289,19 +148289,19 @@
       surfaceHazards: ["About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 49% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 160 m in all: lead on there"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "A waymarked loop (Val Camonica): from Borno (about 889 m) the waymarked path goes across open slopes and pastures past Navertino and Chiesetta di San Fiorino and back to the start, between about 863 m and 1,027 m.",
+      terrainDescription: "A loop (Val Camonica): from Borno (about 889 m) the path goes across open slopes and pastures past Navertino and Chiesetta di San Fiorino and back to the start, between about 863 m and 1,027 m.",
       waterDescription: "OSM maps 8 fountains or springs on the way (Fontana del Mestolino and Fontana dei Roncagnoli); check they are running. Bring a bowl for your dog.",
       dogNotes: "Borno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Borno: 4.6 km round with about 277 m of climb, about 2 h 05, measured by ORMA. The slopes are open: start early on hot days.",
       sourceLinks: [
-        { label: "Waymarked path 7638236: Sentiero delle Palete (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7638236" },
+        { label: "Path 7638236: Sentiero delle Palete (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7638236" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route (relation 7638236), the waymarked line", url: "https://www.openstreetmap.org/relation/7638236" },
+        { label: "OpenStreetMap hiking route (relation 7638236), the mapped line", url: "https://www.openstreetmap.org/relation/7638236" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.947239, lng: 10.205783, label: "Borno, where the waymarked path starts" },
-      desc: "A waymarked loop from Borno across open slopes and pastures past Navertino and Chiesetta di San Fiorino, back to the start: 4.6 km round with 277 m of climb, about 2 h 05."
+      startPoint: { lat: 45.947239, lng: 10.205783, label: "Borno, where the path starts" },
+      desc: "A loop from Borno across open slopes and pastures past Navertino and Chiesetta di San Fiorino, back to the start: 4.6 km round with 277 m of climb, about 2 h 05."
     },
     'piedmont-pianezze-chiesa-parrocchiale-di-san-grato': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -148882,17 +148882,17 @@
       elevation: 633,
       hours: '4.08',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 884 runs one way, from el Dryz del Lyn to Cumulo (3.0 km). ORMA walks it there and back on the same path: 6.0 km with 633 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 884 runs one way, from el Dryz del Lyn to Cumulo (3.0 km). ORMA walks it there and back on the same path: 6.0 km with 633 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at el Dryz del Lyn (Tremezzina), at about 330 m. The red and white signs for waymarked path 884 start here.",
-        "sequence": "Follow the signs for waymarked path 884 past Possa to Cumulo. Come back the same way.",
-        "switches": "Waymarked path 884 signs at el Dryz del Lyn; Possa; Cumulo; back the same way.",
+        "start": "Start at el Dryz del Lyn (Tremezzina), at about 330 m. Path 884 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 884 on the map past Possa to Cumulo. Come back the same way.",
+        "switches": "Path 884 at el Dryz del Lyn; Possa; Cumulo; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 884 (relation 18687781), the waymarked line",
+            "label": "OpenStreetMap hiking route 884 (relation 18687781), the mapped line",
             "url": "https://www.openstreetmap.org/relation/18687781",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -148904,10 +148904,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "Lake Como above Ossuccio (Kaitu on Wikimedia Commons, CC BY-SA 4.0), 2022-04-25, 0 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
-        route: "Official one-way walk of 3 km from el Dryz del Lyn, Tremezzina, where waymarked path 884 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 884 from el Dryz del Lyn to Cumulo, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3 km from el Dryz del Lyn, Tremezzina, where path 884 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 884 on the map from el Dryz del Lyn to Cumulo, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 884 one way: 3.0 km from el Dryz del Lyn (about 330 m) to Cumulo (about 963 m), grade T. There and back on the same path: 6.0 km with 633 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 884 one way: 3.0 km from el Dryz del Lyn (about 330 m) to Cumulo (about 963 m), grade T. There and back on the same path: 6.0 km with 633 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -148927,20 +148927,20 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Forest track and path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Como): from el Dryz del Lyn (about 330 m) waymarked path 884 climbs through the woods past Possa to Cumulo (about 963 m).",
+      terrainDescription: "A path (Lake Como): from el Dryz del Lyn (about 330 m) path 884 climbs through the woods past Possa to Cumulo (about 963 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Tremezzina, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini (delibera 30 of 9 Apr 2014), Art. 27: outside the owner’s home dogs may not roam “se non sono accompagnati al guinzaglio da persona capace di custodirli”, lead at most 1 m for large or aggressive dogs.",
       tips: "Start at el Dryz del Lyn: 3.0 km and about 633 m up to Cumulo, then the same way back, about 4 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 884: el Dryz del Lyn – Cumulo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18687781" },
+        { label: "Path 884: el Dryz del Lyn – Cumulo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18687781" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento Polizia Urbana - Decoro (2014)", url: "https://www.halleyweb.com/c013252/zf/index.php/atti-generali/index/dettaglio-voce/atto/44/voce/49" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 884 (relation 18687781), the waymarked line", url: "https://www.openstreetmap.org/relation/18687781" },
+        { label: "OpenStreetMap hiking route 884 (relation 18687781), the mapped line", url: "https://www.openstreetmap.org/relation/18687781" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.977, lng: 9.18765, label: "el Dryz del Lyn, Tremezzina, where waymarked path 884 starts" },
-      desc: "Waymarked path 884 from el Dryz del Lyn up through the woods past Possa to Cumulo, and back the same way: 6.0 km there and back with 633 m of climb, about 4 h 05."
+      startPoint: { lat: 45.977, lng: 9.18765, label: "el Dryz del Lyn, Tremezzina, where path 884 starts" },
+      desc: "Path 884 from el Dryz del Lyn up through the woods past Possa to Cumulo, and back the same way: 6.0 km there and back with 633 m of climb, about 4 h 05."
     },
     'piedmont-mattonera-col-bione': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 12).
@@ -156634,7 +156634,7 @@
       routeShapeNote: "Path 261C runs one way, from Borgo Fornari to Case Novella Superiore (2.8 km). ORMA walks it there and back on the same path: 5.6 km with 247 m of climb, about 2 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Borgo Fornari. Path 261C starts here: follow its red and white waymarks.",
+        "start": "Start at Borgo Fornari. Path 261C starts here: look for its waymark, a yellow circle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 261C to Case Novella Superiore. Come back the same way.",
         "switches": "Path 261C waymarks from Borgo Fornari; Case Novella Superiore; back the same way.",
         "sources": [
@@ -156973,7 +156973,7 @@
       routeShapeNote: "Path 215 runs one way, from Campo Ligure to Monte Pracaban (5.4 km). ORMA walks it there and back on the same path: 10.7 km with 604 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Campo Ligure. Path 215 starts here: follow its red and white waymarks.",
+        "start": "Start at Campo Ligure. Path 215 starts here: look for its waymark, a yellow X.",
         "sequence": "Follow the waymarks of path 215 to Monte Pracaban. Come back the same way.",
         "switches": "Path 215 waymarks from Campo Ligure; Monte Pracaban; back the same way.",
         "sources": [
@@ -157041,7 +157041,7 @@
       routeShapeNote: "Path 313 runs one way, from Montoggio to Monte Bano (2.9 km). ORMA walks it there and back on the same path: 5.8 km with 546 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Montoggio. Path 313 starts here: follow its red and white waymarks.",
+        "start": "Start at Montoggio. Path 313 starts here: look for its waymark, an empty yellow triangle.",
         "sequence": "Follow the waymarks of path 313 past Valico Monte Bano to Monte Bano. Come back the same way.",
         "switches": "Path 313 waymarks from Montoggio; Valico Monte Bano; Monte Bano; back the same way.",
         "sources": [
@@ -163105,17 +163105,17 @@
       elevation: 406,
       hours: '2.92',
       routeShape: 'loop',
-      routeShapeNote: "Waymarked path 21 is a waymarked loop of 6.4 km from Monno, with 406 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 21 is a loop of 6.4 km from Monno, with 406 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Monno, at about 1,071 m. The red and white signs for waymarked path 21 start here.",
-        "sequence": "Follow the signs for waymarked path 21 through woods and clearings, past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno and Dosso, and round back to Monno.",
-        "switches": "Waymarked path 21 signs at Monno; Chiesa dei Santi Sebastiano e Fabiano; Bü de Pothzöl; Framonno; Dosso; back to Monno.",
+        "start": "Start at Monno, at about 1,071 m. Path 21 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 21 on the map through woods and clearings, past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno and Dosso, and round back to Monno.",
+        "switches": "Path 21 at Monno; Chiesa dei Santi Sebastiano e Fabiano; Bü de Pothzöl; Framonno; Dosso; back to Monno.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 21 (relation 7576231), the waymarked line",
+            "label": "OpenStreetMap hiking route 21 (relation 7576231), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7576231",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -163127,10 +163127,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "Monno on its sunny slope (Laverominelli on Wikimedia Commons, CC BY-SA 4.0), 2022-10-08, 1 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
-        route: "Official loop of 6.4 km from Monno, where waymarked path 21 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 69 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 21 from Monno, past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl and Framonno, and back to Monno, as the waymarks number it.",
+        route: "Official loop of 6.4 km from Monno, where path 21 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 69 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 21 on the map from Monno, past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl and Framonno, and back to Monno.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 21: 6.4 km round from Monno, between about 920 m and 1,280 m, grade E, with 406 m of climb, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 21: 6.4 km round from Monno, between about 920 m and 1,280 m, grade E, with 406 m of climb, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -163150,20 +163150,20 @@
       surfaceHazards: ["About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 30 m in all: lead on there"],
       terrainType: "Forest track and path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked loop (Val Camonica): from Monno (about 1,071 m) waymarked path 21 goes through woods and clearings past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno and Dosso and back to the start, between about 920 m and 1,280 m.",
+      terrainDescription: "A loop (Val Camonica): from Monno (about 1,071 m) path 21 goes through woods and clearings past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno and Dosso and back to the start, between about 920 m and 1,280 m.",
       waterDescription: "OSM maps 10 fountains or springs on the way (Fontana Dosèl, Fontana Sàles, Fontana Clì, Fontana Via Rosario, Fontana Quadruvio, Fontana Imaìla and Fontana Gèra); check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Monno has adopted (recepimento) the Unione dei Comuni Lombarda dell’Alta Valle Camonica, Regolamento di Polizia Urbana e per la convivenza civile (Assemblea dell’Unione n. 17 of 22.07.2019), Art. 12 c. 2: in public or freely accessible places, except designated dog-exercise areas, owners “devono obbligatoriamente condurre gli animali al guinzaglio”; large or aggressive dogs also need a muzzle (c. 3).",
       tips: "Start at Monno: 6.4 km round with about 406 m of climb, about 2 h 55, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path 21: Sambùcc (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7576231" },
+        { label: "Path 21: Sambùcc (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7576231" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Recepimento del Regolamento di Polizia Urbana e per la convivenza civile approvato dall’Unione dei Comuni", url: "https://voli.dati.ckube.it/repository/get.aspx?file=WRDd%2f1DQtcyzpmos2ThjKPPQPtv8tAEZ3UqZrsDcj5GfQWPWFLtIf7eWEXm%2bGwX5" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 21 (relation 7576231), the waymarked line", url: "https://www.openstreetmap.org/relation/7576231" },
+        { label: "OpenStreetMap hiking route 21 (relation 7576231), the mapped line", url: "https://www.openstreetmap.org/relation/7576231" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 46.211739, lng: 10.339887, label: "Monno, where waymarked path 21 starts" },
-      desc: "Waymarked path 21, a waymarked loop from Monno through woods and clearings past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno and Dosso, back to the start: 6.4 km round with 406 m of climb, about 2 h 55."
+      startPoint: { lat: 46.211739, lng: 10.339887, label: "Monno, where path 21 starts" },
+      desc: "Path 21, a loop from Monno through woods and clearings past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno and Dosso, back to the start: 6.4 km round with 406 m of climb, about 2 h 55."
     },
     'piedmont-valmaggiore-san-bernardo-di-breia': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -164029,17 +164029,17 @@
       elevation: 535,
       hours: '4.17',
       routeShape: 'loop',
-      routeShapeNote: "A waymarked loop of 10.3 km from Crocetta, with 535 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
+      routeShapeNote: "A loop of 10.3 km from Crocetta, with 535 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Crocetta (Borno), at about 883 m; there is a car park. The red and white signs for the waymarked path start here.",
-        "sequence": "Follow the signs for the waymarked path through the woods, past Fonte Pizzoli, Pura and Segherie, and round back to Crocetta. The waymarks run on past the start: the loop ends where you began.",
-        "switches": "The waymarked path signs at Crocetta; Fonte Pizzoli; Pura; Segherie; back to Crocetta.",
+        "start": "Start at Crocetta (Borno), at about 883 m; there is a car park. The path starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow the path on the map through the woods, past Fonte Pizzoli, Pura and Segherie, and round back to Crocetta. The path runs on past the start: the loop ends where you began.",
+        "switches": "The path at Crocetta; Fonte Pizzoli; Pura; Segherie; back to Crocetta.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 7620633 (relation 7620633), the waymarked line",
+            "label": "OpenStreetMap hiking route 7620633 (relation 7620633), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7620633",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -164051,10 +164051,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official loop of 10.3 km from Crocetta, Borno, where the waymarked path starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 103 OSM ways along the published line, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white waymarks of the loop from Crocetta, past Fonte Pizzoli, Pura and Segherie, and back to Crocetta on the same waymarked path.",
+        route: "Official loop of 10.3 km from Crocetta, Borno, where the path starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 103 OSM ways along the published line, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the line on the map of the loop from Crocetta, past Fonte Pizzoli, Pura and Segherie, and back to Crocetta on the same path.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "The waymarked path: 10.3 km round from Crocetta, between about 817 m and 1,171 m, grade E, with 535 m of climb, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "The path: 10.3 km round from Crocetta, between about 817 m and 1,171 m, grade E, with 535 m of climb, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -164074,19 +164074,19 @@
       surfaceHazards: ["About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 270 m in all: lead on there"],
       terrainType: "Forest track and path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked loop (Val Camonica): from Crocetta (about 883 m) the waymarked path goes through the woods past Fonte Pizzoli, Pura and Segherie and back to the start, between about 817 m and 1,171 m.",
+      terrainDescription: "A loop (Val Camonica): from Crocetta (about 883 m) the path goes through the woods past Fonte Pizzoli, Pura and Segherie and back to the start, between about 817 m and 1,171 m.",
       waterDescription: "OSM maps 4 fountains or springs on the way (Fonte Pizzoli); check they are running. Bring a bowl for your dog.",
       dogNotes: "Borno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Crocetta: 10.3 km round with about 535 m of climb, about 4 h 10, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path 7620633: Percorso dell'acqua (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7620633" },
+        { label: "Path 7620633: Percorso dell'acqua (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7620633" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route (relation 7620633), the waymarked line", url: "https://www.openstreetmap.org/relation/7620633" },
+        { label: "OpenStreetMap hiking route (relation 7620633), the mapped line", url: "https://www.openstreetmap.org/relation/7620633" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.94573, lng: 10.20429, label: "Crocetta, Borno, where the waymarked path starts" },
-      desc: "A waymarked loop from Crocetta through the woods past Fonte Pizzoli, Pura and Segherie, back to the start: 10.3 km round with 535 m of climb, about 4 h 10."
+      startPoint: { lat: 45.94573, lng: 10.20429, label: "Crocetta, Borno, where the path starts" },
+      desc: "A loop from Crocetta through the woods past Fonte Pizzoli, Pura and Segherie, back to the start: 10.3 km round with 535 m of climb, about 4 h 10."
     },
     'lombardy-plagna-vivazzo': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 3).
@@ -166018,7 +166018,7 @@
       routeShapeNote: "Waymarked path 9 runs one way, from Cailina to Cascina Quarone di Sopra (2.9 km). ORMA walks it there and back on the same path: 5.9 km with 524 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Cailina (Villa Carcina), at about 240 m. The red and white signs for waymarked path 9 start here.",
+        "start": "Start at Cailina (Villa Carcina), at about 240 m. Waymarked path 9 starts here: look for its waymark, the number 9 on yellow and white stripes.",
         "sequence": "Follow the signs for waymarked path 9 past Saltone to Cascina Quarone di Sopra. Come back the same way.",
         "switches": "Waymarked path 9 signs at Cailina; Saltone; Cascina Quarone di Sopra; back the same way.",
         "sources": [
@@ -166038,7 +166038,7 @@
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 2.9 km from Cailina, Villa Carcina, where waymarked path 9 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 9 from Cailina to Cascina Quarone di Sopra, as the waymarks number it, and come back the same way.",
+        routeNumbers: "Follow the signs for waymarked path 9 from Cailina to Cascina Quarone di Sopra, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path 9 one way: 2.9 km from Cailina (about 240 m) to Cascina Quarone di Sopra (about 694 m), grade E. There and back on the same path: 5.9 km with 524 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -167589,7 +167589,7 @@
       routeShapeNote: "Waymarked path A runs one way, from Cimaschi to Quarone di Sopra (3.1 km). ORMA walks it there and back on the same path: 6.3 km with 452 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Cimaschi (Concesio), at about 242 m. The red and white signs for waymarked path A start here.",
+        "start": "Start at Cimaschi (Concesio), at about 242 m. Waymarked path A starts here: look for its waymark, the letter A on yellow and white stripes.",
         "sequence": "Follow the signs for waymarked path A past Cantirulì and Cascina Quarone di Sopra to Quarone di Sopra. Come back the same way.",
         "switches": "Waymarked path A signs at Cimaschi; Cantirulì; Cascina Quarone di Sopra; Quarone di Sopra; back the same way.",
         "sources": [
@@ -167609,7 +167609,7 @@
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 3.1 km from Cimaschi, Concesio, where waymarked path A starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path A from Cimaschi to Quarone di Sopra, as the waymarks number it, and come back the same way.",
+        routeNumbers: "Follow the signs for waymarked path A from Cimaschi to Quarone di Sopra, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path A one way: 3.1 km from Cimaschi (about 242 m) to Quarone di Sopra (about 691 m), grade E. There and back on the same path: 6.3 km with 452 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -169440,17 +169440,17 @@
       elevation: 616,
       hours: '4.17',
       routeShape: 'out-and-back',
-      routeShapeNote: "The waymarked path runs one way, from Rovedolo to Grassi Vandei (3.7 km). ORMA walks it there and back on the same path: 7.3 km with 616 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
+      routeShapeNote: "The path runs one way, from Rovedolo to Grassi Vandei (3.7 km). ORMA walks it there and back on the same path: 7.3 km with 616 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Rovedolo (Marcheno), at about 363 m. The red and white signs for the waymarked path start here.",
-        "sequence": "Follow the signs for the waymarked path past Vallone to Grassi Vandei. Come back the same way.",
-        "switches": "The waymarked path signs at Rovedolo; Vallone; Grassi Vandei; back the same way.",
+        "start": "Start at Rovedolo (Marcheno), at about 363 m. The path starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow the path on the map past Vallone to Grassi Vandei. Come back the same way.",
+        "switches": "The path at Rovedolo; Vallone; Grassi Vandei; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 6214454 (relation 6214454), the waymarked line",
+            "label": "OpenStreetMap hiking route 6214454 (relation 6214454), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6214454",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -169462,10 +169462,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 3.7 km from Rovedolo, Marcheno, where the waymarked path starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 69 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white waymarks from Rovedolo to Grassi Vandei and come back the same way.",
+        route: "Official one-way walk of 3.7 km from Rovedolo, Marcheno, where the path starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 69 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the line on the map from Rovedolo to Grassi Vandei and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "The waymarked path one way: 3.7 km from Rovedolo (about 363 m) to Grassi Vandei (about 917 m), grade E. There and back on the same path: 7.3 km with 616 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "The path one way: 3.7 km from Rovedolo (about 363 m) to Grassi Vandei (about 917 m), grade E. There and back on the same path: 7.3 km with 616 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -169485,19 +169485,19 @@
       surfaceHazards: ["About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Iseo): from Rovedolo (about 363 m) the waymarked path climbs through woods and clearings past Vallone to Grassi Vandei (about 917 m).",
+      terrainDescription: "A path (Lake Iseo): from Rovedolo (about 363 m) the path climbs through woods and clearings past Vallone to Grassi Vandei (about 917 m).",
       waterDescription: "OSM maps 7 fountains or springs on the way (Fonte Vallone and Sorgente Vandeno); check they are running. Bring a bowl for your dog.",
       dogNotes: "Marcheno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Rovedolo: 3.7 km and about 585 m up to Grassi Vandei, then the same way back, about 4 h 10 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path 6214454: Sentiero storico naturalistico Valle di Vandeno (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6214454" },
+        { label: "Path 6214454: Sentiero storico naturalistico Valle di Vandeno (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6214454" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route (relation 6214454), the waymarked line", url: "https://www.openstreetmap.org/relation/6214454" },
+        { label: "OpenStreetMap hiking route (relation 6214454), the mapped line", url: "https://www.openstreetmap.org/relation/6214454" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.700262, lng: 10.21031, label: "Rovedolo, Marcheno, where the waymarked path starts" },
-      desc: "The waymarked path from Rovedolo up through woods and clearings past Vallone to Grassi Vandei, and back the same way: 7.3 km there and back with 616 m of climb, about 4 h 10."
+      startPoint: { lat: 45.700262, lng: 10.21031, label: "Rovedolo, Marcheno, where the path starts" },
+      desc: "The path from Rovedolo up through woods and clearings past Vallone to Grassi Vandei, and back the same way: 7.3 km there and back with 616 m of climb, about 4 h 10."
     },
     'lombardy-rigosa-selvino': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 4).
@@ -172776,17 +172776,17 @@
       elevation: 138,
       hours: '1.17',
       routeShape: 'loop',
-      routeShapeNote: "A waymarked loop of 3.2 km from Rasega, with 138 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeShapeNote: "A loop of 3.2 km from Rasega, with 138 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Rasega (Borno), at about 862 m. The red and white signs for the waymarked path start here.",
-        "sequence": "Follow the signs for the waymarked path across open slopes and pastures, past Dosso Maione, and round back to Rasega.",
-        "switches": "The waymarked path signs at Rasega; Dosso Maione; back to Rasega.",
+        "start": "Start at Rasega (Borno), at about 862 m. The path starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow the path on the map across open slopes and pastures, past Dosso Maione, and round back to Rasega.",
+        "switches": "The path at Rasega; Dosso Maione; back to Rasega.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 7567796 (relation 7567796), the waymarked line",
+            "label": "OpenStreetMap hiking route 7567796 (relation 7567796), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7567796",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -172798,10 +172798,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official loop of 3.2 km from Rasega, Borno, where the waymarked path starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 22 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white waymarks of the loop from Rasega, past Dosso Maione, and back to Rasega on the same waymarked path.",
+        route: "Official loop of 3.2 km from Rasega, Borno, where the path starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 22 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the line on the map of the loop from Rasega, past Dosso Maione, and back to Rasega on the same path.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "The waymarked path: 3.2 km round from Rasega, between about 862 m and 974 m, grade E, with 138 m of climb, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "The path: 3.2 km round from Rasega, between about 862 m and 974 m, grade E, with 138 m of climb, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -172821,19 +172821,19 @@
       surfaceHazards: ["About 37% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "A waymarked loop (Val Camonica): from Rasega (about 862 m) the waymarked path goes across open slopes and pastures past Dosso Maione and back to the start, between about 862 m and 974 m.",
+      terrainDescription: "A loop (Val Camonica): from Rasega (about 862 m) the path goes across open slopes and pastures past Dosso Maione and back to the start, between about 862 m and 974 m.",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Borno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Rasega: 3.2 km round with about 138 m of climb, about 1 h 10, measured by ORMA. The slopes are open: start early on hot days.",
       sourceLinks: [
-        { label: "Waymarked path 7567796: Percorso dei frutti di bosco (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7567796" },
+        { label: "Path 7567796: Percorso dei frutti di bosco (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7567796" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route (relation 7567796), the waymarked line", url: "https://www.openstreetmap.org/relation/7567796" },
+        { label: "OpenStreetMap hiking route (relation 7567796), the mapped line", url: "https://www.openstreetmap.org/relation/7567796" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.948996, lng: 10.210087, label: "Rasega, Borno, where the waymarked path starts" },
-      desc: "A waymarked loop from Rasega across open slopes and pastures past Dosso Maione, back to the start: 3.2 km round with 138 m of climb, about 1 h 10."
+      startPoint: { lat: 45.948996, lng: 10.210087, label: "Rasega, Borno, where the path starts" },
+      desc: "A loop from Rasega across open slopes and pastures past Dosso Maione, back to the start: 3.2 km round with 138 m of climb, about 1 h 10."
     },
     'piedmont-marzano-periere': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 5).
@@ -176039,17 +176039,17 @@
       elevation: 362,
       hours: '2.58',
       routeShape: 'lollipop',
-      routeShapeNote: "A waymarked loop of 5.6 km from Borno (a short stem out of the start is walked both ways), with 362 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeShapeNote: "A loop of 5.6 km from Borno (a short stem out of the start is walked both ways), with 362 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Borno, at about 889 m; there is a car park. The red and white signs for the waymarked path start here.",
-        "sequence": "Follow the signs for the waymarked path across open slopes and pastures, past Mo, Avendone, Sedulzo and Cappella di Sedulzo, and round back to Borno. The last 230 m or so go back to the start along the same way you set out on.",
-        "switches": "The waymarked path signs at Borno; Mo; Avendone; Sedulzo; Cappella di Sedulzo; back to Borno.",
+        "start": "Start at Borno, at about 889 m; there is a car park. The path starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow the path on the map across open slopes and pastures, past Mo, Avendone, Sedulzo and Cappella di Sedulzo, and round back to Borno. The last 230 m or so go back to the start along the same way you set out on.",
+        "switches": "The path at Borno; Mo; Avendone; Sedulzo; Cappella di Sedulzo; back to Borno.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 7563716 (relation 7563716), the waymarked line",
+            "label": "OpenStreetMap hiking route 7563716 (relation 7563716), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7563716",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -176061,10 +176061,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official loop of 5.6 km from Borno, where the waymarked path starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 49 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white waymarks of the loop from Borno, past Mo, Avendone and Sedulzo, and back to Borno on the same waymarked path.",
+        route: "Official loop of 5.6 km from Borno, where the path starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it; the stored line is drawn on 49 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the line on the map of the loop from Borno, past Mo, Avendone and Sedulzo, and back to Borno on the same path.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "The waymarked path: 5.6 km round from Borno, between about 889 m and 1,214 m, grade E, with 362 m of climb, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "The path: 5.6 km round from Borno, between about 889 m and 1,214 m, grade E, with 362 m of climb, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -176084,19 +176084,19 @@
       surfaceHazards: ["About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 30% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "A waymarked loop (Val Camonica): from Borno (about 889 m) the waymarked path goes across open slopes and pastures past Mo, Avendone, Sedulzo and Cappella di Sedulzo and back to the start, between about 889 m and 1,214 m.",
+      terrainDescription: "A loop (Val Camonica): from Borno (about 889 m) the path goes across open slopes and pastures past Mo, Avendone, Sedulzo and Cappella di Sedulzo and back to the start, between about 889 m and 1,214 m.",
       waterDescription: "OSM maps 8 fountains or springs on the way (Fontana del Mestolino and Fontana dei Roncagnoli); check they are running. Bring a bowl for your dog.",
       dogNotes: "Borno publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Borno: 5.6 km round with about 362 m of climb, about 2 h 35, measured by ORMA. The slopes are open: start early on hot days.",
       sourceLinks: [
-        { label: "Waymarked path 7563716: Sentiero degli abeti rossi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7563716" },
+        { label: "Path 7563716: Sentiero degli abeti rossi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7563716" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route (relation 7563716), the waymarked line", url: "https://www.openstreetmap.org/relation/7563716" },
+        { label: "OpenStreetMap hiking route (relation 7563716), the mapped line", url: "https://www.openstreetmap.org/relation/7563716" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.947239, lng: 10.205783, label: "Borno, where the waymarked path starts" },
-      desc: "A waymarked loop from Borno across open slopes and pastures past Mo, Avendone, Sedulzo and Cappella di Sedulzo, back to the start: 5.6 km round with 362 m of climb, about 2 h 35."
+      startPoint: { lat: 45.947239, lng: 10.205783, label: "Borno, where the path starts" },
+      desc: "A loop from Borno across open slopes and pastures past Mo, Avendone, Sedulzo and Cappella di Sedulzo, back to the start: 5.6 km round with 362 m of climb, about 2 h 35."
     },
     'piedmont-ariundel-buttigliera': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 6).
@@ -183476,7 +183476,7 @@
       routeShapeNote: "Path 350C runs one way, from Cabanne to Passo del Bozale (2.4 km). ORMA walks it there and back on the same path: 4.8 km with 160 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Cabanne. Path 350C starts here: follow its red and white waymarks.",
+        "start": "Start at Cabanne. Path 350C starts here: look for its waymark, two yellow dots and a yellow line.",
         "sequence": "Follow the waymarks of path 350C to Passo del Bozale. Come back the same way.",
         "switches": "Path 350C waymarks from Cabanne; Passo del Bozale; back the same way.",
         "sources": [
@@ -183543,7 +183543,7 @@
       routeShapeNote: "Path 301C runs one way, from Cerisola to Lago delle Lame (1.1 km). ORMA walks it there and back on the same path: 2.2 km with 107 m of climb, about 50 min, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Cerisola. Path 301C starts here: follow its red and white waymarks.",
+        "start": "Start at Cerisola. Path 301C starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 301C to Lago delle Lame. Come back the same way.",
         "switches": "Path 301C waymarks from Cerisola; Lago delle Lame; back the same way.",
         "sources": [
@@ -183679,7 +183679,7 @@
       routeShapeNote: "Path 204 runs one way, from San Carlo di Cese to Monte Proratado (3.4 km). ORMA walks it there and back on the same path: 6.7 km with 579 m of climb, about 3 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Carlo di Cese. Path 204 starts here: follow its red and white waymarks.",
+        "start": "Start at San Carlo di Cese. Path 204 starts here: look for its waymark, a red cross.",
         "sequence": "Follow the waymarks of path 204 to Monte Proratado. Come back the same way.",
         "switches": "Path 204 waymarks from San Carlo di Cese; Monte Proratado; back the same way.",
         "sources": [
@@ -183748,7 +183748,7 @@
       routeShapeNote: "Path QZ4 runs one way, from Montoggio to Casa Teitin (3.3 km). ORMA walks it there and back on the same path: 6.6 km with 498 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Montoggio. Path QZ4 starts here: follow its red and white waymarks.",
+        "start": "Start at Montoggio. Path QZ4 starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path QZ4 to Casa Teitin. Come back the same way.",
         "switches": "Path QZ4 waymarks from Montoggio; Casa Teitin; back the same way.",
         "sources": [
@@ -183884,7 +183884,7 @@
       routeShapeNote: "Path 254C runs one way, from San Martino di Paravanico to Colle Canile (4.4 km). ORMA walks it there and back on the same path: 8.8 km with 598 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Martino di Paravanico. Path 254C starts here: follow its red and white waymarks.",
+        "start": "Start at San Martino di Paravanico. Path 254C starts here: look for its waymark, an empty red square.",
         "sequence": "Follow the waymarks of path 254C to Colle Canile. Come back the same way.",
         "switches": "Path 254C waymarks from San Martino di Paravanico; Colle Canile; back the same way.",
         "sources": [
@@ -183951,7 +183951,7 @@
       routeShapeNote: "Path 506 runs one way, from Ronco Scrivia to Monte Reale (2.9 km). ORMA walks it there and back on the same path: 5.7 km with 572 m of climb, about 3 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ronco Scrivia. Path 506 starts here: follow its red and white waymarks.",
+        "start": "Start at Ronco Scrivia. Path 506 starts here: look for its waymark, two empty yellow triangles.",
         "sequence": "Follow the waymarks of path 506 to Monte Reale. Come back the same way.",
         "switches": "Path 506 waymarks from Ronco Scrivia; Monte Reale; back the same way.",
         "sources": [
@@ -184020,7 +184020,7 @@
       routeShapeNote: "Path 355C runs one way, from Giogo di Toirano to Bardineto (1.6 km). ORMA walks it there and back on the same path: 3.2 km with 76 m of climb, about 1 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Giogo di Toirano. Path 355C starts here: follow its red and white waymarks.",
+        "start": "Start at Giogo di Toirano. Path 355C starts here: look for its waymark, an empty yellow circle.",
         "sequence": "Follow the waymarks of path 355C to Bardineto. Come back the same way.",
         "switches": "Path 355C waymarks from Giogo di Toirano; Bardineto; back the same way.",
         "sources": [
@@ -184088,7 +184088,7 @@
       routeShapeNote: "Path 405 runs one way, from Quinto to Monte Fasce (4.0 km). ORMA walks it there and back on the same path: 8.1 km with 769 m of climb, about 5 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Quinto. Path 405 starts here: follow its red and white waymarks.",
+        "start": "Start at Quinto. Path 405 starts here: look for its waymark, an upside-down red T.",
         "sequence": "Follow the waymarks of path 405 past Crocefisso in Metallo to Monte Fasce. Come back the same way.",
         "switches": "Path 405 waymarks from Quinto; Crocefisso in Metallo; Monte Fasce; back the same way.",
         "sources": [
@@ -184222,7 +184222,7 @@
       routeShapeNote: "Path 207C runs one way, from Campo Ligure to Monte Bellavista (2.9 km). ORMA walks it there and back on the same path: 5.8 km with 435 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Campo Ligure. Path 207C starts here: follow its red and white waymarks.",
+        "start": "Start at Campo Ligure. Path 207C starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 207C to Monte Bellavista. Come back the same way.",
         "switches": "Path 207C waymarks from Campo Ligure; Monte Bellavista; back the same way.",
         "sources": [
@@ -184289,7 +184289,7 @@
       routeShapeNote: "Path 222 runs one way, from Ponteacqua to Pian di Reste (5.6 km). ORMA walks it there and back on the same path: 11.2 km with 630 m of climb, about 4 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ponteacqua. Path 222 starts here: follow its red and white waymarks.",
+        "start": "Start at Ponteacqua. Path 222 starts here: look for its waymark, a red T and two red dots.",
         "sequence": "Follow the waymarks of path 222 to Pian di Reste. Come back the same way.",
         "switches": "Path 222 waymarks from Ponteacqua; Pian di Reste; back the same way.",
         "sources": [
@@ -184356,14 +184356,14 @@
       routeShapeNote: "Path 611 runs one way, from Case Peroni to Colli di Valletti (5.6 km). ORMA walks it there and back on the same path: 11.1 km with 521 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Case Peroni. Path 611 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 611 to Colli di Valletti. Come back the same way.",
-        "switches": "Path 611 waymarks from Case Peroni; Colli di Valletti; back the same way.",
+        "start": "Start at Case Peroni. Path 611 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 611 on the map to Colli di Valletti. Come back the same way.",
+        "switches": "Path 611 from Case Peroni; Colli di Valletti; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 611 (relation 6903322), the waymarked line",
+            "label": "OpenStreetMap hiking route 611 (relation 6903322), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6903322",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-11"
           }
@@ -184375,8 +184375,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 5.6 km from Case Peroni, where path 611 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 11.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 611 from Case Peroni to Colli di Valletti, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 5.6 km from Case Peroni, where path 611 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 11.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 611 on the map from Case Peroni to Colli di Valletti, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 611 one way: 5.6 km from Case Peroni (about 360 m) to Colli di Valletti (about 780 m), grade E. There and back on the same path: 11.1 km with 521 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.6 km, 560 m of climb, 2:45 h one way."
       },
@@ -184396,14 +184396,14 @@
       surfaceHazards: ["About 0.9 km of path 611 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track and quiet lanes",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Forest track and quiet lanes on path 611, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Case Peroni (about 360 m) to Colli di Valletti (about 780 m), between 360 m and 780 m.",
+      terrainDescription: "Forest track and quiet lanes on path 611, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Case Peroni (about 360 m) to Colli di Valletti (about 780 m), between 360 m and 780 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Maissana publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Case Peroni: 5.6 km and about 470 m up to Colli di Valletti, then the same way back, about 4 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 611: 611: Case Peroni – Colli di Valletti (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6903322" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 611 (relation 6903322), the waymarked line", url: "https://www.openstreetmap.org/relation/6903322" },
+        { label: "OpenStreetMap hiking route 611 (relation 6903322), the mapped line", url: "https://www.openstreetmap.org/relation/6903322" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.349883, lng: 9.563139, label: "Case Peroni, where path 611 starts" },
@@ -184490,7 +184490,7 @@
       routeShapeNote: "Path 501C runs one way, from Bastia to Bric delle Ciappe (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 231 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bastia. Path 501C starts here: follow its red and white waymarks.",
+        "start": "Start at Bastia. Path 501C starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 501C to Bric delle Ciappe. Come back the same way.",
         "switches": "Path 501C waymarks from Bastia; Bric delle Ciappe; back the same way.",
         "sources": [
@@ -184560,7 +184560,7 @@
       routeShapeNote: "Path 401C runs one way, from Passo della Scoffera to Bragalla (5.8 km). ORMA walks it there and back on the same path: 11.5 km with 450 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Passo della Scoffera. Path 401C starts here: follow its red and white waymarks.",
+        "start": "Start at Passo della Scoffera. Path 401C starts here: look for its waymark, three red dots in a triangle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 401C past Colla di Mea to Bragalla. Come back the same way.",
         "switches": "Path 401C waymarks from Passo della Scoffera; Colla di Mea; Bragalla; back the same way.",
         "sources": [
@@ -184629,7 +184629,7 @@
       routeShapeNote: "Path 406 runs one way, from Nervi to Monte Cordona (5.2 km). ORMA walks it there and back on the same path: 10.5 km with 732 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Nervi. Path 406 starts here: follow its red and white waymarks.",
+        "start": "Start at Nervi. Path 406 starts here: look for its waymark, two solid red triangles.",
         "sequence": "Follow the waymarks of path 406 past Passo La Crocetta to Monte Cordona. Come back the same way.",
         "switches": "Path 406 waymarks from Nervi; Passo La Crocetta; Monte Cordona; back the same way.",
         "sources": [
@@ -184696,7 +184696,7 @@
       routeShapeNote: "Path 418 runs one way, from Pannesi to Colle del Bado (1.2 km). ORMA walks it there and back on the same path: 2.3 km with 224 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Pannesi. Path 418 starts here: follow its red and white waymarks.",
+        "start": "Start at Pannesi. Path 418 starts here: look for its waymark, a red X. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 418 to Colle del Bado. Come back the same way.",
         "switches": "Path 418 waymarks from Pannesi; Colle del Bado; back the same way.",
         "sources": [
@@ -184831,7 +184831,7 @@
       routeShapeNote: "Path 218 runs one way, from Masone to Pratorondanino (4.8 km). ORMA walks it there and back on the same path: 9.6 km with 380 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Masone. Path 218 starts here: follow its red and white waymarks.",
+        "start": "Start at Masone. Path 218 starts here: look for its waymark, a yellow diamond.",
         "sequence": "Follow the waymarks of path 218 to Pratorondanino. Come back the same way.",
         "switches": "Path 218 waymarks from Masone; Pratorondanino; back the same way.",
         "sources": [
@@ -185041,7 +185041,7 @@
       routeShapeNote: "Path 209C runs one way, from San Pietro di Masone to Sella ovest del Bric del Terma (2.9 km). ORMA walks it there and back on the same path: 5.9 km with 218 m of climb, about 2 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Pietro di Masone. Path 209C starts here: follow its red and white waymarks.",
+        "start": "Start at San Pietro di Masone. Path 209C starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 209C to Sella ovest del Bric del Terma. Come back the same way.",
         "switches": "Path 209C waymarks from San Pietro di Masone; Sella ovest del Bric del Terma; back the same way.",
         "sources": [
@@ -185108,7 +185108,7 @@
       routeShapeNote: "Path 407 runs one way, from Casali to Prato (6.0 km). ORMA walks it there and back on the same path: 11.9 km with 666 m of climb, about 5 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Casali. Path 407 starts here: follow its red and white waymarks.",
+        "start": "Start at Casali. Path 407 starts here: look for its waymark, two solid red triangles.",
         "sequence": "Follow the waymarks of path 407 to Prato. Come back the same way.",
         "switches": "Path 407 waymarks from Casali; Prato; back the same way.",
         "sources": [
@@ -185175,7 +185175,7 @@
       routeShapeNote: "Path 225 runs one way, from Prà to Cappellina Baiarda (7.2 km). ORMA walks it there and back on the same path: 14.3 km with 741 m of climb, about 5 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Prà. Path 225 starts here: follow its red and white waymarks.",
+        "start": "Start at Prà. Path 225 starts here: look for its waymark, a red square.",
         "sequence": "Follow the waymarks of path 225 to Cappellina Baiarda. Come back the same way.",
         "switches": "Path 225 waymarks from Prà; Cappellina Baiarda; back the same way.",
         "sources": [
@@ -185242,7 +185242,7 @@
       routeShapeNote: "Path 108 runs one way, from Cascina Gargassina to Monte Calvo (5.1 km). ORMA walks it there and back on the same path: 10.2 km with 399 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Cascina Gargassina. Path 108 starts here: follow its red and white waymarks.",
+        "start": "Start at Cascina Gargassina. Path 108 starts here: look for its waymark, a solid yellow circle.",
         "sequence": "Follow the waymarks of path 108 to Monte Calvo. Come back the same way.",
         "switches": "Path 108 waymarks from Cascina Gargassina; Monte Calvo; back the same way.",
         "sources": [
@@ -185379,7 +185379,7 @@
       routeShapeNote: "Path 224 runs one way, from Acquasanta to Cappellina Baiarda (3.6 km). ORMA walks it there and back on the same path: 7.2 km with 493 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Acquasanta. Path 224 starts here: follow its red and white waymarks.",
+        "start": "Start at Acquasanta. Path 224 starts here: look for its waymark, an empty red square.",
         "sequence": "Follow the waymarks of path 224 to Cappellina Baiarda. Come back the same way.",
         "switches": "Path 224 waymarks from Acquasanta; Cappellina Baiarda; back the same way.",
         "sources": [
@@ -185515,7 +185515,7 @@
       routeShapeNote: "Path 605C runs one way, from Acquabianca to Ca’ Batin (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 144 m of climb, about 1 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Acquabianca. Path 605C starts here: follow its red and white waymarks.",
+        "start": "Start at Acquabianca. Path 605C starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 605C to Ca’ Batin. Come back the same way.",
         "switches": "Path 605C waymarks from Acquabianca; Ca’ Batin; back the same way.",
         "sources": [
@@ -185584,14 +185584,14 @@
       routeShapeNote: "Path 157 runs one way, from Beverone to Rocchetta Vara (3.7 km). ORMA walks it there and back on the same path: 7.3 km with 460 m of climb, about 3 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Beverone. Path 157 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 157 to Rocchetta Vara. Come back the same way.",
-        "switches": "Path 157 waymarks from Beverone; Rocchetta Vara; back the same way.",
+        "start": "Start at Beverone. Path 157 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 157 on the map to Rocchetta Vara. Come back the same way.",
+        "switches": "Path 157 from Beverone; Rocchetta Vara; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 157 (relation 5123810), the waymarked line",
+            "label": "OpenStreetMap hiking route 157 (relation 5123810), the mapped line",
             "url": "https://www.openstreetmap.org/relation/5123810",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-11"
           }
@@ -185603,8 +185603,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The church of San Giovanni Decollato above Rocchetta di Vara, near the walk (Cristina Maioglio on Wikimedia Commons, CC BY-SA 4.0), 2024-04-17, it shows Chiesa di San Giovanni Decollato, which OpenStreetMap places 335 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-22, in place of the route map.",
-        route: "Official one-way walk of 3.7 km from Beverone, where path 157 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 157 from Beverone to Rocchetta Vara, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 3.7 km from Beverone, where path 157 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 157 on the map from Beverone to Rocchetta Vara, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 157 one way: 3.7 km from Beverone (about 680 m) to Rocchetta Vara (about 210 m), grade T. There and back on the same path: 7.3 km with 460 m of climb in all, about 3 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.7 km, 390 m of climb, 2:00 h one way."
       },
@@ -185624,14 +185624,14 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Forest track",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Forest track on path 157, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Beverone (about 680 m) to Rocchetta Vara (about 210 m), between 210 m and 680 m.",
+      terrainDescription: "Forest track on path 157, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Beverone (about 680 m) to Rocchetta Vara (about 210 m), between 210 m and 680 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Rocchetta di Vara publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Beverone: 3.7 km and about 0 m down to Rocchetta Vara, then the same way back, about 3 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 157: 157: Beverone – Rocchetta Vara (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5123810" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 157 (relation 5123810), the waymarked line", url: "https://www.openstreetmap.org/relation/5123810" },
+        { label: "OpenStreetMap hiking route 157 (relation 5123810), the mapped line", url: "https://www.openstreetmap.org/relation/5123810" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.236637, lng: 9.783358, label: "Beverone, where path 157 starts" },
@@ -185651,14 +185651,14 @@
       routeShapeNote: "Path 547 runs one way, from L’Ago to Monte Pistone (4.3 km). ORMA walks it there and back on the same path: 8.5 km with 446 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at L’Ago. Path 547 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 547 to Monte Pistone. Come back the same way.",
-        "switches": "Path 547 waymarks from L’Ago; Monte Pistone; back the same way.",
+        "start": "Start at L’Ago. Path 547 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 547 on the map to Monte Pistone. Come back the same way.",
+        "switches": "Path 547 from L’Ago; Monte Pistone; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 547 (relation 4012585), the waymarked line",
+            "label": "OpenStreetMap hiking route 547 (relation 4012585), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4012585",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -185670,8 +185670,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 4.3 km from L’Ago, where path 547 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 547 from L’Ago to Monte Pistone, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 4.3 km from L’Ago, where path 547 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 547 on the map from L’Ago to Monte Pistone, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 547 one way: 4.3 km from L’Ago (about 270 m) to Monte Pistone (about 620 m), grade E. There and back on the same path: 8.5 km with 446 m of climb in all, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -185691,14 +185691,14 @@
       surfaceHazards: ["About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path and quiet lanes",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path and quiet lanes on path 547, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from L’Ago (about 270 m) to Monte Pistone (about 620 m), between 270 m and 680 m.",
+      terrainDescription: "Path and quiet lanes on path 547, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from L’Ago (about 270 m) to Monte Pistone (about 620 m), between 270 m and 680 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Borghetto di Vara publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at L’Ago: 4.3 km and about 400 m up to Monte Pistone, then the same way back, about 3 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 547: 547: L’Ago – Monte Pistone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4012585" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 547 (relation 4012585), the waymarked line", url: "https://www.openstreetmap.org/relation/4012585" },
+        { label: "OpenStreetMap hiking route 547 (relation 4012585), the mapped line", url: "https://www.openstreetmap.org/relation/4012585" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.227216, lng: 9.672091, label: "L’Ago, where path 547 starts" },
@@ -185718,7 +185718,7 @@
       routeShapeNote: "Path 461C runs one way, from Roviasca to Colle del Termine (5.6 km). ORMA walks it there and back on the same path: 11.2 km with 511 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Roviasca. Path 461C starts here: follow its red and white waymarks.",
+        "start": "Start at Roviasca. Path 461C starts here: look for its waymark, a red cross.",
         "sequence": "Follow the waymarks of path 461C past Colla del Termine to Colle del Termine. Come back the same way.",
         "switches": "Path 461C waymarks from Roviasca; Colla del Termine; Colle del Termine; back the same way.",
         "sources": [
@@ -185785,7 +185785,7 @@
       routeShapeNote: "Path 311 runs one way, from Terisso to Gambatesa (6.4 km). ORMA walks it there and back on the same path: 12.8 km with 553 m of climb, about 4 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Terisso. Path 311 starts here: follow its red and white waymarks.",
+        "start": "Start at Terisso. Path 311 starts here: look for its waymark, a red cross.",
         "sequence": "Follow the waymarks of path 311 to Gambatesa. Come back the same way.",
         "switches": "Path 311 waymarks from Terisso; Gambatesa; back the same way.",
         "sources": [
@@ -185854,7 +185854,7 @@
       routeShapeNote: "Path 462C runs one way, from Roviasca to Colle del Baraccone (3.7 km). ORMA walks it there and back on the same path: 7.3 km with 425 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Roviasca. Path 462C starts here: follow its red and white waymarks.",
+        "start": "Start at Roviasca. Path 462C starts here: look for its waymark, a solid red triangle.",
         "sequence": "Follow the waymarks of path 462C past Passo Baraccone to Colle del Baraccone. Come back the same way.",
         "switches": "Path 462C waymarks from Roviasca; Passo Baraccone; Colle del Baraccone; back the same way.",
         "sources": [
@@ -186059,14 +186059,14 @@
       routeShapeNote: "Path 134C runs one way, from Vigà to Molino Acerbi (0.8 km). ORMA walks it there and back on the same path: 1.7 km with 150 m of climb, about 1 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Vigà. Path 134C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 134C to Molino Acerbi. Come back the same way.",
-        "switches": "Path 134C waymarks from Vigà; Molino Acerbi; back the same way.",
+        "start": "Start at Vigà. Path 134C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 134C on the map to Molino Acerbi. Come back the same way.",
+        "switches": "Path 134C from Vigà; Molino Acerbi; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 134C (relation 7651411), the waymarked line",
+            "label": "OpenStreetMap hiking route 134C (relation 7651411), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7651411",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-11"
           }
@@ -186078,8 +186078,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 0.8 km from Vigà, where path 134C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 134C from Vigà to Molino Acerbi, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 0.8 km from Vigà, where path 134C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 134C on the map from Vigà to Molino Acerbi, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 134C one way: 0.8 km from Vigà (about 620 m) to Molino Acerbi (about 460 m), grade E. There and back on the same path: 1.7 km with 150 m of climb in all, about 1 h, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 0.8 km, 160 m of climb, 0:30 h one way."
       },
@@ -186099,14 +186099,14 @@
       surfaceHazards: ["About 0.3 km of path 134C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path and forest track on path 134C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Vigà (about 620 m) to Molino Acerbi (about 460 m), between 460 m and 620 m.",
+      terrainDescription: "Path and forest track on path 134C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Vigà (about 620 m) to Molino Acerbi (about 460 m), between 460 m and 620 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Zignago publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Vigà: 0.8 km and about 0 m down to Molino Acerbi, then the same way back, about 1 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 134C: 134C: Vigà – Molino Acerbi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7651411" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 134C (relation 7651411), the waymarked line", url: "https://www.openstreetmap.org/relation/7651411" },
+        { label: "OpenStreetMap hiking route 134C (relation 7651411), the mapped line", url: "https://www.openstreetmap.org/relation/7651411" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.306348, lng: 9.745418, label: "Vigà, where path 134C starts" },
@@ -186126,7 +186126,7 @@
       routeShapeNote: "Path 211C runs one way, from Passo dei Giovi to Pendici ovest del Bric Montaldo (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 140 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Passo dei Giovi. Path 211C starts here: follow its red and white waymarks.",
+        "start": "Start at Passo dei Giovi. Path 211C starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 211C to Pendici ovest del Bric Montaldo. Come back the same way.",
         "switches": "Path 211C waymarks from Passo dei Giovi; Pendici ovest del Bric Montaldo; back the same way.",
         "sources": [
@@ -186333,7 +186333,7 @@
       routeShapeNote: "Path 422 runs one way, from Castiglione Chiavarese to Santuario di Velva (4.6 km). ORMA walks it there and back on the same path: 9.1 km with 402 m of climb, about 3 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Castiglione Chiavarese. Path 422 starts here: follow its red and white waymarks.",
+        "start": "Start at Castiglione Chiavarese. Path 422 starts here: look for its waymark, two red circles.",
         "sequence": "Follow the waymarks of path 422 to Santuario di Velva. Come back the same way.",
         "switches": "Path 422 waymarks from Castiglione Chiavarese; Santuario di Velva; back the same way.",
         "sources": [
@@ -186400,7 +186400,7 @@
       routeShapeNote: "Path 223 runs one way, from Piano Orizzontale dei Giovi to Pendici ovest del Bric Montaldo (3.7 km). ORMA walks it there and back on the same path: 7.5 km with 406 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Piano Orizzontale dei Giovi. Path 223 starts here: follow its red and white waymarks.",
+        "start": "Start at Piano Orizzontale dei Giovi. Path 223 starts here: look for its waymark, a red circle with a horizontal bar through it.",
         "sequence": "Follow the waymarks of path 223 to Pendici ovest del Bric Montaldo. Come back the same way.",
         "switches": "Path 223 waymarks from Piano Orizzontale dei Giovi; Pendici ovest del Bric Montaldo; back the same way.",
         "sources": [
@@ -186536,7 +186536,7 @@
       routeShapeNote: "Path 463C runs one way, from Roviasca to Cascina Sarasino (3.9 km). ORMA walks it there and back on the same path: 7.8 km with 379 m of climb, about 3 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Roviasca. Path 463C starts here: follow its red and white waymarks.",
+        "start": "Start at Roviasca. Path 463C starts here: look for its waymark, an empty red circle.",
         "sequence": "Follow the waymarks of path 463C to Cascina Sarasino. Come back the same way.",
         "switches": "Path 463C waymarks from Roviasca; Cascina Sarasino; back the same way.",
         "sources": [
@@ -186603,14 +186603,14 @@
       routeShapeNote: "Path 631 runs one way, from Foce di Vaggi to Colle Gruzze (4.7 km). ORMA walks it there and back on the same path: 9.4 km with 554 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Foce di Vaggi. Path 631 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 631 to Colle Gruzze. Come back the same way.",
-        "switches": "Path 631 waymarks from Foce di Vaggi; Colle Gruzze; back the same way.",
+        "start": "Start at Foce di Vaggi. Path 631 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 631 on the map to Colle Gruzze. Come back the same way.",
+        "switches": "Path 631 from Foce di Vaggi; Colle Gruzze; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 631 (relation 4591724), the waymarked line",
+            "label": "OpenStreetMap hiking route 631 (relation 4591724), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4591724",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-11"
           }
@@ -186622,8 +186622,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 4.7 km from Foce di Vaggi, where path 631 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 631 from Foce di Vaggi to Colle Gruzze, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 4.7 km from Foce di Vaggi, where path 631 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 631 on the map from Foce di Vaggi to Colle Gruzze, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 631 one way: 4.7 km from Foce di Vaggi (about 590 m) to Colle Gruzze (about 570 m), grade E. There and back on the same path: 9.4 km with 554 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.7 km, 320 m of climb, 2:00 h one way."
       },
@@ -186644,7 +186644,7 @@
       surfaceHazards: ["About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there"],
       terrainType: "Path, forest track and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path, forest track and quiet lanes on path 631, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Foce di Vaggi (about 590 m) to Colle Gruzze (about 570 m), between 300 m and 600 m.",
+      terrainDescription: "Path, forest track and quiet lanes on path 631, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Foce di Vaggi (about 590 m) to Colle Gruzze (about 570 m), between 300 m and 600 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Carrodano’s regolamento sugli animali requires a lead in public places, paths included.",
       tips: "Start at Foce di Vaggi: 4.7 km and about 260 m up to Colle Gruzze, then the same way back, about 4 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
@@ -186652,7 +186652,7 @@
         { label: "Path 631: 631: Foce di Vaggi – Colle Gruzze (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4591724" },
         { label: "Comune di Carrodano: regolamento sugli animali", url: "https://www.halleyweb.com/c011010/zf/index.php/atti-generali/index/dettaglio-voce/atto/6/voce/14" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 631 (relation 4591724), the waymarked line", url: "https://www.openstreetmap.org/relation/4591724" },
+        { label: "OpenStreetMap hiking route 631 (relation 4591724), the mapped line", url: "https://www.openstreetmap.org/relation/4591724" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.223122, lng: 9.591327, label: "Foce di Vaggi, where path 631 starts" },
@@ -186672,7 +186672,7 @@
       routeShapeNote: "Path 103 runs one way, from San Rocco to Pietre Strette (4.1 km). ORMA walks it there and back on the same path: 8.2 km with 587 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Rocco. Path 103 starts here: follow its red and white waymarks.",
+        "start": "Start at San Rocco. Path 103 starts here: look for its waymark, two empty red triangles.",
         "sequence": "Follow the waymarks of path 103 to Pietre Strette. Come back the same way.",
         "switches": "Path 103 waymarks from San Rocco; Pietre Strette; back the same way.",
         "sources": [
@@ -186743,7 +186743,7 @@
       routeShapeNote: "Path 503 runs one way, from Torre di Vobbia to Castello della Pietra (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 498 m of climb, about 3 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Torre di Vobbia. Path 503 starts here: follow its red and white waymarks.",
+        "start": "Start at Torre di Vobbia. Path 503 starts here: look for its waymark, a yellow cross.",
         "sequence": "Follow the waymarks of path 503 to Castello della Pietra. Come back the same way.",
         "switches": "Path 503 waymarks from Torre di Vobbia; Castello della Pietra; back the same way.",
         "sources": [
@@ -194029,17 +194029,17 @@
       elevation: 146,
       hours: '1.33',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path VF5 runs one way, from Fosseno to Giogo del Cornaggia (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 146 m of climb, about 1 h 20, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path VF5 runs one way, from Fosseno to Giogo del Cornaggia (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 146 m of climb, about 1 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Fosseno (Nebbiuno), at about 699 m. The red and white signs for waymarked path VF5 start here.",
-        "sequence": "Follow the signs for waymarked path VF5 to Giogo del Cornaggia. Come back the same way.",
-        "switches": "Waymarked path VF5 signs at Fosseno; Giogo del Cornaggia; back the same way.",
+        "start": "Start at Fosseno (Nebbiuno), at about 699 m. Path VF5 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path VF5 on the map to Giogo del Cornaggia. Come back the same way.",
+        "switches": "Path VF5 at Fosseno; Giogo del Cornaggia; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route VF5 (relation 8408190), the waymarked line",
+            "label": "OpenStreetMap hiking route VF5 (relation 8408190), the mapped line",
             "url": "https://www.openstreetmap.org/relation/8408190",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -194051,10 +194051,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.9 km from Fosseno, Nebbiuno, where waymarked path VF5 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path VF5 from Fosseno to Giogo del Cornaggia, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 1.9 km from Fosseno, Nebbiuno, where path VF5 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path VF5 on the map from Fosseno to Giogo del Cornaggia, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path VF5 one way: 1.9 km from Fosseno (about 699 m) to Giogo del Cornaggia (about 829 m), grade T. There and back on the same path: 3.8 km with 146 m of climb in all, about 1 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path VF5 one way: 1.9 km from Fosseno (about 699 m) to Giogo del Cornaggia (about 829 m), grade T. There and back on the same path: 3.8 km with 146 m of climb in all, about 1 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -194074,20 +194074,20 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago d'Orta): from Fosseno (about 699 m) waymarked path VF5 climbs through the woods to Giogo del Cornaggia (about 829 m).",
+      terrainDescription: "A path (Lago d'Orta): from Fosseno (about 699 m) path VF5 climbs through the woods to Giogo del Cornaggia (about 829 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Nebbiuno, Regolamento detenzione cani (DCC 11/2021), Art. 5: on public areas, which include public rural roads and footpaths, dogs must be on a lead or muzzled, and on a lead and muzzled when crowded (“ad avere i cani, anche se di piccola taglia, al guinzaglio o muniti di idonea museruola”).",
       tips: "Start at Fosseno: 1.9 km and about 134 m up to Giogo del Cornaggia, then the same way back, about 1 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path VF5: VF5 - Fosseno - Il Giogo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8408190" },
+        { label: "Path VF5: VF5 - Fosseno - Il Giogo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8408190" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento detenzione cani (PDF)", url: "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/7/REGOLAMENTODETENZIONECANI.pdf" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route VF5 (relation 8408190), the waymarked line", url: "https://www.openstreetmap.org/relation/8408190" },
+        { label: "OpenStreetMap hiking route VF5 (relation 8408190), the mapped line", url: "https://www.openstreetmap.org/relation/8408190" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.811462, lng: 8.511196, label: "Fosseno, Nebbiuno, where waymarked path VF5 starts" },
-      desc: "Waymarked path VF5 from Fosseno up through the woods to Giogo del Cornaggia, and back the same way: 3.8 km there and back with 146 m of climb, about 1 h 20."
+      startPoint: { lat: 45.811462, lng: 8.511196, label: "Fosseno, Nebbiuno, where path VF5 starts" },
+      desc: "Path VF5 from Fosseno up through the woods to Giogo del Cornaggia, and back the same way: 3.8 km there and back with 146 m of climb, about 1 h 20."
     },
     'lombardy-zambla-bassa-cappella-forcella': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -194821,17 +194821,17 @@
       elevation: 494,
       hours: '3.25',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path A17 runs one way, from San Lorenzo to Prà la Varda (2.6 km). ORMA walks it there and back on the same path: 5.1 km with 494 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path A17 runs one way, from San Lorenzo to Prà la Varda (2.6 km). ORMA walks it there and back on the same path: 5.1 km with 494 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Lorenzo (Trontano), at about 259 m. The red and white signs for waymarked path A17 start here.",
-        "sequence": "Follow the signs for waymarked path A17 past Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce and Casài da l'Ovi to Prà la Varda. Come back the same way.",
-        "switches": "Waymarked path A17 signs at San Lorenzo; Oratorio di San Lorenzo; San Defendente; Santuario della Madonna delle Grucce; Casài da l'Ovi; Prà la Varda; back the same way.",
+        "start": "Start at San Lorenzo (Trontano), at about 259 m. Path A17 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path A17 on the map past Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce and Casài da l'Ovi to Prà la Varda. Come back the same way.",
+        "switches": "Path A17 at San Lorenzo; Oratorio di San Lorenzo; San Defendente; Santuario della Madonna delle Grucce; Casài da l'Ovi; Prà la Varda; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route A17 (relation 10645276), the waymarked line",
+            "label": "OpenStreetMap hiking route A17 (relation 10645276), the mapped line",
             "url": "https://www.openstreetmap.org/relation/10645276",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -194843,10 +194843,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "La Selva above Cosasca, near the walk (Lu-xin on Wikimedia Commons, CC0), 2026-02-21, it shows La Selva, which OpenStreetMap places 157 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-27, in place of the route map.",
-        route: "Official one-way walk of 2.6 km from San Lorenzo, Trontano, where waymarked path A17 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path A17 from San Lorenzo to Prà la Varda, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 2.6 km from San Lorenzo, Trontano, where path A17 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path A17 on the map from San Lorenzo to Prà la Varda, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path A17 one way: 2.6 km from San Lorenzo (about 259 m) to Prà la Varda (about 753 m), grade E. There and back on the same path: 5.1 km with 494 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path A17 one way: 2.6 km from San Lorenzo (about 259 m) to Prà la Varda (about 753 m), grade E. There and back on the same path: 5.1 km with 494 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -194866,20 +194866,20 @@
       surfaceHazards: ["About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Ossola): from San Lorenzo (about 259 m) waymarked path A17 climbs through the woods past Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce and Casài da l'Ovi to Prà la Varda (about 753 m).",
+      terrainDescription: "A path (Ossola): from San Lorenzo (about 259 m) path A17 climbs through the woods past Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce and Casài da l'Ovi to Prà la Varda (about 753 m).",
       waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Trontano, Regolamento di polizia urbana (1966 printed edition, amendments section, article 'Animali pericolosi'): dogs of any breed or size may not go about in places open to the public without a basket muzzle, and large breeds must also be on a lead (“non potranno circolare ed essere introdotti in luoghi aperti al pubblico senza essere muniti di museruola”).",
       tips: "Start at San Lorenzo: 2.6 km and about 494 m up to Prà la Varda, then the same way back, about 3 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path A17: A17 - Cosa - Pra la Varda (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10645276" },
+        { label: "Path A17: A17 - Cosa - Pra la Varda (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10645276" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento di polizia urbana (PDF)", url: "https://comune.trontano.vb.it/portals/1987/SiscomArchivio/7/Regolamento%20polizia%20urbana.pdf" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route A17 (relation 10645276), the waymarked line", url: "https://www.openstreetmap.org/relation/10645276" },
+        { label: "OpenStreetMap hiking route A17 (relation 10645276), the mapped line", url: "https://www.openstreetmap.org/relation/10645276" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 46.094181, lng: 8.311064, label: "San Lorenzo, Trontano, where waymarked path A17 starts" },
-      desc: "Waymarked path A17 from San Lorenzo up through the woods past Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce and Casài da l'Ovi to Prà la Varda, and back the same way: 5.1 km there and back with 494 m of climb, about 3 h 15."
+      startPoint: { lat: 46.094181, lng: 8.311064, label: "San Lorenzo, Trontano, where path A17 starts" },
+      desc: "Path A17 from San Lorenzo up through the woods past Oratorio di San Lorenzo, San Defendente, Santuario della Madonna delle Grucce and Casài da l'Ovi to Prà la Varda, and back the same way: 5.1 km there and back with 494 m of climb, about 3 h 15."
     },
     'lombardy-ca-di-zocc-casina-bianca': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Piedmont and Lombardy, waymarked OSM routes batch 15).
@@ -198677,7 +198677,7 @@
       routeShapeNote: "Path 307 runs one way, from Santo Stefano d’Aveto to Monte Roncalla (4.6 km). ORMA walks it there and back on the same path: 9.3 km with 641 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Santo Stefano d’Aveto. Path 307 starts here: follow its red and white waymarks.",
+        "start": "Start at Santo Stefano d’Aveto. Path 307 starts here: look for its waymark, an empty yellow triangle.",
         "sequence": "Follow the waymarks of path 307 to Monte Roncalla. Come back the same way.",
         "switches": "Path 307 waymarks from Santo Stefano d’Aveto; Monte Roncalla; back the same way.",
         "sources": [
@@ -198811,7 +198811,7 @@
       routeShapeNote: "Path 608 runs one way, from Tonno to Monte Buio (2.4 km). ORMA walks it there and back on the same path: 4.8 km with 479 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Tonno. Path 608 starts here: follow its red and white waymarks.",
+        "start": "Start at Tonno. Path 608 starts here: look for its waymark, three yellow dots in a triangle.",
         "sequence": "Follow the waymarks of path 608 to Monte Buio. Come back the same way.",
         "switches": "Path 608 waymarks from Tonno; Monte Buio; back the same way.",
         "sources": [
@@ -198880,14 +198880,14 @@
       routeShapeNote: "Path 241 runs one way, from Case Palazzo to Monte Croce (6.1 km). ORMA walks it there and back on the same path: 12.1 km with 557 m of climb, about 4 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Case Palazzo. Path 241 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 241 to Monte Croce. Come back the same way.",
-        "switches": "Path 241 waymarks from Case Palazzo; Monte Croce; back the same way.",
+        "start": "Start at Case Palazzo. Path 241 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 241 on the map to Monte Croce. Come back the same way.",
+        "switches": "Path 241 from Case Palazzo; Monte Croce; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 241 (relation 4217666), the waymarked line",
+            "label": "OpenStreetMap hiking route 241 (relation 4217666), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4217666",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -198899,8 +198899,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 6.1 km from Case Palazzo, where path 241 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 241 from Case Palazzo to Monte Croce, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 6.1 km from Case Palazzo, where path 241 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 241 on the map from Case Palazzo to Monte Croce, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 241 one way: 6.1 km from Case Palazzo (about 130 m) to Monte Croce (about 570 m), grade E. There and back on the same path: 12.1 km with 557 m of climb in all, about 4 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -198922,7 +198922,7 @@
       surfaceHazards: ["About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Forest track on path 241, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Case Palazzo (about 130 m) to Monte Croce (about 570 m), between 130 m and 580 m.",
+      terrainDescription: "Forest track on path 241, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Case Palazzo (about 130 m) to Monte Croce (about 570 m), between 130 m and 580 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Follo’s animal regulation requires one or the other in public places, and a lead for large dogs from 8:00 to 20:00.",
       tips: "Start at Case Palazzo: 6.1 km and about 500 m up to Monte Croce, then the same way back, about 4 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
@@ -198931,7 +198931,7 @@
         { label: "Comune di Follo: animal regulation", url: "https://www.comune.follo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_81.html" },
         { label: "Comune di Riccò del Golfo di Spezia: regolamento sugli animali", url: "https://www.comune.riccodelgolfo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_56.html" },
         { label: "Comune di La Spezia: animal regulation", url: "https://www.comune.laspezia.it/amministrazione/documenti-e-dati/atti-normativi/ambiente-rifiuti-e-animali/regolamento-comunale-sulla-detenzione-e-la-tutela-degli-animali" },
-        { label: "OpenStreetMap hiking route 241 (relation 4217666), the waymarked line", url: "https://www.openstreetmap.org/relation/4217666" },
+        { label: "OpenStreetMap hiking route 241 (relation 4217666), the mapped line", url: "https://www.openstreetmap.org/relation/4217666" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.141164, lng: 9.811631, label: "Case Palazzo, where path 241 starts" },
@@ -198951,7 +198951,7 @@
       routeShapeNote: "Path 211 runs one way, from Acquasanta to Passo del Turchino (6.8 km). ORMA walks it there and back on the same path: 13.5 km with 541 m of climb, about 4 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Acquasanta. Path 211 starts here: follow its red and white waymarks.",
+        "start": "Start at Acquasanta. Path 211 starts here: look for its waymark, two red circles.",
         "sequence": "Follow the waymarks of path 211 to Passo del Turchino. Come back the same way.",
         "switches": "Path 211 waymarks from Acquasanta; Passo del Turchino; back the same way.",
         "sources": [
@@ -199158,14 +199158,14 @@
       routeShapeNote: "Path 555C runs one way, from Bovecchio to Baccadore (2.9 km). ORMA walks it there and back on the same path: 5.9 km with 275 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bovecchio. Path 555C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 555C to Baccadore. Come back the same way.",
-        "switches": "Path 555C waymarks from Bovecchio; Baccadore; back the same way.",
+        "start": "Start at Bovecchio. Path 555C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 555C on the map to Baccadore. Come back the same way.",
+        "switches": "Path 555C from Bovecchio; Baccadore; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 555C (relation 5551539), the waymarked line",
+            "label": "OpenStreetMap hiking route 555C (relation 5551539), the mapped line",
             "url": "https://www.openstreetmap.org/relation/5551539",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -199177,8 +199177,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.9 km from Bovecchio, where path 555C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 555C from Bovecchio to Baccadore, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2.9 km from Bovecchio, where path 555C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 555C on the map from Bovecchio to Baccadore, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 555C one way: 2.9 km from Bovecchio (about 360 m) to Baccadore (about 520 m), grade E. There and back on the same path: 5.9 km with 275 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.0 km, 285 m of climb, 1:30 h one way."
       },
@@ -199199,7 +199199,7 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Path",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path on path 555C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Bovecchio (about 360 m) to Baccadore (about 520 m), between 350 m and 540 m.",
+      terrainDescription: "Path on path 555C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Bovecchio (about 360 m) to Baccadore (about 520 m), between 350 m and 540 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Riccò del Golfo di Spezia’s regolamento sugli animali requires a lead in public places, paths included.",
       tips: "Start at Bovecchio: 2.9 km and about 210 m up to Baccadore, then the same way back, about 2 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
@@ -199207,7 +199207,7 @@
         { label: "Path 555C: 555C: Bovecchio – Baccadore (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5551539" },
         { label: "Comune di Riccò del Golfo di Spezia: regolamento sugli animali", url: "https://www.comune.riccodelgolfo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_56.html" },
         { label: "Comune di Beverino: regolamento sugli animali", url: "https://www.halleyweb.com/c011003/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/20" },
-        { label: "OpenStreetMap hiking route 555C (relation 5551539), the waymarked line", url: "https://www.openstreetmap.org/relation/5551539" },
+        { label: "OpenStreetMap hiking route 555C (relation 5551539), the mapped line", url: "https://www.openstreetmap.org/relation/5551539" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.15605, lng: 9.739815, label: "Bovecchio, where path 555C starts" },
@@ -199227,7 +199227,7 @@
       routeShapeNote: "Path 419 runs one way, from Velva to Monte Pietra di Vasca (west side) (3.9 km). ORMA walks it there and back on the same path: 7.9 km with 258 m of climb, about 2 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Velva. Path 419 starts here: follow its red and white waymarks.",
+        "start": "Start at Velva. Path 419 starts here: look for its waymark, a red line and two red dots.",
         "sequence": "Follow the waymarks of path 419 to Monte Pietra di Vasca (west side). Come back the same way.",
         "switches": "Path 419 waymarks from Velva; Monte Pietra di Vasca (west side); back the same way.",
         "sources": [
@@ -199362,14 +199362,14 @@
       routeShapeNote: "Path 676 runs one way, from Valle di Malacqua to Foce di Lavaggio (2.6 km). ORMA walks it there and back on the same path: 5.3 km with 207 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Valle di Malacqua. Path 676 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 676 to Foce di Lavaggio. Come back the same way.",
-        "switches": "Path 676 waymarks from Valle di Malacqua; Foce di Lavaggio; back the same way.",
+        "start": "Start at Valle di Malacqua. Path 676 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 676 on the map to Foce di Lavaggio. Come back the same way.",
+        "switches": "Path 676 from Valle di Malacqua; Foce di Lavaggio; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 676 (relation 4835675), the waymarked line",
+            "label": "OpenStreetMap hiking route 676 (relation 4835675), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4835675",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -199381,8 +199381,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.6 km from Valle di Malacqua, where path 676 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 676 from Valle di Malacqua to Foce di Lavaggio, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2.6 km from Valle di Malacqua, where path 676 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 676 on the map from Valle di Malacqua to Foce di Lavaggio, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 676 one way: 2.6 km from Valle di Malacqua (about 300 m) to Foce di Lavaggio (about 510 m), grade E. There and back on the same path: 5.3 km with 207 m of climb in all, about 1 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.6 km, 255 m of climb, 1:15 h one way."
       },
@@ -199402,14 +199402,14 @@
       surfaceHazards: ["The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path and forest track on path 676, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Valle di Malacqua (about 300 m) to Foce di Lavaggio (about 510 m), between 300 m and 510 m.",
+      terrainDescription: "Path and forest track on path 676, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Valle di Malacqua (about 300 m) to Foce di Lavaggio (about 510 m), between 300 m and 510 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Levanto’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
       tips: "Start at Valle di Malacqua: 2.6 km and about 210 m up to Foce di Lavaggio, then the same way back, about 1 h 50 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 676: 676: Valle di Malacqua – Foce di Lavaggio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4835675" },
         { label: "Comune di Levanto: Regolamento di Polizia Urbana", url: "https://levanto.halleyegov.it/halley//ht/e1910/1767094681164_regolamento_di_polizia_urbana.pdf" },
-        { label: "OpenStreetMap hiking route 676 (relation 4835675), the waymarked line", url: "https://www.openstreetmap.org/relation/4835675" },
+        { label: "OpenStreetMap hiking route 676 (relation 4835675), the mapped line", url: "https://www.openstreetmap.org/relation/4835675" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.214578, lng: 9.628096, label: "Valle di Malacqua, where path 676 starts" },
@@ -199429,7 +199429,7 @@
       routeShapeNote: "Path 412 runs one way, from Recco to Sant’Uberto (3.8 km). ORMA walks it there and back on the same path: 7.6 km with 556 m of climb, about 3 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Recco. Path 412 starts here: follow its red and white waymarks.",
+        "start": "Start at Recco. Path 412 starts here: look for its waymark, a red circle with a horizontal bar through it.",
         "sequence": "Follow the waymarks of path 412 to Sant’Uberto. Come back the same way.",
         "switches": "Path 412 waymarks from Recco; Sant’Uberto; back the same way.",
         "sources": [
@@ -199636,7 +199636,7 @@
       routeShapeNote: "Path 106 runs one way, from Santa Margherita Ligure to Pietre Strette (3.2 km). ORMA walks it there and back on the same path: 6.3 km with 443 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Santa Margherita Ligure. Path 106 starts here: follow its red and white waymarks.",
+        "start": "Start at Santa Margherita Ligure. Path 106 starts here: look for its waymark, two red diamonds.",
         "sequence": "Follow the waymarks of path 106 to Pietre Strette. Come back the same way.",
         "switches": "Path 106 waymarks from Santa Margherita Ligure; Pietre Strette; back the same way.",
         "sources": [
@@ -199774,7 +199774,7 @@
       routeShapeNote: "Path 208C runs one way, from Ponterosso to Torre (2.0 km). ORMA walks it there and back on the same path: 4.0 km with 213 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ponterosso. Path 208C starts here: follow its red and white waymarks.",
+        "start": "Start at Ponterosso. Path 208C starts here: look for its waymark, three red dots in a triangle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 208C to Torre. Come back the same way.",
         "switches": "Path 208C waymarks from Ponterosso; Torre; back the same way.",
         "sources": [
@@ -199841,14 +199841,14 @@
       routeShapeNote: "Path 675 runs one way, from Dosso to Foce di Dosso (1.7 km). ORMA walks it there and back on the same path: 3.3 km with 200 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Dosso. Path 675 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 675 to Foce di Dosso. Come back the same way.",
-        "switches": "Path 675 waymarks from Dosso; Foce di Dosso; back the same way.",
+        "start": "Start at Dosso. Path 675 starts here. It is probably not waymarked: follow the line on the map.",
+        "sequence": "Follow path 675 on the map to Foce di Dosso. Come back the same way.",
+        "switches": "Path 675 from Dosso; Foce di Dosso; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 675 (relation 5587322), the waymarked line",
+            "label": "OpenStreetMap hiking route 675 (relation 5587322), the mapped line",
             "url": "https://www.openstreetmap.org/relation/5587322",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -199860,8 +199860,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.7 km from Dosso, where path 675 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 675 from Dosso to Foce di Dosso, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.7 km from Dosso, where path 675 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 675 on the map from Dosso to Foce di Dosso, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 675 one way: 1.7 km from Dosso (about 220 m) to Foce di Dosso (about 420 m), grade E. There and back on the same path: 3.3 km with 200 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -199881,14 +199881,14 @@
       surfaceHazards: ["Little shade and hot in summer: walk early or late, and carry water for your dog"],
       terrainType: "Path",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path on path 675, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Dosso (about 220 m) to Foce di Dosso (about 420 m), between 220 m and 420 m.",
+      terrainDescription: "Path on path 675, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Dosso (about 220 m) to Foce di Dosso (about 420 m), between 220 m and 420 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Levanto’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
       tips: "Start at Dosso: 1.7 km and about 200 m up to Foce di Dosso, then the same way back, about 1 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 675: 675: Dosso - Foce di Dosso – Dosso (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5587322" },
         { label: "Comune di Levanto: Regolamento di Polizia Urbana", url: "https://levanto.halleyegov.it/halley//ht/e1910/1767094681164_regolamento_di_polizia_urbana.pdf" },
-        { label: "OpenStreetMap hiking route 675 (relation 5587322), the waymarked line", url: "https://www.openstreetmap.org/relation/5587322" },
+        { label: "OpenStreetMap hiking route 675 (relation 5587322), the mapped line", url: "https://www.openstreetmap.org/relation/5587322" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.192502, lng: 9.622228, label: "Dosso, where path 675 starts" },
@@ -199908,7 +199908,7 @@
       routeShapeNote: "Path 306 runs one way, from Teglia to Cancello dell’Avvocato (6.8 km). ORMA walks it there and back on the same path: 13.6 km with 545 m of climb, about 4 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Teglia. Path 306 starts here: follow its red and white waymarks.",
+        "start": "Start at Teglia. Path 306 starts here: look for its waymark, two red squares.",
         "sequence": "Follow the waymarks of path 306 to Cancello dell’Avvocato. Come back the same way.",
         "switches": "Path 306 waymarks from Teglia; Cancello dell’Avvocato; back the same way.",
         "sources": [
@@ -199975,7 +199975,7 @@
       routeShapeNote: "Path 111 runs one way, from San Lorenzo della Costa to Sella Gaixella (1.7 km). ORMA walks it there and back on the same path: 3.5 km with 209 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Lorenzo della Costa. Path 111 starts here: follow its red and white waymarks.",
+        "start": "Start at San Lorenzo della Costa. Path 111 starts here: look for its waymark, an empty red diamond.",
         "sequence": "Follow the waymarks of path 111 to Sella Gaixella. Come back the same way.",
         "switches": "Path 111 waymarks from San Lorenzo della Costa; Sella Gaixella; back the same way.",
         "sources": [
@@ -200180,7 +200180,7 @@
       routeShapeNote: "Path 110 runs one way, from Nozarego to Molini di San Fruttuoso (3.7 km). ORMA walks it there and back on the same path: 7.4 km with 446 m of climb, about 3 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Nozarego. Path 110 starts here: follow its red and white waymarks.",
+        "start": "Start at Nozarego. Path 110 starts here: look for its waymark, a red T.",
         "sequence": "Follow the waymarks of path 110 to Molini di San Fruttuoso. Come back the same way.",
         "switches": "Path 110 waymarks from Nozarego; Molini di San Fruttuoso; back the same way.",
         "sources": [
@@ -200253,7 +200253,7 @@
       routeShapeNote: "Path 205C runs one way, from Ponteacqua to Fumeri (1.6 km). ORMA walks it there and back on the same path: 3.2 km with 199 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ponteacqua. Path 205C starts here: follow its red and white waymarks.",
+        "start": "Start at Ponteacqua. Path 205C starts here: look for its waymark, three red dots in a triangle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 205C to Fumeri. Come back the same way.",
         "switches": "Path 205C waymarks from Ponteacqua; Fumeri; back the same way.",
         "sources": [
@@ -200388,7 +200388,7 @@
       routeShapeNote: "Path 419 runs one way, from Calvisio to Ciappo dei Ceci (3.5 km). ORMA walks it there and back on the same path: 7.0 km with 260 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Calvisio. Path 419 starts here: follow its red and white waymarks.",
+        "start": "Start at Calvisio. Path 419 starts here: look for its waymark, a red diamond.",
         "sequence": "Follow the waymarks of path 419 to Ciappo dei Ceci. Come back the same way.",
         "switches": "Path 419 waymarks from Calvisio; Ciappo dei Ceci; back the same way.",
         "sources": [
@@ -200659,7 +200659,7 @@
       routeShapeNote: "The waymarked path is a lollipop from Luceto: a short stem out, round the loop and back down the same stem, 7.9 km with 316 m of climb, about 2 h 50, the length, climb and time measured by ORMA on the waymarked line.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Luceto. The waymarked path starts here: follow its red and white waymarks.",
+        "start": "Start at Luceto. The waymarked path starts here: look for its waymark, a red square.",
         "sequence": "Follow the waymarks of the waymarked path round the loop and back to Luceto.",
         "switches": "The waymarked path waymarks from Luceto; back to Luceto.",
         "sources": [
@@ -201141,14 +201141,14 @@
       routeShapeNote: "Path 642 runs one way, from Deiva Marina to Deiva Marina (1.7 km). ORMA walks it there and back on the same path: 3.4 km with 215 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Deiva Marina. Path 642 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 642 to Deiva Marina. Come back the same way.",
-        "switches": "Path 642 waymarks from Deiva Marina; Deiva Marina; back the same way.",
+        "start": "Start at Deiva Marina. Path 642 starts here. It is probably not waymarked: follow the line on the map.",
+        "sequence": "Follow path 642 on the map to Deiva Marina. Come back the same way.",
+        "switches": "Path 642 from Deiva Marina; Deiva Marina; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 642 (relation 4591968), the waymarked line",
+            "label": "OpenStreetMap hiking route 642 (relation 4591968), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4591968",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -201160,8 +201160,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.7 km from Deiva Marina, where path 642 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 642 from Deiva Marina to Deiva Marina, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.7 km from Deiva Marina, where path 642 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 642 on the map from Deiva Marina to Deiva Marina, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 642 one way: 1.7 km from Deiva Marina (about 20 m) to Deiva Marina (about 30 m), grade E. There and back on the same path: 3.4 km with 215 m of climb in all, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.7 km, 120 m of climb, 0:45 h one way."
       },
@@ -201181,14 +201181,14 @@
       surfaceHazards: ["About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path and quiet lanes on path 642, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Deiva Marina (about 20 m) to Deiva Marina (about 30 m), between 20 m and 130 m.",
+      terrainDescription: "Path and quiet lanes on path 642, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Deiva Marina (about 20 m) to Deiva Marina (about 30 m), between 20 m and 130 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Deiva Marina publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Deiva Marina: 1.7 km and about 110 m up to Deiva Marina, then the same way back, about 1 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 642: 642: Deiva Marina – Deiva Marina (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4591968" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 642 (relation 4591968), the waymarked line", url: "https://www.openstreetmap.org/relation/4591968" },
+        { label: "OpenStreetMap hiking route 642 (relation 4591968), the mapped line", url: "https://www.openstreetmap.org/relation/4591968" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.221578, lng: 9.523048, label: "Deiva Marina, where path 642 starts" },
@@ -201275,7 +201275,7 @@
       routeShapeNote: "Path 359C runs one way, from Calizzano to Fonte della Greppia (6.7 km). ORMA walks it there and back on the same path: 13.5 km with 684 m of climb, about 5 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Calizzano. Path 359C starts here: follow its red and white waymarks.",
+        "start": "Start at Calizzano. Path 359C starts here: look for its waymark, two horizontal yellow lines, one above the other.",
         "sequence": "Follow the waymarks of path 359C to Fonte della Greppia. Come back the same way.",
         "switches": "Path 359C waymarks from Calizzano; Fonte della Greppia; back the same way.",
         "sources": [
@@ -201347,14 +201347,14 @@
       routeShapeNote: "Path 618C runs one way, from Lungo Borsa to Casa Alpe (6.5 km). ORMA walks it there and back on the same path: 13.1 km with 678 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Lungo Borsa. Path 618C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 618C to Casa Alpe. Come back the same way.",
-        "switches": "Path 618C waymarks from Lungo Borsa; Casa Alpe; back the same way.",
+        "start": "Start at Lungo Borsa. Path 618C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 618C on the map to Casa Alpe. Come back the same way.",
+        "switches": "Path 618C from Lungo Borsa; Casa Alpe; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 618C (relation 6927016), the waymarked line",
+            "label": "OpenStreetMap hiking route 618C (relation 6927016), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6927016",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -201366,8 +201366,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 6.5 km from Lungo Borsa, where path 618C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 13 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 618C from Lungo Borsa to Casa Alpe, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 6.5 km from Lungo Borsa, where path 618C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 13 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 618C on the map from Lungo Borsa to Casa Alpe, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 618C one way: 6.5 km from Lungo Borsa (about 410 m) to Casa Alpe (about 830 m), grade E. There and back on the same path: 13.1 km with 678 m of climb in all, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.5 km, 500 m of climb, 3:00 h one way."
       },
@@ -201388,7 +201388,7 @@
       surfaceHazards: ["About 3.3 km of path 618C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","The path crosses or briefly follows a road (about 170 m): keep your dog on a short lead there"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path and forest track on path 618C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Lungo Borsa (about 410 m) to Casa Alpe (about 830 m), between 410 m and 870 m.",
+      terrainDescription: "Path and forest track on path 618C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Lungo Borsa (about 410 m) to Casa Alpe (about 830 m), between 410 m and 870 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Castiglione Chiavarese’s regulation requires one or the other in public places, paths included.",
       tips: "Start at Lungo Borsa: 6.5 km and about 550 m up to Casa Alpe, then the same way back, about 5 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
@@ -201396,7 +201396,7 @@
         { label: "Path 618C: 618C: Casa Alpe – Lungo Borsa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6927016" },
         { label: "Comune di Castiglione Chiavarese: regolamento", url: "https://www.comune.castiglione-chiavarese.ge.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_25.html" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 618C (relation 6927016), the waymarked line", url: "https://www.openstreetmap.org/relation/6927016" },
+        { label: "OpenStreetMap hiking route 618C (relation 6927016), the mapped line", url: "https://www.openstreetmap.org/relation/6927016" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.335458, lng: 9.543699, label: "Lungo Borsa, where path 618C starts" },
@@ -201416,14 +201416,14 @@
       routeShapeNote: "Path 137 runs one way, from Molino i Boschi to Vezzanelli (6.3 km). ORMA walks it there and back on the same path: 12.6 km with 598 m of climb, about 4 h 45, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Molino i Boschi. Path 137 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 137 to Vezzanelli. Come back the same way.",
-        "switches": "Path 137 waymarks from Molino i Boschi; Vezzanelli; back the same way.",
+        "start": "Start at Molino i Boschi. Path 137 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 137 on the map to Vezzanelli. Come back the same way.",
+        "switches": "Path 137 from Molino i Boschi; Vezzanelli; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 137 (relation 5414073), the waymarked line",
+            "label": "OpenStreetMap hiking route 137 (relation 5414073), the mapped line",
             "url": "https://www.openstreetmap.org/relation/5414073",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -201435,8 +201435,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The sanctuary of the Madonna del Dragnone, near the walk (Cristina Maioglio on Wikimedia Commons, CC BY-SA 4.0), 2023-09-03, it shows Santuario della Madonna del Dragnone, which OpenStreetMap places 306 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-22, in place of the route map.",
-        route: "Official one-way walk of 6.3 km from Molino i Boschi, where path 137 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 12.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 137 from Molino i Boschi to Vezzanelli, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 6.3 km from Molino i Boschi, where path 137 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 12.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 137 on the map from Molino i Boschi to Vezzanelli, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 137 one way: 6.3 km from Molino i Boschi (about 260 m) to Vezzanelli (about 780 m), grade E. There and back on the same path: 12.6 km with 598 m of climb in all, about 4 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.3 km, 655 m of climb, 3:15 h one way."
       },
@@ -201456,14 +201456,14 @@
       surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Forest track on path 137, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Molino i Boschi (about 260 m) to Vezzanelli (about 780 m), between 240 m and 780 m.",
+      terrainDescription: "Forest track on path 137, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Molino i Boschi (about 260 m) to Vezzanelli (about 780 m), between 240 m and 780 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Zignago and Sesta Godano publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Molino i Boschi: 6.3 km and about 560 m up to Vezzanelli, then the same way back, about 4 h 45 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 137: 137: Molino i Boschi – Vezzanelli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5414073" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 137 (relation 5414073), the waymarked line", url: "https://www.openstreetmap.org/relation/5414073" },
+        { label: "OpenStreetMap hiking route 137 (relation 5414073), the mapped line", url: "https://www.openstreetmap.org/relation/5414073" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.279953, lng: 9.713627, label: "Molino i Boschi, where path 137 starts" },
@@ -201550,14 +201550,14 @@
       routeShapeNote: "Path 658 runs one way, from Panaceto to Boscaccio (1.6 km). ORMA walks it there and back on the same path: 3.2 km with 122 m of climb, about 1 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Panaceto. Path 658 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 658 to Boscaccio. Come back the same way.",
-        "switches": "Path 658 waymarks from Panaceto; Boscaccio; back the same way.",
+        "start": "Start at Panaceto. Path 658 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 658 on the map to Boscaccio. Come back the same way.",
+        "switches": "Path 658 from Panaceto; Boscaccio; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 658 (relation 8433513), the waymarked line",
+            "label": "OpenStreetMap hiking route 658 (relation 8433513), the mapped line",
             "url": "https://www.openstreetmap.org/relation/8433513",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -201569,8 +201569,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.6 km from Panaceto, where path 658 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 658 from Panaceto to Boscaccio, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.6 km from Panaceto, where path 658 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 658 on the map from Panaceto to Boscaccio, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 658 one way: 1.6 km from Panaceto (about 560 m) to Boscaccio (about 440 m), grade T. There and back on the same path: 3.2 km with 122 m of climb in all, about 1 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -201590,14 +201590,14 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Forest track",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Forest track on path 658, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Panaceto (about 560 m) to Boscaccio (about 440 m), between 430 m and 560 m.",
+      terrainDescription: "Forest track on path 658, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Panaceto (about 560 m) to Boscaccio (about 440 m), between 430 m and 560 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Framura publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Panaceto: 1.6 km and about 120 m down to Boscaccio, then the same way back, about 1 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 658: 658: Panaceto – Boscaccio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8433513" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 658 (relation 8433513), the waymarked line", url: "https://www.openstreetmap.org/relation/8433513" },
+        { label: "OpenStreetMap hiking route 658 (relation 8433513), the mapped line", url: "https://www.openstreetmap.org/relation/8433513" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.235479, lng: 9.583115, label: "Panaceto, where path 658 starts" },
@@ -201618,7 +201618,7 @@
       routeShapeNote: "Path 124 runs one way, from Rossiglione to Cascina Veirera (3.0 km). ORMA walks it there and back on the same path: 6.0 km with 403 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Rossiglione. Path 124 starts here: follow its red and white waymarks.",
+        "start": "Start at Rossiglione. Path 124 starts here: look for its waymark, an empty yellow circle with a horizontal bar through it.",
         "sequence": "Follow the waymarks of path 124 to Cascina Veirera. Come back the same way.",
         "switches": "Path 124 waymarks from Rossiglione; Cascina Veirera; back the same way.",
         "sources": [
@@ -201687,14 +201687,14 @@
       routeShapeNote: "Path 415 runs one way, from Sant’Eusebio to Forte Ratti (5.8 km). ORMA walks it there and back on the same path: 11.6 km with 459 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Sant’Eusebio. Path 415 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 415 to Forte Ratti. Come back the same way.",
-        "switches": "Path 415 waymarks from Sant’Eusebio; Forte Ratti; back the same way.",
+        "start": "Start at Sant’Eusebio. Path 415 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 415 on the map to Forte Ratti. Come back the same way.",
+        "switches": "Path 415 from Sant’Eusebio; Forte Ratti; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 415 (relation 7357957), the waymarked line",
+            "label": "OpenStreetMap hiking route 415 (relation 7357957), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7357957",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -201706,8 +201706,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "Hills and sea at Genoa seen from Forte Monteratti, near the walk (Stefano Sabatini on Wikimedia Commons, CC BY-SA 2.0), 2017-04-29, geotagged 37 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-26, in place of the route map.",
-        route: "Official one-way walk of 5.8 km from Sant’Eusebio, where path 415 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 11.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 415 from Sant’Eusebio to Forte Ratti, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 5.8 km from Sant’Eusebio, where path 415 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 11.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 415 on the map from Sant’Eusebio to Forte Ratti, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 415 one way: 5.8 km from Sant’Eusebio (about 230 m) to Forte Ratti (about 540 m), grade E. There and back on the same path: 11.6 km with 459 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -201727,14 +201727,14 @@
       surfaceHazards: ["About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path and forest track on path 415, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Sant’Eusebio (about 230 m) to Forte Ratti (about 540 m), between 230 m and 540 m.",
+      terrainDescription: "Path and forest track on path 415, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Sant’Eusebio (about 230 m) to Forte Ratti (about 540 m), between 230 m and 540 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Genova’s animal regulation requires a lead in public places, paths included.",
       tips: "Start at Sant’Eusebio: 5.8 km and about 390 m up to Forte Ratti, then the same way back, about 4 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 415: 415: Sant’Eusebio – Forte Ratti (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7357957" },
         { label: "Comune di Genova: animal regulation", url: "https://smart.comune.genova.it/system/files/regolamenti/reg_tutela_animali_con_link-lrv-DCC-49-2019.pdf" },
-        { label: "OpenStreetMap hiking route 415 (relation 7357957), the waymarked line", url: "https://www.openstreetmap.org/relation/7357957" },
+        { label: "OpenStreetMap hiking route 415 (relation 7357957), the mapped line", url: "https://www.openstreetmap.org/relation/7357957" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.443363, lng: 8.987521, label: "Sant’Eusebio, where path 415 starts" },
@@ -201754,7 +201754,7 @@
       routeShapeNote: "Path 229 runs one way, from Santuario dell’Acquasanta to Pietra di Issel (6.0 km). ORMA walks it there and back on the same path: 12.1 km with 523 m of climb, about 4 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Santuario dell’Acquasanta. Path 229 starts here: follow its red and white waymarks.",
+        "start": "Start at Santuario dell’Acquasanta. Path 229 starts here: look for its waymark, two red Xs.",
         "sequence": "Follow the waymarks of path 229 to Pietra di Issel. Come back the same way.",
         "switches": "Path 229 waymarks from Santuario dell’Acquasanta; Pietra di Issel; back the same way.",
         "sources": [
@@ -201891,14 +201891,14 @@
       routeShapeNote: "Path 135C runs one way, from Vezzola to La Debbia (1.3 km). ORMA walks it there and back on the same path: 2.6 km with 63 m of climb, about 50 min, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Vezzola. Path 135C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 135C to La Debbia. Come back the same way.",
-        "switches": "Path 135C waymarks from Vezzola; La Debbia; back the same way.",
+        "start": "Start at Vezzola. Path 135C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 135C on the map to La Debbia. Come back the same way.",
+        "switches": "Path 135C from Vezzola; La Debbia; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 135C (relation 4870628), the waymarked line",
+            "label": "OpenStreetMap hiking route 135C (relation 4870628), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4870628",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -201910,8 +201910,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.3 km from Vezzola, where path 135C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 2.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 135C from Vezzola to La Debbia, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.3 km from Vezzola, where path 135C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 2.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 135C on the map from Vezzola to La Debbia, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 135C one way: 1.3 km from Vezzola (about 510 m) to La Debbia (about 480 m), grade E. There and back on the same path: 2.6 km with 63 m of climb in all, about 50 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.3 km, 45 m of climb, 0:30 h one way."
       },
@@ -201931,14 +201931,14 @@
       surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Forest track and quiet lanes on path 135C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Vezzola (about 510 m) to La Debbia (about 480 m), between 460 m and 510 m.",
+      terrainDescription: "Forest track and quiet lanes on path 135C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Vezzola (about 510 m) to La Debbia (about 480 m), between 460 m and 510 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Zignago and Rocchetta di Vara publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Vezzola: 1.3 km and about 10 m up to La Debbia, then the same way back, about 50 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 135C: 135C: Vezzola – La Debbia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4870628" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 135C (relation 4870628), the waymarked line", url: "https://www.openstreetmap.org/relation/4870628" },
+        { label: "OpenStreetMap hiking route 135C (relation 4870628), the mapped line", url: "https://www.openstreetmap.org/relation/4870628" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.279169, lng: 9.756429, label: "Vezzola, where path 135C starts" },
@@ -201957,7 +201957,7 @@
       routeShapeNote: "Path 414 is a loop from San Desiderio: 7.1 km with 391 m of climb, about 3 h, the length, climb and time measured by ORMA on the waymarked line.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Desiderio. Path 414 starts here: follow its red and white waymarks.",
+        "start": "Start at San Desiderio. Path 414 starts here: look for its waymark, a red square.",
         "sequence": "Follow the waymarks of path 414 round the loop and back to San Desiderio.",
         "switches": "Path 414 waymarks from San Desiderio; back to San Desiderio.",
         "sources": [
@@ -202431,7 +202431,7 @@
       routeShapeNote: "Path 409C runs one way, from Velva to Cottarzo (1.7 km). ORMA walks it there and back on the same path: 3.4 km with 185 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Velva. Path 409C starts here: follow its red and white waymarks.",
+        "start": "Start at Velva. Path 409C starts here: look for its waymark, three red dots in a triangle.",
         "sequence": "Follow the waymarks of path 409C to Cottarzo. Come back the same way.",
         "switches": "Path 409C waymarks from Velva; Cottarzo; back the same way.",
         "sources": [
@@ -202498,14 +202498,14 @@
       routeShapeNote: "Path 113 runs one way, from Dolcina Alta to Costa Secca (1.6 km). ORMA walks it there and back on the same path: 3.1 km with 174 m of climb, about 1 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Dolcina Alta. Path 113 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 113 to Costa Secca. Come back the same way.",
-        "switches": "Path 113 waymarks from Dolcina Alta; Costa Secca; back the same way.",
+        "start": "Start at Dolcina Alta. Path 113 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 113 on the map to Costa Secca. Come back the same way.",
+        "switches": "Path 113 from Dolcina Alta; Costa Secca; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 113 (relation 7342704), the waymarked line",
+            "label": "OpenStreetMap hiking route 113 (relation 7342704), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7342704",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -202517,8 +202517,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.6 km from Dolcina Alta, where path 113 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 113 from Dolcina Alta to Costa Secca, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.6 km from Dolcina Alta, where path 113 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 113 on the map from Dolcina Alta to Costa Secca, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 113 one way: 1.6 km from Dolcina Alta (about 320 m) to Costa Secca (about 390 m), grade T. There and back on the same path: 3.1 km with 174 m of climb in all, about 1 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -202539,7 +202539,7 @@
       surfaceHazards: ["About 1.4 km of path 113 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
       terrainType: "Path",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path on path 113, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Dolcina Alta (about 320 m) to Costa Secca (about 390 m), between 310 m and 390 m.",
+      terrainDescription: "Path on path 113, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Dolcina Alta (about 320 m) to Costa Secca (about 390 m), between 310 m and 390 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale di Portofino requires a lead in the park, all year.",
       tips: "Start at Dolcina Alta: 1.6 km and about 120 m up to Costa Secca, then the same way back, about 1 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
@@ -202547,7 +202547,7 @@
         { label: "Path 113: 113: Dolcina Alta – Costa Secca (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7342704" },
         { label: "Ente Parco di Portofino: rules of behaviour in the park (dogs on a lead on the trails)", url: "https://www.parcoportofino.it/enparprtfn/zf/index.php/servizi-aggiuntivi/index/index/idtesto/8" },
         { label: "Comune di Santa Margherita Ligure: Regolamento di Polizia Urbana", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/6497/allegati/regolamenti/regolamento-pu-pubblicato-27_08_25.pdf" },
-        { label: "OpenStreetMap hiking route 113 (relation 7342704), the waymarked line", url: "https://www.openstreetmap.org/relation/7342704" },
+        { label: "OpenStreetMap hiking route 113 (relation 7342704), the mapped line", url: "https://www.openstreetmap.org/relation/7342704" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.332356, lng: 9.175308, label: "Dolcina Alta, where path 113 starts" },
@@ -202634,14 +202634,14 @@
       routeShapeNote: "Path 240 runs one way, from San Benedetto to Arzagiola (7.7 km). ORMA walks it there and back on the same path: 15.5 km with 489 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Benedetto. Path 240 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 240 to Arzagiola. Come back the same way.",
-        "switches": "Path 240 waymarks from San Benedetto; Arzagiola; back the same way.",
+        "start": "Start at San Benedetto. Path 240 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 240 on the map to Arzagiola. Come back the same way.",
+        "switches": "Path 240 from San Benedetto; Arzagiola; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 240 (relation 4217611), the waymarked line",
+            "label": "OpenStreetMap hiking route 240 (relation 4217611), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4217611",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -202653,8 +202653,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 7.7 km from San Benedetto, where path 240 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 15.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 240 from San Benedetto to Arzagiola, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 7.7 km from San Benedetto, where path 240 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 15.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 240 on the map from San Benedetto to Arzagiola, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 240 one way: 7.7 km from San Benedetto (about 220 m) to Arzagiola (about 210 m), grade E. There and back on the same path: 15.5 km with 489 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -202675,7 +202675,7 @@
       surfaceHazards: ["About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Forest track on path 240, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from San Benedetto (about 220 m) to Arzagiola (about 210 m), between 190 m and 350 m, past Debbio and Cima del Perdono.",
+      terrainDescription: "Forest track on path 240, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from San Benedetto (about 220 m) to Arzagiola (about 210 m), between 190 m and 350 m, past Debbio and Cima del Perdono.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Riccò del Golfo di Spezia’s regolamento sugli animali requires a lead in public places, paths included.",
       tips: "Start at San Benedetto: 7.7 km and about 240 m up to Arzagiola, then the same way back, about 5 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
@@ -202683,7 +202683,7 @@
         { label: "Path 240: 240: San Benedetto – Beverino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4217611" },
         { label: "Comune di Riccò del Golfo di Spezia: regolamento sugli animali", url: "https://www.comune.riccodelgolfo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_56.html" },
         { label: "Comune di Beverino: regolamento sugli animali", url: "https://www.halleyweb.com/c011003/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/20" },
-        { label: "OpenStreetMap hiking route 240 (relation 4217611), the waymarked line", url: "https://www.openstreetmap.org/relation/4217611" },
+        { label: "OpenStreetMap hiking route 240 (relation 4217611), the mapped line", url: "https://www.openstreetmap.org/relation/4217611" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.136402, lng: 9.77589, label: "San Benedetto, where path 240 starts" },
@@ -202845,14 +202845,14 @@
       routeShapeNote: "Path 241C runs one way, from Polverara to Passo di Ri (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 212 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Polverara. Path 241C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 241C to Passo di Ri. Come back the same way.",
-        "switches": "Path 241C waymarks from Polverara; Passo di Ri; back the same way.",
+        "start": "Start at Polverara. Path 241C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 241C on the map to Passo di Ri. Come back the same way.",
+        "switches": "Path 241C from Polverara; Passo di Ri; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 241C (relation 4220946), the waymarked line",
+            "label": "OpenStreetMap hiking route 241C (relation 4220946), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4220946",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -202864,8 +202864,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.7 km from Polverara, where path 241C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 241C from Polverara to Passo di Ri, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2.7 km from Polverara, where path 241C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 241C on the map from Polverara to Passo di Ri, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 241C one way: 2.7 km from Polverara (about 340 m) to Passo di Ri (about 250 m), grade E. There and back on the same path: 5.4 km with 212 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.7 km, 130 m of climb, 1:00 h one way."
       },
@@ -202885,14 +202885,14 @@
       surfaceHazards: ["About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path, forest track and quiet lanes",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path, forest track and quiet lanes on path 241C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Polverara (about 340 m) to Passo di Ri (about 250 m), between 190 m and 340 m.",
+      terrainDescription: "Path, forest track and quiet lanes on path 241C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Polverara (about 340 m) to Passo di Ri (about 250 m), between 190 m and 340 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Riccò del Golfo di Spezia’s regolamento sugli animali requires a lead in public places, paths included.",
       tips: "Start at Polverara: 2.7 km and about 70 m down to Passo di Ri, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 241C: 241C: Passo di Ri – Polverara (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4220946" },
         { label: "Comune di Riccò del Golfo di Spezia: regolamento sugli animali", url: "https://www.comune.riccodelgolfo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_56.html" },
-        { label: "OpenStreetMap hiking route 241C (relation 4220946), the waymarked line", url: "https://www.openstreetmap.org/relation/4220946" },
+        { label: "OpenStreetMap hiking route 241C (relation 4220946), the mapped line", url: "https://www.openstreetmap.org/relation/4220946" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.160946, lng: 9.79309, label: "Polverara, where path 241C starts" },
@@ -202912,7 +202912,7 @@
       routeShapeNote: "Path 108C runs one way, from Il Frate to Monte Croci (1.0 km). ORMA walks it there and back on the same path: 1.9 km with 154 m of climb, about 1 h 05, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Il Frate. Path 108C starts here: follow its red and white waymarks.",
+        "start": "Start at Il Frate. Path 108C starts here: look for its waymark, three red dots in a triangle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 108C to Monte Croci. Come back the same way.",
         "switches": "Path 108C waymarks from Il Frate; Monte Croci; back the same way.",
         "sources": [
@@ -202981,7 +202981,7 @@
       routeShapeNote: "Path 421 runs one way, from Calvisio to Colla Magnone (4.6 km). ORMA walks it there and back on the same path: 9.2 km with 353 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Calvisio. Path 421 starts here: follow its red and white waymarks.",
+        "start": "Start at Calvisio. Path 421 starts here: look for its waymark, a red dot.",
         "sequence": "Follow the waymarks of path 421 to Colla Magnone. Come back the same way.",
         "switches": "Path 421 waymarks from Calvisio; Colla Magnone; back the same way.",
         "sources": [
@@ -203050,14 +203050,14 @@
       routeShapeNote: "Path 630C runs one way, from La Piana to La Madonnetta (2.0 km). ORMA walks it there and back on the same path: 4.0 km with 200 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at La Piana. Path 630C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 630C to La Madonnetta. Come back the same way.",
-        "switches": "Path 630C waymarks from La Piana; La Madonnetta; back the same way.",
+        "start": "Start at La Piana. Path 630C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 630C on the map to La Madonnetta. Come back the same way.",
+        "switches": "Path 630C from La Piana; La Madonnetta; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 630C (relation 6182047), the waymarked line",
+            "label": "OpenStreetMap hiking route 630C (relation 6182047), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6182047",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -203069,8 +203069,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2 km from La Piana, where path 630C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 630C from La Piana to La Madonnetta, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2 km from La Piana, where path 630C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 630C on the map from La Piana to La Madonnetta, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 630C one way: 2.0 km from La Piana (about 180 m) to La Madonnetta (about 300 m), grade E. There and back on the same path: 4.0 km with 200 m of climb in all, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.0 km, 175 m of climb, 1:00 h one way."
       },
@@ -203090,14 +203090,14 @@
       surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 130 m): keep your dog on a short lead there"],
       terrainType: "Path, forest track and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path, forest track and quiet lanes on path 630C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from La Piana (about 180 m) to La Madonnetta (about 300 m), between 180 m and 310 m.",
+      terrainDescription: "Path, forest track and quiet lanes on path 630C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from La Piana (about 180 m) to La Madonnetta (about 300 m), between 180 m and 310 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Carrodano’s regolamento sugli animali requires a lead in public places, paths included.",
       tips: "Start at La Piana: 2.0 km and about 160 m up to La Madonnetta, then the same way back, about 1 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 630C: 630C: La Piana – La Madonnetta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6182047" },
         { label: "Comune di Carrodano: regolamento sugli animali", url: "https://www.halleyweb.com/c011010/zf/index.php/atti-generali/index/dettaglio-voce/atto/6/voce/14" },
-        { label: "OpenStreetMap hiking route 630C (relation 6182047), the waymarked line", url: "https://www.openstreetmap.org/relation/6182047" },
+        { label: "OpenStreetMap hiking route 630C (relation 6182047), the mapped line", url: "https://www.openstreetmap.org/relation/6182047" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.238593, lng: 9.652332, label: "La Piana, where path 630C starts" },
@@ -203117,14 +203117,14 @@
       routeShapeNote: "Path 561C runs one way, from Valdipino to Ponzò (2.0 km). ORMA walks it there and back on the same path: 3.9 km with 175 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Valdipino. Path 561C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 561C to Ponzò. Come back the same way.",
-        "switches": "Path 561C waymarks from Valdipino; Ponzò; back the same way.",
+        "start": "Start at Valdipino. Path 561C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 561C on the map to Ponzò. Come back the same way.",
+        "switches": "Path 561C from Valdipino; Ponzò; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 561C (relation 4120712), the waymarked line",
+            "label": "OpenStreetMap hiking route 561C (relation 4120712), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4120712",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -203136,8 +203136,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2 km from Valdipino, where path 561C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 561C from Valdipino to Ponzò, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2 km from Valdipino, where path 561C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 561C on the map from Valdipino to Ponzò, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 561C one way: 2.0 km from Valdipino (about 190 m) to Ponzò (about 300 m), grade E. There and back on the same path: 3.9 km with 175 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.9 km, 185 m of climb, 1:00 h one way."
       },
@@ -203157,14 +203157,14 @@
       surfaceHazards: ["The path crosses or briefly follows a road (about 30 m): keep your dog on a short lead there"],
       terrainType: "Path",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path on path 561C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Valdipino (about 190 m) to Ponzò (about 300 m), between 190 m and 300 m.",
+      terrainDescription: "Path on path 561C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Valdipino (about 190 m) to Ponzò (about 300 m), between 190 m and 300 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Riccò del Golfo di Spezia’s regolamento sugli animali requires a lead in public places, paths included.",
       tips: "Start at Valdipino: 2.0 km and about 140 m up to Ponzò, then the same way back, about 1 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 561C: 561C: Valdipino – Ponzò (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4120712" },
         { label: "Comune di Riccò del Golfo di Spezia: regolamento sugli animali", url: "https://www.comune.riccodelgolfo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_56.html" },
-        { label: "OpenStreetMap hiking route 561C (relation 4120712), the waymarked line", url: "https://www.openstreetmap.org/relation/4120712" },
+        { label: "OpenStreetMap hiking route 561C (relation 4120712), the mapped line", url: "https://www.openstreetmap.org/relation/4120712" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.147692, lng: 9.752602, label: "Valdipino, where path 561C starts" },
@@ -203185,14 +203185,14 @@
       routeShapeNote: "Path 546C runs one way, from Carrodano Inferiore to Termine di Roverano (2.0 km). ORMA walks it there and back on the same path: 4.0 km with 186 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Carrodano Inferiore. Path 546C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 546C to Termine di Roverano. Come back the same way.",
-        "switches": "Path 546C waymarks from Carrodano Inferiore; Termine di Roverano; back the same way.",
+        "start": "Start at Carrodano Inferiore. Path 546C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 546C on the map to Termine di Roverano. Come back the same way.",
+        "switches": "Path 546C from Carrodano Inferiore; Termine di Roverano; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 546C (relation 6182981), the waymarked line",
+            "label": "OpenStreetMap hiking route 546C (relation 6182981), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6182981",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -203204,8 +203204,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2 km from Carrodano Inferiore, where path 546C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 546C from Carrodano Inferiore to Termine di Roverano, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2 km from Carrodano Inferiore, where path 546C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 546C on the map from Carrodano Inferiore to Termine di Roverano, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 546C one way: 2.0 km from Carrodano Inferiore (about 210 m) to Termine di Roverano (about 290 m), grade E. There and back on the same path: 4.0 km with 186 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.0 km, 125 m of climb, 0:45 h one way."
       },
@@ -203226,7 +203226,7 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Forest track",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Forest track on path 546C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Carrodano Inferiore (about 210 m) to Termine di Roverano (about 290 m), between 160 m and 290 m.",
+      terrainDescription: "Forest track on path 546C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Carrodano Inferiore (about 210 m) to Termine di Roverano (about 290 m), between 160 m and 290 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Carrodano’s regolamento sugli animali requires a lead in public places, paths included.",
       tips: "Start at Carrodano Inferiore: 2.0 km and about 130 m up to Termine di Roverano, then the same way back, about 1 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
@@ -203234,7 +203234,7 @@
         { label: "Path 546C: 546C: Termine di Roverano – Carrodano Inferiore (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6182981" },
         { label: "Comune di Carrodano: regolamento sugli animali", url: "https://www.halleyweb.com/c011010/zf/index.php/atti-generali/index/dettaglio-voce/atto/6/voce/14" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 546C (relation 6182981), the waymarked line", url: "https://www.openstreetmap.org/relation/6182981" },
+        { label: "OpenStreetMap hiking route 546C (relation 6182981), the mapped line", url: "https://www.openstreetmap.org/relation/6182981" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.241924, lng: 9.655646, label: "Carrodano Inferiore, where path 546C starts" },
@@ -203255,14 +203255,14 @@
       routeShapeNote: "Path 262 runs one way, from Pie’ di Foce to Vara (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 249 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Pie’ di Foce. Path 262 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 262 to Vara. Come back the same way.",
-        "switches": "Path 262 waymarks from Pie’ di Foce; Vara; back the same way.",
+        "start": "Start at Pie’ di Foce. Path 262 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 262 on the map to Vara. Come back the same way.",
+        "switches": "Path 262 from Pie’ di Foce; Vara; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 262 (relation 7506951), the waymarked line",
+            "label": "OpenStreetMap hiking route 262 (relation 7506951), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7506951",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -203274,8 +203274,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.1 km from Pie’ di Foce, where path 262 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 262 from Pie’ di Foce to Vara, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2.1 km from Pie’ di Foce, where path 262 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 262 on the map from Pie’ di Foce to Vara, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 262 one way: 2.1 km from Pie’ di Foce (about 290 m) to Vara (about 30 m), grade E. There and back on the same path: 4.2 km with 249 m of climb in all, about 1 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.1 km, 240 m of climb, 1:15 h one way."
       },
@@ -203295,14 +203295,14 @@
       surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass", "The path crosses or briefly follows a road (about 160 m): keep your dog on a short lead there", "Little shade and hot in summer: walk early or late, and carry water for your dog"],
       terrainType: "Path, forest track and quiet lanes",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "Path, forest track and quiet lanes on path 262, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Pie’ di Foce (about 290 m) to Vara (about 30 m), between 30 m and 290 m.",
+      terrainDescription: "Path, forest track and quiet lanes on path 262, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Pie’ di Foce (about 290 m) to Vara (about 30 m), between 30 m and 290 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Follo’s animal regulation requires one or the other in public places, and a lead for large dogs from 8:00 to 20:00.",
       tips: "Start at Pie’ di Foce: 2.1 km and about 0 m down to Vara, then the same way back, about 1 h 50 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 262: 262: Vara – Pie’ di Foce (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7506951" },
         { label: "Comune di Follo: animal regulation", url: "https://www.comune.follo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_81.html" },
-        { label: "OpenStreetMap hiking route 262 (relation 7506951), the waymarked line", url: "https://www.openstreetmap.org/relation/7506951" },
+        { label: "OpenStreetMap hiking route 262 (relation 7506951), the mapped line", url: "https://www.openstreetmap.org/relation/7506951" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.182218, lng: 9.840145, label: "Pie’ di Foce, where path 262 starts" },
@@ -203322,14 +203322,14 @@
       routeShapeNote: "Path 652 runs one way, from Ghiaia to Costa (3.1 km). ORMA walks it there and back on the same path: 6.1 km with 251 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ghiaia. Path 652 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 652 to Costa. Come back the same way.",
-        "switches": "Path 652 waymarks from Ghiaia; Costa; back the same way.",
+        "start": "Start at Ghiaia. Path 652 starts here. It is probably not waymarked: follow the line on the map.",
+        "sequence": "Follow path 652 on the map to Costa. Come back the same way.",
+        "switches": "Path 652 from Ghiaia; Costa; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 652 (relation 4630784), the waymarked line",
+            "label": "OpenStreetMap hiking route 652 (relation 4630784), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4630784",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -203341,8 +203341,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The coast at Framura, near the walk (jim walton on Wikimedia Commons, CC BY 3.0), 2010-09-23, geotagged 248 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-24, in place of the route map.",
-        route: "Official one-way walk of 3.1 km from Ghiaia, where path 652 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 652 from Ghiaia to Costa, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 3.1 km from Ghiaia, where path 652 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 652 on the map from Ghiaia to Costa, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 652 one way: 3.1 km from Ghiaia (about 50 m) to Costa (about 270 m), grade E. There and back on the same path: 6.1 km with 251 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.0 km, 265 m of climb, 1:30 h one way."
       },
@@ -203362,14 +203362,14 @@
       surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path on path 652, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Ghiaia (about 50 m) to Costa (about 270 m), between 50 m and 290 m.",
+      terrainDescription: "Path on path 652, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Ghiaia (about 50 m) to Costa (about 270 m), between 50 m and 290 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Framura publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Ghiaia: 3.1 km and about 240 m up to Costa, then the same way back, about 2 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 652: 652: Ghiaia – Costa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4630784" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 652 (relation 4630784), the waymarked line", url: "https://www.openstreetmap.org/relation/4630784" },
+        { label: "OpenStreetMap hiking route 652 (relation 4630784), the mapped line", url: "https://www.openstreetmap.org/relation/4630784" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.224943, lng: 9.542183, label: "Ghiaia, where path 652 starts" },
@@ -203456,7 +203456,7 @@
       routeShapeNote: "Path 304C runs one way, from Forte Crocetta to Torre di Granarolo (1.7 km). ORMA walks it there and back on the same path: 3.3 km with 152 m of climb, about 1 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Forte Crocetta. Path 304C starts here: follow its red and white waymarks.",
+        "start": "Start at Forte Crocetta. Path 304C starts here: look for its waymark, three red dots in a triangle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 304C to Torre di Granarolo. Come back the same way.",
         "switches": "Path 304C waymarks from Forte Crocetta; Torre di Granarolo; back the same way.",
         "sources": [
@@ -203523,7 +203523,7 @@
       routeShapeNote: "Path 408C runs one way, from Casali to Masso (1.3 km). ORMA walks it there and back on the same path: 2.6 km with 150 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Casali. Path 408C starts here: follow its red and white waymarks.",
+        "start": "Start at Casali. Path 408C starts here: look for its waymark, three red dots in a triangle.",
         "sequence": "Follow the waymarks of path 408C to Masso. Come back the same way.",
         "switches": "Path 408C waymarks from Casali; Masso; back the same way.",
         "sources": [
@@ -203792,14 +203792,14 @@
       routeShapeNote: "Path 654 runs one way, from Pietre Rosse to Rovereto (1.6 km). ORMA walks it there and back on the same path: 3.3 km with 138 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Pietre Rosse. Path 654 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 654 to Rovereto. Come back the same way.",
-        "switches": "Path 654 waymarks from Pietre Rosse; Rovereto; back the same way.",
+        "start": "Start at Pietre Rosse. Path 654 starts here. It is probably not waymarked: follow the line on the map.",
+        "sequence": "Follow path 654 on the map to Rovereto. Come back the same way.",
+        "switches": "Path 654 from Pietre Rosse; Rovereto; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 654 (relation 4630806), the waymarked line",
+            "label": "OpenStreetMap hiking route 654 (relation 4630806), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4630806",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -203811,8 +203811,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.6 km from Pietre Rosse, where path 654 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 654 from Pietre Rosse to Rovereto, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.6 km from Pietre Rosse, where path 654 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 654 on the map from Pietre Rosse to Rovereto, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 654 one way: 1.6 km from Pietre Rosse (about 80 m) to Rovereto (about 220 m), grade E. There and back on the same path: 3.3 km with 138 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.6 km, 160 m of climb, 0:45 h one way."
       },
@@ -203832,14 +203832,14 @@
       surfaceHazards: ["About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 180 m): keep your dog on a short lead there"],
       terrainType: "Path and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path and quiet lanes on path 654, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Pietre Rosse (about 80 m) to Rovereto (about 220 m), between 80 m and 230 m.",
+      terrainDescription: "Path and quiet lanes on path 654, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Pietre Rosse (about 80 m) to Rovereto (about 220 m), between 80 m and 230 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Framura publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Pietre Rosse: 1.6 km and about 140 m up to Rovereto, then the same way back, about 1 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 654: 654: Pietre Rosse – Rovereto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4630806" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 654 (relation 4630806), the waymarked line", url: "https://www.openstreetmap.org/relation/4630806" },
+        { label: "OpenStreetMap hiking route 654 (relation 4630806), the mapped line", url: "https://www.openstreetmap.org/relation/4630806" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.224512, lng: 9.553057, label: "Pietre Rosse, where path 654 starts" },
@@ -203926,14 +203926,14 @@
       routeShapeNote: "Path 646 runs one way, from Piazza to Case Ghiara (1.6 km). ORMA walks it there and back on the same path: 3.2 km with 124 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Piazza. Path 646 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 646 to Case Ghiara. Come back the same way.",
-        "switches": "Path 646 waymarks from Piazza; Case Ghiara; back the same way.",
+        "start": "Start at Piazza. Path 646 starts here. It is probably not waymarked: follow the line on the map.",
+        "sequence": "Follow path 646 on the map to Case Ghiara. Come back the same way.",
+        "switches": "Path 646 from Piazza; Case Ghiara; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 646 (relation 4626895), the waymarked line",
+            "label": "OpenStreetMap hiking route 646 (relation 4626895), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4626895",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -203945,8 +203945,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.6 km from Piazza, where path 646 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 646 from Piazza to Case Ghiara, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.6 km from Piazza, where path 646 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 646 on the map from Piazza to Case Ghiara, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 646 one way: 1.6 km from Piazza (about 190 m) to Case Ghiara (about 70 m), grade E. There and back on the same path: 3.2 km with 124 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.6 km, 165 m of climb, 0:45 h one way."
       },
@@ -203966,14 +203966,14 @@
       surfaceHazards: ["About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path and quiet lanes",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path and quiet lanes on path 646, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Piazza (about 190 m) to Case Ghiara (about 70 m), between 70 m and 190 m.",
+      terrainDescription: "Path and quiet lanes on path 646, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Piazza (about 190 m) to Case Ghiara (about 70 m), between 70 m and 190 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Deiva Marina publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Piazza: 1.6 km and about 0 m down to Case Ghiara, then the same way back, about 1 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 646: 646: Piazza – Case Ghiara (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4626895" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 646 (relation 4626895), the waymarked line", url: "https://www.openstreetmap.org/relation/4626895" },
+        { label: "OpenStreetMap hiking route 646 (relation 4626895), the mapped line", url: "https://www.openstreetmap.org/relation/4626895" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.23441, lng: 9.559869, label: "Piazza, where path 646 starts" },
@@ -203993,14 +203993,14 @@
       routeShapeNote: "Path 664 runs one way, from Bonassola to Scernio (2.0 km). ORMA walks it there and back on the same path: 4.1 km with 157 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bonassola. Path 664 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 664 to Scernio. Come back the same way.",
-        "switches": "Path 664 waymarks from Bonassola; Scernio; back the same way.",
+        "start": "Start at Bonassola. Path 664 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 664 on the map to Scernio. Come back the same way.",
+        "switches": "Path 664 from Bonassola; Scernio; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 664 (relation 4633774), the waymarked line",
+            "label": "OpenStreetMap hiking route 664 (relation 4633774), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4633774",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -204012,8 +204012,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The bay of Bonassola, near the walk (Nicola Goller on Wikimedia Commons, CC BY-SA 3.0), 2007-08-17, geotagged 135 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-24, in place of the route map.",
-        route: "Official one-way walk of 2 km from Bonassola, where path 664 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 664 from Bonassola to Scernio, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 2 km from Bonassola, where path 664 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 664 on the map from Bonassola to Scernio, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 664 one way: 2.0 km from Bonassola (about 20 m) to Scernio (about 180 m), grade E. There and back on the same path: 4.1 km with 157 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.0 km, 225 m of climb, 1:00 h one way."
       },
@@ -204033,14 +204033,14 @@
       surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path, forest track and quiet lanes and stone steps",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path, forest track and quiet lanes and stone steps on path 664, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Bonassola (about 20 m) to Scernio (about 180 m), between 20 m and 190 m.",
+      terrainDescription: "Path, forest track and quiet lanes and stone steps on path 664, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Bonassola (about 20 m) to Scernio (about 180 m), between 20 m and 190 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Bonassola publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Bonassola: 2.0 km and about 160 m up to Scernio, then the same way back, about 1 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 664: 664: Bonassola – Scernio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4633774" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 664 (relation 4633774), the waymarked line", url: "https://www.openstreetmap.org/relation/4633774" },
+        { label: "OpenStreetMap hiking route 664 (relation 4633774), the mapped line", url: "https://www.openstreetmap.org/relation/4633774" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.185077, lng: 9.582457, label: "Bonassola, where path 664 starts" },
@@ -204060,14 +204060,14 @@
       routeShapeNote: "Path 136C runs one way, from San Rocco to Passo del Barbiere (1.1 km). ORMA walks it there and back on the same path: 2.2 km with 68 m of climb, about 45 min, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Rocco. Path 136C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 136C to Passo del Barbiere. Come back the same way.",
-        "switches": "Path 136C waymarks from San Rocco; Passo del Barbiere; back the same way.",
+        "start": "Start at San Rocco. Path 136C starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 136C on the map to Passo del Barbiere. Come back the same way.",
+        "switches": "Path 136C from San Rocco; Passo del Barbiere; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 136C (relation 7345485), the waymarked line",
+            "label": "OpenStreetMap hiking route 136C (relation 7345485), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7345485",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -204079,8 +204079,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "San Rocco di Camogli above the sea, where the walk starts (Davide Papalini on Wikimedia Commons, CC BY-SA 3.0), 2013-04-21, it shows San Rocco di Camogli, which OpenStreetMap places 91 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-22, in place of the route map.",
-        route: "Official one-way walk of 1.1 km from San Rocco, where path 136C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 2.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 136C from San Rocco to Passo del Barbiere, as the Ente Parco di Portofino numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.1 km from San Rocco, where path 136C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 2.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 136C on the map from San Rocco to Passo del Barbiere, as the Ente Parco di Portofino numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 136C one way: 1.1 km from San Rocco (about 170 m) to Passo del Barbiere (about 130 m), grade T. There and back on the same path: 2.2 km with 68 m of climb in all, about 45 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.148 km, 7 m of climb, 0:15 h one way."
       },
@@ -204100,14 +204100,14 @@
       surfaceHazards: ["About 0.6 km of path 136C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
       terrainType: "Path",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path on path 136C, waymarked by the Ente Parco di Portofino, grade T: from San Rocco (about 170 m) to Passo del Barbiere (about 130 m), between 130 m and 180 m.",
+      terrainDescription: "Path on path 136C, kept by the Ente Parco di Portofino, grade T: from San Rocco (about 170 m) to Passo del Barbiere (about 130 m), between 130 m and 180 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Camogli’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
       tips: "Start at San Rocco: 1.1 km and about 10 m down to Passo del Barbiere, then the same way back, about 45 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 136C: 136C: San Rocco – Passo del Barbiere (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7345485" },
         { label: "Comune di Camogli: Regolamento di Polizia Urbana", url: "https://www.halleyweb.com/c010007/zf/index.php/atti-generali/index/dettaglio-voce/atto/30/voce/30" },
-        { label: "OpenStreetMap hiking route 136C (relation 7345485), the waymarked line", url: "https://www.openstreetmap.org/relation/7345485" },
+        { label: "OpenStreetMap hiking route 136C (relation 7345485), the mapped line", url: "https://www.openstreetmap.org/relation/7345485" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.337631, lng: 9.159044, label: "San Rocco, where path 136C starts" },
@@ -204196,14 +204196,14 @@
       routeShapeNote: "Path 201C runs one way, from Fornola to Santa Maria (0.9 km). ORMA walks it there and back on the same path: 1.8 km with 127 m of climb, about 55 min, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Fornola. Path 201C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 201C to Santa Maria. Come back the same way.",
-        "switches": "Path 201C waymarks from Fornola; Santa Maria; back the same way.",
+        "start": "Start at Fornola. Path 201C starts here. It is probably not waymarked: follow the line on the map.",
+        "sequence": "Follow path 201C on the map to Santa Maria. Come back the same way.",
+        "switches": "Path 201C from Fornola; Santa Maria; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 201C (relation 4213991), the waymarked line",
+            "label": "OpenStreetMap hiking route 201C (relation 4213991), the mapped line",
             "url": "https://www.openstreetmap.org/relation/4213991",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-12"
           }
@@ -204215,8 +204215,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 0.9 km from Fornola, where path 201C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 1.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 201C from Fornola to Santa Maria, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 0.9 km from Fornola, where path 201C starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 1.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 201C on the map from Fornola to Santa Maria, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 201C one way: 0.9 km from Fornola (about 30 m) to Santa Maria (about 160 m), grade T. There and back on the same path: 1.8 km with 127 m of climb in all, about 55 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 0.9 km, 120 m of climb, 0:30 h one way."
       },
@@ -204236,14 +204236,14 @@
       surfaceHazards: ["About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass", "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there", "Little shade and hot in summer: walk early or late, and carry water for your dog"],
       terrainType: "Path, forest track and quiet lanes",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "Path, forest track and quiet lanes on path 201C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Fornola (about 30 m) to Santa Maria (about 160 m), between 30 m and 160 m.",
+      terrainDescription: "Path, forest track and quiet lanes on path 201C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Fornola (about 30 m) to Santa Maria (about 160 m), between 30 m and 160 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Vezzano Ligure’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
       tips: "Start at Fornola: 0.9 km and about 130 m up to Santa Maria, then the same way back, about 55 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 201C: 201C: Fornola – S.Maria (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4213991" },
         { label: "Comune di Vezzano Ligure: Regolamento di Polizia Urbana", url: "https://www.comune.vezzanoligure.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_10.html" },
-        { label: "OpenStreetMap hiking route 201C (relation 4213991), the waymarked line", url: "https://www.openstreetmap.org/relation/4213991" },
+        { label: "OpenStreetMap hiking route 201C (relation 4213991), the mapped line", url: "https://www.openstreetmap.org/relation/4213991" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.13164, lng: 9.894432, label: "Fornola, where path 201C starts" },
@@ -204330,7 +204330,7 @@
       routeShapeNote: "The waymarked path runs one way, from Santuario della Pace to Albisola Superiore (2.4 km). ORMA walks it there and back on the same path: 4.9 km with 257 m of climb, about 2 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Santuario della Pace. The waymarked path starts here: follow its red and white waymarks.",
+        "start": "Start at Santuario della Pace. The waymarked path starts here: look for its waymark, two red dots.",
         "sequence": "Follow the waymarks of the waymarked path to Albisola Superiore. Come back the same way.",
         "switches": "The waymarked path waymarks from Santuario della Pace; Albisola Superiore; back the same way.",
         "sources": [
@@ -204397,7 +204397,7 @@
       routeShapeNote: "Path 132C runs one way, from Fondocrosa to Santuario dell’Acquasanta (1.1 km). ORMA walks it there and back on the same path: 2.2 km with 100 m of climb, about 50 min, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Fondocrosa. Path 132C starts here: follow its red and white waymarks.",
+        "start": "Start at Fondocrosa. Path 132C starts here: look for its waymark, two red dots and a red triangle, and the signs of the Sentiero Liguria. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 132C to Santuario dell’Acquasanta. Come back the same way.",
         "switches": "Path 132C waymarks from Fondocrosa; Santuario dell’Acquasanta; back the same way.",
         "sources": [
@@ -205530,17 +205530,17 @@
       elevation: 310,
       hours: '2.42',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path P02D runs one way, from Alpe Colletta to the path P02 junction below Monte Todum (2.9 km). ORMA walks it there and back on the same path: 5.9 km with 310 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path P02D runs one way, from Alpe Colletta to the path P02 junction below Monte Todum (2.9 km). ORMA walks it there and back on the same path: 5.9 km with 310 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Alpe Colletta (Miazzina), at about 1,100 m. The red and white signs for waymarked path P02D start here.",
-        "sequence": "Follow the signs for waymarked path P02D past Cappella Fina to the path P02 junction below Monte Todum. Come back the same way.",
-        "switches": "Waymarked path P02D signs at Alpe Colletta; Cappella Fina; the path P02 junction below Monte Todum; back the same way.",
+        "start": "Start at Alpe Colletta (Miazzina), at about 1,100 m. Path P02D starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path P02D on the map past Cappella Fina to the path P02 junction below Monte Todum. Come back the same way.",
+        "switches": "Path P02D at Alpe Colletta; Cappella Fina; the path P02 junction below Monte Todum; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route P02D (relation 8028731), the waymarked line",
+            "label": "OpenStreetMap hiking route P02D (relation 8028731), the mapped line",
             "url": "https://www.openstreetmap.org/relation/8028731",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -205552,10 +205552,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "Val Grande, Cicogna and Pizzo Proman from Pizzo Pernice, near the walk (Esponenziale on Wikimedia Commons, CC BY-SA 4.0), 2015-11-29, geotagged 456 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-24, in place of the route map.",
-        route: "Official one-way walk of 2.9 km from Alpe Colletta, Miazzina, where waymarked path P02D starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path P02D from Alpe Colletta to the path P02 junction below Monte Todum, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 2.9 km from Alpe Colletta, Miazzina, where path P02D starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path P02D on the map from Alpe Colletta to the path P02 junction below Monte Todum, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path P02D one way: 2.9 km from Alpe Colletta (about 1,100 m) to the path P02 junction below Monte Todum (about 1,166 m), grade T. There and back on the same path: 5.9 km with 310 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path P02D one way: 2.9 km from Alpe Colletta (about 1,100 m) to the path P02 junction below Monte Todum (about 1,166 m), grade T. There and back on the same path: 5.9 km with 310 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -205576,20 +205576,20 @@
       surfaceHazards: ["About 1.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Forest track and mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago di Mergozzo – Lake Maggiore): from Alpe Colletta (about 1,100 m) waymarked path P02D runs through the woods past Cappella Fina to the path P02 junction below Monte Todum (about 1,166 m).",
+      terrainDescription: "A path (Lago di Mergozzo – Lake Maggiore): from Alpe Colletta (about 1,100 m) path P02D runs through the woods past Cappella Fina to the path P02 junction below Monte Todum (about 1,166 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Cossogno, Regolamento comunale di polizia urbana (DCC n. 25 of 27/10/2026), Art. 28: dogs taken into public spaces must be kept on a lead except in areas set aside for dogs to run free, and must not roam without the owner's actual custody (“I cani condotti negli spazi pubblici devono essere tenuti al guinzaglio”). Miazzina publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Alpe Colletta: 2.9 km and about 193 m up to the path P02 junction below Monte Todum, then the same way back, about 2 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path P02D: P02d - Cappella Fina - bivio P02 sotto Monte Todun (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8028731" },
+        { label: "Path P02D: P02d - Cappella Fina - bivio P02 sotto Monte Todun (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8028731" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento comunale di polizia urbana (PDF)", url: "https://www.comune.cossogno.vb.it/portals/2226/SiscomArchivio/7/regolamento%20di%20polizia%20urbana.pdf" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route P02D (relation 8028731), the waymarked line", url: "https://www.openstreetmap.org/relation/8028731" },
+        { label: "OpenStreetMap hiking route P02D (relation 8028731), the mapped line", url: "https://www.openstreetmap.org/relation/8028731" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.98501, lng: 8.524482, label: "Alpe Colletta, Miazzina, where waymarked path P02D starts" },
-      desc: "Waymarked path P02D from Alpe Colletta through the woods past Cappella Fina to the path P02 junction below Monte Todum, and back the same way: 5.9 km there and back with 310 m of climb, about 2 h 25."
+      startPoint: { lat: 45.98501, lng: 8.524482, label: "Alpe Colletta, Miazzina, where path P02D starts" },
+      desc: "Path P02D from Alpe Colletta through the woods past Cappella Fina to the path P02 junction below Monte Todum, and back the same way: 5.9 km there and back with 310 m of climb, about 2 h 25."
     },
     'piedmont-pratobotrile-cappella-maria-immacolata': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -206249,17 +206249,17 @@
       elevation: 101,
       hours: '1.92',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path VH6 runs one way, from Monte to the path VH2 junction (3.3 km). ORMA walks it there and back on the same path: 6.5 km with 101 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path VH6 runs one way, from Monte to the path VH2 junction (3.3 km). ORMA walks it there and back on the same path: 6.5 km with 101 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Monte (Massino Visconti), at about 643 m. The red and white signs for waymarked path VH6 start here.",
-        "sequence": "Follow the signs for waymarked path VH6 past Prà Simon to the path VH2 junction. Come back the same way.",
-        "switches": "Waymarked path VH6 signs at Monte; Prà Simon; the path VH2 junction; back the same way.",
+        "start": "Start at Monte (Massino Visconti), at about 643 m. Path VH6 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path VH6 on the map past Prà Simon to the path VH2 junction. Come back the same way.",
+        "switches": "Path VH6 at Monte; Prà Simon; the path VH2 junction; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route VH6 (relation 16717435), the waymarked line",
+            "label": "OpenStreetMap hiking route VH6 (relation 16717435), the mapped line",
             "url": "https://www.openstreetmap.org/relation/16717435",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -206271,10 +206271,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 3.3 km from Monte, Massino Visconti, where waymarked path VH6 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path VH6 from Monte to the path VH2 junction, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.3 km from Monte, Massino Visconti, where path VH6 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path VH6 on the map from Monte to the path VH2 junction, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path VH6 one way: 3.3 km from Monte (about 643 m) to the path VH2 junction (about 655 m), grade T. There and back on the same path: 6.5 km with 101 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path VH6 one way: 3.3 km from Monte (about 643 m) to the path VH2 junction (about 655 m), grade T. There and back on the same path: 6.5 km with 101 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -206294,19 +206294,19 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Woodland and meadow path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago d'Orta): from Monte (about 643 m) waymarked path VH6 runs through the woods past Prà Simon to the path VH2 junction (about 655 m).",
+      terrainDescription: "A path (Lago d'Orta): from Monte (about 643 m) path VH6 runs through the woods past Prà Simon to the path VH2 junction (about 655 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "Massino Visconti publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Monte: 3.3 km and about 56 m up to the path VH2 junction, then the same way back, about 1 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path VH6: VH6 - Anello basso di San Salvatore (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/16717435" },
+        { label: "Path VH6: VH6 - Anello basso di San Salvatore (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/16717435" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route VH6 (relation 16717435), the waymarked line", url: "https://www.openstreetmap.org/relation/16717435" },
+        { label: "OpenStreetMap hiking route VH6 (relation 16717435), the mapped line", url: "https://www.openstreetmap.org/relation/16717435" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.823391, lng: 8.531445, label: "Monte, Massino Visconti, where waymarked path VH6 starts" },
-      desc: "Waymarked path VH6 from Monte through the woods past Prà Simon to the path VH2 junction, and back the same way: 6.5 km there and back with 101 m of climb, about 1 h 55."
+      startPoint: { lat: 45.823391, lng: 8.531445, label: "Monte, Massino Visconti, where path VH6 starts" },
+      desc: "Path VH6 from Monte through the woods past Prà Simon to the path VH2 junction, and back the same way: 6.5 km there and back with 101 m of climb, about 1 h 55."
     },
     'lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
@@ -213489,17 +213489,17 @@
       elevation: 742,
       hours: '5.17',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 1 runs one way, from Tavernole sul Mella to Monte Pergua (4.8 km). ORMA walks it there and back on the same path: 9.7 km with 742 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 1 runs one way, from Tavernole sul Mella to Monte Pergua (4.8 km). ORMA walks it there and back on the same path: 9.7 km with 742 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Tavernole sul Mella, at about 491 m. The red and white signs for waymarked path 1 start here.",
-        "sequence": "Follow the signs for waymarked path 1 past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua. Come back the same way.",
-        "switches": "Waymarked path 1 signs at Tavernole sul Mella; Chiesa dei Santi Filippo e Giacomo; Chiesa di San Rocco; Care; Mazzocca; Monte Pergua; back the same way.",
+        "start": "Start at Tavernole sul Mella, at about 491 m. Path 1 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 1 on the map past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua. Come back the same way.",
+        "switches": "Path 1 at Tavernole sul Mella; Chiesa dei Santi Filippo e Giacomo; Chiesa di San Rocco; Care; Mazzocca; Monte Pergua; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 1 (relation 7829494), the waymarked line",
+            "label": "OpenStreetMap hiking route 1 (relation 7829494), the mapped line",
             "url": "https://www.openstreetmap.org/relation/7829494",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -213511,10 +213511,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The Mella at Tavernole sul Mella, near the walk (Massimo Telò on Wikimedia Commons, CC BY-SA 3.0), 2011-10-21, it shows Tavernole sul Mella, which OpenStreetMap places 97 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-27, in place of the route map.",
-        route: "Official one-way walk of 4.8 km from Tavernole sul Mella, where waymarked path 1 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 105 OSM ways along the published line out and back, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 1 from Tavernole sul Mella to Monte Pergua, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 4.8 km from Tavernole sul Mella, where path 1 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 105 OSM ways along the published line out and back, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 1 on the map from Tavernole sul Mella to Monte Pergua, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 1 one way: 4.8 km from Tavernole sul Mella (about 491 m) to Monte Pergua (about 1,175 m), grade E. There and back on the same path: 9.7 km with 742 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 1 one way: 4.8 km from Tavernole sul Mella (about 491 m) to Monte Pergua (about 1,175 m), grade E. There and back on the same path: 9.7 km with 742 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -213534,19 +213534,19 @@
       surfaceHazards: ["About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Mountain path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Iseo): from Tavernole sul Mella (about 491 m) waymarked path 1 climbs through woods and clearings past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua (about 1,175 m).",
+      terrainDescription: "A path (Lake Iseo): from Tavernole sul Mella (about 491 m) path 1 climbs through woods and clearings past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua (about 1,175 m).",
       waterDescription: "OSM maps 4 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Tavernole sul Mella publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Tavernole sul Mella: 4.8 km and about 713 m up to Monte Pergua, then the same way back, about 5 h 10 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path 1: Sentiero 1 (Monte Pergua) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7829494" },
+        { label: "Path 1: Sentiero 1 (Monte Pergua) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7829494" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 1 (relation 7829494), the waymarked line", url: "https://www.openstreetmap.org/relation/7829494" },
+        { label: "OpenStreetMap hiking route 1 (relation 7829494), the mapped line", url: "https://www.openstreetmap.org/relation/7829494" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.747185, lng: 10.24006, label: "Tavernole sul Mella, where waymarked path 1 starts" },
-      desc: "Waymarked path 1 from Tavernole sul Mella up through woods and clearings past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua, and back the same way: 9.7 km there and back with 742 m of climb, about 5 h 10."
+      startPoint: { lat: 45.747185, lng: 10.24006, label: "Tavernole sul Mella, where path 1 starts" },
+      desc: "Path 1 from Tavernole sul Mella up through woods and clearings past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua, and back the same way: 9.7 km there and back with 742 m of climb, about 5 h 10."
     },
     'aosta-echarlod-superiore-vedun': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 18).
@@ -217683,17 +217683,17 @@
       elevation: 257,
       hours: '2.25',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 9 runs one way, from Canè to Cortebona (3.2 km). ORMA walks it there and back on the same path: 6.4 km with 257 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 9 runs one way, from Canè to Cortebona (3.2 km). ORMA walks it there and back on the same path: 6.4 km with 257 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Canè (Vione), at about 1,513 m. The red and white signs for waymarked path 9 start here.",
-        "sequence": "Follow the signs for waymarked path 9 to Cortebona. Come back the same way.",
-        "switches": "Waymarked path 9 signs at Canè; Cortebona; back the same way.",
+        "start": "Start at Canè (Vione), at about 1,513 m. Path 9 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 9 on the map to Cortebona. Come back the same way.",
+        "switches": "Path 9 at Canè; Cortebona; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 9 (relation 9935984), the waymarked line",
+            "label": "OpenStreetMap hiking route 9 (relation 9935984), the mapped line",
             "url": "https://www.openstreetmap.org/relation/9935984",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -217705,10 +217705,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 3.2 km from Canè, Vione, where waymarked path 9 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 9 from Canè to Cortebona, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.2 km from Canè, Vione, where path 9 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 9 on the map from Canè to Cortebona, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 9 one way: 3.2 km from Canè (about 1,513 m) to Cortebona (about 1,765 m), grade E. There and back on the same path: 6.4 km with 257 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 9 one way: 3.2 km from Canè (about 1,513 m) to Cortebona (about 1,765 m), grade E. There and back on the same path: 6.4 km with 257 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -217728,21 +217728,21 @@
       surfaceHazards: ["About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "A waymarked path (Val Camonica): from Canè (about 1,513 m) waymarked path 9 climbs across open slopes and pastures to Cortebona (about 1,765 m).",
+      terrainDescription: "A path (Val Camonica): from Canè (about 1,513 m) path 9 climbs across open slopes and pastures to Cortebona (about 1,765 m).",
       waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Unione dei Comuni Lombarda dell’Alta Valle Camonica, Regolamento di Polizia Urbana e per la convivenza civile (Assemblea dell’Unione n. 17 of 22.07.2019), Art. 12 c. 2: in public or freely accessible places, except designated dog-exercise areas, owners “devono obbligatoriamente condurre gli animali al guinzaglio”; large or aggressive dogs also need a muzzle (c. 3).",
       tips: "Start at Canè: 3.2 km and about 257 m up to Cortebona, then the same way back, about 2 h 15 in all, measured by ORMA. The top is at about 1,771 m, where snow lies late: a walk for summer and early autumn.",
       sourceLinks: [
-        { label: "Waymarked path 9: Pè de corf (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9935984" },
+        { label: "Path 9: Pè de corf (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9935984" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento di Polizia Urbana e per la convivenza civile nel territorio dell’Unione (published on Ponte di Legno site)", url: "https://voli.dati.ckube.it/repository/get.aspx?file=1TItURvmqaZJIub4%2bQui294K3133N9v3kz0qKJDCCQ%2bP6D60l4DoXRrrxINZmXt0PG0Jkx%2fPUGg%3d" },
         { label: "Regione Lombardia, D.g.r. X/5928/2016: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
         { label: "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted 2020: zoning (Tav. G)", url: "https://lombardia.stelviopark.it/piano-del-parco-2/adozione-piano-del-parco-regione-lombardia/" },
-        { label: "OpenStreetMap hiking route 9 (relation 9935984), the waymarked line", url: "https://www.openstreetmap.org/relation/9935984" },
+        { label: "OpenStreetMap hiking route 9 (relation 9935984), the mapped line", url: "https://www.openstreetmap.org/relation/9935984" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 46.257561, lng: 10.465652, label: "Canè, Vione, where waymarked path 9 starts" },
-      desc: "Waymarked path 9 from Canè up across open slopes and pastures to Cortebona, and back the same way: 6.4 km there and back with 257 m of climb, about 2 h 15."
+      startPoint: { lat: 46.257561, lng: 10.465652, label: "Canè, Vione, where path 9 starts" },
+      desc: "Path 9 from Canè up across open slopes and pastures to Cortebona, and back the same way: 6.4 km there and back with 257 m of climb, about 2 h 15."
     },
     'lombardy-la-sella-cerena': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 19).
@@ -241275,7 +241275,7 @@
       routeShapeNote: "Path 230 is a loop from Giutte: 8.8 km with 436 m of climb, about 3 h 25, the length, climb and time measured by ORMA on the waymarked line.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Giutte. Path 230 starts here: follow its red and white waymarks.",
+        "start": "Start at Giutte. Path 230 starts here: look for its waymark, two empty red squares.",
         "sequence": "Follow the waymarks of path 230 past Passo del Veleno round the loop and back to Giutte.",
         "switches": "Path 230 waymarks from Giutte; Passo del Veleno; back to Giutte.",
         "sources": [
@@ -286898,17 +286898,17 @@
       elevation: 411,
       hours: '2.58',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 8 runs one way, from La Santella to Santella dei Giori (1.5 km). ORMA walks it there and back on the same path: 3.0 km with 411 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 8 runs one way, from La Santella to Santella dei Giori (1.5 km). ORMA walks it there and back on the same path: 3.0 km with 411 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at La Santella (Sarezzo), at about 390 m. The red and white signs for waymarked path 8 start here.",
-        "sequence": "Follow the signs for waymarked path 8 past Dosso Castol and La Rovere to Santella dei Giori. Come back the same way.",
-        "switches": "Waymarked path 8 signs at La Santella; Dosso Castol; La Rovere; Santella dei Giori; back the same way.",
+        "start": "Start at La Santella (Sarezzo), at about 390 m. Path 8 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 8 on the map past Dosso Castol and La Rovere to Santella dei Giori. Come back the same way.",
+        "switches": "Path 8 at La Santella; Dosso Castol; La Rovere; Santella dei Giori; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 8 (relation 3375264), the waymarked line",
+            "label": "OpenStreetMap hiking route 8 (relation 3375264), the mapped line",
             "url": "https://www.openstreetmap.org/relation/3375264",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -286920,10 +286920,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.5 km from La Santella, Sarezzo, where waymarked path 8 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 8 from La Santella to Santella dei Giori, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 1.5 km from La Santella, Sarezzo, where path 8 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 8 on the map from La Santella to Santella dei Giori, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 8 one way: 1.5 km from La Santella (about 390 m) to Santella dei Giori (about 801 m), grade E. There and back on the same path: 3.0 km with 411 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 8 one way: 1.5 km from La Santella (about 390 m) to Santella dei Giori (about 801 m), grade E. There and back on the same path: 3.0 km with 411 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -286943,19 +286943,19 @@
       surfaceHazards: ["About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lake Iseo): from La Santella (about 390 m) waymarked path 8 climbs through the woods past Dosso Castol and La Rovere to Santella dei Giori (about 801 m).",
+      terrainDescription: "A path (Lake Iseo): from La Santella (about 390 m) path 8 climbs through the woods past Dosso Castol and La Rovere to Santella dei Giori (about 801 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Sarezzo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at La Santella: 1.5 km and about 411 m up to Santella dei Giori, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 8: Sarezzo (La Santella) - Via Antica (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3375264" },
+        { label: "Path 8: Sarezzo (La Santella) - Via Antica (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3375264" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 8 (relation 3375264), the waymarked line", url: "https://www.openstreetmap.org/relation/3375264" },
+        { label: "OpenStreetMap hiking route 8 (relation 3375264), the mapped line", url: "https://www.openstreetmap.org/relation/3375264" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.66488, lng: 10.219878, label: "La Santella, Sarezzo, where waymarked path 8 starts" },
-      desc: "Waymarked path 8 from La Santella up through the woods past Dosso Castol and La Rovere to Santella dei Giori, and back the same way: 3.0 km there and back with 411 m of climb, about 2 h 35."
+      startPoint: { lat: 45.66488, lng: 10.219878, label: "La Santella, Sarezzo, where path 8 starts" },
+      desc: "Path 8 from La Santella up through the woods past Dosso Castol and La Rovere to Santella dei Giori, and back the same way: 3.0 km there and back with 411 m of climb, about 2 h 35."
     },
     'lombardy-osigo-ex-rifugio-polalba': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -287685,17 +287685,17 @@
       elevation: 411,
       hours: '2.92',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 2 runs one way, from Riva Rotta to Roccolo Nuovo (2.8 km). ORMA walks it there and back on the same path: 5.5 km with 411 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 2 runs one way, from Riva Rotta to Roccolo Nuovo (2.8 km). ORMA walks it there and back on the same path: 5.5 km with 411 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Riva Rotta (Sarezzo), at about 319 m. The red and white signs for waymarked path 2 start here.",
-        "sequence": "Follow the signs for waymarked path 2 to Roccolo Nuovo. Come back the same way.",
-        "switches": "Waymarked path 2 signs at Riva Rotta; Roccolo Nuovo; back the same way.",
+        "start": "Start at Riva Rotta (Sarezzo), at about 319 m. Path 2 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 2 on the map to Roccolo Nuovo. Come back the same way.",
+        "switches": "Path 2 at Riva Rotta; Roccolo Nuovo; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 2 (relation 3552204), the waymarked line",
+            "label": "OpenStreetMap hiking route 2 (relation 3552204), the mapped line",
             "url": "https://www.openstreetmap.org/relation/3552204",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -287707,10 +287707,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.8 km from Riva Rotta, Sarezzo, where waymarked path 2 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 2 from Riva Rotta to Roccolo Nuovo, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 2.8 km from Riva Rotta, Sarezzo, where path 2 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 2 on the map from Riva Rotta to Roccolo Nuovo, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 2 one way: 2.8 km from Riva Rotta (about 319 m) to Roccolo Nuovo (about 687 m), grade E. There and back on the same path: 5.5 km with 411 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 2 one way: 2.8 km from Riva Rotta (about 319 m) to Roccolo Nuovo (about 687 m), grade E. There and back on the same path: 5.5 km with 411 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -287730,19 +287730,19 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lake Iseo): from Riva Rotta (about 319 m) waymarked path 2 climbs through the woods to Roccolo Nuovo (about 687 m).",
+      terrainDescription: "A path (Lake Iseo): from Riva Rotta (about 319 m) path 2 climbs through the woods to Roccolo Nuovo (about 687 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "Sarezzo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Riva Rotta: 2.8 km and about 394 m up to Roccolo Nuovo, then the same way back, about 2 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 2: Sarezzo (Seradello) - La Baita (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3552204" },
+        { label: "Path 2: Sarezzo (Seradello) - La Baita (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3552204" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 2 (relation 3552204), the waymarked line", url: "https://www.openstreetmap.org/relation/3552204" },
+        { label: "OpenStreetMap hiking route 2 (relation 3552204), the mapped line", url: "https://www.openstreetmap.org/relation/3552204" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.670699, lng: 10.177741, label: "Riva Rotta, Sarezzo, where waymarked path 2 starts" },
-      desc: "Waymarked path 2 from Riva Rotta up through the woods to Roccolo Nuovo, and back the same way: 5.5 km there and back with 411 m of climb, about 2 h 55."
+      startPoint: { lat: 45.670699, lng: 10.177741, label: "Riva Rotta, Sarezzo, where path 2 starts" },
+      desc: "Path 2 from Riva Rotta up through the woods to Roccolo Nuovo, and back the same way: 5.5 km there and back with 411 m of climb, about 2 h 55."
     },
     'lombardy-alpe-del-vicere-rifugio-cacciatori': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -287827,17 +287827,17 @@
       elevation: 321,
       hours: '2.25',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 1 runs one way, from San Martino to Paule di Sopra (2.2 km). ORMA walks it there and back on the same path: 4.3 km with 321 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 1 runs one way, from San Martino to Paule di Sopra (2.2 km). ORMA walks it there and back on the same path: 4.3 km with 321 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Martino (Sarezzo), at about 335 m. The red and white signs for waymarked path 1 start here.",
-        "sequence": "Follow the signs for waymarked path 1 to Paule di Sopra. Come back the same way.",
-        "switches": "Waymarked path 1 signs at San Martino; Paule di Sopra; back the same way.",
+        "start": "Start at San Martino (Sarezzo), at about 335 m. Path 1 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 1 on the map to Paule di Sopra. Come back the same way.",
+        "switches": "Path 1 at San Martino; Paule di Sopra; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 1 (relation 3564971), the waymarked line",
+            "label": "OpenStreetMap hiking route 1 (relation 3564971), the mapped line",
             "url": "https://www.openstreetmap.org/relation/3564971",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -287849,10 +287849,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.2 km from San Martino, Sarezzo, where waymarked path 1 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 55 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 1 from San Martino to Paule di Sopra, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 2.2 km from San Martino, Sarezzo, where path 1 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 55 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 1 on the map from San Martino to Paule di Sopra, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 1 one way: 2.2 km from San Martino (about 335 m) to Paule di Sopra (about 656 m), grade E. There and back on the same path: 4.3 km with 321 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 1 one way: 2.2 km from San Martino (about 335 m) to Paule di Sopra (about 656 m), grade E. There and back on the same path: 4.3 km with 321 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -287873,20 +287873,20 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Forest track and path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Iseo): from San Martino (about 335 m) waymarked path 1 climbs through the woods to Paule di Sopra (about 656 m).",
+      terrainDescription: "A path (Lake Iseo): from San Martino (about 335 m) path 1 climbs through the woods to Paule di Sopra (about 656 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "Comune di Gardone Val Trompia, Regolamento d’uso delle aree verdi (C.C. 21 of 20 February 2006), Art. 9 c. 3: in the commune’s green spaces, which Art. 1 says include the widespread vegetation of the countryside, dog keepers “sono tenuti a condurli al guinzaglio negli spazi pubblici”; Art. 8: no dogs in children’s play areas. Sarezzo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at San Martino: 2.2 km and about 321 m up to Paule di Sopra, then the same way back, about 2 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 1: Sarezzo (San Martino) - Paule di Sopra (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3564971" },
+        { label: "Path 1: Sarezzo (San Martino) - Paule di Sopra (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3564971" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento d’uso delle aree verdi", url: "https://comune.gardonevaltrompia.bs.it/documenti/3383049/regolamento-d-uso-aree-verdi" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 1 (relation 3564971), the waymarked line", url: "https://www.openstreetmap.org/relation/3564971" },
+        { label: "OpenStreetMap hiking route 1 (relation 3564971), the mapped line", url: "https://www.openstreetmap.org/relation/3564971" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.670904, lng: 10.170029, label: "San Martino, Sarezzo, where waymarked path 1 starts" },
-      desc: "Waymarked path 1 from San Martino up through the woods to Paule di Sopra, and back the same way: 4.3 km there and back with 321 m of climb, about 2 h 15."
+      startPoint: { lat: 45.670904, lng: 10.170029, label: "San Martino, Sarezzo, where path 1 starts" },
+      desc: "Path 1 from San Martino up through the woods to Paule di Sopra, and back the same way: 4.3 km there and back with 321 m of climb, about 2 h 15."
     },
     'lombardy-pieve-vecchia-passo-di-costa-verde': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -288544,17 +288544,17 @@
       elevation: 704,
       hours: '4.58',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 7 runs one way, from La Santella to Eremo di Sant'Emiliano (3.2 km). ORMA walks it there and back on the same path: 6.4 km with 704 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 7 runs one way, from La Santella to Eremo di Sant'Emiliano (3.2 km). ORMA walks it there and back on the same path: 6.4 km with 704 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at La Santella (Sarezzo), at about 390 m. The red and white signs for waymarked path 7 start here.",
-        "sequence": "Follow the signs for waymarked path 7 past Riva, Predil, Roccolo Poli and Santuario di Sant'Emiliano e Tirso to Eremo di Sant'Emiliano. Come back the same way.",
-        "switches": "Waymarked path 7 signs at La Santella; Riva; Predil; Roccolo Poli; Santuario di Sant'Emiliano e Tirso; Eremo di Sant'Emiliano; back the same way.",
+        "start": "Start at La Santella (Sarezzo), at about 390 m. Path 7 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 7 on the map past Riva, Predil, Roccolo Poli and Santuario di Sant'Emiliano e Tirso to Eremo di Sant'Emiliano. Come back the same way.",
+        "switches": "Path 7 at La Santella; Riva; Predil; Roccolo Poli; Santuario di Sant'Emiliano e Tirso; Eremo di Sant'Emiliano; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 7 (relation 3445190), the waymarked line",
+            "label": "OpenStreetMap hiking route 7 (relation 3445190), the mapped line",
             "url": "https://www.openstreetmap.org/relation/3445190",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -288566,10 +288566,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 3.2 km from La Santella, Sarezzo, where waymarked path 7 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 59 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 7 from La Santella to Eremo di Sant'Emiliano, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.2 km from La Santella, Sarezzo, where path 7 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 59 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 7 on the map from La Santella to Eremo di Sant'Emiliano, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 7 one way: 3.2 km from La Santella (about 390 m) to Eremo di Sant'Emiliano (about 1,094 m), grade E. There and back on the same path: 6.4 km with 704 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 7 one way: 3.2 km from La Santella (about 390 m) to Eremo di Sant'Emiliano (about 1,094 m), grade E. There and back on the same path: 6.4 km with 704 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -288589,19 +288589,19 @@
       surfaceHazards: ["About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lake Iseo): from La Santella (about 390 m) waymarked path 7 climbs through the woods past Riva, Predil, Roccolo Poli and Santuario di Sant'Emiliano e Tirso to Eremo di Sant'Emiliano (about 1,094 m).",
+      terrainDescription: "A path (Lake Iseo): from La Santella (about 390 m) path 7 climbs through the woods past Riva, Predil, Roccolo Poli and Santuario di Sant'Emiliano e Tirso to Eremo di Sant'Emiliano (about 1,094 m).",
       waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Sarezzo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at La Santella: 3.2 km and about 704 m up to Eremo di Sant'Emiliano, then the same way back, about 4 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 7: Sarezzo (La Cava) - Sant'Emiliano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3445190" },
+        { label: "Path 7: Sarezzo (La Cava) - Sant'Emiliano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3445190" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 7 (relation 3445190), the waymarked line", url: "https://www.openstreetmap.org/relation/3445190" },
+        { label: "OpenStreetMap hiking route 7 (relation 3445190), the mapped line", url: "https://www.openstreetmap.org/relation/3445190" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.66488, lng: 10.219878, label: "La Santella, Sarezzo, where waymarked path 7 starts" },
-      desc: "Waymarked path 7 from La Santella up through the woods past Riva, Predil, Roccolo Poli and Santuario di Sant'Emiliano e Tirso to Eremo di Sant'Emiliano, and back the same way: 6.4 km there and back with 704 m of climb, about 4 h 35."
+      startPoint: { lat: 45.66488, lng: 10.219878, label: "La Santella, Sarezzo, where path 7 starts" },
+      desc: "Path 7 from La Santella up through the woods past Riva, Predil, Roccolo Poli and Santuario di Sant'Emiliano e Tirso to Eremo di Sant'Emiliano, and back the same way: 6.4 km there and back with 704 m of climb, about 4 h 35."
     },
     'lombardy-vigolo-chiesina-di-san-rocco': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 20).
@@ -302660,17 +302660,17 @@
       elevation: 318,
       hours: '2.33',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 16 runs one way, from Plassacù to Le Roche (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 318 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 16 runs one way, from Plassacù to Le Roche (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 318 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Plassacù (Vezza d'Oglio), at about 1,161 m. The red and white signs for waymarked path 16 start here.",
-        "sequence": "Follow the signs for waymarked path 16 to Le Roche. Come back the same way.",
-        "switches": "Waymarked path 16 signs at Plassacù; Le Roche; back the same way.",
+        "start": "Start at Plassacù (Vezza d'Oglio), at about 1,161 m. Path 16 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 16 on the map to Le Roche. Come back the same way.",
+        "switches": "Path 16 at Plassacù; Le Roche; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 16 (relation 9935988), the waymarked line",
+            "label": "OpenStreetMap hiking route 16 (relation 9935988), the mapped line",
             "url": "https://www.openstreetmap.org/relation/9935988",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -302682,10 +302682,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.6 km from Plassacù, Vezza d'Oglio, where waymarked path 16 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 16 from Plassacù to Le Roche, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 2.6 km from Plassacù, Vezza d'Oglio, where path 16 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 16 on the map from Plassacù to Le Roche, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 16 one way: 2.6 km from Plassacù (about 1,161 m) to Le Roche (about 1,480 m), grade E. There and back on the same path: 5.2 km with 318 m of climb in all, about 2 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 16 one way: 2.6 km from Plassacù (about 1,161 m) to Le Roche (about 1,480 m), grade E. There and back on the same path: 5.2 km with 318 m of climb in all, about 2 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -302705,21 +302705,21 @@
       surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Val Camonica): from Plassacù (about 1,161 m) waymarked path 16 climbs through the woods to Le Roche (about 1,480 m).",
+      terrainDescription: "A path (Val Camonica): from Plassacù (about 1,161 m) path 16 climbs through the woods to Le Roche (about 1,480 m).",
       waterDescription: "OSM maps 3 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Unione dei Comuni Lombarda dell’Alta Valle Camonica, Regolamento di Polizia Urbana e per la convivenza civile (Assemblea dell’Unione n. 17 of 22.07.2019), Art. 12 c. 2: in public or freely accessible places, except designated dog-exercise areas, owners “devono obbligatoriamente condurre gli animali al guinzaglio”; large or aggressive dogs also need a muzzle (c. 3).",
       tips: "Start at Plassacù: 2.6 km and about 318 m up to Le Roche, then the same way back, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 16: Slaàse (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9935988" },
+        { label: "Path 16: Slaàse (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9935988" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento di Polizia Urbana e per la convivenza civile nel territorio dell’Unione (published on Ponte di Legno site)", url: "https://voli.dati.ckube.it/repository/get.aspx?file=1TItURvmqaZJIub4%2bQui294K3133N9v3kz0qKJDCCQ%2bP6D60l4DoXRrrxINZmXt0PG0Jkx%2fPUGg%3d" },
         { label: "Regione Lombardia, D.g.r. X/5928/2016: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
         { label: "Parco Nazionale dello Stelvio, Lombardy sector, Piano del Parco adopted 2020: zoning (Tav. G)", url: "https://lombardia.stelviopark.it/piano-del-parco-2/adozione-piano-del-parco-regione-lombardia/" },
-        { label: "OpenStreetMap hiking route 16 (relation 9935988), the waymarked line", url: "https://www.openstreetmap.org/relation/9935988" },
+        { label: "OpenStreetMap hiking route 16 (relation 9935988), the mapped line", url: "https://www.openstreetmap.org/relation/9935988" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 46.245069, lng: 10.394459, label: "Plassacù, Vezza d'Oglio, where waymarked path 16 starts" },
-      desc: "Waymarked path 16 from Plassacù up through the woods to Le Roche, and back the same way: 5.2 km there and back with 318 m of climb, about 2 h 20."
+      startPoint: { lat: 46.245069, lng: 10.394459, label: "Plassacù, Vezza d'Oglio, where path 16 starts" },
+      desc: "Path 16 from Plassacù up through the woods to Le Roche, and back the same way: 5.2 km there and back with 318 m of climb, about 2 h 20."
     },
     'apennines-gola-della-rossa-valico-colle-di-cupi-107a': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4).
@@ -304956,17 +304956,17 @@
       elevation: 571,
       hours: '4.42',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path SVC runs one way, from Varano to Campodiegoli (5.5 km). ORMA walks it there and back on the same path: 11.0 km with 571 m of climb, about 4 h 25, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path SVC runs one way, from Varano to Campodiegoli (5.5 km). ORMA walks it there and back on the same path: 11.0 km with 571 m of climb, about 4 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Varano (Fabriano), at about 440 m. The red and white signs for waymarked path SVC start here.",
-        "sequence": "Follow the signs for waymarked path SVC past Cimetta to Campodiegoli. Come back the same way.",
-        "switches": "Waymarked path SVC signs at Varano; Cimetta; Campodiegoli; back the same way.",
+        "start": "Start at Varano (Fabriano), at about 440 m. Path SVC starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path SVC on the map past Cimetta to Campodiegoli. Come back the same way.",
+        "switches": "Path SVC at Varano; Cimetta; Campodiegoli; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route SVC (relation 10004403), the waymarked line",
+            "label": "OpenStreetMap hiking route SVC (relation 10004403), the mapped line",
             "url": "https://www.openstreetmap.org/relation/10004403",
-            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-24"
           }
@@ -304978,10 +304978,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 19 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 5.5 km from Varano, Fabriano, where waymarked path SVC starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path SVC from Varano to Campodiegoli, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 5.5 km from Varano, Fabriano, where path SVC starts, as the path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path SVC on the map from Varano to Campodiegoli, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path SVC one way: 5.5 km from Varano (about 440 m) to Campodiegoli (about 471 m), grade T. There and back on the same path: 11.0 km with 571 m of climb in all, about 4 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path SVC one way: 5.5 km from Varano (about 440 m) to Campodiegoli (about 471 m), grade T. There and back on the same path: 11.0 km with 571 m of climb in all, about 4 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -305000,19 +305000,19 @@
       surfaceHazards: ["About 6.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Forest track and mountain path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path: from Varano (about 440 m) waymarked path SVC runs through woods and clearings past Cimetta to Campodiegoli (about 471 m).",
+      terrainDescription: "A path: from Varano (about 440 m) path SVC runs through woods and clearings past Cimetta to Campodiegoli (about 471 m).",
       waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "In Fabriano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Varano: 5.5 km and about 301 m up to Campodiegoli, then the same way back, about 4 h 25 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path SVC: Varano – Campodiegoli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10004403" },
+        { label: "Path SVC: Varano – Campodiegoli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10004403" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
-        { label: "OpenStreetMap hiking route SVC (relation 10004403), the waymarked line", url: "https://www.openstreetmap.org/relation/10004403" },
+        { label: "OpenStreetMap hiking route SVC (relation 10004403), the mapped line", url: "https://www.openstreetmap.org/relation/10004403" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 43.322984, lng: 12.852683, label: "Varano, Fabriano, where waymarked path SVC starts" },
-      desc: "Waymarked path SVC from Varano through woods and clearings past Cimetta to Campodiegoli, and back the same way: 11.0 km there and back with 571 m of climb, about 4 h 25."
+      startPoint: { lat: 43.322984, lng: 12.852683, label: "Varano, Fabriano, where path SVC starts" },
+      desc: "Path SVC from Varano through woods and clearings past Cimetta to Campodiegoli, and back the same way: 11.0 km there and back with 571 m of climb, about 4 h 25."
     },
     'apennines-chiesa-madonna-del-monte-madonna-della-neve-206a': {
       // Hand audit: 24 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 4, end corrected 24 Dec 2026).
@@ -310668,17 +310668,17 @@
       elevation: 651,
       hours: '4.33',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path P02 runs on past Grup dal Todum (6.3 km one way in all). ORMA walks only its first part, from Cossogno to Grup dal Todum (3.5 km), and back on the same path: 7.0 km with 651 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path P02 runs on past Grup dal Todum (6.3 km one way in all). ORMA walks only its first part, from Cossogno to Grup dal Todum (3.5 km), and back on the same path: 7.0 km with 651 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Cossogno, at about 401 m; there is a car park. The red and white signs for waymarked path P02 start here.",
-        "sequence": "Follow the signs for waymarked path P02 past Cresta, Runchio (Rugno), Alpe Emidio and Corte della Gnesa to Grup dal Todum. Come back the same way.",
-        "switches": "Waymarked path P02 signs at Cossogno; Cresta; Runchio (Rugno); Alpe Emidio; Corte della Gnesa; Grup dal Todum; back the same way.",
+        "start": "Start at Cossogno, at about 401 m; there is a car park. Path P02 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path P02 on the map past Cresta, Runchio (Rugno), Alpe Emidio and Corte della Gnesa to Grup dal Todum. Come back the same way.",
+        "switches": "Path P02 at Cossogno; Cresta; Runchio (Rugno); Alpe Emidio; Corte della Gnesa; Grup dal Todum; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route P02 (relation 6808861), the waymarked line",
+            "label": "OpenStreetMap hiking route P02 (relation 6808861), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6808861",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -310690,10 +310690,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The hamlet of Rugno among the woods, near the walk (tampe on Wikimedia Commons, CC BY-SA 3.0), 2009-09-20, geotagged 13 m from the line. Added by the photo lane on 2026-12-25, in place of the route map.",
-        route: "Official one-way walk of 3.5 km from Cossogno, where waymarked path P02 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path P02 from Cossogno to Grup dal Todum, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 3.5 km from Cossogno, where path P02 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path P02 on the map from Cossogno to Grup dal Todum, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path P02 one way: 3.5 km from Cossogno (about 401 m) to Grup dal Todum (about 1,052 m), grade E. There and back on the same path: 7.0 km with 651 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path P02 one way: 3.5 km from Cossogno (about 401 m) to Grup dal Todum (about 1,052 m), grade E. There and back on the same path: 7.0 km with 651 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -310713,20 +310713,20 @@
       surfaceHazards: ["About 7.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago di Mergozzo – Lake Maggiore): from Cossogno (about 401 m) waymarked path P02 climbs through the woods past Cresta, Runchio (Rugno), Alpe Emidio and Corte della Gnesa to Grup dal Todum (about 1,052 m).",
+      terrainDescription: "A path (Lago di Mergozzo – Lake Maggiore): from Cossogno (about 401 m) path P02 climbs through the woods past Cresta, Runchio (Rugno), Alpe Emidio and Corte della Gnesa to Grup dal Todum (about 1,052 m).",
       waterDescription: "OSM maps 2 fountains or springs on the way (Funtanin di uscei); check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Cossogno, Regolamento comunale di polizia urbana (DCC n. 25 of 27/10/2026), Art. 28: dogs taken into public spaces must be kept on a lead except in areas set aside for dogs to run free, and must not roam without the owner's actual custody (“I cani condotti negli spazi pubblici devono essere tenuti al guinzaglio”).",
       tips: "Start at Cossogno: 3.5 km and about 651 m up to Grup dal Todum, then the same way back, about 4 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path P02: P02 - Cossogno - Pizzo Pernice (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6808861" },
+        { label: "Path P02: P02 - Cossogno - Pizzo Pernice (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6808861" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento comunale di polizia urbana (PDF)", url: "https://www.comune.cossogno.vb.it/portals/2226/SiscomArchivio/7/regolamento%20di%20polizia%20urbana.pdf" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route P02 (relation 6808861), the waymarked line", url: "https://www.openstreetmap.org/relation/6808861" },
+        { label: "OpenStreetMap hiking route P02 (relation 6808861), the mapped line", url: "https://www.openstreetmap.org/relation/6808861" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.965306, lng: 8.508504, label: "Cossogno, where waymarked path P02 starts" },
-      desc: "Waymarked path P02 from Cossogno up through the woods past Cresta, Runchio (Rugno), Alpe Emidio and Corte della Gnesa to Grup dal Todum, and back the same way: 7.0 km there and back with 651 m of climb, about 4 h 20."
+      startPoint: { lat: 45.965306, lng: 8.508504, label: "Cossogno, where path P02 starts" },
+      desc: "Path P02 from Cossogno up through the woods past Cresta, Runchio (Rugno), Alpe Emidio and Corte della Gnesa to Grup dal Todum, and back the same way: 7.0 km there and back with 651 m of climb, about 4 h 20."
     },
     'piedmont-orasso-rifugio-monte-vecchio': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 24).
@@ -325587,17 +325587,17 @@
       elevation: 389,
       hours: '3.25',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path VR3 runs on past Alpe Visin (9.4 km one way in all). ORMA walks only its first part, from Ex fucina to Alpe Visin (4.5 km), and back on the same path: 9.0 km with 389 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path VR3 runs on past Alpe Visin (9.4 km one way in all). ORMA walks only its first part, from Ex fucina to Alpe Visin (4.5 km), and back on the same path: 9.0 km with 389 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ex fucina (Armeno), at about 582 m; there is a car park. The red and white signs for waymarked path VR3 start here.",
-        "sequence": "Follow the signs for waymarked path VR3 past Alpe Dal Grop and Alpe Gattogno to Alpe Visin. Come back the same way.",
-        "switches": "Waymarked path VR3 signs at Ex fucina; Alpe Dal Grop; Alpe Gattogno; Alpe Visin; back the same way.",
+        "start": "Start at Ex fucina (Armeno), at about 582 m; there is a car park. Path VR3 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path VR3 on the map past Alpe Dal Grop and Alpe Gattogno to Alpe Visin. Come back the same way.",
+        "switches": "Path VR3 at Ex fucina; Alpe Dal Grop; Alpe Gattogno; Alpe Visin; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route VR3 (relation 8858875), the waymarked line",
+            "label": "OpenStreetMap hiking route VR3 (relation 8858875), the mapped line",
             "url": "https://www.openstreetmap.org/relation/8858875",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -325609,10 +325609,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "Birch trees on Monte Falò in autumn, near the walk (Mænsard vokser on Wikimedia Commons, CC BY-SA 4.0), 2017-11-01, geotagged 208 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-24, in place of the route map.",
-        route: "Official one-way walk of 4.5 km from Ex fucina, Armeno, where waymarked path VR3 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path VR3 from Ex fucina to Alpe Visin, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 4.5 km from Ex fucina, Armeno, where path VR3 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path VR3 on the map from Ex fucina to Alpe Visin, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path VR3 one way: 4.5 km from Ex fucina (about 582 m) to Alpe Visin (about 845 m), grade T. There and back on the same path: 9.0 km with 389 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path VR3 one way: 4.5 km from Ex fucina (about 582 m) to Alpe Visin (about 845 m), grade T. There and back on the same path: 9.0 km with 389 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -325632,20 +325632,20 @@
       surfaceHazards: ["About 0.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
       terrainType: "Forest track and mountain path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lago d'Orta): from Ex fucina (about 582 m) waymarked path VR3 climbs through the woods past Alpe Dal Grop and Alpe Gattogno to Alpe Visin (about 845 m).",
+      terrainDescription: "A path (Lago d'Orta): from Ex fucina (about 582 m) path VR3 climbs through the woods past Alpe Dal Grop and Alpe Gattogno to Alpe Visin (about 845 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "Comune di Armeno, Regolamento comunale per la tutela degli animali (C.C. deliberation no. 9 of 07/03/2023), Art. 24 c. 11 and Art. 25: dogs may enter public and public-use areas only on a lead, with a muzzle where the law requires it, except in dog areas (“I cani possono accedere nelle aree pubbliche e di uso pubblico solo se provvisti di guinzaglio”).",
       tips: "Start at Ex fucina: 4.5 km and about 326 m up to Alpe Visin, then the same way back, about 3 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path VR3: VR3 - Armeno - Bivio V00 (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8858875" },
+        { label: "Path VR3: VR3 - Armeno - Bivio V00 (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8858875" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento comunale di tutela degli animali (PDF)", url: "https://www.comune.armeno.no.it/it-it/download/regolamento-5432-72-3-5cbf75a81e99c9ee168f70974e9cdf0b" },
         { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
-        { label: "OpenStreetMap hiking route VR3 (relation 8858875), the waymarked line", url: "https://www.openstreetmap.org/relation/8858875" },
+        { label: "OpenStreetMap hiking route VR3 (relation 8858875), the mapped line", url: "https://www.openstreetmap.org/relation/8858875" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.824623, lng: 8.450899, label: "Ex fucina, Armeno, where waymarked path VR3 starts" },
-      desc: "Waymarked path VR3 from Ex fucina up through the woods past Alpe Dal Grop and Alpe Gattogno to Alpe Visin, and back the same way: 9.0 km there and back with 389 m of climb, about 3 h 15."
+      startPoint: { lat: 45.824623, lng: 8.450899, label: "Ex fucina, Armeno, where path VR3 starts" },
+      desc: "Path VR3 from Ex fucina up through the woods past Alpe Dal Grop and Alpe Gattogno to Alpe Visin, and back the same way: 9.0 km there and back with 389 m of climb, about 3 h 15."
     },
     'piedmont-forno-di-lemie-parneri': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 26).
@@ -329633,17 +329633,17 @@
       elevation: 634,
       hours: '4.58',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 872 runs on past Alpe Bene di Sotto (10.2 km one way in all). ORMA walks only its first part, from Bene Lario to Alpe Bene di Sotto (4.9 km), and back on the same path: 9.8 km with 634 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 872 runs on past Alpe Bene di Sotto (10.2 km one way in all). ORMA walks only its first part, from Bene Lario to Alpe Bene di Sotto (4.9 km), and back on the same path: 9.8 km with 634 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bene Lario, at about 376 m. The red and white signs for waymarked path 872 start here.",
-        "sequence": "Follow the signs for waymarked path 872 to Alpe Bene di Sotto. Come back the same way.",
-        "switches": "Waymarked path 872 signs at Bene Lario; Alpe Bene di Sotto; back the same way.",
+        "start": "Start at Bene Lario, at about 376 m. Path 872 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 872 on the map to Alpe Bene di Sotto. Come back the same way.",
+        "switches": "Path 872 at Bene Lario; Alpe Bene di Sotto; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 872 (relation 20250308), the waymarked line",
+            "label": "OpenStreetMap hiking route 872 (relation 20250308), the mapped line",
             "url": "https://www.openstreetmap.org/relation/20250308",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -329655,10 +329655,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The old Lembra wash-house in the woods at Bene Lario, near the walk (Maurizio Moro5153 on Wikimedia Commons, CC BY-SA 4.0), 2019-09-29, geotagged 33 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-26, in place of the route map.",
-        route: "Official one-way walk of 4.9 km from Bene Lario, where waymarked path 872 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 872 from Bene Lario to Alpe Bene di Sotto, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 4.9 km from Bene Lario, where path 872 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 872 on the map from Bene Lario to Alpe Bene di Sotto, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 872 one way: 4.9 km from Bene Lario (about 376 m) to Alpe Bene di Sotto (about 1,013 m), grade T. There and back on the same path: 9.8 km with 634 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 872 one way: 4.9 km from Bene Lario (about 376 m) to Alpe Bene di Sotto (about 1,013 m), grade T. There and back on the same path: 9.8 km with 634 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -329678,19 +329678,19 @@
       surfaceHazards: ["About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track and path",
       shadeDescription: "Mostly shaded in the woods.",
-      terrainDescription: "A waymarked path (Lake Como): from Bene Lario (about 376 m) waymarked path 872 climbs through the woods to Alpe Bene di Sotto (about 1,013 m).",
+      terrainDescription: "A path (Lake Como): from Bene Lario (about 376 m) path 872 climbs through the woods to Alpe Bene di Sotto (about 1,013 m).",
       waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
       dogNotes: "Bene Lario publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Bene Lario: 4.9 km and about 634 m up to Alpe Bene di Sotto, then the same way back, about 4 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
-        { label: "Waymarked path 872: Bene Lario – Alpe Bene di Sotto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/20250308" },
+        { label: "Path 872: Bene Lario – Alpe Bene di Sotto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/20250308" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 872 (relation 20250308), the waymarked line", url: "https://www.openstreetmap.org/relation/20250308" },
+        { label: "OpenStreetMap hiking route 872 (relation 20250308), the mapped line", url: "https://www.openstreetmap.org/relation/20250308" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 46.028864, lng: 9.183402, label: "Bene Lario, where waymarked path 872 starts" },
-      desc: "Waymarked path 872 from Bene Lario up through the woods to Alpe Bene di Sotto, and back the same way: 9.8 km there and back with 634 m of climb, about 4 h 35."
+      startPoint: { lat: 46.028864, lng: 9.183402, label: "Bene Lario, where path 872 starts" },
+      desc: "Path 872 from Bene Lario up through the woods to Alpe Bene di Sotto, and back the same way: 9.8 km there and back with 634 m of climb, about 4 h 35."
     },
     'piedmont-argentera-lago-superiore-di-roburent': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 27).
@@ -332582,12 +332582,12 @@
       elevation: 142,
       hours: '2.87',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 195 is a waymarked path kept by the Club Alpino Italiano (CAI), between Chia and Santa Maria dei Lumi. ORMA walks it there and back on the same path: 10.0 km with 142 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 195 is a path kept by the Club Alpino Italiano (CAI), between Chia and Santa Maria dei Lumi. ORMA walks it there and back on the same path: 10.0 km with 142 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at the car park at Chia (about 250 m), where CAI path 195 begins. This is the mapped part of the path: 5 km of the 9 km its OpenStreetMap label gives between Bassano in Teverina and Bomarzo. The same entry notes the path as not signposted, so keep the map at hand.",
-        "sequence": "Follow the red and white signs for CAI path 195 towards Santa Maria dei Lumi. It reaches Santa Maria dei Lumi (about 293 m) after 5.0 km. Come back the same way.",
-        "switches": "CAI 195 signs from Chia; on to Santa Maria dei Lumi; back the same way.",
+        "start": "Start at the car park at Chia (about 250 m), where CAI path 195 begins. This is the mapped part of the path: 5 km of the 9 km its OpenStreetMap label gives between Bassano in Teverina and Bomarzo. The path is not waymarked: follow the line on the map.",
+        "sequence": "Follow CAI path 195 on the map towards Santa Maria dei Lumi. It reaches Santa Maria dei Lumi (about 293 m) after 5.0 km. Come back the same way.",
+        "switches": "CAI path 195 from Chia; on to Santa Maria dei Lumi; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 195 (relation 11783933), the CAI path’s waymarked line",
@@ -332605,7 +332605,7 @@
       routeAudit: {
         photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 5 km from Parcheggio Piazza Garibaldi at Chia, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for CAI path 195 and Santa Maria dei Lumi from Chia, as the CAI path network numbers it, and come back the same way.",
+        routeNumbers: "Follow CAI path 195 on the map from Chia to Santa Maria dei Lumi, as the CAI path network numbers it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Measured by ORMA on the OSM line of CAI path 195 (relation 11783933), between Chia and Santa Maria dei Lumi, there and back on the same path: 10.0 km with 142 m of climb in all, about 2 h 50 (EU-DEM 25 m, DIN 33466)."
       },
@@ -333755,7 +333755,7 @@
       routeShapeNote: "Path 401 runs one way, from Lavagna to Monte Capenardo (6.0 km). ORMA walks it there and back on the same path: 12.0 km with 690 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Lavagna. Path 401 starts here: follow its red and white waymarks.",
+        "start": "Start at Lavagna. Path 401 starts here: look for its waymark, a red circle.",
         "sequence": "Follow the waymarks of path 401 to Monte Capenardo. Come back the same way.",
         "switches": "Path 401 waymarks from Lavagna; Monte Capenardo; back the same way.",
         "sources": [
@@ -333824,7 +333824,7 @@
       routeShapeNote: "Path 403 runs one way, from Sestri Levante to Monte Capenardo (5.5 km). ORMA walks it there and back on the same path: 11.0 km with 726 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Sestri Levante. Path 403 starts here: follow its red and white waymarks.",
+        "start": "Start at Sestri Levante. Path 403 starts here: look for its waymark, an empty red triangle.",
         "sequence": "Follow the waymarks of path 403 to Monte Capenardo. Come back the same way.",
         "switches": "Path 403 waymarks from Sestri Levante; Monte Capenardo; back the same way.",
         "sources": [
@@ -333960,7 +333960,7 @@
       routeShapeNote: "Path 353C runs one way, from Sella to Rifugio Ciaè (4.0 km). ORMA walks it there and back on the same path: 7.9 km with 493 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Sella. Path 353C starts here: follow its red and white waymarks.",
+        "start": "Start at Sella. Path 353C starts here: look for its waymark, two horizontal red lines, one above the other.",
         "sequence": "Follow the waymarks of path 353C to Rifugio Ciaè. Come back the same way.",
         "switches": "Path 353C waymarks from Sella; Rifugio Ciaè; back the same way.",
         "sources": [
@@ -334029,7 +334029,7 @@
       routeShapeNote: "Path 127 runs one way, from Rapallo to Monte Pegge (5.2 km). ORMA walks it there and back on the same path: 10.5 km with 732 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Rapallo. Path 127 starts here: follow its red and white waymarks.",
+        "start": "Start at Rapallo. Path 127 starts here: look for its waymark, an empty red circle with a bar through it.",
         "sequence": "Follow the waymarks of path 127 past Passo San Quirico to Monte Pegge. Come back the same way.",
         "switches": "Path 127 waymarks from Rapallo; Passo San Quirico; Monte Pegge; back the same way.",
         "sources": [
@@ -334096,7 +334096,7 @@
       routeShapeNote: "The waymarked path runs one way, from Montepegli to Monte Pegge (3.3 km). ORMA walks it there and back on the same path: 6.6 km with 403 m of climb, about 3 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Montepegli. The waymarked path starts here: follow its red and white waymarks.",
+        "start": "Start at Montepegli. The waymarked path starts here: look for its waymark, a red circle and a vertical red line.",
         "sequence": "Follow the waymarks of the waymarked path to Monte Pegge. Come back the same way.",
         "switches": "The waymarked path waymarks from Montepegli; Monte Pegge; back the same way.",
         "sources": [
@@ -334166,7 +334166,7 @@
       routeShapeNote: "Path 406 runs one way, from Bargone to Passo del Bocco di Bargone (4.3 km). ORMA walks it there and back on the same path: 8.7 km with 609 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Bargone. Path 406 starts here: follow its red and white waymarks.",
+        "start": "Start at Bargone. Path 406 starts here: look for its waymark, a red triangle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 406 to Passo del Bocco di Bargone. Come back the same way.",
         "switches": "Path 406 waymarks from Bargone; Passo del Bocco di Bargone; back the same way.",
         "sources": [
@@ -335221,17 +335221,17 @@
       elevation: 445,
       hours: '2.83',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 881 runs on past Gaggio (4.3 km one way in all). ORMA walks only its first part, from Ossuccio to Gaggio (1.8 km), and back on the same path: 3.6 km with 445 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 881 runs on past Gaggio (4.3 km one way in all). ORMA walks only its first part, from Ossuccio to Gaggio (1.8 km), and back on the same path: 3.6 km with 445 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ossuccio (Tremezzina), at about 312 m. The red and white signs for waymarked path 881 start here.",
-        "sequence": "Follow the signs for waymarked path 881 past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio. Come back the same way.",
-        "switches": "Waymarked path 881 signs at Ossuccio; Cappella IX - La salita al Calvario; Cappella XII - L'Ascensione; Cappella X - Crocifissione; Cappella XIV - Assunzione della Vergine; Gaggio; back the same way.",
+        "start": "Start at Ossuccio (Tremezzina), at about 312 m. Path 881 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 881 on the map past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio. Come back the same way.",
+        "switches": "Path 881 at Ossuccio; Cappella IX - La salita al Calvario; Cappella XII - L'Ascensione; Cappella X - Crocifissione; Cappella XIV - Assunzione della Vergine; Gaggio; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 881 (relation 18681475), the waymarked line",
+            "label": "OpenStreetMap hiking route 881 (relation 18681475), the mapped line",
             "url": "https://www.openstreetmap.org/relation/18681475",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -335243,10 +335243,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The cobbled path of the Sacro Monte di Ossuccio above the lake, near the walk (Carlo Dell'Orto on Wikimedia Commons, CC BY-SA 4.0), 2019-03-24, geotagged 8 m from the line. Added by the photo lane on 2026-12-24, in place of the route map.",
-        route: "Official one-way walk of 1.8 km from Ossuccio, Tremezzina, where waymarked path 881 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 881 from Ossuccio to Gaggio, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 1.8 km from Ossuccio, Tremezzina, where path 881 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 881 on the map from Ossuccio to Gaggio, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 881 one way: 1.8 km from Ossuccio (about 312 m) to Gaggio (about 757 m), grade E. There and back on the same path: 3.6 km with 445 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 881 one way: 1.8 km from Ossuccio (about 312 m) to Gaggio (about 757 m), grade E. There and back on the same path: 3.6 km with 445 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -335266,20 +335266,20 @@
       surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
       terrainType: "Forest track and path",
       shadeDescription: "Woods and open stretches in about equal measure.",
-      terrainDescription: "A waymarked path (Lake Como): from Ossuccio (about 312 m) waymarked path 881 climbs through woods and clearings past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio (about 757 m).",
+      terrainDescription: "A path (Lake Como): from Ossuccio (about 312 m) path 881 climbs through woods and clearings past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio (about 757 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Tremezzina, Regolamento di polizia urbana per il decoro e la sicurezza dei cittadini (delibera 30 of 9 Apr 2014), Art. 27: outside the owner’s home dogs may not roam “se non sono accompagnati al guinzaglio da persona capace di custodirli”, lead at most 1 m for large or aggressive dogs.",
       tips: "Start at Ossuccio: 1.8 km and about 445 m up to Gaggio, then the same way back, about 2 h 50 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
-        { label: "Waymarked path 881: Ossuccio – Gaggio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18681475" },
+        { label: "Path 881: Ossuccio – Gaggio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18681475" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regolamento Polizia Urbana - Decoro (2014)", url: "https://www.halleyweb.com/c013252/zf/index.php/atti-generali/index/dettaglio-voce/atto/44/voce/49" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 881 (relation 18681475), the waymarked line", url: "https://www.openstreetmap.org/relation/18681475" },
+        { label: "OpenStreetMap hiking route 881 (relation 18681475), the mapped line", url: "https://www.openstreetmap.org/relation/18681475" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.973417, lng: 9.1812, label: "Ossuccio, Tremezzina, where waymarked path 881 starts" },
-      desc: "Waymarked path 881 from Ossuccio up through woods and clearings past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio, and back the same way: 3.6 km there and back with 445 m of climb, about 2 h 50."
+      startPoint: { lat: 45.973417, lng: 9.1812, label: "Ossuccio, Tremezzina, where path 881 starts" },
+      desc: "Path 881 from Ossuccio up through woods and clearings past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio, and back the same way: 3.6 km there and back with 445 m of climb, about 2 h 50."
     },
     'piedmont-grange-la-pista-fuere': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 28).
@@ -348557,12 +348557,12 @@
       routeShapeNote: "Path 827B runs one way, from Caneso to Monte Orocco (3.2 km). ORMA walks it there and back on the same path: 6.5 km with 534 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Caneso. Path 827B starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 827B to Monte Orocco. Come back the same way.",
-        "switches": "Path 827B waymarks from Caneso; Monte Orocco; back the same way.",
+        "start": "Start at Caneso. Path 827B starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 827B on the map to Monte Orocco. Come back the same way.",
+        "switches": "Path 827B from Caneso; Monte Orocco; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 827B (relation 11044859), the waymarked line",
+            "label": "OpenStreetMap hiking route 827B (relation 11044859), the mapped line",
             "url": "https://www.openstreetmap.org/relation/11044859",
             "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
             "tag": "waymarked path",
@@ -348576,8 +348576,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 3.2 km from Caneso, where path 827B starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 827B from Caneso to Monte Orocco, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 3.2 km from Caneso, where path 827B starts, as the path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 827B on the map from Caneso to Monte Orocco, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 827B one way: 3.2 km from Caneso (about 820 m) to Monte Orocco (about 1350 m), grade E. There and back on the same path: 6.5 km with 534 m of climb in all, about 3 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.4 km, 510 m of climb, 1:30 h one way."
       },
@@ -348597,14 +348597,14 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path and forest track on path 827B, waymarked by the Club Alpino Italiano (CAI), grade E: from Caneso (about 820 m) to Monte Orocco (about 1350 m), between 820 m and 1350 m.",
+      terrainDescription: "Path and forest track on path 827B, kept by the Club Alpino Italiano (CAI), grade E: from Caneso (about 820 m) to Monte Orocco (about 1350 m), between 820 m and 1350 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
       tips: "Start at Caneso: 3.2 km and about 530 m up to Monte Orocco, then the same way back, about 3 h 40 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
       sourceLinks: [
         { label: "Path 827B: 827B: Caneso – Monte Orocco (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11044859" },
         { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
-        { label: "OpenStreetMap hiking route 827B (relation 11044859), the waymarked line", url: "https://www.openstreetmap.org/relation/11044859" },
+        { label: "OpenStreetMap hiking route 827B (relation 11044859), the mapped line", url: "https://www.openstreetmap.org/relation/11044859" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.496721, lng: 9.584634, label: "Caneso, where path 827B starts" },
@@ -351966,7 +351966,7 @@
       routeShapeNote: "CAI path AVC runs on past Monte Matto (22.3 km one way in all). Its first 0.3 km run along a main road, so ORMA starts where the path leaves the road. ORMA walks only its first part, from Pian dell'Avesso to Monte Matto (6.3 km), and back on the same path: 12.6 km with 730 m of climb, about 5 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Pian dell'Avesso (Bagolino), at about 1,644 m. The red and white signs for CAI path AVC start here.",
+        "start": "Start at Pian dell'Avesso (Bagolino), at about 1,644 m. CAI path AVC starts here: look for its waymark, a red triangle on white.",
         "sequence": "Follow the signs for CAI path AVC past Zocchi and Cascate del Dasdana to Monte Matto. Come back the same way.",
         "switches": "CAI path AVC signs at Pian dell'Avesso; Zocchi; Cascate del Dasdana; Monte Matto; back the same way.",
         "sources": [
@@ -351986,7 +351986,7 @@
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 6.3 km from Pian dell'Avesso, Bagolino, where CAI path AVC starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for CAI path AVC from Pian dell'Avesso to Monte Matto, as the waymarks number it, and come back the same way.",
+        routeNumbers: "Follow the signs for CAI path AVC from Pian dell'Avesso to Monte Matto, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "CAI path AVC one way: 6.3 km from Pian dell'Avesso (about 1,644 m) to Monte Matto (about 2,156 m). There and back on the same path: 12.6 km with 730 m of climb in all, about 5 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
@@ -354099,7 +354099,7 @@
       routeShapeNote: "Path 612 runs one way, from Capanne di Carrega to Passo della Maddalena (4.0 km). ORMA walks it there and back on the same path: 8.0 km with 324 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Capanne di Carrega. Path 612 starts here: follow its red and white waymarks.",
+        "start": "Start at Capanne di Carrega. Path 612 starts here: look for its waymark, two yellow triangles. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 612 to Passo della Maddalena. Come back the same way.",
         "switches": "Path 612 waymarks from Capanne di Carrega; Passo della Maddalena; back the same way.",
         "sources": [
@@ -354168,7 +354168,7 @@
       routeShapeNote: "Path 505 runs one way, from Montemaggio to Martellona (5.2 km). ORMA walks it there and back on the same path: 10.4 km with 576 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Montemaggio. Path 505 starts here: follow its red and white waymarks.",
+        "start": "Start at Montemaggio. Path 505 starts here: look for its waymark, two empty yellow diamonds. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 505 to Martellona. Come back the same way.",
         "switches": "Path 505 waymarks from Montemaggio; Martellona; back the same way.",
         "sources": [
@@ -354237,7 +354237,7 @@
       routeShapeNote: "Path 258C runs one way, from Pietralavezzara to Passo della Bocchetta (2.5 km). ORMA walks it there and back on the same path: 5.0 km with 326 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Pietralavezzara. Path 258C starts here: follow its red and white waymarks.",
+        "start": "Start at Pietralavezzara. Path 258C starts here: look for its waymark, a red T. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 258C to Passo della Bocchetta. Come back the same way.",
         "switches": "Path 258C waymarks from Pietralavezzara; Passo della Bocchetta; back the same way.",
         "sources": [
@@ -354306,14 +354306,14 @@
       routeShapeNote: "Path 612 runs one way, from Ossegna to Salterana (6.2 km). ORMA walks it there and back on the same path: 12.3 km with 429 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Ossegna. Path 612 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 612 to Salterana. Come back the same way.",
-        "switches": "Path 612 waymarks from Ossegna; Salterana; back the same way.",
+        "start": "Start at Ossegna. Path 612 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 612 on the map to Salterana. Come back the same way.",
+        "switches": "Path 612 from Ossegna; Salterana; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 612 (relation 6903327), the waymarked line",
+            "label": "OpenStreetMap hiking route 612 (relation 6903327), the mapped line",
             "url": "https://www.openstreetmap.org/relation/6903327",
-            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure)",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-21"
           }
@@ -354325,8 +354325,8 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "The village of Ossegna among wooded hills, near the walk (Davide Papalini on Wikimedia Commons, CC BY-SA 3.0), 2008-06-29, it shows Ossegna, which Wikimedia Commons places 115 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-25, in place of the route map.",
-        route: "Official one-way walk of 6.2 km from Ossegna, where path 612 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 12.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 612 from Ossegna to Salterana, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 6.2 km from Ossegna, where path 612 starts, as the path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 12.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 612 on the map from Ossegna to Salterana, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 612 one way: 6.2 km from Ossegna (about 580 m) to Salterana (about 440 m), grade E. There and back on the same path: 12.3 km with 429 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.2 km, 260 m of climb, 2:15 h one way."
       },
@@ -354346,14 +354346,14 @@
       surfaceHazards: ["About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Forest track and quiet lanes",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Forest track and quiet lanes on path 612, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Ossegna (about 580 m) to Salterana (about 440 m), between 330 m and 620 m.",
+      terrainDescription: "Forest track and quiet lanes on path 612, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Ossegna (about 580 m) to Salterana (about 440 m), between 330 m and 620 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Maissana publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Ossegna: 6.2 km and about 150 m down to Salterana, then the same way back, about 4 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 612: 612: Ossegna – Salterana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6903327" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap hiking route 612 (relation 6903327), the waymarked line", url: "https://www.openstreetmap.org/relation/6903327" },
+        { label: "OpenStreetMap hiking route 612 (relation 6903327), the mapped line", url: "https://www.openstreetmap.org/relation/6903327" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.357905, lng: 9.555885, label: "Ossegna, where path 612 starts" },
@@ -354373,7 +354373,7 @@
       routeShapeNote: "Path 310 runs one way, from Arzeno to Passo del Biscia (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 299 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Arzeno. Path 310 starts here: follow its red and white waymarks.",
+        "start": "Start at Arzeno. Path 310 starts here: look for its waymark, a red circle. The marks may not all be painted yet, so follow the line on the map as well.",
         "sequence": "Follow the waymarks of path 310 to Passo del Biscia. Come back the same way.",
         "switches": "Path 310 waymarks from Arzeno; Passo del Biscia; back the same way.",
         "sources": [
@@ -360443,17 +360443,17 @@
       elevation: 102,
       hours: '1.00',
       routeShape: 'out-and-back',
-      routeShapeNote: "Waymarked path 308 runs on past Monte della Pugna (3.1 km one way in all). ORMA walks only its first part, from San Giovanni to Monte della Pugna (1.5 km), and back on the same path (beyond Monte della Pugna the route turns into a demanding T3 mountain path, so ORMA turns back there): 3.0 km with 102 m of climb, about 1 h, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 308 runs on past Monte della Pugna (3.1 km one way in all). ORMA walks only its first part, from San Giovanni to Monte della Pugna (1.5 km), and back on the same path (beyond Monte della Pugna the route turns into a demanding T3 mountain path, so ORMA turns back there): 3.0 km with 102 m of climb, about 1 h, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at San Giovanni (Polaveno), at about 600 m; there is a car park. The red and white signs for waymarked path 308 start here.",
-        "sequence": "Follow the signs for waymarked path 308 past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna. Come back the same way.",
-        "switches": "Waymarked path 308 signs at San Giovanni; Chiesa di San Giovanni Battista; Cornelle; Monte della Pugna; back the same way.",
+        "start": "Start at San Giovanni (Polaveno), at about 600 m; there is a car park. Path 308 starts here. It is not waymarked: follow the line on the map.",
+        "sequence": "Follow path 308 on the map past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna. Come back the same way.",
+        "switches": "Path 308 at San Giovanni; Chiesa di San Giovanni Battista; Cornelle; Monte della Pugna; back the same way.",
         "sources": [
           {
-            "label": "OpenStreetMap hiking route 308 (relation 3281254), the waymarked line",
+            "label": "OpenStreetMap hiking route 308 (relation 3281254), the mapped line",
             "url": "https://www.openstreetmap.org/relation/3281254",
-            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "authority": "the body that keeps the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
             "tag": "waymarked path",
             "reviewedAt": "2026-12-10"
           }
@@ -360465,10 +360465,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.5 km from San Giovanni, Polaveno, where waymarked path 308 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for waymarked path 308 from San Giovanni to Monte della Pugna, as the waymarks number it, and come back the same way.",
+        route: "Official one-way walk of 1.5 km from San Giovanni, Polaveno, where path 308 starts, as the path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow path 308 on the map from San Giovanni to Monte della Pugna, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Waymarked path 308 one way: 1.5 km from San Giovanni (about 600 m) to Monte della Pugna (about 684 m), grade E. There and back on the same path: 3.0 km with 102 m of climb in all, about 1 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 308 one way: 1.5 km from San Giovanni (about 600 m) to Monte della Pugna (about 684 m), grade E. There and back on the same path: 3.0 km with 102 m of climb in all, about 1 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -360488,20 +360488,20 @@
       surfaceHazards: ["About 0.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly open, with little shade.",
-      terrainDescription: "A waymarked path (Lake Iseo): from San Giovanni (about 600 m) waymarked path 308 runs across open slopes and pastures past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna (about 684 m).",
+      terrainDescription: "A path (Lake Iseo): from San Giovanni (about 600 m) path 308 runs across open slopes and pastures past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna (about 684 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Comune di Polaveno, Ordinanza sindacale n. 73/2024 (5 December 2024): dogs may not roam unattended in places public or open to the public anywhere in the commune and must be on a lead, with a muzzle when needed (“prescrivendo l'uso del guinzaglio nonché di munire di museruola i propri cani all'occorrenza”).",
       tips: "Start at San Giovanni: 1.5 km and about 89 m up to Monte della Pugna, then the same way back, about 1 h in all, measured by ORMA. The slopes are open: start early on hot days.",
       sourceLinks: [
-        { label: "Waymarked path 308: Sentiero della Pugna (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3281254" },
+        { label: "Path 308: Sentiero della Pugna (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3281254" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Ordinanza n. 73/2024 (PDF)", url: "https://www.comune.polaveno.bs.it/ocmultibinary/download/516/9730/3/8a6404b4a18afb5d7c794414d5c226f3.pdf/file/o000073.pdf" },
         { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
-        { label: "OpenStreetMap hiking route 308 (relation 3281254), the waymarked line", url: "https://www.openstreetmap.org/relation/3281254" },
+        { label: "OpenStreetMap hiking route 308 (relation 3281254), the mapped line", url: "https://www.openstreetmap.org/relation/3281254" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.654085, lng: 10.140155, label: "San Giovanni, Polaveno, where waymarked path 308 starts" },
-      desc: "Waymarked path 308 from San Giovanni across open slopes and pastures past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna, and back the same way: 3.0 km there and back with 102 m of climb, about 1 h."
+      startPoint: { lat: 45.654085, lng: 10.140155, label: "San Giovanni, Polaveno, where path 308 starts" },
+      desc: "Path 308 from San Giovanni across open slopes and pastures past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna, and back the same way: 3.0 km there and back with 102 m of climb, about 1 h."
     },
     'lombardy-san-martino-serravalle-rocca-di-serravalle': {
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 29).

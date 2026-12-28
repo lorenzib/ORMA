@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "San Lorenzo della Costa, where path 111 starts": "San Lorenzo della Costa, dove parte il sentiero 111",
   "Colourful houses and a tall bell tower on a green hillside of olive terraces under a blue sky": "Case colorate e un alto campanile su un pendio verde di terrazze a ulivi, sotto un cielo azzurro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at San Lorenzo della Costa. Path 111 starts here: follow its red and white waymarks.": "Parti da San Lorenzo della Costa. Il sentiero 111 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at San Lorenzo della Costa. Path 111 starts here: look for its waymark, an empty red diamond.": "Parti da San Lorenzo della Costa. Il sentiero 111 parte da qui: cerca il suo segnavia, un rombo rosso vuoto.",
   "Follow the waymarks of path 111 to Sella Gaixella. Come back the same way.": "Segui i segnavia del sentiero 111 fino alla Sella Gaixella. Torna per la stessa via.",
   "Path 111 waymarks from San Lorenzo della Costa; Sella Gaixella; back the same way.": "Segnavia del sentiero 111 da San Lorenzo della Costa; Sella Gaixella; ritorno per la stessa via.",
   "San Lorenzo della Costa among its olive terraces, where the walk starts": "San Lorenzo della Costa tra i suoi terrazzamenti di ulivi, dove parte la passeggiata"

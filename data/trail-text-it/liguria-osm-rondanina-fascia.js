@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Rondanina, where path 628 starts": "Rondanina, dove parte il sentiero 628",
   "A village with a bell tower above trees, facing a forested slope.": "Un paese con il campanile sopra gli alberi, di fronte a un versante coperto di bosco.",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Rondanina. Path 628 starts here: follow its red and white waymarks.": "Parti da Rondanina. Il sentiero 628 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Rondanina. Path 628 starts here: look for its waymark, a solid yellow circle, with the letters AE for the Einstein route.": "Parti da Rondanina. Il sentiero 628 parte da qui: cerca il suo segnavia, un cerchio giallo pieno, con la sigla AE dell’itinerario di Einstein.",
   "Follow the waymarks of path 628 to Fascia. Come back the same way.": "Segui i segnavia del sentiero 628 fino a Fascia. Torna per la stessa via.",
   "Path 628 waymarks from Rondanina; Fascia; back the same way.": "Segnavia del sentiero 628 da Rondanina; Fascia; ritorno per la stessa via.",
   "Rondanina and its wooded valley, near the walk": "Rondanina e la sua valle boscosa, vicino al percorso"

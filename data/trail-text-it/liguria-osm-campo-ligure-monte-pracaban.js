@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Campo Ligure, where path 215 starts": "Campo Ligure, dove parte il sentiero 215",
   "A stone cairn topped by a small cross on a rocky summit, with hills on the horizon": "Un ometto di pietre sormontato da una piccola croce su una cima rocciosa, con colline all’orizzonte",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Campo Ligure. Path 215 starts here: follow its red and white waymarks.": "Parti dal Campo Ligure. Il sentiero 215 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Campo Ligure. Path 215 starts here: look for its waymark, a yellow X.": "Parti dal Campo Ligure. Il sentiero 215 parte da qui: cerca il suo segnavia, una X gialla.",
   "Follow the waymarks of path 215 to Monte Pracaban. Come back the same way.": "Segui i segnavia del sentiero 215 fino al Monte Pracaban. Torna per la stessa via.",
   "Path 215 waymarks from Campo Ligure; Monte Pracaban; back the same way.": "Segnavia del sentiero 215 dal Campo Ligure; Monte Pracaban; ritorno per la stessa via.",
   "The summit cairn on Monte Pracaban, where the walk leads": "L’ometto di pietre in vetta al Monte Pracaban, dove porta la camminata"
