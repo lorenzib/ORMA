@@ -301,6 +301,7 @@ window.ORMA_PHRASES_IT = {
   "Tap a paw to rate and review": "Tocca una zampa per valutare e recensire",
   "Click a paw to rate and review": "Clicca su una zampa per valutare e recensire",
   "Report": "Segnala",
+  "Not now": "Non ora",
   "Account": "Account",
   "Close expanded photograph": "Chiudi la foto ingrandita",
   "Close hazard report": "Chiudi la segnalazione",
