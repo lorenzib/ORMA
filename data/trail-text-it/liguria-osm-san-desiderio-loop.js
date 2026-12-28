@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "San Desiderio, where path 414 starts": "San Desiderio, dove parte il sentiero 414",
   "Route map of San Desiderio loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di San Desiderio: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at San Desiderio. Path 414 starts here: follow its red and white waymarks.": "Parti da San Desiderio. Il sentiero 414 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at San Desiderio. Path 414 starts here: look for its waymark, a red square.": "Parti da San Desiderio. Il sentiero 414 parte da qui: cerca il suo segnavia, un quadrato rosso.",
   "Follow the waymarks of path 414 round the loop and back to San Desiderio.": "Segui i segnavia del sentiero 414 lungo tutto l’anello fino a tornare a San Desiderio.",
   "Path 414 waymarks from San Desiderio; back to San Desiderio.": "Segnavia del sentiero 414 da San Desiderio; ritorno a San Desiderio.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

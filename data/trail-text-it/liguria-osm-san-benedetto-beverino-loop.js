@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "San Benedetto, where path 240 starts": "San Benedetto, dove parte il sentiero 240",
   "Route map of San Benedetto to Arzagiola: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Benedetto ad Arzagiola: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at San Benedetto. Path 240 starts here: follow its red and white waymarks.": "Parti da San Benedetto. Il sentiero 240 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 240 to Arzagiola. Come back the same way.": "Segui i segnavia del sentiero 240 fino ad Arzagiola. Torna per la stessa via.",
-  "Path 240 waymarks from San Benedetto; Arzagiola; back the same way.": "Segnavia del sentiero 240 da San Benedetto; Arzagiola; ritorno per la stessa via.",
+  "Start at San Benedetto. Path 240 starts here. It is not waymarked: follow the line on the map.": "Parti da San Benedetto. Il sentiero 240 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 240 on the map to Arzagiola. Come back the same way.": "Segui sulla mappa il sentiero 240 fino ad Arzagiola. Torna per la stessa via.",
+  "Path 240 from San Benedetto; Arzagiola; back the same way.": "Sentiero 240 da San Benedetto; Arzagiola; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

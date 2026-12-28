@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Torriglia, where path 609 starts": "Torriglia, dove parte il sentiero 609",
   "A wide view over rolling wooded hills and valleys under a pale sky": "Un’ampia vista su colline boscose e valli ondulate sotto un cielo chiaro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Torriglia. Path 609 starts here: follow its red and white waymarks.": "Parti da Torriglia. Il sentiero 609 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 609 to Cappella di Garaventa. Come back the same way.": "Segui i segnavia del sentiero 609 fino alla Cappella di Garaventa. Torna per la stessa via.",
-  "Path 609 waymarks from Torriglia; Cappella di Garaventa; back the same way.": "Segnavia del sentiero 609 da Torriglia; Cappella di Garaventa; ritorno per la stessa via.",
+  "Start at Torriglia. Path 609 starts here. It is not waymarked: follow the line on the map.": "Parti da Torriglia. Il sentiero 609 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 609 on the map to Cappella di Garaventa. Come back the same way.": "Segui sulla mappa il sentiero 609 fino alla Cappella di Garaventa. Torna per la stessa via.",
+  "Path 609 from Torriglia; Cappella di Garaventa; back the same way.": "Sentiero 609 da Torriglia; Cappella di Garaventa; ritorno per la stessa via.",
   "The green hills around Torriglia, where the walk goes": "Le colline verdi intorno a Torriglia, dove passa la passeggiata"
 });

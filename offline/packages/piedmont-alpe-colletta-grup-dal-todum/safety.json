@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.983408,
     "lng": 8.528168,
-    "label": "Alpe Colletta, Miazzina, where waymarked path P02C starts"
+    "label": "Alpe Colletta, Miazzina, where path P02C starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Grup dal Todum from Alpe Colletta": "Dall’Alpe Colletta a Grup dal Todum",
-    "Alpe Colletta, Miazzina, where waymarked path P02C starts": "Alpe Colletta, Miazzina, dove parte il sentiero P02C",
+    "Alpe Colletta, Miazzina, where path P02C starts": "Alpe Colletta, Miazzina, dove parte il sentiero P02C",
     "About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 5,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

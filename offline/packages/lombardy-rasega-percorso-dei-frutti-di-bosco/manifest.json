@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rasega-percorso-dei-frutti-di-bosco",
   "name": "Percorso dei frutti di bosco",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:08:06.915Z",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.481Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 569524,
+  "packageBytes": 569496,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94425,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Percorso dei frutti di bosco safety information",
       "url": "safety.json",
-      "bytes": 1641,
-      "sha256": "121976ffab4d44444e51889d331124fa18ef615d6841be17606be963175f72a2"
+      "bytes": 1613,
+      "sha256": "b0d59ccbe730a7325bc284e1bcc3be0987805a95a77653a528e919c50d9b7539"
     }
   ]
 }

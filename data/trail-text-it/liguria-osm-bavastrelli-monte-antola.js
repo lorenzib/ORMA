@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bavastrelli, where path 602 starts": "Bavastrelli, dove parte il sentiero 602",
   "A village with a church tower among autumn trees, below long wooded slopes": "Un paese con un campanile tra alberi autunnali, sotto lunghi versanti boscosi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Bavastrelli. Path 602 starts here: follow its red and white waymarks.": "Parti da Bavastrelli. Il sentiero 602 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Bavastrelli. Path 602 starts here: look for its waymark, two empty yellow squares.": "Parti da Bavastrelli. Il sentiero 602 parte da qui: cerca il suo segnavia, due quadrati gialli vuoti.",
   "Follow the waymarks of path 602 to Monte Antola. Come back the same way.": "Segui i segnavia del sentiero 602 fino al Monte Antola. Torna per la stessa via.",
   "Path 602 waymarks from Bavastrelli; Monte Antola; back the same way.": "Segnavia del sentiero 602 da Bavastrelli; Monte Antola; ritorno per la stessa via.",
   "Bavastrelli below the slopes of Monte Antola": "Bavastrelli sotto i versanti del Monte Antola"

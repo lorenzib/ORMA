@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Vobbietta, where path 508 starts": "Vobbietta, dove parte il sentiero 508",
   "A small hilltop village above dense woods, with a mountain silhouetted in hazy light": "Un piccolo paese in cima a un colle sopra fitti boschi, con una montagna in controluce nella foschia",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Vobbietta. Path 508 starts here: follow its red and white waymarks.": "Parti da Vobbietta. Il sentiero 508 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Vobbietta. Path 508 starts here: look for its waymark, a yellow ring.": "Parti da Vobbietta. Il sentiero 508 parte da qui: cerca il suo segnavia, un anello giallo.",
   "Follow the waymarks of path 508 to Bric delle Camere. Come back the same way.": "Segui i segnavia del sentiero 508 fino al Bric delle Camere. Torna per la stessa via.",
   "Path 508 waymarks from Vobbietta; Bric delle Camere; back the same way.": "Segnavia del sentiero 508 da Vobbietta; Bric delle Camere; ritorno per la stessa via.",
   "Marmassana above its wooded hills in summer, near the walk": "Marmassana sopra le sue colline boscose in estate, vicino al percorso"

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Santa Margherita Ligure, where path 106 starts": "Santa Margherita Ligure, dove parte il sentiero 106",
   "A stone path between mossy rocks and slender trees in a spring wood": "Una via in pietra tra rocce muschiose e alberi sottili in un bosco di primavera",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Santa Margherita Ligure. Path 106 starts here: follow its red and white waymarks.": "Parti da Santa Margherita Ligure. Il sentiero 106 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Santa Margherita Ligure. Path 106 starts here: look for its waymark, two red diamonds.": "Parti da Santa Margherita Ligure. Il sentiero 106 parte da qui: cerca il suo segnavia, due rombi rossi.",
   "Follow the waymarks of path 106 to Pietre Strette. Come back the same way.": "Segui i segnavia del sentiero 106 fino a Pietre Strette. Torna per la stessa via.",
   "Path 106 waymarks from Santa Margherita Ligure; Pietre Strette; back the same way.": "Segnavia del sentiero 106 da Santa Margherita Ligure; Pietre Strette; ritorno per la stessa via.",
   "The old path to Pietre Strette above Santa Margherita": "La vecchia via verso Pietre Strette sopra Santa Margherita"

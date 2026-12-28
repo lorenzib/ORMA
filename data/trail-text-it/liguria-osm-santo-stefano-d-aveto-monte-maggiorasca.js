@@ -11,7 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Santo Stefano d’Aveto, where path 308 starts": "Santo Stefano d’Aveto, dove parte il sentiero 308",
   "A wooded mountain with a rocky crest above a grassy slope, under a blue sky": "Una montagna boscosa con una cresta rocciosa sopra un pendio erboso, sotto un cielo azzurro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Santo Stefano d’Aveto. Path 308 starts here: follow its red and white waymarks.": "Parti da Santo Stefano d’Aveto. Il sentiero 308 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Santo Stefano d’Aveto. Path 308 starts here: look for its waymark, a yellow diamond.": "Parti da Santo Stefano d’Aveto. Il sentiero 308 parte da qui: cerca il suo segnavia, un rombo giallo.",
   "Follow the waymarks of path 308 to Monte Maggiorasca. Come back the same way.": "Segui i segnavia del sentiero 308 fino al Monte Maggiorasca. Torna per la stessa via.",
   "Path 308 waymarks from Santo Stefano d’Aveto; Monte Maggiorasca; back the same way.": "Segnavia del sentiero 308 da Santo Stefano d’Aveto; Monte Maggiorasca; ritorno per la stessa via.",
   "Monte Maggiorasca, the summit the walk climbs": "Il Monte Maggiorasca, la cima a cui sale la passeggiata"
