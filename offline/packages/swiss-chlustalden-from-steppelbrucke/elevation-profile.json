@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-chlustalden-from-steppelbrucke",
+  "distanceKm": 4.8,
+  "ascentM": 207,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 858
+    },
+    {
+      "km": 0.4,
+      "elev": 863
+    },
+    {
+      "km": 0.7,
+      "elev": 872
+    },
+    {
+      "km": 1.1,
+      "elev": 872
+    },
+    {
+      "km": 1.5,
+      "elev": 917
+    },
+    {
+      "km": 1.8,
+      "elev": 1004
+    },
+    {
+      "km": 2.2,
+      "elev": 1048
+    },
+    {
+      "km": 2.4,
+      "elev": 1068
+    },
+    {
+      "km": 2.5,
+      "elev": 1060
+    },
+    {
+      "km": 2.8,
+      "elev": 1042
+    },
+    {
+      "km": 3.2,
+      "elev": 944
+    },
+    {
+      "km": 3.6,
+      "elev": 883
+    },
+    {
+      "km": 3.9,
+      "elev": 869
+    },
+    {
+      "km": 4.3,
+      "elev": 865
+    },
+    {
+      "km": 4.6,
+      "elev": 862
+    },
+    {
+      "km": 4.8,
+      "elev": 858
+    }
+  ]
+}

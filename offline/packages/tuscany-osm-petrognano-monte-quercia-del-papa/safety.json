@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-petrognano-monte-quercia-del-papa",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.28,
+    "ascentM": 628,
+    "highestPointM": 735,
+    "expectedDuration": "4 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 43.903011,
+    "lng": 10.631446,
+    "label": "Petrognano, where path 06 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Petrognano to Monte Quercia del Papa": "Da Petrognano al Monte Quercia del Papa",
+    "Petrognano, where path 06 starts": "Petrognano, dove parte il sentiero 06",
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+  }
+}

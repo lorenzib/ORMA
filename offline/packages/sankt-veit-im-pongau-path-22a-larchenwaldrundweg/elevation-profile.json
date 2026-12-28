@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sankt-veit-im-pongau-path-22a-larchenwaldrundweg",
+  "distanceKm": 2,
+  "ascentM": 11,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 740
+    },
+    {
+      "km": 0.2,
+      "elev": 741
+    },
+    {
+      "km": 0.3,
+      "elev": 743
+    },
+    {
+      "km": 0.5,
+      "elev": 738
+    },
+    {
+      "km": 0.6,
+      "elev": 734
+    },
+    {
+      "km": 0.8,
+      "elev": 728
+    },
+    {
+      "km": 0.9,
+      "elev": 721
+    },
+    {
+      "km": 1,
+      "elev": 720
+    },
+    {
+      "km": 1.1,
+      "elev": 728
+    },
+    {
+      "km": 1.2,
+      "elev": 737
+    },
+    {
+      "km": 1.4,
+      "elev": 743
+    },
+    {
+      "km": 1.5,
+      "elev": 745
+    },
+    {
+      "km": 1.7,
+      "elev": 747
+    },
+    {
+      "km": 1.8,
+      "elev": 743
+    },
+    {
+      "km": 2,
+      "elev": 741
+    }
+  ]
+}

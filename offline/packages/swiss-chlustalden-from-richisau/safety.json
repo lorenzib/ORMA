@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-chlustalden-from-richisau",
+  "generatedAt": "2026-12-27T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 227,
+    "highestPointM": 1174,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 47.0228,
+    "lng": 8.911733,
+    "label": "Richisau, Glarus, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.8 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-27",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chlüstalden from Richisau": "Da Richisau a Chlüstalden",
+    "Richisau, Glarus, where the waymarks start": "Richisau, Glarus, dove partono i segnavia",
+    "About 3.8 km of the walk is on mountain path (grade T2), steep or rough in places: sure feet needed.": "Circa 3,8 km del percorso sono su sentiero di montagna (grado T2), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

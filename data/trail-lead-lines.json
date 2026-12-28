@@ -189,9 +189,29 @@
    "title": "On a lead",
    "text": "The whole walk from 1 December to 30 June, and on grazed pasture all year: Bern law."
   },
+  "glarus-woods-all-year-uri-woods-1-april-31-july": {
+   "title": "On a lead",
+   "text": "In the Glarus woods and along their edge, all year; on the Uri side, in the woods and within 50 m of them from 1 April to 31 July: cantonal law."
+  },
+  "glarus-woods-and-federal-reserve": {
+   "title": "On a lead",
+   "text": "In the woods, along their edge and in the federal reserve, all year: Glarus and federal law."
+  },
+  "glarus-woods-mittler-nuen-rest-zone": {
+   "title": "On a lead",
+   "text": "In the woods and along their edge, all year: Glarus law. In the Mittler Nüen rest zone from 21 December to 30 June."
+  },
+  "glarus-woods-murtschen-rest-zone": {
+   "title": "On a lead",
+   "text": "In the Glarus woods and along their edge, all year: Glarus law. In the Mürtschen rest zone from 21 December to 30 April."
+  },
   "gorges-du-caramy-park": {
    "title": "On a lead",
    "text": "In the Gorges du Caramy: park rule."
+  },
+  "got-davains-rest-zone-commune": {
+   "title": "On a lead",
+   "text": "In the Got Davains wildlife rest zone: commune rule."
   },
   "grand-muveran-bex-all-year-forest-from-1-april-15-july": {
    "title": "On a lead",
@@ -281,6 +301,10 @@
    "title": "On a lead",
    "text": "In the pine woods from 1 April to 31 July; in villages, beside busy roads and near livestock all year: Valais law."
   },
+  "protected-moors-all-year-nidwalden-law": {
+   "title": "On a lead",
+   "text": "In the protected moors, all year: Nidwalden law."
+  },
   "protected-natural-area-crosses": {
    "title": "On a lead",
    "text": "In the protected natural area the walk crosses: its own rule."
@@ -293,6 +317,10 @@
    "title": "On a lead",
    "text": "Round the Chapfensee: commune rule."
   },
+  "schwyz-side-all-year-zug-woods-1-april-31-july": {
+   "title": "On a lead",
+   "text": "On the Schwyz side, all year; on the Zug side, in the woods and along their edge from 1 April to 31 July: cantonal law."
+  },
   "short-lead-grazed-pasture-lead-or-muzzle-village-tyrolean": {
    "title": "On a lead",
    "text": "Short lead on grazed pasture; lead or muzzle in the village: Tyrolean law."
@@ -304,6 +332,10 @@
   "through-gorges-de-daluis-reserve-reserve": {
    "title": "On a lead",
    "text": "Through the Gorges de Daluis reserve: reserve rule."
+  },
+  "trin-woods-crestasee-baths": {
+   "title": "On a lead",
+   "text": "In the woods on the Trin side, and around the Crestasee baths: commune and site rules."
   },
   "upper-belts-adamello-park-park": {
    "title": "On a lead",
@@ -349,9 +381,17 @@
    "title": "On a lead",
    "text": "On the Wildnis-Trail and on grazed pasture: trail rule and Bern law."
   },
+  "woods-all-year-commune": {
+   "title": "On a lead",
+   "text": "In the woods, all year: commune rule."
+  },
   "woods-along-their-edge-all-year-glarus-law": {
    "title": "On a lead",
    "text": "In the woods and along their edge, all year: Glarus law."
+  },
+  "woods-rest-zones-grazed-land-all-year-commune": {
+   "title": "On a lead",
+   "text": "In the woods and along their edge, in wildlife rest zones and on grazed land, all year: commune rule."
   }
  },
  "walks": {
@@ -839,6 +879,7 @@
   "apuane-osm-isola-santa-foce-di-mosceta": "wherever-park-all-year-park",
   "apuane-osm-levigliani-foce-di-mosceta": "wherever-park-all-year-park",
   "apuane-osm-mazzola-turlago": "national",
+  "apuane-osm-monzone-alto-il-campaccio": "national",
   "apuane-osm-palagnana-foce-del-pallone": "wherever-park-all-year-park",
   "apuane-osm-pascoso-casoli": "1-5-m-commune",
   "apuane-osm-piagna-loop": "national",
@@ -851,6 +892,7 @@
   "apuane-osm-stazzema-alpe-della-grotta": "wherever-park-all-year-park",
   "apuane-osm-stazzema-farnocchia": "national",
   "apuane-osm-terrinca-levigliani": "national",
+  "apuane-osm-torsana-foce-di-torsana": "national",
   "apuane-osm-treschietto-monte-lavacchio": "commune",
   "apuane-osm-turlago-fivizzano": "national",
   "apuane-osm-val-seranaia-orto-di-donna": "wherever-park-all-year-park",
@@ -1239,10 +1281,15 @@
   "glarnerland-braunwald-nussbuel": "woods-along-their-edge-all-year-glarus-law",
   "gmuend-stubeck-frido-kordon-huette": "muzzle-carried",
   "gmund-path-683-neureuth": "1-2-m-commune",
+  "goldegg-path-3-hohenrundweg-um-goldegg": "muzzle-carried",
+  "goldegg-path-5-oberhofrundweg": "muzzle-carried",
+  "goldegg-path-60-haus-eckinger": "muzzle-carried",
   "goms-kneippweg-blitzingen": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "grezzana-osmcai-273-croce-di-romagnano": "commune",
   "grindelwald-aellfluh-bort": "any-pasture-where-animals-are-grazing-bern-law",
   "grindelwald-bussalp-bort": "any-pasture-where-animals-are-grazing-bern-law",
+  "grossarl-path-16-waldhof": "muzzle-carried",
+  "grossarl-path-65b-saukaralm": "muzzle-carried",
   "guarcino-osmcai-603-campocatino": "national",
   "guarcino-osmcai-692c-bocca-della-selva": "2-m-commune",
   "guarcino-osmcai-vf-campo-catino": "commune",
@@ -1349,6 +1396,8 @@
   "hermagor-pressegger-see-path-27-kirche-st-leonhard": "muzzle-carried",
   "hermagor-pressegger-see-path-72-micheldorf": "muzzle-carried",
   "huttenberg-path-g-geierkogel": "muzzle-carried",
+  "huttschlag-path-20a-rindereben-rundweg": "muzzle-carried",
+  "huttschlag-path-naturkundlicherlehrweg-schodersee": "muzzle-carried",
   "il-rifugio-alpe-granda": "national",
   "il-val-sanguigno-rifugio-gianpace": "national",
   "imagna-la-passata-brumano": "none",
@@ -2284,6 +2333,7 @@
   "malta-path-555-frido-kordon-hutte": "muzzle-carried",
   "malta-path-557-stubeck": "muzzle-carried",
   "maranza-boschi-della-maranza": "commune",
+  "mariapfarr-path-37-kojetsattel": "muzzle-carried",
   "marittime-147596": "1-5-m-muzzle-carried-park",
   "marittime-147598": "1-5-m-muzzle-carried-park",
   "marittime-148425": "1-5-m-muzzle-carried-park",
@@ -2295,6 +2345,10 @@
   "marmolada-sottoguda-val-franzei": "national",
   "marmolada-troi-ronch": "national",
   "matrei-in-osttirol-path-512-grunsee": "muzzle-carried",
+  "mauterndorf-path-38-rundweg-mitterberg": "muzzle-carried",
+  "mauterndorf-path-39-neusess-begoriach-runde": "muzzle-carried",
+  "mauterndorf-path-40-traning-rundweg": "muzzle-carried",
+  "mauterndorf-path-41-trogalm-rundweg": "muzzle-carried",
   "mavignola-valchestria": "commune",
   "mazzano-romano-osmcai-1-mola-di-monte-gelato": "national",
   "mazzano-romano-osmcai-9-santa-maria-di-castelvecchio": "national",
@@ -2312,6 +2366,9 @@
   "morino-osmcai-b-morino-vecchio": "national",
   "mortschach-path-151-schobertorl": "muzzle-carried",
   "mortschach-path-152-glocknerblick": "muzzle-carried",
+  "muhlbach-am-hochkonig-path-430-mitterfeldalm": "muzzle-carried",
+  "muhlbach-am-hochkonig-path-77-karbachalm": "muzzle-carried",
+  "muhlbach-am-hochkonig-path-knigsweg-konigsweg": "muzzle-carried",
   "nago-torbole-sat-o601b-ex-cimitero-di-guerra": "commune",
   "nemi-osmcai-511-cappuccini-di-albano": "muzzle-carried-commune",
   "nemi-osmcai-515a-nemi": "park",
@@ -3629,9 +3686,15 @@
   "san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole": "park",
   "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti": "commune",
   "san-sebastiano-giro-del-mulpoch": "commune",
+  "sankt-gilgen-path-17-steinklufte": "muzzle-carried",
   "sankt-paul-im-lavanttal-path-335-eis": "muzzle-carried",
   "sankt-paul-im-lavanttal-path-336-sternitzkreuz": "muzzle-carried",
   "sankt-paul-im-lavanttal-path-336a-unterhaus": "muzzle-carried",
+  "sankt-veit-im-pongau-path-22a-larchenwaldrundweg": "muzzle-carried",
+  "sankt-veit-im-pongau-path-23b-kinderalm": "muzzle-carried",
+  "sankt-veit-im-pongau-path-23c-hochglockerweg": "muzzle-carried",
+  "sankt-veit-im-pongau-path-23d-hochglocker": "muzzle-carried",
+  "sankt-veit-im-pongau-path-43-oberuntersberg": "muzzle-carried",
   "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": "national",
   "sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova": "national",
   "sante-marie-osmcai-518a-tremonti": "national",
@@ -3710,28 +3773,61 @@
   "sulmona-osmcai-357b-colle-savente": "national",
   "supino-osmcai-718-monte-malaina": "commune",
   "supino-osmcai-723-monte-gemma": "commune",
+  "swiss-alphutte-tritt-from-grund": "protected-moors-all-year-nidwalden-law",
+  "swiss-altstafelruns-from-grund": "woods-along-their-edge-all-year-glarus-law",
+  "swiss-anzegg-from-luthern-bad": "along-forest-from-1-april-31-july-lucerne-law",
   "swiss-ardeve-from-grugnay": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-arosa-and-ochsenalp-loop": "woods-rest-zones-grazed-land-all-year-commune",
   "swiss-bemont-from-bovernier": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-bergli-unter-stafel-from-chnu": "glarus-woods-and-federal-reserve",
   "swiss-bovine-from-plan-de-lau": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-champex-ladray-champex-den-bas": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-champex-le-signal-from-chez-les-reuses": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-chanzelsagen-from-hubeli": "along-forest-from-1-april-31-july-lucerne-law",
   "swiss-chemin-dessous-from-martigny": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-chlustalden-from-richisau": "woods-along-their-edge-all-year-glarus-law",
+  "swiss-chlustalden-from-steppelbrucke": "woods-along-their-edge-all-year-glarus-law",
+  "swiss-chraje-from-eigenthal": "along-forest-from-1-april-31-july-lucerne-law",
+  "swiss-chreuelberg-from-mattlaui": "woods-along-their-edge-all-year-glarus-law",
   "swiss-coude-du-rhone-from-dorenaz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-crestasee-conn-and-caumasee-loop": "trin-woods-crestasee-baths",
+  "swiss-dachli-from-krabel": "cantonal-law",
   "swiss-durnand-bemont-from-le-borgeaud": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-euschblanggen-from-chnu": "glarus-woods-and-federal-reserve",
   "swiss-giw-gibidum-lake-loop": "commune",
+  "swiss-gmeinalp-from-holl": "along-forest-from-1-april-31-july-lucerne-law",
+  "swiss-grappli-from-obersee": "glarus-woods-and-federal-reserve",
+  "swiss-gubel-from-brulaui": "glarus-woods-all-year-uri-woods-1-april-31-july",
+  "swiss-habergschwand-from-fronalp": "glarus-woods-mittler-nuen-rest-zone",
+  "swiss-hinter-saggberg-from-weiden": "woods-along-their-edge-all-year-glarus-law",
+  "swiss-huttenberge-from-walenguflen": "woods-along-their-edge-all-year-glarus-law",
   "swiss-la-crevasse-from-col-des-planches": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-la-garde-from-la-douay": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-landwasserviadukt-from-alvaneu-bad": "none",
+  "swiss-leidboden-from-davos-wiesen": "woods-all-year-commune",
   "swiss-les-avants-narcissus-path": "along-forest-from-1-april-15-july-near-livestock",
   "swiss-les-moulins-from-etiez": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-les-shlerondes-from-sarreyer": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-menzberg-from-gutenegg": "along-forest-from-1-april-31-july-lucerne-law",
+  "swiss-ober-murtschen-from-merlen": "glarus-woods-murtschen-rest-zone",
+  "swiss-obersee-and-nafels-berg-loop": "glarus-woods-and-federal-reserve",
+  "swiss-obstock-from-facht": "woods-along-their-edge-all-year-glarus-law",
   "swiss-passerelle-a-farinet-from-saillon": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-planajeur-from-les-granges": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-plaun-sulla-sesa-from-alvaneu-dorf": "got-davains-rest-zone-commune",
+  "swiss-riom-from-lai-barnagn": "none",
   "swiss-saillon-from-la-cleusette": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-salvan-from-vernayaz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
   "swiss-sarine-chateau-doex-gerignoz": "wildlife-zone-by-sarine-from-early-may-end-july",
+  "swiss-schonboden-from-davos-wiesen": "woods-all-year-commune",
+  "swiss-schwandi-from-matt": "woods-along-their-edge-all-year-glarus-law",
+  "swiss-schwandi-from-rigi-staffel": "cantonal-law",
   "swiss-sommet-des-vignes-from-la-batiaz": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-turliboden-from-moos": "woods-along-their-edge-all-year-glarus-law",
   "swiss-turtmanntal-gruben-holustei-loop": "all-year-federal-reserve",
+  "swiss-wildspitz-from-halsegg": "schwyz-side-all-year-zug-woods-1-april-31-july",
   "swiss-wysswasser-path-from-fiesch": "villages-stops-beside-busy-roads-near-livestock-valais-law",
+  "swiss-zinols-from-surava": "none",
   "tagliacozzo-osmcai-540c-madonnina-delle-nevi": "national",
   "tagliacozzo-osmcai-540h-sorbo": "national",
   "taleggio-avolasio-piani-artavaggio": "none",
@@ -3753,6 +3849,7 @@
   "terragnolo-sat-e107-zom-pra-del-finonchio": "commune",
   "terragnolo-sat-e148-passo-lucco": "none",
   "terre-d-adige-sat-o681-molinel": "commune",
+  "thomatal-path-69-blochlkapelle": "muzzle-carried",
   "ticino-melano-cascata-del-botto": "cantonal-law",
   "tolmezzo-cai-459-tolmezzo": "either-one-two-all-times-commune",
   "trambileno-sat-e101-rifugio-vincenzo-lancia": "commune",
@@ -3869,6 +3966,7 @@
   "tuscany-osm-panicale-col-di-cincia": "national",
   "tuscany-osm-parcheggio-sestaione-lago-nero": "national",
   "tuscany-osm-passo-della-doganaccia-passo-della-calanca": "commune",
+  "tuscany-osm-petrognano-monte-quercia-del-papa": "muzzle-large-or-reactive-commune",
   "tuscany-osm-pian-delle-capanne-monte-dei-frati": "national",
   "tuscany-osm-pian-delle-capanne-poggio-delle-coste": "national",
   "tuscany-osm-pianacci-fossato": "either-one-two-all-times-commune",
@@ -4015,6 +4113,7 @@
   "voltago-agordino-cai-bl772-malga-luna": "either-one-two-all-times-commune",
   "weissensee-path-28-naggler-alm": "muzzle-carried",
   "welsberg-korn-zum-brot": "1-5-m-muzzle-carried-commune",
+  "werfenweng-path-52a-steinberghof": "muzzle-carried",
   "wilder-kaiser-asten-runde-going": "2-m",
   "wilder-kaiser-ellmauer-steinkreis": "short-lead-grazed-pasture-lead-or-muzzle-village-tyrolean",
   "wilder-kaiser-energieweg-soell": "commune",

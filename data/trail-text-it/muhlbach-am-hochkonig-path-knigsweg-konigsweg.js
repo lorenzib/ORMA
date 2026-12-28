@@ -1,0 +1,20 @@
+// muhlbach-am-hochkonig-path-knigsweg-konigsweg in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the “Königsweg” trail, a loop from Mühlbach am Hochkönig through woods and open meadows, past Hubertuskapelle (1,240 m) and Pronebenalm (1,274 m), and back to the start": "il percorso “Königsweg”, un anello da Mühlbach am Hochkönig tra boschi e prati aperti, oltre Hubertuskapelle (1.240 m) e oltre Pronebenalm (1.274 m), e ritorno alla partenza",
+  "The “Königsweg” trail, a loop from Mühlbach am Hochkönig through woods and open meadows: 12.0 km with 614 m of climb, about 4 h 45.": "Il percorso “Königsweg”, un anello da Mühlbach am Hochkönig tra boschi e prati aperti: 12,0 km con 614 m di dislivello, circa 4 h 45.",
+  "Start at Mühlbach am Hochkönig: the loop is 12.0 km with about 614 m of climbing, about 4 h 45 in all, measured by ORMA.": "Parti da Mühlbach am Hochkönig: l’anello misura 12,0 km con circa 614 m di salita, circa 4 h 45 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk and carry a muzzle": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola",
+  "About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 0,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "The walk crosses or briefly follows a main road (about 49 m in all): keep your dog on a short lead there": "Il percorso attraversa o segue per breve tratto una strada principale (circa 49 m in tutto): lì tieni il cane al guinzaglio corto",
+  "About 4.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 4,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Cows may graze around Pronebenalm in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno a Pronebenalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "The car park at Mühlbach am Hochkönig": "Il parcheggio di Mühlbach am Hochkönig",
+  "A village lies among green slopes and autumn woods below a wide pale rock wall": "Un paese tra pendii verdi e boschi autunnali, sotto un’ampia parete di roccia chiara",
+  "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+  "Start at the car park at Mühlbach am Hochkönig (about 864 m), where the “Königsweg” trail begins.": "Parti dal parcheggio di Mühlbach am Hochkönig (circa 864 m), dove inizia il percorso “Königsweg”.",
+  "Follow the waymark signs for the “Königsweg” trail round the loop. On the way the path passes Hubertuskapelle (1,240 m) after about 4.5 km and Pronebenalm (1,274 m) after about 7.6 km. The path comes back round to Mühlbach am Hochkönig after 12.0 km.": "Segui i segnavia del percorso “Königsweg” lungo l’anello. Lungo il percorso il sentiero passa per Hubertuskapelle (1.240 m) dopo circa 4,5 km e per Pronebenalm (1.274 m) dopo circa 7,6 km. Il sentiero torna a Mühlbach am Hochkönig dopo 12,0 km.",
+  "“Königsweg” signs from Mühlbach am Hochkönig; past Hubertuskapelle; past Pronebenalm; round to Mühlbach am Hochkönig.": "Segnavia “Königsweg” da Mühlbach am Hochkönig; oltre Hubertuskapelle; oltre Pronebenalm; giro fino a Mühlbach am Hochkönig.",
+  "Mühlbach below the Hochkönig, close to the trail, in October": "Mühlbach ai piedi dell’Hochkönig, vicino al percorso, in ottobre"
+});

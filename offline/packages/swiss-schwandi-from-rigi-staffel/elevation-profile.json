@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-schwandi-from-rigi-staffel",
+  "distanceKm": 4.6,
+  "ascentM": 281,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1582
+    },
+    {
+      "km": 0.4,
+      "elev": 1615
+    },
+    {
+      "km": 0.7,
+      "elev": 1647
+    },
+    {
+      "km": 0.8,
+      "elev": 1656
+    },
+    {
+      "km": 1.1,
+      "elev": 1627
+    },
+    {
+      "km": 1.4,
+      "elev": 1578
+    },
+    {
+      "km": 1.8,
+      "elev": 1588
+    },
+    {
+      "km": 2.1,
+      "elev": 1531
+    },
+    {
+      "km": 2.3,
+      "elev": 1488
+    },
+    {
+      "km": 2.4,
+      "elev": 1500
+    },
+    {
+      "km": 2.8,
+      "elev": 1583
+    },
+    {
+      "km": 3.1,
+      "elev": 1592
+    },
+    {
+      "km": 3.5,
+      "elev": 1602
+    },
+    {
+      "km": 3.8,
+      "elev": 1655
+    },
+    {
+      "km": 4.2,
+      "elev": 1632
+    },
+    {
+      "km": 4.5,
+      "elev": 1595
+    },
+    {
+      "km": 4.6,
+      "elev": 1582
+    }
+  ]
+}
