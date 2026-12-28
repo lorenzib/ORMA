@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.977,
     "lng": 9.18765,
-    "label": "el Dryz del Lyn, Tremezzina, where waymarked path 883 starts"
+    "label": "el Dryz del Lyn, Tremezzina, where path 883 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -42,7 +42,7 @@
   ],
   "textIt": {
     "Chiesa di San Benedetto in Val Perlana from el Dryz del Lyn": "Da el Dryz del Lyn alla Chiesa di San Benedetto in Val Perlana",
-    "el Dryz del Lyn, Tremezzina, where waymarked path 883 starts": "el Dryz del Lyn, Tremezzina, dove parte il sentiero 883",
+    "el Dryz del Lyn, Tremezzina, where path 883 starts": "el Dryz del Lyn, Tremezzina, dove parte il sentiero 883",
     "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
   }

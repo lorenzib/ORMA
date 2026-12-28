@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.094181,
     "lng": 8.311064,
-    "label": "San Lorenzo, Trontano, where waymarked path A17 starts"
+    "label": "San Lorenzo, Trontano, where path A17 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Prà la Varda from San Lorenzo": "Da San Lorenzo a Prà la Varda",
-    "San Lorenzo, Trontano, where waymarked path A17 starts": "San Lorenzo, Trontano, dove parte il sentiero A17",
+    "San Lorenzo, Trontano, where path A17 starts": "San Lorenzo, Trontano, dove parte il sentiero A17",
     "About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

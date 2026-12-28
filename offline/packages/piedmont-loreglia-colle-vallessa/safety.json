@@ -19,6 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
+    "The path between Loreglia and Alpe Quaggione was reported as abandoned and difficult in 2022, and again as abandoned in September 2024. Check locally before you go, and turn back if you lose the way.",
     "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
     "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
@@ -43,6 +44,7 @@
   "textIt": {
     "Colle Vallessa from Loreglia": "Da Loreglia al Colle Vallessa",
     "Loreglia, where waymarked path Z02 starts": "Loreglia, dove parte il sentiero Z02",
+    "The path between Loreglia and Alpe Quaggione was reported as abandoned and difficult in 2022, and again as abandoned in September 2024. Check locally before you go, and turn back if you lose the way.": "Il sentiero tra Loreglia e Alpe Quaggione è stato segnalato come abbandonato e difficile nel 2022, e di nuovo come abbandonato a settembre 2024. Informati sul posto prima di partire e torna indietro se perdi la traccia.",
     "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 45% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
   }

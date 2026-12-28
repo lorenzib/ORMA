@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-gattaia-giogana",
   "name": "Gattaia to Giogana",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T13:25:13.519Z",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.505Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 873939,
+  "packageBytes": 874423,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.98767,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Gattaia to Giogana safety information",
       "url": "safety.json",
-      "bytes": 1996,
-      "sha256": "3a04ba1c062ae0285db2e95dea6a4ba02bc04a2059662e9cdb4785c997870fa0"
+      "bytes": 2480,
+      "sha256": "77d804038a1676972f433224d181ce40aaa73e66bcc597a9bbcbc4456d290a2d"
     }
   ]
 }
