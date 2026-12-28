@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-bistinepass-from-simplon-pass",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.9,
+    "ascentM": 616,
+    "highestPointM": 2422,
+    "expectedDuration": "4 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 2
+  },
+  "trailhead": {
+    "lat": 46.245811,
+    "lng": 8.023471,
+    "label": "Simplon Pass, Simplon, on waymarked path 6"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Near the start is the protected Hopschusee moor: nobody may step on it, so keep your dog on the path.",
+    "About 7 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bistinepass from Simplon Pass": "Dal Passo del Sempione al Bistinepass",
+    "Simplon Pass, Simplon, on waymarked path 6": "Passo del Sempione, Simplon, sul sentiero 6",
+    "Near the start is the protected Hopschusee moor: nobody may step on it, so keep your dog on the path.": "Vicino alla partenza c’è la torbiera protetta dell’Hopschusee: non ci si può camminare sopra, quindi tieni il cane sul sentiero.",
+    "About 7 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 7 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

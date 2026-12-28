@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-l-hospitalet-from-lac-des-toules",
+  "distanceKm": 10.1,
+  "ascentM": 502,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1835
+    },
+    {
+      "km": 0.1,
+      "elev": 1831
+    },
+    {
+      "km": 0.8,
+      "elev": 1854
+    },
+    {
+      "km": 1.5,
+      "elev": 1848
+    },
+    {
+      "km": 2.3,
+      "elev": 1923
+    },
+    {
+      "km": 3.1,
+      "elev": 2007
+    },
+    {
+      "km": 3.8,
+      "elev": 2017
+    },
+    {
+      "km": 4.6,
+      "elev": 2060
+    },
+    {
+      "km": 5,
+      "elev": 2116
+    },
+    {
+      "km": 5.2,
+      "elev": 2092
+    },
+    {
+      "km": 6,
+      "elev": 2024
+    },
+    {
+      "km": 6.8,
+      "elev": 2054
+    },
+    {
+      "km": 7.5,
+      "elev": 1962
+    },
+    {
+      "km": 8.3,
+      "elev": 1864
+    },
+    {
+      "km": 9.1,
+      "elev": 1865
+    },
+    {
+      "km": 9.8,
+      "elev": 1851
+    },
+    {
+      "km": 10.1,
+      "elev": 1835
+    }
+  ]
+}

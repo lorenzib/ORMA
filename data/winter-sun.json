@@ -23651,6 +23651,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-anzeinde-from-derborence": {
+      "hours": 4.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "swiss-ardeve-from-grugnay": {
       "hours": 4.9,
       "noSunShare": 0.1,
@@ -23659,6 +23664,11 @@
     "swiss-arosa-and-ochsenalp-loop": {
       "hours": 4.8,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "swiss-arpette-from-champex-lac": {
+      "hours": 1.3,
+      "noSunShare": 0.5,
       "points": 20
     },
     "swiss-bemont-from-bovernier": {
@@ -23671,9 +23681,34 @@
       "noSunShare": 0.69,
       "points": 13
     },
+    "swiss-binntalhuette-from-brunnebiel": {
+      "hours": 0.6,
+      "noSunShare": 0.7,
+      "points": 20
+    },
+    "swiss-bistinepass-from-simplon-pass": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-bortelhuetten-from-wintrigmatta": {
+      "hours": 1.5,
+      "noSunShare": 0.5,
+      "points": 20
+    },
     "swiss-bovine-from-plan-de-lau": {
       "hours": 1.2,
       "noSunShare": 0.6,
+      "points": 20
+    },
+    "swiss-cabane-des-cles-from-la-loue": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-cabane-dessertze-from-thyon": {
+      "hours": 6,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-champex-ladray-champex-den-bas": {
@@ -23716,6 +23751,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-col-de-la-forclaz-from-trient": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "swiss-col-de-portalo-from-col-de-la-forclaz": {
+      "hours": 0.3,
+      "noSunShare": 0.9,
+      "points": 20
+    },
     "swiss-coude-du-rhone-from-dorenaz": {
       "hours": 5,
       "noSunShare": 0,
@@ -23726,10 +23771,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-creusi-from-emosson-dam": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-croix-dincrene-from-barme": {
+      "hours": 1.4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "swiss-dachli-from-krabel": {
       "hours": 0.1,
       "noSunShare": 0.88,
       "points": 16
+    },
+    "swiss-dorbon-from-derborence": {
+      "hours": 0.7,
+      "noSunShare": 0.4,
+      "points": 20
     },
     "swiss-durnand-bemont-from-le-borgeaud": {
       "hours": 0,
@@ -23739,6 +23799,11 @@
     "swiss-euschblanggen-from-chnu": {
       "hours": 3.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-faeld-from-binn": {
+      "hours": 1.3,
+      "noSunShare": 0.2,
       "points": 20
     },
     "swiss-giw-gibidum-lake-loop": {
@@ -23756,6 +23821,16 @@
       "noSunShare": 1,
       "points": 20
     },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "hours": 1.6,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "swiss-gstaljini-from-gampel": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-gubel-from-brulaui": {
       "hours": 0.4,
       "noSunShare": 0.53,
@@ -23764,6 +23839,11 @@
     "swiss-habergschwand-from-fronalp": {
       "hours": 3.5,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-hannigalp-from-graechen": {
+      "hours": 3.7,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-hinter-saggberg-from-weiden": {
@@ -23776,6 +23856,21 @@
       "noSunShare": 0,
       "points": 18
     },
+    "swiss-l-affe-from-champex-lac": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "swiss-l-encrene-from-lac-des-chavonnes": {
+      "hours": 3.9,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-l-hospitalet-from-lac-des-toules": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-la-crevasse-from-col-des-planches": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -23786,9 +23881,69 @@
       "noSunShare": 0,
       "points": 17
     },
+    "swiss-la-remointse-from-arolla": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-la-tseumette-from-mauvoisin": {
+      "hours": 0.1,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "swiss-la-vare-from-pont-de-nant": {
+      "hours": 0.8,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "swiss-lac-bleu-from-arolla": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-lac-chabloz-from-solalex": {
+      "hours": 5.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-lac-de-derborence-from-godey": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-lac-de-vernamiege-from-nax": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-lac-du-goilly-from-la-boveresse": {
+      "hours": 3.9,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-lac-noir-from-villars": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-landwasserviadukt-from-alvaneu-bad": {
       "hours": 2.9,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-larschy-from-leukerbad": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-le-chateau-from-lac-des-toules": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-le-coeur-from-bourg-saint-pierre": {
+      "hours": 4.6,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-leidboden-from-davos-wiesen": {
@@ -23798,6 +23953,21 @@
     },
     "swiss-les-avants-narcissus-path": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-les-chargiaux-from-chateau-d-oex": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-les-frasses-from-grimentz": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-les-mayens-de-veisivi-from-arolla": {
+      "hours": 3.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -23811,14 +23981,39 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-les-voualans-from-vercorin": {
+      "hours": 2.1,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "swiss-marecot-from-van-d-en-bas": {
+      "hours": 4.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-mayen-de-la-cretha-from-evolene": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-menzberg-from-gutenegg": {
       "hours": 5.2,
       "noSunShare": 0.1,
       "points": 20
     },
+    "swiss-nava-from-ayer": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 19
+    },
     "swiss-ober-murtschen-from-merlen": {
       "hours": 2.3,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "swiss-obere-euschels-from-jaun": {
+      "hours": 5.7,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-obersee-and-nafels-berg-loop": {
@@ -23831,9 +24026,29 @@
       "noSunShare": 0,
       "points": 16
     },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 18
+    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "hours": 5.6,
       "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-pierre-du-moelle-from-les-fers": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-plan-de-la-chaux-from-les-ars": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "swiss-plan-de-lau-from-champex-den-haut": {
+      "hours": 1.9,
+      "noSunShare": 0.1,
       "points": 20
     },
     "swiss-planajeur-from-les-granges": {
@@ -23845,6 +24060,11 @@
       "hours": 6.8,
       "noSunShare": 0,
       "points": 19
+    },
+    "swiss-quin-from-cabane-brunet": {
+      "hours": 2.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "swiss-riom-from-lai-barnagn": {
       "hours": 5.2,
@@ -23866,6 +24086,11 @@
       "noSunShare": 0.3,
       "points": 20
     },
+    "swiss-sautodoz-from-haut-de-caux": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "hours": 2.4,
       "noSunShare": 0.1,
@@ -23881,10 +24106,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "swiss-sickerchaeller-from-binn": {
+      "hours": 2.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "hours": 4.8,
       "noSunShare": 0,
       "points": 18
+    },
+    "swiss-stafel-from-rosswald": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-tewaldji-from-saas-grund": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "swiss-turliboden-from-moos": {
       "hours": 4.7,
@@ -23894,6 +24134,21 @@
     "swiss-turtmanntal-gruben-holustei-loop": {
       "hours": 2.7,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "swiss-varneralp-from-colombire": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "swiss-vasevay-from-mauvoisin": {
+      "hours": 2.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "swiss-volovron-from-evolene": {
+      "hours": 4.6,
+      "noSunShare": 0,
       "points": 20
     },
     "swiss-wildspitz-from-halsegg": {

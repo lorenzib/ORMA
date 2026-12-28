@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-tseumette-from-mauvoisin",
+  "distanceKm": 4.9,
+  "ascentM": 462,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1845
+    },
+    {
+      "km": 0.4,
+      "elev": 1856
+    },
+    {
+      "km": 0.7,
+      "elev": 1933
+    },
+    {
+      "km": 1.1,
+      "elev": 2063
+    },
+    {
+      "km": 1.5,
+      "elev": 2108
+    },
+    {
+      "km": 1.9,
+      "elev": 2184
+    },
+    {
+      "km": 2.2,
+      "elev": 2240
+    },
+    {
+      "km": 2.4,
+      "elev": 2285
+    },
+    {
+      "km": 2.5,
+      "elev": 2259
+    },
+    {
+      "km": 2.9,
+      "elev": 2228
+    },
+    {
+      "km": 3.3,
+      "elev": 2144
+    },
+    {
+      "km": 3.7,
+      "elev": 2096
+    },
+    {
+      "km": 4,
+      "elev": 1968
+    },
+    {
+      "km": 4.4,
+      "elev": 1882
+    },
+    {
+      "km": 4.8,
+      "elev": 1861
+    },
+    {
+      "km": 4.9,
+      "elev": 1845
+    }
+  ]
+}

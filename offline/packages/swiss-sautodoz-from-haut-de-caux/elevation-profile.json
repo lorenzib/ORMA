@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-sautodoz-from-haut-de-caux",
+  "distanceKm": 12.3,
+  "ascentM": 663,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1145
+    },
+    {
+      "km": 0.9,
+      "elev": 1210
+    },
+    {
+      "km": 1.9,
+      "elev": 1286
+    },
+    {
+      "km": 2.8,
+      "elev": 1366
+    },
+    {
+      "km": 3.7,
+      "elev": 1451
+    },
+    {
+      "km": 4.7,
+      "elev": 1612
+    },
+    {
+      "km": 5.6,
+      "elev": 1711
+    },
+    {
+      "km": 6.1,
+      "elev": 1785
+    },
+    {
+      "km": 6.4,
+      "elev": 1748
+    },
+    {
+      "km": 7.3,
+      "elev": 1657
+    },
+    {
+      "km": 8.2,
+      "elev": 1490
+    },
+    {
+      "km": 9.2,
+      "elev": 1384
+    },
+    {
+      "km": 10.1,
+      "elev": 1306
+    },
+    {
+      "km": 11,
+      "elev": 1251
+    },
+    {
+      "km": 12,
+      "elev": 1184
+    },
+    {
+      "km": 12.3,
+      "elev": 1145
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-lac-bleu-from-arolla",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 504,
+    "highestPointM": 2144,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 46.025782,
+    "lng": 7.481177,
+    "label": "Arolla, Evolène, on waymarked path 6"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The bridges are taken down for the winter, from late November to the end of May: don’t set out then.",
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 6 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac Bleu from Arolla": "Da Arolla al Lac Bleu",
+    "Arolla, Evolène, on waymarked path 6": "Arolla, Evolène, sul sentiero 6",
+    "The bridges are taken down for the winter, from late November to the end of May: don’t set out then.": "I ponti vengono smontati per l’inverno, da fine novembre a fine maggio: in quel periodo non partire.",
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.": "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "About 6 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 6 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane."
+  }
+}

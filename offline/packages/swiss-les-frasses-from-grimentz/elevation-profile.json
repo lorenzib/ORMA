@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-les-frasses-from-grimentz",
+  "distanceKm": 10.6,
+  "ascentM": 351,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1548
+    },
+    {
+      "km": 0.8,
+      "elev": 1462
+    },
+    {
+      "km": 1.6,
+      "elev": 1411
+    },
+    {
+      "km": 2.4,
+      "elev": 1388
+    },
+    {
+      "km": 3.2,
+      "elev": 1381
+    },
+    {
+      "km": 4.1,
+      "elev": 1320
+    },
+    {
+      "km": 4.9,
+      "elev": 1313
+    },
+    {
+      "km": 5.3,
+      "elev": 1235
+    },
+    {
+      "km": 5.5,
+      "elev": 1253
+    },
+    {
+      "km": 6.3,
+      "elev": 1315
+    },
+    {
+      "km": 7.1,
+      "elev": 1373
+    },
+    {
+      "km": 7.9,
+      "elev": 1392
+    },
+    {
+      "km": 8.7,
+      "elev": 1396
+    },
+    {
+      "km": 9.6,
+      "elev": 1436
+    },
+    {
+      "km": 10.4,
+      "elev": 1541
+    },
+    {
+      "km": 10.6,
+      "elev": 1548
+    }
+  ]
+}
