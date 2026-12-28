@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Gragnola, where the waymarked path starts": "Gragnola, dove parte il sentiero segnato",
-  "Route map of Gragnola to Equi Terme: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gragnola a Equi Terme: il tracciato e la salita, disegnati da ORMA",
+  "A castle on a wooded hill in front of steep, bare mountains": "Un castello su una collina boscosa davanti a montagne ripide e spoglie",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Gragnola. The waymarked path starts here: follow its red and white waymarks.": "Parti da Gragnola. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path to Equi Terme. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Equi Terme. Torna per la stessa via.",
   "The waymarked path waymarks from Gragnola; Equi Terme; back the same way.": "Segnavia del sentiero segnato da Gragnola; Equi Terme; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Castel dell’Aquila above Gragnola, near the walk": "Il Castel dell’Aquila sopra Gragnola, vicino al percorso"
 });

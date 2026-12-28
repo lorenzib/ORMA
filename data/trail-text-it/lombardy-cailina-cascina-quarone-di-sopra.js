@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cailina, Villa Carcina, where waymarked path 9 starts": "Cailina, Villa Carcina, dove parte il sentiero 9",
   "Route map of Cascina Quarone di Sopra from Cailina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cailina alla Cascina Quarone di Sopra: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
-  "Start at Cailina (Villa Carcina), at about 240 m. The red and white signs for waymarked path 9 start here.": "Parti da Cailina (Villa Carcina), a circa 240 m. Qui partono i segnavia bianco-rossi del sentiero 9.",
+  "Start at Cailina (Villa Carcina), at about 240 m. Waymarked path 9 starts here: look for its waymark, the number 9 on yellow and white stripes.": "Parti da Cailina (Villa Carcina), a circa 240 m. Qui parte il sentiero 9: cerca il suo segnavia, il numero 9 su strisce gialle e bianche.",
   "Follow the signs for waymarked path 9 past Saltone to Cascina Quarone di Sopra. Come back the same way.": "Segui i segnavia del sentiero 9 passando per Saltone fino alla Cascina Quarone di Sopra. Torna per la stessa via.",
   "Waymarked path 9 signs at Cailina; Saltone; Cascina Quarone di Sopra; back the same way.": "Segnavia del sentiero 9 a Cailina; Saltone; Cascina Quarone di Sopra; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

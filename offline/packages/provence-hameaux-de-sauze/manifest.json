@@ -4,7 +4,7 @@
   "name": "Sauze hamlets loop from Sauze",
   "version": "2026.12.13-beta.1",
   "generatedAt": "2026-12-13T17:43:48.293Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 365156,
   "packageBudgetBytes": 5242880,

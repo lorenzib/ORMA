@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Carrodano Inferiore, where path 546C starts": "Carrodano Inferiore, dove parte il sentiero 546C",
-  "Route map of Carrodano Inferiore to Termine di Roverano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carrodano Inferiore al Termine di Roverano: il tracciato e la salita, disegnati da ORMA",
+  "A village with a bell tower on a ridge above autumn woods": "Un paese con un campanile su un crinale sopra i boschi autunnali",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Carrodano Inferiore. Path 546C starts here: follow its red and white waymarks.": "Parti da Carrodano Inferiore. Il sentiero 546C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 546C to Termine di Roverano. Come back the same way.": "Segui i segnavia del sentiero 546C fino al Termine di Roverano. Torna per la stessa via.",
-  "Path 546C waymarks from Carrodano Inferiore; Termine di Roverano; back the same way.": "Segnavia del sentiero 546C da Carrodano Inferiore; Termine di Roverano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Start at Carrodano Inferiore. Path 546C starts here. It is not waymarked: follow the line on the map.": "Parti da Carrodano Inferiore. Il sentiero 546C parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 546C on the map to Termine di Roverano. Come back the same way.": "Segui sulla mappa il sentiero 546C fino al Termine di Roverano. Torna per la stessa via.",
+  "Path 546C from Carrodano Inferiore; Termine di Roverano; back the same way.": "Sentiero 546C da Carrodano Inferiore; Termine di Roverano; ritorno per la stessa via.",
+  "Carrodano seen across the valley, near the walk": "Carrodano vista da oltre la valle, vicino al percorso"
 });

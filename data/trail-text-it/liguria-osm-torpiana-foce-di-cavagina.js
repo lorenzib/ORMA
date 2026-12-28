@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Torpiana, where path 131 starts": "Torpiana, dove parte il sentiero 131",
-  "Route map of Torpiana to Foce di Cavagina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Torpiana alla Foce di Cavagina: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses and a bell tower on a terraced slope, with wooded hills behind": "Case di pietra e un campanile su un pendio terrazzato, con colline boscose dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Torpiana. Path 131 starts here: follow its red and white waymarks.": "Parti da Torpiana. Il sentiero 131 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 131 to Foce di Cavagina. Come back the same way.": "Segui i segnavia del sentiero 131 fino alla Foce di Cavagina. Torna per la stessa via.",
   "Path 131 waymarks from Torpiana; Foce di Cavagina; back the same way.": "Segnavia del sentiero 131 da Torpiana; Foce di Cavagina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Torpiana, near the walk": "Torpiana, vicino al percorso"
 });

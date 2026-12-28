@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Vezzola, where path 135C starts": "Vezzola, dove parte il sentiero 135C",
   "Route map of Vezzola to La Debbia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vezzola a La Debbia: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Vezzola. Path 135C starts here: follow its red and white waymarks.": "Parti da Vezzola. Il sentiero 135C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 135C to La Debbia. Come back the same way.": "Segui i segnavia del sentiero 135C fino a La Debbia. Torna per la stessa via.",
-  "Path 135C waymarks from Vezzola; La Debbia; back the same way.": "Segnavia del sentiero 135C da Vezzola; La Debbia; ritorno per la stessa via.",
+  "Start at Vezzola. Path 135C starts here. It is not waymarked: follow the line on the map.": "Parti da Vezzola. Il sentiero 135C parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 135C on the map to La Debbia. Come back the same way.": "Segui sulla mappa il sentiero 135C fino a La Debbia. Torna per la stessa via.",
+  "Path 135C from Vezzola; La Debbia; back the same way.": "Sentiero 135C da Vezzola; La Debbia; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

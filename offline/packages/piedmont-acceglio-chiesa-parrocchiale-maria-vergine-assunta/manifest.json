@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-acceglio-chiesa-parrocchiale-maria-vergine-assunta",
   "name": "Grange Serri Soprano from Acceglio",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.296Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.493Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 402910,
+  "packageBytes": 403438,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.47158,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Grange Serri Soprano from Acceglio safety information",
       "url": "safety.json",
-      "bytes": 1712,
-      "sha256": "55711bd33feae81d3ad60e3a59924145bc90ab0ac641fbebf0b1342dbe90027e"
+      "bytes": 2240,
+      "sha256": "8e34004e3cc59fb6c0c77381661ad2f4425da7da2aba40f7962e831d523e460c"
     }
   ]
 }

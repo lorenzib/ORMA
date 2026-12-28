@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Caneso, where path 827B starts": "Caneso, dove parte il sentiero 827B",
   "Route map of Caneso to Monte Orocco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caneso al Monte Orocco: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Caneso. Path 827B starts here: follow its red and white waymarks.": "Parti da Caneso. Il sentiero 827B parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 827B to Monte Orocco. Come back the same way.": "Segui i segnavia del sentiero 827B fino al Monte Orocco. Torna per la stessa via.",
-  "Path 827B waymarks from Caneso; Monte Orocco; back the same way.": "Segnavia del sentiero 827B da Caneso; Monte Orocco; ritorno per la stessa via.",
+  "Start at Caneso. Path 827B starts here. It is not waymarked: follow the line on the map.": "Parti da Caneso. Il sentiero 827B parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 827B on the map to Monte Orocco. Come back the same way.": "Segui sulla mappa il sentiero 827B fino al Monte Orocco. Torna per la stessa via.",
+  "Path 827B from Caneso; Monte Orocco; back the same way.": "Sentiero 827B da Caneso; Monte Orocco; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Roccaccia, Bagno di Romagna, where the waymarked path starts": "Roccaccia, Bagno di Romagna, dove parte il sentiero segnato",
-  "Route map of Poggio Pian delle Riti from Roccaccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roccaccia al Poggio Pian delle Riti: il tracciato e la salita, disegnati da ORMA",
+  "A calm green pool in a river between wooded banks": "Una pozza verde e calma in un fiume tra rive boscose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Roccaccia (Bagno di Romagna), at about 496 m. The red and white signs for the waymarked path start here.": "Parti da Roccaccia (Bagno di Romagna), a circa 496 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Statua \"Madonna Della Roccaccia\" and Poggio Vitine to Poggio Pian delle Riti. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Statua \"Madonna Della Roccaccia\" e Poggio Vitine fino al Poggio Pian delle Riti. Torna per la stessa via.",
   "The waymarked path signs at Roccaccia; Statua \"Madonna Della Roccaccia\"; Poggio Vitine; Poggio Pian delle Riti; back the same way.": "Segnavia del sentiero segnato a Roccaccia; Statua \"Madonna Della Roccaccia\"; Poggio Vitine; Poggio Pian delle Riti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Savio river in Bagno di Romagna, near the walk": "Il fiume Savio a Bagno di Romagna, vicino al percorso"
 });

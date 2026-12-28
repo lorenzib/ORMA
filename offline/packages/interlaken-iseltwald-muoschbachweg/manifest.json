@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-iseltwald-muoschbachweg",
   "name": "Muoschbachweg from Iseltwald",
-  "version": "2026.12.09-beta.2",
-  "generatedAt": "2026-12-09T04:49:36.814Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.428Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 580128,
+  "packageBytes": 580593,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69913,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Muoschbachweg from Iseltwald safety information",
       "url": "safety.json",
-      "bytes": 2093,
-      "sha256": "76e7d7c0bd02fa9f6b45aa8da6cd3ce73a7ea17e0d5f882b759e9b92d6f8a506"
+      "bytes": 2558,
+      "sha256": "9d1b69e73535b9cc442c5c1159072961e9a23029b7a9682de5e728ffaef41d30"
     }
   ]
 }

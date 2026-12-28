@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "entlebuch-heiligkreuz-farneren-first",
   "name": "From Heiligkreuz over the Farneren to the First and back",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T15:00:43.614Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.452Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 647942,
+  "packageBytes": 648445,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.93064,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "From Heiligkreuz over the Farneren to the First and back safety information",
       "url": "safety.json",
-      "bytes": 2181,
-      "sha256": "e06e0c1c410ddcfecbb30e70059138e7b4c676d9cc8572c181e7a2b09c610eae"
+      "bytes": 2684,
+      "sha256": "8ab7ed766d9a3b2d3e93826a501ca2b9da6aa82e4a4dcb4e618f92a258583e42"
     }
   ]
 }

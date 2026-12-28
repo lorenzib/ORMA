@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-santella-santella-dei-giori",
   "name": "Santella dei Giori from La Santella",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:46.625Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.508Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 483915,
+  "packageBytes": 483895,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66103,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santella dei Giori from La Santella safety information",
       "url": "safety.json",
-      "bytes": 1681,
-      "sha256": "8c614a6dcb2e576839476bbf2412165ccc147ff616ffeebc79fd64d255460634"
+      "bytes": 1661,
+      "sha256": "0ba73bb58bc596a27e5f10f7cc493f449d34f5d180c027662b2e2e8d1d70c0bd"
     }
   ]
 }

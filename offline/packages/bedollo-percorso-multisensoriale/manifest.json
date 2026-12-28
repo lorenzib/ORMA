@@ -4,7 +4,7 @@
   "name": "Multisensory path from Centrale to the Lago delle Buse",
   "version": "2026.12.09-beta.2",
   "generatedAt": "2026-12-09T04:51:39.232Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 785596,
   "packageBudgetBytes": 5242880,

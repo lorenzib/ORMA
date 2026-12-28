@@ -4,7 +4,7 @@
   "name": "The Obersulzbach winter path from the Gasthof Siggen to the Hopffeldboden",
   "version": "2026.12.12-beta.1",
   "generatedAt": "2026-12-12T19:02:51.195Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 340057,
   "packageBudgetBytes": 5242880,

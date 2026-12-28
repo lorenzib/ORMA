@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-chlustalden-from-richisau",
+  "distanceKm": 4.4,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1107
+    },
+    {
+      "km": 0.3,
+      "elev": 1105
+    },
+    {
+      "km": 0.7,
+      "elev": 1171
+    },
+    {
+      "km": 0.8,
+      "elev": 1174
+    },
+    {
+      "km": 1,
+      "elev": 1150
+    },
+    {
+      "km": 1.4,
+      "elev": 1075
+    },
+    {
+      "km": 1.5,
+      "elev": 1058
+    },
+    {
+      "km": 1.7,
+      "elev": 1094
+    },
+    {
+      "km": 2,
+      "elev": 1092
+    },
+    {
+      "km": 2.3,
+      "elev": 1074
+    },
+    {
+      "km": 2.7,
+      "elev": 1092
+    },
+    {
+      "km": 3,
+      "elev": 1075
+    },
+    {
+      "km": 3.4,
+      "elev": 1150
+    },
+    {
+      "km": 3.7,
+      "elev": 1173
+    },
+    {
+      "km": 4,
+      "elev": 1113
+    },
+    {
+      "km": 4.3,
+      "elev": 1106
+    },
+    {
+      "km": 4.4,
+      "elev": 1107
+    }
+  ]
+}

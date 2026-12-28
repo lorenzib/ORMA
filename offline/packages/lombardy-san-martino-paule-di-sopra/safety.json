@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.670904,
     "lng": 10.170029,
-    "label": "San Martino, Sarezzo, where waymarked path 1 starts"
+    "label": "San Martino, Sarezzo, where path 1 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Paule di Sopra from San Martino": "Da San Martino a Paule di Sopra",
-    "San Martino, Sarezzo, where waymarked path 1 starts": "San Martino, Sarezzo, dove parte il sentiero 1",
+    "San Martino, Sarezzo, where path 1 starts": "San Martino, Sarezzo, dove parte il sentiero 1",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

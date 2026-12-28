@@ -134,7 +134,7 @@
   // not the dog, so it does not make a draft a stretch.
   function verdictOf(recommendation){
     if(!recommendation) return null;
-    if((recommendation.hardStops || []).length || recommendation.category === 'not-recommended') return 'beyond';
+    if((recommendation.hardStops || []).length || /^not-recommended/.test(recommendation.category || '')) return 'beyond';
     const costs = (recommendation.cautions || []).filter(item => item
       && Number.isFinite(item.impact) && item.impact < 0
       && !String(item.code || '').startsWith('evidence.'));

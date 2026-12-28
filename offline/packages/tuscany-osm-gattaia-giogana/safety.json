@@ -19,6 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
+    "This path may be closed: OpenStreetMap has listed it as closed since July 2025, with no reason given. Check with the local CAI section before you go.",
     "About 3.0 km of path 356 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
@@ -43,6 +44,7 @@
   "textIt": {
     "Gattaia to Giogana": "Da Gattaia a Giogana",
     "Gattaia, where path 356 starts": "Gattaia, dove parte il sentiero 356",
+    "This path may be closed: OpenStreetMap has listed it as closed since July 2025, with no reason given. Check with the local CAI section before you go.": "Questo sentiero potrebbe essere chiuso: OpenStreetMap lo indica come chiuso da luglio 2025, senza spiegare il motivo. Chiedi alla sezione CAI locale prima di partire.",
     "About 3.0 km of path 356 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,0 km del sentiero 356 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
     "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }

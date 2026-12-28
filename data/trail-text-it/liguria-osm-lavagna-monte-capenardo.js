@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 2,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Lavagna, where path 401 starts": "Lavagna, dove parte il sentiero 401",
-  "Route map of Lavagna to Monte Capenardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lavagna al Monte Capenardo: il tracciato e la salita, disegnati da ORMA",
+  "Olive trees and woods above a coastal town, with a headland across the sea": "Ulivi e boschi sopra una città costiera, con un promontorio oltre il mare",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Lavagna. Path 401 starts here: follow its red and white waymarks.": "Parti da Lavagna. Il sentiero 401 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Lavagna. Path 401 starts here: look for its waymark, a red circle.": "Parti da Lavagna. Il sentiero 401 parte da qui: cerca il suo segnavia, un cerchio rosso.",
   "Follow the waymarks of path 401 to Monte Capenardo. Come back the same way.": "Segui i segnavia del sentiero 401 fino al Monte Capenardo. Torna per la stessa via.",
   "Path 401 waymarks from Lavagna; Monte Capenardo; back the same way.": "Segnavia del sentiero 401 da Lavagna; Monte Capenardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lavagna, Chiavari and the Portofino headland seen from Santa Giulia, near the walk": "Lavagna, Chiavari e il promontorio di Portofino visti da Santa Giulia, vicino al percorso"
 });

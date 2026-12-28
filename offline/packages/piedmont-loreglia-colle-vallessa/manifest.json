@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-loreglia-colle-vallessa",
   "name": "Colle Vallessa from Loreglia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:49:34.446Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.521Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 420725,
+  "packageBytes": 421363,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90184,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle Vallessa from Loreglia safety information",
       "url": "safety.json",
-      "bytes": 1941,
-      "sha256": "1e67baa76aa87ba35c2ed53b7605c01f3abfa76963abc4d8394f1e638600131d"
+      "bytes": 2579,
+      "sha256": "876ee2d29ac1b8267fe41ce1a99c059c98277b56f68f892b2d7578c3650bcc01"
     }
   ]
 }

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Passo dei Giovi, where path 211C starts": "Passo dei Giovi, dove parte il sentiero 211C",
   "A lake between wooded hills": "Un lago tra colline boscose",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Passo dei Giovi. Path 211C starts here: follow its red and white waymarks.": "Parti dal Passo dei Giovi. Il sentiero 211C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Passo dei Giovi. Path 211C starts here: look for its waymark, three yellow dots in a triangle.": "Parti dal Passo dei Giovi. Il sentiero 211C parte da qui: cerca il suo segnavia, tre cerchi gialli disposti a triangolo.",
   "Follow the waymarks of path 211C to Pendici ovest del Bric Montaldo. Come back the same way.": "Segui i segnavia del sentiero 211C fino a Pendici ovest del Bric Montaldo. Torna per la stessa via.",
   "Path 211C waymarks from Passo dei Giovi; Pendici ovest del Bric Montaldo; back the same way.": "Segnavia del sentiero 211C dal Passo dei Giovi; Pendici ovest del Bric Montaldo; ritorno per la stessa via.",
   "Lago della Busalletta, near the walk": "Il lago della Busalletta, vicino al percorso"

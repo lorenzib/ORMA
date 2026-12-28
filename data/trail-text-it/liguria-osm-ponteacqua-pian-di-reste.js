@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Ponteacqua, where path 222 starts": "Ponteacqua, dove parte il sentiero 222",
   "Houses scattered on a green wooded hillside, with bright spring trees in front.": "Case sparse su un versante verde e boscoso, con alberi primaverili in primo piano.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Ponteacqua. Path 222 starts here: follow its red and white waymarks.": "Parti da Ponteacqua. Il sentiero 222 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Ponteacqua. Path 222 starts here: look for its waymark, a red T and two red dots.": "Parti da Ponteacqua. Il sentiero 222 parte da qui: cerca il suo segnavia, una T rossa e due cerchi rossi.",
   "Follow the waymarks of path 222 to Pian di Reste. Come back the same way.": "Segui i segnavia del sentiero 222 fino al Pian di Reste. Torna per la stessa via.",
   "Path 222 waymarks from Ponteacqua; Pian di Reste; back the same way.": "Segnavia del sentiero 222 da Ponteacqua; Pian di Reste; ritorno per la stessa via.",
   "The hamlet of Paveto among the hills of Mignanego, near the walk": "La frazione di Paveto tra le colline di Mignanego, vicino al percorso"

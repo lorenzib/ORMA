@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Marradi, where path 519 starts": "Marradi, dove parte il sentiero 519",
-  "Route map of Marradi to Cà Mondera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Marradi a Cà Mondera: il tracciato e la salita, disegnati da ORMA",
+  "A river passing under a bridge between old houses, with wooded hills behind": "Un fiume che passa sotto un ponte tra vecchie case, con colline boscose dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Marradi. Path 519 starts here: follow its red and white waymarks.": "Parti da Marradi. Il sentiero 519 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 519 to Cà Mondera. Come back the same way.": "Segui i segnavia del sentiero 519 fino a Cà Mondera. Torna per la stessa via.",
   "Path 519 waymarks from Marradi; Cà Mondera; back the same way.": "Segnavia del sentiero 519 da Marradi; Cà Mondera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Marradi and the Lamone river, near the walk": "Marradi e il fiume Lamone, vicino al percorso"
 });

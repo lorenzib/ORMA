@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.4 km of path 113 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,4 km del sentiero 113 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Dolcina Alta, where path 113 starts": "Dolcina Alta, dove parte il sentiero 113",
-  "Route map of Dolcina Alta to Costa Secca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dolcina Alta alla Costa Secca: il tracciato e la salita, disegnati da ORMA",
+  "Large rocks and tall trees beside a leaf-covered path": "Grandi rocce e alti alberi accanto a un sentiero coperto di foglie",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Dolcina Alta. Path 113 starts here: follow its red and white waymarks.": "Parti da Dolcina Alta. Il sentiero 113 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 113 to Costa Secca. Come back the same way.": "Segui i segnavia del sentiero 113 fino alla Costa Secca. Torna per la stessa via.",
-  "Path 113 waymarks from Dolcina Alta; Costa Secca; back the same way.": "Segnavia del sentiero 113 da Dolcina Alta; Costa Secca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Start at Dolcina Alta. Path 113 starts here. It is not waymarked: follow the line on the map.": "Parti da Dolcina Alta. Il sentiero 113 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 113 on the map to Costa Secca. Come back the same way.": "Segui sulla mappa il sentiero 113 fino alla Costa Secca. Torna per la stessa via.",
+  "Path 113 from Dolcina Alta; Costa Secca; back the same way.": "Sentiero 113 da Dolcina Alta; Costa Secca; ritorno per la stessa via.",
+  "Pietre Strette in the Portofino park, near the walk": "Pietre Strette nel parco di Portofino, vicino al percorso"
 });

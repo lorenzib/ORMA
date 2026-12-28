@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-martino-paule-di-sopra",
   "name": "Paule di Sopra from San Martino",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:46.672Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.513Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 301931,
+  "packageBytes": 301911,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66731,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Paule di Sopra from San Martino safety information",
       "url": "safety.json",
-      "bytes": 1586,
-      "sha256": "99b793731497fa9ac93c816a64ecff879fd326bdd7db0c7c3057bd630ca93cb6"
+      "bytes": 1566,
+      "sha256": "abb4cdb205b7103ff9db4209d47bc00b0919c0ea441466df2e11e7a220374072"
     }
   ]
 }

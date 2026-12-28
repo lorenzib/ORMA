@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tavernole-sul-mella-monte-pergua",
   "name": "Monte Pergua from Tavernole sul Mella",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:46.457Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.500Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 869942,
+  "packageBytes": 869922,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Pergua from Tavernole sul Mella safety information",
       "url": "safety.json",
-      "bytes": 1995,
-      "sha256": "3866aeffe8676520fe9bdcff5793c675e4280288ded6dbb09f28d49ffa1bf123"
+      "bytes": 1975,
+      "sha256": "a25e92f0e89043815f89dd06e4ed772e64d93d61f4ac8f28fd1f694782ec0dfe"
     }
   ]
 }

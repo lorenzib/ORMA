@@ -4,7 +4,7 @@
   "name": "Molinaccio loop",
   "version": "2026.12.27-beta.3",
   "generatedAt": "2026-12-27T17:50:23.402Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 586821,
   "packageBudgetBytes": 5242880,

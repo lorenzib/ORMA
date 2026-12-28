@@ -40,6 +40,7 @@ const ormaIcons = require('../orma-icons.js');
 const seasonWords = require('../trail-season-words.js');
 const alongTheWay = require('../trail-along-the-way.js');
 const readerVoice = require('../trail-reader-voice.js');
+const { plainTable } = require('./plain-wording.js');
 
 const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'trails');
@@ -172,6 +173,7 @@ function fullTrailPage(staticHtml, slug, t, lang = 'en', app = APP_TRAIL_PAGE(la
 const IT_DIR = 'it';
 let LANG = 'en';
 let TRAIL_TEXT = null;
+let TRAIL_PLAIN = null;
 let PHRASES_IT = null;
 const TRAIL_TEXT_CACHE = new Map();
 const hasOwn = (object, key) => !!object && Object.prototype.hasOwnProperty.call(object, key);
@@ -241,7 +243,10 @@ function italianEuphony(text) {
 
 /** A trail's own text in the page's language, English when not translated. */
 function tr(text) {
-  if (LANG !== 'it' || typeof text !== 'string') return text;
+  if (typeof text !== 'string') return text;
+  // The plain wording (data/trail-plain) wins, as in i18n.js trailText.
+  if (TRAIL_PLAIN && hasOwn(TRAIL_PLAIN[LANG], text)) return TRAIL_PLAIN[LANG][text];
+  if (LANG !== 'it') return text;
   return (hasOwn(TRAIL_TEXT, text) && TRAIL_TEXT[text]) || text;
 }
 
@@ -310,6 +315,7 @@ function sentencesOf(text) {
  * same place; when the two do not line up sentence for sentence, English.
  */
 function trStripped(original, stripped) {
+  if (TRAIL_PLAIN && hasOwn(TRAIL_PLAIN[LANG], original)) return TRAIL_PLAIN[LANG][original];
   if (LANG !== 'it') return stripped;
   const direct = tr(stripped);
   if (direct !== stripped || original === stripped) return direct;
@@ -617,7 +623,7 @@ function directionsSection(t) {
     ]),
   ];
   const split = routeGuidanceSources.splitSources(given);
-  const lines = split.lines.map(([label, text], index) => [label, trStripped(given[index][1], text)]);
+  const lines = split.lines.map(([label, text], index) => [label, trStripped(given[index][1], text)]).filter(([, text]) => text);
   // Styled here rather than in the page head, so only the pages that have
   // steps carry the rules for them.
   const steps = stepped
@@ -633,6 +639,18 @@ function directionsSection(t) {
     // takes the bold instead (trail-blueprint.js does the same in the app).
     ? `<p><b>Start</b>${escapeHtml(text.slice(5))}</p>`
     : `<p><b>${escapeHtml(guidanceLabelText(label))}:</b> ${escapeHtml(text)}</p>`).join('\n    ')}${steps}`;
+}
+
+const ABOUT_ROWS_STYLE = '<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>';
+
+/** The lead or muzzle rule as the first dog row (data/trail-lead-lines.json). */
+function leadRuleRow(t) {
+  return t.leadRule ? `<li>${ormaIcons.print('lead')}<span><b>${escapeHtml(L(t.leadRule.title))}</b> ${escapeHtml(L(t.leadRule.text))}</span></li>` : '';
+}
+
+/** The same row on a walk that has no written guide yet. */
+function leadRuleHtml(t) {
+  return t.leadRule ? `\n  ${ABOUT_ROWS_STYLE}<h3>${L('Important for your dog')}</h3>\n  <ul class="sp-about-rows">${leadRuleRow(t)}</ul>` : '';
 }
 
 /**
@@ -651,11 +669,11 @@ function aboutHtml(t) {
   // then the route's own rows. Snow and ice lines are in "When to go".
   const dogLines = alongTheWay.lines(t, t.about.dog || [], { words: tr, num, phrase: L });
   const placed = dogLines.some(row => row.ranges);
-  const dogRows = dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
+  const dogRows = leadRuleRow(t) + dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
     + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmShort(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
   const routeRows = (t.about.rows || []).map(li).join('');
   const section = (title, items) => (items ? `\n  <h3>${L(title)}</h3>\n  <ul class="sp-about-rows">${items}</ul>` : '');
-  return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
+  return `${ABOUT_ROWS_STYLE}\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
     + section(placed ? 'For your dog, along the way' : 'Important for your dog', dogRows)
     + section('Route details', routeRows);
 }
@@ -677,7 +695,7 @@ function walkStepsSection(t) {
   else if (guidance) {
     const given = [['Route', guidance.sequence], ['Turns', guidance.switches]].filter(([, text]) => String(text || '').trim());
     const split = routeGuidanceSources.splitSources(given);
-    steps = split.lines.map(([, text], index) => escapeHtml(trStripped(given[index][1], text)));
+    steps = split.lines.map(([, text], index) => escapeHtml(trStripped(given[index][1], text))).filter(Boolean);
   } else {
     const written = routeRefs.writtenDirections(t);
     if (written.written) steps = [escapeHtml(tr(written.text))];
@@ -1077,7 +1095,12 @@ function nearbySection(t, slug, all) {
  * (it/trails/<slug>.html).
  */
 function trailPage(t, slug, all, lang = 'en') {
-  return inLanguage(lang, t && t.id, () => renderTrailPage(t, slug, all));
+  TRAIL_PLAIN = t ? plainTable(t) : null;
+  try {
+    return inLanguage(lang, t && t.id, () => renderTrailPage(t, slug, all));
+  } finally {
+    TRAIL_PLAIN = null;
+  }
 }
 
 // A page in the site root that the trail page links to. From it/trails/ the
@@ -1297,7 +1320,7 @@ function renderTrailPage(t, slug, all) {
   // huts and notes. The month grid and the route-view switch need this page's
   // own styles, so they stay out; the app draws both once it loads.
   PREFILL.set(`${LANG}:${slug}`, [
-    t.about ? aboutHtml(t) : paragraphs(pageDesc),
+    t.about ? aboutHtml(t) : paragraphs(pageDesc) + leadRuleHtml(t),
     startHtml, directionsHtml, waterHtml, rifugiHtml, tipsHtml,
   ].filter(Boolean).join('\n'));
   const nearbyHtml = nearbySection(t, slug, all);
@@ -1432,7 +1455,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
 <div class="wrap sp-hero">
   <div class="sp-breadcrumb"><a href="${sitePageHref('browse-trails.html')}">${L('Trails')}</a> › ${escapeHtml(regionLabel)} › ${escapeHtml(t.valley || t.area)}</div>
   <h1>${escapeHtml(nm(t))}</h1>
-  ${t.nameGloss ? `<p class="sp-gloss">${escapeHtml(tr(t.nameGloss))}</p>` : ''}
+  ${tr(t.nameGloss) ? `<p class="sp-gloss">${escapeHtml(tr(t.nameGloss))}</p>` : ''}
   <div class="sp-badges">
     ${seasonTagsHtml(t)}
     <span class="dp-badge dp-badge--${t.safetyLevel}"><span data-dp-icon="${t.safetyLevel === 'low-risk' ? 'verified' : 'warning'}" data-dp-icon-size="13" aria-hidden="true"></span><span>${displaySafetyLabel(t)}</span></span>
@@ -1443,7 +1466,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
   ${openChairlift ? `<p class="sp-lift-warning">${L('<strong>This route depends on an open chairlift{lift}.</strong> A dog that is not used to one can panic and fall, which can be fatal. ORMA recommends it only for a dog of 8 kg or under that rides calmly held on a lap, harnessed and on a lead; for every other dog it is graded as not recommended.', { lift: t.liftAccess.name ? ` (${escapeHtml(t.liftAccess.name)})` : '' })}</p>` : ''}
   ${t.imageIcon ? `<figure class="sp-photo">${photoHtml(t)}${photoCreditHtml(t)}</figure>` : routeHtml}
   ${!t.imageIcon && t.imagePlaceholder ? `<p class="sp-src" style="display:flex;align-items:center;gap:8px;margin:-6px 0 14px;"><img src="${up}logo.svg" alt="" width="22" height="22" style="flex:none;"> ${L('We\'re working on adding photos of this trail.')}</p>` : ''}
-  ${t.about ? aboutHtml(t) : paragraphs(pageDesc)}
+  ${t.about ? aboutHtml(t) : paragraphs(pageDesc) + leadRuleHtml(t)}
 
   ${facts}
 
@@ -1565,7 +1588,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261214-2"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261227-1"></script>
 </body>
 </html>
 `;

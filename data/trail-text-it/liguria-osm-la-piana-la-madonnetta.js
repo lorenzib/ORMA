@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 130 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 130 m): lì tieni il cane al guinzaglio corto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "La Piana, where path 630C starts": "La Piana, dove parte il sentiero 630C",
-  "Route map of La Piana to La Madonnetta: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Piana a La Madonnetta: il tracciato e la salita, disegnati da ORMA",
+  "A village with a bell tower below a wooded hill": "Un paese con un campanile sotto una collina boscosa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at La Piana. Path 630C starts here: follow its red and white waymarks.": "Parti da La Piana. Il sentiero 630C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 630C to La Madonnetta. Come back the same way.": "Segui i segnavia del sentiero 630C fino a La Madonnetta. Torna per la stessa via.",
-  "Path 630C waymarks from La Piana; La Madonnetta; back the same way.": "Segnavia del sentiero 630C da La Piana; La Madonnetta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Start at La Piana. Path 630C starts here. It is not waymarked: follow the line on the map.": "Parti da La Piana. Il sentiero 630C parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 630C on the map to La Madonnetta. Come back the same way.": "Segui sulla mappa il sentiero 630C fino a La Madonnetta. Torna per la stessa via.",
+  "Path 630C from La Piana; La Madonnetta; back the same way.": "Sentiero 630C da La Piana; La Madonnetta; ritorno per la stessa via.",
+  "Carrodano, near the walk": "Carrodano, vicino al percorso"
 });

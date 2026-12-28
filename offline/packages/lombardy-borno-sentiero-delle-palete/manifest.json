@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-borno-sentiero-delle-palete",
   "name": "Sentiero delle Palete",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:06:17.836Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.466Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 908109,
+  "packageBytes": 908081,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94365,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero delle Palete safety information",
       "url": "safety.json",
-      "bytes": 2136,
-      "sha256": "0338c5463c302fa6617b98fa166ddec203034ec35442c066a35b0d51059e581b"
+      "bytes": 2108,
+      "sha256": "86c3c42823562e77b8186bf627843b3655d632f40fbab9f925408a8d1b4cc593"
     }
   ]
 }

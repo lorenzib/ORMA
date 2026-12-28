@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi",
   "Mountain path": "Sentiero di montagna",
   "The Col des Portes on the D10 (Vauvenargues), the route’s start": "Il Col des Portes sulla D10 (Vauvenargues), la partenza del percorso",
-  "Route map of Garagaï de Cagoloup from the Col des Portes: its line and its climb, drawn by ORMA": "Mappa del percorso Garagaï de Cagoloup dal Col des Portes: il tracciato e la salita, disegnati da ORMA",
+  "A pale limestone mountain lit by the sun above low, scrubby hills": "Una montagna di calcare chiaro illuminata dal sole sopra basse colline di macchia",
   "Little shade: about a third of the path is under trees, the rest is open.": "Poca ombra: circa un terzo del sentiero è sotto gli alberi, il resto è aperto.",
   "Start at the Col des Portes on the D10 above Vauvenargues, where the red waymarks of the route begin.": "Parti dal Col des Portes sulla D10 sopra Vauvenargues, dove iniziano i segnavia rossi del percorso.",
   "From the Col des Portes, leave the D10 and follow the red waymarks up a mountain path. The path is the whole route: after about 2 km and some 350 m of climbing it reaches the Garagaï de Cagoloup, the end of the waymarked route. Turn round there and come back down the same path to the col.": "Dal Col des Portes lascia la D10 e segui i segnavia rossi su per un sentiero di montagna. Il sentiero è tutto il percorso: dopo circa 2 km e circa 350 m di salita arriva al Garagaï de Cagoloup, la fine del percorso segnato. Lì torna indietro e scendi per lo stesso sentiero fino al colle.",
   "Red waymarks from the Col des Portes up the mountain path; about 2 km to the Garagaï de Cagoloup; back down the same path.": "Segnavia rossi dal Col des Portes su per il sentiero di montagna; circa 2 km fino al Garagaï de Cagoloup; ritorno per lo stesso sentiero.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montagne Sainte-Victoire, near the walk": "La Montagne Sainte-Victoire, vicino al percorso"
 });

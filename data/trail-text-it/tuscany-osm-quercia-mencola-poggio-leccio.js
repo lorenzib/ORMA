@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.4 km of path 608B is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,4 km del sentiero 608B sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Quercia Mencola, where path 608B starts": "Quercia Mencola, dove parte il sentiero 608B",
-  "Route map of Quercia Mencola to Poggio Leccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quercia Mencola al Poggio Leccio: il tracciato e la salita, disegnati da ORMA",
+  "A dirt lane through a wood of tall bare trees": "Una stradina sterrata in un bosco di alti alberi spogli",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Quercia Mencola. Path 608B starts here: follow its red and white waymarks.": "Parti da Quercia Mencola. Il sentiero 608B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 608B to Poggio Leccio. Come back the same way.": "Segui i segnavia del sentiero 608B fino al Poggio Leccio. Torna per la stessa via.",
   "Path 608B waymarks from Quercia Mencola; Poggio Leccio; back the same way.": "Segnavia del sentiero 608B da Quercia Mencola; Poggio Leccio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Via di Volmiano at Quercia Mencola, near the walk": "La Via di Volmiano a Quercia Mencola, vicino al percorso"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-arosa-and-ochsenalp-loop",
+  "distanceKm": 14.5,
+  "ascentM": 522,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1742
+    },
+    {
+      "km": 1.1,
+      "elev": 1808
+    },
+    {
+      "km": 2.2,
+      "elev": 1899
+    },
+    {
+      "km": 3.3,
+      "elev": 1951
+    },
+    {
+      "km": 4.4,
+      "elev": 2000
+    },
+    {
+      "km": 5.5,
+      "elev": 1980
+    },
+    {
+      "km": 6.6,
+      "elev": 1972
+    },
+    {
+      "km": 7.5,
+      "elev": 1959
+    },
+    {
+      "km": 8.6,
+      "elev": 2059
+    },
+    {
+      "km": 9.7,
+      "elev": 2108
+    },
+    {
+      "km": 10.1,
+      "elev": 2135
+    },
+    {
+      "km": 10.9,
+      "elev": 2094
+    },
+    {
+      "km": 11.9,
+      "elev": 2022
+    },
+    {
+      "km": 13,
+      "elev": 1901
+    },
+    {
+      "km": 14.1,
+      "elev": 1788
+    },
+    {
+      "km": 14.5,
+      "elev": 1742
+    }
+  ]
+}

@@ -243,7 +243,9 @@ function initTrailReports(map, trail){
       const photo = photos[currentIndex];
       image.src = photo.image;
       image.alt = photoAlt(photo);
-      caption.innerHTML = photoCaptionHtml(photo);
+      // The main picture's caption is written by trail.js, links included.
+      if (photo.captionNode) caption.replaceChildren(...photo.captionNode.cloneNode(true).childNodes);
+      else caption.innerHTML = photoCaptionHtml(photo);
       count.textContent = tx('{current} of {total}', { current:currentIndex + 1, total:photos.length });
       previous.hidden = photos.length < 2;
       next.hidden = photos.length < 2;
@@ -341,6 +343,40 @@ function initTrailReports(map, trail){
     tile.after(button);
   }
 
+  // The main picture first, then every other photo of the walk: two small ones
+  // beside it on a wide screen, a count on it on a phone. Any of them opens
+  // the viewer on that photo.
+  function paintGallery(others){
+    const tile = document.querySelector('.tl-phototile');
+    const hero = document.getElementById('tdHeroPhoto');
+    const provenance = window.DoloPawsPhotoProvenance;
+    const old = document.querySelector('.tl-thumbs');
+    if (old) old.remove();
+    window.ORMATrailGallery = null;
+    if (!tile || !hero || !hero.getAttribute('src') || !provenance || provenance.needsPhoto(trail)) return false;
+    const credit = document.getElementById('tdHeroCreditText');
+    const main = { image:hero.getAttribute('src'), alt:trail.imageAlt, status:'approved', captionNode:credit };
+    const all = [main].concat(others);
+    window.ORMATrailGallery = { open(index, opener){
+      if (all.length < 2) return false;
+      openPhotoCarousel(all, index, opener);
+      return true;
+    } };
+    if (!others.length) return true;
+    const thumbs = document.createElement('div');
+    thumbs.className = 'tl-thumbs';
+    thumbs.innerHTML = others.slice(0, 2).map((photo, index) => {
+      const more = index === 1 && others.length > 2 ? `<span class="tl-thumb-more" aria-hidden="true">+${others.length - 2}</span>` : '';
+      return `<button type="button" class="tl-thumb" data-photo-index="${index + 1}" aria-label="${tx('Open photo {current} of {total}: {caption}', { current:index + 2, total:all.length, caption:trEsc(photoCaption(photo)) })}"><img src="${trEsc(photo.image)}" alt="" loading="lazy" decoding="async">${more}</button>`;
+    }).join('') + `<span class="tl-thumb-count" aria-hidden="true">+${others.length}</span>`;
+    thumbs.querySelectorAll('[data-photo-index]').forEach(button => {
+      button.addEventListener('click', () => openPhotoCarousel(all, Number(button.dataset.photoIndex), button));
+    });
+    const after = tile.parentNode.querySelector('.tl-photo-credit') || tile;
+    after.after(thumbs);
+    return true;
+  }
+
   function renderPhotos(photos){
     if (!photosListEl) return;
     const visible = editorialPhotos.concat(licensedPhotos, photos.filter(photo =>
@@ -356,25 +392,30 @@ function initTrailReports(map, trail){
         const aDate = reviewDate(a), bDate = reviewDate(b);
         return (bDate ? bDate.getTime() : 0) - (aDate ? aDate.getTime() : 0);
       });
-    updatePhotoStripControls(visible.length);
+    // The photos ORMA shows sit with the main picture on the map (owner,
+    // 27 Dec 2026); Reviews keeps the ones walkers shared. Without the picture
+    // tile (the app) they stay here.
+    const onCard = paintGallery(visible);
+    const shared = onCard ? visible.filter(photo => !photo.isEditorial && !photo.isLicensed) : visible;
+    updatePhotoStripControls(shared.length);
     paintFirstPhoto(visible.length === 0);
-    if (!visible.length){
+    if (!shared.length){
       // Photos and reviews share one card (owner, 10 Dec): with no photos the
       // strip is simply left out; "Add a photo" sits in the card's header.
       photosListEl.innerHTML = '';
       return;
     }
-    photosListEl.innerHTML = visible.map((photo, index) => {
+    photosListEl.innerHTML = shared.map((photo, index) => {
       const caption = trEsc(photoCaption(photo));
       return `<figure class="community-photo">
-        <button type="button" class="community-photo__open" data-photo-index="${index}" aria-label="${tx('Open photo {current} of {total}: {caption}', { current:index + 1, total:visible.length, caption })}">
+        <button type="button" class="community-photo__open" data-photo-index="${index}" aria-label="${tx('Open photo {current} of {total}: {caption}', { current:index + 1, total:shared.length, caption })}">
           <img src="${trEsc(photo.image)}" alt="${trEsc(photoAlt(photo))}" loading="lazy" decoding="async">
         </button>${photo.isLicensed ? `
         <figcaption class="community-photo__credit">${trEsc(`${photo.creator} · ${photo.licence}`)}</figcaption>` : ''}
       </figure>`;
     }).join('');
     photosListEl.querySelectorAll('[data-photo-index]').forEach(button => {
-      button.addEventListener('click', () => openPhotoCarousel(visible, Number(button.dataset.photoIndex), button));
+      button.addEventListener('click', () => openPhotoCarousel(shared, Number(button.dataset.photoIndex), button));
     });
   }
 

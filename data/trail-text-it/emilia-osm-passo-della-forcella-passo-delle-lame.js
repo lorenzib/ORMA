@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 6.8 km of path AV32 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 6,8 km del sentiero AV32 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Passo della Forcella, where path AV32 starts": "Passo della Forcella, dove parte il sentiero AV32",
-  "Route map of Passo della Forcella to Passo delle Lame: its line and its climb, drawn by ORMA": "Mappa del percorso Da Passo della Forcella al Passo delle Lame: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills folding away down a long valley": "Colline boscose che si susseguono lungo una valle",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Passo della Forcella. Path AV32 starts here: follow its red and white waymarks.": "Parti dal Passo della Forcella. Il sentiero AV32 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path AV32 past Passo del Bozale and Passo Bisinella (Passo delle Rocche) to Passo delle Lame. Come back the same way.": "Segui i segnavia del sentiero AV32, passando Passo del Bozale e Passo Bisinella (Passo delle Rocche), fino al Passo delle Lame. Torna per la stessa via.",
   "Path AV32 waymarks from Passo della Forcella; Passo del Bozale; Passo Bisinella (Passo delle Rocche); Passo delle Lame; back the same way.": "Segnavia del sentiero AV32 dal Passo della Forcella; Passo del Bozale; Passo Bisinella (Passo delle Rocche); Passo delle Lame; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Sturla valley seen from Passo della Forcella, near the walk": "La Valle Sturla vista dal Passo della Forcella, vicino al percorso"
 });

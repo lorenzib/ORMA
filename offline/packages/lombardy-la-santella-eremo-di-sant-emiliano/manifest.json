@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-santella-eremo-di-sant-emiliano",
   "name": "Eremo di Sant'Emiliano from La Santella",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:46.698Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.517Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 772286,
+  "packageBytes": 772266,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.66129,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Eremo di Sant'Emiliano from La Santella safety information",
       "url": "safety.json",
-      "bytes": 1700,
-      "sha256": "15643585a18c67c397d7614aa529191b65189d4293638bd0a4dc042d93ca02c8"
+      "bytes": 1680,
+      "sha256": "afde2147d599aa1a68f1b0142da19ef9aafa364b9c90130c78ffe000ff33f220"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cisterna Storica, Tornolo, where waymarked path 869A starts": "Cisterna Storica, Tornolo, dove parte il sentiero 869A",
-  "Route map of Antico Lavatoio from Cisterna Storica: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cisterna Storica ad Antico Lavatoio: il tracciato e la salita, disegnati da ORMA",
+  "An old stone arch bridge over a river, with a village and a bell tower behind": "Un vecchio ponte ad archi di pietra su un fiume, con un paese e un campanile dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cisterna Storica (Tornolo), at about 895 m. The red and white signs for waymarked path 869A start here.": "Parti da Cisterna Storica (Tornolo), a circa 895 m. Qui partono i segnavia bianco-rossi del sentiero 869A.",
   "Follow the signs for waymarked path 869A to Antico Lavatoio. Come back the same way.": "Segui i segnavia del sentiero 869A fino ad Antico Lavatoio. Torna per la stessa via.",
   "Waymarked path 869A signs at Cisterna Storica; Antico Lavatoio; back the same way.": "Segnavia del sentiero 869A a Cisterna Storica; Antico Lavatoio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Ponte dei Priori in Santa Maria del Taro, near the walk": "Il Ponte dei Priori a Santa Maria del Taro, vicino al percorso"
 });
