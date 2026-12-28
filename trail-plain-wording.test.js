@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const { loadTrails, readTable } = require('./scripts/trail-text-it.js');
-const { storedPlain, plainTable, plainFor, sourceMark } = require('./scripts/plain-wording.js');
+const { gradesOnly, storedPlain, plainTable, plainFor, sourceMark } = require('./scripts/plain-wording.js');
 const { problems } = require('./scripts/check-trail-wording.js');
 
 // docs/editorial/trail-wording.md. The plain words are only ever shown; the
@@ -34,6 +34,21 @@ describe('plain trail wording', () => {
       return words.from ? words.from !== sourceMark(trail) : JSON.stringify(plainFor(trail, readTable(id)).plain) !== JSON.stringify(words);
     }).map(([id]) => id);
     expect(stale).toEqual([]);
+  });
+
+  // A walk not rewritten yet: "T2" is said in words, and nothing else moves.
+  test('hiking grades turned into words keep every other figure and any lead or muzzle', () => {
+    const digits = text => (text.replace(/ (?:of path|del sentiero) \S+/g, '').replace(/\bT\d(?:\s*[-–/]\s*T?\d)?\b/g, '').match(/\d+/g) || []).join(' ');
+    const wrong = [];
+    for(const trail of trails.values()){
+      if(plain[trail.id] && plain[trail.id].en.care) continue;
+      const table = gradesOnly(trail);
+      if(!table) continue;
+      const it = readTable(trail.id);
+      for(const line of Object.keys(table.en)) for(const [from, to, dog] of [[line, table.en[line], /\blead\b|\bmuzzle/i], [it[line], table.it[line], /guinzaglio|museruola/i]])
+        if(/\bT[1-6]\b/.test(to) || digits(from) !== digits(to) || dog.test(from) !== dog.test(to)) wrong.push(`${trail.id}: ${from} => ${to}`);
+    }
+    expect(wrong).toEqual([]);
   });
 
   test('the plain words never enter the record', () => {

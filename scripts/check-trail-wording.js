@@ -12,8 +12,8 @@ const path = require('path');
 const { OUT, SHARES, regionOf } = require('./plain-wording.js');
 
 const JARGON = {
-  en: /\bOSM\b|OpenStreetMap|[Mm]easured by ORMA|\b[Tt]he board\b|\bT[1-6]\b|\bgrade [TE]\b|waymarked|Alpenverein path|CAI path|SAT path|sure feet needed|\blists?\b.*\b(?:km|hours?)\b/,
-  it: /\bOSM\b|OpenStreetMap|[Mm]isurat[ioae] da ORMA|\b[Ll]a scheda\b|\bT[1-6]\b|\bgrado [TE]\b/,
+  en: /\bOSM\b|OpenStreetMap|[Mm]easured by ORMA|\b[Tt]he board\b|(?<![Pp]ath )\bT[1-6]\b|\bgrade [TE]\b|waymarked|Alpenverein path|CAI path|SAT path|sure feet needed|\blists?\b.*\b(?:km|hours?)\b/,
+  it: /\bOSM\b|OpenStreetMap|[Mm]isurat[ioae] da ORMA|\b[Ll]a scheda\b|(?<!entiero )\bT[1-6]\b|\bgrado [TE]\b/,
 };
 // The page shows distance, time and climb already.
 const REPEATS = {
@@ -25,13 +25,17 @@ const KEEP = [[/\bshort lead\b/i, /\bshort lead\b/i, /guinzaglio corto/i], [/\bl
   [/\bclosed\b|\bbann?ed\b|\bban\b/i, /\bclosed\b|\bbann?ed\b|\bban\b|not allowed/i, /chius|viet/i], [/guard dogs?/i, /guard dogs?/i, /cani da guardia/i], [/\bcalves\b/i, /\bcalves\b/i, /vitelli/i]];
 
 const sentences = text => String(text).replace(/\b(Cap|St|Ste|Sta|\p{Lu})\. ?(?=\p{L})/gu, '$1 ').match(/[^.!?]+(?:\.\d[^.!?]*)*[.!?]+/g) || [text];
-const figures = (text, lang) => (String(text).match(/\d+(?:[.,]\d+)*/g) || []).map(n => (lang === 'it' ? n.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.') : n.replace(/,(?=\d{3}\b)/g, ''))).sort();
+// Italian writes centuries in letters: "XII secolo", "del Seicento".
+const figures = (text, lang) => (String(text).replace(/\b\d+th-century\b/g, '').match(/\d+(?:[.,]\d+)*/g) || []).map(n => (lang === 'it' ? n.replace(/\.(?=\d{3}\b)/g, '').replace(',', '.') : n.replace(/,(?=\d{3}\b)/g, ''))).sort();
 const strings = value => typeof value === 'string' ? [value] : value && typeof value === 'object' ? Object.values(value).flatMap(strings) : [];
 const words = text => new Set(String(text).split(/[^\p{L}\p{N}]+/u).filter(Boolean));
-const ORDINARY = /^(?:A|An|About|Almost|Allow|Along|At|After|Above|Below|Bring|By|Carry|Cars|Climb|Come|Cross|Dogs|Follow|From|Go|If|In|It|Keep|Local|More|Most|Permitted|Vehicles|Near|One|Park|Pass|Some|Start|Stay|Stop|Take|The|Then|There|They|This|Turn|Walk|Where|When|With|You|Your|Wear|Watch|Expect|Only|Good|Look|Use|Put|ORMA)$/;
+const ORDINARY = /^(?:A|An|These|Old|For|Their|Early|Buy|Do|About|Almost|Allow|Along|At|After|Above|Below|Bring|By|Carry|Cars|Climb|Come|Cross|Dogs|Follow|From|Go|If|In|It|Keep|Local|More|Most|Permitted|Vehicles|Near|One|Park|Pass|Some|Start|Stay|Stop|Take|The|Then|There|They|This|Turn|Walk|Where|When|With|You|Your|Wear|Watch|Expect|Only|On|Part|Shady|Usually|Park|Its|Path|Between|Good|Look|Use|Put|ORMA)$/;
 
 function problems(trail, plain, source){
   const out = [];
+  // Only the summary is rewritten; the walk keeps the rest of its page.
+  const part = plain.en && !plain.en.care;
+  if(part) plain = Object.fromEntries(['en', 'it'].map(l => [l, { tips: '-.', care: [], ...plain[l] }]));
   const raw = strings([trail.name, trail.desc, trail.tips, trail.surfaceHazards, trail.routeNumberGuidance, trail.about, trail.walkSteps, trail.startDetails, trail.startPoint, trail.dogNotes,
     trail.terrainDescription, trail.waterDescription, trail.shadeDescription, trail.liftAccess, trail.area, trail.valley, trail.season]).join(' ');
   const rawFigures = new Set(figures(raw, 'en')), rawWords = words(raw);
@@ -42,6 +46,8 @@ function problems(trail, plain, source){
     for(const text of all){
       const hit = text.match(JARGON[lang]); if(hit) out.push(`${lang}: survey wording "${hit[0]}"`);
       if(/ {2}|\bundefined\b| ,| \.|\.\.|(?<![\p{L}’'-])(\p{L}+) \1(?![\p{L}’'-])/u.test(text) && !/\b(?:Bora|Lang) /.test(text)) out.push(`${lang}: broken text "${text.slice(0, 70)}"`);
+      // A name left in English inside an Italian sentence: "da the Brumano–Fuipiano road".
+      if(lang === 'it' && /(?<![\p{L}“])(?:the|of the|and) (?=\p{L})/u.test(text)) out.push(`it: English left in "${text.slice(0, 70)}"`);
       if(text && !/[.!?]$/.test(text)) out.push(`${lang}: no full stop "${text.slice(-40)}"`);
     }
     for(const text of [p.summary, p.tips]){ const hit = text.match(REPEATS[lang]); if(hit) out.push(`${lang}: repeats a figure the page shows "${hit[0]}"`); }
@@ -54,12 +60,13 @@ function problems(trail, plain, source){
   const e = figures([en.summary, en.tips, en.directions, ...en.care].join(' '), 'en').join(' '), i = figures([it.summary, it.tips, it.directions, ...it.care].join(' '), 'it').join(' ');
   if(e !== i) out.push(`figures differ: EN ${e} | IT ${i}`);
   for(const w of words([en.summary, en.tips, en.directions, ...en.care].join(' '))) if(/^\p{Lu}/u.test(w) && !ORDINARY.test(w) && !rawWords.has(w)) out.push(`name "${w}" is not in the record`);
+  if(part) return out;
   const hazards = trail.surfaceHazards || [];
   if(en.care.length !== hazards.length || it.care.length !== hazards.length) out.push(`${hazards.length} warnings in the record, ${en.care.length} EN, ${it.care.length} IT`);
   else hazards.forEach((h, n) => {
     for(const [was, now, nowIt] of KEEP) if(was.test(h)){ if(!now.test(en.care[n])) out.push(`warning ${n + 1} lost ${was} in English`); if(!nowIt.test(it.care[n])) out.push(`warning ${n + 1} lost ${was} in Italian`); }
     const spoken = SHARES.some(row => en.care[n].startsWith(row[2]));
-    for(const f of figures(h.replace(/\((?:graded )?T\d[^)]*\)|\bT\d\b|\([A-Z]+\s?\d+\)/g, ''), 'en')) if(!figures(en.care[n], 'en').includes(f)){
+    for(const f of figures(h.replace(/\((?:graded )?T\d[^)]*\)|\bT\d\b|\([A-Z]+\s?\d+\)|(?<= km of path )\S+(?: \S+)*?(?= is mountain path)/g, ''), 'en')) if(!figures(en.care[n], 'en').includes(f)){
       const row = SHARES.find(([a, b, words]) => Number(f) >= a && Number(f) <= b && en.care[n].includes(words));
       if(!row && !spoken) out.push(`warning ${n + 1} lost the figure ${f}`);
     }

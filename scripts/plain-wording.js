@@ -23,12 +23,30 @@ const SETTINGS = {
   'through woods and clearings': ['through woods and clearings', 'tra boschi e radure'],
   'across open slopes and pastures': ['across open slopes and pastures', 'su pendii aperti e pascoli'],
   'through woods and open meadows': ['through woods and open meadows', 'tra boschi e prati aperti'],
+  'over open pastures and slopes': ['across open pastures and slopes', 'su pascoli e pendii aperti'],
+  'over open ground': ['across open ground', 'in terreno aperto'],
 };
 const SHADE = {
   'Mostly open, with little shade.': ['There is little shade, so start early on hot days.', 'C’è poca ombra: nelle giornate calde parti presto.'],
   'Woods and open stretches in about equal measure.': ['About half of the walk is in the shade.', 'Circa metà del percorso è all’ombra.'],
   'Mostly shaded in the woods.': ['Most of the walk is in the shade.', 'La maggior parte del percorso è all’ombra.'],
+  'Mostly shaded: the path stays in the woods for most of the way.': ['Most of the walk is in the shade.', 'La maggior parte del percorso è all’ombra.'],
+  'Mostly shaded in woods; open where the path crosses clearings.': ['Most of the walk is in the shade.', 'La maggior parte del percorso è all’ombra.'],
+  'Shaded all the way in the forest.': ['The whole walk is in the shade.', 'Tutto il percorso è all’ombra.'],
+  'Shaded for more than half the walk, in the woods, with open stretches in between.': ['More than half of the walk is in the shade.', 'Più di metà del percorso è all’ombra.'],
+  'Some shade: woods for part of the way, open slopes and meadows for the rest.': ['Part of the walk is in the woods, and the rest is open.', 'Una parte del percorso è nel bosco, il resto è allo scoperto.'],
+  'Partly shaded: stretches in woods alternate with open slopes.': ['Shady woods and open slopes take turns along the way.', 'Lungo il percorso boschi ombrosi e pendii aperti si alternano.'],
+  'Little shade: most of the walk is in the open.': ['There is little shade, so start early on hot days.', 'C’è poca ombra: nelle giornate calde parti presto.'],
+  'Little shade: most of the walk is in the open, much of it above the tree line.': ['There is little shade, and much of the walk is above the trees. Start early on hot days.', 'C’è poca ombra e gran parte del percorso è sopra il limite del bosco. Nelle giornate calde parti presto.'],
 };
+// When to go, as the lower walks of the coast and the Apennines say it.
+const WHEN = {
+  'Low enough to walk all year; on hot summer days start early.': ['You can walk it all year. On hot summer days, start early.', 'Si può fare tutto l’anno. Nelle giornate calde d’estate parti presto.'],
+  'Usually walkable in winter, except after snowfall; in summer start early.': ['You can usually walk it in winter too, except after snowfall. In summer, start early.', 'Di solito si può fare anche d’inverno, tranne dopo una nevicata. D’estate parti presto.'],
+  'Best from late spring to autumn: snow is likely on the top in winter.': ['Go between late spring and autumn: in winter there is likely to be snow at the top.', 'Vai tra la tarda primavera e l’autunno: d’inverno in cima è probabile la neve.'],
+};
+// Words a reader should never meet; the check has the same list.
+const SURVEY = /\bOSM\b|OpenStreetMap|\bT[1-6]\b|measured by ORMA|[Tt]he board\b|register|[Ww]aymarked path/;
 // What a destination is, only when its own name says so.
 const KINDS = [
   [/^(?:Col|Colle|Passo|Bocchetta|Sella|Forcella)\b(?! (?:del )?(?:Rifugio|Hotel))/, 'a mountain pass'],
@@ -66,8 +84,29 @@ function share(percent){
   return row ? row.slice(2) : [`About ${percent}%`, `Circa il ${percent}%`];
 }
 
+// A warning the list below does not know stays as it is when it already reads
+// plainly in both languages; otherwise the walk is written by hand.
+function warning(en, it){
+  const known = hazard(en);
+  if(known) return known;
+  if(!it) return null;
+  const long = text => text.split(/(?<=[.!?]) /).some(x => x.split(/\s+/).length > 30);
+  // The grade goes when the sentence already says what it means for the walk.
+  if(/mountain|steep|rough|stony|rocky|harder/i.test(en)) [en, it] = [en, it].map(x => x.replace(/ \(T[1-3](?: (?:on|su|in) (?:OSM|OpenStreetMap))?\)/g, ''));
+  [en, it] = [en.replace(/\bOpenStreetMap (?=has|still|lists)/g, 'the public map '), it.replace(/\bOpenStreetMap (?=l[oa]|continua|indica|segna)/g, 'la mappa pubblica ')];
+  const split = x => long(x) ? x.replace(/^([^:.]+): (\S)/, (m, first, next) => `${first}. ${next.toUpperCase()}`) : x;
+  [en, it] = [split(en), split(it)];
+  if(SURVEY.test(en) || SURVEY.test(it) || long(en) || long(it)) return null;
+  const stop = text => /[.!?]$/.test(text) ? text : `${text}.`;
+  return [stop(en), stop(it)];
+}
+
 function hazard(en){
   let m;
+  if((m = en.match(/^About ([\d.]+) km of .+? is mountain path \(T2 on OpenStreetMap\): rough, steep in places and slippery when wet, so sure feet are needed$/)))
+    return [`About ${m[1]} km is mountain path: rough, steep in places and slippery when wet. You and your dog need to be sure-footed.`, `Circa ${m[1].replace('.', ',')} km sono su sentiero di montagna: sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato. Serve passo sicuro, per te e per il cane.`];
+  if((m = en.match(/^About ([\d.]+) (km|m) of the walk is mountain path \(T2\): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down$/)))
+    return [`About ${m[1]} ${m[2]} is mountain path, stony or rooty in places. Take it slowly, especially on the way down, and keep your dog close where the path is narrow.`, `Circa ${m[1].replace('.', ',')} ${m[2]} sono su sentiero di montagna, con sassi o radici in alcuni punti. Vai piano, soprattutto in discesa, e tieni il cane vicino dove il sentiero è stretto.`];
   if((m = en.match(/^Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs$/)))
     return ['In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.', 'D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia.'];
   if((m = en.match(/^About ([\d.]+) km of the walk is mountain path \(T2(?: in OSM| on OSM)?\), steep or rough in places: sure feet needed$/)))
@@ -88,6 +127,27 @@ function hazard(en){
   return null;
 }
 
+// The first line: what the walk is like and where it goes.
+function summarise({ start, dest, setting, places, itTo, itStart, loop, climb, total, down, shade: open }){
+  // The shade is measured from the woods on the map, so it wins over a setting that contradicts it.
+  const clash = (/^through (?:the )?woods(?: and clearings| and open meadows)?$/.test(setting) && /^Mostly open/.test(open)) || (/^(?:across|over) open/.test(setting) && /^Mostly shaded/.test(open));
+  const [enSet, itSet] = clash ? ['', ''] : (Array.isArray(setting) ? setting : SETTINGS[setting]).map(x => ` ${x}`);
+  const sight = SIGHTS.map(re => places.find(p => re.test(p.en))).find(Boolean);
+  const isClimb = !loop && !down && climb >= 150 && climb / (total / 2) >= 60;
+  const size = climb >= 700 || total >= 12 ? 'long' : total <= 4 && climb <= 250 ? 'short' : '';
+  const enNoun = loop ? 'loop' : isClimb ? 'climb' : 'walk';
+  const itNoun = loop ? 'giro ad anello' : isClimb ? 'salita' : 'camminata';
+  const itAdj = { long: loop ? 'lungo ' : 'lunga ', short: 'breve ' }[size] || '';
+  const itArticle = loop ? 'Un' : 'Una';
+  const kind = loop ? '' : (KINDS.find(([re]) => re.test(dest)) || [])[1];
+  const enPast = sight ? ` past ${sight.en}` : '', itPast = sight ? ` passando per ${sight.it.replace(/^per /, '')}` : '';
+  const itFrom = `da${itStart}`;
+  return loop
+    ? [`A ${size ? size + ' ' : ''}loop from ${start}${enSet}${enPast}.`, `${itArticle} ${itAdj}${itNoun} ${itFrom}${itSet}${itPast}.`]
+    : [`A ${size ? size + ' ' : ''}${enNoun}${enSet}${enPast} to ${kind ? `${kind}, ` : ''}${dest}. Come back the same way.`,
+      `${itArticle} ${itAdj}${itNoun}${itSet}${itPast} ${itTo}. Ritorno per la stessa via.`];
+}
+
 // Returns { plain } or { why } when the walk has to be written by hand.
 function plainFor(trail, table){
   if(trail.about && trail.about.summary) return { why: 'written page (About card)' };
@@ -95,7 +155,7 @@ function plainFor(trail, table){
   const guide = trail.routeNumberGuidance || {};
   const tr = text => table[text];
   const d = String(trail.desc || '').match(DESC);
-  if(!d) return { why: 'summary not a usual pattern' };
+  if(!d) return plainOsm(trail, tr) || plainPath(trail, tr) || { why: 'summary not a usual pattern' };
   const [, , start, slope = '', setting, via, dest, , , climbText] = d;
   const loop = !dest;
   const itDesc = tr(trail.desc);
@@ -112,14 +172,16 @@ function plainFor(trail, table){
   const places = dedupe(enNames.map((en, i) => ({ en, it: itNames[i] })), start, dest || start);
 
   // Start, signs, parking.
-  const s = String(guide.start || '').match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\. The (red and white|yellow|red-white-red) (?:signs|waymarks) for (?:the )?(?:waymarked path|CAI path|path)(?: (.+?))? start here\.$/);
+  const s = String(guide.start || '').match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\. The (red and white|yellow and green|yellow|red-white-red) (?:signs|waymarks) for (?:the )?(?:waymarked path|CAI path|path)(?: (.+?))? start here\.$/)
+    || String(guide.start || '').match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\.()(?: Path (.+?)| The (?:waymarked )?path) starts here\. It is not waymarked: follow the line on the map\.$/)
+    || String(guide.start || '').match(/^Start at (.+?)(?: \(([^()]+)\))?, at about ([\d,]+) m(; there is a car park)?\.()(?: (?:Waymarked|CAI) path (.+?)) starts here: look for its waymark, (.+?)\.$/);
   if(!s) return { why: 'start not a usual pattern' };
   const seq = String(guide.sequence || '');
-  if(!(loop ? /^Follow the signs for .+ and round back to [^.]+\.(?: The waymarks run on past the start: the loop ends where you began\.)?$/ : /^Follow the signs for .+? to .+\. (?:The path (?:climbs|drops|runs) .+? m\. )?Come back the same way\.$/).test(seq)) return { why: 'directions not a usual pattern' };
+  if(!(loop ? /^Follow the signs for .+ and round back to [^.]+\.(?: The waymarks run on past the start: the loop ends where you began\.| The last [\d,]+ m or so go back to the start along the same way you set out on\.)?$/ : /^Follow (?:the signs for .+?|path \S+ on the map(?: past .+?)?) to .+\. (?:The path (?:climbs|drops|runs) .+? m\. )?Come back the same way\.$/).test(seq)) return { why: 'directions not a usual pattern' };
   const itStart = String(tr(guide.start) || '').match(/^Parti da(.+?)(?: \([^()]+\))?, a circa /);
   if(!itStart) return { why: 'no Italian for the start' };
   const [, , , , , colour, ref] = s;
-  const itColour = { 'red and white': 'bianco-rossi', yellow: 'gialli', 'red-white-red': 'rosso-bianco-rossi' }[colour];
+  const itColour = { 'red and white': 'bianco-rossi', yellow: 'gialli', 'yellow and green': 'giallo-verdi', 'red-white-red': 'rosso-bianco-rossi' }[colour];
 
   // Good to know: every sentence of the tips has to be recognised.
   let rest = String(trail.tips || ''), upWord = '', top = '', lead = null;
@@ -142,31 +204,13 @@ function plainFor(trail, table){
 
   const care = [];
   for(const line of trail.surfaceHazards || []){
-    const plain = hazard(line);
+    const plain = warning(line, tr(line));
     if(!plain) return { why: `warning: ${line.slice(0, 60)}` };
     care.push(plain);
   }
 
-  // Summary.
-  const climb = number(climbText), total = number(d[7] || d[8] || 0);
-  // The shade is measured from the woods on the map, so it wins over a setting that contradicts it.
-  const clash = (/woods/.test(setting) && /^Mostly open/.test(trail.shadeDescription)) || (/^across open/.test(setting) && /^Mostly shaded/.test(trail.shadeDescription));
-  const [enSet, itSet] = clash ? ['', ''] : SETTINGS[setting].map(x => ` ${x}`);
-  const sight = SIGHTS.map(re => places.find(p => re.test(p.en))).find(Boolean);
-  const isClimb = !loop && slope.trim() !== 'down' && upWord !== 'down' && climb >= 150 && climb / (total / 2) >= 60;
-  const size = climb >= 700 || total >= 12 ? 'long' : total <= 4 && climb <= 250 ? 'short' : '';
-  const enNoun = loop ? 'loop' : isClimb ? 'climb' : 'walk';
-  const itNoun = loop ? 'giro ad anello' : isClimb ? 'salita' : 'camminata';
-  const itAdj = { long: loop ? 'lungo ' : 'lunga ', short: 'breve ' }[size] || '';
-  const itArticle = loop ? 'Un' : 'Una';
-  const kind = loop ? '' : (KINDS.find(([re]) => re.test(dest)) || [])[1];
-  const enPast = sight ? ` past ${sight.en}` : '', itPast = sight ? ` passando per ${sight.it}` : '';
-  const itFrom = `da${itStart[1]}`;
-  const itAt = `a${itStart[1]}`.replace(/^a (?=[AaÀ])/, 'ad ');
-  const summary = loop
-    ? [`A ${size ? size + ' ' : ''}loop from ${start}${enSet}${enPast}.`, `${itArticle} ${itAdj}${itNoun} ${itFrom}${itSet}${itPast}.`]
-    : [`A ${size ? size + ' ' : ''}${enNoun}${enSet}${enPast} to ${kind ? `${kind}, ` : ''}${dest}. Come back the same way.`,
-      `${itArticle} ${itAdj}${itNoun}${itSet}${itPast} ${itTo}. Ritorno per la stessa via.`];
+  const total = number(d[7] || d[8] || 0);
+  const summary = summarise({ start, dest, setting, places, itTo, itStart: itStart[1], loop, climb: number(climbText), total, down: slope.trim() === 'down' || upWord === 'down', shade: trail.shadeDescription });
 
   const tips = [[], []];
   const add = pair => { tips[0].push(pair[0]); tips[1].push(pair[1]); };
@@ -177,20 +221,175 @@ function plainFor(trail, table){
   add(shade);
   if(lead) add(lead);
 
+  const itFrom = `da${itStart[1]}`, itAt = `a${itStart[1]}`.replace(/^a (?=[AaÀ])/, 'ad ');
   const enRef = ref ? `for path ${ref}` : '', itRef = ref ? ` del sentiero ${ref}` : '';
-  const enWay = places.length ? ` You pass ${list(places.map(p => p.en), 'and')}, then ${loop ? `come back round to ${start}` : `reach ${dest}`}.` : loop ? ` They bring you back round to ${start}.` : '';
-  const itWay = places.length ? ` Passi per ${list(places.map(p => p.it), 'e')}, poi ${loop ? `torni ${itAt}` : `arrivi ${itTo.replace(/^fino /, '')}`}.` : loop ? ` Ti riportano ${itAt}.` : '';
+  const enWay = places.length ? ` You pass ${list(places.map(p => p.en), 'and')}, then ${loop ? `come back round to ${start}` : `reach ${dest}`}.` : loop ? (colour ? ` They bring you back round to ${start}.` : ` It is a loop that ends back at ${start}.`) : '';
+  const itWay = places.length ? ` Passi per ${list(places.map(p => p.it), 'e')}, poi ${loop ? `torni ${itAt}` : `arrivi ${itTo.replace(/^fino /, '')}`}.` : loop ? (colour ? ` Ti riportano ${itAt}.` : ` È un anello che torna ${itAt}.`) : '';
   const goal = !loop && !places.length;
   const past = / The waymarks run on past the start/.test(seq);
+  const back = (seq.match(/ The last ([\d,]+) m or so go back/) || [])[1];
+  const end = back ? [` For the last ${back} m or so you walk back the way you set out.`, ` Per gli ultimi ${back.replace(',', '.')} m circa torni sui tuoi passi.`] : ['', ''];
+  const mark = s[7] && (String(tr(guide.start)).match(/cerca il suo segnavia, (.+?)\.$/) || [])[1];
+  if(s[7] && !mark) return { why: 'waymarks without Italian' };
+  // No signs on the ground, or a mark of its own, said plainly.
+  const way = colour ? [`the ${colour} signs${enRef ? ' ' + enRef : ''}`, `i segnavia ${itColour}${itRef}`] : mark ? [`path ${ref}`, `il sentiero ${ref}`] : ['the line on the map', 'la linea sulla mappa'];
+  const note = colour ? ['', ''] : mark ? [` Its waymark is ${s[7]}.`, ` Il suo segnavia: ${mark}.`] : [` ${ref ? `Path ${ref}` : 'The path'} has no signs on the ground.`, ` ${ref ? `Il sentiero ${ref}` : 'Il sentiero'} non ha segnavia sul terreno.`];
   const directions = [
-    `Start at ${start} and follow the ${colour} signs${enRef ? ' ' + enRef : ''}${goal ? ` to ${dest}` : ''}.${enWay}${loop ? (past ? ' The signs carry on past the start, so stop when you are back where you began.' : '') : ' Come back the same way.'}`,
-    `Parti ${itFrom} e segui i segnavia ${itColour}${itRef}${goal ? ` ${itTo}` : ''}.${itWay}${loop ? (past ? ' I segnavia proseguono oltre la partenza: fermati quando sei di nuovo al punto di inizio.' : '') : ' Torna per la stessa via.'}`,
+    `Start at ${start} and follow ${way[0]}${goal ? ` to ${dest}` : ''}.${note[0]}${enWay}${end[0]}${loop ? (past ? ' The signs carry on past the start, so stop when you are back where you began.' : '') : ' Come back the same way.'}`,
+    `Parti ${itFrom} e segui ${way[1]}${goal ? ` ${itTo}` : ''}.${note[1]}${itWay}${end[1]}${loop ? (past ? ' I segnavia proseguono oltre la partenza: fermati quando sei di nuovo al punto di inizio.' : '') : ' Torna per la stessa via.'}`,
   ];
   const itStartLine = String(tr(guide.start)).match(/^Parti da.+?, a circa [\d.]+ m(?:; c’è un parcheggio)?/);
   if(!itStartLine) return { why: 'no Italian for the start line' };
   const starts = [`${guide.start.match(/^Start at .+?, at about [\d,]+ m(?:; there is a car park)?/)[0]}.`, `${itStartLine[0]}.`];
   const side = i => ({ summary: summary[i], tips: tips[i].join(' '), directions: directions[i], start: starts[i], care: care.map(c => c[i]) });
   return { plain: { en: side(0), it: side(1) } };
+}
+
+// The advice to start early is given once.
+const early = pairs => pairs.some(x => /start early|walk early|early in the morning/.test(x[0]));
+function shadeFor(trail, said){
+  const shade = SHADE[trail.shadeDescription];
+  if(!shade || !early(said) || !/start early/i.test(shade[0])) return shade;
+  return /above the trees/.test(shade[0]) ? ['There is little shade, and much of the walk is above the trees.', 'C’è poca ombra e gran parte del percorso è sopra il limite del bosco.'] : ['There is little shade.', 'C’è poca ombra.'];
+}
+const warnings = (trail, tr) => {
+  const care = [];
+  for(const line of trail.surfaceHazards || []){
+    const plain = warning(line, tr(line));
+    if(!plain) return { why: `warning: ${line.slice(0, 60)}` };
+    care.push(plain);
+  }
+  return { care };
+};
+const join = (...parts) => parts.filter(Boolean).join(' ');
+const sidesOf = parts => i => ({ summary: parts.summary[i], tips: parts.tips[i], directions: parts.directions[i], start: parts.start[i], care: parts.care.map(c => c[i]) });
+// Names the map gives to signposts and their numbers are not places to pass.
+const noise = name => /[|]|^\d|^(?:Bivio|Incrocio|Junction)\b/i.test(name);
+
+// "Path 142 from Azzano to Foce del Giardino, through the woods and open slopes
+// of the Alta Versilia: ..." and "A loop on path 242 from Biscaccia, ...".
+function plainOsm(trail, tr){
+  const d = String(trail.desc).match(/^(?:(A loop on)|(?:The )?)\s?(?:(?:[Ww]aymarked )?[Pp]ath(?: .+?)?|the waymarked path) from (.+?)(?: to (.+?))?, through the woods and open slopes of (.+?): ([\d.]+) km (?:there and back )?with ([\d,]+) m of climb, about [^.:]+\.$/);
+  if(!d) return null;
+  const loop = Boolean(d[1]), [, , start, dest, area, km, climb] = d;
+  if(loop === Boolean(dest)) return null;
+  const itDesc = tr(trail.desc), guide = trail.routeNumberGuidance || {};
+  const itArea = String(itDesc || '').match(/, tra i boschi e i pendii aperti (.+?): [\d.,]+ km/);
+  const itStart = String(tr(guide.start) || '').match(/^Parti da(.+?)\. (?=Il sentiero|È |L’anello)/);
+  if(!itArea || !itStart) return { why: 'no Italian for the summary' };
+
+  const seq = String(guide.sequence || '').match(/^Follow (?:the waymarks of )?(?:(?:the waymarked )?path)(?: (?!round |past |to |on the )(\S+(?: \S+)*?))?( on the map)?(?: past (.+?))?(?: round the loop and back to (.+?)| to (.+?))\.(?: Come back the same way\.)?(?: ((?:The last|The waymarks) .+))?$/);
+  if(!seq || (loop ? !seq[4] : !seq[5])) return { why: 'directions not a usual pattern' };
+  const itSeq = String(tr(guide.sequence) || '');
+  const itPlaces = seq[3] ? (itSeq.match(/,? passando (?:per )?(.+?),? (?:lungo tutto l’anello|fino )/) || [])[1] : '';
+  const itTo = loop ? '' : (itSeq.match(/ (fino (?:a|ad|al|allo|alla|all’|all'|ai|agli|alle)(?: |(?<=[’'])).+?)\. Torna per la stessa via\./) || [])[1];
+  if(!loop && !itTo) return { why: 'Italian destination not found' };
+  const enNames = seq[3] ? splitList(seq[3], 'and') : [], itNames = itPlaces ? splitList(itPlaces, 'e') : [];
+  if(enNames.length !== itNames.length) return { why: 'place lists differ between English and Italian' };
+  const places = dedupe(enNames.map((en, i) => ({ en, it: itNames[i] })), start, dest || start).filter(p => !noise(p.en));
+  let tail = ['', ''];
+  if(seq[6]){
+    const itTail = itSeq.match(/(?:Torna per la stessa via\.|fino a tornare .+?\.) ((?:Gli ultimi|I segnavia) .+)$/);
+    if(!itTail) return { why: 'end of the directions without Italian' };
+    tail = [seq[6], itTail[1]];
+    if(/^The waymarks run on past the start: the loop ends where you began\.$/.test(seq[6])) tail = ['The signs carry on past the start, so stop when you are back where you began.', 'I segnavia proseguono oltre la partenza: fermati quando sei di nuovo al punto di inizio.'];
+  }
+
+  // The waymarks: colours, a sign of their own, or none.
+  const signs = String(guide.start).replace(/^Start at .+?\. (?=(?:Path|The waymarked path)\b)/, '');
+  const itSigns = String(tr(guide.start)).slice(itStart[0].length);
+  const ref = seq[1] && seq[1] !== 'the' ? seq[1] : '';
+  const enPath = ref ? `path ${ref}` : 'the path', itPath = ref ? `il sentiero ${ref}` : 'il sentiero';
+  const doubt = / The marks may not all be painted yet, so follow the line on the map as well\.$/.test(signs) ? [' The marks may not all be painted yet, so follow the line on the map as well.', ` ${(itSigns.match(/[^.]+\.$/) || [''])[0].trim()}`] : ['', ''];
+  let m, way;
+  if((m = signs.match(/^.+? starts here: follow its (red and white|white and red|yellow|red and yellow) waymarks\.$/)) && !itSigns.includes('?')){
+    const itColour = (itSigns.match(/segui i suoi segnavia (.+?)\.$/) || [])[1];
+    if(!itColour) return { why: 'waymarks without Italian' };
+    way = { en: to => `follow the ${m[1]} signs${ref ? ` for path ${ref}` : ''}${to}.`, it: to => `segui i segnavia ${itColour}${ref ? ` del sentiero ${ref}` : ''}${to}.` };
+  } else if((m = signs.match(/^.+? starts here: (?:look for its waymark, (.+?)|follow its (.+?) waymarks)\.(?: The marks may not all be painted yet, so follow the line on the map as well\.)?$/))){
+    const itMark = (itSigns.match(/(?:cerca il suo segnavia, |segui i suoi segnavia )(.+?)\.(?: |$)/) || [])[1];
+    if(!itMark) return { why: 'waymarks without Italian' };
+    way = m[1]
+      ? { en: to => `follow ${enPath}${to}. Its waymark is ${m[1]}.${doubt[0]}`, it: to => `segui ${itPath}${to}. Il suo segnavia: ${itMark}.${doubt[1]}` }
+      : { en: to => `follow the ${m[2]} waymarks${ref ? ` of path ${ref}` : ''}${to}.${doubt[0]}`, it: to => `segui i segnavia ${itMark}${ref ? ` del sentiero ${ref}` : ''}${to}.${doubt[1]}` };
+  } else if((m = signs.match(/^.+? starts here\. It is (probably )?not waymarked: follow the line on the map\.$/))){
+    way = { en: to => `follow the line on the map${to}. ${ref ? `Path ${ref}` : 'The path'} ${m[1] ? 'probably has no signs' : 'has no signs'} on the ground.`,
+      it: to => `segui la linea sulla mappa${to}. ${ref ? `Il sentiero ${ref}` : 'Il sentiero'} ${m[1] ? 'probabilmente non ha segnavia' : 'non ha segnavia'} sul terreno.` };
+  } else return { why: 'start not a usual pattern' };
+
+  const tips = String(trail.tips).match(/^Start at .+?: (?:[\d.]+ km and about [\d,]+ m (up|down) to .+?, then the same way back|[\d.]+ km (?:each way )?to .+?, then the same way back|the loop is [\d.]+ km with about [\d,]+ m of climb), about [^.]+?, measured by ORMA\.(?: (.+))?$/);
+  if(!tips) return { why: 'good to know not a usual pattern' };
+  const when = tips[2] ? WHEN[tips[2]] : ['', ''];
+  if(!when) return { why: 'extra sentence in good to know' };
+  const { care, why } = warnings(trail, tr);
+  if(why) return { why };
+  const shade = shadeFor(trail, [when, ...care]);
+  if(!shade) return { why: 'shade not a usual pattern' };
+
+  const itFrom = `da${itStart[1]}`, itAt = `a${itStart[1]}`.replace(/^a (?=[AaÀ])/, 'ad ');
+  const summary = summarise({ start, dest, setting: [`through the woods and open slopes of ${area}`, `tra i boschi e i pendii aperti ${itArea[1]}`], places, itTo, itStart: itStart[1], loop, climb: number(climb), total: number(km), down: tips[1] === 'down' || !tips[1], shade: trail.shadeDescription });
+  const direct = !loop && !places.length;
+  const go = i => {
+    if(direct) return i ? ` ${itTo}` : ` to ${dest}`;
+    if(loop && !places.length) return i ? ' lungo tutto l’anello, fino a tornare alla partenza' : ' round the loop, back to the start';
+    return '';
+  };
+  const pass = i => !places.length ? '' : i
+    ? `Passi per ${list(places.map(p => p.it), 'e')}, poi ${loop ? `torni ${itAt}` : `arrivi ${itTo.replace(/^fino /, '')}`}.`
+    : `You pass ${list(places.map(p => p.en), 'and')}, then ${loop ? `come back round to ${start}` : `reach ${dest}`}.`;
+  return { plain: (side => ({ en: side(0), it: side(1) }))(sidesOf({
+    summary, care, start: [`Start at ${start}.`, `Parti ${itFrom}.`],
+    tips: [join(when[0], shade[0]), join(when[1], shade[1])],
+    directions: [join(`Start at ${start} and ${way.en(go(0))}`, pass(0), loop ? '' : 'Come back the same way.', tail[0]), join(`Parti ${itFrom} e ${way.it(go(1))}`, pass(1), loop ? '' : 'Torna per la stessa via.', tail[1])],
+  })) };
+}
+
+// "CAI path 577 from A through the woods, past B, to C at about 1,044 m: ..."
+// and "Path 38, a loop from A through woods and clearings: ...".
+function plainPath(trail, tr){
+  const d = String(trail.desc).match(/^(?:The “.+?” trail|(?:[^,]+? )?[Pp]ath [^,]+?)(, a loop)? from (.+?) (through the woods|through woods and clearings|through woods and open meadows|over open pastures and slopes|over open ground)(?:, past (.+?),)?(?: to (.+?) at about [\d,]+ m)?: ([\d.]+) km (?:there and back )?with ([\d,]+) m of climb, about [^:]+\.$/);
+  if(!d) return null;
+  const loop = Boolean(d[1]), [, , start, setting, , dest, km, climb] = d;
+  if(loop === Boolean(dest)) return null;
+  if(!/\p{L}/u.test(start)) return { why: 'the start has no name' };
+  const guide = trail.routeNumberGuidance || {}, itDesc = String(tr(trail.desc) || '');
+  const itTo = loop ? '' : (itDesc.match(/ (fino (?:a|ad|al|allo|alla|all’|all'|ai|agli|alle)(?: |(?<=[’'])).+?) a circa [\d.]+ m: /) || [])[1];
+  if(!loop && !itTo) return { why: 'Italian destination not found' };
+
+  const s = String(guide.start || '').match(/^Start at (.+?) \(about ([\d,]+) m\), where .+? begins( by the road; park with care where parking is allowed)?\.$/);
+  const itStart = String(tr(guide.start) || '').match(/^Parti da(.+?) \(circa [\d.]+ m\), dove /);
+  if(!s || !itStart) return { why: 'start not a usual pattern' };
+  const seq = String(guide.sequence || '').match(/^Follow the (?:(red and white|red-white-red|yellow|[a-z]+ and [a-z]+)|waymark) signs for (.+?) (?:towards .+?|round the loop)\. (?:On the way the path passes (.+? km)\. )?(?:It reaches .+? \(about [\d,]+ m\) after ([\d.]+) km\. Come back the same way\.|The path comes back round to .+? after [\d.]+ km\.)(?: (The .+))?$/);
+  const itSeq = String(tr(guide.sequence) || '').match(/^Segui i segnavia (?:(.+?) )?del (.+?) (?:in direzione .+?|lungo l’anello)\. (?:Lungo il percorso il sentiero passa per (.+? km)\. )?(?:Arriva .+? \(circa [\d.]+ m\) dopo ([\d,]+) km\. Torna per la stessa via\.|Il sentiero torna .+? dopo [\d,]+ km\.)(?: (.+))?$/);
+  if(!seq || !itSeq || Boolean(seq[3]) !== Boolean(itSeq[3]) || Boolean(seq[5]) !== Boolean(itSeq[5])) return { why: 'directions not a usual pattern' };
+  if(seq[5] && (SURVEY.test(seq[5]) || SURVEY.test(itSeq[5]))) return { why: 'survey words at the end of the directions' };
+  // "Colle Acquare after about 2.8 km and Monte Osero (1,300 m) after about 4 km"
+  const stops = (text, and) => !text ? [] : text.split(new RegExp(`(?<= km)(?:, | ${and} )`)).map(x => x.replace(/ \([\d.,]+ m\)/, ''));
+  const en = stops(seq[3], 'and'), it = stops(itSeq[3], 'e');
+  if(en.length !== it.length) return { why: 'place lists differ between English and Italian' };
+  const name = x => x.replace(/ (?:after about|dopo circa) [\d.,]+ km$/, '');
+  const places = en.map((x, i) => ({ en: name(x), it: name(it[i]), enAt: x, itAt: it[i] })).filter(p => !noise(p.en) && ![fold(start), fold(dest || start)].includes(fold(p.en)));
+
+  if(!/^Start at .+?: (?:[\d.]+ km and about [\d,]+ m of climbing to .+?, then the same way back|the loop is [\d.]+ km with about [\d,]+ m of climbing), about [^.]+?, measured by ORMA\.$/.test(trail.tips)) return { why: 'good to know not a usual pattern' };
+  const { care, why } = warnings(trail, tr);
+  if(why) return { why };
+  const shade = shadeFor(trail, care);
+  if(!shade) return { why: 'shade not a usual pattern' };
+
+  const colour = seq[1] ? `${seq[1]} ` : '', itColour = seq[1] ? `${itSeq[1]} ` : '';
+  const enRef = seq[2].replace(/^(?:CAI|SAT|Alpenverein|AVS) path/, 'path'), itRef = itSeq[2].replace(/^sentiero (?:CAI|SAT|Alpenverein|AVS) /, 'sentiero ');
+  const itFrom = `da${itStart[1]}`, itAt = `a${itStart[1]}`.replace(/^a (?=[AaÀ])/, 'ad ');
+  const place = s[1];
+  const enTo = loop ? 'round the loop, back to the start' : `to ${dest}`, itGo = loop ? 'lungo tutto l’anello, fino a tornare alla partenza' : itTo;
+  const pass = i => !places.length ? '' : i
+    ? `Passi per ${list(places.map((p, n) => n ? p.itAt : p.itAt.replace(/^per /, '')), 'e')}, poi ${loop ? 'torni alla partenza' : `arrivi ${itTo.replace(/^fino /, '')} dopo ${itSeq[4]} km`}.`
+    : `You pass ${list(places.map(p => p.enAt), 'and')}, then ${loop ? 'come back round to the start' : `reach ${dest} after ${seq[4]} km`}.`;
+  const summary = summarise({ start, dest, setting, places, itTo, itStart: (itDesc.match(/, un anello da(.+?) (?:nel bosco|tra boschi|su pascoli|in terreno|su terreno|all’aperto|su pendii)/) || itStart)[1], loop, climb: number(climb), total: number(km), down: false, shade: trail.shadeDescription });
+  return { plain: (side => ({ en: side(0), it: side(1) }))(sidesOf({
+    summary, care, tips: shade,
+    start: [`Start at ${place}, at about ${s[2]} m${s[3] ? ', by the road. Park only where it is allowed.' : '.'}`, `Parti ${itFrom}, a circa ${s[2].replace(',', '.')} m${s[3] ? ', vicino alla strada. Parcheggia solo dove è consentito.' : '.'}`],
+    directions: [join(`Start at ${place} and follow the ${colour}signs for ${enRef}${places.length ? '' : ` ${enTo}`}.`, pass(0), loop ? '' : 'Come back the same way.', seq[5]), join(`Parti ${itFrom} e segui i segnavia ${itColour}del ${itRef}${places.length ? '' : ` ${itGo}`}.`, pass(1), loop ? '' : 'Torna per la stessa via.', itSeq[5])],
+  })) };
 }
 
 // The stored wording, all regions, hand-written texts last so they win.
@@ -211,11 +410,27 @@ function sourceMark(trail){
   return require('crypto').createHash('sha1').update(JSON.stringify(words)).digest('hex').slice(0, 12);
 }
 
+// A walk nobody has rewritten yet keeps its sentences, with the hiking grades
+// said in words. A sentence that cannot be turned in both languages stays.
+function gradesOnly(trail){
+  const { say, GRADE } = require('./plain-grade.js');
+  const about = trail.about || {}, text = x => (typeof x === 'string' ? x : x && x.text);
+  const lines = [about.summary, ...(about.rows || []).map(text), ...(about.dog || []).map(text), ...(trail.walkSteps || []).map(text), ...(trail.surfaceHazards || [])]
+    .filter(line => typeof line === 'string' && GRADE.test(line));
+  if(!lines.length) return null;
+  const itTable = require('./trail-text-it.js').readTable(trail.id), table = { en: {}, it: {} };
+  for(const line of lines){
+    const pair = hazard(line) || [say(line, 'en'), itTable[line] && say(itTable[line], 'it')];
+    if(pair[0] && pair[1]){ table.en[line] = pair[0]; table.it[line] = pair[1]; }
+  }
+  return Object.keys(table.en).length ? table : null;
+}
+
 // What the pages look up: the record's own sentence -> the words shown for it.
 // The start has a line of its own on every page, so the directions leave it out.
 function plainTable(trail, all = storedPlain()){
   const plain = all[trail.id];
-  if(!plain) return null;
+  if(!plain) return gradesOnly(trail);
   const guide = trail.routeNumberGuidance || {};
   const table = { en: {}, it: {} };
   for(const lang of ['en', 'it']){
@@ -227,18 +442,23 @@ function plainTable(trail, all = storedPlain()){
     for(const [key, value] of Object.entries(p.other || {})) put(key, value);
     if(trail.about) put(trail.about.summary, p.summary);
     put(trail.tips, p.tips);
-    if((trail.surfaceHazards || []).length === p.care.length) trail.surfaceHazards.forEach((line, i) => put(line, p.care[i]));
+    if(p.care && (trail.surfaceHazards || []).length === p.care.length) trail.surfaceHazards.forEach((line, i) => put(line, p.care[i]));
     if(p.directions && guide.sequence && !(trail.walkSteps && trail.walkSteps.length)){
       put(guide.sequence, p.directions
-        .replace(/^Start at .+? and follow the /, 'Follow the ')
-        .replace(/^Parti da.+? e segui i /, 'Segui i '));
+        .replace(/^Start at .+? and follow (?=the |path |purple )/, 'Follow ')
+        .replace(/^Parti da.+? e segui (?=i |il |la )/, 'Segui '));
       // The turns say the directions again ("signs at A; B; C; back the same way").
       put(guide.switches, '');
       if(p.start) put(guide.start, p.start);
     }
   }
+  // A hand-written text may cover the summary alone; the rest still loses its grades.
+  if(!plain.en.care){
+    const rest = gradesOnly(trail);
+    if(rest) for(const lang of ['en', 'it']) table[lang] = { ...rest[lang], ...table[lang] };
+  }
   // "Barmasc, Ayas, where waymarked path 2A starts": the signs are in the directions.
-  const label = trail.startPoint && trail.startPoint.label, place = String(label || '').match(/^(.+), (?:where (?:the )?waymarked path .*starts|the register’s start)$/);
+  const label = trail.startPoint && trail.startPoint.label, place = String(label || '').match(/^(.+), (?:where (?:the )?(?:waymarked |CAI |SAT |Alpenverein )?(?:path|“.+” trail) .*?(?:starts|begins)|where the waymarked path starts|the register’s start)$/);
   const itLabel = place && String(require('./trail-text-it.js').readTable(trail.id)[label] || '').match(/^(.+), (?:dove parte il sentiero .*|la partenza indicata dal catasto)$/);
   if(place && itLabel){ table.en[label] = place[1]; table.it[label] = itLabel[1]; }
   return table;
@@ -267,5 +487,5 @@ function main(args){
   if(args.includes('--write')) fs.writeFileSync(path.join(OUT, `${region}.json`), `${JSON.stringify(out, null, 1)}\n`);
 }
 
-module.exports = { plainFor, plainTable, storedPlain, sourceMark, hazard, SHARES, fold, regionOf, OUT };
+module.exports = { gradesOnly, plainFor, plainTable, storedPlain, sourceMark, hazard, SHARES, fold, regionOf, OUT };
 if(require.main === module) main(process.argv.slice(2));

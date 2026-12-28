@@ -203,5 +203,1343 @@
     "D’estate intorno a Putzie e Skearpie possono esserci mucche al pascolo: tieni il cane al guinzaglio corto vicino a loro."
    ]
   }
+ },
+ "corio-sentiero-del-redio": {
+  "from": "04446f0bea49",
+  "en": {
+   "summary": "A loop from Piano Audi through beech woods and old summer pastures with stone huts. You pass the Colle Matteo viewpoint and the ruins of Alpe Grifun, with wide views over the upper Val Malone. Best from spring to autumn."
+  },
+  "it": {
+   "summary": "Un anello da Piano Audi tra faggete e vecchi alpeggi con baite in pietra. Passi per il punto panoramico del Colle Matteo e i ruderi dell’Alpe Grifun, con ampie vedute sull’alta Val Malone. Meglio dalla primavera all’autunno."
+  }
+ },
+ "laghi-ameno-anello-azzurro": {
+  "from": "ab3f248dbf44",
+  "en": {
+   "summary": "A gentle loop from Ameno, in the hills above Lake Orta, past old mills and farms in the Agogna valley. It starts through the park of Palazzo Tornielli and comes back past a Roman bridge. Good all year."
+  },
+  "it": {
+   "summary": "Un anello dolce da Ameno, sulle colline sopra il Lago d’Orta, tra antichi mulini e cascine della valle dell’Agogna. Parte dal parco di Palazzo Tornielli e torna oltre un ponticello romano. Bello tutto l’anno."
+  }
+ },
+ "laghi-mergozzo-montorfano": {
+  "from": "70b9f23f98d2",
+  "en": {
+   "summary": "From the lakefront of Mergozzo, up cobbled steps and along the wooded side of the Montorfano, a white granite mountain. The walk ends at the church of San Giovanni and a viewpoint over Lake Maggiore. Come back the same way."
+  },
+  "it": {
+   "summary": "Dal lungolago di Mergozzo, su per scalinate selciate e lungo il fianco boscoso del Montorfano, una montagna di granito bianco. Arrivi alla chiesa di San Giovanni e a un belvedere sul Lago Maggiore. Ritorno per la stessa via."
+  }
+ },
+ "lugnacco-antica-val-di-chy": {
+  "from": "2b812a2fdf37",
+  "en": {
+   "summary": "An easy loop along a wooded ridge in the Val di Chy. You start at a Bronze Age standing stone in Lugnacco and pass the Cappella di Nonani and the old church of San Michele in Pecco."
+  },
+  "it": {
+   "summary": "Un facile anello su una dorsale boscosa della Val di Chy. Parti dal menhir dell’età del bronzo di Lugnacco e passi per la cappella di Nonani e l’antica chiesa di San Michele a Pecco."
+  }
+ },
+ "monferrato-alfiano-natta-colli-pietrosi": {
+  "from": "0d7007bbfabf",
+  "en": {
+   "summary": "An easy loop over the stony hills of Alfiano Natta, between rock walls with broom and thyme and past two old quarries. You reach the hamlet of Cardona and come back along a lane of great hackberry trees. There are wide views over the Monferrato."
+  },
+  "it": {
+   "summary": "Un facile anello sui colli pietrosi di Alfiano Natta, tra pareti di roccia con ginestre e timo e accanto a due vecchie cave. Arrivi alla frazione Cardona e torni su una stradina di grandi bagolari. Ampie vedute sul Monferrato."
+  }
+ },
+ "monferrato-cassinelle-monte-del-ratto": {
+  "from": "8316529a5c7c",
+  "en": {
+   "summary": "From the church square of Cassinelle, down past the green rocks of the Pietre Verdi, then up through the woods to the top of Monte del Ratto. Come back the same way."
+  },
+  "it": {
+   "summary": "Dalla piazza della chiesa di Cassinelle scendi tra le rocce verdi delle Pietre Verdi, poi sali nel bosco fino alla cima del Monte del Ratto. Ritorno per la stessa via."
+  }
+ },
+ "monferrato-rocchetta-tanaro-parco": {
+  "from": "e1101f46c510",
+  "en": {
+   "summary": "A shady loop through the old oak and beech woods of the Rocchetta Tanaro natural park. You go down the Rio Rabengo ravine, up to the ridge above Sant’Emiliano, and back past the park’s giant beech."
+  },
+  "it": {
+   "summary": "Un anello ombreggiato tra gli antichi boschi di querce e faggi del parco naturale di Rocchetta Tanaro. Scendi nella forra del Rio Rabengo, sali al crinale sopra Sant’Emiliano e torni oltre il faggio monumentale del parco."
+  }
+ },
+ "monferrato-treville-balcone-sulle-alpi": {
+  "from": "c69c0d145bcf",
+  "en": {
+   "summary": "A gentle loop through the vineyards and quiet valleys below Treville, past the 12th-century church of San Quirico. It climbs back to the church of Sant’Ambrogio, where a terrace looks over the wine hills to the Alps."
+  },
+  "it": {
+   "summary": "Un anello dolce tra i vigneti e i tranquilli fondovalle sotto Treville, oltre la chiesa di San Quirico del XII secolo. Risale alla chiesa di Sant’Ambrogio, dove una terrazza guarda le colline del Monferrato e le Alpi."
+  }
+ },
+ "piedmont-san-mauro-superga": {
+  "from": "617924838af3",
+  "en": {
+   "summary": "A woodland path from San Mauro Torinese, on the Po, along the oak-covered ridge of the Turin hills. It ends at the Basilica di Superga, with a view over Turin and the Alps. Come back the same way."
+  },
+  "it": {
+   "summary": "Un sentiero nel bosco da San Mauro Torinese, sul Po, lungo il crinale di querce della collina torinese. Arrivi alla Basilica di Superga, con vista su Torino e sulle Alpi. Ritorno per la stessa via."
+  }
+ },
+ "piedmont-tino-aime-carboneri-frais": {
+  "from": "89ca6105fc0a",
+  "en": {
+   "summary": "A walk from the Case Carboneri above Gravere, through the hamlets of Comba and La Croce, to the small ski village of Frais. It is stage 2B of the “Sui passi di Tino Aime” trail. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata dalle Case Carboneri sopra Gravere, attraverso le borgate di Comba e La Croce, fino al Frais, piccola località sciistica. È la tappa 2B del percorso “Sui passi di Tino Aime”. Ritorno per la stessa via."
+  }
+ },
+ "piedmont-tino-aime-gravere-losa-direct": {
+  "from": "f5fe25dda838",
+  "en": {
+   "summary": "The short, steep way from Gravere, above Susa, to the sanctuary of Madonna della Losa. The last part is an old mule track through the woods. It is stage 2A of the “Sui passi di Tino Aime” trail. Come back the same way."
+  },
+  "it": {
+   "summary": "La via breve e ripida da Gravere, sopra Susa, al santuario di Madonna della Losa. L’ultima parte è una vecchia mulattiera nel bosco. È la tappa 2A del percorso “Sui passi di Tino Aime”. Ritorno per la stessa via."
+  }
+ },
+ "piedmont-tino-aime-gravere-losa": {
+  "from": "f0a17e7cb8bf",
+  "en": {
+   "summary": "A climb from Gravere, above Susa, to the old abbey of Madonna della Losa, by lanes, forest tracks and steep paths. It is stage 2 of the “Sui passi di Tino Aime” trail. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita da Gravere, sopra Susa, all’antica abbazia di Madonna della Losa, per stradine, piste forestali e sentieri ripidi. È la tappa 2 del percorso “Sui passi di Tino Aime”. Ritorno per la stessa via."
+  }
+ },
+ "piedmont-tino-aime-losa-meana": {
+  "from": "79974b45d14f",
+  "en": {
+   "summary": "A walk down from the old abbey of Madonna della Losa, above Susa, through woods, old fields and the last vineyards to the Case Cordola. It is stage 3 of the “Sui passi di Tino Aime” trail. Come back up the same way."
+  },
+  "it": {
+   "summary": "Una discesa dall’antica abbazia di Madonna della Losa, sopra Susa, tra boschi, ex coltivi e le ultime vigne fino alle Case Cordola. È la tappa 3 del percorso “Sui passi di Tino Aime”. Ritorno in salita per la stessa via."
+  }
+ },
+ "roero-sentiero-del-gioco": {
+  "from": "1725c0930513",
+  "en": {
+   "summary": "A short signed loop from Santo Stefano Roero, along the edge of the Rocche del Roero to a viewpoint and the chapels of the Sacro Monte dei Piloni. Then it drops into the Rocche and comes back through the vineyards."
+  },
+  "it": {
+   "summary": "Un breve anello segnalato da Santo Stefano Roero, lungo il bordo delle Rocche del Roero fino a un belvedere e alle cappelle del Sacro Monte dei Piloni. Poi scende nelle Rocche e torna tra i vigneti."
+  }
+ },
+ "talucco-ecomuseo-carbonaie": {
+  "from": "a85ab54b71de",
+  "en": {
+   "summary": "A forest loop from Talucco to the Rifugio Melano-Casa Canada, a mountain hut under the Rocca Sbarua. You pass places where charcoal was once made, and come back on a wilder path under the Rocca Laubert cliffs."
+  },
+  "it": {
+   "summary": "Un anello nel bosco da Talucco al Rifugio Melano-Casa Canada, sotto la Rocca Sbarua. Passi per le antiche carbonaie della Val Lemina e torni per un sentiero più selvaggio sotto le pareti della Rocca Laubert."
+  }
+ },
+ "traversella-sentiero-delle-anime": {
+  "from": "74ab107d8a16",
+  "en": {
+   "summary": "A mountain loop from Traversella through chestnut woods to the stone hamlet of Cappia and the Piani di Cappia. You come down the Sentiero delle Anime, past old rock carvings, to the Rifugio Bruno Piazza."
+  },
+  "it": {
+   "summary": "Un anello di montagna da Traversella tra i castagneti fino alla borgata in pietra di Cappia e ai Piani di Cappia. Scendi per il Sentiero delle Anime, oltre antiche incisioni rupestri, fino al Rifugio Bruno Piazza."
+  }
+ },
+ "val-borbera-monte-giarolo": {
+  "from": "8422bd09900e",
+  "en": {
+   "summary": "A loop from Volpara through beech and fir woods to the Piani di San Lorenzo refuge. From there you climb the grassy dome of Monte Giarolo, with a view from the Po plain to the sea."
+  },
+  "it": {
+   "summary": "Un anello da Volpara tra faggete e abetaie fino al rifugio Piani di San Lorenzo. Da lì sali sulla cupola prativa del Monte Giarolo, con vista dalla pianura Padana al mare."
+  }
+ },
+ "valchiusella-cima-bossola": {
+  "from": "bf32a44c5ed5",
+  "en": {
+   "summary": "A short climb from the Rifugio Cima Bossola up a grassy ridge to the cross on top of Cima di Bossola. There are views from the plain to the Alps. You come back round past old pasture huts."
+  },
+  "it": {
+   "summary": "Una breve salita dal Rifugio Cima Bossola su una cresta erbosa fino alla croce della Cima di Bossola. La vista va dalla pianura alle Alpi. Torni ad anello oltre vecchie baite d’alpeggio."
+  }
+ },
+ "valchiusella-fondo-tissone-tallorno": {
+  "from": "44e81758356e",
+  "en": {
+   "summary": "A short loop between three stone hamlets at the head of the Valchiusella. It climbs from the humpbacked bridge at Fondo to sunny Tissone, then follows the river to Tallorno. You come back past an old bridge and a waterfall."
+  },
+  "it": {
+   "summary": "Un breve anello tra tre borgate in pietra in testa alla Valchiusella. Sale dal ponte a schiena d’asino di Fondo alla soleggiata Tissone, poi segue il torrente fino a Tallorno. Torni oltre un antico ponte e una cascata."
+  }
+ },
+ "valle-gesso-rifugio-soria-ellena": {
+  "from": "a5de06c139bb",
+  "en": {
+   "summary": "A climb on an old dirt road from San Giacomo di Entracque to the Rifugio Soria Ellena, a mountain hut below Monte Gelas. You go up the Vallone della Barra past the Piano del Praiet. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita su una vecchia strada sterrata da San Giacomo di Entracque al Rifugio Soria Ellena, sotto il Monte Gelas. Sali per il Vallone della Barra oltre il Piano del Praiet. Ritorno per la stessa via."
+  }
+ },
+ "valle-po-alpetto-bule-loop": {
+  "from": "240f1f548774",
+  "en": {
+   "summary": "A high loop from the Meire Dacant pastures, above Oncino, to the Rifugio Alpetto and its lake under Monviso. You cross two mountain passes into the flowering Vallone Bulé and come back by the Croce Bulé."
+  },
+  "it": {
+   "summary": "Un anello in quota dagli alpeggi di Meire Dacant, sopra Oncino, al Rifugio Alpetto e al suo lago sotto il Monviso. Attraversi due colli nel fiorito Vallone Bulé e torni per la Croce Bulé."
+  }
+ },
+ "valsangone-sentiero-antica-frontiera": {
+  "from": "0acb5fe9d850",
+  "en": {
+   "summary": "A long loop above Giaveno to the Colle del Besso, on the old border, where you can still see traces of 17th-century French trenches. It follows the ridge to the Colle Ceresera and comes back through quiet hamlets."
+  },
+  "it": {
+   "summary": "Un lungo anello sopra Giaveno fino al Colle del Besso, sull’antico confine, dove restano le tracce dei trinceramenti francesi del Seicento. Segue il crinale fino al Colle Ceresera e torna per borgate tranquille."
+  }
+ },
+ "valsesia-campello-monti-alpe-fornale-di-sopra": {
+  "from": "85f0be87a1d7",
+  "en": {
+   "summary": "A short, steep climb from the Walser village of Campello Monti into the Fornale valley. You pass the ruined huts of the Alpe Fornale di Sotto and reach the high hollow of the Alpe Fornale di Sopra."
+  },
+  "it": {
+   "summary": "Una salita breve e ripida dal villaggio walser di Campello Monti nel vallone di Fornale. Passi per le baite diroccate dell’Alpe Fornale di Sotto e arrivi alla conca in quota dell’Alpe Fornale di Sopra."
+  }
+ },
+ "valsesia-campello-monti-colle-dell-usciolo": {
+  "from": "07f2295c03fe",
+  "en": {
+   "summary": "A climb from the Walser village of Campello Monti to the Colle dell’Usciolo, a mountain pass above the Lago di Ravinella. You pass two summer pastures, the Alpe Orlo and the Alpe Cunetta."
+  },
+  "it": {
+   "summary": "Una salita dal villaggio walser di Campello Monti al Colle dell’Usciolo, sopra il Lago di Ravinella. Passi per due alpeggi, l’Alpe Orlo e l’Alpe Cunetta."
+  }
+ },
+ "valsesia-campello-monti-lago-del-capezzone": {
+  "from": "cff18b806d6d",
+  "en": {
+   "summary": "A climb from the Walser village of Campello Monti to the Lago del Capezzone, a lake with a small shelter, the Abele Traglio bivouac hut. You pass waterfalls and two summer pastures on the way."
+  },
+  "it": {
+   "summary": "Una salita dal villaggio walser di Campello Monti al Lago del Capezzone, dove c’è il bivacco Abele Traglio. Lungo il percorso trovi cascate e due alpeggi."
+  }
+ },
+ "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": {
+  "from": "cf4d517db73d",
+  "en": {
+   "summary": "A loop from Carcoforo through hamlets, pastures and larch woods, known as the “Giro del Ginepro”. You pass the Alpe Giovanchera and the Alpe Pianelli, then come down past the Cappella delle Torbe and its 250-year-old ash tree."
+  },
+  "it": {
+   "summary": "Un anello da Carcoforo tra borgate, pascoli e lariceti, chiamato “Giro del Ginepro”. Passi per l’Alpe Giovanchera e l’Alpe Pianelli, poi scendi oltre la Cappella delle Torbe e il suo frassino di 250 anni."
+  }
+ },
+ "valsusa-chianocco-orrido-chouque": {
+  "from": "dfe7b6ab32e2",
+  "en": {
+   "summary": "A loop on the sunny slopes above Chianocco, partly in the Orrido di Chianocco reserve. You see the Chouqué di Margrit, a tall tower left by an old glacier, and the gullies of the Calanchi del Molè."
+  },
+  "it": {
+   "summary": "Un anello sui versanti soleggiati sopra Chianocco, in parte nella riserva dell’Orrido di Chianocco. Vedi lo Chouqué di Margrit, un’alta torre di detriti glaciali, e i calanchi del Molè."
+  }
+ },
+ "valsusa-foresto-sentiero-ginepri": {
+  "from": "1b13325a0e89",
+  "en": {
+   "summary": "A short, rocky loop above Foresto, in the Orrido di Foresto reserve. It crosses a dry, sunny slope with tall junipers, an old lime kiln and wide views over the valley."
+  },
+  "it": {
+   "summary": "Un breve anello roccioso sopra Foresto, nella riserva dell’Orrido di Foresto. Attraversa un pendio secco e soleggiato con grandi ginepri, una vecchia fornace da calce e ampie vedute sulla valle."
+  }
+ },
+ "valsusa-giaglione-forte-santa-chiara": {
+  "from": "881f5e8857a3",
+  "en": {
+   "summary": "A climb from Giaglione on an old mule track, past vineyards, chestnut woods and small shrines. It ends at the hamlet of Santa Chiara and its 19th-century fort. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita da Giaglione su un’antica mulattiera, tra vigne, castagneti e piloni votivi. Arrivi alla frazione di Santa Chiara e al suo forte ottocentesco. Ritorno per la stessa via."
+  }
+ },
+ "valsusa-mattie-alpe-toglie": {
+  "from": "dcb46c1349b1",
+  "en": {
+   "summary": "A climb from Mattie on an old mule track through chestnut and beech woods, past the remains of old hamlets. It ends at the Cappella delle Toglie and the pastures of Alpe Toglie. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita da Mattie su un’antica mulattiera tra boschi di castagni e faggi, accanto ai resti di vecchie borgate. Arrivi alla Cappella delle Toglie e ai pascoli dell’Alpe Toglie. Ritorno per la stessa via."
+  }
+ },
+ "valsusa-san-giorio-geat-montebenedetto": {
+  "from": "d7bc4d2fab1a",
+  "en": {
+   "summary": "A shady loop from Borgata Adret through chestnut and beech woods to a mountain hut, the Rifugio GEAT Val Gravio. You also pass an old monastery, the Certosa di Montebenedetto, on the edge of the Orsiera-Rocciavrè park. Good in summer."
+  },
+  "it": {
+   "summary": "Un anello ombreggiato da borgata Adret, tra castagni e faggi, fino al Rifugio GEAT Val Gravio. Passi anche per l’antica Certosa di Montebenedetto, al margine del parco Orsiera-Rocciavrè. Adatto all’estate."
+  }
+ },
+ "valsusa-sant-ambrogio-cai-502-sacra-di-san-michele": {
+  "from": "944728f19192",
+  "en": {
+   "summary": "A shady climb from Sant’Ambrogio di Torino to the Sacra di San Michele, on the cobbled mule track of the Via Crucis. It suits warm days. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita ombreggiata da Sant’Ambrogio di Torino alla Sacra di San Michele, sulla mulattiera selciata della Via Crucis. È adatta alle giornate calde. Ritorno per la stessa via."
+  }
+ },
+ "valsusa-villar-focchiardo-pian-dell-orso": {
+  "from": "87c7349bec93",
+  "en": {
+   "summary": "A short climb in the Orsiera-Rocciavrè park, from Alpe Fumavecchia to Pian dell’Orso. This is a wide grassy pass with a little chapel and views over the Susa Valley. Come back the same way."
+  },
+  "it": {
+   "summary": "Una breve salita nel parco Orsiera-Rocciavrè, dall’Alpe Fumavecchia al Pian dell’Orso. È un ampio colle erboso con una cappelletta e vista sulla Valle di Susa. Ritorno per la stessa via."
+  }
+ },
+ "vermenagna-colle-della-boaria": {
+  "from": "3fee4446a232",
+  "en": {
+   "summary": "A climb from the Vallone di San Giovanni, above Limone Piemonte, past pastures and a deep gorge. It ends at the Colle della Boaria, a mountain pass on the French border. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita dal Vallone di San Giovanni, sopra Limone Piemonte, tra pascoli e una profonda forra. Arrivi al Colle della Boaria, sul confine francese. Ritorno per la stessa via."
+  }
+ },
+ "altogarda-nasce-formaggio-tombea": {
+  "from": "5db609bf43cc",
+  "en": {
+   "summary": "A short, gentle walk from the old thatched barns and museum of Cima Rest, high in the Valvestino. A track leads through pastures and beech woods towards Malga Alvezza, where Tombea cheese is made. In summer you can buy it at the mountain farms."
+  },
+  "it": {
+   "summary": "Una passeggiata breve e dolce dai vecchi fienili col tetto di paglia e dal museo di Cima Rest, in alta Valvestino. Una pista porta tra pascoli e faggete verso Malga Alvezza, dove si fa il formaggio Tombea. In estate lo puoi comprare alle malghe."
+  }
+ },
+ "altogarda-santuario-montecastello": {
+  "from": "e56467e86a3e",
+  "en": {
+   "summary": "A short loop from Gardola, high above Lake Garda, up woodland paths to the sanctuary of Montecastello. It stands on a rocky spur, with frescoes and a terrace over the lake and Monte Baldo. You come back through the village lanes."
+  },
+  "it": {
+   "summary": "Un breve anello da Gardola, alto sul Lago di Garda, su per sentieri nel bosco fino al santuario di Montecastello. Sorge su uno sperone di roccia, con affreschi e una terrazza sul lago e sul Monte Baldo. Torni per le stradine del paese."
+  }
+ },
+ "altogarda-valle-cartiere": {
+  "from": "278fbcda9de4",
+  "en": {
+   "summary": "An easy, shady walk up the gorge of the Toscolano stream, past the Paper Museum and the ruins of old paper mills. It ends at the archaeological site of Maina Superiore. Come back the same way."
+  },
+  "it": {
+   "summary": "Una passeggiata facile e ombrosa su per la gola del torrente Toscolano, oltre il Museo della Carta e i ruderi delle vecchie cartiere. Arrivi al sito archeologico di Maina Superiore. Ritorno per la stessa via."
+  }
+ },
+ "bormio-da-arnoga-al-rifugio-federico": {
+  "from": "adfcc352ff83",
+  "en": {
+   "summary": "A walk up the Val Viola from Arnoga through stone pine and larch woods to the Rifugio Federico, with a view over the Val Dosdè. Go in summer or early autumn. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata su per la Val Viola da Arnoga, tra boschi di pino cembro e larice, fino al Rifugio Federico, con vista sulla Val Dosdè. Vai d’estate o a inizio autunno. Ritorno per la stessa via."
+  }
+ },
+ "brembana-monte-molinasco-san-pellegrino": {
+  "from": "f1be11a182b4",
+  "en": {
+   "summary": "A climb from San Pellegrino Terme on old mule tracks, through woods and hamlets, to the three crosses and chapel on Monte Molinasco. The top looks over the middle Valle Brembana. Good all year. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita da San Pellegrino Terme su vecchie mulattiere, tra boschi e contrade, fino alle tre croci e alla cappella del Monte Molinasco. Dalla cima vedi la media Valle Brembana. Consigliata tutto l’anno. Ritorno per la stessa via."
+  }
+ },
+ "camonica-rifugio-bozzi": {
+  "from": "bbe30b5d5fb3",
+  "en": {
+   "summary": "A long summer walk in the Stelvio National Park, on a First World War military road from Case di Viso to the Rifugio Bozzi. The hut has a small war museum and restored trenches. Come back the same way."
+  },
+  "it": {
+   "summary": "Una lunga camminata estiva nel Parco Nazionale dello Stelvio, su una strada militare della Prima guerra mondiale da Case di Viso al Rifugio Bozzi. Al rifugio ci sono un piccolo museo della guerra e trincee restaurate. Ritorno per la stessa via."
+  }
+ },
+ "camonica-val-brandet": {
+  "from": "86856ba2e64c",
+  "en": {
+   "summary": "A short walk up a forest road beside the Brandet stream, from the hamlet of Sant’Antonio towards the Rifugio Brandet. It is in the Valli di Sant’Antonio nature reserve, above Corteno Golgi. Come back the same way."
+  },
+  "it": {
+   "summary": "Una breve camminata su una strada forestale accanto al torrente Brandet, dalla frazione di Sant’Antonio verso il Rifugio Brandet. È nella riserva naturale delle Valli di Sant’Antonio, sopra Corteno Golgi. Ritorno per la stessa via."
+  }
+ },
+ "camonica-val-malza": {
+  "from": "88cbce253950",
+  "en": {
+   "summary": "A summer walk in the Stelvio National Park, up the Valle delle Messi on a farm road. It goes from Sant’Apollonia past old farm buildings to the Rifugio Val Malza, a mountain hut. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata estiva nel Parco Nazionale dello Stelvio, su per la Valle delle Messi su una strada agricola. Va da Sant’Apollonia, oltre vecchie cascine, al Rifugio Val Malza. Ritorno per la stessa via."
+  }
+ },
+ "imagna-la-passata-brumano": {
+  "from": "2960bfe36692",
+  "en": {
+   "summary": "A walk from Brumano through meadows and farmsteads, then through the woods below the Resegone. You cross the Passo La Porta and reach La Passata, a gap in the ridge at 1,244 m. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata da Brumano tra prati e cascine, poi nei boschi sotto il Resegone. Passi per il Passo La Porta e arrivi a La Passata, un varco a 1.244 m. Ritorno per la stessa via."
+  }
+ },
+ "imagna-roccoli-della-passata-strozza": {
+  "from": "0f43255957fd",
+  "en": {
+   "summary": "A climb from Strozza over the Ponte del Chitò and up through chestnut and fir woods. It ends at the Roccoli della Passata, old bird-catching towers on an open shelf with a view. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita da Strozza oltre il Ponte del Chitò e su tra boschi di castagni e abeti. Arrivi ai Roccoli della Passata, antiche postazioni per la cattura degli uccelli su un pianoro panoramico. Ritorno per la stessa via."
+  }
+ },
+ "iseo-colmi": {
+  "from": "c456eaaa406f",
+  "en": {
+   "summary": "An easy walk along grassy ridges at about 900 m, high above Lake Iseo. It goes from Santa Maria del Giogo to the I Colmi viewpoint, then on to the cross on Punta dell’Orto. Come back the same way."
+  },
+  "it": {
+   "summary": "Una facile passeggiata su dorsali erbose a circa 900 m, alta sopra il Lago d’Iseo. Va da Santa Maria del Giogo al belvedere dei Colmi, poi alla croce di Punta dell’Orto. Ritorno per la stessa via."
+  }
+ },
+ "iseo-piramidi-zone": {
+  "from": "89e54223158b",
+  "en": {
+   "summary": "A short loop through the nature reserve of the Zone earth pyramids, above Lake Iseo. These are tall columns of clay, each with a boulder on top, and you see them from viewpoints along a woodland path. You come back on the old Strada Valeriana to Cislano."
+  },
+  "it": {
+   "summary": "Un breve anello nella riserva naturale delle Piramidi di Zone, sopra il Lago d’Iseo. Sono alte colonne di argilla, ognuna con un masso in cima, e le vedi dai belvedere lungo un sentiero nel bosco. Torni sull’antica Strada Valeriana fino a Cislano."
+  }
+ },
+ "iseo-riva-di-solto": {
+  "from": "b7d73b350e26",
+  "en": {
+   "summary": "A varied loop from the lakeside village of Riva di Solto, up an old mule track to Solto Collina. The nature path that follows has wide views over Lake Iseo and Monte Isola. You come back down beside the Bogn gorge."
+  },
+  "it": {
+   "summary": "Un anello vario dal paese di Riva di Solto, sul lago, su per una vecchia mulattiera fino a Solto Collina. Il sentiero naturalistico che segue ha ampie vedute sul Lago d’Iseo e su Monte Isola. Torni in discesa accanto all’orrido del Bogn."
+  }
+ },
+ "lario-asso-funghi-di-terra": {
+  "from": "19e564294b4f",
+  "en": {
+   "summary": "A loop from Scarenna, below Asso, up through the woods to Enco and the old chestnut wood of Rezzago. You see the earth pyramids (“funghi di terra”) and the little church of the Madonna dei Morti. Lovely in autumn."
+  },
+  "it": {
+   "summary": "Un anello da Scarenna, sotto Asso, su nel bosco fino a Enco e alla selva di castagni secolari di Rezzago. Vedi i funghi di terra e la chiesetta della Madonna dei Morti. Bellissimo in autunno."
+  }
+ },
+ "lario-caslino-sullacqua": {
+  "from": "060e7ff71235",
+  "en": {
+   "summary": "A short loop from Caslino d’Erba station, through the old village and along the Piot stream to the Acqua Santa spring. You cross the Lambro to Ponte Lambro and come back by Castelmarte. The train and bus C39 stop at the start."
+  },
+  "it": {
+   "summary": "Un breve anello dalla stazione di Caslino d’Erba, attraverso il borgo vecchio e lungo il torrente Piot fino alla fonte dell’Acqua Santa. Attraversi il Lambro fino a Ponte Lambro e torni da Castelmarte. Alla partenza fermano il treno e l’autobus C39."
+  }
+ },
+ "lario-dal-passo-del-giovo-al-rifugio-sommafiume": {
+  "from": "a6edad56410b",
+  "en": {
+   "summary": "An easy, almost level walk high above Lake Como, from the Passo del Giovo to the Rifugio Sommafiume. You cross the open head of the Valle Albano, past a spring and two pastures. Go between June and October. Come back the same way."
+  },
+  "it": {
+   "summary": "Una facile camminata quasi pianeggiante, alta sopra il Lago di Como, dal Passo del Giovo al Rifugio Sommafiume. Attraversi la testata aperta della Valle Albano, oltre una fonte e due alpeggi. Vai da giugno a ottobre. Ritorno per la stessa via."
+  }
+ },
+ "lario-eupilio-tra-segrino-e-cornizzolo": {
+  "from": "21a8d628d154",
+  "en": {
+   "summary": "A loop from Carella, above the Segrino lake, up the way of the cross to the Madonna della Neve and the Alpe di Carella. You come back down a cobbled mule track to Mariaga."
+  },
+  "it": {
+   "summary": "Un anello da Carella, sopra il lago del Segrino, su per la via crucis fino alla Madonna della Neve e all’Alpe di Carella. Torni giù per una mulattiera acciottolata fino a Mariaga."
+  }
+ },
+ "lario-nel-cuore-del-triangolo-lariano": {
+  "from": "ae29f7e80a64",
+  "en": {
+   "summary": "An easy, shady walk from the Campoè sanctuary, above Caglio, to the Cassina Enco farm. You follow an old paved mule track through beech and chestnut woods. Come back the same way."
+  },
+  "it": {
+   "summary": "Una passeggiata facile e ombreggiata dal santuario di Campoè, sopra Caglio, alla cascina Cassina Enco. Segui una vecchia mulattiera lastricata tra faggi e castagni. Ritorno per la stessa via."
+  }
+ },
+ "lecco-cernusco-montevecchia-curone": {
+  "from": "925eed4761b5",
+  "en": {
+   "summary": "A loop from Cernusco Lombardone station along the wooded Curone stream, then up through olive groves and vineyards to the hilltop village of Montevecchia. You come back through the Valle del Curone. It is low and sunny, so it is good in winter."
+  },
+  "it": {
+   "summary": "Un anello dalla stazione di Cernusco Lombardone lungo il torrente Curone nel bosco, poi su tra uliveti e vigneti fino al borgo in collina di Montevecchia. Torni per la Valle del Curone. È basso e soleggiato, quindi bello d’inverno."
+  }
+ },
+ "lecco-valgreghentino-monte-di-brianza": {
+  "from": "7bde139e9d76",
+  "en": {
+   "summary": "A loop on the low Monte di Brianza, above the Adda valley. Old mule tracks lead past the sanctuary of Dozio to the ghost village of Consonno, then down through terraced hamlets. It is low enough for all year."
+  },
+  "it": {
+   "summary": "Un anello sul basso Monte di Brianza, sopra la valle dell’Adda. Vecchie mulattiere portano oltre il santuario di Dozio al borgo fantasma di Consonno, poi giù tra frazioni terrazzate. È abbastanza basso per tutto l’anno."
+  }
+ },
+ "limone-cascata-di-sopino": {
+  "from": "7898184a1da4",
+  "en": {
+   "summary": "A short walk, mostly on quiet paved lanes, from the lakefront of Limone sul Garda to the 15 m Sopino waterfall. You cross the car-free old town, walk among olive trees and climb a stairway beside the stream. Best from autumn to spring."
+  },
+  "it": {
+   "summary": "Una breve passeggiata, soprattutto su stradine asfaltate tranquille, dal lungolago di Limone sul Garda alla cascata di Sopino, alta 15 m. Attraversi il centro storico pedonale, cammini tra gli ulivi e sali una scalinata accanto al torrente. Meglio dall’autunno alla primavera."
+  }
+ },
+ "limone-sentiero-del-sole": {
+  "from": "7a3d491b364a",
+  "en": {
+   "summary": "A walk from the lakefront of Limone sul Garda along the cycle path that hangs above the water, as far as the Trentino border. You come back on the old Sentiero del Sole, past First World War posts and a lime kiln. Best from autumn to spring."
+  },
+  "it": {
+   "summary": "Una passeggiata dal lungolago di Limone sul Garda lungo la ciclopedonale sospesa sull’acqua, fino al confine con il Trentino. Torni sul vecchio Sentiero del Sole, oltre postazioni della Prima guerra mondiale e una calchera. Meglio dall’autunno alla primavera."
+  }
+ },
+ "lombardia-bergamo-colle-maresana": {
+  "from": "301a90f49d5b",
+  "en": {
+   "summary": "A short climb from the northern edge of Bergamo through chestnut woods to the Colle della Maresana. This green balcony looks over the city and the plain, and has an old church, San Marco. Come back the same way."
+  },
+  "it": {
+   "summary": "Una breve salita dal margine nord di Bergamo tra boschi di castagno fino al Colle della Maresana. È un balcone verde sulla città e sulla pianura, con l’antica chiesa di San Marco. Ritorno per la stessa via."
+  }
+ },
+ "lombardia-reggetto-piani-di-artavaggio": {
+  "from": "055766339979",
+  "en": {
+   "summary": "A steady climb from the stone hamlet of Reggetto, through beech woods and two summer pastures. It ends on the grassy Piani di Artavaggio, above 1,600 m. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita regolare dalla frazione in pietra di Reggetto, tra faggete e due alpeggi. Arrivi ai prati dei Piani di Artavaggio, oltre i 1.600 m. Ritorno per la stessa via."
+  }
+ },
+ "orobie-baita-camplano-colle-zambla": {
+  "from": "675ff33180e9",
+  "en": {
+   "summary": "A walk from the Colle di Zambla past old farmsteads and pastures, then through the woods along the side of the Cima di Grem. It ends at the Baita Camplano, at 1,830 m. Go between April and October. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata dal Colle di Zambla oltre vecchie cascine e pascoli, poi nel bosco lungo i fianchi della Cima di Grem. Arrivi alla Baita Camplano, a 1.830 m. Vai da aprile a ottobre. Ritorno per la stessa via."
+  }
+ },
+ "orobie-cima-di-grem-plassa-zambla": {
+  "from": "2a1134ffd8f1",
+  "en": {
+   "summary": "A climb from Plassa, above Zambla Alta, across sunny pastures below the Pizzo Arera. It ends at the cross on the Cima di Grem, at 2,049 m. Go between April and October. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita da Plassa, sopra Zambla Alta, attraverso i pascoli soleggiati sotto il Pizzo Arera. Arrivi alla croce della Cima di Grem, a 2.049 m. Vai da aprile a ottobre. Ritorno per la stessa via."
+  }
+ },
+ "orobie-lago-moro-foppolo": {
+  "from": "9245ef80c31c",
+  "en": {
+   "summary": "A climb from the top of Foppolo, on the Passo Dordona track and across Monte Toro, to the Montebello and the Lago Moro. The lake is at about 2,235 m. Go between April and October. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita dalla parte alta di Foppolo, sulla sterrata del Passo Dordona e attraverso il Monte Toro, fino al Montebello e al Lago Moro. Il lago è a circa 2.235 m. Vai da aprile a ottobre. Ritorno per la stessa via."
+  }
+ },
+ "orobie-passo-branchino-mezzeno": {
+  "from": "2a41b81dad6a",
+  "en": {
+   "summary": "A walk from the Baite di Mezzeno, above Roncobello, over meadows and through woods to the grassy Passo Branchino, at 1,821 m. The path is called the Sentiero delle Farfalle, the butterfly path. Go between May and October. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata dalle Baite di Mezzeno, sopra Roncobello, per prati e boschi fino all’erboso Passo Branchino, a 1.821 m. Il percorso si chiama Sentiero delle Farfalle. Vai da maggio a ottobre. Ritorno per la stessa via."
+  }
+ },
+ "orobie-rifugio-gherardi-regadur-pizzino": {
+  "from": "be6a28c63155",
+  "en": {
+   "summary": "A walk from Quindicina, above Pizzino, over the pastures of the Val Taleggio to the Rifugio Gherardi. It goes on to a mountain pass, the Bocchetta di Regadur, at 1,850 m. Go between April and October. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata da Quindicina, sopra Pizzino, per i pascoli della Val Taleggio fino al Rifugio Gherardi. Prosegue fino alla Bocchetta di Regadur, a 1.850 m. Vai da aprile a ottobre. Ritorno per la stessa via."
+  }
+ },
+ "pontedilegno-case-di-viso-scursai": {
+  "from": "5383d26b407a",
+  "en": {
+   "summary": "A loop from Pezzo, above Ponte di Legno, up through forest and pastures to the huts of Pirli. You pass a small lake, the Laghetto di Viso, and Case di Viso, then come back down the other side of the valley."
+  },
+  "it": {
+   "summary": "Un anello da Pezzo, sopra Ponte di Legno, su per bosco e pascoli fino alle baite di Pirli. Passi per il Laghetto di Viso e Case di Viso, poi torni giù per l’altro versante della valle."
+  }
+ },
+ "taleggio-avolasio-piani-artavaggio": {
+  "from": "2efff6ff17ed",
+  "en": {
+   "summary": "A walk on a forest road from Avolasio, above Vedeseta, through woods and along the ridge. It ends on the pastures of the Piani di Artavaggio, at 1,641 m. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata su strada forestale da Avolasio, sopra Vedeseta, nel bosco e lungo il crinale. Arrivi ai pascoli dei Piani di Artavaggio, a 1.641 m. Ritorno per la stessa via."
+  }
+ },
+ "tremosine-monte-bestone-panorami": {
+  "from": "66f1effee19b",
+  "en": {
+   "summary": "A short loop above Tremosine, up a ridge to the bell on Monte Bestone. It has one of the widest views over Lake Garda. You come down an old military path. Good all year on a clear day."
+  },
+  "it": {
+   "summary": "Un breve anello sopra Tremosine, su una cresta fino alla campana del Monte Bestone. Ha uno dei panorami più ampi sul Lago di Garda. Scendi per un vecchio sentiero militare. Bello tutto l’anno nelle giornate limpide."
+  }
+ },
+ "valchiavenna-ai-laghi-del-baldiscio": {
+  "from": "07bfff4fcc3f",
+  "en": {
+   "summary": "A long climb from Isola, never too hard, past Cà Raseri and the Alpe Borghetto and across wide pastures. It ends at Lago Grande and the Rifugio Baldiscio. Go between late June and early October. Come back the same way."
+  },
+  "it": {
+   "summary": "Una salita lunga ma mai troppo dura da Isola, oltre Cà Raseri e l’Alpe Borghetto e per ampi pascoli. Arrivi al Lago Grande e al Rifugio Baldiscio. Vai da fine giugno a inizio ottobre. Ritorno per la stessa via."
+  }
+ },
+ "valle-sabbia-idro-anfo-lakeside-path": {
+  "from": "791fb64fe590",
+  "en": {
+   "summary": "A flat walk along the west shore of Lago d’Idro, from Pieve di Idro through Anfo to the park below the Rocca d’Anfo fortress. Turn round in Anfo for a shorter walk. Come back the same way."
+  },
+  "it": {
+   "summary": "Una passeggiata pianeggiante lungo la sponda occidentale del Lago d’Idro, da Pieve di Idro attraverso Anfo fino al parco sotto la fortezza della Rocca d’Anfo. Per accorciare, torna indietro ad Anfo. Ritorno per la stessa via."
+  }
+ },
+ "valtellina-passo-di-campagneda": {
+  "from": "f97b0ac159e2",
+  "en": {
+   "summary": "A popular walk from Campo Moro past the Rifugio Zoia and the Alpe Campagneda pastures, then past small lakes. It ends at the Passo di Campagneda, a mountain pass on the Swiss border. Go between July and early October. Come back the same way."
+  },
+  "it": {
+   "summary": "Un’escursione frequentata da Campo Moro oltre il Rifugio Zoia e i pascoli dell’Alpe Campagneda, poi oltre piccoli laghi. Arrivi al Passo di Campagneda, sul confine svizzero. Vai da luglio a inizio ottobre. Ritorno per la stessa via."
+  }
+ },
+ "valtellina-rifugi-porro-e-ventina": {
+  "from": "c6894850345e",
+  "en": {
+   "summary": "A classic, easy walk from Chiareggio up a wide mule track to two mountain huts, the Rifugio Porro and the Rifugio Ventina. They stand on a meadow at the foot of Monte Disgrazia. Go between June and October. Come back the same way."
+  },
+  "it": {
+   "summary": "Un’escursione classica e facile da Chiareggio su un’ampia mulattiera fino al Rifugio Porro e al Rifugio Ventina. Sono su un pianoro erboso ai piedi del Monte Disgrazia. Vai da giugno a ottobre. Ritorno per la stessa via."
+  }
+ },
+ "valtellina-val-di-rezzalo-san-bernardo": {
+  "from": "4a9a0ec79b22",
+  "en": {
+   "summary": "A walk into the Val di Rezzalo, in the Stelvio National Park, on an old mule track beside the stream. It goes from Fontanaccia to the plain of San Bernardo and its little church. Best from September to November. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata nella Val di Rezzalo, nel Parco Nazionale dello Stelvio, su un’antica mulattiera accanto al torrente. Va da Fontanaccia alla piana di San Bernardo e alla sua chiesetta. Meglio da settembre a novembre. Ritorno per la stessa via."
+  }
+ },
+ "valtellina-val-zebru-baite-campo": {
+  "from": "7f3ce1f6be1f",
+  "en": {
+   "summary": "A walk up the Val Zebrù, in the Stelvio National Park, on the gravel valley road. It goes from Niblogo through larch woods to the Baite Campo, at nearly 2,000 m. Best from September to November. Come back the same way."
+  },
+  "it": {
+   "summary": "Una camminata su per la Val Zebrù, nel Parco Nazionale dello Stelvio, sulla strada sterrata di fondovalle. Va da Niblogo, tra i lariceti, alle Baite Campo, a quasi 2.000 m. Meglio da settembre a novembre. Ritorno per la stessa via."
+  }
+ },
+ "altogarda-alveo-lago-bondo": {
+  "from": "97f0bdc85945",
+  "en": {
+   "summary": "An easy, almost flat loop from Pertica, above Vesio di Tremosine, round the bed of the vanished lake of Bondo. You walk on a quiet road and farm tracks between meadows and woods.",
+   "tips": "Park at Pertica, above Vesio. Good all year; in summer the morning is cooler. Bring binoculars for the wide views from Pertica and along the valley."
+  },
+  "it": {
+   "summary": "Un facile anello quasi pianeggiante dalla Pertica, sopra Vesio di Tremosine, attorno all’alveo dello scomparso lago di Bondo. Cammini su una strada tranquilla e strade sterrate tra prati e boschi.",
+   "tips": "Parcheggia alla Pertica, sopra Vesio. Bello tutto l’anno; d’estate la mattina è più fresca. Porta il binocolo per le ampie vedute dalla Pertica e lungo la valle."
+  }
+ },
+ "altogarda-pini-silvestri-armo": {
+  "from": "0597f8ffcb9d",
+  "en": {
+   "summary": "A loop from Armo, in the Valvestino, up the Armarolo valley among giant Scots pines. You pass a mill and a wartime bridge and reach the Messane meadows, which have a wide view. You come back down through beech woods.",
+   "tips": "Park at the entrance to Armo, or take the bus from Gargnano. The walk is most beautiful in spring and autumn. The Messane meadows are a good place to stop."
+  },
+  "it": {
+   "summary": "Un anello da Armo, in Valvestino, su per la valle dell’Armarolo tra enormi pini silvestri. Passi per un mulino e un ponte della Grande Guerra e arrivi ai prati di Messane, con un’ampia vista. Torni in discesa tra le faggete.",
+   "tips": "Parcheggia all’ingresso di Armo, oppure prendi l’autobus da Gargnano. Il percorso è più bello in primavera e in autunno. I prati di Messane sono un buon posto per una sosta."
+  }
+ },
+ "camonica-rifugio-baita-fontaneto": {
+  "from": "b29f02687dbf",
+  "en": {
+   "summary": "A flat walk from Campolaro, on the Crocedomini road, across a stream and through the wood to the Rifugio Baita Fontaneto. The hut has an alpine garden and stands in the Adamello park. Come back the same way.",
+   "tips": "Drive up from Bienno or Breno to Campolaro. In summer, visit the hut’s alpine garden."
+  },
+  "it": {
+   "summary": "Una passeggiata pianeggiante da Campolaro, sulla strada del Crocedomini, oltre un torrente e nel bosco fino al Rifugio Baita Fontaneto. Il rifugio ha un giardino alpino ed è nel Parco dell’Adamello. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Bienno o da Breno fino a Campolaro. D’estate visita il giardino alpino del rifugio."
+  }
+ },
+ "camonica-sentiero-dei-cervi-dosso-turicla": {
+  "from": "0abd324d52fa",
+  "en": {
+   "summary": "A gentle old military track from the church of Mola, above Edolo, through a larch wood where deer are often seen. It ends at the First World War gun posts of the Dosso Turicla. Come back the same way.",
+   "tips": "Drive up from Edolo to the church of Mola. Go early or late in the day to see the deer."
+  },
+  "it": {
+   "summary": "Una dolce mulattiera militare dalla chiesetta di Mola, sopra Edolo, in un lariceto dove spesso si vedono i cervi. Arrivi alle postazioni della Grande Guerra del Dosso Turicla. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Edolo fino alla chiesetta di Mola. Vieni presto o tardi nella giornata per vedere i cervi."
+  }
+ },
+ "camonica-val-grande-vezza": {
+  "from": "172b19a67f50",
+  "en": {
+   "summary": "A steady climb from Vezza d’Oglio up the Val Grande, on a paved and cobbled road into the Stelvio National Park. It ends at the little church of Caret. Dogs are allowed only from 15 July to 15 September. Come back the same way.",
+   "tips": "Come with your dog only between 15 July and 15 September. From Caret you can go on to the Bivacco Saverio Occhi and the Passo di Pietra Rossa."
+  },
+  "it": {
+   "summary": "Una salita costante da Vezza d’Oglio su per la Val Grande, su una strada asfaltata e acciottolata nel Parco Nazionale dello Stelvio. Arrivi alla chiesetta di Caret. I cani sono ammessi solo dal 15 luglio al 15 settembre. Ritorno per la stessa via.",
+   "tips": "Vieni con il cane solo tra il 15 luglio e il 15 settembre. Da Caret si può proseguire fino al Bivacco Saverio Occhi e al Passo di Pietra Rossa."
+  }
+ },
+ "canavese-oa-305298442": {
+  "from": "c8a2f55bf8c0",
+  "en": {
+   "summary": "A loop from Vico Canavese up to open pastures with a view over the Valchiusella. You go through woods to the Pian Campiglia pine wood and come back past a stone quarry.",
+   "tips": "Start in the centre of Vico Canavese. Good in every season. Bring a picnic for Pian Campiglia."
+  },
+  "it": {
+   "summary": "Un anello da Vico Canavese fino a pascoli aperti con vista sulla Valchiusella. Attraversi i boschi fino alla pineta di Pian Campiglia e torni davanti a una cava di diorite.",
+   "tips": "Parti dal centro di Vico Canavese. Va bene in ogni stagione. Porta un pic-nic per Pian Campiglia."
+  }
+ },
+ "canavese-oa-305312972": {
+  "from": "45224933c0d6",
+  "en": {
+   "summary": "A walk from Brosso, in the Valchiusella, down into the Assa valley among the remains of the Brosso mines. You see old forges, kilns and closed mine entrances. Come back up the same way.",
+   "tips": "Start in Piazza Sclopis, Brosso. The San Rocco chapel has a display of minerals, and you can also visit the Ca Martolo museum."
+  },
+  "it": {
+   "summary": "Una camminata da Brosso, in Valchiusella, giù nel vallone dell’Assa tra i resti delle miniere di Brosso. Vedi antiche fucine, forni e ingressi di miniera chiusi. Ritorno in salita per la stessa via.",
+   "tips": "Parti da Piazza Sclopis, a Brosso. Nella cappella di San Rocco c’è un’esposizione di minerali, e puoi visitare anche il museo Ca Martolo."
+  }
+ },
+ "il-rifugio-alpe-granda": {
+  "from": "c92269121902",
+  "en": {
+   "summary": "A farm road and a dirt track from Our di Fondo, above Buglio in Monte, up to the pastures of the Alpe Granda and its hut. Come back the same way.",
+   "tips": "Drive up from Buglio in Monte to Our di Fondo. Come in late spring or summer, when the pastures are green."
+  },
+  "it": {
+   "summary": "Una strada agricola e una pista sterrata da Our di Fondo, sopra Buglio in Monte, fino ai pascoli dell’Alpe Granda e al suo rifugio. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Buglio in Monte fino a Our di Fondo. Vieni a fine primavera o d’estate, quando i pascoli sono verdi."
+  }
+ },
+ "il-val-sanguigno-rifugio-gianpace": {
+  "from": "b5a1d4948837",
+  "en": {
+   "summary": "A steep mule track up the wild Val Sanguigno, beside waterfalls and through beech woods, to the Rifugio Gianpace. It starts at the Aviasco power station, above Valgoglio. Come back the same way.",
+   "tips": "Drive up from Gromo to the Aviasco power station. Come in October for the red leaves that give the valley its name."
+  },
+  "it": {
+   "summary": "Una ripida mulattiera su per la selvaggia Val Sanguigno, accanto alle cascate e nei boschi di faggi, fino al Rifugio Gianpace. Parte dalla centrale di Aviasco, sopra Valgoglio. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Gromo fino alla centrale di Aviasco. Vieni in ottobre per le foglie rosse che danno il nome alla valle."
+  }
+ },
+ "iseo-sarnico-croce-predore": {
+  "from": "3e6ea3ed0136",
+  "en": {
+   "summary": "A long climb from Sarnico through the woods, past La Forcella and the Colle Cambline. It ends at the Croce di Predore, a cross with a view over Lake Iseo. Come back the same way.",
+   "tips": "Start at the post office in Sarnico. Best in spring and autumn; in summer start early. For a shorter walk, turn back at La Forcella."
+  },
+  "it": {
+   "summary": "Una lunga salita da Sarnico nel bosco, oltre la Forcella e il Colle Cambline. Arrivi alla Croce di Predore, con vista sul Lago d’Iseo. Ritorno per la stessa via.",
+   "tips": "Parti dalle Poste di Sarnico. Meglio in primavera e in autunno; d’estate parti presto. Per accorciare, torna indietro alla Forcella."
+  }
+ },
+ "lecco-curone-sant-ambrogio-al-monte": {
+  "from": "f40d02692766",
+  "en": {
+   "summary": "A gentle loop in the Montevecchia and Curone park, over a hilltop “pyramid” and down through vineyards and chestnut woods to the Curone stream. It starts at Sant’Ambrogio al Monte and comes back by the Galbusera farms.",
+   "tips": "Start at Sant’Ambrogio al Monte. Good all year; in summer the woods by the Curone are cool. The Cascina Ratta and the Galbusera farms serve local food."
+  },
+  "it": {
+   "summary": "Un dolce anello nel parco di Montevecchia e del Curone, oltre una “piramide” in cima al colle e giù tra vigneti e castagneti fino al torrente Curone. Parte da Sant’Ambrogio al Monte e torna per le cascine Galbusera.",
+   "tips": "Parti da Sant’Ambrogio al Monte. Bello tutto l’anno; d’estate i boschi lungo il Curone sono freschi. La Cascina Ratta e le cascine Galbusera servono cucina locale."
+  }
+ },
+ "lombardy-bivacco-la-plana-chiesa-della-madonna-della-mercede": {
+  "from": "c8e720ec38a2",
+  "en": {
+   "summary": "A climb from Colzate through woods and clearings, past the Chiesa di San Bernardino, to the Chiesa della Madonna della Mercede. Come back the same way.",
+   "tips": "Start at Colzate. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una salita da Colzate tra boschi e radure, oltre la Chiesa di San Bernardino, fino alla Chiesa della Madonna della Mercede. Ritorno per la stessa via.",
+   "tips": "Parti da Colzate. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "lombardy-borno-sentiero-degli-abeti-rossi": {
+  "from": "2a9b31176da0",
+  "en": {
+   "summary": "A loop from Borno across open slopes and pastures, past the Cappella di Sedulzo and back to the start.",
+   "tips": "Start at Borno. The slopes have little shade, so start early on hot days."
+  },
+  "it": {
+   "summary": "Un anello da Borno su pendii aperti e pascoli, oltre la Cappella di Sedulzo e ritorno al punto di partenza.",
+   "tips": "Parti da Borno. I pendii hanno poca ombra: nelle giornate calde parti presto."
+  }
+ },
+ "lombardy-borno-sentiero-delle-palete": {
+  "from": "2b57d3ce3851",
+  "en": {
+   "summary": "A loop from Borno across open slopes and pastures, past the Chiesetta di San Fiorino and back to the start.",
+   "tips": "Start at Borno. The slopes have little shade, so start early on hot days."
+  },
+  "it": {
+   "summary": "Un anello da Borno su pendii aperti e pascoli, oltre la Chiesetta di San Fiorino e ritorno al punto di partenza.",
+   "tips": "Parti da Borno. I pendii hanno poca ombra: nelle giornate calde parti presto."
+  }
+ },
+ "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima": {
+  "from": "7dd56be0f160",
+  "en": {
+   "summary": "A signed loop from Corna Imagna through woods and clearings, past the Chiesa di S. Domenico and Curnino Alto, and back to the start.",
+   "tips": "Start at Corna Imagna. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Un anello segnalato da Corna Imagna tra boschi e radure, oltre la Chiesa di S. Domenico e Curnino Alto, e ritorno al punto di partenza.",
+   "tips": "Parti da Corna Imagna. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "lombardy-crocetta-percorso-dell-acqua": {
+  "from": "3e9a6b99b0e5",
+  "en": {
+   "summary": "A loop from Crocetta through the woods, past the Fonte Pizzoli spring and Segherie, and back to the start.",
+   "tips": "Start at Crocetta. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Un anello da Crocetta nel bosco, oltre la Fonte Pizzoli e Segherie, e ritorno al punto di partenza.",
+   "tips": "Parti da Crocetta. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "lombardy-merla-sentiero-delle-miniere": {
+  "from": "bac46acd96b5",
+  "en": {
+   "summary": "A short signed loop through the woods from Merla.",
+   "tips": "Start at Merla. Most of the walk is in the shade, so it suits warm days."
+  },
+  "it": {
+   "summary": "Un breve anello segnalato nel bosco da Merla.",
+   "tips": "Parti da Merla. Il percorso è per lo più all’ombra, quindi va bene nelle giornate calde."
+  }
+ },
+ "lombardy-monno-sambucc": {
+  "from": "a08d3ef31f67",
+  "en": {
+   "summary": "A loop from Monno through woods and clearings, past the Chiesa dei Santi Sebastiano e Fabiano, Framonno and Dosso, and back to the start.",
+   "tips": "Start at Monno. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Un anello da Monno tra boschi e radure, oltre la Chiesa dei Santi Sebastiano e Fabiano, Framonno e Dosso, e ritorno al punto di partenza.",
+   "tips": "Parti da Monno. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "lombardy-rasega-percorso-dei-frutti-di-bosco": {
+  "from": "59bfc7a96d6a",
+  "en": {
+   "summary": "A short loop from Rasega across open slopes and pastures, past Dosso Maione and back to the start.",
+   "tips": "Start at Rasega. The slopes have little shade, so start early on hot days."
+  },
+  "it": {
+   "summary": "Un breve anello da Rasega su pendii aperti e pascoli, oltre Dosso Maione e ritorno al punto di partenza.",
+   "tips": "Parti da Rasega. I pendii hanno poca ombra: nelle giornate calde parti presto."
+  }
+ },
+ "lombardy-rifugio-rosa-di-baremone-passo-spina": {
+  "from": "77bfa9ee3606",
+  "en": {
+   "summary": "A short walk from the Passo della Spina through woods and clearings to Casinello di Baremone. Come back the same way.",
+   "tips": "Start at the Passo della Spina. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una breve camminata dal Passo della Spina tra boschi e radure fino a Casinello di Baremone. Ritorno per la stessa via.",
+   "tips": "Parti dal Passo della Spina. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "lombardy-rovedolo-grassi-vandei": {
+  "from": "d6b951614e00",
+  "en": {
+   "summary": "A climb from Rovedolo through woods and clearings, past Vallone, to Grassi Vandei. Come back the same way.",
+   "tips": "Start at Rovedolo. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Una salita da Rovedolo tra boschi e radure, oltre Vallone, fino a Grassi Vandei. Ritorno per la stessa via.",
+   "tips": "Parti da Rovedolo. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "lombardy-val-palot-malghe-in-rete-anello-5-val-palot": {
+  "from": "1ab4debc43f1",
+  "en": {
+   "summary": "A long loop from Val Palot through woods and clearings, past the Rifugio Medelet and the Colle di San Zeno, and back to the start.",
+   "tips": "Start at Val Palot. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Un lungo anello dalla Val Palot tra boschi e radure, oltre il Rifugio Medelet e il Colle di San Zeno, e ritorno al punto di partenza.",
+   "tips": "Parti dalla Val Palot. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "lombardy-zelbio-anello-dei-tre-campanili": {
+  "from": "c0b443f1e7c2",
+  "en": {
+   "summary": "A signed loop from Zelbio across open slopes and pastures, past Erno and Veleso, and back to the start.",
+   "tips": "Start at Zelbio. The slopes have little shade, so start early on hot days."
+  },
+  "it": {
+   "summary": "Un anello segnalato da Zelbio su pendii aperti e pascoli, oltre Erno e Veleso, e ritorno al punto di partenza.",
+   "tips": "Parti da Zelbio. I pendii hanno poca ombra: nelle giornate calde parti presto."
+  }
+ },
+ "marittime-147596": {
+  "from": "b4c484fec310",
+  "en": {
+   "summary": "A climb from San Bernardo di Desertetto through beech woods to a high pasture valley full of hollows in the rock. It ends at the Colle dell’Arpione, a mountain pass. Come back the same way.",
+   "tips": "Park in San Bernardo di Desertetto, above Valdieri. In high summer start early."
+  },
+  "it": {
+   "summary": "Una salita da San Bernardo di Desertetto nella faggeta fino a un vallone di pascoli pieno di doline. Arrivi al Colle dell’Arpione. Ritorno per la stessa via.",
+   "tips": "Parcheggia a San Bernardo di Desertetto, sopra Valdieri. In piena estate parti presto."
+  }
+ },
+ "marittime-147598": {
+  "from": "bd1b4456de1e",
+  "en": {
+   "summary": "A short loop from Sant’Anna di Valdieri up old mule tracks through the woods to two hamlets, Tetti Bartola and Tetti Bariau. Their roofs are thatched with rye. You come back down a cobbled mule track.",
+   "tips": "Park by the Rye Museum in Sant’Anna di Valdieri. The museum is worth a visit too."
+  },
+  "it": {
+   "summary": "Un breve anello da Sant’Anna di Valdieri su per antiche mulattiere nel bosco fino a due borgate, Tetti Bartola e Tetti Bariau. I loro tetti sono in paglia di segale. Torni giù per una mulattiera selciata.",
+   "tips": "Parcheggia vicino al Museo della Segale a Sant’Anna di Valdieri. Vale la pena visitare anche il museo."
+  }
+ },
+ "marittime-148425": {
+  "from": "fd809cd2f674",
+  "en": {
+   "summary": "A climb from Terme di Valdieri, over a long footbridge and up a paved mule track that zigzags through the forest. It ends at the meadows and clear pools of the Lagarot di Lourousa. Come back the same way.",
+   "tips": "Park at Terme di Valdieri; you pay in summer. Bring a picnic for the meadows by the pools."
+  },
+  "it": {
+   "summary": "Una salita da Terme di Valdieri, oltre una lunga passerella e su per una mulattiera selciata a tornanti nel bosco. Arrivi ai prati e alle limpide pozze del Lagarot di Lourousa. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Terme di Valdieri; d’estate si paga. Porta un picnic per i prati accanto alle pozze."
+  }
+ },
+ "marittime-154534": {
+  "from": "5328fe7e879c",
+  "en": {
+   "summary": "A loop in the Marguareis park from Pian delle Gorre through beech and fir woods to the Pis del Pesio. This waterfall bursts from a rock wall in spring. You come back past the Saut waterfalls.",
+   "tips": "Park at Pian delle Gorre, above the Certosa di Pesio. Go in late spring to see the Pis flowing: it dries up later in the year."
+  },
+  "it": {
+   "summary": "Un anello nel parco del Marguareis da Pian delle Gorre tra faggi e abeti fino al Pis del Pesio. In primavera questa cascata sgorga da una parete rocciosa. Torni accanto alle cascate del Saut.",
+   "tips": "Parcheggia a Pian delle Gorre, sopra la Certosa di Pesio. Vai a tarda primavera per vedere il Pis in piena: più avanti nell’anno si asciuga."
+  }
+ },
+ "marittime-170022": {
+  "from": "c4e9b488500e",
+  "en": {
+   "summary": "A steep climb from the Pian della Casa del Re up the Vallone dell’Assedras, over two footbridges and in long zigzags. It ends at the Remondino hut, below the Argentera. Come back the same way.",
+   "tips": "Drive to Pian della Casa del Re, at the head of the Valletta valley. This walk is only for fit dogs used to steep steps."
+  },
+  "it": {
+   "summary": "Una salita ripida dal Pian della Casa del Re su per il Vallone dell’Assedras, oltre due passerelle e lunghi tornanti. Arrivi al Rifugio Remondino, sotto l’Argentera. Ritorno per la stessa via.",
+   "tips": "Sali in auto al Pian della Casa del Re, in testa al Vallone della Valletta. Il percorso è solo per cani allenati e abituati ai gradini ripidi."
+  }
+ },
+ "marittime-177107": {
+  "from": "657b9be464b6",
+  "en": {
+   "summary": "A loop from the Pian dell’Arma hut up a broad grassy ridge to the top of Monte Armetta, between the Alps and the sea. You come back along the crest and down a mule track through larches.",
+   "tips": "Park at the Rifugio Pian dell’Arma, above Caprauna. Go in spring for the flowers, or on a clear day for the view to the sea."
+  },
+  "it": {
+   "summary": "Un anello dal Rifugio Pian dell’Arma su per un’ampia dorsale prativa fino alla vetta del Monte Armetta, tra le Alpi e il mare. Torni lungo il crinale e giù per una mulattiera tra i larici.",
+   "tips": "Parcheggia al Rifugio Pian dell’Arma, sopra Caprauna. Vai in primavera per le fioriture, o in una giornata limpida per la vista sul mare."
+  }
+ },
+ "monferrato-dal-po-tappa-1b": {
+  "from": "adbb90efe2fd",
+  "en": {
+   "summary": "A walk in the Monferrato hills from Collina Magra through oak woods and vineyards, past old farmsteads, to Cascina Luca. It is stage 1B of the Dal Po al Monferrato trail. Come back the same way.",
+   "tips": "Start at the end of the lane north of Collina Magra. Best in spring and autumn; avoid the heat of summer afternoons."
+  },
+  "it": {
+   "summary": "Una camminata sulle colline del Monferrato da Collina Magra tra boschi di roveri e vigne, oltre antiche cascine, fino a Cascina Luca. È la tappa 1B del percorso Dal Po al Monferrato. Ritorno per la stessa via.",
+   "tips": "Parti dal fondo della stradina a nord di Collina Magra. Ideale in primavera e in autunno; evita il caldo dei pomeriggi estivi."
+  }
+ },
+ "orobie-bortolotti-baita-nedulo": {
+  "from": "ade25db54a6d",
+  "en": {
+   "summary": "A lane past the high hamlets above Valgoglio, then a steady path through thick woods. It ends at the Baita Nedulo, on the edge of the Cardeto pastures. Come back the same way.",
+   "tips": "Drive up from Valgoglio to Bortolotti. Go between May and October. The lane has the views and the wood has the shade."
+  },
+  "it": {
+   "summary": "Una stradina oltre le contrade alte sopra Valgoglio, poi un sentiero regolare nei boschi fitti. Arrivi alla Baita Nedulo, al margine dei pascoli di Cardeto. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Valgoglio fino ai Bortolotti. Vai da maggio a ottobre. Dalla stradina hai il panorama, nel bosco l’ombra."
+  }
+ },
+ "orobie-nona-passo-della-manina": {
+  "from": "284f52556481",
+  "en": {
+   "summary": "A dirt road from Nona, above Vilminore, up the Nembo valley past the old miners’ huts of the Case Rosse. A path then crosses the Monte Pizzul to the chapel at the Passo della Manina. Come back the same way.",
+   "tips": "Park in Nona; you pay in summer. Go between April and October. Early in the season, check for snow below the pass."
+  },
+  "it": {
+   "summary": "Una strada sterrata da Nona, sopra Vilminore, su per la valle del Nembo oltre le vecchie baracche dei minatori delle Case Rosse. Un sentiero attraversa poi il Monte Pizzul fino alla chiesetta del Passo della Manina. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Nona; d’estate si paga. Vai da aprile a ottobre. A inizio stagione verifica la neve sotto il passo."
+  }
+ },
+ "orobie-novazza-rifugio-gianpace": {
+  "from": "ff0643788892",
+  "en": {
+   "summary": "A woodland path from the mines above Novazza, along the Goglio valley and up the Val Sanguigno. It ends at the Rifugio Gianpace, a stone hut in the Orobie park. Come back the same way.",
+   "tips": "Park at the mines above Novazza. Go between May and October; in October the leaves of the Val Sanguigno turn red."
+  },
+  "it": {
+   "summary": "Un sentiero nel bosco dalle miniere sopra Novazza, lungo la valle del Goglio e su per la Val Sanguigno. Arrivi al Rifugio Gianpace, in pietra, nel Parco delle Orobie. Ritorno per la stessa via.",
+   "tips": "Parcheggia alle miniere sopra Novazza. Vai da maggio a ottobre; in ottobre le foglie della Val Sanguigno diventano rosse."
+  }
+ },
+ "orobie-olmo-al-brembo-redivo": {
+  "from": "d670151ba44f",
+  "en": {
+   "summary": "An old path from Olmo al Brembo along the Acqua Nera and through a natural rock arch, the Pizzarèla. It leads to the hamlets of Lavaggio, Valle and Redivo. Come back the same way.",
+   "tips": "Park in Olmo al Brembo. The walk is low, so it is good in most seasons. From Lavaggio, a short stair leads up to the church of San Rocco on its knoll."
+  },
+  "it": {
+   "summary": "Un vecchio sentiero da Olmo al Brembo lungo l’Acqua Nera e attraverso un arco di roccia, la Pizzarèla. Porta alle frazioni di Lavaggio, Valle e Redivo. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Olmo al Brembo. Il percorso è basso, quindi va bene in quasi tutte le stagioni. Da Lavaggio una breve scaletta porta alla chiesetta di San Rocco sul suo dosso."
+  }
+ },
+ "orobie-segherie-le-some": {
+  "from": "21098b9ac72c",
+  "en": {
+   "summary": "A steep forest road from the Segherie bridge, above Azzone, through spruce woods to the pastures of Le Some in the Val di Scalve. Come back the same way.",
+   "tips": "Park in Azzone, then drive or walk the Via Decia to the Segherie. You can go all year; in winter check for snow and ice on the forest road."
+  },
+  "it": {
+   "summary": "Una ripida strada forestale dal ponte delle Segherie, sopra Azzone, nei boschi di abeti fino ai pascoli delle Some in Val di Scalve. Ritorno per la stessa via.",
+   "tips": "Parcheggia ad Azzone e prosegui in auto o a piedi sulla via Decia fino alle Segherie. Puoi andare tutto l’anno; d’inverno verifica neve e ghiaccio sulla strada forestale."
+  }
+ },
+ "orobie-valle-falghera-valtorta": {
+  "from": "a2ae6b6e70aa",
+  "en": {
+   "summary": "A path through tall beech woods up the Valle Falghera, above Valtorta. It follows an old iron road past a mine entrance and across two streams, the Caravino and the Borae. Come back the same way.",
+   "tips": "Drive 1.5 km up the Ceresola road from Valtorta to the start. The beeches are lovely in autumn. Do not go after heavy rain, when the streams run high."
+  },
+  "it": {
+   "summary": "Un sentiero nelle alte faggete su per la Valle Falghera, sopra Valtorta. Segue l’antica via del ferro oltre un imbocco di miniera e due torrenti, il Caravino e il Borae. Ritorno per la stessa via.",
+   "tips": "Sali in auto per 1,5 km sulla strada di Ceresola da Valtorta fino alla partenza. In autunno i faggi sono bellissimi. Non andare dopo piogge forti, quando i torrenti sono alti."
+  }
+ },
+ "piedmont-asti-rt-grangiro": {
+  "from": "fa4272a20527",
+  "en": {
+   "summary": "The long loop of the Rocchetta Tanaro natural park, in the Monferrato hills. It goes through old oak woods, down to two stream valleys and back up to the ridges, past a pond and the Fonte Canaà spring.",
+   "tips": "Start at the Sant’Emiliano car park. Good in every season; the woods are cool in summer and colourful in autumn."
+  },
+  "it": {
+   "summary": "Il lungo giro del Parco naturale di Rocchetta Tanaro, nelle colline del Monferrato. Attraversa vecchi querceti, scende in due valli di rii e risale ai crinali, oltre uno stagno e la Fonte Canaà.",
+   "tips": "Parti dal parcheggio di Sant’Emiliano. Va bene in ogni stagione; d’estate il bosco è fresco e d’autunno pieno di colori."
+  }
+ },
+ "piedmont-asti-vs-trevescovi": {
+  "from": "62e90ea3b8c4",
+  "en": {
+   "summary": "A short loop in the Val Sarmassa nature reserve, in the Monferrato hills. It passes tall oaks and vineyards with views to the Langhe, then goes down to the little Lago Valtiverno and back.",
+   "tips": "Start at the Tre Vescovi car park. Good in every season. After rain, take the way down to the lake slowly."
+  },
+  "it": {
+   "summary": "Un breve anello nella Riserva naturale della Val Sarmassa, nelle colline del Monferrato. Passa tra alte querce e vigneti con vista sulle Langhe, poi scende al piccolo Lago Valtiverno e torna.",
+   "tips": "Parti dal parcheggio Tre Vescovi. Va bene in ogni stagione. Dopo la pioggia affronta con calma la discesa verso il lago."
+  }
+ },
+ "piedmont-caldirola-anello-delle-fontane-di-caldirola": {
+  "from": "80dde1b9e4c7",
+  "en": {
+   "summary": "A signed loop from Caldirola through woods and clearings, past a viewpoint and back to the start.",
+   "tips": "Start at Caldirola. Some of the walk is in the shade and some is open."
+  },
+  "it": {
+   "summary": "Un anello segnalato da Caldirola tra boschi e radure, oltre un belvedere e ritorno al punto di partenza.",
+   "tips": "Parti da Caldirola. Il percorso è in parte all’ombra e in parte scoperto."
+  }
+ },
+ "piedmont-monviso-aleve-4": {
+  "from": "d4fa951f561d",
+  "en": {
+   "summary": "A loop from Alboin, above Casteldelfino, into the Alevè forest of stone pines. You pass the Pralambert farms, the Lac Sec and the Rifugio Bagnour, then come back down by Pion Caval.",
+   "tips": "Start at Alboin. Go between early summer and autumn, when the larches turn gold."
+  },
+  "it": {
+   "summary": "Un anello da Alboin, sopra Casteldelfino, nel bosco di cembri dell’Alevè. Passi per le grange di Pralambert, il Lac Sec e il Rifugio Bagnour, poi scendi per Pion Caval.",
+   "tips": "Parti da Alboin. Vai tra inizio estate e autunno, quando i larici diventano dorati."
+  }
+ },
+ "piedmont-monviso-ostana": {
+  "from": "2a7fee520c6e",
+  "en": {
+   "summary": "A short, nearly level path from the church of San Nicolao, above Ostana, to Castel della Soma. It follows an old track, the Via dei Morti, through beech woods with stone walls and old troughs. Come back the same way.",
+   "tips": "Start below the church of San Nicolao. Good in every season. Walk quietly and you may see chamois."
+  },
+  "it": {
+   "summary": "Un sentiero breve e quasi pianeggiante dalla chiesa di San Nicolao, sopra Ostana, a Castel della Soma. Segue l’antica Via dei Morti tra faggete, muretti a secco e vecchi abbeveratoi. Ritorno per la stessa via.",
+   "tips": "Parti sotto la chiesa di San Nicolao. Va bene in ogni stagione. Cammina in silenzio e potresti vedere i camosci."
+  }
+ },
+ "piedmont-monviso-pra-fiorito": {
+  "from": "895b97bccf2d",
+  "en": {
+   "summary": "A long climb from Ponte Riundin, above Crissolo, through larch woods and over old glacier stones. It ends at the two Pra Fiorito lakes, at the foot of Monviso’s north face. Come back the same way.",
+   "tips": "Start at the Ponte Riundin. Go from early summer, when the valley is free of snow, and start early."
+  },
+  "it": {
+   "summary": "Una lunga salita da Ponte Riundin, sopra Crissolo, tra i lariceti e sull’antica morena. Arrivi ai due Laghi di Pra Fiorito, ai piedi della parete nord del Monviso. Ritorno per la stessa via.",
+   "tips": "Parti dal Ponte Riundin. Vai da inizio estate, quando il vallone è libero dalla neve, e parti presto."
+  }
+ },
+ "piedmont-oa-803866943": {
+  "from": "8eefcb1faa15",
+  "en": {
+   "summary": "A short climb from the church of San Defendente, above Pinerolo, past twelve wooden crosses. It ends at the Madonna della Neve chapel on Monte Muretto. Come back the same way.",
+   "tips": "Park at the church of San Defendente. Bring a picnic for the clearing by the chapel."
+  },
+  "it": {
+   "summary": "Una breve salita dalla chiesa di San Defendente, sopra Pinerolo, oltre dodici croci di legno. Arrivi alla cappella della Madonna della Neve sul Monte Muretto. Ritorno per la stessa via.",
+   "tips": "Parcheggia alla chiesa di San Defendente. Porta un pic-nic per la radura vicino alla cappella."
+  }
+ },
+ "piedmont-oa-804380804": {
+  "from": "18cf5ea9fb26",
+  "en": {
+   "summary": "A short, shady loop from Coazze, at the head of the Val Sangone, along the Path of Love. It passes Borgata Ruffinera and reaches a lighthouse monument from 1961 with a giant bench.",
+   "tips": "Start in Piazza Gramsci, Coazze. Good for a cool summer morning."
+  },
+  "it": {
+   "summary": "Un breve anello ombroso da Coazze, in testa alla Val Sangone, lungo il Sentiero dell’Amore. Attraversa la borgata Ruffinera e arriva a un faro del 1961 con una panchina gigante.",
+   "tips": "Parti da Piazza Gramsci, a Coazze. Ideale per una fresca mattina d’estate."
+  }
+ },
+ "piedmont-oa-804474832": {
+  "from": "4dd96b4d1304",
+  "en": {
+   "summary": "A short woodland loop above Rorà, in the Val Pellice. In the 1650s the Waldensian leader Giosuè Gianavello and his outlawed companions hid on these heights.",
+   "tips": "Start in Rorà and walk the loop clockwise. The Waldensian museum and temple are in the village."
+  },
+  "it": {
+   "summary": "Un breve anello nel bosco sopra Rorà, in Val Pellice. Negli anni 1650 su queste alture si nascondevano il condottiero valdese Giosuè Gianavello e i suoi compagni banditi.",
+   "tips": "Parti da Rorà e percorri l’anello in senso orario. In paese ci sono il museo e il tempio valdese."
+  }
+ },
+ "piedmont-oa-804474838": {
+  "from": "89e91b1099ce",
+  "en": {
+   "summary": "An easy walk on the wooded hill of Prarostino, past an open-air museum of old tools. It goes from the Lia teaching wood to the Sonagliette and back. The route was made with and for adults with disabilities.",
+   "tips": "Start at Colletta, Prarostino. The picnic tables of the Lia teaching wood are good for a rest at the end."
+  },
+  "it": {
+   "summary": "Una passeggiata facile sulla collina boscosa di Prarostino, oltre un museo a cielo aperto di antichi attrezzi. Va dal Bosco didattico della Lia alle Sonagliette e ritorno. Il percorso è realizzato con e per adulti con disabilità.",
+   "tips": "Parti da località Colletta, a Prarostino. I tavoli del Bosco didattico della Lia sono perfetti per una sosta alla fine."
+  }
+ },
+ "piedmont-oa-804474855": {
+  "from": "19cc059c1376",
+  "en": {
+   "summary": "A loop above Villar Pellice on old mule tracks and hamlet lanes, across terraces where vines once grew. It reaches Pertusel, with a view over the Rospart valley.",
+   "tips": "Start at the cemetery of Villar Pellice. Follow the white-and-red marks and the arrows with a roe deer."
+  },
+  "it": {
+   "summary": "Un anello sopra Villar Pellice su antiche mulattiere e strade di borgata, tra terrazze dove un tempo cresceva la vite. Arriva a Pertusel, con vista sul vallone del Rospart.",
+   "tips": "Parti dal cimitero di Villar Pellice. Segui i segni bianco-rossi e le frecce con il capriolo."
+  }
+ },
+ "piedmont-oa-804506000": {
+  "from": "bcd44c26c71f",
+  "en": {
+   "summary": "A steady climb from Campidaglio past the stone huts of Nivolaj and Colmetto to Punta Arbella. This lone summit above Pont Canavese has a view all round. Come back the same way.",
+   "tips": "Start at Campidaglio, where the road ends. Go on a clear day for the view."
+  },
+  "it": {
+   "summary": "Una salita costante da Campidaglio oltre gli alpeggi in pietra di Nivolaj e Colmetto fino alla Punta Arbella. È una cima isolata sopra Pont Canavese con vista tutto intorno. Ritorno per la stessa via.",
+   "tips": "Parti da Campidaglio, dove finisce la strada. Scegli una giornata limpida per il panorama."
+  }
+ },
+ "piedmont-oa-804949059": {
+  "from": "552f0e6d8533",
+  "en": {
+   "summary": "An old mule track from Traves, in the Valli di Lanzo, past a nail forge and through larch and pine to the grassy Colle Lunelle. A short, steep turn leads to the rocky Punta Lunelle. Come back the same way.",
+   "tips": "Park opposite the town hall of Traves. Colle Lunelle is the place for a long rest."
+  },
+  "it": {
+   "summary": "Un’antica mulattiera da Traves, nelle Valli di Lanzo, oltre una fucina di chiodi e tra larici e pini fino all’erboso Colle Lunelle. Una breve deviazione ripida porta alla rocciosa Punta Lunelle. Ritorno per la stessa via.",
+   "tips": "Parcheggia di fronte al municipio di Traves. Il Colle Lunelle è il posto ideale per una lunga sosta."
+  }
+ },
+ "piedmont-oa-805363206": {
+  "from": "4640291a9edc",
+  "en": {
+   "summary": "A loop high above Cintano, in the Valle Sacra. It climbs a wooded ridge to the pastures of Capannone, crosses three streams to Vallossera and comes back down through chestnut woods.",
+   "tips": "Start at Ponte Romano, above Cintano. Go in late May for the wild narcissi, and stay on the paths."
+  },
+  "it": {
+   "summary": "Un anello in alto sopra Cintano, in Valle Sacra. Sale per una dorsale boscosa fino agli alpeggi del Capannone, attraversa tre torrenti fino a Vallossera e torna tra i castagneti.",
+   "tips": "Parti da Ponte Romano, sopra Cintano. Vai a fine maggio per i narcisi e resta sui sentieri."
+  }
+ },
+ "piedmont-oa-806631087": {
+  "from": "0e519bce00fd",
+  "en": {
+   "summary": "A long loop above Bruzolo, in the Val di Susa, on old mule tracks through beech and pine to the huts of the Colletto. It crosses wide pastures and comes down past hamlets and the Madonna della Neve chapel.",
+   "tips": "Start at Borgata Bigiardi, 7 km above Bruzolo. Best in spring and autumn."
+  },
+  "it": {
+   "summary": "Un lungo anello sopra Bruzolo, in Val di Susa, su antiche mulattiere tra faggi e pini fino alle baite del Colletto. Attraversa ampi pascoli e scende per le borgate e la cappella della Madonna della Neve.",
+   "tips": "Parti dalla borgata Bigiardi, 7 km sopra Bruzolo. Meglio in primavera e in autunno."
+  }
+ },
+ "piedmont-oa-808939455": {
+  "from": "64a944eda94e",
+  "en": {
+   "summary": "A loop above Lusernetta through chestnut woods to the San Bernardo chapel and the Rocca Vulpatera viewpoint. You also pass a hermit’s cave at Rocche Finestre, and come back by the San Rocco chapel.",
+   "tips": "Start in Lusernetta. In autumn the path to Rocche Finestre is slippery with leaves."
+  },
+  "it": {
+   "summary": "Un anello sopra Lusernetta tra i castagneti fino alla chiesetta di San Bernardo e al belvedere della Rocca Vulpatera. Passi anche per la grotta dell’eremita alle Rocche Finestre e torni dalla cappella di San Rocco.",
+   "tips": "Parti da Lusernetta. In autunno il sentiero delle Rocche Finestre è scivoloso per le foglie."
+  }
+ },
+ "piedmont-oa-809202167": {
+  "from": "fdf2ca08dcee",
+  "en": {
+   "summary": "A loop from Mocchie, above Condove, through broadleaf and pine woods to the ruins of Alpe Comba di Breno. The Truc Castelletto viewpoint looks towards the Sacra di San Michele. You come back through the hamlets.",
+   "tips": "Park in front of San Saturnino in Mocchie. Best in spring and autumn."
+  },
+  "it": {
+   "summary": "Un anello da Mocchie, sopra Condove, tra latifoglie e pini fino ai ruderi dell’Alpe Comba di Breno. Dal belvedere del Truc Castelletto vedi la Sacra di San Michele. Torni per le borgate.",
+   "tips": "Parcheggia davanti a San Saturnino a Mocchie. Meglio in primavera e in autunno."
+  }
+ },
+ "piedmont-oa-809848066": {
+  "from": "1adde190d26a",
+  "en": {
+   "summary": "A short climb from Alpe Combe, above Chianocco in the Val di Susa, on an old mule track. It passes the Pera Capel boulder and ends at the Balmafol pastures. Come back the same way.",
+   "tips": "Park by Alpe Combe. The last part of the road is narrow and partly gravel."
+  },
+  "it": {
+   "summary": "Una breve salita dall’Alpe Combe, sopra Chianocco in Val di Susa, su un’antica mulattiera. Passa per il masso della Pera Capel e arriva all’alpeggio di Balmafol. Ritorno per la stessa via.",
+   "tips": "Parcheggia vicino all’Alpe Combe. L’ultimo tratto di strada è stretto e in parte sterrato."
+  }
+ },
+ "piedmont-oa-811967766": {
+  "from": "937a9ba35fba",
+  "en": {
+   "summary": "A gentle walk through chestnut and beech woods from Cortavetto to the GEAT Val Gravio hut. You pass the Paradiso delle Rane pond on the way. Come back the same way.",
+   "tips": "Park at Cortavetto. Check the hut’s opening days before you go."
+  },
+  "it": {
+   "summary": "Una camminata dolce tra castagni e faggi da Cortavetto al Rifugio GEAT Val Gravio. Lungo il percorso passi per il laghetto del Paradiso delle Rane. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Cortavetto. Controlla i giorni di apertura del rifugio prima di partire."
+  }
+ },
+ "vallesabbia-vaiale-passo-della-berga": {
+  "from": "6c3c1d85b325",
+  "en": {
+   "summary": "A ridge path from Vaiale, above Lavenone, up the crest of the Piccole Dolomiti to the Passo della Berga. It is marked in memory of the Resistance. Come back the same way.",
+   "tips": "Drive up from Lavenone to Vaiale. Go between March and September, and avoid hot afternoons on the open crest."
+  },
+  "it": {
+   "summary": "Un sentiero di cresta da Vaiale, sopra Lavenone, su per lo spartiacque delle Piccole Dolomiti fino al Passo della Berga. È segnato in memoria della Resistenza. Ritorno per la stessa via.",
+   "tips": "Sali in auto da Lavenone fino a Vaiale. Vai da marzo a settembre ed evita i pomeriggi caldi sulla cresta aperta."
+  }
+ },
+ "valsusa-rifugio-toesca": {
+  "from": "5d8cb5033c37",
+  "en": {
+   "summary": "A walk in the Orsiera-Rocciavrè park from Cortavetto, past the frog ponds of the Paradiso delle Rane and the Rifugio Amprimo. A wood of silver firs then leads to the Rifugio Toesca. Come back the same way.",
+   "tips": "Park at Cortavetto. Check the huts’ opening days before you go."
+  },
+  "it": {
+   "summary": "Una camminata nel Parco Orsiera-Rocciavrè da Cortavetto, oltre i laghetti del Paradiso delle Rane e il Rifugio Amprimo. Un bosco di abeti bianchi porta poi al Rifugio Toesca. Ritorno per la stessa via.",
+   "tips": "Parcheggia a Cortavetto. Controlla i giorni di apertura dei rifugi prima di partire."
+  }
+ },
+ "valtellina-bocheta-de-valecia": {
+  "from": "d012f641025e",
+  "en": {
+   "summary": "A long walk from Pont de Rez, near Trepalle, on a gravel track up the wild Vallaccia. A path then climbs to a high mountain pass, the Bocheta de Valecia. Come back the same way.",
+   "tips": "Start at the P12 car park, Pont de Rez. Go between June and October. For a shorter walk, turn back at the Cheseira de Valecia."
+  },
+  "it": {
+   "summary": "Una lunga camminata da Pont de Rez, vicino a Trepalle, su una pista sterrata nell’incontaminata Vallaccia. Un sentiero sale poi all’alto passo della Bocheta de Valecia. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio P12, Pont de Rez. Vieni tra giugno e ottobre. Per accorciare, torna indietro alla Cheseira de Valecia."
+  }
+ },
+ "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+  "from": "1379481d9dcb",
+  "en": {
+   "summary": "A climb from the Brumano–Fuipiano road through the woods and open slopes of the Lecco pre-Alps to the Bocchetta di Palio. Come back the same way.",
+   "tips": "Start at the Brumano–Fuipiano road. Best from late spring to autumn: in winter there is often snow at the top.",
+   "other": {
+    "Start at the Brumano–Fuipiano road. Path 578 starts here: follow its red and white waymarks.": "Start at the Brumano–Fuipiano road. Path 578 starts here: follow its red and white waymarks.",
+    "the Brumano–Fuipiano road, where path 578 starts": "The Brumano–Fuipiano road"
+   }
+  },
+  "it": {
+   "summary": "Una salita dalla strada Brumano–Fuipiano tra i boschi e i pendii aperti delle Prealpi lecchesi fino alla Bocchetta di Palio. Ritorno per la stessa via.",
+   "tips": "Parti dalla strada Brumano–Fuipiano. Meglio dalla tarda primavera all’autunno: d’inverno in cima c’è spesso neve.",
+   "other": {
+    "Start at the Brumano–Fuipiano road. Path 578 starts here: follow its red and white waymarks.": "Parti dalla strada Brumano–Fuipiano. Il sentiero 578 parte da qui: segui i suoi segnavia bianco-rossi.",
+    "the Brumano–Fuipiano road, where path 578 starts": "La strada Brumano–Fuipiano"
+   }
+  }
+ },
+ "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+  "from": "e33a0ef39b81",
+  "en": {
+   "summary": "A long walk from Cadin di Sopra through the woods to Sotto Passo Posporcora. Come back the same way.",
+   "tips": "Start at the car park at Cadin di Sopra. From late autumn to spring there may be snow and ice."
+  },
+  "it": {
+   "summary": "Una lunga camminata da Cadin di Sopra nel bosco fino a Sotto Passo Posporcora. Ritorno per la stessa via.",
+   "tips": "Parti dal parcheggio di Cadin di Sopra. Dal tardo autunno alla primavera possono esserci neve e ghiaccio."
+  }
+ },
+ "liguria-osm-anello-delle-moglie": {
+  "from": "888e997a766f",
+  "en": {
+   "summary": "A long loop from the Lago di Giacopiane through the woods and open slopes of the Val Sturla.",
+   "tips": "You need a day ticket to drive up to the lake. Buy it online or at the Borzonasca town offices. Best from late spring to autumn: in winter there is often snow at the top."
+  },
+  "it": {
+   "summary": "Un lungo anello dal Lago di Giacopiane tra i boschi e i pendii aperti della Val Sturla.",
+   "tips": "Per salire in auto al lago serve un ticket giornaliero. Lo compri online o negli uffici del Comune di Borzonasca. Meglio dalla tarda primavera all’autunno: d’inverno in cima c’è spesso neve."
+  }
+ },
+ "liguria-osm-triora-loop": {
+  "from": "2024a477c7f6",
+  "en": {
+   "summary": "A loop from Triora through the woods and open slopes of the Valle Argentina.",
+   "tips": "Start at Triora. Good all year; on hot summer days start early."
+  },
+  "it": {
+   "summary": "Un anello da Triora tra i boschi e i pendii aperti della Valle Argentina.",
+   "tips": "Parti da Triora. Va bene tutto l’anno; nelle giornate calde d’estate parti presto."
+  }
  }
 }

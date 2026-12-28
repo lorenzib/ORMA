@@ -1,0 +1,102 @@
+{
+ "swiss-ardeve-from-grugnay": {
+  "en": {
+   "summary": "A long climb through the woods to L’Ardève. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at Grugnay and follow the yellow signs. You pass Mayens de l’Ardève, then reach L’Ardève. Come back the same way.",
+   "start": "Start at Grugnay (Chamoson), at about 768 m.",
+   "care": [
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs."
+   ]
+  },
+  "it": {
+   "summary": "Una lunga salita nel bosco fino a L’Ardève. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Grugnay e segui i segnavia gialli. Passi per Mayens de l’Ardève, poi arrivi a L’Ardève. Torna per la stessa via.",
+   "start": "Parti da Grugnay (Chamoson), a circa 768 m.",
+   "care": [
+    "D’estate qui possono esserci mucche o pecore al pascolo. Tieni il cane al guinzaglio vicino agli animali e ai cani da guardia."
+   ]
+  }
+ },
+ "swiss-chemin-dessous-from-martigny": {
+  "en": {
+   "summary": "A climb through the woods to Chemin-Dessous. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at Amphithéâtre de Martigny and follow the yellow signs. You pass Bisse du Guercet, then reach Chemin-Dessous. Come back the same way.",
+   "start": "Start at Amphithéâtre de Martigny (Martigny), at about 477 m; there is a car park.",
+   "care": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Chemin-Dessous. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti dall’Anfiteatro di Martigny e segui i segnavia gialli. Passi per Bisse du Guercet, poi arrivi a Chemin-Dessous. Torna per la stessa via.",
+   "start": "Parti dall’Anfiteatro di Martigny (Martigny), a circa 477 m; c’è un parcheggio.",
+   "care": [
+    "Alcuni tratti sono ripidi o sassosi: in discesa controlla le zampe del cane."
+   ]
+  }
+ },
+ "swiss-coude-du-rhone-from-dorenaz": {
+  "en": {
+   "summary": "A walk through woods and clearings to Coude du Rhône. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at Dorénaz and follow the yellow signs to Coude du Rhône. Come back the same way.",
+   "start": "Start at Dorénaz, at about 449 m; there is a car park.",
+   "care": [
+    "About 37% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una camminata tra boschi e radure fino a Coude du Rhône. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da Dorénaz e segui i segnavia gialli fino a Coude du Rhône. Torna per la stessa via.",
+   "start": "Parti da Dorénaz, a circa 449 m; c’è un parcheggio.",
+   "care": [
+    "Circa il 37% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-la-garde-from-la-douay": {
+  "en": {
+   "summary": "A short walk through woods and clearings to La Garde. Come back the same way.",
+   "tips": "About half of the walk is in the shade.",
+   "directions": "Start at La Douay and follow the yellow signs. You pass La Ravenna, then reach La Garde. Come back the same way.",
+   "start": "Start at La Douay (Orsières), at about 800 m; there is a car park.",
+   "care": [
+    "About 13% of the walk is on quiet paved lanes: keep your dog close, as cars may pass."
+   ]
+  },
+  "it": {
+   "summary": "Una breve camminata tra boschi e radure fino a La Garde. Ritorno per la stessa via.",
+   "tips": "Circa metà del percorso è all’ombra.",
+   "directions": "Parti da La Douay e segui i segnavia gialli. Passi per La Ravenna, poi arrivi a La Garde. Torna per la stessa via.",
+   "start": "Parti da La Douay (Orsières), a circa 800 m; c’è un parcheggio.",
+   "care": [
+    "Circa il 13% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, perché possono passare auto."
+   ]
+  }
+ },
+ "swiss-salvan-from-vernayaz": {
+  "en": {
+   "summary": "A climb through the woods to Salvan. Come back the same way.",
+   "tips": "Most of the walk is in the shade.",
+   "directions": "Start at Vernayaz and follow the yellow signs to Salvan. Come back the same way.",
+   "start": "Start at Vernayaz, at about 456 m; there is a car park.",
+   "care": [
+    "You cross or follow a road for about 270 m in all: put the lead on there."
+   ]
+  },
+  "it": {
+   "summary": "Una salita nel bosco fino a Salvan. Ritorno per la stessa via.",
+   "tips": "La maggior parte del percorso è all’ombra.",
+   "directions": "Parti da Vernayaz e segui i segnavia gialli fino a Salvan. Torna per la stessa via.",
+   "start": "Parti da Vernayaz, a circa 456 m; c’è un parcheggio.",
+   "care": [
+    "Attraversi o segui una strada per circa 270 m in tutto: lì metti il guinzaglio al cane."
+   ]
+  }
+ }
+}

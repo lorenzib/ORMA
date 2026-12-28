@@ -54,6 +54,10 @@ Italian, the app, and the other public pages.
   usual sentence patterns, and reports the ones that need writing by hand.
 - `data/trail-plain/<region>.json` holds the result; `data/trail-plain/hand.json`
   holds texts written by hand, which always win.
+- A hand-written entry may hold only the summary, or the summary and Good to
+  know. The walk then keeps its own warnings and directions.
+- `scripts/plain-grade.js` takes "T2" and "T3" out of walks nobody has rewritten
+  yet. A sentence it cannot turn safely in both languages stays as it is.
 - `scripts/check-trail-wording.js` checks these rules and compares every number,
   name and warning with the original record.
 
