@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-ueblenberg-from-frutigen",
+  "distanceKm": 4.7,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 804
+    },
+    {
+      "km": 0.4,
+      "elev": 870
+    },
+    {
+      "km": 0.8,
+      "elev": 951
+    },
+    {
+      "km": 1.1,
+      "elev": 1011
+    },
+    {
+      "km": 1.5,
+      "elev": 1083
+    },
+    {
+      "km": 1.8,
+      "elev": 1158
+    },
+    {
+      "km": 2.2,
+      "elev": 1226
+    },
+    {
+      "km": 2.4,
+      "elev": 1264
+    },
+    {
+      "km": 2.5,
+      "elev": 1239
+    },
+    {
+      "km": 2.8,
+      "elev": 1179
+    },
+    {
+      "km": 3.2,
+      "elev": 1111
+    },
+    {
+      "km": 3.5,
+      "elev": 1034
+    },
+    {
+      "km": 3.9,
+      "elev": 955
+    },
+    {
+      "km": 4.3,
+      "elev": 882
+    },
+    {
+      "km": 4.6,
+      "elev": 820
+    },
+    {
+      "km": 4.7,
+      "elev": 804
+    }
+  ]
+}

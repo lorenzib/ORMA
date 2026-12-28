@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-alpweg-from-grutschalp",
+  "distanceKm": 3.9,
+  "ascentM": 421,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1504
+    },
+    {
+      "km": 0.3,
+      "elev": 1479
+    },
+    {
+      "km": 0.6,
+      "elev": 1424
+    },
+    {
+      "km": 0.9,
+      "elev": 1381
+    },
+    {
+      "km": 1.2,
+      "elev": 1310
+    },
+    {
+      "km": 1.5,
+      "elev": 1231
+    },
+    {
+      "km": 1.8,
+      "elev": 1120
+    },
+    {
+      "km": 2,
+      "elev": 1082
+    },
+    {
+      "km": 2.1,
+      "elev": 1098
+    },
+    {
+      "km": 2.3,
+      "elev": 1195
+    },
+    {
+      "km": 2.6,
+      "elev": 1283
+    },
+    {
+      "km": 3,
+      "elev": 1358
+    },
+    {
+      "km": 3.3,
+      "elev": 1413
+    },
+    {
+      "km": 3.5,
+      "elev": 1459
+    },
+    {
+      "km": 3.8,
+      "elev": 1508
+    },
+    {
+      "km": 3.9,
+      "elev": 1504
+    }
+  ]
+}

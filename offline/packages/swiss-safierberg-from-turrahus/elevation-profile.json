@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-safierberg-from-turrahus",
+  "distanceKm": 14.7,
+  "ascentM": 799,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1696
+    },
+    {
+      "km": 0.2,
+      "elev": 1691
+    },
+    {
+      "km": 1.2,
+      "elev": 1711
+    },
+    {
+      "km": 2.2,
+      "elev": 1763
+    },
+    {
+      "km": 3.3,
+      "elev": 1820
+    },
+    {
+      "km": 4.5,
+      "elev": 1926
+    },
+    {
+      "km": 5.6,
+      "elev": 2149
+    },
+    {
+      "km": 6.7,
+      "elev": 2339
+    },
+    {
+      "km": 7.3,
+      "elev": 2474
+    },
+    {
+      "km": 7.6,
+      "elev": 2419
+    },
+    {
+      "km": 8.8,
+      "elev": 2198
+    },
+    {
+      "km": 9.9,
+      "elev": 1971
+    },
+    {
+      "km": 11,
+      "elev": 1856
+    },
+    {
+      "km": 12.1,
+      "elev": 1796
+    },
+    {
+      "km": 13.2,
+      "elev": 1725
+    },
+    {
+      "km": 14.3,
+      "elev": 1693
+    },
+    {
+      "km": 14.7,
+      "elev": 1696
+    }
+  ]
+}

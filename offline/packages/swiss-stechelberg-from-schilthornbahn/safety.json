@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-stechelberg-from-schilthornbahn",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 114,
+    "highestPointM": 932,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 28
+  },
+  "trailhead": {
+    "lat": 46.555636,
+    "lng": 7.901268,
+    "label": "Schilthornbahn, Lauterbrunnen, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Stechelberg from Schilthornbahn": "Da Schilthornbahn a Stechelberg",
+    "Schilthornbahn, Lauterbrunnen, where the waymarks start": "Schilthornbahn, Lauterbrunnen, dove partono i segnavia",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa il 19% del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto."
+  }
+}

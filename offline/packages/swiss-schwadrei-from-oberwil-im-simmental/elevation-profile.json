@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-schwadrei-from-oberwil-im-simmental",
+  "distanceKm": 7.3,
+  "ascentM": 791,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 839
+    },
+    {
+      "km": 0.6,
+      "elev": 907
+    },
+    {
+      "km": 1.1,
+      "elev": 1039
+    },
+    {
+      "km": 1.7,
+      "elev": 1210
+    },
+    {
+      "km": 2.2,
+      "elev": 1344
+    },
+    {
+      "km": 2.8,
+      "elev": 1476
+    },
+    {
+      "km": 3.3,
+      "elev": 1588
+    },
+    {
+      "km": 3.7,
+      "elev": 1634
+    },
+    {
+      "km": 3.8,
+      "elev": 1619
+    },
+    {
+      "km": 4.4,
+      "elev": 1506
+    },
+    {
+      "km": 4.9,
+      "elev": 1376
+    },
+    {
+      "km": 5.5,
+      "elev": 1257
+    },
+    {
+      "km": 6,
+      "elev": 1067
+    },
+    {
+      "km": 6.6,
+      "elev": 944
+    },
+    {
+      "km": 7.2,
+      "elev": 854
+    },
+    {
+      "km": 7.3,
+      "elev": 839
+    }
+  ]
+}

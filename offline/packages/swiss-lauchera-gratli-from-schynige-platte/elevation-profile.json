@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-lauchera-gratli-from-schynige-platte",
+  "distanceKm": 5,
+  "ascentM": 176,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1985
+    },
+    {
+      "km": 0.4,
+      "elev": 1923
+    },
+    {
+      "km": 0.6,
+      "elev": 1918
+    },
+    {
+      "km": 0.8,
+      "elev": 1924
+    },
+    {
+      "km": 1.1,
+      "elev": 1936
+    },
+    {
+      "km": 1.5,
+      "elev": 1940
+    },
+    {
+      "km": 1.9,
+      "elev": 1938
+    },
+    {
+      "km": 2.3,
+      "elev": 1973
+    },
+    {
+      "km": 2.5,
+      "elev": 2000
+    },
+    {
+      "km": 2.7,
+      "elev": 1978
+    },
+    {
+      "km": 3.1,
+      "elev": 1939
+    },
+    {
+      "km": 3.4,
+      "elev": 1935
+    },
+    {
+      "km": 3.8,
+      "elev": 1932
+    },
+    {
+      "km": 4.2,
+      "elev": 1925
+    },
+    {
+      "km": 4.6,
+      "elev": 1920
+    },
+    {
+      "km": 5,
+      "elev": 1975
+    }
+  ]
+}

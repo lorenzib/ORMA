@@ -1169,8 +1169,10 @@ describe('the existing-site verification boundary',()=>{
     // line
     // Then 5279 and 5277 with 33 waymarked walks in northern Switzerland
     // (Swiss north batch 1).
-    expect(catalogue).toHaveLength(5279);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5277);
+    // Then 5317 and 5315 with 38 waymarked walks in northern Switzerland
+    // (Swiss batch 2).
+    expect(catalogue).toHaveLength(5317);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5315);
   });
 
   test('requires the artwork the public trail page needs',()=>{
