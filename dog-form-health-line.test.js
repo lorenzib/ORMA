@@ -10,8 +10,9 @@ const vm = require('vm');
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 const html = read('index.html');
 const DOG_KEY = 'dolopaws-pending-dog-profile';
-// Seven since 17 Dec 2026: joints and back each have their own box.
-const CODES = ['joints', 'back', 'recovering', 'cardiac', 'overweight', 'heat', 'vision'];
+// Seven since 17 Dec 2026: joints and back each have their own box. Nine since
+// 27 Dec 2026: breathing (heat) and underweight (cold).
+const CODES = ['joints', 'back', 'recovering', 'cardiac', 'overweight', 'heat', 'vision', 'breathing', 'underweight'];
 
 function setup(existing){
   window.localStorage.clear();
@@ -35,7 +36,7 @@ function tick(code){
 }
 
 describe('the quick form\'s health line', () => {
-  test('is optional, closed, and holds the seven boxes the score reads', () => {
+  test('is optional, closed, and holds the nine boxes the score reads', () => {
     setup();
     const line = document.getElementById('hpDfHealth');
     expect(line.open).toBe(false);
@@ -126,8 +127,22 @@ describe('every health answer moves the score', () => {
 
   test.each(CODES)('%s changes at least one limit', code => {
     const withIt = limits({ ...dog, conditions:[code] });
-    const same = ['distance', 'terrain', 'heatSensitive', 'hazardMult', 'exposureExtra'].every(key => withIt[key] === healthy[key]);
+    const same = ['distance', 'terrain', 'heatSensitive', 'coldSensitive', 'hazardMult', 'exposureExtra'].every(key => withIt[key] === healthy[key]);
     expect(same).toBe(false);
+  });
+
+  test('underweight and breathing reach the score through the page\'s own route', () => {
+    const verdict = (code, day) => {
+      context.__p = { ...dog, conditions:code ? [code] : [] };
+      context.__day = { status:'known', ...day };
+      return vm.runInContext("recommendTrail({ id:'x', distance:4, elevation:100 }, effectiveOverrides(__p, null), __day).category", context);
+    };
+    const bitter = { feelsLikeMinC:-15, dayMaxC:-8 };
+    const hot = { walkMaxC:29, dayMaxC:29 };
+    expect(verdict('underweight', bitter)).toBe('not-recommended-today');
+    expect(verdict('', bitter)).not.toBe('not-recommended-today');
+    expect(verdict('breathing', hot)).toBe('not-recommended-today');
+    expect(verdict('', hot)).not.toBe('not-recommended-today');
   });
 
   test('recovering from injury shortens the day like joints do', () => {

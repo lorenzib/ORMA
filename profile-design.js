@@ -25,7 +25,7 @@
   const CONDITION_CODES={
     'Joint or hip issues':'joints','Back / disc history':'back','Heart condition':'cardiac',
     'Overweight':'overweight','Recovering from injury':'recovering','Impaired vision':'vision',
-    'Heat sensitivity':'heat'
+    'Heat sensitivity':'heat','Breathing condition':'breathing','Underweight':'underweight'
   };
   function canonicalBreeds(){return typeof DOG_BREEDS!=='undefined'?DOG_BREEDS:[];}
   // Custom listbox works consistently on desktop and mobile browsers.
@@ -179,7 +179,9 @@
       ? t('account.impact.distanceWhy','{fitness} fitness ({base} km), shorter for: {why}.',{fitness:fitnessLabel,base:range.base,why:range.why.join(', ')})
       : t('account.impact.distance','{fitness} fitness{distance}.',{fitness:fitnessLabel,distance:' ('+range.base+' km)'});
     const heatDeclared=conds.includes('heat');
-    const heat=heatDeclared||conds.includes('cardiac')||conds.includes('overweight')||!!traits.heatSensitive;
+    const years=ageYears(),kg=WEIGHT_MID[weight.value]??null;
+    const heat=heatDeclared||conds.includes('cardiac')||conds.includes('overweight')||conds.includes('breathing')||!!traits.heatSensitive
+      ||(years!=null&&(years<1||years>=12))||(kg!=null&&kg>=50);
     const steep=steepnessLimit();
     const ownerSet=ownerSteepness!==null&&steep<steepnessLimit(true);
     document.getElementById('profileTerrain').textContent=steep>=2
@@ -195,7 +197,7 @@
     document.getElementById('profileHeatReason').textContent=heatDeclared
       ? t('account.impact.heatDeclared','Heat sensitivity is declared and always outranks breed assumptions.')
       : heat
-      ? t('account.impact.heatOther','A heart or weight condition, or the breed, makes hot walks count more.')
+      ? t('account.impact.heatOther','Age, size, breed or a health condition makes hot walks count more.')
       : t('account.impact.heatStandard','No heat-sensitivity condition declared.');
   }
   // Every section that belongs to the dog profile has its own Save button

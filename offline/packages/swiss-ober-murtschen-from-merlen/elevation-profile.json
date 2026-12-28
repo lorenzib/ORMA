@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-ober-murtschen-from-merlen",
+  "distanceKm": 11.2,
+  "ascentM": 603,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1155
+    },
+    {
+      "km": 0.2,
+      "elev": 1136
+    },
+    {
+      "km": 0.8,
+      "elev": 1321
+    },
+    {
+      "km": 1.7,
+      "elev": 1419
+    },
+    {
+      "km": 2.6,
+      "elev": 1494
+    },
+    {
+      "km": 3.4,
+      "elev": 1543
+    },
+    {
+      "km": 4.3,
+      "elev": 1614
+    },
+    {
+      "km": 5.1,
+      "elev": 1690
+    },
+    {
+      "km": 5.7,
+      "elev": 1730
+    },
+    {
+      "km": 5.8,
+      "elev": 1727
+    },
+    {
+      "km": 6.7,
+      "elev": 1644
+    },
+    {
+      "km": 7.5,
+      "elev": 1533
+    },
+    {
+      "km": 8.4,
+      "elev": 1496
+    },
+    {
+      "km": 9.2,
+      "elev": 1439
+    },
+    {
+      "km": 10,
+      "elev": 1389
+    },
+    {
+      "km": 10.9,
+      "elev": 1145
+    },
+    {
+      "km": 11.2,
+      "elev": 1155
+    }
+  ]
+}

@@ -864,10 +864,12 @@
     renderReportedHazards();
     const official = hazards.filter(item => item.origin !== 'community');
     renderOfficialHazards(official);
-    // The recommendation card scores against these as zero-cost cautions, so
+    // An orange or red thunderstorm rules out the day in the score; the rest are
+    // zero-cost cautions there, so
     // it stops calling the day low-risk while a storm warning sits above it.
     window.OrmaAreaWarnings = official.map(item => ({
       id:item.id, event:item.event || item.title, title:item.title, severity:item.severity,
+      effectiveAt:item.effectiveAt, expiresAt:item.expiresAt, trailIds:item.trailIds || [],
     }));
     window.dispatchEvent(new CustomEvent('orma-area-warnings-ready', { detail:window.OrmaAreaWarnings }));
   }

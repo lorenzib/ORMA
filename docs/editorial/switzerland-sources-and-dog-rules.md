@@ -140,7 +140,14 @@ those marked *unconfirmed* are from secondary sources only.
 |---|---|---|
 | Poschiavo | Lead "as a rule"; off-lead only under control; no roaming; lead in public buildings, schools, playgrounds, sports grounds, restaurants, car parks. Applies to visitors | Legge sui cani 2012 |
 | Bregaglia | Lead in the built-up area (CHF 50 fine) | fines list 2012 |
-| Davos | Lead on the lake promenade | Hundegesetz 1977 art. 3; BGer 1P.665/2005 |
+| Davos | Lead in woods, wildlife refuges, public parks and playgrounds, all year | dog law DRB 32 (7 Nov 2019), ordinance DRB 32.1 art. 3 (25 Feb 2020); replaces the 1977 law |
+| Arosa | Lead in woods and along their edges, in rest zones, on grazed land, in parks and sports grounds | Polizeigesetz art. 44 para. 2 (1 Dec 2024), read in the commune's leaflet |
+| Trin | Always on a lead in woods | Gemeindepolizeiordnung art. 40, 43, 45 |
+| Surses | Short lead in public squares, playgrounds, sports grounds and rest zones | Lescha da pulizeia art. 17 (7 Dec 2026) |
+| Albula/Alvra | No running loose unsupervised; lead in public parks, rest zones, school and sports grounds | Polizeigesetz art. 14 (1 Jul 2017) |
+| Bergün Filisur | No running loose unsupervised, paths included | ordinances of Bergün (2008) and Filisur (2009) |
+| Flims | No dog rule in the published laws. No dogs in the Caumasee bathing area; lead at the Crestasee | graubuenden.ch, read 26 Dec 2026 |
+| Schiers | A police law exists but could not be read: hold | — |
 | Locarno | Lead along the whole Maggia embankment, off-lead area on the right bank | commune |
 | Blenio | Lead also on paths and in woods | commune |
 | Bellinzona | New ordinance of 10 June 2026, text not read | — |
@@ -164,15 +171,39 @@ Each batch rechecks the communes its walks touch.
 | Canton | Village lead | Seasonal forest lead | Open country |
 |---|---|---|---|
 | Valais | Built-up areas, stations, busy roads, **near livestock**, where signed (SGS 455.1 art. 30) | none | under control, no roaming |
-| Bern | Schools, playgrounds, public transport, **pastures with livestock**, commune zones (BSG 916.31 art. 7) | none (motion not adopted) | off-lead only under effective control; lead zones in many wildlife areas since Aug 2024 |
+| Bern | Schools, playgrounds, public transport, **pastures with livestock**, commune zones (BSG 916.31 art. 7) | none (motion not adopted) | off-lead only under effective control; lead areas below |
 | Uri | commune | **1 Apr–31 Jul, forest and 50 m from its edge** (RB 40.3111 art. 28) | — |
 | Schwyz | **all year on public paths and roads** (SRSZ 546.100 § 2) | covered | no roaming |
 | Obwalden | commune | forests, dates *unconfirmed* (press release 2022) | — |
-| Nidwalden | commune | none found; rest zones 15 Dec–30 Apr | — |
+| Nidwalden | commune | none found; rest zones by date (NG 841.15) | **lead all year in protected moors and dry sites** (NG 332.11 § 5) |
+| Glarus | **listed breeds from outside need a lead and muzzle in public** (IX D/633/2 art. 19, 25a) | **all year in woods and along their edges** (VI E/211/2 art. 30) | — |
+| Zug | commune | **1 Apr–31 Jul, forest and its edge** (BGS 931.1) | — |
+| St. Gallen | lead when not otherwise under control (sGS 456.1 art. 8–10) | none found | lead when not otherwise under control |
 | Lucerne | busy roads, nature reserves (SRL 849 § 3) | **1 Apr–31 Jul, forest and 50 m** (SRL 725a § 27) | — |
 | Jura | commune | none found; lead in forest if not under control (RSJU 922.111 art. 40) | no roaming |
 | Neuchâtel | voice control, else lead | **15 Apr–30 Jun in forest** (RSN 922.10 art. 21) | voice control, else lead |
 | Vaud | control, else lead | **1 Apr–15 Jul, forest, edge and adjoining meadows** (BLV 922.03.1 art. 2a) | **lead all year on cattle pastures** |
+
+**Bern's wildlife areas** (BSG 922.63 annex 2, as at 1 December 2024, read
+27 December 2026) never ban dogs from their paths. They ask for a lead, and
+some ask walkers to stay on the paths:
+
+| Area | Lead | Paths only |
+|---|---|---|
+| Niesen | 1 Dec–31 Jul | — |
+| Scheibe | woods, 1 Dec–31 Jul | zone 1b, 1 Dec–31 Jul |
+| Justistal, zones 1a and 1b | all year | zone 1a, 1 Sep–30 Nov |
+| Breithorn | all year | — |
+| Schüpfenfluh, zones 1a and 1b | 1 Dec–30 Jun | 1 Dec–30 Jun |
+
+The annex has 87 areas; check its maps for each new Bern walk.
+
+**Moors, floodplains and dry meadows** can have their own cantonal order that
+the reserve layers do not show. Check the federal inventories on the line
+(`ch.bafu.bundesinventare-hochmoore`, `-flachmoore`, `-auen`,
+`-moorlandschaften`, `-amphibien`, `-trockenwiesen_trockenweiden`) and read
+the canton's order for each hit. Uri closes the fens on the Urnerboden to
+walkers (RB 10.5112 art. 8).
 
 **Valais bans 12 breeds and their crosses** (AmStaff, Bull Terrier,
 Staffordshire, Pit Bull, Dobermann, Dogo Argentino, Fila, Tosa, Rottweiler,

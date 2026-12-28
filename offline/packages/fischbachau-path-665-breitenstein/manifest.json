@@ -4,7 +4,7 @@
   "name": "Breitenstein from Birkenstein",
   "version": "2026.12.26-beta.1",
   "generatedAt": "2026-12-26T07:02:00.125Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 623628,
   "packageBudgetBytes": 5242880,

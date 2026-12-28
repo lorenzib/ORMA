@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-schwandi-from-matt",
+  "distanceKm": 6.7,
+  "ascentM": 93,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 845
+    },
+    {
+      "km": 0.5,
+      "elev": 842
+    },
+    {
+      "km": 1.1,
+      "elev": 852
+    },
+    {
+      "km": 1.5,
+      "elev": 871
+    },
+    {
+      "km": 2,
+      "elev": 874
+    },
+    {
+      "km": 2.6,
+      "elev": 904
+    },
+    {
+      "km": 3,
+      "elev": 935
+    },
+    {
+      "km": 3.5,
+      "elev": 933
+    },
+    {
+      "km": 4,
+      "elev": 911
+    },
+    {
+      "km": 4.5,
+      "elev": 883
+    },
+    {
+      "km": 5,
+      "elev": 879
+    },
+    {
+      "km": 5.5,
+      "elev": 859
+    },
+    {
+      "km": 6.1,
+      "elev": 841
+    },
+    {
+      "km": 6.4,
+      "elev": 840
+    },
+    {
+      "km": 6.5,
+      "elev": 843
+    },
+    {
+      "km": 6.7,
+      "elev": 845
+    }
+  ]
+}

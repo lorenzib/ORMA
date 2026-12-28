@@ -47,6 +47,21 @@ describe('trail level', () => {
     expect(level.assess(walk(14, { surfaceHazards:['You reach the start by the Catinaccio cable car'] })).level).toBe('moderate');
   });
 
+  test('a T3 path is rough ground, as T2 is', () => {
+    ['T2', 'T3'].forEach(grade => {
+      const note = `The return is a mountain path graded ${grade}`;
+      expect(level.assess(walk(14, { surfaceHazards:[note] })).level).toBe('demanding');
+      expect(level.assess(walk(6, { surfaceHazards:[note] })).level).toBe('moderate');
+    });
+  });
+
+  test('exposed to the weather is not a drop beside the path', () => {
+    ['The top is open and exposed to the weather: turn back in thunderstorms', 'Open and exposed to sun and wind above the woods', 'The summit is exposed to wind and sun, with no shade']
+      .forEach(note => expect(level.assess(walk(14, { surfaceHazards:[note] }))).toMatchObject({ level:'moderate', drops:null }));
+    ['An exposed ridge', 'Exposed to the weather, with drops on one side']
+      .forEach(note => expect(level.assess(walk(14, { surfaceHazards:[note] })).level).toBe('demanding'));
+  });
+
   test('a walk with no steepness on record reads as moderately steep', () => {
     expect(level.assess({}).level).toBe('moderate');
     expect(level.rankOf(null)).toBeNull();

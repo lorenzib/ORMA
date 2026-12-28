@@ -291,6 +291,13 @@ const THICK_COAT_BREEDS = [
   'Maremma and Abruzzes Sheepdog',
 ];
 
+// Neither flat-faced nor heavy-coated, but with higher odds of heat illness
+// than a Labrador in the Royal Veterinary College's studies of UK vet records
+// (Hall, Carter and O'Neill, 2020). Added by the owner on 27 Dec 2026.
+const HEAT_RISK_BREEDS = [
+  'Greyhound', 'English Springer Spaniel', 'Golden Retriever', 'Staffordshire Bull Terrier',
+];
+
 // Giant breeds: joint loading on long descents, and a practical limit, // many Dolomites lifts refuse or struggle with dogs over ~40 kg.
 const GIANT_BREEDS = [
   'Great Dane', 'Irish Wolfhound', 'Saint Bernard', 'Mastiff (English Mastiff)',
@@ -342,7 +349,7 @@ const HEAT_SENSITIVE_BREEDS = BRACHY_BREEDS.concat(THICK_COAT_BREEDS);
 
 /**
  * breedTraits(name) → { brachy, thickCoat, thinCoat, giant, shortLegged,
- * backRisk, heatSensitive } for a breed string (saved profile value). Unknown or
+ * backRisk, heatSensitive, coldHardy } for a breed string (saved profile value). Unknown or
  * free-text breeds return all-false: the health-conditions dropdown is the
  * catch-all for dogs we can't classify by name.
  */
@@ -358,7 +365,10 @@ function breedTraits(name){
     giant: has(GIANT_BREEDS),
     shortLegged: has(SHORT_LEGGED_BREEDS),
     backRisk: has(BACK_RISK_BREEDS),
-    heatSensitive: brachy || thickCoat,
+    heatSensitive: brachy || thickCoat || has(HEAT_RISK_BREEDS),
+    // Bred for cold: the engine lets a small, thin-coated, very young or old
+    // dog's own limits come first.
+    coldHardy: thickCoat,
   };
 }
 
@@ -554,6 +564,9 @@ function breedInsights(name){
   } else if(tr.thickCoat){
     out.push({ icon:'heat', title:'Heat is the real limit',
       sub:'A heavy double coat makes hot, exposed routes costly even on days you find mild. Start early.' });
+  } else if(tr.heatSensitive){
+    out.push({ icon:'heat', title:'Heat is the real limit',
+      sub:'Vet records show this breed suffers from heat more often than most. On warm days, start early and favour shade.' });
   }
 
   if(tr.thinCoat){

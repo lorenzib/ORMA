@@ -25,6 +25,9 @@
     'strong-option':{category:'strong-option',label:'Strong option',color:'#4A7856',tone:'great'},
     'possible-with-cautions':{category:'possible-with-cautions',label:'Good with care',color:'#A96F1D',tone:'good'},
     'not-recommended':{category:'not-recommended',label:'Low match',color:'#9C3A25',tone:'check'},
+    // The day, not the trail: a storm, or heat or cold this dog should not be
+    // out in (owner, 27 Dec 2026). usualLine() says what it is on other days.
+    'not-recommended-today':{category:'not-recommended-today',label:'Not recommended today',color:'#9C3A25',tone:'check'},
   });
 
   // Matches recommendation-v1.js. Only reached when a caller has a bare score,
@@ -53,12 +56,25 @@
    * English in VERDICTS: one vocabulary, two languages at once. Resolving the
    * label here, at the one place every surface reads it, keeps them together.
    */
+  // A reader who picked Saturday is not asking about today.
+  function anotherDayPicked(){
+    const g=typeof globalThis!=='undefined'?globalThis:{};
+    if(g.ORMAPlannedWalkDate){
+      const now=new Date();
+      return g.ORMAPlannedWalkDate!==`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+    }
+    const area=g.DoloPawsHomeConditions&&g.DoloPawsHomeConditions.snapshot&&g.DoloPawsHomeConditions.snapshot();
+    return !!(area&&area.future);
+  }
+
   function categoryLabel(category,translate){
     const verdict=VERDICTS[category];
     if(!verdict)return '';
     const t=dictionary(translate);
+    const thatDay=category==='not-recommended-today'&&anotherDayPicked();
+    if(thatDay&&!t)return 'Not recommended that day';
     if(t){
-      const key=`recommendation.category.${category}`;
+      const key=`recommendation.category.${thatDay?'not-recommended-that-day':category}`;
       const value=t(key);
       if(value&&value!==key)return value;
     }
@@ -78,6 +94,18 @@
     const declared=recommendation&&VERDICTS[recommendation.category]?recommendation.category:null;
     const verdict=VERDICTS[declared||categoryForScore(score)];
     return {...verdict,label:categoryLabel(verdict.category,translate),score:Number.isFinite(score)?score:null};
+  }
+
+  // "Usual match: 82%, Good with care", under a day that is ruled out. Empty
+  // for every other verdict.
+  function usualLine(recommendation,translate){
+    const usual=recommendation&&recommendation.usual;
+    if(!usual||!Number.isFinite(usual.score))return '';
+    const label=categoryLabel(usual.category,translate);
+    const t=dictionary(translate);
+    const key='recommendation.usual';
+    const value=t?t(key,{score:usual.score,label}):'';
+    return value&&value!==key?value:`Usual match: ${usual.score}%, ${label}`;
   }
 
   // How completely a trail is known, said calmly. Confidence describes the data
@@ -192,5 +220,5 @@
   }
 
   return {VERDICTS,STRONG_AT,POSSIBLE_AT,CONFIDENCE_LEVELS,CONFIDENCE_LABELS,
-    categoryForScore,categoryLabel,verdictFor,confidenceLabel,evidenceLine,cardWatch};
+    categoryForScore,categoryLabel,verdictFor,usualLine,confidenceLabel,evidenceLine,cardWatch};
 });

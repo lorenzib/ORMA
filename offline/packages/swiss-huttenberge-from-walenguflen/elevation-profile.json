@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-huttenberge-from-walenguflen",
+  "distanceKm": 4.1,
+  "ascentM": 346,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 681
+    },
+    {
+      "km": 0.3,
+      "elev": 748
+    },
+    {
+      "km": 0.6,
+      "elev": 811
+    },
+    {
+      "km": 0.9,
+      "elev": 886
+    },
+    {
+      "km": 1.2,
+      "elev": 947
+    },
+    {
+      "km": 1.6,
+      "elev": 994
+    },
+    {
+      "km": 1.9,
+      "elev": 1031
+    },
+    {
+      "km": 2.1,
+      "elev": 1031
+    },
+    {
+      "km": 2.4,
+      "elev": 1012
+    },
+    {
+      "km": 2.8,
+      "elev": 960
+    },
+    {
+      "km": 3.1,
+      "elev": 905
+    },
+    {
+      "km": 3.4,
+      "elev": 830
+    },
+    {
+      "km": 3.7,
+      "elev": 767
+    },
+    {
+      "km": 4,
+      "elev": 695
+    },
+    {
+      "km": 4.1,
+      "elev": 681
+    }
+  ]
+}

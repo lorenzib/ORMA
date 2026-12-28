@@ -25,8 +25,8 @@ const trailAt = metres => ({ elevationProfile:[{ km:0, elev:metres }, { km:1, el
 
 describe('area conditions are corrected for each trail altitude', () => {
   test('reads the highest point from the elevation profile', () => {
-    expect(homeConditions.highestPoint({ elevationProfile:[{ elev:1200 }, { elev:1850 }, { elev:1400 }] })).toBe(1850);
-    expect(homeConditions.highestPoint({})).toBeNull();
+    expect(weatherWindow.highestPoint({ elevationProfile:[{ elev:1200 }, { elev:1850 }, { elev:1400 }] })).toBe(1850);
+    expect(weatherWindow.highestPoint({})).toBeNull();
   });
 
   test('a valley reading does not make a high ridge hot', async () => {

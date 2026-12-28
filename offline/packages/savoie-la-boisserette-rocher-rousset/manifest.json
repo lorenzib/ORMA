@@ -4,7 +4,7 @@
   "name": "Rocher Rousset from La Boisserette",
   "version": "2026.12.26-beta.2",
   "generatedAt": "2026-12-26T11:11:33.464Z",
-  "scoringVersion": "1.10.0",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
   "packageBytes": 472623,
   "packageBudgetBytes": 5242880,

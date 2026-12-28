@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "muhlbach-am-hochkonig-path-knigsweg-konigsweg",
+  "distanceKm": 12,
+  "ascentM": 614,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 864
+    },
+    {
+      "km": 0.9,
+      "elev": 959
+    },
+    {
+      "km": 1.8,
+      "elev": 1061
+    },
+    {
+      "km": 2.7,
+      "elev": 1103
+    },
+    {
+      "km": 3.6,
+      "elev": 1175
+    },
+    {
+      "km": 4.5,
+      "elev": 1222
+    },
+    {
+      "km": 5.3,
+      "elev": 1386
+    },
+    {
+      "km": 5.9,
+      "elev": 1408
+    },
+    {
+      "km": 6.2,
+      "elev": 1381
+    },
+    {
+      "km": 7.1,
+      "elev": 1299
+    },
+    {
+      "km": 8,
+      "elev": 1233
+    },
+    {
+      "km": 8.9,
+      "elev": 1083
+    },
+    {
+      "km": 9.9,
+      "elev": 976
+    },
+    {
+      "km": 10.8,
+      "elev": 884
+    },
+    {
+      "km": 11.4,
+      "elev": 847
+    },
+    {
+      "km": 11.7,
+      "elev": 863
+    },
+    {
+      "km": 12,
+      "elev": 864
+    }
+  ]
+}

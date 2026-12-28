@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-crestasee-conn-and-caumasee-loop",
+  "distanceKm": 15,
+  "ascentM": 470,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1123
+    },
+    {
+      "km": 1.1,
+      "elev": 1166
+    },
+    {
+      "km": 2.1,
+      "elev": 1265
+    },
+    {
+      "km": 2.3,
+      "elev": 1248
+    },
+    {
+      "km": 3.4,
+      "elev": 1088
+    },
+    {
+      "km": 4.6,
+      "elev": 1044
+    },
+    {
+      "km": 5.7,
+      "elev": 982
+    },
+    {
+      "km": 6.8,
+      "elev": 868
+    },
+    {
+      "km": 7,
+      "elev": 855
+    },
+    {
+      "km": 8,
+      "elev": 925
+    },
+    {
+      "km": 9.2,
+      "elev": 960
+    },
+    {
+      "km": 10.1,
+      "elev": 965
+    },
+    {
+      "km": 11.2,
+      "elev": 1029
+    },
+    {
+      "km": 12.3,
+      "elev": 1010
+    },
+    {
+      "km": 13.5,
+      "elev": 1050
+    },
+    {
+      "km": 14.6,
+      "elev": 1086
+    },
+    {
+      "km": 15,
+      "elev": 1120
+    }
+  ]
+}

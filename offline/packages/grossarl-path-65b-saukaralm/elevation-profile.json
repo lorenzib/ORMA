@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "grossarl-path-65b-saukaralm",
+  "distanceKm": 11.2,
+  "ascentM": 727,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1101
+    },
+    {
+      "km": 0.9,
+      "elev": 1211
+    },
+    {
+      "km": 1.7,
+      "elev": 1332
+    },
+    {
+      "km": 2.6,
+      "elev": 1445
+    },
+    {
+      "km": 3.4,
+      "elev": 1548
+    },
+    {
+      "km": 4.3,
+      "elev": 1656
+    },
+    {
+      "km": 5,
+      "elev": 1729
+    },
+    {
+      "km": 5.6,
+      "elev": 1811
+    },
+    {
+      "km": 5.8,
+      "elev": 1779
+    },
+    {
+      "km": 6.7,
+      "elev": 1681
+    },
+    {
+      "km": 7.5,
+      "elev": 1592
+    },
+    {
+      "km": 8.4,
+      "elev": 1486
+    },
+    {
+      "km": 9.2,
+      "elev": 1381
+    },
+    {
+      "km": 10.1,
+      "elev": 1261
+    },
+    {
+      "km": 10.9,
+      "elev": 1136
+    },
+    {
+      "km": 11.2,
+      "elev": 1101
+    }
+  ]
+}

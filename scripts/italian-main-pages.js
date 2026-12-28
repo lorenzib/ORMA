@@ -45,7 +45,7 @@ const PAGES = Object.freeze({
     url: '/how-scoring-works.html',
     italianUrl: '/it/how-scoring-works.html',
     title: 'Come ORMA valuta un sentiero | ORMA',
-    description: 'Come ORMA valuta i sentieri per il tuo cane: i due giudizi separati, il punteggio passo per passo, le prove su cui si basa e i suoi limiti.',
+    description: 'Come ORMA trova la passeggiata giusta per il tuo cane: valutiamo il sentiero, la giornata e il tuo cane, e li uniamo in una sola compatibilità.',
   },
   'contact.html': {
     url: '/contact.html',
