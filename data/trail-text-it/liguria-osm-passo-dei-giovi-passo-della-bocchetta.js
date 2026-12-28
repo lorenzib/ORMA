@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Passo dei Giovi, where path AV24 starts": "Passo dei Giovi, dove parte il sentiero AV24",
-  "Route map of Passo dei Giovi to Passo della Bocchetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Passo dei Giovi al Passo della Bocchetta: il tracciato e la salita, disegnati da ORMA",
+  "Green slopes dropping into a valley, with hills beyond": "Pendii verdi che scendono in una valle, con colline oltre",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Passo dei Giovi. Path AV24 starts here: follow its red and white waymarks.": "Parti dal Passo dei Giovi. Il sentiero AV24 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path AV24 to Passo della Bocchetta. Come back the same way.": "Segui i segnavia del sentiero AV24 fino al Passo della Bocchetta. Torna per la stessa via.",
   "Path AV24 waymarks from Passo dei Giovi; Passo della Bocchetta; back the same way.": "Segnavia del sentiero AV24 dal Passo dei Giovi; Passo della Bocchetta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View from Passo della Bocchetta, near the walk": "Vista dal Passo della Bocchetta, vicino al percorso"
 });

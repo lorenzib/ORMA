@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 100 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Rasola, Sestola, where CAI path 455 starts": "La Rasola, Sestola, dove parte il sentiero CAI 455",
-  "Route map of Montecreto from La Rasola: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Rasola a Montecreto: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses and dark fir trees on a hill above bare winter trees": "Case di pietra e abeti scuri su una collina sopra alberi spogli d’inverno",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Rasola (Sestola), at about 1,022 m. The red and white signs for CAI path 455 start here.": "Parti da La Rasola (Sestola), a circa 1.022 m. Qui partono i segnavia bianco-rossi del sentiero CAI 455.",
   "Follow the signs for CAI path 455 past San Giovanni Battista to Montecreto. Come back the same way.": "Segui i segnavia del sentiero CAI 455 passando per San Giovanni Battista fino a Montecreto. Torna per la stessa via.",
   "CAI path 455 signs at La Rasola; San Giovanni Battista; Montecreto; back the same way.": "Segnavia del sentiero CAI 455 a La Rasola; San Giovanni Battista; Montecreto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montecreto, near the walk": "Montecreto, vicino al percorso"
 });

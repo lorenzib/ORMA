@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Capriglia, where path SAV T11 starts": "Capriglia, dove parte il sentiero SAV T11",
-  "Route map of Capriglia to Sant’Anna di Stazzema: its line and its climb, drawn by ORMA": "Mappa del percorso Da Capriglia a Sant’Anna di Stazzema: il tracciato e la salita, disegnati da ORMA",
+  "A few houses on a meadow below a wooded mountain with pale cliffs": "Alcune case su un prato sotto una montagna boscosa con pareti chiare",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Capriglia. Path SAV T11 starts here: follow its red and white waymarks.": "Parti da Capriglia. Il sentiero SAV T11 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path SAV T11 to Sant’Anna di Stazzema. Come back the same way.": "Segui i segnavia del sentiero SAV T11 fino a Sant’Anna di Stazzema. Torna per la stessa via.",
   "Path SAV T11 waymarks from Capriglia; Sant’Anna di Stazzema; back the same way.": "Segnavia del sentiero SAV T11 da Capriglia; Sant’Anna di Stazzema; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sant’Anna di Stazzema, near the walk": "Sant’Anna di Stazzema, vicino al percorso"
 });

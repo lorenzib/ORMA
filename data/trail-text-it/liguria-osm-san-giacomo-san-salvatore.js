@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 90 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 90 m): lì tieni il cane al guinzaglio corto",
   "Path and stone steps": "Sentiero e scalinate in pietra",
   "San Salvatore, where path 424 starts": "San Salvatore, dove parte il sentiero 424",
-  "Route map of San Salvatore to San Giacomo: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Salvatore a San Giacomo: il tracciato e la salita, disegnati da ORMA",
+  "A town in a green valley, with an old basilica at its edge": "Una cittadina in una valle verde, con un’antica basilica al margine",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Salvatore. Path 424 starts here: follow its red and white waymarks.": "Parti da San Salvatore. Il sentiero 424 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 424 to San Giacomo. Come back the same way.": "Segui i segnavia del sentiero 424 fino a San Giacomo. Torna per la stessa via.",
   "Path 424 waymarks from San Salvatore; San Giacomo; back the same way.": "Segnavia del sentiero 424 da San Salvatore; San Giacomo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Salvatore di Cogorno seen from Breccanecca, near the walk": "San Salvatore di Cogorno vista da Breccanecca, vicino al percorso"
 });

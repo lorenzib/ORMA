@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Sigliola, where path 733 starts": "Sigliola, dove parte il sentiero 733",
-  "Route map of Sigliola to Passo dell’Osteria Bruciata: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sigliola al Passo dell’Osteria Bruciata: il tracciato e la salita, disegnati da ORMA",
+  "A pointed stone on bare ground, with a path curving into the woods behind": "Una pietra appuntita sul terreno nudo, con un sentiero che curva nel bosco dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Sigliola. Path 733 starts here: follow its red and white waymarks.": "Parti da Sigliola. Il sentiero 733 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 733 to Passo dell’Osteria Bruciata. Come back the same way.": "Segui i segnavia del sentiero 733 fino al Passo dell’Osteria Bruciata. Torna per la stessa via.",
   "Path 733 waymarks from Sigliola; Passo dell’Osteria Bruciata; back the same way.": "Segnavia del sentiero 733 da Sigliola; Passo dell’Osteria Bruciata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The marker stone at Passo dell’Osteria Bruciata, near the walk": "La pietra al Passo dell’Osteria Bruciata, vicino al percorso"
 });
