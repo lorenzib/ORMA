@@ -1,0 +1,902 @@
+[
+ {
+  "rel": 7459952,
+  "ref": "24B",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cerreto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Orrido dei Cupi di Fiamma",
+   "kind": "waterway=waterfall",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 67,
+  "t2m": 2740,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Cagli"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.49,
+  "km1": 2.74,
+  "up": 249,
+  "up1": 132,
+  "timeMin": 122,
+  "emin": 602,
+  "emax": 706,
+  "e0": 633,
+  "e1": 648,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5310030",
+    "name": "Monte Nerone e Monti di Montiego"
+   }
+  ],
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Cascata dell’Orrido dei Cupi di Fiamma.jpg",
+   "local": "apennines-orrido-dei-cupi-di-fiamma.jpg",
+   "src": "apennines-osm-8-9/img/apennines-orrido-dei-cupi-di-fiamma.jpg",
+   "creator": "UlmusMinor1992",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "7 April 2024",
+   "distance": 48,
+   "credit": "The Orrido dei Cupi di Fiamma waterfall, where the walk turns back",
+   "alt": "A thin waterfall dropping between layered rock walls covered with moss and small plants",
+   "creditIt": "La cascata dell’Orrido dei Cupi di Fiamma, dove la camminata torna indietro",
+   "altIt": "Una cascata sottile tra pareti di roccia stratificata, coperte di muschio e piccole piante"
+  },
+  "startNote": "The path starts on a gravel road about 500 m from the hamlet.",
+  "startNoteIt": "Il sentiero parte da una strada sterrata a circa 500 m dalla frazione.",
+  "id": "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b",
+  "slug": "orrido-dei-cupi-di-fiamma-from-cerreto",
+  "area": "Cerreto – Orrido dei Cupi di Fiamma (Cagli)",
+  "tin": false
+ },
+ {
+  "rel": 7752694,
+  "ref": "709",
+  "osmName": null,
+  "from_": "Ca' Budrio",
+  "to": "Passo del Prugno",
+  "op": "CAI Imola",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casetta del Corso",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ca’ Budrio",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Roncosole",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 580
+   },
+   {
+    "name": "Monte Battagliola",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3000
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 33,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 66,
+  "communes": [
+   "Casola Valsenio",
+   "Borgo Tossignano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Vena del Gesso Romagnola"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 8.82,
+  "km1": 4.41,
+  "up": 356,
+  "up1": 150,
+  "timeMin": 189,
+  "emin": 371,
+  "emax": 542,
+  "e0": 491,
+  "e1": 434,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4070011",
+    "name": "VENA DEL GESSO ROMAGNOLA"
+   }
+  ],
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Cà Budrio - panoramio.jpg",
+   "local": "apennines-ca-budrio-above-the-fog.jpg",
+   "src": "apennines-osm-8-9/img/apennines-ca-budrio-above-the-fog.jpg",
+   "creator": "ildirettore",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "22 December 2013",
+   "distance": 206,
+   "credit": "The ridge at Ca’ Budrio above a sea of fog, near the walk",
+   "alt": "A white house on a brown grassy ridge, with fog filling the valley behind and blue sky above",
+   "creditIt": "Il crinale di Ca’ Budrio sopra un mare di nebbia, vicino al percorso",
+   "altIt": "Una casa bianca su un crinale erboso, con la nebbia che riempie la valle e il cielo azzurro"
+  },
+  "startNote": "The path leaves Via del Corso about 500 m from the house.",
+  "startNoteIt": "Il sentiero lascia Via del Corso a circa 500 m dalla casa.",
+  "tin": true,
+  "id": "apennines-casetta-del-corso-ca-budrio-709",
+  "slug": "ca-budrio-from-casetta-del-corso",
+  "area": "Casetta del Corso – Ca’ Budrio (Casola Valsenio)",
+  "dn1": 205
+ },
+ {
+  "rel": 11162025,
+  "ref": "314",
+  "osmName": null,
+  "from_": "Villa di Mezzo",
+  "to": "Colle Ripe",
+  "op": "CAI Sezione di Macerata",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Bolognola",
+   "parking": true
+  },
+  "dest": {
+   "name": "Colle Ripe",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte dell'Aquila",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 52,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 11,
+  "communes": [
+   "Bolognola",
+   "Fiastra"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Monti Sibillini"
+  ],
+  "parkLead": true,
+  "overlap": 36,
+  "km": 6.91,
+  "km1": 3.45,
+  "up": 389,
+  "up1": 389,
+  "timeMin": 176,
+  "emin": 1059,
+  "emax": 1448,
+  "e0": 1059,
+  "e1": 1448,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5330029",
+    "name": "Dalla Gola del Fiastrone al Monte Vettore"
+   }
+  ],
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Panoramica - panoramio (8).jpg",
+   "local": "apennines-sibillini-from-above-bolognola.jpg",
+   "src": "apennines-osm-8-9/img/apennines-sibillini-from-above-bolognola.jpg",
+   "creator": "tony_57",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "19 May 2012",
+   "distance": 320,
+   "credit": "The Monti Sibillini in May, seen from near the walk",
+   "alt": "A flowery meadow in front of steep wooded slopes, with snow on the bare mountain tops behind",
+   "creditIt": "I Monti Sibillini a maggio, visti da vicino al percorso",
+   "altIt": "Un prato fiorito davanti a ripidi versanti boscosi, con la neve sulle cime spoglie dietro"
+  },
+  "id": "apennines-bolognola-colle-ripe-314",
+  "slug": "colle-ripe-from-bolognola",
+  "area": "Bolognola – Colle Ripe (Bolognola)",
+  "dn1": 0,
+  "tin": true
+ },
+ {
+  "rel": 3853653,
+  "ref": "331",
+  "osmName": null,
+  "from_": "Ca' Berna",
+  "to": "Percorso 333 (Cascate del Dardagna)",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Madonna dell’Acero",
+   "parking": true
+  },
+  "dest": {
+   "name": "Cascate del Dardagna",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 12,
+  "mainm": 0,
+  "trackPct": 76,
+  "communes": [
+   "Lizzano in Belvedere"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Corno alle Scale"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 3.37,
+  "km1": 1.69,
+  "up": 82,
+  "up1": 27,
+  "timeMin": 64,
+  "emin": 1161,
+  "emax": 1217,
+  "e0": 1189,
+  "e1": 1161,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050002",
+    "name": "CORNO ALLE SCALE"
+   }
+  ],
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Cascate del Dardagna.jpg",
+   "local": "apennines-cascate-del-dardagna.jpg",
+   "src": "apennines-osm-8-9/img/apennines-cascate-del-dardagna.jpg",
+   "creator": "Lapillo Primo",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "12 October 2019",
+   "distance": 179,
+   "credit": "One of the Dardagna waterfalls, near the end of the walk out",
+   "alt": "A double waterfall on a dark rock face, with green plants on the left and boulders below",
+   "creditIt": "Una delle cascate del Dardagna, vicino alla fine dell’andata",
+   "altIt": "Una doppia cascata su una parete di roccia scura, con piante verdi a sinistra e massi in basso"
+  },
+  "startNote": "Path 331 ends where it meets path 333, about 250 m before the falls.",
+  "startNoteIt": "Il sentiero 331 finisce all’incrocio con il 333, circa 250 m prima delle cascate.",
+  "tin": true,
+  "id": "apennines-madonna-dell-acero-cascate-del-dardagna-331",
+  "slug": "cascate-del-dardagna-from-madonna-dell-acero",
+  "area": "Madonna dell’Acero – Cascate del Dardagna (Lizzano in Belvedere)",
+  "dn1": 55
+ },
+ {
+  "rel": 5336010,
+  "ref": "329",
+  "osmName": null,
+  "from_": "Cavone",
+  "to": "Rif. Duca degli Abruzzi al Lago Scaffaiolo",
+  "op": "CAI Porretta Terme",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cavone",
+   "parking": true
+  },
+  "dest": {
+   "name": "Lago Scaffaiolo",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio Le Malghe",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 1390
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": true,
+  "shade": 19,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 98,
+  "communes": [
+   "Lizzano in Belvedere",
+   "Fanano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese",
+   "Corno alle Scale"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 4.93,
+  "km1": 2.46,
+  "up": 272,
+  "up1": 272,
+  "timeMin": 124,
+  "emin": 1501,
+  "emax": 1783,
+  "e0": 1501,
+  "e1": 1783,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4040001",
+    "name": "MONTE CIMONE, LIBRO APERTO, LAGO DI PRATIGNANO"
+   }
+  ],
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Corno Scale Balzo Ora Scaffaiolo 2019 (43).jpg",
+   "local": "apennines-path-to-lago-scaffaiolo.jpg",
+   "src": "apennines-osm-8-9/img/apennines-path-to-lago-scaffaiolo.jpg",
+   "creator": "Kframefotografia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "12 October 2019",
+   "distance": 18,
+   "credit": "The path to the Lago Scaffaiolo in autumn, on the walk",
+   "alt": "A gravel path between two grassy slopes, leading to a small lake under low cloud",
+   "creditIt": "Il sentiero verso il Lago Scaffaiolo in autunno, lungo il percorso",
+   "altIt": "Un sentiero di ghiaia tra due pendii erbosi, che porta a un piccolo lago sotto nubi basse"
+  },
+  "id": "apennines-cavone-lago-scaffaiolo-329",
+  "slug": "lago-scaffaiolo-from-cavone",
+  "area": "Cavone – Lago Scaffaiolo (Lizzano in Belvedere)",
+  "dn1": 0,
+  "tin": true
+ },
+ {
+  "rel": 8004440,
+  "ref": "697",
+  "osmName": "L'Eremo - Campo Pianelli - Pietra di Bismantova - L'Eremo",
+  "from_": "Eremo S. Benedetto",
+  "to": "Sommità Pietra di Bismantova",
+  "op": "CAI Castelnovo Ne' Monti",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Eremo di Bismantova",
+   "parking": true
+  },
+  "dest": {
+   "name": "Campo Pianelli",
+   "kind": "historic=archaeological_site",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 71,
+  "t2m": 650,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 63,
+  "communes": [
+   "Castelnovo ne' Monti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 17,
+  "km": 4.64,
+  "km1": 2.32,
+  "up": 277,
+  "up1": 112,
+  "timeMin": 123,
+  "emin": 830,
+  "emax": 991,
+  "e0": 884,
+  "e1": 830,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Pietra di Bismantova, Castelnovo dè monti (RE) - panoramio (1).jpg",
+   "local": "apennines-under-the-pietra-di-bismantova.jpg",
+   "src": "apennines-osm-8-9/img/apennines-under-the-pietra-di-bismantova.jpg",
+   "creator": "Fabio Poggi",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "4 September 2010",
+   "distance": 8,
+   "credit": "The cliffs of the Pietra di Bismantova above the woods, on the walk",
+   "alt": "A tall grey rock wall rising above green woods, with a large boulder in front",
+   "creditIt": "Le pareti della Pietra di Bismantova sopra il bosco, lungo il percorso",
+   "altIt": "Un’alta parete di roccia grigia sopra un bosco verde, con un grande masso in primo piano"
+  },
+  "tin": true,
+  "id": "apennines-eremo-di-bismantova-campo-pianelli-697",
+  "slug": "campo-pianelli-from-eremo-di-bismantova",
+  "area": "Eremo di Bismantova – Campo Pianelli (Castelnovo ne' Monti)",
+  "dn1": 164
+ },
+ {
+  "rel": 10191112,
+  "ref": "698",
+  "osmName": "Sentiero Natura dei Gessi Triassici",
+  "from_": "Case Ceccarelli",
+  "to": "Carnola",
+  "op": "CAI Castelnovo Ne' Monti",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vologno",
+   "parking": false
+  },
+  "dest": {
+   "name": "Carnola",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 97,
+  "communes": [
+   "Castelnovo ne' Monti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.74,
+  "km1": 5.37,
+  "up": 432,
+  "up1": 238,
+  "timeMin": 230,
+  "emin": 699,
+  "emax": 870,
+  "e0": 699,
+  "e1": 732,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Pietra di Bismantova - Castelnovo ne' Monti, Reggio Emilia, Italy - November 12, 2017 02.jpg",
+   "local": "apennines-pietra-di-bismantova-autumn-meadow.jpg",
+   "src": "apennines-osm-8-9/img/apennines-pietra-di-bismantova-autumn-meadow.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "12 November 2017",
+   "distance": 50,
+   "credit": "The Pietra di Bismantova in autumn, near the walk",
+   "alt": "A flat-topped rock with sheer walls behind a grassy hill, with bare trees and big clouds",
+   "creditIt": "La Pietra di Bismantova in autunno, vicino al percorso",
+   "altIt": "Una rupe dalla cima piatta e dalle pareti a picco dietro un colle erboso, con alberi e grandi nuvole"
+  },
+  "tin": true,
+  "id": "apennines-vologno-carnola-698",
+  "slug": "carnola-from-vologno",
+  "area": "Vologno – Carnola (Castelnovo ne' Monti)",
+  "dn1": 195
+ },
+ {
+  "rel": 15826259,
+  "ref": null,
+  "osmName": "Percorso Viola",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cerreto Laghi",
+   "parking": true
+  },
+  "dest": {
+   "name": "Bivacco Rosario",
+   "kind": "tourism=wilderness_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 75,
+  "t2m": 1450,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Ventasso",
+   "Fivizzano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 19,
+  "km": 5.99,
+  "km1": 2.99,
+  "up": 340,
+  "up1": 305,
+  "timeMin": 154,
+  "emin": 1326,
+  "emax": 1608,
+  "e0": 1337,
+  "e1": 1608,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4030003",
+    "name": "Monte la Nuda, Cima Belfiore, Passo del Cerreto"
+   }
+  ],
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Parco Appennino Lago del Cerreto.jpg",
+   "local": "apennines-lago-del-cerreto-summer.jpg",
+   "src": "apennines-osm-8-9/img/apennines-lago-del-cerreto-summer.jpg",
+   "creator": "Federica110978",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "11 June 2022",
+   "distance": 508,
+   "credit": "The Lago del Cerreto in June, near the start of the walk",
+   "alt": "A green lake behind a wooden fence, with a grassy ski slope and wooded mountains on the far side",
+   "creditIt": "Il Lago del Cerreto a giugno, vicino alla partenza",
+   "altIt": "Un lago verde dietro una staccionata di legno, con una pista erbosa e montagne boscose sull’altra riva"
+  },
+  "id": "apennines-cerreto-laghi-bivacco-rosario-viola",
+  "slug": "bivacco-rosario-from-cerreto-laghi",
+  "area": "Cerreto Laghi – Bivacco Rosario (Ventasso)",
+  "tin": false
+ },
+ {
+  "rel": 21142710,
+  "ref": "465",
+  "osmName": null,
+  "from_": "Ponte di Strettara",
+  "to": "Percorso 579 Via Vandelli (La Santona)",
+  "op": "CAI Modena",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ponte di Strettara",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Testa",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Torraccia",
+    "it": null,
+    "kind": "man_made=tower",
+    "at": 1630
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 60,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 25,
+  "mainm": 25,
+  "trackPct": 18,
+  "communes": [
+   "Montecreto",
+   "Lama Mocogno"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.66,
+  "km1": 3.83,
+  "up": 566,
+  "up1": 566,
+  "timeMin": 239,
+  "emin": 560,
+  "emax": 1132,
+  "e0": 560,
+  "e1": 1132,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t8",
+  "rev": false,
+  "checked": "26 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Torrente Scoltenna - Montecreto, Modena, Italia - 3 Luglio 2023 02.jpg",
+   "local": "apennines-scoltenna-river-strettara.jpg",
+   "src": "apennines-osm-8-9/img/apennines-scoltenna-river-strettara.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "3 July 2023",
+   "distance": 154,
+   "credit": "The Scoltenna river near Ponte di Strettara, near the start of the walk",
+   "alt": "A shallow river between gravel banks, with wooded hillsides behind",
+   "creditIt": "Il torrente Scoltenna presso Ponte di Strettara, vicino alla partenza",
+   "altIt": "Un torrente poco profondo tra rive di ghiaia, con colline boscose alle spalle"
+  },
+  "id": "apennines-ponte-di-strettara-la-testa-465",
+  "slug": "la-testa-from-ponte-di-strettara",
+  "area": "Ponte di Strettara – La Testa (Montecreto)",
+  "dn1": 0,
+  "tin": true
+ },
+ {
+  "rel": 10443487,
+  "ref": "152",
+  "osmName": null,
+  "from_": "Ca' Venezia",
+  "to": "San Cristoforo di Labante",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Finocchia di Sotto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Grotte di Labante",
+   "kind": "natural=cave_entrance",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 67,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 24,
+  "mainm": 0,
+  "trackPct": 54,
+  "communes": [
+   "Castel d'Aiano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.89,
+  "km1": 4.45,
+  "up": 444,
+  "up1": 273,
+  "timeMin": 209,
+  "emin": 545,
+  "emax": 761,
+  "e0": 545,
+  "e1": 642,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t9",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "K1 13123.jpg",
+   "local": "apennines-grotte-di-labante-pool.jpg",
+   "src": "apennines-osm-8-9/img/apennines-grotte-di-labante-pool.jpg",
+   "creator": "Luciano Bernardi",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "4 September 2019",
+   "distance": 72,
+   "credit": "The pool at the Grotte di Labante, near the end of the walk out",
+   "alt": "A clear turquoise pool below a mossy rock overhang hung with ferns, with a wooden walkway on the left",
+   "creditIt": "La pozza delle Grotte di Labante, vicino alla fine dell’andata",
+   "altIt": "Una limpida pozza turchese sotto una roccia muschiosa coperta di felci, con una passerella di legno a sinistra"
+  },
+  "id": "apennines-finocchia-di-sotto-grotte-di-labante-152",
+  "slug": "grotte-di-labante-from-finocchia-di-sotto",
+  "area": "Finocchia di Sotto – Grotte di Labante (Castel d'Aiano)",
+  "tin": false
+ },
+ {
+  "rel": 1288903,
+  "ref": "705",
+  "osmName": null,
+  "from_": "Borgo Tossignano",
+  "to": "Borgo Tossignano",
+  "op": "CAI Imola",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Borgo Tossignano",
+   "parking": true
+  },
+  "dest": {
+   "name": "Sasso Letroso",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 67,
+  "t2m": 0,
+  "t3m": 25,
+  "lanePct": 20,
+  "mainm": 0,
+  "trackPct": 40,
+  "communes": [
+   "Borgo Tossignano",
+   "Casola Valsenio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Vena del Gesso Romagnola"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 15.07,
+  "km1": 7.53,
+  "up": 526,
+  "up1": 353,
+  "timeMin": 310,
+  "emin": 90,
+  "emax": 424,
+  "e0": 121,
+  "e1": 309,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4070011",
+    "name": "VENA DEL GESSO ROMAGNOLA"
+   }
+  ],
+  "pool": "t9",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "photo": {
+   "platform": "commons",
+   "file": "Sulla Vena del Gesso sopra Borgo Rivola - panoramio.jpg",
+   "local": "apennines-vena-del-gesso-ridge-december.jpg",
+   "src": "apennines-osm-8-9/img/apennines-vena-del-gesso-ridge-december.jpg",
+   "creator": "ildirettore",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "22 December 2013",
+   "distance": 315,
+   "credit": "The Vena del Gesso ridge in December, near the walk",
+   "alt": "A rocky ridge with brown oak leaves above a valley filled with fog, under a blue sky",
+   "creditIt": "La cresta della Vena del Gesso a dicembre, vicino al percorso",
+   "altIt": "Una cresta rocciosa con querce dalle foglie brune sopra una valle piena di nebbia, sotto un cielo azzurro"
+  },
+  "tin": true,
+  "id": "apennines-borgo-tossignano-sasso-letroso-705",
+  "slug": "sasso-letroso-from-borgo-tossignano",
+  "area": "Borgo Tossignano – Sasso Letroso (Borgo Tossignano)",
+  "dn1": 173
+ }
+]

@@ -754,6 +754,7 @@
     ['Bosco di Corniglio', 44.4461, 10.0358, 'Appennino Parmense', 'apennines', 'parma'],
     ['Prato Spilla', 44.3607, 10.1103, 'Appennino Parmense', 'apennines', 'parma'],
     ['Schia', 44.4762, 10.1787, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Borgo Tossignano', 44.2754, 11.5956, 'Valle del Santerno', 'apennines', 'bologna'],
     ['Le Chargeoir (Rencurel)', 45.0919, 5.4477, 'Vercors', 'frenchalps', 'isere'],
     ['Mühlbachl / Matrei am Brenner', 47.1308, 11.4050, 'Wipptal – Obernbergtal', 'tyrol', 'innsbruck-land'],
     ['Pöllinger Hütte / Saualpe', 46.8235, 14.6698, 'Saualpe', 'tyrol', 'wolfsberg'],
