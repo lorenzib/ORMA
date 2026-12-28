@@ -42041,6 +42041,310 @@
       "quote": "OpenStreetMap hiking route 19714646 · name Arosa-Ochsenalp Rundtour · from Arosa, Bahnhof · to Arosa, Bahnhof · operator Wanderland Schweiz",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "url": "https://www.openstreetmap.org/relation/1722728",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Stechelberg / Rütti - Schilthornbahn",
+      "quote": "OpenStreetMap hiking route 1722728 · name Stechelberg / Rütti - Schilthornbahn · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "url": "https://www.openstreetmap.org/relation/2407584",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Unterer Lauchbühl – Grosse Scheidegg",
+      "quote": "OpenStreetMap hiking route 2407584 · from Grosse Scheidegg · to unterer Lauchbühl · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-rolleren-from-mulenen": {
+      "url": "https://www.openstreetmap.org/relation/3047765",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Mülenen - Rölleren",
+      "quote": "OpenStreetMap hiking route 3047765 · name Mülenen - Rölleren · from Mülenen · to Rölleren · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-niesen-from-schwandegg": {
+      "url": "https://www.openstreetmap.org/relation/3047779",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schwandegg - Niesen",
+      "quote": "OpenStreetMap hiking route 3047779 · name Schwandegg - Niesen · from Schwandegg · to Niesen · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "url": "https://www.openstreetmap.org/relation/3047789",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Niesen - Stueffistein",
+      "quote": "OpenStreetMap hiking route 3047789 · name Niesen - Stueffistein · from Niesen · to Stueffistein · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "url": "https://www.openstreetmap.org/relation/3617876",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Tavelgedenkstätte - Taanwald",
+      "quote": "OpenStreetMap hiking route 3617876 · name Tavelgedenkstätte - Taanwald · from Tavelgedenkstätte · to Taanwald · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "url": "https://www.openstreetmap.org/relation/3618871",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Riedstettwald - Schwandbachbrücke",
+      "quote": "OpenStreetMap hiking route 3618871 · name Riedstettwald - Schwandbachbrücke · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "url": "https://www.openstreetmap.org/relation/3650963",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schangnau – Wachthubel",
+      "quote": "OpenStreetMap hiking route 3650963 · from Wachthubel · to Schangnau · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "url": "https://www.openstreetmap.org/relation/3881848",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Reudlenbrücke - Stöpfweidleni",
+      "quote": "OpenStreetMap hiking route 3881848 · name Reudlenbrücke - Stöpfweidleni · from Reudlenbrücke · to Stöpfweidleni · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "url": "https://www.openstreetmap.org/relation/3901213",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schwadrei - Oberwil",
+      "quote": "OpenStreetMap hiking route 3901213 · name Schwadrei - Oberwil · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-blaseflue-from-waldhausern": {
+      "url": "https://www.openstreetmap.org/relation/3947258",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Blaseflue - Waldhaüsern",
+      "quote": "OpenStreetMap hiking route 3947258 · name Blaseflue - Waldhaüsern · from Blaseflue · to Waldhaüsern · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-ueblenberg-from-frutigen": {
+      "url": "https://www.openstreetmap.org/relation/4073127",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Frutigen - Ueblenberg",
+      "quote": "OpenStreetMap hiking route 4073127 · name Frutigen - Ueblenberg · from Frutigen · to Ueblenberg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "url": "https://www.openstreetmap.org/relation/4238705",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schynige Platte-Lauchera Grätli",
+      "quote": "OpenStreetMap hiking route 4238705 · name Schynige Platte-Lauchera Grätli · from Schynige Platte · to Lauchera Grätli · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "url": "https://www.openstreetmap.org/relation/4261118",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Kleine Scheidegg - Wengernalp",
+      "quote": "OpenStreetMap hiking route 4261118 · name Kleine Scheidegg - Wengernalp · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "url": "https://www.openstreetmap.org/relation/4261120",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Wengernalp - Haaregg",
+      "quote": "OpenStreetMap hiking route 4261120 · name Wengernalp - Haaregg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-feli-from-rutiplotsch": {
+      "url": "https://www.openstreetmap.org/relation/4589050",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Feli - Rüschegg / Rütiplötsch",
+      "quote": "OpenStreetMap hiking route 4589050 · name Feli - Rüschegg / Rütiplötsch · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-beatenberg-from-fischbalme": {
+      "url": "https://www.openstreetmap.org/relation/5149857",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Fischbalme - Beatenberg",
+      "quote": "OpenStreetMap hiking route 5149857 · name Fischbalme - Beatenberg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-saxetwald-from-ried": {
+      "url": "https://www.openstreetmap.org/relation/5272436",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Ried - Saxetwald",
+      "quote": "OpenStreetMap hiking route 5272436 · name Ried - Saxetwald · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "url": "https://www.openstreetmap.org/relation/5272538",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Floschwald/Sausmatten - Grütschalp",
+      "quote": "OpenStreetMap hiking route 5272538 · name Floschwald/Sausmatten - Grütschalp · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-alpweg-from-grutschalp": {
+      "url": "https://www.openstreetmap.org/relation/5272540",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Grütschalp – Alpweg",
+      "quote": "OpenStreetMap hiking route 5272540 · from Grütschalp · to Alpweg · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "url": "https://www.openstreetmap.org/relation/10189379",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Unterer Lauchbühl – Bort",
+      "quote": "OpenStreetMap hiking route 10189379 · from unterer Lauchbühl · to Bort · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "url": "https://www.openstreetmap.org/relation/12607186",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Dieboldswil - Vordere Girsgrat",
+      "quote": "OpenStreetMap hiking route 12607186 · name Dieboldswil - Vordere Girsgrat · operator Berner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-bodeli-from-buetschli": {
+      "url": "https://www.openstreetmap.org/relation/15345093",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Büetschli – Bödeli",
+      "quote": "OpenStreetMap hiking route 15345093 · from Büetschli · to Bödeli · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "url": "https://www.openstreetmap.org/relation/15345469",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Bödeli – Kemmeribodenbad",
+      "quote": "OpenStreetMap hiking route 15345469 · from Bödeli · to Kemmeribodenbad · operator Luzerner Wanderwege",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-horbuelpass-from-suftene": {
+      "url": "https://www.openstreetmap.org/relation/3931261",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Süftene – Horbüelpass",
+      "quote": "OpenStreetMap hiking route 3931261 · from Süftene · to Horbüelpass · operator Berner Wanderwege · joined end to end with relations 3931262, 3931181",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "url": "https://www.openstreetmap.org/relation/9661695",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Matt Schwändital – Wänigrat",
+      "quote": "OpenStreetMap hiking route 9661695 · from Matt Schwändital · to Wänigrat · operator Verein Glarner Wanderwege · joined end to end with relations 12440189, 9661693",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-obstock-from-filzbach": {
+      "url": "https://www.openstreetmap.org/relation/11347318",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Filzbach – Obstock",
+      "quote": "OpenStreetMap hiking route 11347318 · from Sesselbahn Talstation · to Obstock · operator Verein Glarner Wanderwege · joined end to end with relations 12458229, 11347295",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-guggershorn-from-riffenmatt": {
+      "url": "https://www.openstreetmap.org/relation/1833243",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Riffenmatt – Guggershorn",
+      "quote": "OpenStreetMap hiking route 1833243 · from Riffenmatt / Post · to Guggershorn · operator Berner Wanderwege · joined end to end with relation 1833244",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-safierberg-from-turrahus": {
+      "url": "https://www.openstreetmap.org/relation/167871",
+      "publisher": "BAW Bündner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Turrahus – Safierberg",
+      "quote": "OpenStreetMap hiking route 167871 · from Turrahus · to Safierberg · operator BAW Bündner Wanderwege · joined end to end with relation 167872",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-lochegg-from-matt-schwandital": {
+      "url": "https://www.openstreetmap.org/relation/12436749",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Matt Schwändital – Lochegg",
+      "quote": "OpenStreetMap hiking route 12436749 · from Matt Schwändital · to Lochegg · operator Verein Glarner Wanderwege · joined end to end with relation 12440188",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-steinboden-from-schwandi": {
+      "url": "https://www.openstreetmap.org/relation/12341848",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Schwändi – Steinboden",
+      "quote": "OpenStreetMap hiking route 12341848 · from Schwändi · to Steinboden · operator Verein Glarner Wanderwege · joined end to end with relation 12341846",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "url": "https://www.openstreetmap.org/relation/12334928",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Nüen – Märchtliplanggen",
+      "quote": "OpenStreetMap hiking route 12334928 · from Nüen · to Märchtliplanggen · operator Verein Glarner Wanderwege · joined end to end with relation 12334927",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-obstaldenegg-from-hasle": {
+      "url": "https://www.openstreetmap.org/relation/7470022",
+      "publisher": "Luzerner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Hasle – Obstaldenegg",
+      "quote": "OpenStreetMap hiking route 7470022 · from Hasle · to Obstaldenegg · operator Luzerner Wanderwege · joined end to end with relation 7448013",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-jetzloch-from-nuen": {
+      "url": "https://www.openstreetmap.org/relation/8642321",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Nüen – Jetzloch",
+      "quote": "OpenStreetMap hiking route 8642321 · from Nüen · to Jetzloch · operator Verein Glarner Wanderwege · joined end to end with relations 12335258, 8642322, 12335257",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-hasli-from-rickenbach": {
+      "url": "https://www.openstreetmap.org/relation/5274093",
+      "publisher": "Schwyzer Wanderwege, as mapped on OpenStreetMap",
+      "name": "Rickenbach – Hasli",
+      "quote": "OpenStreetMap hiking route 5274093 · from Rickenbach · to Hasli · operator Schwyzer Wanderwege · joined end to end with relation 5274224",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "url": "https://www.openstreetmap.org/relation/8535598",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Kies – Unteres Börtli",
+      "quote": "OpenStreetMap hiking route 8535598 · from Kies · to Unteres Börtli · operator Verein Glarner Wanderwege · joined end to end with relations 8535599, 8535600",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-pufel-from-wilerallmi": {
+      "url": "https://www.openstreetmap.org/relation/6624095",
+      "publisher": "Berner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Wilerallmi – Püfel",
+      "quote": "OpenStreetMap hiking route 6624095 · from Wilerallmi · to Püfel · operator Berner Wanderwege · joined end to end with relation 6624094",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "url": "https://www.openstreetmap.org/relation/11131367",
+      "publisher": "Verein Glarner Wanderwege, as mapped on OpenStreetMap",
+      "name": "Eschen – Chaibenloch",
+      "quote": "OpenStreetMap hiking route 11131367 · from Eschen · to Chaibenloch · operator Verein Glarner Wanderwege · joined end to end with relation 9052618",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T12:00:00.000Z"
     }
   }
 }

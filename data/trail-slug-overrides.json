@@ -26706,6 +26706,196 @@
       "name": "Arosa and Ochsenalp loop",
       "slug": "arosa-and-ochsenalp-loop",
       "gloss": "a waymarked loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start"
+    },
+    "swiss-stechelberg-from-schilthornbahn": {
+      "name": "Stechelberg from Schilthornbahn",
+      "slug": "stechelberg-from-schilthornbahn",
+      "gloss": "the waymarked path from Schilthornbahn across open slopes and pastures past Pfang to Stechelberg, and back the same way"
+    },
+    "swiss-grosse-scheidegg-from-unterer-lauchbuhl": {
+      "name": "Grosse Scheidegg from Unterer Lauchbühl",
+      "slug": "grosse-scheidegg-from-unterer-lauchbuhl",
+      "gloss": "the waymarked path from Unterer Lauchbühl up across open slopes and pastures to Grosse Scheidegg, and back the same way"
+    },
+    "swiss-rolleren-from-mulenen": {
+      "name": "Rölleren from Mülenen",
+      "slug": "rolleren-from-mulenen",
+      "gloss": "the waymarked path from Mülenen up through the woods to Rölleren, and back the same way"
+    },
+    "swiss-niesen-from-schwandegg": {
+      "name": "Niesen from Schwandegg",
+      "slug": "niesen-from-schwandegg",
+      "gloss": "the waymarked path from Schwandegg up through woods and clearings to Niesen, and back the same way"
+    },
+    "swiss-stueffistein-from-niesen-kulm": {
+      "name": "Stueffistein from Niesen Kulm",
+      "slug": "stueffistein-from-niesen-kulm",
+      "gloss": "the waymarked path from Niesen Kulm down across open slopes and pastures to Stueffistein, and back the same way"
+    },
+    "swiss-taanwald-from-tavel-monument": {
+      "name": "Taanwald from Tavel monument",
+      "slug": "taanwald-from-tavel-monument",
+      "gloss": "the waymarked path from Tavel monument through the woods past Leueberg to Taanwald, and back the same way"
+    },
+    "swiss-riedstettwald-from-schwandbachbrucke": {
+      "name": "Riedstettwald from Schwandbachbrücke",
+      "slug": "riedstettwald-from-schwandbachbrucke",
+      "gloss": "the waymarked path from Schwandbachbrücke up through woods and clearings to Riedstettwald, and back the same way"
+    },
+    "swiss-wachthubel-from-schangnau": {
+      "name": "Wachthubel from Schangnau",
+      "slug": "wachthubel-from-schangnau",
+      "gloss": "the waymarked path from Schangnau up through woods and clearings past Stössli to Wachthubel, and back the same way"
+    },
+    "swiss-stopfweidleni-from-reudlenbrucke": {
+      "name": "Stöpfweidleni from Reudlenbrücke",
+      "slug": "stopfweidleni-from-reudlenbrucke",
+      "gloss": "the waymarked path from Reudlenbrücke up through the woods to Stöpfweidleni, and back the same way"
+    },
+    "swiss-schwadrei-from-oberwil-im-simmental": {
+      "name": "Schwadrei from Oberwil im Simmental",
+      "slug": "schwadrei-from-oberwil-im-simmental",
+      "gloss": "the waymarked path from Oberwil im Simmental up through woods and clearings past Gassen to Schwadrei, and back the same way"
+    },
+    "swiss-blaseflue-from-waldhausern": {
+      "name": "Blaseflue from Waldhäusern",
+      "slug": "blaseflue-from-waldhausern",
+      "gloss": "the waymarked path from Waldhäusern up through the woods to Blaseflue, and back the same way"
+    },
+    "swiss-ueblenberg-from-frutigen": {
+      "name": "Ueblenberg from Frutigen",
+      "slug": "ueblenberg-from-frutigen",
+      "gloss": "the waymarked path from Frutigen up through the woods past Leimbach to Ueblenberg, and back the same way"
+    },
+    "swiss-lauchera-gratli-from-schynige-platte": {
+      "name": "Lauchera Grätli from Schynige Platte",
+      "slug": "lauchera-gratli-from-schynige-platte",
+      "gloss": "the waymarked path from Schynige Platte across open slopes and pastures to Lauchera Grätli, and back the same way"
+    },
+    "swiss-kleine-scheidegg-from-wengernalp": {
+      "name": "Kleine Scheidegg from Wengernalp",
+      "slug": "kleine-scheidegg-from-wengernalp",
+      "gloss": "the waymarked path from Wengernalp up across open slopes and pastures to Kleine Scheidegg, and back the same way"
+    },
+    "swiss-haaregg-from-wengernalp": {
+      "name": "Haaregg from Wengernalp",
+      "slug": "haaregg-from-wengernalp",
+      "gloss": "the waymarked path from Wengernalp across open slopes and pastures past Eggplätz to Haaregg, and back the same way"
+    },
+    "swiss-feli-from-rutiplotsch": {
+      "name": "Feli from Rütiplötsch",
+      "slug": "feli-from-rutiplotsch",
+      "gloss": "the waymarked path from Rütiplötsch up across open slopes and pastures past Giebelegg and Güggern to Feli, and back the same way"
+    },
+    "swiss-beatenberg-from-fischbalme": {
+      "name": "Beatenberg from Fischbalme",
+      "slug": "beatenberg-from-fischbalme",
+      "gloss": "the waymarked path from Fischbalme up through the woods past Birchi to Beatenberg, and back the same way"
+    },
+    "swiss-saxetwald-from-ried": {
+      "name": "Saxetwald from Ried",
+      "slug": "saxetwald-from-ried",
+      "gloss": "the waymarked path from Ried up through the woods to Saxetwald, and back the same way"
+    },
+    "swiss-floschwald-from-grutschalp": {
+      "name": "Floschwald from Grütschalp",
+      "slug": "floschwald-from-grutschalp",
+      "gloss": "the waymarked path from Grütschalp up through the woods past Alpiglenläger to Floschwald, and back the same way"
+    },
+    "swiss-alpweg-from-grutschalp": {
+      "name": "Alpweg from Grütschalp",
+      "slug": "alpweg-from-grutschalp",
+      "gloss": "the waymarked path from Grütschalp down through the woods to Alpweg, and back the same way"
+    },
+    "swiss-bort-from-unterer-lauchbuhl": {
+      "name": "Bort from Unterer Lauchbühl",
+      "slug": "bort-from-unterer-lauchbuhl",
+      "gloss": "the waymarked path from Unterer Lauchbühl up across open slopes and pastures to Bort, and back the same way"
+    },
+    "swiss-vordere-girsgrat-from-dieboldswil": {
+      "name": "Vordere Girsgrat from Dieboldswil",
+      "slug": "vordere-girsgrat-from-dieboldswil",
+      "gloss": "the waymarked path from Dieboldswil up through woods and clearings past Finstergraben to Vordere Girsgrat, and back the same way"
+    },
+    "swiss-bodeli-from-buetschli": {
+      "name": "Bödeli from Büetschli",
+      "slug": "bodeli-from-buetschli",
+      "gloss": "the waymarked path from Büetschli through woods and clearings past Schwändeli to Bödeli, and back the same way"
+    },
+    "swiss-kemmeribodenbad-from-bodeli": {
+      "name": "Kemmeribodenbad from Bödeli",
+      "slug": "kemmeribodenbad-from-bodeli",
+      "gloss": "the waymarked path from Bödeli across open slopes and pastures past Schwand to Kemmeribodenbad, and back the same way"
+    },
+    "swiss-horbuelpass-from-suftene": {
+      "name": "Horbüelpass from Süftene",
+      "slug": "horbuelpass-from-suftene",
+      "gloss": "the waymarked path from Süftene through woods and clearings past Gägger and Pfyffe to Horbüelpass, and back the same way"
+    },
+    "swiss-wanigrat-from-matt-schwandital": {
+      "name": "Wänigrat from Matt Schwändital",
+      "slug": "wanigrat-from-matt-schwandital",
+      "gloss": "the waymarked path from Matt Schwändital up through woods and clearings past Sunneplangge and Lochegg to Wänigrat, and back the same way"
+    },
+    "swiss-obstock-from-filzbach": {
+      "name": "Obstock from Filzbach",
+      "slug": "obstock-from-filzbach",
+      "gloss": "the waymarked path from Filzbach up through woods and clearings to Obstock, and back the same way"
+    },
+    "swiss-guggershorn-from-riffenmatt": {
+      "name": "Guggershorn from Riffenmatt",
+      "slug": "guggershorn-from-riffenmatt",
+      "gloss": "the waymarked path from Riffenmatt up through woods and clearings past Schwendelberg to Guggershorn, and back the same way"
+    },
+    "swiss-safierberg-from-turrahus": {
+      "name": "Safierberg from Turrahus",
+      "slug": "safierberg-from-turrahus",
+      "gloss": "the waymarked path from Turrahus up across open slopes and pastures to Safierberg, and back the same way"
+    },
+    "swiss-lochegg-from-matt-schwandital": {
+      "name": "Lochegg from Matt Schwändital",
+      "slug": "lochegg-from-matt-schwandital",
+      "gloss": "the waymarked path from Matt Schwändital up across open slopes and pastures to Lochegg, and back the same way"
+    },
+    "swiss-steinboden-from-schwandi": {
+      "name": "Steinboden from Schwändi",
+      "slug": "steinboden-from-schwandi",
+      "gloss": "the waymarked path from Schwändi up across open slopes and pastures past Bränden to Steinboden, and back the same way"
+    },
+    "swiss-marchtliplanggen-from-nuen": {
+      "name": "Märchtliplanggen from Nüen",
+      "slug": "marchtliplanggen-from-nuen",
+      "gloss": "the waymarked path from Nüen up through the woods past Gschwänd to Märchtliplanggen, and back the same way"
+    },
+    "swiss-obstaldenegg-from-hasle": {
+      "name": "Obstaldenegg from Hasle",
+      "slug": "obstaldenegg-from-hasle",
+      "gloss": "the waymarked path from Hasle up through woods and clearings past Bergli and Schüpferegg to Obstaldenegg, and back the same way"
+    },
+    "swiss-jetzloch-from-nuen": {
+      "name": "Jetzloch from Nüen",
+      "slug": "jetzloch-from-nuen",
+      "gloss": "the waymarked path from Nüen up across open slopes and pastures past Chüelaui and Stäfeli to Jetzloch, and back the same way"
+    },
+    "swiss-hasli-from-rickenbach": {
+      "name": "Hasli from Rickenbach",
+      "slug": "hasli-from-rickenbach",
+      "gloss": "the waymarked path from Rickenbach up through woods and clearings past Tschütschiwald and Mythenbad to Hasli, and back the same way"
+    },
+    "swiss-unteres-bortli-from-kies": {
+      "name": "Unteres Börtli from Kies",
+      "slug": "unteres-bortli-from-kies",
+      "gloss": "the waymarked path from Kies up through the woods past Geisserplatz and Rossgletti to Unteres Börtli, and back the same way"
+    },
+    "swiss-pufel-from-wilerallmi": {
+      "name": "Püfel from Wilerallmi",
+      "slug": "pufel-from-wilerallmi",
+      "gloss": "the waymarked path from Wilerallmi through woods and clearings past Justistal to Püfel, and back the same way"
+    },
+    "swiss-chaibenloch-from-eschen": {
+      "name": "Chaibenloch from Eschen",
+      "slug": "chaibenloch-from-eschen",
+      "gloss": "the waymarked path from Eschen up through woods and clearings past Morgenholz to Chaibenloch, and back the same way"
     }
   }
 }
