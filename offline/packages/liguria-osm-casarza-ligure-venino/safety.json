@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-casarza-ligure-venino",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.78,
+    "ascentM": 696,
+    "highestPointM": 424,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 44.272379,
+    "lng": 9.452381,
+    "label": "Casarza Ligure, where path 415 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.9 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 1.5 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "You cross or follow a road for about 250 m each way: use a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casarza Ligure to Venino": "Da Casarza Ligure a Venino",
+    "Casarza Ligure, where path 415 starts": "Casarza Ligure, dove parte il sentiero 415",
+    "About 3.9 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.": "Circa 3,9 km per ogni senso sono sentiero di montagna (T2), sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "About 1.5 km each way is on quiet lanes: keep your dog close, as cars may pass.": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "You cross or follow a road for about 250 m each way: use a short lead there.": "Attraversi o segui una strada per circa 250 m per ogni senso: lì usa il guinzaglio corto."
+  }
+}

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Chialambertetto, Balme, where CAI path 233 starts": "Chialambertetto, Balme, dove parte il sentiero CAI 233",
   "Route map of Alpe le Piane from Chialambertetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chialambertetto all’Alpe le Piane: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Chialambertetto (Balme), at about 1,367 m. The red and white signs for CAI path 233 start here.": "Parti da Chialambertetto (Balme), a circa 1.367 m. Qui partono i segnavia bianco-rossi del sentiero CAI 233.",
   "Follow the signs for CAI path 233 past Alpe Pian Bosco to Alpe le Piane. Come back the same way.": "Segui i segnavia del sentiero CAI 233 passando per Alpe Pian Bosco fino all’Alpe le Piane. Torna per la stessa via.",
   "CAI path 233 signs at Chialambertetto; Alpe Pian Bosco; Alpe le Piane; back the same way.": "Segnavia del sentiero CAI 233 a Chialambertetto; Alpe Pian Bosco; Alpe le Piane; ritorno per la stessa via.",

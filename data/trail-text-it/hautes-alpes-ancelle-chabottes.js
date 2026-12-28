@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Ancelle, where the waymarked path starts": "Ancelle, dove parte il sentiero segnato",
   "A village spread across an autumn valley floor below bare mountain slopes": "Un paese disteso in una valle autunnale sotto pendii di montagna spogli",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ancelle, at about 1,356 m. The yellow waymarks for the waymarked path start here.": "Parti da Ancelle, a circa 1.356 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Chabottes. The path keeps roughly level to Chabottes, at about 1,364 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Chabottes. Il percorso resta più o meno in quota fino a Chabottes, a circa 1.364 m. Torna per la stessa via.",
   "The waymarked path signs at Ancelle; Chabottes; back the same way.": "Segnavia del sentiero segnato ad Ancelle; Chabottes; ritorno per la stessa via.",

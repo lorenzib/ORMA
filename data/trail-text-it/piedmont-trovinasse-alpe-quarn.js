@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Trovinasse, Settimo Vittone, where waymarked path 858 starts": "Trovinasse, Settimo Vittone, dove parte il sentiero 858",
   "Route map of Alpe Quarn from Trovinasse: its line and its climb, drawn by ORMA": "Mappa del percorso Da Trovinasse all’Alpe Quarn: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Trovinasse (Settimo Vittone), at about 1,363 m. The red and white signs for waymarked path 858 start here.": "Parti da Trovinasse (Settimo Vittone), a circa 1.363 m. Qui partono i segnavia bianco-rossi del sentiero 858.",
   "Follow the signs for waymarked path 858 past Chiesa di San Quirico, Martignone, Garitta and Brengovecchio to Alpe Quarn. Come back the same way.": "Segui i segnavia del sentiero 858 passando per Chiesa di San Quirico, Martignone, Garitta e Brengovecchio fino all’Alpe Quarn. Torna per la stessa via.",
   "Waymarked path 858 signs at Trovinasse; Chiesa di San Quirico; Martignone; Garitta; Brengovecchio; Alpe Quarn; back the same way.": "Segnavia del sentiero 858 a Trovinasse; Chiesa di San Quirico; Martignone; Garitta; Brengovecchio; Alpe Quarn; ritorno per la stessa via.",

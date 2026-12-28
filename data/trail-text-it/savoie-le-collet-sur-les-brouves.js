@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Collet, Saint-Jean-d'Arves, where the waymarked path starts": "Le Collet, Saint-Jean-d'Arves, dove parte il sentiero segnato",
   "Grassy slopes and a green mountain with three sharp peaks far behind": "Pendii erbosi e una montagna verde, con tre cime aguzze in lontananza",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Le Collet (Saint-Jean-d'Arves), at about 1,596 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Collet (Saint-Jean-d'Arves), a circa 1.596 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Sur le Collet, Le Mollard, Devant la Combe and Sur le Coin de la Chapelle to Sur les Brouves. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Sur le Collet, Le Mollard, Devant la Combe e Sur le Coin de la Chapelle fino a Sur les Brouves. Torna per la stessa via.",
   "The waymarked path signs at Le Collet; Sur le Collet; Le Mollard; Devant la Combe; Sur le Coin de la Chapelle; Sur les Brouves; back the same way.": "Segnavia del sentiero segnato a Le Collet; Sur le Collet; Le Mollard; Devant la Combe; Sur le Coin de la Chapelle; Sur les Brouves; ritorno per la stessa via.",

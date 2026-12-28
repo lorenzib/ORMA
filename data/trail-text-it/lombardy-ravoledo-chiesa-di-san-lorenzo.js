@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ravoledo, Teglio, where waymarked path 389 starts": "Ravoledo, Teglio, dove parte il sentiero 389",
   "The church of Sant'Antonio with its bell tower above the hamlet, looking over the green Valtellina": "La chiesa di Sant'Antonio con il suo campanile sopra la frazione, affacciata sulla verde Valtellina",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ravoledo (Teglio), at about 363 m. The red and white signs for waymarked path 389 start here.": "Parti da Ravoledo (Teglio), a circa 363 m. Qui partono i segnavia bianco-rossi del sentiero 389.",
   "Follow the signs for waymarked path 389 past Sant'Antonio to Chiesa di San Lorenzo. Come back the same way.": "Segui i segnavia del sentiero 389 passando per Sant'Antonio fino alla Chiesa di San Lorenzo. Torna per la stessa via.",
   "Waymarked path 389 signs at Ravoledo; Sant'Antonio; Chiesa di San Lorenzo; back the same way.": "Segnavia del sentiero 389 a Ravoledo; Sant'Antonio; Chiesa di San Lorenzo; ritorno per la stessa via.",

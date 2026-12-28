@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Clusone, where CAI path TdP starts": "Clusone, dove parte il sentiero CAI TdP",
   "Route map of Cappella Alpini Monte Blum from Clusone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Clusone alla Cappella Alpini Monte Blum: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Clusone, at about 630 m. The red and white signs for CAI path TdP start here.": "Parti da Clusone, a circa 630 m. Qui partono i segnavia bianco-rossi del sentiero CAI TdP.",
   "Follow the signs for CAI path TdP past Oratorio di San Luigi Gonzaga and Oratorio dei Disciplini to Cappella Alpini Monte Blum. Come back the same way.": "Segui i segnavia del sentiero CAI TdP passando per Oratorio di San Luigi Gonzaga e Oratorio dei Disciplini fino alla Cappella Alpini Monte Blum. Torna per la stessa via.",
   "CAI path TdP signs at Clusone; Oratorio di San Luigi Gonzaga; Oratorio dei Disciplini; Cappella Alpini Monte Blum; back the same way.": "Segnavia del sentiero CAI TdP a Clusone; Oratorio di San Luigi Gonzaga; Oratorio dei Disciplini; Cappella Alpini Monte Blum; ritorno per la stessa via.",

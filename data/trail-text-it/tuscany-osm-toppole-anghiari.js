@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Toppole, where path 106 starts": "Toppole, dove parte il sentiero 106",
   "Route map of Toppole to Casello di San Lorenzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Toppole al Casello di San Lorenzo: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Toppole. Path 106 starts here: follow its red and white waymarks.": "Parti da Toppole. Il sentiero 106 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 106 to Casello di San Lorenzo. Come back the same way.": "Segui i segnavia del sentiero 106 fino al Casello di San Lorenzo. Torna per la stessa via.",
   "Path 106 waymarks from Toppole; Casello di San Lorenzo; back the same way.": "Segnavia del sentiero 106 da Toppole; Casello di San Lorenzo; ritorno per la stessa via.",

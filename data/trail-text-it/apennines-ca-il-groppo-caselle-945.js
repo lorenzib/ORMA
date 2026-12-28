@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Ca' Il Groppo, Morfasso, where waymarked path 945 starts": "Ca' Il Groppo, Morfasso, dove parte il sentiero 945",
   "Route map of Caselle from Ca' Il Groppo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ca' Il Groppo a Caselle: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ca' Il Groppo (Morfasso), at about 842 m. The red and white signs for waymarked path 945 start here.": "Parti da Ca' Il Groppo (Morfasso), a circa 842 m. Qui partono i segnavia bianco-rossi del sentiero 945.",
   "Follow the signs for waymarked path 945 past Abbazia di Val Tolla to Caselle. Come back the same way.": "Segui i segnavia del sentiero 945 passando per Abbazia di Val Tolla fino a Caselle. Torna per la stessa via.",
   "Waymarked path 945 signs at Ca' Il Groppo; Abbazia di Val Tolla; Caselle; back the same way.": "Segnavia del sentiero 945 a Ca' Il Groppo; Abbazia di Val Tolla; Caselle; ritorno per la stessa via.",

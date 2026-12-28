@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Lignan - Saint-Barthélemy, Nus, where waymarked path 11 starts": "Lignan - Saint-Barthélemy, Nus, dove parte il sentiero 11",
   "Route map of Tza Fontaney from Lignan - Saint-Barthélemy: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lignan - Saint-Barthélemy a Tza Fontaney: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Lignan - Saint-Barthélemy (Nus), at about 1,624 m. The red and white signs for waymarked path 11 start here.": "Parti da Lignan - Saint-Barthélemy (Nus), a circa 1.624 m. Qui partono i segnavia bianco-rossi del sentiero 11.",
   "Follow the signs for waymarked path 11 past Chiesa di San Bartolomeo, Places damon, Mayes and Fontaney to Tza Fontaney. Come back the same way.": "Segui i segnavia del sentiero 11 passando per Chiesa di San Bartolomeo, Places damon, Mayes e Fontaney fino a Tza Fontaney. Torna per la stessa via.",
   "Waymarked path 11 signs at Lignan - Saint-Barthélemy; Chiesa di San Bartolomeo; Places damon; Mayes; Fontaney; Tza Fontaney; back the same way.": "Segnavia del sentiero 11 a Lignan - Saint-Barthélemy; Chiesa di San Bartolomeo; Places damon; Mayes; Fontaney; Tza Fontaney; ritorno per la stessa via.",

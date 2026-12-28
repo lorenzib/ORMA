@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Mondrone, Ala di Stura, where CAI path 212 starts": "Mondrone, Ala di Stura, dove parte il sentiero CAI 212",
   "Route map of Alpe Casias from Mondrone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mondrone all’Alpe Casias: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Mondrone (Ala di Stura), at about 1,255 m. The red and white signs for CAI path 212 start here.": "Parti da Mondrone (Ala di Stura), a circa 1.255 m. Qui partono i segnavia bianco-rossi del sentiero CAI 212.",
   "Follow the signs for CAI path 212 past Alpe Vallonetto to Alpe Casias. Come back the same way.": "Segui i segnavia del sentiero CAI 212 passando per Alpe Vallonetto fino all’Alpe Casias. Torna per la stessa via.",
   "CAI path 212 signs at Mondrone; Alpe Vallonetto; Alpe Casias; back the same way.": "Segnavia del sentiero CAI 212 a Mondrone; Alpe Vallonetto; Alpe Casias; ritorno per la stessa via.",

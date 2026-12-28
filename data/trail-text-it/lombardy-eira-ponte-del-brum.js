@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Eira, Livigno, where waymarked path 134 starts": "Eira, Livigno, dove parte il sentiero 134",
   "Sheep grazing on a green slope beside conifers": "Pecore al pascolo su un pendio verde accanto alle conifere",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Eira (Livigno), at about 2,214 m; there is a car park. The red and white signs for waymarked path 134 start here.": "Parti da Eira (Livigno), a circa 2.214 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 134.",
   "Follow the signs for waymarked path 134 past Passo Eira to Ponte del Brum. Come back the same way.": "Segui i segnavia del sentiero 134 passando per Passo Eira fino al Ponte del Brum. Torna per la stessa via.",
   "Waymarked path 134 signs at Eira; Passo Eira; Ponte del Brum; back the same way.": "Segnavia del sentiero 134 a Eira; Passo Eira; Ponte del Brum; ritorno per la stessa via.",

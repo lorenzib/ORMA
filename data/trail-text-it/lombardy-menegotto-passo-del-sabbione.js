@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Menegotto, Marcheno, where CAI path 318B starts": "Menegotto, Marcheno, dove parte il sentiero CAI 318B",
   "Route map of Passo del Sabbione from Menegotto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Menegotto al Passo del Sabbione: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Menegotto (Marcheno), at about 1,038 m. The red and white signs for CAI path 318B start here.": "Parti da Menegotto (Marcheno), a circa 1.038 m. Qui partono i segnavia bianco-rossi del sentiero CAI 318B.",
   "Follow the signs for CAI path 318B past Cascina dei Cacciatori to Passo del Sabbione. Come back the same way.": "Segui i segnavia del sentiero CAI 318B passando per Cascina dei Cacciatori fino al Passo del Sabbione. Torna per la stessa via.",
   "CAI path 318B signs at Menegotto; Cascina dei Cacciatori; Passo del Sabbione; back the same way.": "Segnavia del sentiero CAI 318B a Menegotto; Cascina dei Cacciatori; Passo del Sabbione; ritorno per la stessa via.",

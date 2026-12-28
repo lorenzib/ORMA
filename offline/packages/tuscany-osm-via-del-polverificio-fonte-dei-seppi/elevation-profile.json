@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-via-del-polverificio-fonte-dei-seppi",
+  "distanceKm": 8.1,
+  "ascentM": 406,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 216
+    },
+    {
+      "km": 0.6,
+      "elev": 230
+    },
+    {
+      "km": 1.2,
+      "elev": 274
+    },
+    {
+      "km": 1.8,
+      "elev": 352
+    },
+    {
+      "km": 2.5,
+      "elev": 424
+    },
+    {
+      "km": 3.1,
+      "elev": 502
+    },
+    {
+      "km": 3.7,
+      "elev": 548
+    },
+    {
+      "km": 4,
+      "elev": 599
+    },
+    {
+      "km": 4.2,
+      "elev": 568
+    },
+    {
+      "km": 4.8,
+      "elev": 525
+    },
+    {
+      "km": 5.4,
+      "elev": 451
+    },
+    {
+      "km": 6,
+      "elev": 385
+    },
+    {
+      "km": 6.7,
+      "elev": 292
+    },
+    {
+      "km": 7.3,
+      "elev": 254
+    },
+    {
+      "km": 7.9,
+      "elev": 215
+    },
+    {
+      "km": 8,
+      "elev": 211
+    },
+    {
+      "km": 8.1,
+      "elev": 216
+    }
+  ]
+}

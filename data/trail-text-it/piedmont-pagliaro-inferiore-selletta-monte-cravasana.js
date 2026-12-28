@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pagliaro Inferiore, Rocchetta Ligure, where CAI path 255 starts": "Pagliaro Inferiore, Rocchetta Ligure, dove parte il sentiero CAI 255",
   "Route map of Selletta Monte Cravasana from Pagliaro Inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pagliaro Inferiore a Selletta Monte Cravasana: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pagliaro Inferiore (Rocchetta Ligure), at about 418 m. The red and white signs for CAI path 255 start here.": "Parti da Pagliaro Inferiore (Rocchetta Ligure), a circa 418 m. Qui partono i segnavia bianco-rossi del sentiero CAI 255.",
   "Follow the signs for CAI path 255 to Selletta Monte Cravasana. Come back the same way.": "Segui i segnavia del sentiero CAI 255 fino a Selletta Monte Cravasana. Torna per la stessa via.",
   "CAI path 255 signs at Pagliaro Inferiore; Selletta Monte Cravasana; back the same way.": "Segnavia del sentiero CAI 255 a Pagliaro Inferiore; Selletta Monte Cravasana; ritorno per la stessa via.",

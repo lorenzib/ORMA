@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-giuliano-terme-loop",
+  "distanceKm": 5,
+  "ascentM": 276,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 9
+    },
+    {
+      "km": 0.4,
+      "elev": 31
+    },
+    {
+      "km": 0.8,
+      "elev": 81
+    },
+    {
+      "km": 1.2,
+      "elev": 128
+    },
+    {
+      "km": 1.5,
+      "elev": 205
+    },
+    {
+      "km": 1.6,
+      "elev": 216
+    },
+    {
+      "km": 1.9,
+      "elev": 198
+    },
+    {
+      "km": 2.3,
+      "elev": 199
+    },
+    {
+      "km": 2.6,
+      "elev": 148
+    },
+    {
+      "km": 3,
+      "elev": 167
+    },
+    {
+      "km": 3.4,
+      "elev": 174
+    },
+    {
+      "km": 3.8,
+      "elev": 113
+    },
+    {
+      "km": 4.1,
+      "elev": 45
+    },
+    {
+      "km": 4.5,
+      "elev": 3
+    },
+    {
+      "km": 4.6,
+      "elev": 4
+    },
+    {
+      "km": 5,
+      "elev": 7
+    }
+  ]
+}

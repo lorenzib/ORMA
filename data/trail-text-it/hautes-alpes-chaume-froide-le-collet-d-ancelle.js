@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Chaume Froide, Ancelle, where the waymarked path starts": "Chaume Froide, Ancelle, dove parte il sentiero segnato",
   "A wide meadow with a row of green trees and two rocky mountains behind": "Un ampio prato con una fila di alberi verdi e due montagne rocciose sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Chaume Froide (Ancelle), at about 1,410 m. The yellow waymarks for the waymarked path start here.": "Parti da Chaume Froide (Ancelle), a circa 1.410 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Collet d'Ancelle. The path keeps roughly level to Le Collet d'Ancelle, at about 1,424 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Collet d'Ancelle. Il percorso resta più o meno in quota fino a Le Collet d'Ancelle, a circa 1.424 m. Torna per la stessa via.",
   "The waymarked path signs at Chaume Froide; Le Collet d'Ancelle; back the same way.": "Segnavia del sentiero segnato a Chaume Froide; Le Collet d'Ancelle; ritorno per la stessa via.",

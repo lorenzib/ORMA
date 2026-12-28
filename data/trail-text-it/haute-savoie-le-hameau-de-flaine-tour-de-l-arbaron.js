@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Le Hameau de Flaine, Arâches-la-Frasse, where the waymarked path starts": "Le Hameau de Flaine, Arâches-la-Frasse, dove parte il sentiero segnato",
   "Green valley with a small lake, wooded slopes, chalets and high mountains behind": "Valle verde con un laghetto, pendii boscosi, chalet e alte montagne sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Le Hameau de Flaine (Arâches-la-Frasse), at about 1,788 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Hameau de Flaine (Arâches-la-Frasse), a circa 1.788 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through woods and clearings, past Cabane de la FMG, Col de Pierre Carrée, Les Gérats and Chapelle de Flaine, and round back to Le Hameau de Flaine.": "Segui i segnavia del sentiero segnato tra boschi e radure, passando per Cabane de la FMG, Col de Pierre Carrée, Les Gérats e Chapelle de Flaine, e torna a Le Hameau de Flaine.",
   "The waymarked path signs at Le Hameau de Flaine; Cabane de la FMG; Col de Pierre Carrée; Les Gérats; Chapelle de Flaine; back to Le Hameau de Flaine.": "Segnavia del sentiero segnato a Le Hameau de Flaine; Cabane de la FMG; Col de Pierre Carrée; Les Gérats; Chapelle de Flaine; ritorno a Le Hameau de Flaine.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Borgata Grangiasse, Sampeyre, where waymarked path U37A starts": "Borgata Grangiasse, Sampeyre, dove parte il sentiero U37A",
   "Route map of Rifugio Meira Garneri from Borgata Grangiasse: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Grangiasse al Rifugio Meira Garneri: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Borgata Grangiasse (Sampeyre), at about 1,612 m. The red and white signs for waymarked path U37A start here.": "Parti da Borgata Grangiasse (Sampeyre), a circa 1.612 m. Qui partono i segnavia bianco-rossi del sentiero U37A.",
   "Follow the signs for waymarked path U37A past Meire di Fiour to Rifugio Meira Garneri. Come back the same way.": "Segui i segnavia del sentiero U37A passando per Meire di Fiour fino al Rifugio Meira Garneri. Torna per la stessa via.",
   "Waymarked path U37A signs at Borgata Grangiasse; Meire di Fiour; Rifugio Meira Garneri; back the same way.": "Segnavia del sentiero U37A a Borgata Grangiasse; Meire di Fiour; Rifugio Meira Garneri; ritorno per la stessa via.",

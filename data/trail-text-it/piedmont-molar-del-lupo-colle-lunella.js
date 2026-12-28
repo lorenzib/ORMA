@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Molar del Lupo, Viù, where CAI path 102D starts": "Molar del Lupo, Viù, dove parte il sentiero CAI 102D",
   "Green meadows and woods with the stone houses of Toglie on the far slope": "Prati verdi e boschi con le case in pietra di Toglie sul versante di fronte",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Molar del Lupo (Viù), at about 694 m. The red and white signs for CAI path 102D start here.": "Parti da Molar del Lupo (Viù), a circa 694 m. Qui partono i segnavia bianco-rossi del sentiero CAI 102D.",
   "Follow the signs for CAI path 102D past Rossatera, C. Molar and Colle Grisoni to Colle Lunella. Come back the same way.": "Segui i segnavia del sentiero CAI 102D passando per Rossatera, C. Molar e Colle Grisoni fino al Colle Lunella. Torna per la stessa via.",
   "CAI path 102D signs at Molar del Lupo; Rossatera; C. Molar; Colle Grisoni; Colle Lunella; back the same way.": "Segnavia del sentiero CAI 102D a Molar del Lupo; Rossatera; C. Molar; Colle Grisoni; Colle Lunella; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Grandes Mortines, Ugine, where the waymarked path starts": "Les Grandes Mortines, Ugine, dove parte il sentiero segnato",
   "A gravel track along a grassy mountainside under a heavy grey sky": "Una pista di ghiaia lungo un fianco erboso di montagna sotto un cielo grigio e carico",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Grandes Mortines (Ugine), at about 1,602 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Grandes Mortines (Ugine), a circa 1.602 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Stallets. The path climbs about 120 m to Les Stallets, at about 1,718 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Stallets. Si sale di circa 120 m fino a Les Stallets, a circa 1.718 m. Torna per la stessa via.",
   "The waymarked path signs at Les Grandes Mortines; Les Stallets; back the same way.": "Segnavia del sentiero segnato a Les Grandes Mortines; Les Stallets; ritorno per la stessa via.",

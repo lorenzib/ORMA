@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Geymonds, Villard-de-Lans, where the waymarked path starts": "Les Geymonds, Villard-de-Lans, dove parte il sentiero segnato",
   "Route map of Val Molière from Les Geymonds: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Geymonds alla Val Molière: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Geymonds (Villard-de-Lans), at about 978 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Geymonds (Villard-de-Lans), a circa 978 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Point de vue Cornafion to Val Molière. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Point de vue Cornafion fino alla Val Molière. Torna per la stessa via.",
   "The waymarked path signs at Les Geymonds; Point de vue Cornafion; Val Molière; back the same way.": "Segnavia del sentiero segnato a Les Geymonds; Point de vue Cornafion; Val Molière; ritorno per la stessa via.",

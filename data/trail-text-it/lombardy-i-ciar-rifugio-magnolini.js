@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "I Ciar, Costa Volpino, where CAI path 558 starts": "I Ciar, Costa Volpino, dove parte il sentiero CAI 558",
   "Green meadows with a long rocky mountain behind": "Prati verdi con una lunga montagna rocciosa sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at I Ciar (Costa Volpino), at about 856 m. The red and white signs for CAI path 558 start here.": "Parti dai Ciar (Costa Volpino), a circa 856 m. Qui partono i segnavia bianco-rossi del sentiero CAI 558.",
   "Follow the signs for CAI path 558 past Madonna delle Nevi, C.se di Monte Alto and Cascina Doro to Rifugio Magnolini. Come back the same way.": "Segui i segnavia del sentiero CAI 558 passando per Madonna delle Nevi, C.se di Monte Alto e Cascina Doro fino al Rifugio Magnolini. Torna per la stessa via.",
   "CAI path 558 signs at I Ciar; Madonna delle Nevi; C.se di Monte Alto; Cascina Doro; Rifugio Magnolini; back the same way.": "Segnavia del sentiero CAI 558 ai Ciar; Madonna delle Nevi; C.se di Monte Alto; Cascina Doro; Rifugio Magnolini; ritorno per la stessa via.",

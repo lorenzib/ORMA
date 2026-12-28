@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Limonetto, Limone Piemonte, where waymarked path L12 starts": "Limonetto, Limone Piemonte, dove parte il sentiero L12",
   "Route map of Ciabot del Pedù from Limonetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Limonetto a Ciabot del Pedù: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Limonetto (Limone Piemonte), at about 1,302 m. The red and white signs for waymarked path L12 start here.": "Parti da Limonetto (Limone Piemonte), a circa 1.302 m. Qui partono i segnavia bianco-rossi del sentiero L12.",
   "Follow the signs for waymarked path L12 past San Chiaffredo to Ciabot del Pedù. Come back the same way.": "Segui i segnavia del sentiero L12 passando per San Chiaffredo fino a Ciabot del Pedù. Torna per la stessa via.",
   "Waymarked path L12 signs at Limonetto; San Chiaffredo; Ciabot del Pedù; back the same way.": "Segnavia del sentiero L12 a Limonetto; San Chiaffredo; Ciabot del Pedù; ritorno per la stessa via.",

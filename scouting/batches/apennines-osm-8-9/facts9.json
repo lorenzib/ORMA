@@ -1,0 +1,1061 @@
+[
+ {
+  "rel": 6547874,
+  "ref": "665",
+  "osmName": null,
+  "from_": "Cervarezza",
+  "to": "Parcheggio Ventasso Lago",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ventasso Laghi",
+   "parking": true
+  },
+  "dest": {
+   "name": "Bivacco Le Cadoniche",
+   "kind": "tourism=wilderness_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Cadoniche",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 74,
+  "t2m": 500,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 23,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.98,
+  "km1": 2.99,
+  "up": 244,
+  "up1": 133,
+  "timeMin": 129,
+  "emin": 1348,
+  "emax": 1470,
+  "e0": 1348,
+  "e1": 1368,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4030002",
+    "name": "MONTE VENTASSO"
+   }
+  ],
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-ventasso-laghi-bivacco-le-cadoniche-665",
+  "slug": "bivacco-le-cadoniche-from-ventasso-laghi",
+  "area": "Ventasso Laghi – Bivacco Le Cadoniche (Ventasso)",
+  "photo": {
+   "platform": "commons",
+   "file": "Lake Calamone - Ventasso, Reggio Emilia, Italy - May 10, 2020 06.jpg",
+   "local": "apennines-lago-calamone-may.jpg",
+   "src": "apennines-osm-8-9/img/apennines-lago-calamone-may.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "10 May 2020",
+   "distance": 5,
+   "credit": "The Lago Calamone in May, near the walk",
+   "alt": "A calm mountain lake reflecting green woods, under a cloudy sky",
+   "creditIt": "Il Lago Calamone a maggio, vicino al percorso",
+   "altIt": "Un lago di montagna calmo che riflette boschi verdi, sotto un cielo nuvoloso"
+  },
+  "tin": false
+ },
+ {
+  "rel": 358900,
+  "ref": "529",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lago Santo Modenese",
+   "parking": true
+  },
+  "dest": {
+   "name": "Passo Boccaia",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio Marchetti",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 510
+   },
+   {
+    "name": "Rifugio Giovo",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 650
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 86,
+  "t2m": 225,
+  "t3m": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 16,
+  "communes": [
+   "Pievepelago"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 3.13,
+  "km1": 1.56,
+  "up": 153,
+  "up1": 141,
+  "timeMin": 72,
+  "emin": 1452,
+  "emax": 1586,
+  "e0": 1452,
+  "e1": 1584,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-lago-santo-modenese-passo-boccaia-529",
+  "slug": "passo-boccaia-from-lago-santo-modenese",
+  "area": "Lago Santo Modenese – Passo Boccaia (Pievepelago)",
+  "photo": {
+   "platform": "commons",
+   "file": "Lago Santo Modenese - Pievepelago, Modena, Italy - June 3, 2017.jpg",
+   "local": "apennines-lago-santo-modenese-june.jpg",
+   "src": "apennines-osm-8-9/img/apennines-lago-santo-modenese-june.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "3 June 2017",
+   "distance": 84,
+   "credit": "The Lago Santo Modenese in June, near the walk",
+   "alt": "A clear mountain lake with large boulders in the water, below green slopes and a rocky ridge",
+   "creditIt": "Il Lago Santo Modenese a giugno, vicino al percorso",
+   "altIt": "Un limpido lago di montagna con grandi massi nell’acqua, sotto pendii verdi e una cresta rocciosa"
+  },
+  "tin": false
+ },
+ {
+  "rel": 4851076,
+  "ref": "427",
+  "osmName": null,
+  "from_": "Bocconi",
+  "to": "San Benedetto in Alpe",
+  "op": "Parco Nazionale Foreste Casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Benedetto in Alpe",
+   "parking": true
+  },
+  "dest": {
+   "name": "Rifugio Prato Bovi",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 92,
+  "t2m": 2225,
+  "t3m": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 29,
+  "communes": [
+   "Portico e San Benedetto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.43,
+  "km1": 2.72,
+  "up": 201,
+  "up1": 85,
+  "timeMin": 114,
+  "emin": 460,
+  "emax": 549,
+  "e0": 498,
+  "e1": 460,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE"
+   }
+  ],
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427",
+  "slug": "rifugio-prato-bovi-from-san-benedetto-in-alpe",
+  "area": "San Benedetto in Alpe – Rifugio Prato Bovi (Portico e San Benedetto)",
+  "photo": {
+   "platform": "commons",
+   "file": "Sentiero 427 - panoramio.jpg",
+   "local": "apennines-path-427-in-the-woods.jpg",
+   "src": "apennines-osm-8-9/img/apennines-path-427-in-the-woods.jpg",
+   "creator": "Pederzoli Valter",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "date": "undated",
+   "distance": 23,
+   "credit": "Path 427 in a conifer wood, on the walk",
+   "alt": "A narrow earth path on a slope among tall, thin conifer trunks",
+   "creditIt": "Il sentiero 427 in un bosco di conifere, lungo il percorso",
+   "altIt": "Uno stretto sentiero di terra su un pendio tra alti e sottili tronchi di conifere"
+  },
+  "tin": false
+ },
+ {
+  "rel": 19688132,
+  "ref": "VBT5",
+  "osmName": "Anello \"Nella valle di Rio Petroso\"",
+  "from_": "Paretaio",
+  "to": "Rio Petroso",
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Molino Pratovecchio",
+   "parking": true
+  },
+  "dest": {
+   "name": "Monte delle Petrose",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 67,
+  "t2m": 1450,
+  "t3m": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.67,
+  "km1": 2.33,
+  "up": 287,
+  "up1": 250,
+  "timeMin": 127,
+  "emin": 394,
+  "emax": 655,
+  "e0": 433,
+  "e1": 655,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4080011",
+    "name": "RAMI DEL BIDENTE, MONTE MARINO"
+   }
+  ],
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-molino-pratovecchio-monte-delle-petrose-vbt5",
+  "slug": "monte-delle-petrose-from-molino-pratovecchio",
+  "area": "Molino Pratovecchio – Monte delle Petrose (Bagno di Romagna)",
+  "photo": {
+   "platform": "commons",
+   "file": "Ca' Morelli Presso Poggio alla Lastra (FC) 6 Aprile 2013 - panoramio.jpg",
+   "local": "apennines-bidente-pool-ca-morelli.jpg",
+   "src": "apennines-osm-8-9/img/apennines-bidente-pool-ca-morelli.jpg",
+   "creator": "Lamberto Zannotti",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "6 April 2013",
+   "distance": 88,
+   "credit": "A river pool near Ca’ Morelli in April, near the walk",
+   "alt": "A small waterfall running into a green pool between dark, layered rock walls",
+   "creditIt": "Una pozza del fiume presso Ca’ Morelli ad aprile, vicino al percorso",
+   "altIt": "Una piccola cascata che scende in una pozza verde tra pareti di roccia scura a strati"
+  },
+  "dn1": 37,
+  "tin": true
+ },
+ {
+  "rel": 6644459,
+  "ref": "667",
+  "osmName": null,
+  "from_": "Cervarezza",
+  "to": "Alpe di Succiso",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Borello",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Venusta",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Pastorale",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2610
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 52,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 24,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.57,
+  "km1": 3.78,
+  "up": 559,
+  "up1": 363,
+  "timeMin": 236,
+  "emin": 1185,
+  "emax": 1521,
+  "e0": 1234,
+  "e1": 1396,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4030002",
+    "name": "MONTE VENTASSO"
+   }
+  ],
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-borello-rifugio-venusta-667",
+  "slug": "rifugio-venusta-from-borello",
+  "area": "Borello – Rifugio Venusta (Ventasso)",
+  "photo": {
+   "platform": "commons",
+   "file": "Lago Calamone - Ramiseto, Reggio Emilia, Italia - 21 Giugno 2015.jpg",
+   "local": "apennines-lago-calamone-june.jpg",
+   "src": "apennines-osm-8-9/img/apennines-lago-calamone-june.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "21 June 2015",
+   "distance": 14,
+   "credit": "The Lago Calamone in June, near the walk",
+   "alt": "A still lake with dark clouds above and wooded hills behind",
+   "creditIt": "Il Lago Calamone a giugno, vicino al percorso",
+   "altIt": "Un lago immobile con nuvole scure sopra e colline boscose sullo sfondo"
+  },
+  "dn1": 195,
+  "tin": true
+ },
+ {
+  "rel": 11979330,
+  "ref": "SD05",
+  "osmName": "Sentiero dei Ducati Tappa 05",
+  "from_": "Vetto",
+  "to": "Castagneto",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Taviano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Alto",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 52,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 28,
+  "mainm": 0,
+  "trackPct": 72,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.76,
+  "km1": 4.38,
+  "up": 287,
+  "up1": 160,
+  "timeMin": 177,
+  "emin": 667,
+  "emax": 809,
+  "e0": 667,
+  "e1": 707,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-taviano-monte-alto-sd05",
+  "slug": "monte-alto-from-taviano",
+  "area": "Taviano – Monte Alto (Ventasso)",
+  "photo": {
+   "platform": "commons",
+   "file": "Pietra di Bismantova - Ramiseto, Ventasso, Reggio Emilia, Italy - November 1, 2020.jpg",
+   "local": "apennines-pietra-di-bismantova-november-evening.jpg",
+   "src": "apennines-osm-8-9/img/apennines-pietra-di-bismantova-november-evening.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "1 November 2020",
+   "distance": 26,
+   "credit": "The view towards the Pietra di Bismantova on a November evening, near the walk",
+   "alt": "A green field and dark wooded hills under long pink clouds, with a flat-topped rock in the distance",
+   "creditIt": "La vista verso la Pietra di Bismantova in una sera di novembre, vicino al percorso",
+   "altIt": "Un campo verde e colline boscose scure sotto lunghe nuvole rosa, con una rupe dalla cima piatta in lontananza"
+  },
+  "dn1": 128,
+  "tin": true
+ },
+ {
+  "rel": 7623534,
+  "ref": "111",
+  "osmName": null,
+  "from_": "Pianaccio",
+  "to": "Percorso CAI n. 205",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Monteacuto delle Alpi",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Caffa",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 92,
+  "t2m": 1325,
+  "t3m": 0,
+  "lanePct": 12,
+  "mainm": 0,
+  "trackPct": 2,
+  "communes": [
+   "Lizzano in Belvedere"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Corno alle Scale"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.51,
+  "km1": 2.25,
+  "up": 339,
+  "up1": 299,
+  "timeMin": 142,
+  "emin": 886,
+  "emax": 1195,
+  "e0": 886,
+  "e1": 1143,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050002",
+    "name": "CORNO ALLE SCALE"
+   }
+  ],
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-monteacuto-delle-alpi-la-caffa-111",
+  "slug": "la-caffa-from-monteacuto-delle-alpi",
+  "area": "Monteacuto delle Alpi – La Caffa (Lizzano in Belvedere)",
+  "photo": {
+   "platform": "commons",
+   "file": "Nebbia del mattino.JPG",
+   "local": "apennines-monteacuto-delle-alpi-mist.jpg",
+   "src": "apennines-osm-8-9/img/apennines-monteacuto-delle-alpi-mist.jpg",
+   "creator": "Enrico Petrucciani",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "13 September 2012",
+   "distance": 74,
+   "credit": "Monteacuto delle Alpi in the morning mist, near the start of the walk",
+   "alt": "Stone houses on a wooded slope, with mist rising from the valley beside them",
+   "creditIt": "Monteacuto delle Alpi nella nebbia del mattino, vicino all’inizio del percorso",
+   "altIt": "Case di pietra su un pendio boscoso, con la nebbia che sale dalla valle accanto"
+  },
+  "tin": false
+ },
+ {
+  "rel": 7572163,
+  "ref": "S.U.",
+  "osmName": "Sentiero degli Ulivi - Tappa 3",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Scandolaro",
+   "parking": true
+  },
+  "dest": {
+   "name": "Abbazia di Sassovivo",
+   "kind": "historic=monastery",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 57,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 32,
+  "mainm": 0,
+  "trackPct": 39,
+  "communes": [
+   "Foligno"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.74,
+  "km1": 5.37,
+  "up": 449,
+  "up1": 272,
+  "timeMin": 233,
+  "emin": 382,
+  "emax": 578,
+  "e0": 474,
+  "e1": 571,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT5210042",
+    "name": "Lecceta di Sassovivo (Foligno)"
+   }
+  ],
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-scandolaro-abbazia-di-sassovivo-s-u",
+  "slug": "abbazia-di-sassovivo-from-scandolaro",
+  "area": "Scandolaro – Abbazia di Sassovivo (Foligno)",
+  "photo": {
+   "platform": "commons",
+   "file": "Lecceta di Sassovivo (Foligno) 05.jpg",
+   "local": "apennines-sassovivo-woods-may.jpg",
+   "src": "apennines-osm-8-9/img/apennines-sassovivo-woods-may.jpg",
+   "creator": "Diego Baglieri",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "24 May 2012",
+   "distance": 108,
+   "credit": "The woods of Sassovivo in May, near the walk",
+   "alt": "Two steep slopes covered in dense woodland, half in evening shadow",
+   "creditIt": "I boschi di Sassovivo a maggio, vicino al percorso",
+   "altIt": "Due ripidi versanti coperti di bosco fitto, per metà nell’ombra della sera"
+  },
+  "dn1": 177,
+  "tin": true
+ },
+ {
+  "rel": 6610905,
+  "ref": "515",
+  "osmName": null,
+  "from_": "Capannella",
+  "to": "Passo D'Annibale",
+  "op": "CAI Modena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rotari",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo di Annibale",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Passo dei Rombiceti",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 4050
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 65,
+  "t2m": 625,
+  "t3m": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 5,
+  "communes": [
+   "Fiumalbo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Alto Appennino Modenese"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.06,
+  "km1": 5.53,
+  "up": 706,
+  "up1": 706,
+  "timeMin": 309,
+  "emin": 1094,
+  "emax": 1798,
+  "e0": 1094,
+  "e1": 1798,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-rotari-passo-di-annibale-515",
+  "slug": "passo-di-annibale-from-rotari",
+  "area": "Rotari – Passo di Annibale (Fiumalbo)",
+  "photo": {
+   "platform": "commons",
+   "file": "Il passo di Annibale da sud - panoramio.jpg",
+   "local": "apennines-passo-di-annibale-august.jpg",
+   "src": "apennines-osm-8-9/img/apennines-passo-di-annibale-august.jpg",
+   "creator": "Darkwyx",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2 August 2010",
+   "distance": 252,
+   "credit": "The Passo di Annibale in August, seen from the south, near the walk",
+   "alt": "A thin path crossing a grassy mountain slope towards a pass below a rocky ridge",
+   "creditIt": "Il Passo di Annibale ad agosto, visto da sud, vicino al percorso",
+   "altIt": "Un sentiero sottile che attraversa un pendio erboso verso un passo sotto una cresta rocciosa"
+  },
+  "dn1": 0,
+  "tin": true
+ },
+ {
+  "rel": 16610740,
+  "ref": "SP8",
+  "osmName": "Sentiero Partigiani 8 - sentiero dei disertori",
+  "from_": "Cervarezza",
+  "to": "Cervarezza",
+  "op": "Istoreco",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cervarezza",
+   "parking": true
+  },
+  "dest": {
+   "name": "Valico di Sparavalle",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 65,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 25,
+  "mainm": 0,
+  "trackPct": 59,
+  "communes": [
+   "Ventasso",
+   "Castelnovo ne' Monti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.03,
+  "km1": 4.51,
+  "up": 399,
+  "up1": 238,
+  "timeMin": 199,
+  "emin": 741,
+  "emax": 975,
+  "e0": 895,
+  "e1": 975,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-cervarezza-valico-di-sparavalle-sp8",
+  "slug": "valico-di-sparavalle-from-cervarezza",
+  "area": "Cervarezza – Valico di Sparavalle (Ventasso)",
+  "photo": {
+   "platform": "commons",
+   "file": "Appennino Reggiano - Castelnovo ne' Monti, Reggio Emilia, Italia - 14 Giugno 2026.jpg",
+   "local": "apennines-monte-cusna-june.jpg",
+   "src": "apennines-osm-8-9/img/apennines-monte-cusna-june.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "14 June 2026",
+   "distance": 226,
+   "credit": "Monte Prampa, Monte Cisa and Monte Cusna in June, near the walk",
+   "alt": "A row of blue-green mountains behind wooded hills, under a sky streaked with cloud",
+   "creditIt": "Il Monte Prampa, il Monte Cisa e il Monte Cusna a giugno, vicino al percorso",
+   "altIt": "Una fila di montagne verdi e azzurre dietro colline boscose, sotto un cielo velato di nuvole"
+  },
+  "dn1": 161,
+  "tin": true
+ },
+ {
+  "rel": 5469952,
+  "ref": "039",
+  "osmName": "Percorso CAI 039",
+  "from_": "Riola",
+  "to": "La Guardata",
+  "op": "CAI Bologna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Montovolo",
+   "parking": true
+  },
+  "dest": {
+   "name": "Oratorio di Santa Maria Ausiliatrice",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 1200,
+  "t3m": 0,
+  "lanePct": 28,
+  "mainm": 0,
+  "trackPct": 12,
+  "communes": [
+   "Grizzana Morandi"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.0,
+  "km1": 2.0,
+  "up": 298,
+  "up1": 46,
+  "timeMin": 125,
+  "emin": 647,
+  "emax": 905,
+  "e0": 852,
+  "e1": 654,
+  "geoAreas": null,
+  "n2k": [
+   {
+    "code": "IT4050013",
+    "name": "MONTE VIGESE"
+   }
+  ],
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039",
+  "slug": "oratorio-di-santa-maria-ausiliatrice-from-montovolo",
+  "area": "Montovolo – Oratorio di Santa Maria Ausiliatrice (Grizzana Morandi)",
+  "photo": {
+   "platform": "commons",
+   "file": "Montovolo, La Foresteria - panoramio.jpg",
+   "local": "apennines-montovolo-guesthouse.jpg",
+   "src": "apennines-osm-8-9/img/apennines-montovolo-guesthouse.jpg",
+   "creator": "Carlo Pelagalli",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "undated",
+   "distance": 94,
+   "credit": "The old guesthouse at Montovolo, near the walk",
+   "alt": "A stone building with three arches among trees, beside a grassy clearing",
+   "creditIt": "L’antica foresteria di Montovolo, vicino al percorso",
+   "altIt": "Un edificio di pietra con tre archi tra gli alberi, accanto a una radura erbosa"
+  },
+  "dn1": 252,
+  "tin": true
+ },
+ {
+  "rel": 7766959,
+  "ref": "103A",
+  "osmName": null,
+  "from_": "Granaglione (bivio 103A/133)",
+  "to": "Tre Querce (bivio 103/103A)",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vedghella",
+   "parking": true
+  },
+  "dest": {
+   "name": "Oratorio di San Rocco",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 375,
+  "t3m": 0,
+  "lanePct": 27,
+  "mainm": 0,
+  "trackPct": 21,
+  "communes": [
+   "Alto Reno Terme"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 1.64,
+  "km1": 0.82,
+  "up": 104,
+  "up1": 49,
+  "timeMin": 46,
+  "emin": 750,
+  "emax": 806,
+  "e0": 805,
+  "e1": 806,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-vedghella-oratorio-di-san-rocco-103a",
+  "slug": "oratorio-di-san-rocco-from-vedghella",
+  "area": "Vedghella – Oratorio di San Rocco (Alto Reno Terme)",
+  "photo": {
+   "platform": "commons",
+   "file": "Campeda - Panorama 2.jpg",
+   "local": "apennines-campeda-hillside-may.jpg",
+   "src": "apennines-osm-8-9/img/apennines-campeda-hillside-may.jpg",
+   "creator": "Luciano Bernardi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "16 May 2018",
+   "distance": 16,
+   "credit": "The hamlets of Campeda in May, seen from near the walk",
+   "alt": "Two small groups of houses on a steep hillside covered in green woods",
+   "creditIt": "I borghi di Campeda a maggio, visti da vicino al percorso",
+   "altIt": "Due piccoli gruppi di case su un ripido versante coperto di boschi verdi"
+  },
+  "dn1": 55,
+  "tin": true
+ },
+ {
+  "rel": 2239303,
+  "ref": "633",
+  "osmName": null,
+  "from_": "Ligonchio",
+  "to": "Bocca di Massa",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Presa Alta",
+   "parking": true
+  },
+  "dest": {
+   "name": "Passo di Lama Lite",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Passo di Romecchio",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 3890
+   },
+   {
+    "name": "Rifugio Bargetana",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 5970
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 30,
+  "communes": [
+   "Ventasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 15.27,
+  "km1": 7.63,
+  "up": 590,
+  "up1": 562,
+  "timeMin": 323,
+  "emin": 1258,
+  "emax": 1792,
+  "e0": 1258,
+  "e1": 1790,
+  "geoAreas": null,
+  "n2k": null,
+  "pool": "t10",
+  "rev": false,
+  "checked": "27 Dec 2026",
+  "id": "apennines-presa-alta-passo-di-lama-lite-633",
+  "slug": "passo-di-lama-lite-from-presa-alta",
+  "area": "Presa Alta – Passo di Lama Lite (Ventasso)",
+  "photo": {
+   "platform": "commons",
+   "file": "Vicino al Rifugio Battisti - Ligonchio, Ventasso, Reggio Emilia, Italia - 8 Dicembre 2016.jpg",
+   "local": "apennines-valley-below-rifugio-battisti.jpg",
+   "src": "apennines-osm-8-9/img/apennines-valley-below-rifugio-battisti.jpg",
+   "creator": "Giorgio Galeotti",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "date": "8 December 2016",
+   "distance": 349,
+   "credit": "The valley below the Rifugio Battisti in December, near the walk",
+   "alt": "A deep valley of bare brown woods and dry grass slopes under a clear blue sky",
+   "creditIt": "La valle sotto il Rifugio Battisti a dicembre, vicino al percorso",
+   "altIt": "Una valle profonda con boschi spogli e pendii di erba secca, sotto un cielo azzurro limpido"
+  },
+  "dn1": 28,
+  "tin": true
+ }
+]

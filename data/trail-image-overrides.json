@@ -4818,6 +4818,57 @@
       }
     },
     {
+      "id": "apennines-bolognola-colle-ripe-314",
+      "approvedReviewId": "commons-apennines-bolognola-colle-ripe-314-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-sibillini-from-above-bolognola.jpg",
+        "heroImage": "images/trails/apennines-sibillini-from-above-bolognola.jpg",
+        "imageAlt": "A flowery meadow in front of steep wooded slopes, with snow on the bare mountain tops behind",
+        "imageCredit": "The Monti Sibillini in May, seen from near the walk",
+        "imageCreditText": "The Monti Sibillini in May, seen from near the walk by tony_57",
+        "imageCreator": "tony_57",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panoramica_-_panoramio_(8).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-borello-rifugio-venusta-667",
+      "approvedReviewId": "commons-apennines-borello-rifugio-venusta-667-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-calamone-june.jpg",
+        "heroImage": "images/trails/apennines-lago-calamone-june.jpg",
+        "imageAlt": "A still lake with dark clouds above and wooded hills behind",
+        "imageCredit": "The Lago Calamone in June, near the walk",
+        "imageCreditText": "The Lago Calamone in June, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Calamone_-_Ramiseto,_Reggio_Emilia,_Italia_-_21_Giugno_2015.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-borgo-tossignano-sasso-letroso-705",
+      "approvedReviewId": "commons-apennines-borgo-tossignano-sasso-letroso-705-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-vena-del-gesso-ridge-december.jpg",
+        "heroImage": "images/trails/apennines-vena-del-gesso-ridge-december.jpg",
+        "imageAlt": "A rocky ridge with brown oak leaves above a valley filled with fog, under a blue sky",
+        "imageCredit": "The Vena del Gesso ridge in December, near the walk",
+        "imageCreditText": "The Vena del Gesso ridge in December, near the walk by ildirettore",
+        "imageCreator": "ildirettore",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sulla_Vena_del_Gesso_sopra_Borgo_Rivola_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-buggiano-s-p-20-il-convento-575",
       "approvedReviewId": "orma-route-map-apennines-buggiano-s-p-20-il-convento-575",
       "approvedAt": "2026-12-24T18:00:00.000Z",
@@ -5307,6 +5358,23 @@
       }
     },
     {
+      "id": "apennines-casetta-del-corso-ca-budrio-709",
+      "approvedReviewId": "commons-apennines-casetta-del-corso-ca-budrio-709-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-ca-budrio-above-the-fog.jpg",
+        "heroImage": "images/trails/apennines-ca-budrio-above-the-fog.jpg",
+        "imageAlt": "A white house on a brown grassy ridge, with fog filling the valley behind and blue sky above",
+        "imageCredit": "The ridge at Ca’ Budrio above a sea of fog, near the walk",
+        "imageCreditText": "The ridge at Ca’ Budrio above a sea of fog, near the walk by ildirettore",
+        "imageCreator": "ildirettore",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:C%C3%A0_Budrio_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-casetta-san-benedetto-in-alpe-417",
       "approvedReviewId": "mapillary-apennines-casetta-san-benedetto-in-alpe-417-on-route",
       "approvedAt": "2026-12-24T18:00:00.000Z",
@@ -5434,6 +5502,23 @@
       }
     },
     {
+      "id": "apennines-cavone-lago-scaffaiolo-329",
+      "approvedReviewId": "commons-apennines-cavone-lago-scaffaiolo-329-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-path-to-lago-scaffaiolo.jpg",
+        "heroImage": "images/trails/apennines-path-to-lago-scaffaiolo.jpg",
+        "imageAlt": "A gravel path between two grassy slopes, leading to a small lake under low cloud",
+        "imageCredit": "The path to the Lago Scaffaiolo in autumn, on the walk",
+        "imageCreditText": "The path to the Lago Scaffaiolo in autumn, on the walk by Kframefotografia",
+        "imageCreator": "Kframefotografia",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Corno_Scale_Balzo_Ora_Scaffaiolo_2019_(43).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-cedrecchia-madonna-dei-fornelli-923",
       "approvedReviewId": "commons-apennines-cedrecchia-madonna-dei-fornelli-923-on-route",
       "approvedAt": "2026-12-26T14:00:00.000Z",
@@ -5468,6 +5553,23 @@
       }
     },
     {
+      "id": "apennines-cerreto-laghi-bivacco-rosario-viola",
+      "approvedReviewId": "commons-apennines-cerreto-laghi-bivacco-rosario-viola-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-del-cerreto-summer.jpg",
+        "heroImage": "images/trails/apennines-lago-del-cerreto-summer.jpg",
+        "imageAlt": "A green lake behind a wooden fence, with a grassy ski slope and wooded mountains on the far side",
+        "imageCredit": "The Lago del Cerreto in June, near the start of the walk",
+        "imageCreditText": "The Lago del Cerreto in June, near the start of the walk by Federica110978",
+        "imageCreator": "Federica110978",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Parco_Appennino_Lago_del_Cerreto.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-cerreto-laghi-round-15917036",
       "approvedReviewId": "commons-apennines-cerreto-laghi-round-15917036-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -5481,6 +5583,40 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cerreto_Laghi_(RE)_Italy_-_July_25,_2010_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b",
+      "approvedReviewId": "commons-apennines-cerreto-orrido-dei-cupi-di-fiamma-24b-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-orrido-dei-cupi-di-fiamma.jpg",
+        "heroImage": "images/trails/apennines-orrido-dei-cupi-di-fiamma.jpg",
+        "imageAlt": "A thin waterfall dropping between layered rock walls covered with moss and small plants",
+        "imageCredit": "The Orrido dei Cupi di Fiamma waterfall, where the walk turns back",
+        "imageCreditText": "The Orrido dei Cupi di Fiamma waterfall, where the walk turns back by UlmusMinor1992",
+        "imageCreator": "UlmusMinor1992",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascata_dell%E2%80%99Orrido_dei_Cupi_di_Fiamma.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-cervarezza-valico-di-sparavalle-sp8",
+      "approvedReviewId": "commons-apennines-cervarezza-valico-di-sparavalle-sp8-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-monte-cusna-june.jpg",
+        "heroImage": "images/trails/apennines-monte-cusna-june.jpg",
+        "imageAlt": "A row of blue-green mountains behind wooded hills, under a sky streaked with cloud",
+        "imageCredit": "Monte Prampa, Monte Cisa and Monte Cusna in June, near the walk",
+        "imageCreditText": "Monte Prampa, Monte Cisa and Monte Cusna in June, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Appennino_Reggiano_-_Castelnovo_ne'_Monti,_Reggio_Emilia,_Italia_-_14_Giugno_2026.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6094,6 +6230,23 @@
       }
     },
     {
+      "id": "apennines-eremo-di-bismantova-campo-pianelli-697",
+      "approvedReviewId": "commons-apennines-eremo-di-bismantova-campo-pianelli-697-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-under-the-pietra-di-bismantova.jpg",
+        "heroImage": "images/trails/apennines-under-the-pietra-di-bismantova.jpg",
+        "imageAlt": "A tall grey rock wall rising above green woods, with a large boulder in front",
+        "imageCredit": "The cliffs of the Pietra di Bismantova above the woods, on the walk",
+        "imageCreditText": "The cliffs of the Pietra di Bismantova above the woods, on the walk by Fabio Poggi",
+        "imageCreator": "Fabio Poggi",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pietra_di_Bismantova,_Castelnovo_d%C3%A8_monti_(RE)_-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-falaschier-valico-di-castelletta-108",
       "approvedReviewId": "orma-route-map-apennines-falaschier-valico-di-castelletta-108",
       "approvedAt": "2026-12-24T18:00:00.000Z",
@@ -6122,6 +6275,23 @@
         "imageLicence": "CC BY-SA 2.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Assaggio_dinverno_(1659143923).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-finocchia-di-sotto-grotte-di-labante-152",
+      "approvedReviewId": "commons-apennines-finocchia-di-sotto-grotte-di-labante-152-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-grotte-di-labante-pool.jpg",
+        "heroImage": "images/trails/apennines-grotte-di-labante-pool.jpg",
+        "imageAlt": "A clear turquoise pool below a mossy rock overhang hung with ferns, with a wooden walkway on the left",
+        "imageCredit": "The pool at the Grotte di Labante, near the end of the walk out",
+        "imageCreditText": "The pool at the Grotte di Labante, near the end of the walk out by Luciano Bernardi",
+        "imageCreator": "Luciano Bernardi",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:K1_13123.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -6660,6 +6830,23 @@
       }
     },
     {
+      "id": "apennines-lago-santo-modenese-passo-boccaia-529",
+      "approvedReviewId": "commons-apennines-lago-santo-modenese-passo-boccaia-529-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-santo-modenese-june.jpg",
+        "heroImage": "images/trails/apennines-lago-santo-modenese-june.jpg",
+        "imageAlt": "A clear mountain lake with large boulders in the water, below green slopes and a rocky ridge",
+        "imageCredit": "The Lago Santo Modenese in June, near the walk",
+        "imageCreditText": "The Lago Santo Modenese in June, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Santo_Modenese_-_Pievepelago,_Modena,_Italy_-_June_3,_2017.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-le-valcelle-round-405",
       "approvedReviewId": "commons-apennines-le-valcelle-round-405-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -6719,6 +6906,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-madonna-dell-acero-cascate-del-dardagna-331",
+      "approvedReviewId": "commons-apennines-madonna-dell-acero-cascate-del-dardagna-331-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-cascate-del-dardagna.jpg",
+        "heroImage": "images/trails/apennines-cascate-del-dardagna.jpg",
+        "imageAlt": "A double waterfall on a dark rock face, with green plants on the left and boulders below",
+        "imageCredit": "One of the Dardagna waterfalls, near the end of the walk out",
+        "imageCreditText": "One of the Dardagna waterfalls, near the end of the walk out by Lapillo Primo",
+        "imageCreator": "Lapillo Primo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascate_del_Dardagna.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -6863,6 +7067,40 @@
       }
     },
     {
+      "id": "apennines-molino-pratovecchio-monte-delle-petrose-vbt5",
+      "approvedReviewId": "commons-apennines-molino-pratovecchio-monte-delle-petrose-vbt5-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-bidente-pool-ca-morelli.jpg",
+        "heroImage": "images/trails/apennines-bidente-pool-ca-morelli.jpg",
+        "imageAlt": "A small waterfall running into a green pool between dark, layered rock walls",
+        "imageCredit": "A river pool near Ca’ Morelli in April, near the walk",
+        "imageCreditText": "A river pool near Ca’ Morelli in April, near the walk by Lamberto Zannotti",
+        "imageCreator": "Lamberto Zannotti",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ca'_Morelli_Presso_Poggio_alla_Lastra_(FC)_6_Aprile_2013_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-monteacuto-delle-alpi-la-caffa-111",
+      "approvedReviewId": "commons-apennines-monteacuto-delle-alpi-la-caffa-111-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-monteacuto-delle-alpi-mist.jpg",
+        "heroImage": "images/trails/apennines-monteacuto-delle-alpi-mist.jpg",
+        "imageAlt": "Stone houses on a wooded slope, with mist rising from the valley beside them",
+        "imageCredit": "Monteacuto delle Alpi in the morning mist, near the start of the walk",
+        "imageCreditText": "Monteacuto delle Alpi in the morning mist, near the start of the walk by Enrico Petrucciani",
+        "imageCreator": "Enrico Petrucciani",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Nebbia_del_mattino.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-montecchio-santa-restituta-745",
       "approvedReviewId": "orma-route-map-apennines-montecchio-santa-restituta-745",
       "approvedAt": "2026-12-24T18:00:00.000Z",
@@ -6908,6 +7146,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Postazioni_del_Monte_Terminale_abc4.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039",
+      "approvedReviewId": "commons-apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-montovolo-guesthouse.jpg",
+        "heroImage": "images/trails/apennines-montovolo-guesthouse.jpg",
+        "imageAlt": "A stone building with three arches among trees, beside a grassy clearing",
+        "imageCredit": "The old guesthouse at Montovolo, near the walk",
+        "imageCreditText": "The old guesthouse at Montovolo, near the walk by Carlo Pelagalli",
+        "imageCreator": "Carlo Pelagalli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Montovolo,_La_Foresteria_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7385,6 +7640,23 @@
       }
     },
     {
+      "id": "apennines-ponte-di-strettara-la-testa-465",
+      "approvedReviewId": "commons-apennines-ponte-di-strettara-la-testa-465-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-scoltenna-river-strettara.jpg",
+        "heroImage": "images/trails/apennines-scoltenna-river-strettara.jpg",
+        "imageAlt": "A shallow river between gravel banks, with wooded hillsides behind",
+        "imageCredit": "The Scoltenna river near Ponte di Strettara, near the start of the walk",
+        "imageCreditText": "The Scoltenna river near Ponte di Strettara, near the start of the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Torrente_Scoltenna_-_Montecreto,_Modena,_Italia_-_3_Luglio_2023_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-prati-di-sopra-round-vbt14",
       "approvedReviewId": "commons-apennines-prati-di-sopra-round-vbt14-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -7415,6 +7687,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascata_della_Sega.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-presa-alta-passo-di-lama-lite-633",
+      "approvedReviewId": "commons-apennines-presa-alta-passo-di-lama-lite-633-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-valley-below-rifugio-battisti.jpg",
+        "heroImage": "images/trails/apennines-valley-below-rifugio-battisti.jpg",
+        "imageAlt": "A deep valley of bare brown woods and dry grass slopes under a clear blue sky",
+        "imageCredit": "The valley below the Rifugio Battisti in December, near the walk",
+        "imageCreditText": "The valley below the Rifugio Battisti in December, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vicino_al_Rifugio_Battisti_-_Ligonchio,_Ventasso,_Reggio_Emilia,_Italia_-_8_Dicembre_2016.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -7717,6 +8006,23 @@
       }
     },
     {
+      "id": "apennines-rotari-passo-di-annibale-515",
+      "approvedReviewId": "commons-apennines-rotari-passo-di-annibale-515-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-passo-di-annibale-august.jpg",
+        "heroImage": "images/trails/apennines-passo-di-annibale-august.jpg",
+        "imageAlt": "A thin path crossing a grassy mountain slope towards a pass below a rocky ridge",
+        "imageCredit": "The Passo di Annibale in August, seen from the south, near the walk",
+        "imageCreditText": "The Passo di Annibale in August, seen from the south, near the walk by Darkwyx",
+        "imageCreator": "Darkwyx",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Il_passo_di_Annibale_da_sud_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-rullato-monte-mescolino-113",
       "approvedReviewId": "orma-route-map-apennines-rullato-monte-mescolino-113",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -7729,6 +8035,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427",
+      "approvedReviewId": "commons-apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-path-427-in-the-woods.jpg",
+        "heroImage": "images/trails/apennines-path-427-in-the-woods.jpg",
+        "imageAlt": "A narrow earth path on a slope among tall, thin conifer trunks",
+        "imageCredit": "Path 427 in a conifer wood, on the walk",
+        "imageCreditText": "Path 427 in a conifer wood, on the walk by Pederzoli Valter",
+        "imageCreator": "Pederzoli Valter",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentiero_427_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -8084,6 +8407,23 @@
       }
     },
     {
+      "id": "apennines-scandolaro-abbazia-di-sassovivo-s-u",
+      "approvedReviewId": "commons-apennines-scandolaro-abbazia-di-sassovivo-s-u-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-sassovivo-woods-may.jpg",
+        "heroImage": "images/trails/apennines-sassovivo-woods-may.jpg",
+        "imageAlt": "Two steep slopes covered in dense woodland, half in evening shadow",
+        "imageCredit": "The woods of Sassovivo in May, near the walk",
+        "imageCreditText": "The woods of Sassovivo in May, near the walk by Diego Baglieri",
+        "imageCreator": "Diego Baglieri",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lecceta_di_Sassovivo_(Foligno)_05.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-scheggino-sant-anatolia-di-narco-550",
       "approvedReviewId": "commons-apennines-scheggino-sant-anatolia-di-narco-550-on-route",
       "approvedAt": "2026-12-24T18:00:00.000Z",
@@ -8158,6 +8498,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-taviano-monte-alto-sd05",
+      "approvedReviewId": "commons-apennines-taviano-monte-alto-sd05-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-pietra-di-bismantova-november-evening.jpg",
+        "heroImage": "images/trails/apennines-pietra-di-bismantova-november-evening.jpg",
+        "imageAlt": "A green field and dark wooded hills under long pink clouds, with a flat-topped rock in the distance",
+        "imageCredit": "The view towards the Pietra di Bismantova on a November evening, near the walk",
+        "imageCreditText": "The view towards the Pietra di Bismantova on a November evening, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pietra_di_Bismantova_-_Ramiseto,_Ventasso,_Reggio_Emilia,_Italy_-_November_1,_2020.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -8377,6 +8734,40 @@
       }
     },
     {
+      "id": "apennines-vedghella-oratorio-di-san-rocco-103a",
+      "approvedReviewId": "commons-apennines-vedghella-oratorio-di-san-rocco-103a-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-campeda-hillside-may.jpg",
+        "heroImage": "images/trails/apennines-campeda-hillside-may.jpg",
+        "imageAlt": "Two small groups of houses on a steep hillside covered in green woods",
+        "imageCredit": "The hamlets of Campeda in May, seen from near the walk",
+        "imageCreditText": "The hamlets of Campeda in May, seen from near the walk by Luciano Bernardi",
+        "imageCreator": "Luciano Bernardi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Campeda_-_Panorama_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "apennines-ventasso-laghi-bivacco-le-cadoniche-665",
+      "approvedReviewId": "commons-apennines-ventasso-laghi-bivacco-le-cadoniche-665-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-lago-calamone-may.jpg",
+        "heroImage": "images/trails/apennines-lago-calamone-may.jpg",
+        "imageAlt": "A calm mountain lake reflecting green woods, under a cloudy sky",
+        "imageCredit": "The Lago Calamone in May, near the walk",
+        "imageCreditText": "The Lago Calamone in May, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lake_Calamone_-_Ventasso,_Reggio_Emilia,_Italy_-_May_10,_2020_06.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apennines-verano-san-lorenzo-155",
       "approvedReviewId": "commons-apennines-verano-san-lorenzo-155-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -8421,6 +8812,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apennines-vologno-carnola-698",
+      "approvedReviewId": "commons-apennines-vologno-carnola-698-on-route",
+      "approvedAt": "2026-12-27T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/apennines-pietra-di-bismantova-autumn-meadow.jpg",
+        "heroImage": "images/trails/apennines-pietra-di-bismantova-autumn-meadow.jpg",
+        "imageAlt": "A flat-topped rock with sheer walls behind a grassy hill, with bare trees and big clouds",
+        "imageCredit": "The Pietra di Bismantova in autumn, near the walk",
+        "imageCreditText": "The Pietra di Bismantova in autumn, near the walk by Giorgio Galeotti",
+        "imageCreator": "Giorgio Galeotti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pietra_di_Bismantova_-_Castelnovo_ne'_Monti,_Reggio_Emilia,_Italy_-_November_12,_2017_02.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -28913,6 +29321,23 @@
       }
     },
     {
+      "id": "liguria-osm-barcola-redarca",
+      "approvedReviewId": "commons-liguria-osm-barcola-redarca-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-12993787.jpg",
+        "heroImage": "images/trails/osm-12993787.jpg",
+        "imageAlt": "A stone castle with a square tower on a wooded rock above the sea, with coloured houses and moored boats below",
+        "imageCredit": "Lerici castle and harbour, seen from the hills above the town",
+        "imageCreditText": "Lerici castle and harbour, seen from the hills above the town by Aconcagua (talk)",
+        "imageCreator": "Aconcagua (talk)",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castello_di_Lerici_Liguria.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-bardineto-bric-agnellino",
       "approvedReviewId": "orma-route-map-liguria-osm-bardineto-bric-agnellino",
       "approvedAt": "2026-12-10T20:00:00.000Z",
@@ -29544,6 +29969,23 @@
       }
     },
     {
+      "id": "liguria-osm-casarza-ligure-venino",
+      "approvedReviewId": "commons-liguria-osm-casarza-ligure-venino-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-6816633.jpg",
+        "heroImage": "images/trails/osm-6816633.jpg",
+        "imageAlt": "A town on a curved bay of turquoise sea below wooded hills, with green shrubs and a dead branch in front",
+        "imageCredit": "Moneglia and its bay, seen from the hills above the path",
+        "imageCreditText": "Moneglia and its bay, seen from the hills above the path by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_su_Moneglia_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-cascina-gargassina-monte-calvo",
       "approvedReviewId": "orma-route-map-liguria-osm-cascina-gargassina-monte-calvo",
       "approvedAt": "2026-12-11T12:00:00.000Z",
@@ -29705,6 +30147,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-catene-monte-branzi",
+      "approvedReviewId": "commons-liguria-osm-catene-monte-branzi-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4564448.jpg",
+        "heroImage": "images/trails/osm-4564448.jpg",
+        "imageAlt": "A row of tall coloured houses and a castle on a rocky point, with blue sea in front and behind",
+        "imageCredit": "Porto Venere across the gulf, seen from the hills above Lerici",
+        "imageCreditText": "Porto Venere across the gulf, seen from the hills above Lerici by Aconcagua (talk)",
+        "imageCreator": "Aconcagua (talk)",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Porto_Venere_from_Lerici.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -31200,6 +31659,23 @@
       }
     },
     {
+      "id": "liguria-osm-ponte-cornei-san-lorenzino",
+      "approvedReviewId": "commons-liguria-osm-ponte-cornei-san-lorenzino-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7571734.jpg",
+        "heroImage": "images/trails/osm-7571734.jpg",
+        "imageAlt": "A stone village with a pointed bell tower on a hill, above bare winter woods",
+        "imageCredit": "Orco, the village near the top of the walk",
+        "imageCreditText": "Orco, the village near the top of the walk by Davide Papalini",
+        "imageCreator": "Davide Papalini",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Orco_Feglino-panorama_Orco.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-ponteacqua-fumeri",
       "approvedReviewId": "orma-route-map-liguria-osm-ponteacqua-fumeri",
       "approvedAt": "2026-12-12T10:00:00.000Z",
@@ -32032,6 +32508,23 @@
       }
     },
     {
+      "id": "liguria-osm-sestri-ponente-monte-gazzo",
+      "approvedReviewId": "commons-liguria-osm-sestri-ponente-monte-gazzo-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7365308.jpg",
+        "heroImage": "images/trails/osm-7365308.jpg",
+        "imageAlt": "A green hill cut into pale rock terraces, with the city and the sea behind",
+        "imageCredit": "Monte Gazzo and its old quarry terraces above Sestri Ponente",
+        "imageCreditText": "Monte Gazzo and its old quarry terraces above Sestri Ponente by Bbruno",
+        "imageCreator": "Bbruno",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Genova_Sestri_monte_Gazzo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-sottocolle-bragalla",
       "approvedReviewId": "commons-liguria-osm-sottocolle-bragalla-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -32606,6 +33099,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ameglia_Castle_with_Apuan_Alps.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena",
+      "approvedReviewId": "commons-liguria-osm-zuccarello-castelvecchio-di-rocca-barbena-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7388634.jpg",
+        "heroImage": "images/trails/osm-7388634.jpg",
+        "imageAlt": "A small yellow chapel with a stone roof among olive trees, beside a dirt track",
+        "imageCredit": "The chapel of San Giuseppe, beside the path",
+        "imageCreditText": "The chapel of San Giuseppe, beside the path by Arbenganese",
+        "imageCreator": "Arbenganese",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capeletta_de_San_Gi%C3%BCxeppe_(Castreveju)_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79195,6 +79705,23 @@
       }
     },
     {
+      "id": "swiss-anzeinde-from-derborence",
+      "approvedReviewId": "commons-swiss-anzeinde-from-derborence-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-anzeinde-from-derborence.jpg",
+        "heroImage": "images/trails/swiss-anzeinde-from-derborence.jpg",
+        "imageAlt": "Golden larches and dry grass beside a small lake, with pale cliffs behind",
+        "imageCredit": "The lake of Derborence in autumn, at the start",
+        "imageCreditText": "The lake of Derborence in autumn, at the start by Picea Abies",
+        "imageCreator": "Picea Abies",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Derborence's_sight_toward_%22Refuge_du_Lac%22_on_fall_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-ardeve-from-grugnay",
       "approvedReviewId": "commons-swiss-ardeve-from-grugnay-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79225,6 +79752,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Arosa_-_view_5.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-arpette-from-champex-lac",
+      "approvedReviewId": "commons-swiss-arpette-from-champex-lac-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-arpette-from-champex-lac.jpg",
+        "heroImage": "images/trails/swiss-arpette-from-champex-lac.jpg",
+        "imageAlt": "A calm lake with autumn trees on the shore and snowy peaks behind",
+        "imageCredit": "Autumn larches on the shore of Lake Champex, near the walk",
+        "imageCreditText": "Autumn larches on the shore of Lake Champex, near the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rive_du_lac_de_Champex,_Valais.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79263,6 +79807,57 @@
       }
     },
     {
+      "id": "swiss-binntalhuette-from-brunnebiel",
+      "approvedReviewId": "commons-swiss-binntalhuette-from-brunnebiel-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-binntalhuette-from-brunnebiel.jpg",
+        "heroImage": "images/trails/swiss-binntalhuette-from-brunnebiel.jpg",
+        "imageAlt": "A green mountain valley with sunlit slopes on one side and peaks in the distance under clouds",
+        "imageCredit": "The upper Binn valley, seen from the walk",
+        "imageCreditText": "The upper Binn valley, seen from the walk by Tnt66",
+        "imageCreator": "Tnt66",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:WaB_Wanderung_0001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-bistinepass-from-simplon-pass",
+      "approvedReviewId": "commons-swiss-bistinepass-from-simplon-pass-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-bistinepass-from-simplon-pass.jpg",
+        "heroImage": "images/trails/swiss-bistinepass-from-simplon-pass.jpg",
+        "imageAlt": "A small stream runs between rocks, pink flowers and heath, with conifers and a bare mountain behind",
+        "imageCredit": "The heath at the Simplon Pass, on the walk",
+        "imageCreditText": "The heath at the Simplon Pass, on the walk by Olga Ernst",
+        "imageCreator": "Olga Ernst",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Simplon-Hopschusee,_Schweiz.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-bortelhuetten-from-wintrigmatta",
+      "approvedReviewId": "commons-swiss-bortelhuetten-from-wintrigmatta-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-bortelhuetten-from-wintrigmatta.jpg",
+        "heroImage": "images/trails/swiss-bortelhuetten-from-wintrigmatta.jpg",
+        "imageAlt": "A low stone hut with red shutters and wooden tables on a grassy slope below a pointed peak",
+        "imageCredit": "The Bortelhütte, at the turning point",
+        "imageCreditText": "The Bortelhütte, at the turning point by Reustli",
+        "imageCreator": "Reustli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bortelh%C3%BCtte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-bovine-from-plan-de-lau",
       "approvedReviewId": "commons-swiss-bovine-from-plan-de-lau-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79276,6 +79871,40 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bovine_high_mountain_pasture_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-cabane-des-cles-from-la-loue",
+      "approvedReviewId": "commons-swiss-cabane-des-cles-from-la-loue-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-cabane-des-cles-from-la-loue.jpg",
+        "heroImage": "images/trails/swiss-cabane-des-cles-from-la-loue.jpg",
+        "imageAlt": "A wooden chalet on a flowery meadow slope under a pink and purple sky",
+        "imageCredit": "An alpine chalet on the Moléson at sunrise, beside the walk",
+        "imageCreditText": "An alpine chalet on the Moléson at sunrise, beside the walk by Jérémy Sauterel from Suisse",
+        "imageCreator": "Jérémy Sauterel from Suisse",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_chalet_d'alpage_(26986313124).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-cabane-dessertze-from-thyon",
+      "approvedReviewId": "commons-swiss-cabane-dessertze-from-thyon-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-cabane-dessertze-from-thyon.jpg",
+        "heroImage": "images/trails/swiss-cabane-dessertze-from-thyon.jpg",
+        "imageAlt": "Old wooden and stone huts beside a green meadow under a deep blue sky",
+        "imageCredit": "The huts of the Essertze alp, at the turning point",
+        "imageCreditText": "The huts of the Essertze alp, at the turning point by Vaquins",
+        "imageCreator": "Vaquins",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alpage_Essertse_4.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79416,6 +80045,40 @@
       }
     },
     {
+      "id": "swiss-col-de-la-forclaz-from-trient",
+      "approvedReviewId": "commons-swiss-col-de-la-forclaz-from-trient-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-col-de-la-forclaz-from-trient.jpg",
+        "heroImage": "images/trails/swiss-col-de-la-forclaz-from-trient.jpg",
+        "imageAlt": "Mountain peaks emerge from low clouds above dark wooded slopes",
+        "imageCredit": "The Croix de Fer and the Pointe du Van from the Col de la Forclaz, at the turning point",
+        "imageCreditText": "The Croix de Fer and the Pointe du Van from the Col de la Forclaz, at the turning point by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Croix_de_Fer_Pointe_du_Van_%40_Col_de_la_Forclaz_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-col-de-portalo-from-col-de-la-forclaz",
+      "approvedReviewId": "commons-swiss-col-de-portalo-from-col-de-la-forclaz-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-col-de-portalo-from-col-de-la-forclaz.jpg",
+        "heroImage": "images/trails/swiss-col-de-portalo-from-col-de-la-forclaz.jpg",
+        "imageAlt": "A wide valley with a town far below, framed by conifers, and mountains beyond",
+        "imageCredit": "The view down to Martigny from the path to Bovine",
+        "imageCreditText": "The view down to Martigny from the path to Bovine by PBérod",
+        "imageCreator": "PBérod",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hiking_to_the_Bovine_high_mountain_pasture_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-coude-du-rhone-from-dorenaz",
       "approvedReviewId": "commons-swiss-coude-du-rhone-from-dorenaz-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79450,6 +80113,40 @@
       }
     },
     {
+      "id": "swiss-creusi-from-emosson-dam",
+      "approvedReviewId": "commons-swiss-creusi-from-emosson-dam-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-creusi-from-emosson-dam.jpg",
+        "heroImage": "images/trails/swiss-creusi-from-emosson-dam.jpg",
+        "imageAlt": "A curved dam and a deep blue lake below bare rocky mountains",
+        "imageCredit": "The Emosson dam and lake, near the walk",
+        "imageCreditText": "The Emosson dam and lake, near the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Emosson_depuis_le_restaurant_du_barrage_d'Emosson.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-croix-dincrene-from-barme",
+      "approvedReviewId": "commons-swiss-croix-dincrene-from-barme-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-croix-dincrene-from-barme.jpg",
+        "heroImage": "images/trails/swiss-croix-dincrene-from-barme.jpg",
+        "imageAlt": "A flat green meadow below grassy slopes with conifers and a small wooden hut",
+        "imageCredit": "The Barme plateau, at the start",
+        "imageCreditText": "The Barme plateau, at the start by Werner Bayer",
+        "imageCreator": "Werner Bayer",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2023-Plateau_de_Barme_(53096703397).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-dachli-from-krabel",
       "approvedReviewId": "commons-swiss-dachli-from-krabel-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -79463,6 +80160,23 @@
         "imageLicence": "CC BY 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20240906.Arth-Rigi-Bahn.-026.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-dorbon-from-derborence",
+      "approvedReviewId": "commons-swiss-dorbon-from-derborence-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-dorbon-from-derborence.jpg",
+        "heroImage": "images/trails/swiss-dorbon-from-derborence.jpg",
+        "imageAlt": "A dark blue mountain lake with trees on its shore and mountains with patches of snow behind",
+        "imageCredit": "The lake of Derborence in spring, at the start",
+        "imageCreditText": "The lake of Derborence in spring, at the start by Picea Abies",
+        "imageCreator": "Picea Abies",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Derborence's_sight_toward_%22Mont_Gond%22_on_spring_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79497,6 +80211,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Obere_Allmeind-Br%C3%BCcke_%C3%BCber_den_Sernf,_Matt_GL_20230911-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-faeld-from-binn",
+      "approvedReviewId": "commons-swiss-faeld-from-binn-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-faeld-from-binn.jpg",
+        "heroImage": "images/trails/swiss-faeld-from-binn.jpg",
+        "imageAlt": "A stone arch bridge crosses a rocky stream between green banks and wooden houses",
+        "imageCredit": "The old stone bridge at Binn, near the walk",
+        "imageCreditText": "The old stone bridge at Binn, near the walk by Daniel Schwen",
+        "imageCreator": "Daniel Schwen",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CH_Binn_bridge.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79552,6 +80283,40 @@
       }
     },
     {
+      "id": "swiss-great-st-bernard-hospice-from-l-hospitalet",
+      "approvedReviewId": "commons-swiss-great-st-bernard-hospice-from-l-hospitalet-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-great-st-bernard-hospice-from-l-hospitalet.jpg",
+        "heroImage": "images/trails/swiss-great-st-bernard-hospice-from-l-hospitalet.jpg",
+        "imageAlt": "A blue-green mountain lake with buildings on the far shore and jagged peaks behind",
+        "imageCredit": "The lake at the Great St Bernard Pass, close to the turning point",
+        "imageCreditText": "The lake at the Great St Bernard Pass, close to the turning point by Al*from*Lig",
+        "imageCreator": "Al*from*Lig",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gran_S._Bernardo_2447_Mt..jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-gstaljini-from-gampel",
+      "approvedReviewId": "commons-swiss-gstaljini-from-gampel-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-gstaljini-from-gampel.jpg",
+        "heroImage": "images/trails/swiss-gstaljini-from-gampel.jpg",
+        "imageAlt": "A huge pale erosion gully cuts into a dark wooded mountain above a valley",
+        "imageCredit": "The Illgraben seen from Jeizinen, near the walk",
+        "imageCreditText": "The Illgraben seen from Jeizinen, near the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Illgraben_depuis_Jeizinen.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-gubel-from-brulaui",
       "approvedReviewId": "commons-swiss-gubel-from-brulaui-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -79582,6 +80347,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CH_Crepuscular_rays_Oberseetal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-hannigalp-from-graechen",
+      "approvedReviewId": "commons-swiss-hannigalp-from-graechen-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-hannigalp-from-graechen.jpg",
+        "heroImage": "images/trails/swiss-hannigalp-from-graechen.jpg",
+        "imageAlt": "A small green lake with a chalet on its shore, surrounded by conifers, seen from above",
+        "imageCredit": "The Greechersee lake in the woods, near the walk",
+        "imageCreditText": "The Greechersee lake in the woods, near the walk by Reustli",
+        "imageCreator": "Reustli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Greechersee.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79620,6 +80402,57 @@
       }
     },
     {
+      "id": "swiss-l-affe-from-champex-lac",
+      "approvedReviewId": "commons-swiss-l-affe-from-champex-lac-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-l-affe-from-champex-lac.jpg",
+        "heroImage": "images/trails/swiss-l-affe-from-champex-lac.jpg",
+        "imageAlt": "A calm blue lake reflects autumn trees, with snowy peaks in the distance",
+        "imageCredit": "Lac de Champex in autumn, near the walk",
+        "imageCreditText": "Lac de Champex in autumn, near the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Champex,_Valais.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-l-encrene-from-lac-des-chavonnes",
+      "approvedReviewId": "commons-swiss-l-encrene-from-lac-des-chavonnes-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-l-encrene-from-lac-des-chavonnes.jpg",
+        "heroImage": "images/trails/swiss-l-encrene-from-lac-des-chavonnes.jpg",
+        "imageAlt": "A still mountain lake reflects a bright green slope dotted with conifers",
+        "imageCredit": "The Lac des Chavonnes, at the start",
+        "imageCreditText": "The Lac des Chavonnes, at the start by André Mouraux from Brussels, Belgium",
+        "imageCreator": "André Mouraux from Brussels, Belgium",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_des_Chavonnes_(23730784).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-l-hospitalet-from-lac-des-toules",
+      "approvedReviewId": "commons-swiss-l-hospitalet-from-lac-des-toules-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-l-hospitalet-from-lac-des-toules.jpg",
+        "heroImage": "images/trails/swiss-l-hospitalet-from-lac-des-toules.jpg",
+        "imageAlt": "A pale green reservoir lies between steep grassy slopes, with a dam at the far end",
+        "imageCredit": "Lac des Toules, near the walk",
+        "imageCreditText": "Lac des Toules, near the walk by Xofc",
+        "imageCreator": "Xofc",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_des_Toules.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-la-crevasse-from-col-des-planches",
       "approvedReviewId": "commons-swiss-la-crevasse-from-col-des-planches-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79654,6 +80487,159 @@
       }
     },
     {
+      "id": "swiss-la-remointse-from-arolla",
+      "approvedReviewId": "commons-swiss-la-remointse-from-arolla-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-la-remointse-from-arolla.jpg",
+        "heroImage": "images/trails/swiss-la-remointse-from-arolla.jpg",
+        "imageAlt": "Yellow flowers in a green meadow, with rocky peaks above a band of cloud",
+        "imageCredit": "Yellow flowers and the mountains north-east of Arolla, near the walk",
+        "imageCreditText": "Yellow flowers and the mountains north-east of Arolla, near the walk by Henk Monster",
+        "imageCreator": "Henk Monster",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sight_on_ridge_of_mountains_north-east_of_Arolla_with_Pte._des_Genevois_and_Aiguille_de_la_Tsa_3668m_with_a_chain_of_clouds_in_the_morningsun_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-la-tseumette-from-mauvoisin",
+      "approvedReviewId": "commons-swiss-la-tseumette-from-mauvoisin-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-la-tseumette-from-mauvoisin.jpg",
+        "heroImage": "images/trails/swiss-la-tseumette-from-mauvoisin.jpg",
+        "imageAlt": "A tall curved dam holds back a pale lake between steep rocky and grassy mountainsides",
+        "imageCredit": "The Mauvoisin dam and its lake, near the walk",
+        "imageCreditText": "The Mauvoisin dam and its lake, near the walk by copetan",
+        "imageCreator": "copetan",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Barrage_de_Mauvoisin.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-la-vare-from-pont-de-nant",
+      "approvedReviewId": "commons-swiss-la-vare-from-pont-de-nant-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-la-vare-from-pont-de-nant.jpg",
+        "heroImage": "images/trails/swiss-la-vare-from-pont-de-nant.jpg",
+        "imageAlt": "A dark rock mountain above wide dry-grass pastures, under a pale sky with thin clouds",
+        "imageCredit": "The Pierre qu’Abotse, above the pastures of La Vare",
+        "imageCreditText": "The Pierre qu’Abotse, above the pastures of La Vare by Björn S.",
+        "imageCreator": "Björn S.",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_on_the_Pierre_qu'Abotse_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-lac-bleu-from-arolla",
+      "approvedReviewId": "commons-swiss-lac-bleu-from-arolla-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-lac-bleu-from-arolla.jpg",
+        "heroImage": "images/trails/swiss-lac-bleu-from-arolla.jpg",
+        "imageAlt": "A clear turquoise lake below grassy knolls and a long rocky ridge",
+        "imageCredit": "The Lac Bleu above Arolla, at the turning point",
+        "imageCreditText": "The Lac Bleu above Arolla, at the turning point by Markus Bernet",
+        "imageCreator": "Markus Bernet",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_Bleu_(Arolla).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-lac-chabloz-from-solalex",
+      "approvedReviewId": "commons-swiss-lac-chabloz-from-solalex-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-lac-chabloz-from-solalex.jpg",
+        "heroImage": "images/trails/swiss-lac-chabloz-from-solalex.jpg",
+        "imageAlt": "A long rocky ridge above a band of spruces and a green meadow",
+        "imageCredit": "Les Diablerets seen from Solalex, at the start",
+        "imageCreditText": "Les Diablerets seen from Solalex, at the start by Björn S...",
+        "imageCreator": "Björn S...",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_on_Les_Diablerets_from_Solalex_(13106299793).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-lac-de-derborence-from-godey",
+      "approvedReviewId": "commons-swiss-lac-de-derborence-from-godey-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-lac-de-derborence-from-godey.jpg",
+        "heroImage": "images/trails/swiss-lac-de-derborence-from-godey.jpg",
+        "imageAlt": "Grey cliffs and green trees reflected in a still mountain lake",
+        "imageCredit": "The lake of Derborence, at the turning point",
+        "imageCreditText": "The lake of Derborence, at the turning point by Zacharie Grossen",
+        "imageCreator": "Zacharie Grossen",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Derborence.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-lac-de-vernamiege-from-nax",
+      "approvedReviewId": "commons-swiss-lac-de-vernamiege-from-nax-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-lac-de-vernamiege-from-nax.jpg",
+        "heroImage": "images/trails/swiss-lac-de-vernamiege-from-nax.jpg",
+        "imageAlt": "A bare tree on a green meadow, with sun rays falling through dark clouds over a wide valley",
+        "imageCredit": "The view from Nax, at the start",
+        "imageCreditText": "The view from Nax, at the start by Francois Polito",
+        "imageCreator": "Francois Polito",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:A_view_from_Nax,_Switzerland._-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-lac-du-goilly-from-la-boveresse",
+      "approvedReviewId": "commons-swiss-lac-du-goilly-from-la-boveresse-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-lac-du-goilly-from-la-boveresse.jpg",
+        "heroImage": "images/trails/swiss-lac-du-goilly-from-la-boveresse.jpg",
+        "imageAlt": "A small dark pond in a pasture among larches, with a long snowy mountain range on the horizon",
+        "imageCredit": "The pond in the pasture at the Col du Lein",
+        "imageCreditText": "The pond in the pasture at the Col du Lein by Olivier Bruchez from Lausanne, Switzerland",
+        "imageCreator": "Olivier Bruchez from Lausanne, Switzerland",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Col_du_Lein3.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-lac-noir-from-villars",
+      "approvedReviewId": "commons-swiss-lac-noir-from-villars-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-lac-noir-from-villars.jpg",
+        "heroImage": "images/trails/swiss-lac-noir-from-villars.jpg",
+        "imageAlt": "Distant snowy peaks beyond wooded slopes and a green meadow, under a blue sky",
+        "imageCredit": "The Aiguille Verte and Mont Blanc seen from the walk",
+        "imageCreditText": "The Aiguille Verte and Mont Blanc seen from the walk by Björn S...",
+        "imageCreator": "Björn S...",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Aiguille_Verte_and_Mont_Blanc_(44704987922).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-landwasserviadukt-from-alvaneu-bad",
       "approvedReviewId": "commons-swiss-landwasserviadukt-from-alvaneu-bad-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -79667,6 +80653,57 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Landwasserviadukt_%C3%BCber_das_Landwasser,_Filisur_GR_%E2%80%93_Schmitten_GR_20230819-jag9889.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-larschy-from-leukerbad",
+      "approvedReviewId": "commons-swiss-larschy-from-leukerbad-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-larschy-from-leukerbad.jpg",
+        "heroImage": "images/trails/swiss-larschy-from-leukerbad.jpg",
+        "imageAlt": "A long wall of grey and ochre cliffs stands under a deep blue sky",
+        "imageCredit": "The Daubenhorn seen from Leukerbad, near the walk",
+        "imageCreditText": "The Daubenhorn seen from Leukerbad, near the walk by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bernese_Alps_2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-le-chateau-from-lac-des-toules",
+      "approvedReviewId": "commons-swiss-le-chateau-from-lac-des-toules-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-le-chateau-from-lac-des-toules.jpg",
+        "heroImage": "images/trails/swiss-le-chateau-from-lac-des-toules.jpg",
+        "imageAlt": "Dark wooden buildings with slate roofs stand beside tall golden grass and conifers",
+        "imageCredit": "Wooden buildings at the La Linnaea alpine garden, near the walk",
+        "imageCreditText": "Wooden buildings at the La Linnaea alpine garden, near the walk by Arkelin",
+        "imageCreator": "Arkelin",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Jardin_alpin_La_Linnae_b%C3%A2timents.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-le-coeur-from-bourg-saint-pierre",
+      "approvedReviewId": "commons-swiss-le-coeur-from-bourg-saint-pierre-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-le-coeur-from-bourg-saint-pierre.jpg",
+        "heroImage": "images/trails/swiss-le-coeur-from-bourg-saint-pierre.jpg",
+        "imageAlt": "Two stone huts stand on a grassy ledge facing a line of snow-capped mountains",
+        "imageCredit": "Stone huts at Le Coeur above Liddes, near the walk",
+        "imageCreditText": "Stone huts at Le Coeur above Liddes, near the walk by Olivier Bruchez",
+        "imageCreator": "Olivier Bruchez",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Le_Coeur.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79705,6 +80742,57 @@
       }
     },
     {
+      "id": "swiss-les-chargiaux-from-chateau-d-oex",
+      "approvedReviewId": "commons-swiss-les-chargiaux-from-chateau-d-oex-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-les-chargiaux-from-chateau-d-oex.jpg",
+        "heroImage": "images/trails/swiss-les-chargiaux-from-chateau-d-oex.jpg",
+        "imageAlt": "Green meadows with scattered barns and trees below a wooded hill",
+        "imageCredit": "Meadows below La Laitemaire at Château-d’Oex, near the walk",
+        "imageCreditText": "Meadows below La Laitemaire at Château-d’Oex, near the walk by Zacharie Grossen",
+        "imageCreator": "Zacharie Grossen",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Laitemaire.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-les-frasses-from-grimentz",
+      "approvedReviewId": "commons-swiss-les-frasses-from-grimentz-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-les-frasses-from-grimentz.jpg",
+        "heroImage": "images/trails/swiss-les-frasses-from-grimentz.jpg",
+        "imageAlt": "Dark wooden houses and a white church tower, with wooded slopes and mountains behind",
+        "imageCredit": "The old village of Grimentz with mountains behind, near the walk",
+        "imageCreditText": "The old village of Grimentz with mountains behind, near the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grimentz_-_Vieux_village.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-les-mayens-de-veisivi-from-arolla",
+      "approvedReviewId": "commons-swiss-les-mayens-de-veisivi-from-arolla-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-les-mayens-de-veisivi-from-arolla.jpg",
+        "heroImage": "images/trails/swiss-les-mayens-de-veisivi-from-arolla.jpg",
+        "imageAlt": "A broad rocky mountain with snow and a glacier rises at the head of a valley",
+        "imageCredit": "View of Mont Collon and L’Evêque, near the walk",
+        "imageCreditText": "View of Mont Collon and L’Evêque, near the walk by Henk Monster",
+        "imageCreator": "Henk Monster",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mont_Collon_3637m_and_l'%C3%89veque_3716m_(the_small_peak_beside)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-les-moulins-from-etiez",
       "approvedReviewId": "commons-swiss-les-moulins-from-etiez-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79739,6 +80827,57 @@
       }
     },
     {
+      "id": "swiss-les-voualans-from-vercorin",
+      "approvedReviewId": "commons-swiss-les-voualans-from-vercorin-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-les-voualans-from-vercorin.jpg",
+        "heroImage": "images/trails/swiss-les-voualans-from-vercorin.jpg",
+        "imageAlt": "A wide valley with villages and fields, seen from a grassy slope, with mountains beyond",
+        "imageCredit": "The Rhone valley seen from Vercorin, near the walk",
+        "imageCreditText": "The Rhone valley seen from Vercorin, near the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vall%C3%A9e_du_Rh%C3%B4ne_depuis_Vercorin,_Valais.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-marecot-from-van-d-en-bas",
+      "approvedReviewId": "commons-swiss-marecot-from-van-d-en-bas-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-marecot-from-van-d-en-bas.jpg",
+        "heroImage": "images/trails/swiss-marecot-from-van-d-en-bas.jpg",
+        "imageAlt": "White water falling over dark rocks beside a cliff in the mist",
+        "imageCredit": "A misty waterfall in the Dailley gorge, near the walk",
+        "imageCreditText": "A misty waterfall in the Dailley gorge, near the walk by Björn S.",
+        "imageCreator": "Björn S.",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gorge_de_Dailley_-_panoramio_(13).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-mayen-de-la-cretha-from-evolene",
+      "approvedReviewId": "commons-swiss-mayen-de-la-cretha-from-evolene-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-mayen-de-la-cretha-from-evolene.jpg",
+        "heroImage": "images/trails/swiss-mayen-de-la-cretha-from-evolene.jpg",
+        "imageAlt": "A pointed mountain lit by the setting sun with golden clouds and a dark slope in front",
+        "imageCredit": "The Dent Blanche at sunset seen from Evolène, near the walk",
+        "imageCreditText": "The Dent Blanche at sunset seen from Evolène, near the walk by Henk Monster",
+        "imageCreator": "Henk Monster",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sunset_at_Evolene_looking_at_the_Dent_Blanche_4357_m_massive._From_the_campsite_Evolene_very_often_visible_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-menzberg-from-gutenegg",
       "approvedReviewId": "commons-swiss-menzberg-from-gutenegg-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -79756,6 +80895,23 @@
       }
     },
     {
+      "id": "swiss-nava-from-ayer",
+      "approvedReviewId": "commons-swiss-nava-from-ayer-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-nava-from-ayer.jpg",
+        "heroImage": "images/trails/swiss-nava-from-ayer.jpg",
+        "imageAlt": "A mountain village of wooden houses and a church spire on a green, partly wooded slope",
+        "imageCredit": "The village of Ayer seen from the south, near the walk",
+        "imageCreditText": "The village of Ayer seen from the south, near the walk by Christian David",
+        "imageCreator": "Christian David",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ayer_depuis_le_sud_(2024).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-ober-murtschen-from-merlen",
       "approvedReviewId": "commons-swiss-ober-murtschen-from-merlen-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -79769,6 +80925,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_M%C3%BCrtschenstock_GL.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-obere-euschels-from-jaun",
+      "approvedReviewId": "commons-swiss-obere-euschels-from-jaun-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-obere-euschels-from-jaun.jpg",
+        "heroImage": "images/trails/swiss-obere-euschels-from-jaun.jpg",
+        "imageAlt": "A white waterfall runs down mossy rock into a pool among green trees",
+        "imageCredit": "The Jaun waterfall, near the start",
+        "imageCreditText": "The Jaun waterfall, near the start by Jag9889",
+        "imageCreator": "Jag9889",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Der_Wasserfall_von_Jaun,_Jaun_FR_20240830-jag9889.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79807,6 +80980,23 @@
       }
     },
     {
+      "id": "swiss-pas-des-chevaux-from-great-st-bernard-pass",
+      "approvedReviewId": "commons-swiss-pas-des-chevaux-from-great-st-bernard-pass-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-pas-des-chevaux-from-great-st-bernard-pass.jpg",
+        "heroImage": "images/trails/swiss-pas-des-chevaux-from-great-st-bernard-pass.jpg",
+        "imageAlt": "A deep blue mountain lake below bare slopes with patches of snow and a line of peaks",
+        "imageCredit": "The lake at the Great St Bernard Pass, near the start",
+        "imageCreditText": "The lake at the Great St Bernard Pass, near the start by Rollopack",
+        "imageCreator": "Rollopack",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_del_Gran_San_Bernardo_2018.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-passerelle-a-farinet-from-saillon",
       "approvedReviewId": "commons-swiss-passerelle-a-farinet-from-saillon-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79820,6 +81010,57 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Tours_du_Ch%C3%A2teau_de_Saillon,_Valais.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-pierre-du-moelle-from-les-fers",
+      "approvedReviewId": "commons-swiss-pierre-du-moelle-from-les-fers-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-pierre-du-moelle-from-les-fers.jpg",
+        "heroImage": "images/trails/swiss-pierre-du-moelle-from-les-fers.jpg",
+        "imageAlt": "A pale rock tower rises above autumn grass, conifers and a wooden chalet",
+        "imageCredit": "The Tour de Famelon, near the walk",
+        "imageCreditText": "The Tour de Famelon, near the walk by Zacharie Grossen",
+        "imageCreator": "Zacharie Grossen",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Famelon.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-plan-de-la-chaux-from-les-ars",
+      "approvedReviewId": "commons-swiss-plan-de-la-chaux-from-les-ars-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-plan-de-la-chaux-from-les-ars.jpg",
+        "heroImage": "images/trails/swiss-plan-de-la-chaux-from-les-ars.jpg",
+        "imageAlt": "A stream winding through a steep green valley below mountains with patches of snow",
+        "imageCredit": "The Dranse de Ferret stream in the Val Ferret, near the walk",
+        "imageCreditText": "The Dranse de Ferret stream in the Val Ferret, near the walk by Maurice Perry\n\n\nCamera location45° 54′ 15.19″ N, 7° 07′ 11.46″ E View this and other nearby images on: OpenStreetMap 45.904220;    7.119850",
+        "imageCreator": "Maurice Perry\n\n\nCamera location45° 54′ 15.19″ N, 7° 07′ 11.46″ E View this and other nearby images on: OpenStreetMap 45.904220;    7.119850",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dranse_de_Ferret2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-plan-de-lau-from-champex-den-haut",
+      "approvedReviewId": "commons-swiss-plan-de-lau-from-champex-den-haut-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-plan-de-lau-from-champex-den-haut.jpg",
+        "heroImage": "images/trails/swiss-plan-de-lau-from-champex-den-haut.jpg",
+        "imageAlt": "Water rushes down a narrow channel beside a dirt path in a green conifer wood",
+        "imageCredit": "The Bisse de Champex, close to the start; the walk runs a little below it",
+        "imageCreditText": "The Bisse de Champex, close to the start; the walk runs a little below it by Rémih",
+        "imageCreator": "Rémih",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bisse_de_Champex_10.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79854,6 +81095,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Alvaneu-Dorf.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-quin-from-cabane-brunet",
+      "approvedReviewId": "commons-swiss-quin-from-cabane-brunet-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-quin-from-cabane-brunet.jpg",
+        "heroImage": "images/trails/swiss-quin-from-cabane-brunet.jpg",
+        "imageAlt": "A stone mountain hut and small wooden cabins stand on top of a grassy slope",
+        "imageCredit": "The Cabane Marcel Brunet mountain hut, near the walk",
+        "imageCreditText": "The Cabane Marcel Brunet mountain hut, near the walk by Xofc",
+        "imageCreator": "Xofc",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cabane_Brunet.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -79926,6 +81184,23 @@
       }
     },
     {
+      "id": "swiss-sautodoz-from-haut-de-caux",
+      "approvedReviewId": "commons-swiss-sautodoz-from-haut-de-caux-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-sautodoz-from-haut-de-caux.jpg",
+        "heroImage": "images/trails/swiss-sautodoz-from-haut-de-caux.jpg",
+        "imageAlt": "A pointed grassy and rocky peak rises above green slopes dotted with conifers",
+        "imageCredit": "The Rochers de Naye seen from the walk",
+        "imageCreditText": "The Rochers de Naye seen from the walk by Björn S.",
+        "imageCreator": "Björn S.",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rochers_de_Naye_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-schonboden-from-davos-wiesen",
       "approvedReviewId": "commons-swiss-schonboden-from-davos-wiesen-on-route",
       "approvedAt": "2026-12-27T12:00:00.000Z",
@@ -79977,6 +81252,23 @@
       }
     },
     {
+      "id": "swiss-sickerchaeller-from-binn",
+      "approvedReviewId": "commons-swiss-sickerchaeller-from-binn-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-sickerchaeller-from-binn.jpg",
+        "heroImage": "images/trails/swiss-sickerchaeller-from-binn.jpg",
+        "imageAlt": "A white church with a pointed spire and an old stone house above a green slope, under a blue sky",
+        "imageCredit": "The church of Binn, near the walk",
+        "imageCreditText": "The church of Binn, near the walk by josefstuefer",
+        "imageCreator": "josefstuefer",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Binn_-_panoramio_-_josefstuefer_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "swiss-sommet-des-vignes-from-la-batiaz",
       "approvedReviewId": "commons-swiss-sommet-des-vignes-from-la-batiaz-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -79990,6 +81282,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sex_Carro_from_Martigny_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-stafel-from-rosswald",
+      "approvedReviewId": "commons-swiss-stafel-from-rosswald-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-stafel-from-rosswald.jpg",
+        "heroImage": "images/trails/swiss-stafel-from-rosswald.jpg",
+        "imageAlt": "A walker seen from behind heads towards wooden houses on grassy slopes under clouds",
+        "imageCredit": "Rosswald and its mountain pastures, near the walk",
+        "imageCreditText": "Rosswald and its mountain pastures, near the walk by Thomas Woodtli from Zürich, Switzerland",
+        "imageCreator": "Thomas Woodtli from Zürich, Switzerland",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rosswald_(VS)_(30122703038).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-tewaldji-from-saas-grund",
+      "approvedReviewId": "commons-swiss-tewaldji-from-saas-grund-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-tewaldji-from-saas-grund.jpg",
+        "heroImage": "images/trails/swiss-tewaldji-from-saas-grund.jpg",
+        "imageAlt": "A village stretches along a narrow valley between wooded mountain slopes, seen from above",
+        "imageCredit": "Saas-Grund and its valley, near the walk",
+        "imageCreditText": "Saas-Grund and its valley, near the walk by Reustli",
+        "imageCreator": "Reustli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Saas-Grund_2024.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -80024,6 +81350,57 @@
         "imageLicence": "CC BY-SA 3.0 de",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:2342-Turtmanntal.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-varneralp-from-colombire",
+      "approvedReviewId": "commons-swiss-varneralp-from-colombire-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-varneralp-from-colombire.jpg",
+        "heroImage": "images/trails/swiss-varneralp-from-colombire.jpg",
+        "imageAlt": "Rounded grassy hills with a line of snowy mountains and clouds behind",
+        "imageCredit": "Green hills and snowy peaks seen from above La Tièche, near the walk",
+        "imageCreditText": "Green hills and snowy peaks seen from above La Tièche, near the walk by François Bianco",
+        "imageCreator": "François Bianco",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_above_La_Ti%C3%A8che_(15132488460).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-vasevay-from-mauvoisin",
+      "approvedReviewId": "commons-swiss-vasevay-from-mauvoisin-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-vasevay-from-mauvoisin.jpg",
+        "heroImage": "images/trails/swiss-vasevay-from-mauvoisin.jpg",
+        "imageAlt": "A flowery green meadow with a small monument and conifers, below a mountainside with a few snow patches",
+        "imageCredit": "A meadow with a small monument at Mauvoisin, near the start",
+        "imageCreditText": "A meadow with a small monument at Mauvoisin, near the start by Alexey M.",
+        "imageCreator": "Alexey M.",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lac_de_Mauvoisin_2023_3.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "swiss-volovron-from-evolene",
+      "approvedReviewId": "commons-swiss-volovron-from-evolene-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/swiss-volovron-from-evolene.jpg",
+        "heroImage": "images/trails/swiss-volovron-from-evolene.jpg",
+        "imageAlt": "A deep green valley with a village on its floor, wooded slopes and high peaks behind",
+        "imageCredit": "The Val d’Hérens with Evolène and the Dent Blanche, near the walk",
+        "imageCreditText": "The Val d’Hérens with Evolène and the Dent Blanche, near the walk by Henk Monster",
+        "imageCreator": "Henk Monster",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Val_d'Herens_with_Evolene_and_Dent_Blanche_4357m_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81596,6 +82973,23 @@
       }
     },
     {
+      "id": "tuscany-osm-badia-a-coltibuono-san-donato-in-perano",
+      "approvedReviewId": "commons-tuscany-osm-badia-a-coltibuono-san-donato-in-perano-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-18827646.jpg",
+        "heroImage": "images/trails/osm-18827646.jpg",
+        "imageAlt": "Neat rows of green vines rolling over a hill under a clear blue sky",
+        "imageCredit": "Vineyards near the San Donato in Perano end of the walk",
+        "imageCreditText": "Vineyards near the San Donato in Perano end of the walk by Davide Taviani",
+        "imageCreator": "Davide Taviani",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Casa_in_Chianti.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-badia-a-taona-santo-stefano-a-monachino",
       "approvedReviewId": "commons-tuscany-osm-badia-a-taona-santo-stefano-a-monachino-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -81641,6 +83035,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascata_sul_Rio_Cesare_-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-bambocchia-il-poggiaccio",
+      "approvedReviewId": "commons-tuscany-osm-bambocchia-il-poggiaccio-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7773637.jpg",
+        "heroImage": "images/trails/osm-7773637.jpg",
+        "imageAlt": "A plain stone church with three arches and a small bell tower, beside a lane with wooded mountains behind",
+        "imageCredit": "The church of Santi Maria e Carlo in Frassignoni, passed by the walk",
+        "imageCreditText": "The church of Santi Maria e Carlo in Frassignoni, passed by the walk by Luciano_Bernardi",
+        "imageCreator": "Luciano_Bernardi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sambuca_Pistoiese_-_chiesa_dei_Santi_Maria_e_Carlo_-_2026-09-29_16-53-30_001.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81710,6 +83121,23 @@
           "name": "Biforco",
           "metresFromLine": 94
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-butale-passo-tre-termini",
+      "approvedReviewId": "commons-tuscany-osm-butale-passo-tre-termini-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-357958.jpg",
+        "heroImage": "images/trails/osm-357958.jpg",
+        "imageAlt": "A small mountain lake on a wide grassy ridge, with an old lift pylon in front and blue mountains behind",
+        "imageCredit": "The main ridge and Lago Scaffaiolo, from near Passo Tre Termini, where the walk turns back",
+        "imageCreditText": "The main ridge and Lago Scaffaiolo, from near Passo Tre Termini, where the walk turns back by Aneta Malinowska",
+        "imageCreator": "Aneta Malinowska",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Corno_alle_scale.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -81855,6 +83283,23 @@
       }
     },
     {
+      "id": "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone",
+      "approvedReviewId": "commons-tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-12794471.jpg",
+        "heroImage": "images/trails/osm-12794471.jpg",
+        "imageAlt": "A dark earth path with a wooden handrail between tall straight fir trunks",
+        "imageCredit": "The fungi path in the forest garden, beside the lower end of the walk",
+        "imageCreditText": "The fungi path in the forest garden, beside the lower end of the walk by Innocenti.rob",
+        "imageCreator": "Innocenti.rob",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:OBFA_-_Sentiero_dei_Funghi.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-capannaccia-sella-delle-colline",
       "approvedReviewId": "orma-route-map-tuscany-osm-capannaccia-sella-delle-colline",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -81913,6 +83358,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Borgo_San_Lorenzo,_frazione_Casaglia,_panorama_(01).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-casaglia-prati-piani",
+      "approvedReviewId": "commons-tuscany-osm-casaglia-prati-piani-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-9891065.jpg",
+        "heroImage": "images/trails/osm-9891065.jpg",
+        "imageAlt": "A small village with a church spire among green fields and trees, under a hillside covered in dark pines",
+        "imageCredit": "Casaglia, where the walk starts, below its pine woods",
+        "imageCreditText": "Casaglia, where the walk starts, below its pine woods by Gianni Careddu",
+        "imageCreator": "Gianni Careddu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Borgo_San_Lorenzo,_frazione_Casaglia,_panorama_(02).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81985,6 +83447,23 @@
       }
     },
     {
+      "id": "tuscany-osm-casetta-di-tiara-lotro",
+      "approvedReviewId": "commons-tuscany-osm-casetta-di-tiara-lotro-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-8358528.jpg",
+        "heroImage": "images/trails/osm-8358528.jpg",
+        "imageAlt": "A grassy ridge with juniper bushes and a dirt track leading to a dark wooded hilltop, with hazy hills behind",
+        "imageCredit": "The ridge just beyond Lotro, where the walk turns back",
+        "imageCreditText": "The ridge just beyond Lotro, where the walk turns back by ildirettore",
+        "imageCreator": "ildirettore",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:I_crinali_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-casoli-lucchio",
       "approvedReviewId": "commons-tuscany-osm-casoli-lucchio-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -82003,6 +83482,23 @@
           "name": "Lucchio",
           "metresFromLine": 250
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-castagno-d-andrea-colla-di-castagno",
+      "approvedReviewId": "commons-tuscany-osm-castagno-d-andrea-colla-di-castagno-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4030327.jpg",
+        "heroImage": "images/trails/osm-4030327.jpg",
+        "imageAlt": "A small stone church with a tiled porch and a wooden cross, among firs and green wooded slopes",
+        "imageCredit": "The church of Castagno d’Andrea, near the start of the walk",
+        "imageCreditText": "The church of Castagno d’Andrea, near the start of the walk by Pederzoli Valter",
+        "imageCreator": "Pederzoli Valter",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Castagno_d'Andrea_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -82226,6 +83722,40 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-coloretta-loop",
+      "approvedReviewId": "commons-tuscany-osm-coloretta-loop-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-11683733.jpg",
+        "heroImage": "images/trails/osm-11683733.jpg",
+        "imageAlt": "Grey, white and black sheep with curled horns grazing in long grass in front of a hedge",
+        "imageCredit": "Zerasca sheep, the local breed, beside the path near Noce",
+        "imageCreditText": "Zerasca sheep, the local breed, beside the path near Noce by Justlettersandnumbers",
+        "imageCreator": "Justlettersandnumbers",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pecore_Zerasche_2105_(cropped).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-corezzo-poggio-valle",
+      "approvedReviewId": "commons-tuscany-osm-corezzo-poggio-valle-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5321518.jpg",
+        "heroImage": "images/trails/osm-5321518.jpg",
+        "imageAlt": "A village with red roofs among trees, seen over dry grass, with wooded hills behind under a pink sky",
+        "imageCredit": "Corezzo, where the walk starts, at sunrise",
+        "imageCreditText": "Corezzo, where the walk starts, at sunrise by Ilpinguinotransalpino",
+        "imageCreator": "Ilpinguinotransalpino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Corezzo_dall%E2%80%99alto_2.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -82716,6 +84246,23 @@
       }
     },
     {
+      "id": "tuscany-osm-la-piazza-podere-san-silvestro",
+      "approvedReviewId": "commons-tuscany-osm-la-piazza-podere-san-silvestro-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-11564816.jpg",
+        "heroImage": "images/trails/osm-11564816.jpg",
+        "imageAlt": "Roofless stone walls with small windows and a tree growing inside, in the woods",
+        "imageCredit": "The ruined church of San Silvestro, near the far end of the walk",
+        "imageCreditText": "The ruined church of San Silvestro, near the far end of the walk by Vignaccia76",
+        "imageCreator": "Vignaccia76",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Silvestro_sx.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-la-vetricia-basserella",
       "approvedReviewId": "orma-route-map-tuscany-osm-la-vetricia-basserella",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -82728,6 +84275,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-lamole-san-michele",
+      "approvedReviewId": "commons-tuscany-osm-lamole-san-michele-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-2553510.jpg",
+        "heroImage": "images/trails/osm-2553510.jpg",
+        "imageAlt": "Rows of green vines on a hillside with low sun over hazy hills",
+        "imageCredit": "Sunset over the vineyards at Lamole, at the start of the walk",
+        "imageCreditText": "Sunset over the vineyards at Lamole, at the start of the walk by Julia Borst Brazas",
+        "imageCreator": "Julia Borst Brazas",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sunset_in_the_Chianti.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -82760,6 +84324,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-lierna-asqua",
+      "approvedReviewId": "commons-tuscany-osm-lierna-asqua-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5325447.jpg",
+        "heroImage": "images/trails/osm-5325447.jpg",
+        "imageAlt": "A village of pale houses with red roofs below forested mountains, under a bright blue sky",
+        "imageCredit": "Moggiona, the village halfway along the walk",
+        "imageCreditText": "Moggiona, the village halfway along the walk by Anna.Massini",
+        "imageCreator": "Anna.Massini",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Poppi_-_Frazione_Moggiona_Comune_di_Poppi_-_2024-09-02_13-12-11_001.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -83078,6 +84659,23 @@
       }
     },
     {
+      "id": "tuscany-osm-mulino-di-san-casciano-volpaia",
+      "approvedReviewId": "commons-tuscany-osm-mulino-di-san-casciano-volpaia-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-16030150.jpg",
+        "heroImage": "images/trails/osm-16030150.jpg",
+        "imageAlt": "A small stone church with a round window on a paved square, with an old well in front",
+        "imageCredit": "The church of Sant’Eufrosino in Volpaia, at the end of the way out",
+        "imageCreditText": "The church of Sant’Eufrosino in Volpaia, at the end of the way out by Giovanni Cerretani",
+        "imageCreator": "Giovanni Cerretani",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Commenda_di_Volpaia_(2025).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-noce-prato-a-ceccottino",
       "approvedReviewId": "commons-tuscany-osm-noce-prato-a-ceccottino-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -83147,6 +84745,23 @@
           "name": "Palazzo del Pero",
           "metresFromLine": 134
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo",
+      "approvedReviewId": "commons-tuscany-osm-palazzuolo-sul-senio-monte-prevaligo-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5978021.jpg",
+        "heroImage": "images/trails/osm-5978021.jpg",
+        "imageAlt": "A path over a wide green meadow towards a wooded hilltop, with a walker far off under grey clouds",
+        "imageCredit": "Open meadows on the way up to Monte Prevaligo, from the path",
+        "imageCreditText": "Open meadows on the way up to Monte Prevaligo, from the path by ildirettore",
+        "imageCreator": "ildirettore",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Palazzuolo_sul_Senio,_Metropolitan_City_of_Florence,_Italy_-_panoramio_(4).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -83371,6 +84986,23 @@
       }
     },
     {
+      "id": "tuscany-osm-poggio-fontanina-monte-favalto",
+      "approvedReviewId": "commons-tuscany-osm-poggio-fontanina-monte-favalto-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-14907107.jpg",
+        "heroImage": "images/trails/osm-14907107.jpg",
+        "imageAlt": "A gravel lane bending through oak woods, with green and yellow leaves",
+        "imageCredit": "The gravel lane at Poggio Fontanina, at the start of the walk",
+        "imageCreditText": "The gravel lane at Poggio Fontanina, at the start of the walk by Pigellino",
+        "imageCreator": "Pigellino",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_cima_del_poggio_della_Fontanina_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-polcanto-monte-rotondo",
       "approvedReviewId": "orma-route-map-tuscany-osm-polcanto-monte-rotondo",
       "approvedAt": "2026-12-17T18:00:00.000Z",
@@ -83446,6 +85078,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:K1_2279.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-ponte-della-valle-gamogna",
+      "approvedReviewId": "commons-tuscany-osm-ponte-della-valle-gamogna-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7654133.jpg",
+        "heroImage": "images/trails/osm-7654133.jpg",
+        "imageAlt": "A stone church with a round apse and an open bell tower, on a lawn below green wooded hills",
+        "imageCredit": "The hermitage of Gamogna, beside the upper part of the walk",
+        "imageCreditText": "The hermitage of Gamogna, beside the upper part of the walk by ЭЯMДИИФ БIFFI",
+        "imageCreator": "ЭЯMДИИФ БIFFI",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Eremo_di_Gamogna_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -83803,6 +85452,23 @@
       }
     },
     {
+      "id": "tuscany-osm-san-giuliano-terme-loop",
+      "approvedReviewId": "commons-tuscany-osm-san-giuliano-terme-loop-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4436169.jpg",
+        "heroImage": "images/trails/osm-4436169.jpg",
+        "imageAlt": "A roofless villa covered in ivy among dense trees, with a green plain and hills behind",
+        "imageCredit": "The ruined Villa Belvedere, beside the path",
+        "imageCreditText": "The ruined Villa Belvedere, beside the path by Giuliano_Zara",
+        "imageCreator": "Giuliano_Zara",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:San_Giuliano_Terme_-_Villa_Belvedere_-_2026-09-01_18-26-43_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-san-giusto-spuntone-di-santallago",
       "approvedReviewId": "orma-route-map-tuscany-osm-san-giusto-spuntone-di-santallago",
       "approvedAt": "2026-12-17T22:00:00.000Z",
@@ -83839,6 +85505,23 @@
       }
     },
     {
+      "id": "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli",
+      "approvedReviewId": "commons-tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4483152.jpg",
+        "heroImage": "images/trails/osm-4483152.jpg",
+        "imageAlt": "Grey-green olive trees in rows on a steep grassy slope",
+        "imageCredit": "Olive terraces on the hillside near the walk",
+        "imageCreditText": "Olive terraces on the hillside near the walk by Maarten Heerlien from Voorschoten, The Netherlands",
+        "imageCreator": "Maarten Heerlien from Voorschoten, The Netherlands",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Olive_orchard_(15112616707).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-san-marcello-monticelli",
       "approvedReviewId": "commons-tuscany-osm-san-marcello-monticelli-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -83872,6 +85555,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-san-pancrazio-parco-di-cavriglia",
+      "approvedReviewId": "commons-tuscany-osm-san-pancrazio-parco-di-cavriglia-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-3440727.jpg",
+        "heroImage": "images/trails/osm-3440727.jpg",
+        "imageAlt": "A hamlet among olive trees and dry grass, with a wide valley and blue mountains behind",
+        "imageCredit": "The hamlet of Casignano and the Arno valley, seen from beside the path",
+        "imageCreditText": "The hamlet of Casignano and the Arno valley, seen from beside the path by Fraganda",
+        "imageCreator": "Fraganda",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Borgo_Casignano,_Castelnuovo_dei_Sabbioni_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -84167,6 +85867,23 @@
       }
     },
     {
+      "id": "tuscany-osm-strada-in-casentino-quorle",
+      "approvedReviewId": "commons-tuscany-osm-strada-in-casentino-quorle-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-15054387.jpg",
+        "heroImage": "images/trails/osm-15054387.jpg",
+        "imageAlt": "A stony stream between green banks, with a row of old houses on a stone wall and wooded hills behind",
+        "imageCredit": "The Solano stream in Strada in Casentino, near the start of the walk",
+        "imageCreditText": "The Solano stream in Strada in Casentino, near the start of the walk by Anna.Massini",
+        "imageCreator": "Anna.Massini",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Torrente_Solano_-_Castel_San_Niccol%C3%B2_Strada_in_Casentino.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-tabernacolo-della-tavoletta-gavigno",
       "approvedReviewId": "mapillary-tuscany-osm-tabernacolo-della-tavoletta-gavigno-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -84309,6 +86026,23 @@
       }
     },
     {
+      "id": "tuscany-osm-uzzano-castello-loop",
+      "approvedReviewId": "commons-tuscany-osm-uzzano-castello-loop-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-8162282.jpg",
+        "heroImage": "images/trails/osm-8162282.jpg",
+        "imageAlt": "A stone church with a round window beside a grassy square, with a cloudy sunset behind",
+        "imageCredit": "The church of Santi Jacopo e Martino in Uzzano Castello, near the start",
+        "imageCreditText": "The church of Santi Jacopo e Martino in Uzzano Castello, near the start by Claudio Minghi",
+        "imageCreator": "Claudio Minghi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Piazza_della_chiesa.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani",
       "approvedReviewId": "commons-tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -84394,6 +86128,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Baccio.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-via-del-polverificio-fonte-dei-seppi",
+      "approvedReviewId": "commons-tuscany-osm-via-del-polverificio-fonte-dei-seppi-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-1999046.jpg",
+        "heroImage": "images/trails/osm-1999046.jpg",
+        "imageAlt": "A still green pool in the woods, held by a stone weir with a small waterfall beside it",
+        "imageCredit": "One of the Rimaggio pools on Monte Morello, near the path",
+        "imageCreditText": "One of the Rimaggio pools on Monte Morello, near the path by FranPian",
+        "imageCreator": "FranPian",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monte_Morello_-_Cascata_ai_laghetti_del_Rimaggio.jpg",
         "imageSourceType": "licensed-source"
       }
     },

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Le Loz, Valtournenche, where waymarked path 22 starts": "Le Loz, Valtournenche, dove parte il sentiero 22",
   "Two small hamlets on green meadows above a wooded valley floor, with steep forested slopes all around": "Due piccoli nuclei su prati verdi sopra un fondovalle boscoso, con ripidi versanti coperti di bosco",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Le Loz (Valtournenche), at about 1,670 m. The red and white signs for waymarked path 22 start here.": "Parti da Le Loz (Valtournenche), a circa 1.670 m. Qui partono i segnavia bianco-rossi del sentiero 22.",
   "Follow the signs for waymarked path 22 past Lago di Loz to Manda Desot. Come back the same way.": "Segui i segnavia del sentiero 22 passando per Lago di Loz fino a Manda Desot. Torna per la stessa via.",
   "Waymarked path 22 signs at Le Loz; Lago di Loz; Manda Desot; back the same way.": "Segnavia del sentiero 22 a Le Loz; Lago di Loz; Manda Desot; ritorno per la stessa via.",

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Usseaux, where waymarked path SI starts": "Usseaux, dove parte il sentiero SI",
   "A green mountain valley with a small lake, woods and scattered houses": "Una verde valle di montagna con un piccolo lago, boschi e case sparse",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Usseaux, at about 1,460 m. The red and white signs for waymarked path SI start here.": "Parti da Usseaux, a circa 1.460 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Chiesa Parrocchiale di San Pietro to Cerogne. Come back the same way.": "Segui i segnavia del sentiero SI passando per Chiesa Parrocchiale di San Pietro fino a Cerogne. Torna per la stessa via.",
   "Waymarked path SI signs at Usseaux; Chiesa Parrocchiale di San Pietro; Cerogne; back the same way.": "Segnavia del sentiero SI a Usseaux; Chiesa Parrocchiale di San Pietro; Cerogne; ritorno per la stessa via.",

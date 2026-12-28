@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-pancrazio-parco-di-cavriglia",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.1,
+    "ascentM": 555,
+    "highestPointM": 682,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 43.53117,
+    "lng": 11.453851,
+    "label": "San Pancrazio, where path 329 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.7 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "The path crosses the SP14 road: use a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Pancrazio to Parco di Cavriglia": "Da San Pancrazio al Parco di Cavriglia",
+    "San Pancrazio, where path 329 starts": "San Pancrazio, dove parte il sentiero 329",
+    "About 2.7 km each way is on quiet lanes: keep your dog close, as cars may pass.": "Circa 2,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "The path crosses the SP14 road: use a short lead there.": "Il percorso attraversa la SP14: lì usa il guinzaglio corto."
+  }
+}

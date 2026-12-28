@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Pietro Berbenno, Fusine, where waymarked path 211 starts": "San Pietro Berbenno, Fusine, dove parte il sentiero 211",
   "Route map of Le Piane from San Pietro Berbenno: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Pietro Berbenno a Le Piane: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at San Pietro Berbenno (Fusine), at about 272 m. The red and white signs for waymarked path 211 start here.": "Parti da San Pietro Berbenno (Fusine), a circa 272 m. Qui partono i segnavia bianco-rossi del sentiero 211.",
   "Follow the signs for waymarked path 211 past La Madonnina to Le Piane. Come back the same way.": "Segui i segnavia del sentiero 211 passando per La Madonnina fino a Le Piane. Torna per la stessa via.",
   "Waymarked path 211 signs at San Pietro Berbenno; La Madonnina; Le Piane; back the same way.": "Segnavia del sentiero 211 a San Pietro Berbenno; La Madonnina; Le Piane; ritorno per la stessa via.",

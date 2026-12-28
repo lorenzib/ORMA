@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Ristolas, Abriès-Ristolas, where the waymarked path starts": "Ristolas, Abriès-Ristolas, dove parte il sentiero segnato",
   "A village beside a wide gravel riverbed, with forest around it.": "Un paese accanto a un ampio greto ghiaioso, circondato dal bosco.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ristolas (Abriès-Ristolas), at about 1,608 m. The yellow waymarks for the waymarked path start here.": "Parti da Ristolas (Abriès-Ristolas), a circa 1.608 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Étang du Moussou. The path climbs about 310 m to Étang du Moussou, at about 1,913 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino all’Étang du Moussou. Si sale di circa 310 m fino all’Étang du Moussou, a circa 1.913 m. Torna per la stessa via.",
   "The waymarked path signs at Ristolas; Étang du Moussou; back the same way.": "Segnavia del sentiero segnato a Ristolas; Étang du Moussou; ritorno per la stessa via.",

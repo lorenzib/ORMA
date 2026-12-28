@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Notre Dame du Berceau, Molines-en-Queyras, where the waymarked path starts": "Notre Dame du Berceau, Molines-en-Queyras, dove parte il sentiero segnato",
   "A stony path across a steep slope above a green alpine valley, under a blue sky": "Un sentiero sassoso su un ripido pendio sopra una verde valle alpina, sotto un cielo blu",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Notre Dame du Berceau (Molines-en-Queyras), at about 2,227 m. The yellow waymarks for the waymarked path start here.": "Parti da Notre Dame du Berceau (Molines-en-Queyras), a circa 2.227 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Riou des Rousses. The path drops about 40 m to Riou des Rousses, at about 2,191 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Riou des Rousses. Si scende di circa 40 m fino a Riou des Rousses, a circa 2.191 m. Torna per la stessa via.",
   "The waymarked path signs at Notre Dame du Berceau; Riou des Rousses; back the same way.": "Segnavia del sentiero segnato a Notre Dame du Berceau; Riou des Rousses; ritorno per la stessa via.",

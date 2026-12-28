@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Col San Giovanni, Viù, where CAI path 150 starts": "Col San Giovanni, Viù, dove parte il sentiero CAI 150",
   "An old ash tree trunk with a niche holding small votive statues, by the meadows": "Il tronco di un vecchio frassino con una nicchia che ospita piccole statuette votive, accanto ai prati",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Col San Giovanni (Viù), at about 1,111 m; there is a car park. The red and white signs for CAI path 150 start here.": "Parti dal Col San Giovanni (Viù), a circa 1.111 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 150.",
   "Follow the signs for CAI path 150 past San Giovanni and Alpe Morino to Punta Sourela. Come back the same way.": "Segui i segnavia del sentiero CAI 150 passando per San Giovanni e Alpe Morino fino alla Punta Sourela. Torna per la stessa via.",
   "CAI path 150 signs at Col San Giovanni; San Giovanni; Alpe Morino; Punta Sourela; back the same way.": "Segnavia del sentiero CAI 150 al Col San Giovanni; San Giovanni; Alpe Morino; Punta Sourela; ritorno per la stessa via.",

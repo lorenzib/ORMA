@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-lac-chabloz-from-solalex",
+  "distanceKm": 7.6,
+  "ascentM": 500,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1458
+    },
+    {
+      "km": 0.6,
+      "elev": 1523
+    },
+    {
+      "km": 1.2,
+      "elev": 1612
+    },
+    {
+      "km": 1.7,
+      "elev": 1624
+    },
+    {
+      "km": 2.3,
+      "elev": 1677
+    },
+    {
+      "km": 2.9,
+      "elev": 1720
+    },
+    {
+      "km": 3.4,
+      "elev": 1762
+    },
+    {
+      "km": 3.8,
+      "elev": 1818
+    },
+    {
+      "km": 4,
+      "elev": 1785
+    },
+    {
+      "km": 4.5,
+      "elev": 1737
+    },
+    {
+      "km": 5.1,
+      "elev": 1700
+    },
+    {
+      "km": 5.7,
+      "elev": 1606
+    },
+    {
+      "km": 6.3,
+      "elev": 1659
+    },
+    {
+      "km": 6.9,
+      "elev": 1532
+    },
+    {
+      "km": 7.4,
+      "elev": 1477
+    },
+    {
+      "km": 7.6,
+      "elev": 1458
+    }
+  ]
+}

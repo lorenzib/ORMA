@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-la-remointse-from-arolla",
+  "distanceKm": 5.6,
+  "ascentM": 416,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2028
+    },
+    {
+      "km": 0.4,
+      "elev": 2050
+    },
+    {
+      "km": 0.9,
+      "elev": 2112
+    },
+    {
+      "km": 1.3,
+      "elev": 2177
+    },
+    {
+      "km": 1.7,
+      "elev": 2240
+    },
+    {
+      "km": 2.1,
+      "elev": 2308
+    },
+    {
+      "km": 2.6,
+      "elev": 2390
+    },
+    {
+      "km": 2.8,
+      "elev": 2430
+    },
+    {
+      "km": 2.9,
+      "elev": 2416
+    },
+    {
+      "km": 3.4,
+      "elev": 2328
+    },
+    {
+      "km": 3.8,
+      "elev": 2264
+    },
+    {
+      "km": 4.2,
+      "elev": 2191
+    },
+    {
+      "km": 4.7,
+      "elev": 2136
+    },
+    {
+      "km": 5.1,
+      "elev": 2058
+    },
+    {
+      "km": 5.5,
+      "elev": 2018
+    },
+    {
+      "km": 5.6,
+      "elev": 2028
+    }
+  ]
+}

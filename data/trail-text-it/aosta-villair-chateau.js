@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Villair, Morgex, where waymarked path 5A starts": "Villair, Morgex, dove parte il sentiero 5A",
   "View from the hamlet of Château over Morgex and the upper Aosta Valley, with high peaks at the head of the valley": "Vista dalla frazione di Château su Morgex e l’alta Valle d’Aosta, con alte cime in fondo alla valle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Villair (Morgex), at about 982 m. The red and white signs for waymarked path 5A start here.": "Parti da Villair (Morgex), a circa 982 m. Qui partono i segnavia bianco-rossi del sentiero 5A.",
   "Follow the signs for waymarked path 5A to Château. Come back the same way.": "Segui i segnavia del sentiero 5A fino a Château. Torna per la stessa via.",
   "Waymarked path 5A signs at Villair; Château; back the same way.": "Segnavia del sentiero 5A a Villair; Château; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Moncolombone, Varisella, where CAI path 045 starts": "Moncolombone, Varisella, dove parte il sentiero CAI 045",
   "A votive pillar almost hidden under ivy and climbing plants, with pink hydrangeas": "Un pilone votivo quasi nascosto sotto l'edera e i rampicanti, con ortensie rosa",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Moncolombone (Varisella), at about 561 m. The red and white signs for CAI path 045 start here.": "Parti da Moncolombone (Varisella), a circa 561 m. Qui partono i segnavia bianco-rossi del sentiero CAI 045.",
   "Follow the signs for CAI path 045 past Ramai to Cappella di San Rocco. Come back the same way.": "Segui i segnavia del sentiero CAI 045 passando per Ramai fino alla Cappella di San Rocco. Torna per la stessa via.",
   "CAI path 045 signs at Moncolombone; Ramai; Cappella di San Rocco; back the same way.": "Segnavia del sentiero CAI 045 a Moncolombone; Ramai; Cappella di San Rocco; ritorno per la stessa via.",

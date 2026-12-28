@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Stalle di Salogni, Fabbrica Curone, where waymarked path 113 starts": "Stalle di Salogni, Fabbrica Curone, dove parte il sentiero 113",
   "A low wooden and stone mountain hut on a lawn, with autumn woods behind": "Un basso rifugio di legno e pietra su un prato, con boschi autunnali alle spalle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Stalle di Salogni (Fabbrica Curone), at about 1,369 m. The red and white signs for waymarked path 113 start here.": "Parti da Stalle di Salogni (Fabbrica Curone), a circa 1.369 m. Qui partono i segnavia bianco-rossi del sentiero 113.",
   "Follow the signs for waymarked path 113 to Rifugio Ezio Orsi. Come back the same way.": "Segui i segnavia del sentiero 113 fino al Rifugio Ezio Orsi. Torna per la stessa via.",
   "Waymarked path 113 signs at Stalle di Salogni; Rifugio Ezio Orsi; back the same way.": "Segnavia del sentiero 113 a Stalle di Salogni; Rifugio Ezio Orsi; ritorno per la stessa via.",

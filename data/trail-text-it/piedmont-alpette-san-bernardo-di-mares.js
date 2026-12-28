@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Alpette, where waymarked path SdR starts": "Alpette, dove parte il sentiero SdR",
   "Route map of San Bernardo di Mares from Alpette: its line and its climb, drawn by ORMA": "Mappa del percorso Da Alpette a San Bernardo di Mares: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Alpette, at about 967 m. The red and white signs for waymarked path SdR start here.": "Parti da Alpette, a circa 967 m. Qui partono i segnavia bianco-rossi del sentiero SdR.",
   "Follow the signs for waymarked path SdR past Cappella di San Rocco Sec XVI, Masonetto, Balmassa and La Bassa to San Bernardo di Mares. Come back the same way.": "Segui i segnavia del sentiero SdR passando per Cappella di San Rocco Sec XVI, Masonetto, Balmassa e La Bassa fino a San Bernardo di Mares. Torna per la stessa via.",
   "Waymarked path SdR signs at Alpette; Cappella di San Rocco Sec XVI; Masonetto; Balmassa; La Bassa; San Bernardo di Mares; back the same way.": "Segnavia del sentiero SdR ad Alpette; Cappella di San Rocco Sec XVI; Masonetto; Balmassa; La Bassa; San Bernardo di Mares; ritorno per la stessa via.",

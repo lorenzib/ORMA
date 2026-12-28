@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Porlezza, where waymarked path 624 starts": "Porlezza, dove parte il sentiero 624",
   "A small blue lake on a green valley floor, with wooded hills and blue mountains behind": "Un piccolo lago blu in un fondovalle verde, con colline boscose e montagne azzurre dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Porlezza, at about 287 m. The red and white signs for waymarked path 624 start here.": "Parti da Porlezza, a circa 287 m. Qui partono i segnavia bianco-rossi del sentiero 624.",
   "Follow the signs for waymarked path 624 past Chiesa di Santa Marta and Monte di Palo to Pradei. Come back the same way.": "Segui i segnavia del sentiero 624 passando per Chiesa di Santa Marta e Monte di Palo fino a Pradei. Torna per la stessa via.",
   "Waymarked path 624 signs at Porlezza; Chiesa di Santa Marta; Monte di Palo; Pradei; back the same way.": "Segnavia del sentiero 624 a Porlezza; Chiesa di Santa Marta; Monte di Palo; Pradei; ritorno per la stessa via.",

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Halsegg, Sattel, where the waymarks start": "Halsegg, Sattel, dove partono i segnavia",
   "A wide view over green meadows and a wooded valley to a lake and a long line of snowy mountains": "Un’ampia vista su prati verdi e una valle boscosa fino a un lago e a una lunga fila di montagne innevate",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Halsegg (Sattel), at about 1,321 m; there is a car park nearby. The yellow and white-red-white waymarks start here.": "Parti da Halsegg (Sattel), a circa 1.321 m; c’è un parcheggio vicino. Qui partono i segnavia gialli e bianco-rosso-bianchi.",
   "Follow the waymarks past Langmatt to Wildspitz. Come back the same way.": "Segui i segnavia passando per Langmatt fino a Wildspitz. Torna per la stessa via.",
   "Waymarks at Halsegg; Langmatt; Wildspitz; back the same way.": "Segnavia a Halsegg; Langmatt; Wildspitz; ritorno per la stessa via.",

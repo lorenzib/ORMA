@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Prà, where path 225 starts": "Prà, dove parte il sentiero 225",
   "Route map of Prà to Cappellina Baiarda: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prà a Cappellina Baiarda: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Prà. Path 225 starts here: look for its waymark, a red square.": "Parti da Prà. Il sentiero 225 parte da qui: cerca il suo segnavia, un quadrato rosso.",
   "Follow the waymarks of path 225 to Cappellina Baiarda. Come back the same way.": "Segui i segnavia del sentiero 225 fino a Cappellina Baiarda. Torna per la stessa via.",
   "Path 225 waymarks from Prà; Cappellina Baiarda; back the same way.": "Segnavia del sentiero 225 da Prà; Cappellina Baiarda; ritorno per la stessa via.",

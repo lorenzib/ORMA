@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Piani di Caregno, Marcheno, where CAI path 318 starts": "Piani di Caregno, Marcheno, dove parte il sentiero CAI 318",
   "Route map of Malga Stalletti Alti from Piani di Caregno: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Piani di Caregno alla Malga Stalletti Alti: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Piani di Caregno (Marcheno), at about 1,019 m. The red and white signs for CAI path 318 start here.": "Parti dai Piani di Caregno (Marcheno), a circa 1.019 m. Qui partono i segnavia bianco-rossi del sentiero CAI 318.",
   "Follow the signs for CAI path 318 past Cascina dei Cacciatori, Passo del Sabbione and Malga Stalletti Bassi to Malga Stalletti Alti. Come back the same way.": "Segui i segnavia del sentiero CAI 318 passando per Cascina dei Cacciatori, Passo del Sabbione e Malga Stalletti Bassi fino alla Malga Stalletti Alti. Torna per la stessa via.",
   "CAI path 318 signs at Piani di Caregno; Cascina dei Cacciatori; Passo del Sabbione; Malga Stalletti Bassi; Malga Stalletti Alti; back the same way.": "Segnavia del sentiero CAI 318 ai Piani di Caregno; Cascina dei Cacciatori; Passo del Sabbione; Malga Stalletti Bassi; Malga Stalletti Alti; ritorno per la stessa via.",

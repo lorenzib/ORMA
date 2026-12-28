@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Morasco, Formazza, where waymarked path G95 starts": "Morasco, Formazza, dove parte il sentiero G95",
   "A long curved dam holds back a bright turquoise lake, with green slopes below.": "Una lunga diga curva trattiene un lago turchese, con pendii verdi ai suoi piedi.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Morasco (Formazza), at about 1,835 m. The red and white signs for waymarked path G95 start here.": "Parti da Morasco (Formazza), a circa 1.835 m. Qui partono i segnavia bianco-rossi del sentiero G95.",
   "Follow the signs for waymarked path G95 past Alpe Nefelgiù to Alpe Nefelgiu. Come back the same way.": "Segui i segnavia del sentiero G95 passando per Alpe Nefelgiù fino all’Alpe Nefelgiu. Torna per la stessa via.",
   "Waymarked path G95 signs at Morasco; Alpe Nefelgiù; Alpe Nefelgiu; back the same way.": "Segnavia del sentiero G95 a Morasco; Alpe Nefelgiù; Alpe Nefelgiu; ritorno per la stessa via.",

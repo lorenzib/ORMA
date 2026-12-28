@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Vedun, Avise, where waymarked path 1E starts": "Vedun, Avise, dove parte il sentiero 1E",
   "Route map of Jovençan from Vedun: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vedun a Jovençan: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Vedun (Avise), at about 1,527 m. The red and white signs for waymarked path 1E start here.": "Parti da Vedun (Avise), a circa 1.527 m. Qui partono i segnavia bianco-rossi del sentiero 1E.",
   "Follow the signs for waymarked path 1E past Le Clapay and Maison-de-Plan to Jovençan. Come back the same way.": "Segui i segnavia del sentiero 1E passando per Le Clapay e Maison-de-Plan fino a Jovençan. Torna per la stessa via.",
   "Waymarked path 1E signs at Vedun; Le Clapay; Maison-de-Plan; Jovençan; back the same way.": "Segnavia del sentiero 1E a Vedun; Le Clapay; Maison-de-Plan; Jovençan; ritorno per la stessa via.",

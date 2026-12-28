@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Machetto, Bioglio, where waymarked path P31 starts": "Machetto, Bioglio, dove parte il sentiero P31",
   "A rounded, fully wooded hill under a clear blue sky": "Una collina tondeggiante interamente boscosa sotto un cielo azzurro limpido",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Machetto (Bioglio), at about 629 m; there is a car park. The red and white signs for waymarked path P31 start here.": "Parti da Machetto (Bioglio), a circa 629 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero P31.",
   "Follow the signs for waymarked path P31 to Banchette. Come back the same way.": "Segui i segnavia del sentiero P31 fino a Banchette. Torna per la stessa via.",
   "Waymarked path P31 signs at Machetto; Banchette; back the same way.": "Segnavia del sentiero P31 a Machetto; Banchette; ritorno per la stessa via.",

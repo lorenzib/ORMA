@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.78,
+    "ascentM": 518,
+    "highestPointM": 929,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 44.112281,
+    "lng": 11.547329,
+    "label": "Palazzuolo sul Senio, where path 685 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.7 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Palazzuolo sul Senio to Monte Prevaligo": "Da Palazzuolo sul Senio al Monte Prevaligo",
+    "Palazzuolo sul Senio, where path 685 starts": "Palazzuolo sul Senio, dove parte il sentiero 685",
+    "About 4.7 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.": "Circa 4,7 km per ogni senso sono sentiero di montagna (T2), sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro."
+  }
+}

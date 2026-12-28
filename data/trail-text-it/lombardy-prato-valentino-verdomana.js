@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Prato Valentino, Teglio, where waymarked path 301C starts": "Prato Valentino, Teglio, dove parte il sentiero 301C",
   "Route map of Verdomana from Prato Valentino: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Prato Valentino a Verdomana: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Prato Valentino (Teglio), at about 1,692 m. The red and white signs for waymarked path 301C start here.": "Parti dal Prato Valentino (Teglio), a circa 1.692 m. Qui partono i segnavia bianco-rossi del sentiero 301C.",
   "Follow the signs for waymarked path 301C past Baita del Sole and Alpe Teglio to Verdomana. Come back the same way.": "Segui i segnavia del sentiero 301C passando per Baita del Sole e Alpe Teglio fino a Verdomana. Torna per la stessa via.",
   "Waymarked path 301C signs at Prato Valentino; Baita del Sole; Alpe Teglio; Verdomana; back the same way.": "Segnavia del sentiero 301C al Prato Valentino; Baita del Sole; Alpe Teglio; Verdomana; ritorno per la stessa via.",

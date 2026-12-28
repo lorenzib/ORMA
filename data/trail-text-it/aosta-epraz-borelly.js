@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Epraz, Quart, where waymarked path 1 starts": "Epraz, Quart, dove parte il sentiero 1",
   "A stone castle on a ridge, with snowy peaks behind": "Un castello in pietra su un crinale, con cime innevate dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Epraz (Quart), at about 725 m. The red and white signs for waymarked path 1 start here.": "Parti da Epraz (Quart), a circa 725 m. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 past Moulin du Chateau and Élobert to Borelly. Come back the same way.": "Segui i segnavia del sentiero 1 passando per Moulin du Chateau e Élobert fino a Borelly. Torna per la stessa via.",
   "Waymarked path 1 signs at Epraz; Moulin du Chateau; Élobert; Borelly; back the same way.": "Segnavia del sentiero 1 a Epraz; Moulin du Chateau; Élobert; Borelly; ritorno per la stessa via.",

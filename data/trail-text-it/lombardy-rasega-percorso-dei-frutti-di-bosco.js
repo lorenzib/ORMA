@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Rasega, Borno, where the path starts": "Rasega, Borno, dove parte il sentiero",
   "Route map of Percorso dei frutti di bosco: its line and its climb, drawn by ORMA": "Mappa del percorso Percorso dei frutti di bosco: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Rasega (Borno), at about 862 m. The path starts here. It is not waymarked: follow the line on the map.": "Parti da Rasega (Borno), a circa 862 m. Qui parte il sentiero. Non è segnalato: segui la linea sulla mappa.",
   "Follow the path on the map across open slopes and pastures, past Dosso Maione, and round back to Rasega.": "Segui sulla mappa il sentiero su pendii aperti e pascoli, passando per Dosso Maione, e torna a Rasega.",
   "The path at Rasega; Dosso Maione; back to Rasega.": "Sentiero a Rasega; Dosso Maione; ritorno a Rasega.",

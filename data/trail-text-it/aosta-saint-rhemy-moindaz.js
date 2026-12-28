@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Saint-Rhémy, Saint-Rhémy-en-Bosses, where waymarked path SI starts": "Saint-Rhémy, Saint-Rhémy-en-Bosses, dove parte il sentiero SI",
   "Route map of Moindaz from Saint-Rhémy: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saint-Rhémy a Moindaz: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Saint-Rhémy (Saint-Rhémy-en-Bosses), at about 1,632 m; there is a car park. The red and white signs for waymarked path SI start here.": "Parti da Saint-Rhémy (Saint-Rhémy-en-Bosses), a circa 1.632 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot and Alpe Cotes to Moindaz. Come back the same way.": "Segui i segnavia del sentiero SI passando per Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot e Alpe Cotes fino a Moindaz. Torna per la stessa via.",
   "Waymarked path SI signs at Saint-Rhémy; Chiesa di San Remigio; Cuchepache; Alpe Merdeux Desot; Alpe Cotes; Moindaz; back the same way.": "Segnavia del sentiero SI a Saint-Rhémy; Chiesa di San Remigio; Cuchepache; Alpe Merdeux Desot; Alpe Cotes; Moindaz; ritorno per la stessa via.",

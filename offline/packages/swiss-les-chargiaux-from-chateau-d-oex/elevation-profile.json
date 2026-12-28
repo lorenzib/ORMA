@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-les-chargiaux-from-chateau-d-oex",
+  "distanceKm": 6.8,
+  "ascentM": 403,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 999
+    },
+    {
+      "km": 0.5,
+      "elev": 1079
+    },
+    {
+      "km": 1,
+      "elev": 1185
+    },
+    {
+      "km": 1.6,
+      "elev": 1264
+    },
+    {
+      "km": 2.1,
+      "elev": 1326
+    },
+    {
+      "km": 2.6,
+      "elev": 1393
+    },
+    {
+      "km": 3.1,
+      "elev": 1400
+    },
+    {
+      "km": 3.3,
+      "elev": 1410
+    },
+    {
+      "km": 3.6,
+      "elev": 1409
+    },
+    {
+      "km": 4.1,
+      "elev": 1390
+    },
+    {
+      "km": 4.6,
+      "elev": 1348
+    },
+    {
+      "km": 5.1,
+      "elev": 1286
+    },
+    {
+      "km": 5.7,
+      "elev": 1218
+    },
+    {
+      "km": 6.2,
+      "elev": 1109
+    },
+    {
+      "km": 6.7,
+      "elev": 1024
+    },
+    {
+      "km": 6.8,
+      "elev": 999
+    }
+  ]
+}

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Les Mottes, Saint-Martin-de-la-Porte, where the waymarked path starts": "Les Mottes, Saint-Martin-de-la-Porte, dove parte il sentiero segnato",
   "Route map of Saussaz d'en Haut from Les Mottes: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Mottes a Saussaz d'en Haut: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Mottes (Saint-Martin-de-la-Porte), at about 1,765 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Mottes (Saint-Martin-de-la-Porte), a circa 1.765 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past La Léchère to Saussaz d'en Haut. Come back the same way.": "Segui i segnavia del sentiero segnato passando per La Léchère fino a Saussaz d'en Haut. Torna per la stessa via.",
   "The waymarked path signs at Les Mottes; La Léchère; Saussaz d'en Haut; back the same way.": "Segnavia del sentiero segnato a Les Mottes; La Léchère; Saussaz d'en Haut; ritorno per la stessa via.",

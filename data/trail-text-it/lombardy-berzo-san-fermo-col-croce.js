@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Berzo San Fermo, where CAI path 615 starts": "Berzo San Fermo, dove parte il sentiero CAI 615",
   "Sloping green meadow with bushes and trees under a blue sky": "Prato verde in pendio con cespugli e alberi sotto un cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Berzo San Fermo, at about 345 m. The red and white signs for CAI path 615 start here.": "Parti da Berzo San Fermo, a circa 345 m. Qui partono i segnavia bianco-rossi del sentiero CAI 615.",
   "Follow the signs for CAI path 615 past Chiesa di San Giovanni Battista to Col Croce. Come back the same way.": "Segui i segnavia del sentiero CAI 615 passando per Chiesa di San Giovanni Battista fino al Col Croce. Torna per la stessa via.",
   "CAI path 615 signs at Berzo San Fermo; Chiesa di San Giovanni Battista; Col Croce; back the same way.": "Segnavia del sentiero CAI 615 a Berzo San Fermo; Chiesa di San Giovanni Battista; Col Croce; ritorno per la stessa via.",

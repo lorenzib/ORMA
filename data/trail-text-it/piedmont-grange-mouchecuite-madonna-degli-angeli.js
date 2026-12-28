@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Grange Mouchecuite, Bardonecchia, where waymarked path 726 starts": "Grange Mouchecuite, Bardonecchia, dove parte il sentiero 726",
   "A gravel track climbing a grassy valley between larch-covered slopes": "Una pista sterrata che sale in una valle erbosa tra versanti coperti di larici",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Grange Mouchecuite (Bardonecchia), at about 1,749 m. The red and white signs for waymarked path 726 start here.": "Parti dalle Grange Mouchecuite (Bardonecchia), a circa 1.749 m. Qui partono i segnavia bianco-rossi del sentiero 726.",
   "Follow the signs for waymarked path 726 past Lago di Rochemolles, Grangia Picreaux and Grangia Adret to Madonna degli Angeli. Come back the same way.": "Segui i segnavia del sentiero 726 passando per Lago di Rochemolles, Grangia Picreaux e Grangia Adret fino alla Madonna degli Angeli. Torna per la stessa via.",
   "Waymarked path 726 signs at Grange Mouchecuite; Lago di Rochemolles; Grangia Picreaux; Grangia Adret; Madonna degli Angeli; back the same way.": "Segnavia del sentiero 726 alle Grange Mouchecuite; Lago di Rochemolles; Grangia Picreaux; Grangia Adret; Madonna degli Angeli; ritorno per la stessa via.",

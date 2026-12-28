@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-plan-de-lau-from-champex-den-haut",
+  "distanceKm": 6.5,
+  "ascentM": 193,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1485
+    },
+    {
+      "km": 0.5,
+      "elev": 1443
+    },
+    {
+      "km": 1,
+      "elev": 1414
+    },
+    {
+      "km": 1.5,
+      "elev": 1372
+    },
+    {
+      "km": 2,
+      "elev": 1347
+    },
+    {
+      "km": 2.5,
+      "elev": 1334
+    },
+    {
+      "km": 2.7,
+      "elev": 1311
+    },
+    {
+      "km": 2.9,
+      "elev": 1335
+    },
+    {
+      "km": 3.4,
+      "elev": 1333
+    },
+    {
+      "km": 3.8,
+      "elev": 1328
+    },
+    {
+      "km": 4.3,
+      "elev": 1336
+    },
+    {
+      "km": 4.8,
+      "elev": 1360
+    },
+    {
+      "km": 5.3,
+      "elev": 1408
+    },
+    {
+      "km": 5.8,
+      "elev": 1439
+    },
+    {
+      "km": 6.3,
+      "elev": 1477
+    },
+    {
+      "km": 6.5,
+      "elev": 1485
+    }
+  ]
+}

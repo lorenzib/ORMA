@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Pourrieres, Usseaux, where waymarked path 331 starts": "Pourrieres, Usseaux, dove parte il sentiero 331",
   "A steep hill covered in larches with a higher mountain and patches of snow behind": "Un ripido colle coperto di larici con una montagna più alta e chiazze di neve dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pourrieres (Usseaux), at about 1,436 m. The red and white signs for waymarked path 331 start here.": "Parti da Pourrieres (Usseaux), a circa 1.436 m. Qui partono i segnavia bianco-rossi del sentiero 331.",
   "Follow the signs for waymarked path 331 past Cerogne to Bergerie dell'Assietta. Come back the same way.": "Segui i segnavia del sentiero 331 passando per Cerogne fino a Bergerie dell'Assietta. Torna per la stessa via.",
   "Waymarked path 331 signs at Pourrieres; Cerogne; Bergerie dell'Assietta; back the same way.": "Segnavia del sentiero 331 a Pourrieres; Cerogne; Bergerie dell'Assietta; ritorno per la stessa via.",

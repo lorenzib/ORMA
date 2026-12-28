@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Prati del Cabello, Chiesa in Valmalenco, where waymarked path 331 starts": "Prati del Cabello, Chiesa in Valmalenco, dove parte il sentiero 331",
   "Low stone huts stand in a bright green pasture below a dark forest.": "Basse baite in pietra in un pascolo verde brillante sotto un bosco scuro.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Prati del Cabello (Chiesa in Valmalenco), at about 1,445 m. The red and white signs for waymarked path 331 start here.": "Parti dai Prati del Cabello (Chiesa in Valmalenco), a circa 1.445 m. Qui partono i segnavia bianco-rossi del sentiero 331.",
   "Follow the signs for waymarked path 331 past Allevamento Trote to Alpe Entova. Come back the same way.": "Segui i segnavia del sentiero 331 passando per Allevamento Trote fino all’Alpe Entova. Torna per la stessa via.",
   "Waymarked path 331 signs at Prati del Cabello; Allevamento Trote; Alpe Entova; back the same way.": "Segnavia del sentiero 331 ai Prati del Cabello; Allevamento Trote; Alpe Entova; ritorno per la stessa via.",

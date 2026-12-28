@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bolladore, Sondalo, where waymarked path 275 starts": "Bolladore, Sondalo, dove parte il sentiero 275",
   "Route map of Sommalogna from Bolladore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bolladore a Sommalogna: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Bolladore (Sondalo), at about 856 m. The red and white signs for waymarked path 275 start here.": "Parti da Bolladore (Sondalo), a circa 856 m. Qui partono i segnavia bianco-rossi del sentiero 275.",
   "Follow the signs for waymarked path 275 to Sommalogna. Come back the same way.": "Segui i segnavia del sentiero 275 fino a Sommalogna. Torna per la stessa via.",
   "Waymarked path 275 signs at Bolladore; Sommalogna; back the same way.": "Segnavia del sentiero 275 a Bolladore; Sommalogna; ritorno per la stessa via.",

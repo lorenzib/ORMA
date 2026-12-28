@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Marllys, Samoëns, where the waymarked path starts": "Les Marllys, Samoëns, dove parte il sentiero segnato",
   "Route map of Les Rutines from Les Marllys: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Marllys a Les Rutines: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Marllys (Samoëns), at about 1,179 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Marllys (Samoëns), a circa 1.179 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Rutines. The path climbs about 200 m to Les Rutines, at about 1,379 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Rutines. Si sale di circa 200 m fino a Les Rutines, a circa 1.379 m. Torna per la stessa via.",
   "The waymarked path signs at Les Marllys; Les Rutines; back the same way.": "Segnavia del sentiero segnato a Les Marllys; Les Rutines; ritorno per la stessa via.",

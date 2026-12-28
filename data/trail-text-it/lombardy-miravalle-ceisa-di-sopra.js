@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Miravalle, Valfurva, where waymarked path 578 starts": "Miravalle, Valfurva, dove parte il sentiero 578",
   "Route map of Ceisa di Sopra from Miravalle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Miravalle a Ceisa di Sopra: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Miravalle (Valfurva), at about 1,907 m. The red and white signs for waymarked path 578 start here.": "Parti da Miravalle (Valfurva), a circa 1.907 m. Qui partono i segnavia bianco-rossi del sentiero 578.",
   "Follow the signs for waymarked path 578 past Taulanof, Picenel and Ceisa to Ceisa di Sopra. Come back the same way.": "Segui i segnavia del sentiero 578 passando per Taulanof, Picenel e Ceisa fino a Ceisa di Sopra. Torna per la stessa via.",
   "Waymarked path 578 signs at Miravalle; Taulanof; Picenel; Ceisa; Ceisa di Sopra; back the same way.": "Segnavia del sentiero 578 a Miravalle; Taulanof; Picenel; Ceisa; Ceisa di Sopra; ritorno per la stessa via.",

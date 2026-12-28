@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponte Palö, Monno, where waymarked path 145 starts": "Ponte Palö, Monno, dove parte il sentiero 145",
   "Route map of Monte Pagano from Ponte Palö: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte Palö al Monte Pagano: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ponte Palö (Monno), at about 1,652 m. The red and white signs for waymarked path 145 start here.": "Parti dal Ponte Palö (Monno), a circa 1.652 m. Qui partono i segnavia bianco-rossi del sentiero 145.",
   "Follow the signs for waymarked path 145 to Monte Pagano. Come back the same way.": "Segui i segnavia del sentiero 145 fino al Monte Pagano. Torna per la stessa via.",
   "Waymarked path 145 signs at Ponte Palö; Monte Pagano; back the same way.": "Segnavia del sentiero 145 al Ponte Palö; Monte Pagano; ritorno per la stessa via.",

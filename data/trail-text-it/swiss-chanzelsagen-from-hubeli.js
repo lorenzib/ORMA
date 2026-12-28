@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Hübeli, Hergiswil bei Willisau, where the waymarks start": "Hübeli, Hergiswil bei Willisau, dove partono i segnavia",
   "An arched stone bridge over a small stream, with bushes and conifers behind": "Un ponte di pietra ad arco su un piccolo torrente, con cespugli e abeti sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Hübeli (Hergiswil bei Willisau), at about 704 m. The bus stop “Hübeli LU, Hintersagi” is here. The yellow waymarks start here.": "Parti da Hübeli (Hergiswil bei Willisau), a circa 704 m. La fermata dell’autobus “Hübeli LU, Hintersagi” è qui. Qui partono i segnavia gialli.",
   "Follow the waymarks past Opfersei, Seeblenschür and Ober-Fluh to Chanzelsagen. Come back the same way.": "Segui i segnavia passando per Opfersei, Seeblenschür e Ober-Fluh fino a Chanzelsagen. Torna per la stessa via.",
   "Waymarks at Hübeli; Opfersei; Seeblenschür; Ober-Fluh; Chanzelsagen; back the same way.": "Segnavia a Hübeli; Opfersei; Seeblenschür; Ober-Fluh; Chanzelsagen; ritorno per la stessa via.",

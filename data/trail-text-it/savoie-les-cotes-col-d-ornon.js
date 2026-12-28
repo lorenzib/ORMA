@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Côtes, Saint-Jean-d'Arves, where the waymarked path starts": "Les Côtes, Saint-Jean-d'Arves, dove parte il sentiero segnato",
   "Route map of Col d'Ornon from Les Côtes: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Côtes al Col d'Ornon: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Côtes (Saint-Jean-d'Arves), at about 1,502 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Côtes (Saint-Jean-d'Arves), a circa 1.502 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Devant le Clos, Le Mollard de l'Aigle and Sur le Mollard de l'Aigle to Col d'Ornon. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Devant le Clos, Le Mollard de l'Aigle e Sur le Mollard de l'Aigle fino al Col d'Ornon. Torna per la stessa via.",
   "The waymarked path signs at Les Côtes; Devant le Clos; Le Mollard de l'Aigle; Sur le Mollard de l'Aigle; Col d'Ornon; back the same way.": "Segnavia del sentiero segnato a Les Côtes; Devant le Clos; Le Mollard de l'Aigle; Sur le Mollard de l'Aigle; Col d'Ornon; ritorno per la stessa via.",

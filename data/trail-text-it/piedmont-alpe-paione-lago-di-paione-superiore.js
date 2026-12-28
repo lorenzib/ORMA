@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Alpe Paione, Bognanco, where waymarked path D10 starts": "Alpe Paione, Bognanco, dove parte il sentiero D10",
   "Route map of Lago di Paione superiore from Alpe Paione: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Paione al Lago di Paione superiore: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Alpe Paione (Bognanco), at about 1,781 m. The red and white signs for waymarked path D10 start here.": "Parti dall’Alpe Paione (Bognanco), a circa 1.781 m. Qui partono i segnavia bianco-rossi del sentiero D10.",
   "Follow the signs for waymarked path D10 past Lago di Paione inferiore and Lago di Paione di mezzo to Lago di Paione superiore. Come back the same way.": "Segui i segnavia del sentiero D10 passando per Lago di Paione inferiore e Lago di Paione di mezzo fino al Lago di Paione superiore. Torna per la stessa via.",
   "Waymarked path D10 signs at Alpe Paione; Lago di Paione inferiore; Lago di Paione di mezzo; Lago di Paione superiore; back the same way.": "Segnavia del sentiero D10 all’Alpe Paione; Lago di Paione inferiore; Lago di Paione di mezzo; Lago di Paione superiore; ritorno per la stessa via.",
