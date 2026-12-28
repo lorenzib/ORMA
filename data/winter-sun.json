@@ -2821,6 +2821,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "assling-path-20-herol": {
+      "hours": 0.6,
+      "noSunShare": 0.78,
+      "points": 18
+    },
     "assling-path-21-assling": {
       "hours": 1.5,
       "noSunShare": 0.21,
@@ -2936,6 +2941,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bad-feilnbach-path-bf13-bf13": {
+      "hours": 3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+      "hours": 2,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "bad-hindelang-path-georgs-geowelt-forscherpfad": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -2974,6 +2989,11 @@
     "bayrischzell-bayrischzeller-hoehenweg": {
       "hours": 3.2,
       "noSunShare": 0.25,
+      "points": 20
+    },
+    "bayrischzell-path-660b-wendelsteiner-almen": {
+      "hours": 6.1,
+      "noSunShare": 0,
       "points": 20
     },
     "bayrischzell-path-660c-bergcafe-siglhof": {
@@ -3091,6 +3111,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bischofswiesen-path-81-gotschenkopf": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bisegna-osmcai-w5-vicenna": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -3205,6 +3230,11 @@
       "hours": 5.2,
       "noSunShare": 0,
       "points": 20
+    },
+    "brannenburg-path-br3-biberrundweg": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 12
     },
     "breggia-gole-castel-san-pietro-morbio": {
       "hours": 7.3,
@@ -4481,6 +4511,11 @@
       "noSunShare": 0,
       "points": 10
     },
+    "eisenkappel-vellach-path-627-pasterksattel": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "eisenkappel-vellach-path-627-zingerc": {
       "hours": 3.9,
       "noSunShare": 0.1,
@@ -5311,8 +5346,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fischbachau-path-661-bocksteinscharte": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "fischbachau-path-665-breitenstein": {
       "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fischbachau-path-672-taferlmoos": {
+      "hours": 6.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -5408,6 +5453,11 @@
     },
     "foza-osmcai-860-meletta": {
       "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "frasdorf-path-53-hofalm-runde": {
+      "hours": 4.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -5836,6 +5886,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "gmund-path-683a-neureuth": {
+      "hours": 1.4,
+      "noSunShare": 0.5,
+      "points": 20
+    },
     "goldegg-path-3-hohenrundweg-um-goldegg": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -5879,6 +5934,16 @@
     "grossarl-path-65b-saukaralm": {
       "hours": 2.4,
       "noSunShare": 0.3,
+      "points": 20
+    },
+    "gschnitz-path-50-obertal": {
+      "hours": 0.4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "gschnitz-path-52-gschnitz": {
+      "hours": 0.3,
+      "noSunShare": 0.5,
       "points": 20
     },
     "guarcino-osmcai-603-campocatino": {
@@ -6961,6 +7026,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "huttenberg-path-g-geierkogel": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -7001,6 +7071,16 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "innsbruck-path-5-angeletal": {
+      "hours": 2.3,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "innsbruck-path-amarellersteig-florianibrunnen": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 14
+    },
     "interlaken-axalp-woodcarvers-trail": {
       "hours": 0.8,
       "noSunShare": 0.6,
@@ -7033,6 +7113,11 @@
     },
     "interlaken-wilerallmi-oberbaergli": {
       "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -8116,6 +8201,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "kals-am-grossglockner-path-714-glorerhutte": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "kartitsch-path-463-oberer-stuckensee": {
       "hours": 2.1,
       "noSunShare": 0.2,
@@ -8184,6 +8274,16 @@
     "krimml-finkau-leitenkammerklamm-plattenkogel": {
       "hours": 3,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "krimml-path-16-hochkrimml": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+      "hours": 0.3,
+      "noSunShare": 0.7,
       "points": 20
     },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
@@ -8304,6 +8404,11 @@
     "lago-sorapis": {
       "hours": 0.7,
       "noSunShare": 0.7,
+      "points": 20
+    },
+    "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+      "hours": 3.9,
+      "noSunShare": 0,
       "points": 20
     },
     "lanzo-anello-mulino-turcin": {
@@ -8428,6 +8533,11 @@
     },
     "ledro-trek-low-pieve-mezzolago": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lenggries-path-473-brauneck": {
+      "hours": 6.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -13531,6 +13641,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "mittenwald-path-830-hoher-kranzberg": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "mm-91036": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -13676,6 +13791,21 @@
       "noSunShare": 0,
       "points": 19
     },
+    "nussdorf-am-inn-path-12-deindlhutte": {
+      "hours": 3.2,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "nussdorf-am-inn-path-215b-trockenbachtal": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "nussdorf-debant-path-lienzer-hutte": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -13699,6 +13829,11 @@
     "obermaiselstein-path-pwb-beslerrunde": {
       "hours": 2.7,
       "noSunShare": 0.6,
+      "points": 20
+    },
+    "obsteig-path-813-marienbergjoch": {
+      "hours": 5.6,
+      "noSunShare": 0,
       "points": 20
     },
     "obwalden-haldimattstock": {
@@ -19601,6 +19736,11 @@
       "noSunShare": 0.53,
       "points": 19
     },
+    "pill-path-316-kellerjochhutte": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "pine-bedollo-cros-del-cuc": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -21621,6 +21761,16 @@
       "noSunShare": 0,
       "points": 16
     },
+    "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+      "hours": 2.2,
+      "noSunShare": 0,
+      "points": 9
+    },
     "rauris-bucheben-steinalm-feldereralm": {
       "hours": 3.4,
       "noSunShare": 0,
@@ -21670,6 +21820,11 @@
       "hours": 4.1,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "reutte-path-5-fort-claudia": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 11
     },
     "revine-lago-osmcai-1032-pian-de-le-femene": {
       "hours": 5.4,
@@ -21901,6 +22056,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "samerberg-path-74-schwarzer-see": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -21965,6 +22125,11 @@
       "hours": 5.4,
       "noSunShare": 0,
       "points": 17
+    },
+    "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+      "hours": 5.3,
+      "noSunShare": 0.15,
+      "points": 20
     },
     "sankt-paul-im-lavanttal-path-335-eis": {
       "hours": 5.6,
@@ -23231,6 +23396,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "schliersee-path-649-valepp": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 19
+    },
     "schmirn-path-64-schmirner-berg": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -23481,6 +23656,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "sillian-path-471-zubringer-pechplatz": {
+      "hours": 1.6,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "smarano-passeggiata-della-merlonga": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -23524,6 +23704,11 @@
     "spitzingsee-stuempfling": {
       "hours": 5.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "st-jakob-im-rosental-path-679-rossalm": {
+      "hours": 1.3,
+      "noSunShare": 0.6,
       "points": 20
     },
     "steinegg-kreuzweg": {
@@ -25191,6 +25376,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "umhausen-path-frischmannhuette-schartle": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "hours": 4.5,
       "noSunShare": 0,
@@ -25228,6 +25418,11 @@
     },
     "untertilliach-path-457-mitterkar-biwak": {
       "hours": 0.9,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "uttendorf-path-zirbenweg-tauernmoos": {
+      "hours": 0.8,
       "noSunShare": 0.6,
       "points": 20
     },
@@ -26299,6 +26494,11 @@
     "wildschonau-path-19-rosskopfhutte": {
       "hours": 2.7,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "wildschonau-path-21-markbachjoch": {
+      "hours": 1.4,
+      "noSunShare": 0.7,
       "points": 20
     },
     "winter-carezza-baita-haeusler-sam": {

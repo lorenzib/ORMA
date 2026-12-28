@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lenggries-path-473-brauneck",
+  "distanceKm": 11,
+  "ascentM": 805,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 689
+    },
+    {
+      "km": 0.9,
+      "elev": 730
+    },
+    {
+      "km": 1.7,
+      "elev": 853
+    },
+    {
+      "km": 2.5,
+      "elev": 1013
+    },
+    {
+      "km": 3.3,
+      "elev": 1173
+    },
+    {
+      "km": 4.2,
+      "elev": 1243
+    },
+    {
+      "km": 5,
+      "elev": 1406
+    },
+    {
+      "km": 5.4,
+      "elev": 1479
+    },
+    {
+      "km": 5.8,
+      "elev": 1431
+    },
+    {
+      "km": 6.7,
+      "elev": 1273
+    },
+    {
+      "km": 7.5,
+      "elev": 1187
+    },
+    {
+      "km": 8.3,
+      "elev": 1034
+    },
+    {
+      "km": 9.2,
+      "elev": 878
+    },
+    {
+      "km": 10,
+      "elev": 736
+    },
+    {
+      "km": 10.9,
+      "elev": 697
+    },
+    {
+      "km": 11,
+      "elev": 689
+    }
+  ]
+}

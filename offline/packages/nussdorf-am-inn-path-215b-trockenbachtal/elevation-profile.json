@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nussdorf-am-inn-path-215b-trockenbachtal",
+  "distanceKm": 7.5,
+  "ascentM": 221,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 888
+    },
+    {
+      "km": 0.6,
+      "elev": 966
+    },
+    {
+      "km": 1.1,
+      "elev": 1028
+    },
+    {
+      "km": 1.7,
+      "elev": 1038
+    },
+    {
+      "km": 2.1,
+      "elev": 1042
+    },
+    {
+      "km": 2.3,
+      "elev": 1035
+    },
+    {
+      "km": 2.9,
+      "elev": 1029
+    },
+    {
+      "km": 3.4,
+      "elev": 967
+    },
+    {
+      "km": 3.9,
+      "elev": 960
+    },
+    {
+      "km": 4.5,
+      "elev": 1017
+    },
+    {
+      "km": 5,
+      "elev": 1031
+    },
+    {
+      "km": 5.6,
+      "elev": 1035
+    },
+    {
+      "km": 6.2,
+      "elev": 1019
+    },
+    {
+      "km": 6.8,
+      "elev": 995
+    },
+    {
+      "km": 7.3,
+      "elev": 917
+    },
+    {
+      "km": 7.5,
+      "elev": 888
+    }
+  ]
+}

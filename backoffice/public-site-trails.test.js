@@ -1169,8 +1169,10 @@ describe('the existing-site verification boundary',()=>{
     // line
     // Then 5279 and 5277 with 33 waymarked walks in northern Switzerland
     // (Swiss north batch 1).
-    expect(catalogue).toHaveLength(5279);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5277);
+    // Then 5319 and 5317 with 3 walks on waymarked paths in the Tyrol and
+    // at the Krimml waterfalls, measured by ORMA on the OpenStreetMap line
+    expect(catalogue).toHaveLength(5319);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5317);
   });
 
   test('requires the artwork the public trail page needs',()=>{

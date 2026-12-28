@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad",
+  "distanceKm": 10.9,
+  "ascentM": 625,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 902
+    },
+    {
+      "km": 0.9,
+      "elev": 981
+    },
+    {
+      "km": 1.7,
+      "elev": 1054
+    },
+    {
+      "km": 2.5,
+      "elev": 1187
+    },
+    {
+      "km": 3.3,
+      "elev": 1355
+    },
+    {
+      "km": 4,
+      "elev": 1529
+    },
+    {
+      "km": 4.2,
+      "elev": 1505
+    },
+    {
+      "km": 5,
+      "elev": 1455
+    },
+    {
+      "km": 5.7,
+      "elev": 1412
+    },
+    {
+      "km": 6.5,
+      "elev": 1337
+    },
+    {
+      "km": 7.3,
+      "elev": 1150
+    },
+    {
+      "km": 8.2,
+      "elev": 1032
+    },
+    {
+      "km": 9,
+      "elev": 940
+    },
+    {
+      "km": 9.8,
+      "elev": 899
+    },
+    {
+      "km": 10.6,
+      "elev": 887
+    },
+    {
+      "km": 10.9,
+      "elev": 901
+    }
+  ]
+}
