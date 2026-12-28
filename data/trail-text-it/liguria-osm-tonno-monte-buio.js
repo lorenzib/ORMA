@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Tonno, where path 608 starts": "Tonno, dove parte il sentiero 608",
   "A village of red-roofed houses and a church tower on a steep green wooded slope": "Un paese di case dai tetti rossi e un campanile su un ripido versante boscoso verde",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Tonno. Path 608 starts here: follow its red and white waymarks.": "Parti da Tonno. Il sentiero 608 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Tonno. Path 608 starts here: look for its waymark, three yellow dots in a triangle.": "Parti da Tonno. Il sentiero 608 parte da qui: cerca il suo segnavia, tre cerchi gialli disposti a triangolo.",
   "Follow the waymarks of path 608 to Monte Buio. Come back the same way.": "Segui i segnavia del sentiero 608 fino al Monte Buio. Torna per la stessa via.",
   "Path 608 waymarks from Tonno; Monte Buio; back the same way.": "Segnavia del sentiero 608 da Tonno; Monte Buio; ritorno per la stessa via.",
   "Tonno in the Valbrevenna": "Tonno in Valbrevenna"

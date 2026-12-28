@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-borno-sentiero-degli-abeti-rossi",
   "name": "Sentiero degli abeti rossi",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:11:29.277Z",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.485Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 771600,
+  "packageBytes": 771572,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94365,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentiero degli abeti rossi safety information",
       "url": "safety.json",
-      "bytes": 1876,
-      "sha256": "bb15367003ced9e3f676313f59da4b3092f16b755bb81b94c80238ccc353b48e"
+      "bytes": 1848,
+      "sha256": "461deb28a0e4943afd0c5d6e06f1f403a6e36983c23dcfeeec9ec1d98cc3a325"
     }
   ]
 }

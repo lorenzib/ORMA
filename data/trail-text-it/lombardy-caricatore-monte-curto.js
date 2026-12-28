@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Caricatore, Villa Carcina, where waymarked path 17 starts": "Caricatore, Villa Carcina, dove parte il sentiero 17",
   "Route map of Monte Curto from Caricatore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caricatore al Monte Curto: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
-  "Start at Caricatore (Villa Carcina), at about 302 m. The red and white signs for waymarked path 17 start here.": "Parti da Caricatore (Villa Carcina), a circa 302 m. Qui partono i segnavia bianco-rossi del sentiero 17.",
+  "Start at Caricatore (Villa Carcina), at about 302 m. Waymarked path 17 starts here: look for its waymark, the number 17 on yellow and white stripes.": "Parti da Caricatore (Villa Carcina), a circa 302 m. Qui parte il sentiero 17: cerca il suo segnavia, il numero 17 su strisce gialle e bianche.",
   "Follow the signs for waymarked path 17 past Sòc to Monte Curto. Come back the same way.": "Segui i segnavia del sentiero 17 passando per Sòc fino al Monte Curto. Torna per la stessa via.",
   "Waymarked path 17 signs at Caricatore; Sòc; Monte Curto; back the same way.": "Segnavia del sentiero 17 a Caricatore; Sòc; Monte Curto; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

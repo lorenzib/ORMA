@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.00841,
     "lng": 9.167691,
-    "label": "Alpe Boggioni, Tremezzina, where waymarked path 872B starts"
+    "label": "Alpe Boggioni, Tremezzina, where path 872B starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Rifugio Alp de Volt from Alpe Boggioni": "Dall’Alpe Boggioni al Rifugio Alp de Volt",
-    "Alpe Boggioni, Tremezzina, where waymarked path 872B starts": "Alpe Boggioni, Tremezzina, dove parte il sentiero 872B",
+    "Alpe Boggioni, Tremezzina, where path 872B starts": "Alpe Boggioni, Tremezzina, dove parte il sentiero 872B",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

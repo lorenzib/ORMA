@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-iseltwald-senggflueweg",
   "name": "Senggflueweg from Iseltwald",
-  "version": "2026.12.09-beta.2",
-  "generatedAt": "2026-12-09T04:49:37.141Z",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.431Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 580278,
+  "packageBytes": 580743,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.69859,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Senggflueweg from Iseltwald safety information",
       "url": "safety.json",
-      "bytes": 2041,
-      "sha256": "8f5b49850085e77ff7d10c4a9157350ca6b9262976bbfc9ab57e7d88e167cf22"
+      "bytes": 2506,
+      "sha256": "51e46bdd88ec45f536c841fb5485e5b5bd0bb285a700c1113f0973ad444e5ccc"
     }
   ]
 }

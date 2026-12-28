@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Roviasca, where path 462C starts": "Roviasca, dove parte il sentiero 462C",
   "Route map of Roviasca to Colle del Baraccone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roviasca al Colle del Baraccone: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Roviasca. Path 462C starts here: follow its red and white waymarks.": "Parti da Roviasca. Il sentiero 462C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Roviasca. Path 462C starts here: look for its waymark, a solid red triangle.": "Parti da Roviasca. Il sentiero 462C parte da qui: cerca il suo segnavia, un triangolo rosso pieno.",
   "Follow the waymarks of path 462C past Passo Baraccone to Colle del Baraccone. Come back the same way.": "Segui i segnavia del sentiero 462C, passando Passo Baraccone, fino al Colle del Baraccone. Torna per la stessa via.",
   "Path 462C waymarks from Roviasca; Passo Baraccone; Colle del Baraccone; back the same way.": "Segnavia del sentiero 462C da Roviasca; Passo Baraccone; Colle del Baraccone; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-casate-cappella-del-vago",
   "name": "Cappella del Vago from Casate",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:23:44.228Z",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.445Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 532132,
+  "packageBytes": 532112,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77919,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cappella del Vago from Casate safety information",
       "url": "safety.json",
-      "bytes": 1577,
-      "sha256": "f63dc8d37e7e234a276d8062988425e304bc7ee5e078c136f7d7c91b8fa813ad"
+      "bytes": 1557,
+      "sha256": "461b2e5e5cb79badafde871e39e7d12a4fba81769e0fbc0c5f35867f11db8fac"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.792763,
     "lng": 8.496427,
-    "label": "Casate, Colazza, where waymarked path VE2 starts"
+    "label": "Casate, Colazza, where path VE2 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Cappella del Vago from Casate": "Da Casate alla Cappella del Vago",
-    "Casate, Colazza, where waymarked path VE2 starts": "Casate, Colazza, dove parte il sentiero VE2",
+    "Casate, Colazza, where path VE2 starts": "Casate, Colazza, dove parte il sentiero VE2",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

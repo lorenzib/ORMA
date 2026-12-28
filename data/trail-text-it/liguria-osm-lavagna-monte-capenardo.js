@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Lavagna, where path 401 starts": "Lavagna, dove parte il sentiero 401",
   "Route map of Lavagna to Monte Capenardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lavagna al Monte Capenardo: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Lavagna. Path 401 starts here: follow its red and white waymarks.": "Parti da Lavagna. Il sentiero 401 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Lavagna. Path 401 starts here: look for its waymark, a red circle.": "Parti da Lavagna. Il sentiero 401 parte da qui: cerca il suo segnavia, un cerchio rosso.",
   "Follow the waymarks of path 401 to Monte Capenardo. Come back the same way.": "Segui i segnavia del sentiero 401 fino al Monte Capenardo. Torna per la stessa via.",
   "Path 401 waymarks from Lavagna; Monte Capenardo; back the same way.": "Segnavia del sentiero 401 da Lavagna; Monte Capenardo; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

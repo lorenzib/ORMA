@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Carrodano Inferiore, where path 546C starts": "Carrodano Inferiore, dove parte il sentiero 546C",
   "Route map of Carrodano Inferiore to Termine di Roverano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carrodano Inferiore al Termine di Roverano: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Carrodano Inferiore. Path 546C starts here: follow its red and white waymarks.": "Parti da Carrodano Inferiore. Il sentiero 546C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 546C to Termine di Roverano. Come back the same way.": "Segui i segnavia del sentiero 546C fino al Termine di Roverano. Torna per la stessa via.",
-  "Path 546C waymarks from Carrodano Inferiore; Termine di Roverano; back the same way.": "Segnavia del sentiero 546C da Carrodano Inferiore; Termine di Roverano; ritorno per la stessa via.",
+  "Start at Carrodano Inferiore. Path 546C starts here. It is not waymarked: follow the line on the map.": "Parti da Carrodano Inferiore. Il sentiero 546C parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 546C on the map to Termine di Roverano. Come back the same way.": "Segui sulla mappa il sentiero 546C fino al Termine di Roverano. Torna per la stessa via.",
+  "Path 546C from Carrodano Inferiore; Termine di Roverano; back the same way.": "Sentiero 546C da Carrodano Inferiore; Termine di Roverano; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -10,8 +10,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Pie’ di Foce, where path 262 starts": "Pie’ di Foce, dove parte il sentiero 262",
   "Route map of Pie’ di Foce to Vara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pie’ di Foce a Vara: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
-  "Start at Pie’ di Foce. Path 262 starts here: follow its red and white waymarks.": "Parti da Pie’ di Foce. Il sentiero 262 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 262 to Vara. Come back the same way.": "Segui i segnavia del sentiero 262 fino a Vara. Torna per la stessa via.",
-  "Path 262 waymarks from Pie’ di Foce; Vara; back the same way.": "Segnavia del sentiero 262 da Pie’ di Foce; Vara; ritorno per la stessa via.",
+  "Start at Pie’ di Foce. Path 262 starts here. It is not waymarked: follow the line on the map.": "Parti da Pie’ di Foce. Il sentiero 262 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 262 on the map to Vara. Come back the same way.": "Segui sulla mappa il sentiero 262 fino a Vara. Torna per la stessa via.",
+  "Path 262 from Pie’ di Foce; Vara; back the same way.": "Sentiero 262 da Pie’ di Foce; Vara; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

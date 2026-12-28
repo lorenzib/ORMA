@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.973417,
     "lng": 9.1812,
-    "label": "Ossuccio, Tremezzina, where waymarked path 881 starts"
+    "label": "Ossuccio, Tremezzina, where path 881 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Gaggio from Ossuccio": "Da Ossuccio a Gaggio",
-    "Ossuccio, Tremezzina, where waymarked path 881 starts": "Ossuccio, Tremezzina, dove parte il sentiero 881",
+    "Ossuccio, Tremezzina, where path 881 starts": "Ossuccio, Tremezzina, dove parte il sentiero 881",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

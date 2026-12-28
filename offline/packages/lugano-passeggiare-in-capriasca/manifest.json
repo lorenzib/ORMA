@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lugano-passeggiare-in-capriasca",
   "name": "Passeggiare in Capriasca from Tesserete",
-  "version": "2026.12.09-beta.2",
-  "generatedAt": "2026-12-09T04:49:40.427Z",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.435Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1556431,
+  "packageBytes": 1556846,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0468,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passeggiare in Capriasca from Tesserete safety information",
       "url": "safety.json",
-      "bytes": 2226,
-      "sha256": "971bd7483dfc4ba66a62067c554c1e160aab11a63de56fca67195da5d4e78dac"
+      "bytes": 2641,
+      "sha256": "737a8897465df0467f814ceb39c517cab2f78a96f11d74965d8c71146f386c94"
     }
   ]
 }

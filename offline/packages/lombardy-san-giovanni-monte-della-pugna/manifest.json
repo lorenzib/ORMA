@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-san-giovanni-monte-della-pugna",
   "name": "Monte della Pugna from San Giovanni",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T22:33:48.380Z",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.535Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 444204,
+  "packageBytes": 444184,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.6505,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte della Pugna from San Giovanni safety information",
       "url": "safety.json",
-      "bytes": 2068,
-      "sha256": "7d45f0ccb71dd67f592656efd06d1ab0fc5fbe5198008363c138177ff963bf3f"
+      "bytes": 2048,
+      "sha256": "99f846f0f9b08483b6511f2aae96a20db73344286d1bea365da7d424027c8542"
     }
   ]
 }

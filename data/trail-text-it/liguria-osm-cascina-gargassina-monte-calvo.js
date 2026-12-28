@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cascina Gargassina, where path 108 starts": "Cascina Gargassina, dove parte il sentiero 108",
   "Route map of Cascina Gargassina to Monte Calvo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cascina Gargassina al Monte Calvo: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Cascina Gargassina. Path 108 starts here: follow its red and white waymarks.": "Parti dalla Cascina Gargassina. Il sentiero 108 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Cascina Gargassina. Path 108 starts here: look for its waymark, a solid yellow circle.": "Parti dalla Cascina Gargassina. Il sentiero 108 parte da qui: cerca il suo segnavia, un cerchio giallo pieno.",
   "Follow the waymarks of path 108 to Monte Calvo. Come back the same way.": "Segui i segnavia del sentiero 108 fino al Monte Calvo. Torna per la stessa via.",
   "Path 108 waymarks from Cascina Gargassina; Monte Calvo; back the same way.": "Segnavia del sentiero 108 dalla Cascina Gargassina; Monte Calvo; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

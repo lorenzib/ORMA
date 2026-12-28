@@ -11,8 +11,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Colli di Valletti, where path 610 starts": "Colli di Valletti, dove parte il sentiero 610",
   "Route map of Colli di Valletti to Sella del Monte Porcile: its line and its climb, drawn by ORMA": "Mappa del percorso Da Colli di Valletti alla Sella del Monte Porcile: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Colli di Valletti. Path 610 starts here: follow its red and white waymarks.": "Parti da Colli di Valletti. Il sentiero 610 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 610 to Sella del Monte Porcile. Come back the same way.": "Segui i segnavia del sentiero 610 fino alla Sella del Monte Porcile. Torna per la stessa via.",
-  "Path 610 waymarks from Colli di Valletti; Sella del Monte Porcile; back the same way.": "Segnavia del sentiero 610 da Colli di Valletti; Sella del Monte Porcile; ritorno per la stessa via.",
+  "Start at Colli di Valletti. Path 610 starts here. It is not waymarked: follow the line on the map.": "Parti da Colli di Valletti. Il sentiero 610 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 610 on the map to Sella del Monte Porcile. Come back the same way.": "Segui sulla mappa il sentiero 610 fino alla Sella del Monte Porcile. Torna per la stessa via.",
+  "Path 610 from Colli di Valletti; Sella del Monte Porcile; back the same way.": "Sentiero 610 da Colli di Valletti; Sella del Monte Porcile; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

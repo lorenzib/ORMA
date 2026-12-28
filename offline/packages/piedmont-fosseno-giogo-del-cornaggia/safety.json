@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.811462,
     "lng": 8.511196,
-    "label": "Fosseno, Nebbiuno, where waymarked path VF5 starts"
+    "label": "Fosseno, Nebbiuno, where path VF5 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Giogo del Cornaggia from Fosseno": "Da Fosseno a Giogo del Cornaggia",
-    "Fosseno, Nebbiuno, where waymarked path VF5 starts": "Fosseno, Nebbiuno, dove parte il sentiero VF5",
+    "Fosseno, Nebbiuno, where path VF5 starts": "Fosseno, Nebbiuno, dove parte il sentiero VF5",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

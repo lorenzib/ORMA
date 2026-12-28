@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-el-dryz-del-lyn-cumulo",
   "name": "Cumulo from el Dryz del Lyn",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:45.877Z",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.470Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1355207,
+  "packageBytes": 1355187,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97341,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cumulo from el Dryz del Lyn safety information",
       "url": "safety.json",
-      "bytes": 1593,
-      "sha256": "bc8bf06491d465ccc18a8e26dca067e10d6c85a46892d5fe3b3d69bd18c72038"
+      "bytes": 1573,
+      "sha256": "f639e773a0f55d4c362d67576fd11db28f3d9b27f9e7a8efa1acbda376ea597a"
     }
   ]
 }
