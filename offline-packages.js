@@ -4873,6 +4873,7 @@
     'tuscany-osm-la-castellana-passo-dell-osteria-bruciata': "La Castellana to Passo dell’Osteria Bruciata",
     'tuscany-osm-la-piazza-podere-san-silvestro': "La Piazza to Podere San Silvestro",
     'tuscany-osm-la-vetricia-basserella': "La Vetricia to Basserella",
+    'tuscany-osm-lamole-san-michele': "Lamole to San Michele",
     'tuscany-osm-le-falle-poggio-pratone': "Le Falle to Poggio Pratone",
     'tuscany-osm-le-mulina-sella-degli-scollini': "Le Mulina to Sella degli Scollini",
     'tuscany-osm-lierna-asqua': "Lierna to Asqua",
