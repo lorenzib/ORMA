@@ -672,6 +672,13 @@
         sharePop.hidden = true;
         shareBtn.setAttribute('aria-expanded', 'false');
       };
+      // On a phone the panel has a title and the same X as other panels.
+      const shareTitle = $('tdShareTitle'), shareClose = $('tdShareClose');
+      if (shareTitle) shareTitle.textContent = tx('Share this walk');
+      if (shareClose) {
+        shareClose.setAttribute('aria-label', tx('Close'));
+        shareClose.addEventListener('click', (e) => { e.stopPropagation(); closeShare(); shareBtn.focus(); });
+      }
       if (window.OrmaSheetPull) window.OrmaSheetPull(sharePop, closeShare);
       const updateShareLinks = () => {
         const details = shareDetails();

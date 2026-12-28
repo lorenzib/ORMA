@@ -26,6 +26,13 @@
     var privateProfile = profile.visibility === 'private';
     $('profileBio').textContent = privateProfile ? '' : (dog && dog.bio || profile.bio || tx('Finding the next good trail.'));
     $('profilePrivacy').hidden = !privateProfile;
+    // Your own profile (27 Dec 2026): a way back to Account and Edit, never
+    // Follow.
+    var own = !!user && user.uid === uid;
+    var back = $('profileBack'), editLink = $('profileEdit');
+    if(back){ back.textContent = '\u2190 ' + tx('Account'); back.hidden = !own; }
+    if(editLink){ editLink.textContent = tx('Edit'); editLink.hidden = !own; }
+    if(own) $('profileFollow').hidden = true;
     if(!user || user.uid === uid) return;
     followState = await window.DoloPawsAuth.getFollowState(dog ? 'dog' : 'human', dog ? dog.id : uid);
     var button = $('profileFollow'); button.hidden = false; button.textContent = buttonText(); button.classList.toggle('secondary', !!followState);
