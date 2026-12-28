@@ -1,0 +1,162 @@
+[
+ {
+  "id": "tuscany-osm-casaglia-prati-piani",
+  "rel": 9891065,
+  "name": "Casaglia to Prati Piani"
+ },
+ {
+  "id": "tuscany-osm-castagno-d-andrea-colla-di-castagno",
+  "rel": 4030327,
+  "name": "Castagno d’Andrea to Colla di Castagno"
+ },
+ {
+  "id": "tuscany-osm-corezzo-poggio-valle",
+  "rel": 5321518,
+  "name": "Corezzo to Poggio Valle"
+ },
+ {
+  "id": "tuscany-osm-lierna-asqua",
+  "rel": 5325447,
+  "name": "Lierna to Asqua"
+ },
+ {
+  "id": "tuscany-osm-butale-passo-tre-termini",
+  "rel": 357958,
+  "name": "Butale to Passo Tre Termini"
+ },
+ {
+  "id": "tuscany-osm-ponte-della-valle-gamogna",
+  "rel": 7654133,
+  "name": "Ponte della Valle to Gamogna"
+ },
+ {
+  "id": "tuscany-osm-via-del-polverificio-fonte-dei-seppi",
+  "rel": 1999046,
+  "name": "Via del Polverificio to Fonte dei Seppi"
+ },
+ {
+  "id": "tuscany-osm-bambocchia-il-poggiaccio",
+  "rel": 7773637,
+  "name": "Bambocchia to Il Poggiaccio"
+ },
+ {
+  "id": "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo",
+  "rel": 5978021,
+  "name": "Palazzuolo sul Senio to Monte Prevaligo"
+ },
+ {
+  "id": "tuscany-osm-casetta-di-tiara-lotro",
+  "rel": 8358528,
+  "name": "Casetta di Tiara to Lotro"
+ },
+ {
+  "id": "tuscany-osm-coloretta-loop",
+  "rel": 11683733,
+  "name": "Coloretta loop"
+ },
+ {
+  "id": "tuscany-osm-strada-in-casentino-quorle",
+  "rel": 15054387,
+  "name": "Strada in Casentino to Quorle"
+ },
+ {
+  "id": "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone",
+  "rel": 12794471,
+  "name": "Capanna dei Pastori to Orto Botanico dell’Abetone"
+ },
+ {
+  "id": "tuscany-osm-poggio-fontanina-monte-favalto",
+  "rel": 14907107,
+  "name": "Poggio Fontanina to Monte Favalto"
+ },
+ {
+  "id": "liguria-osm-catene-monte-branzi",
+  "rel": 4564448,
+  "name": "Catene to Monte Branzi"
+ },
+ {
+  "id": "liguria-osm-barcola-redarca",
+  "rel": 12993787,
+  "name": "Barcola to Redarca"
+ },
+ {
+  "id": "liguria-osm-la-serra-sella-monte-rocchetta",
+  "rel": 4578409,
+  "name": "La Serra to Sella Monte Rocchetta"
+ },
+ {
+  "id": "liguria-osm-casarza-ligure-venino",
+  "rel": 6816633,
+  "name": "Casarza Ligure to Venino"
+ },
+ {
+  "id": "liguria-osm-sestri-ponente-monte-gazzo",
+  "rel": 7365308,
+  "name": "Sestri Ponente to Monte Gazzo"
+ },
+ {
+  "id": "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena",
+  "rel": 7388634,
+  "name": "Zuccarello to Castelvecchio di Rocca Barbena"
+ },
+ {
+  "id": "liguria-osm-ponte-cornei-san-lorenzino",
+  "rel": 7571734,
+  "name": "Ponte Cornei to San Lorenzino"
+ },
+ {
+  "id": "liguria-osm-noli-capo-noli",
+  "rel": 7578908,
+  "name": "Noli to Capo Noli"
+ },
+ {
+  "id": "tuscany-osm-salviatino-monte-ceceri",
+  "rel": 8039627,
+  "name": "Salviatino to Monte Ceceri"
+ },
+ {
+  "id": "tuscany-osm-lamole-san-michele",
+  "rel": 2553510,
+  "name": "Lamole to San Michele"
+ },
+ {
+  "id": "tuscany-osm-la-piazza-podere-san-silvestro",
+  "rel": 11564816,
+  "name": "La Piazza to Podere San Silvestro"
+ },
+ {
+  "id": "tuscany-osm-mulino-di-san-casciano-volpaia",
+  "rel": 16030150,
+  "name": "Mulino di San Casciano to Volpaia"
+ },
+ {
+  "id": "tuscany-osm-badia-a-coltibuono-san-donato-in-perano",
+  "rel": 18827646,
+  "name": "Badia a Coltibuono to San Donato in Perano"
+ },
+ {
+  "id": "tuscany-osm-bagno-vignoni-san-quirico-d-orcia",
+  "rel": 6206105,
+  "name": "Bagno Vignoni to San Quirico d’Orcia"
+ },
+ {
+  "id": "tuscany-osm-san-giuliano-terme-loop",
+  "rel": 4436169,
+  "name": "San Giuliano Terme loop"
+ },
+ {
+  "id": "tuscany-osm-uzzano-castello-loop",
+  "rel": 8162282,
+  "name": "Uzzano Castello loop"
+ },
+ {
+  "id": "tuscany-osm-san-pancrazio-parco-di-cavriglia",
+  "rel": 3440727,
+  "name": "San Pancrazio to Parco di Cavriglia"
+ },
+ {
+  "id": "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli",
+  "rel": 4483152,
+  "name": "San Lorenzo a Vaccoli to Croce a Vaccoli"
+ }
+]

@@ -334156,7 +334156,7 @@
       // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “406: Passo del Bocco di Bargone – Bargone”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Casarza Ligure (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (15%); the rest path and track. OSM sac_scale: 3.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 406 (relation 6818282, register code GGEB40607PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 300 to 910 m; DIN 33466). No overlap with any ORMA walk. Shade 59%: read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Casarza Ligure (only a 1949 muzzle rule, never republished, so not current: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (15%); the rest path and track. OSM sac_scale: 3.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 406 (relation 6818282, register code GGEB40607PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 300 to 910 m; DIN 33466). No overlap with any ORMA walk. Shade 59%: read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Bargone – Passo del Bocco di Bargone (Casarza Ligure)",
       distance: 8.65,
@@ -334195,7 +334195,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 406 (relation 6818282), 406: Passo del Bocco di Bargone – Bargone",
-          "No commune dog rule found online for Casarza Ligure, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Comune di Casarza Ligure: its only published dog rule is art. 40 of the Regolamento di polizia urbana of 19 November 1949 (DCC 143, a muzzle on dogs), never republished, so it is not treated as current (read 28 December 2026). The national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
         ],
         date: '2026-12-19'
@@ -334208,7 +334208,7 @@
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
       terrainDescription: "Path and quiet lanes on path 406, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Bargone (about 300 m) to Passo del Bocco di Bargone (about 900 m), between 300 m and 910 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Casarza Ligure publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      dogNotes: "We found no current dog rule online for Casarza Ligure, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
       tips: "Start at Bargone: 4.3 km and about 610 m up to Passo del Bocco di Bargone, then the same way back, about 4 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 406: 406: Passo del Bocco di Bargone – Bargone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6818282" },
@@ -400904,15 +400904,16 @@
     'tuscany-osm-petrognano-monte-quercia-del-papa': {
       // Hand audit: 26 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 10).
       // the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes): “06: Petrognano – Monte Quercia del Papa”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (4%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 06 (relation 5923243, kept by the Comune di Capannori), 4.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 330 to 730 m; DIN 33466). No overlap with any ORMA walk. Shade 75%: read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, wood edges and tracks in woods counted as half (26 December 2026). Photo: The church of San Pietro in Petrognano, near the start of the walk, 42 m from the line.
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (INGV TINITALY 10 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (INGV TINITALY 10 m, DIN 33466) on the waymarked line.
+      // Communes: Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (4%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 06 (relation 5923243, kept by the Comune di Capannori), 4.1 km one way, chained with no gaps; figures measured by ORMA (INGV TINITALY 10 m: 320 to 740 m; DIN 33466). No overlap with any ORMA walk. Shade 75%: read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, wood edges and tracks in woods counted as half (26 December 2026). Photo: The church of San Pietro in Petrognano, near the start of the walk, 42 m from the line.
       // The stored line follows the board’s own line, 100% each way.
+      // Climb, time and heights corrected 28 December 2026 (they were 628 m, 4 h 25): measured again on the 10 m height model, which agrees with the official climb here.
       area: "Petrognano – Monte Quercia del Papa (Capannori)",
       distance: 8.28,
-      elevation: 628,
-      hours: '4.42',
+      elevation: 440,
+      hours: '3.42',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 06 runs one way, from Petrognano to Monte Quercia del Papa (4.1 km). ORMA walks it there and back on the same path: 8.3 km with 628 m of climb, about 4 h 25, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 06 runs one way, from Petrognano to Monte Quercia del Papa (4.1 km). ORMA walks it there and back on the same path: 8.3 km with 440 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Petrognano. Path 06 starts here: follow its red and white “06” waymarks.",
@@ -400937,7 +400938,7 @@
         route: "Official one-way walk of 4.1 km from Petrognano, where path 06 starts, as the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the waymarks of path 06 from Petrognano to Monte Quercia del Papa, as the Comune di Capannori numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Path 06 one way: 4.1 km from Petrognano (about 330 m) to Monte Quercia del Papa (about 720 m), grade E. There and back on the same path: 8.3 km with 628 m of climb in all, about 4 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 06 one way: 4.1 km from Petrognano (about 320 m) to Monte Quercia del Papa (about 730 m), grade E. There and back on the same path: 8.3 km with 440 m of climb in all, about 3 h 25, measured by ORMA (INGV TINITALY 10 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -400955,10 +400956,10 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path and forest track on path 06, waymarked by the Comune di Capannori, grade E: from Petrognano (about 330 m) to Monte Quercia del Papa (about 720 m), between 330 m and 730 m.",
+      terrainDescription: "Path and forest track on path 06, waymarked by the Comune di Capannori, grade E: from Petrognano (about 320 m) to Monte Quercia del Papa (about 730 m), between 320 m and 740 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
-      tips: "Start at Petrognano: 4.1 km and about 510 m up to Monte Quercia del Papa, then the same way back, about 4 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Most of the walk is in the shade. You can walk it all year. On hot summer days, start early.",
       sourceLinks: [
         { label: "Path 06: 06: Petrognano – Monte Quercia del Papa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5923243" },
         { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
@@ -400966,7 +400967,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.903011, lng: 10.631446, label: "Petrognano, where path 06 starts" },
-      desc: "Path 06 from Petrognano to Monte Quercia del Papa, through the woods and open slopes of the Pizzorne hills: 8.3 km there and back with 628 m of climb, about 4 h 25."
+      desc: "A steady climb from the village of Petrognano through the woods and open slopes of the Pizzorne hills to Monte Quercia del Papa. Come back the same way."
     },
     'apuane-osm-monzone-alto-il-campaccio': {
       // Hand audit: 26 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 10).
@@ -401094,7 +401095,7 @@
       terrainDescription: "Path on path 108, waymarked by the Club Alpino Italiano (CAI), grade E: from Torsana (about 920 m) to Foce di Torsana (about 1350 m), between 840 m and 1350 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "The national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. We could not read Comano’s own dog rules, so check the signs on site.",
-      tips: "Start at Torsana: 4.2 km and about 520 m up to Foce di Torsana, then the same way back, about 4 h 20 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      tips: "There’s another climb near the end of the way back, so keep some energy for it. Most of the walk is in the shade. Best from late spring to autumn: snow is likely in the highest part in winter.",
       sourceLinks: [
         { label: "Path 108: 108: Torsana – Foce di Torsana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10548120" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -401102,7 +401103,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 44.312537, lng: 10.162339, label: "Torsana, where path 108 starts" },
-      desc: "Path 108 from Torsana to Foce di Torsana, through the woods and open slopes of the Lunigiana side of the Apennines: 8.4 km there and back with 620 m of climb, about 4 h 20."
+      desc: "The path first goes down into a small valley, then climbs through woods and open slopes to Foce di Torsana, a pass on the Lunigiana side of the Apennines. Come back the same way."
     },
     'thomatal-path-69-blochlkapelle': {
       // Hand audit: 26 December 2026, verified on arrival (OSM Austria lane, Salzburg batch 1: waymarked paths of the tourist boards, the Alpine Club and the national park in the Lungau, the Großarl valley, below the Hochkönig, around St. Veit and Goldegg, at Werfenweng and above the Wolfgangsee).
