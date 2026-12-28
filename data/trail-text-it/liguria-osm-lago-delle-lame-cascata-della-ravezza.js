@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Lago delle Lame, where path 314 starts": "Lago delle Lame, dove parte il sentiero 314",
   "A calm green lake with a pebbly shore, backed by leafy trees": "Un lago verde e calmo con una riva di ciottoli, davanti ad alberi frondosi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Lago delle Lame. Path 314 starts here: follow its red and white waymarks.": "Parti dal Lago delle Lame. Il sentiero 314 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Lago delle Lame. Path 314 starts here: look for its waymark, a horizontal yellow line.": "Parti dal Lago delle Lame. Il sentiero 314 parte da qui: cerca il suo segnavia, una linea gialla orizzontale.",
   "Follow the waymarks of path 314 to Cascata della Ravezza. Come back the same way.": "Segui i segnavia del sentiero 314 fino alla Cascata della Ravezza. Torna per la stessa via.",
   "Path 314 waymarks from Lago delle Lame; Cascata della Ravezza; back the same way.": "Segnavia del sentiero 314 dal Lago delle Lame; Cascata della Ravezza; ritorno per la stessa via.",
   "Lago delle Lame, the lake the walk starts from": "Il Lago delle Lame, da cui parte la passeggiata"

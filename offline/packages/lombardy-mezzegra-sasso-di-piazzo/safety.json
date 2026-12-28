@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.982425,
     "lng": 9.203199,
-    "label": "Mezzegra, Tremezzina, where waymarked path 886 starts"
+    "label": "Mezzegra, Tremezzina, where path 886 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Sasso di Piazzo from Mezzegra": "Da Mezzegra al Sasso di Piazzo",
-    "Mezzegra, Tremezzina, where waymarked path 886 starts": "Mezzegra, Tremezzina, dove parte il sentiero 886",
+    "Mezzegra, Tremezzina, where path 886 starts": "Mezzegra, Tremezzina, dove parte il sentiero 886",
     "About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

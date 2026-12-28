@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Ponterosso, where path 208C starts": "Ponterosso, dove parte il sentiero 208C",
   "Route map of Ponterosso to Torre: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponterosso alla Torre: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Ponterosso. Path 208C starts here: follow its red and white waymarks.": "Parti da Ponterosso. Il sentiero 208C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Ponterosso. Path 208C starts here: look for its waymark, three red dots in a triangle. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Ponterosso. Il sentiero 208C parte da qui: cerca il suo segnavia, tre cerchi rossi disposti a triangolo. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 208C to Torre. Come back the same way.": "Segui i segnavia del sentiero 208C fino alla Torre. Torna per la stessa via.",
   "Path 208C waymarks from Ponterosso; Torre; back the same way.": "Segnavia del sentiero 208C da Ponterosso; Torre; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

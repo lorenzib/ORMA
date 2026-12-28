@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.980215,
     "lng": 9.198997,
-    "label": "Mugnano, Tremezzina, where waymarked path 887 starts"
+    "label": "Mugnano, Tremezzina, where path 887 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Ossino from Mugnano": "Da Mugnano a Ossino",
-    "Mugnano, Tremezzina, where waymarked path 887 starts": "Mugnano, Tremezzina, dove parte il sentiero 887",
+    "Mugnano, Tremezzina, where path 887 starts": "Mugnano, Tremezzina, dove parte il sentiero 887",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

@@ -1,15 +1,15 @@
 // lombardy-mugnano-ossino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 887 from Mugnano up through the woods past Eremo to Ossino, and back the same way": "il sentiero 887 da Mugnano nel bosco passando per Eremo fino a Ossino, e ritorno per la stessa via",
-  "Waymarked path 887 from Mugnano up through the woods past Eremo to Ossino, and back the same way: 4.5 km there and back with 675 m of climb, about 4 h 10.": "Il sentiero 887 da Mugnano nel bosco passando per Eremo fino a Ossino, e ritorno per la stessa via: 4,5 km andata e ritorno con 675 m di dislivello, circa 4 h 10.",
+  "path 887 from Mugnano up through the woods past Eremo to Ossino, and back the same way": "il sentiero 887 da Mugnano nel bosco passando per Eremo fino a Ossino, e ritorno per la stessa via",
+  "Path 887 from Mugnano up through the woods past Eremo to Ossino, and back the same way: 4.5 km there and back with 675 m of climb, about 4 h 10.": "Il sentiero 887 da Mugnano nel bosco passando per Eremo fino a Ossino, e ritorno per la stessa via: 4,5 km andata e ritorno con 675 m di dislivello, circa 4 h 10.",
   "Start at Mugnano: 2.2 km and about 675 m up to Ossino, then the same way back, about 4 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Mugnano: 2,2 km e circa 675 m di salita fino a Ossino, poi ritorno per la stessa via, circa 4 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
-  "Mugnano, Tremezzina, where waymarked path 887 starts": "Mugnano, Tremezzina, dove parte il sentiero 887",
+  "Mugnano, Tremezzina, where path 887 starts": "Mugnano, Tremezzina, dove parte il sentiero 887",
   "A path bending across a sunny slope above Ossino, with Lake Como and its mountains below": "Un sentiero che curva su un pendio soleggiato sopra Ossino, con il Lago di Como e le sue montagne in basso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
-  "Start at Mugnano (Tremezzina), at about 296 m. The red and white signs for waymarked path 887 start here.": "Parti da Mugnano (Tremezzina), a circa 296 m. Qui partono i segnavia bianco-rossi del sentiero 887.",
-  "Follow the signs for waymarked path 887 past Eremo to Ossino. Come back the same way.": "Segui i segnavia del sentiero 887 passando per Eremo fino a Ossino. Torna per la stessa via.",
-  "Waymarked path 887 signs at Mugnano; Eremo; Ossino; back the same way.": "Segnavia del sentiero 887 a Mugnano; Eremo; Ossino; ritorno per la stessa via.",
+  "Start at Mugnano (Tremezzina), at about 296 m. Path 887 starts here. It is not waymarked: follow the line on the map.": "Parti da Mugnano (Tremezzina), a circa 296 m. Qui parte il sentiero 887. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 887 on the map past Eremo to Ossino. Come back the same way.": "Segui sulla mappa il sentiero 887 passando per Eremo fino a Ossino. Torna per la stessa via.",
+  "Path 887 at Mugnano; Eremo; Ossino; back the same way.": "Sentiero 887 a Mugnano; Eremo; Ossino; ritorno per la stessa via.",
   "The path above Ossino": "Il sentiero sopra Ossino"
 });

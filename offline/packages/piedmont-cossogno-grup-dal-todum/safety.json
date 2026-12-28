@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.965306,
     "lng": 8.508504,
-    "label": "Cossogno, where waymarked path P02 starts"
+    "label": "Cossogno, where path P02 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Grup dal Todum from Cossogno": "Da Cossogno a Grup dal Todum",
-    "Cossogno, where waymarked path P02 starts": "Cossogno, dove parte il sentiero P02",
+    "Cossogno, where path P02 starts": "Cossogno, dove parte il sentiero P02",
     "About 7.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 7,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

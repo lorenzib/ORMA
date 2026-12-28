@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ex-fucina-alpe-visin",
   "name": "Alpe Visin from Ex fucina",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:33:12.663Z",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.528Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 581089,
+  "packageBytes": 581069,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82103,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Visin from Ex fucina safety information",
       "url": "safety.json",
-      "bytes": 1656,
-      "sha256": "67c490a07f50a68e0baa931bfcd3ec67191c8364a537dbf0e48f69a837c6f834"
+      "bytes": 1636,
+      "sha256": "017e05d7819d59dcf1e97d8858e2f78d373dc870238a482acfa2ab8e22a4de72"
     }
   ]
 }

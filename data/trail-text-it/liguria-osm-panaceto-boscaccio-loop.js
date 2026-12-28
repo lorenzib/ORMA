@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Panaceto, where path 658 starts": "Panaceto, dove parte il sentiero 658",
   "Route map of Panaceto to Boscaccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Panaceto a Boscaccio: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Panaceto. Path 658 starts here: follow its red and white waymarks.": "Parti da Panaceto. Il sentiero 658 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 658 to Boscaccio. Come back the same way.": "Segui i segnavia del sentiero 658 fino a Boscaccio. Torna per la stessa via.",
-  "Path 658 waymarks from Panaceto; Boscaccio; back the same way.": "Segnavia del sentiero 658 da Panaceto; Boscaccio; ritorno per la stessa via.",
+  "Start at Panaceto. Path 658 starts here. It is not waymarked: follow the line on the map.": "Parti da Panaceto. Il sentiero 658 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 658 on the map to Boscaccio. Come back the same way.": "Segui sulla mappa il sentiero 658 fino a Boscaccio. Torna per la stessa via.",
+  "Path 658 from Panaceto; Boscaccio; back the same way.": "Sentiero 658 da Panaceto; Boscaccio; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

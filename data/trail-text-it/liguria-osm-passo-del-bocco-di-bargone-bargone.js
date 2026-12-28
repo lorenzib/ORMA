@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bargone, where path 406 starts": "Bargone, dove parte il sentiero 406",
   "Route map of Bargone to Passo del Bocco di Bargone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bargone al Passo del Bocco di Bargone: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Bargone. Path 406 starts here: follow its red and white waymarks.": "Parti da Bargone. Il sentiero 406 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Bargone. Path 406 starts here: look for its waymark, a red triangle. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Bargone. Il sentiero 406 parte da qui: cerca il suo segnavia, un triangolo rosso. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 406 to Passo del Bocco di Bargone. Come back the same way.": "Segui i segnavia del sentiero 406 fino al Passo del Bocco di Bargone. Torna per la stessa via.",
   "Path 406 waymarks from Bargone; Passo del Bocco di Bargone; back the same way.": "Segnavia del sentiero 406 da Bargone; Passo del Bocco di Bargone; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

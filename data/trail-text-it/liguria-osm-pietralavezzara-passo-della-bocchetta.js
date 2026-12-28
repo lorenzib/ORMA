@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Pietralavezzara, where path 258C starts": "Pietralavezzara, dove parte il sentiero 258C",
   "Village along a green ridge with wooded slopes below": "Paese lungo un crinale verde, con pendii boscosi sotto",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Pietralavezzara. Path 258C starts here: follow its red and white waymarks.": "Parti da Pietralavezzara. Il sentiero 258C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Pietralavezzara. Path 258C starts here: look for its waymark, a red T. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Pietralavezzara. Il sentiero 258C parte da qui: cerca il suo segnavia, una T rossa. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 258C to Passo della Bocchetta. Come back the same way.": "Segui i segnavia del sentiero 258C fino al Passo della Bocchetta. Torna per la stessa via.",
   "Path 258C waymarks from Pietralavezzara; Passo della Bocchetta; back the same way.": "Segnavia del sentiero 258C da Pietralavezzara; Passo della Bocchetta; ritorno per la stessa via.",
   "Pietralavezzara seen from Monte Carlo, near the walk": "Pietralavezzara vista dal Monte Carlo, vicino al percorso"

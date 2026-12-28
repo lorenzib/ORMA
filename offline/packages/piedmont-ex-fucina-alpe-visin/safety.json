@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.824623,
     "lng": 8.450899,
-    "label": "Ex fucina, Armeno, where waymarked path VR3 starts"
+    "label": "Ex fucina, Armeno, where path VR3 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Alpe Visin from Ex fucina": "Da Ex fucina all’Alpe Visin",
-    "Ex fucina, Armeno, where waymarked path VR3 starts": "Ex fucina, Armeno, dove parte il sentiero VR3",
+    "Ex fucina, Armeno, where path VR3 starts": "Ex fucina, Armeno, dove parte il sentiero VR3",
     "About 0.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

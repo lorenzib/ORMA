@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.670699,
     "lng": 10.177741,
-    "label": "Riva Rotta, Sarezzo, where waymarked path 2 starts"
+    "label": "Riva Rotta, Sarezzo, where path 2 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Roccolo Nuovo from Riva Rotta": "Da Riva Rotta al Roccolo Nuovo",
-    "Riva Rotta, Sarezzo, where waymarked path 2 starts": "Riva Rotta, Sarezzo, dove parte il sentiero 2",
+    "Riva Rotta, Sarezzo, where path 2 starts": "Riva Rotta, Sarezzo, dove parte il sentiero 2",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

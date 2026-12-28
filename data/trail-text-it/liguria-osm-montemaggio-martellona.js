@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Montemaggio, where path 505 starts": "Montemaggio, dove parte il sentiero 505",
   "Route map of Montemaggio to Martellona: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montemaggio a Martellona: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Montemaggio. Path 505 starts here: follow its red and white waymarks.": "Parti da Montemaggio. Il sentiero 505 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Montemaggio. Path 505 starts here: look for its waymark, two empty yellow diamonds. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Montemaggio. Il sentiero 505 parte da qui: cerca il suo segnavia, due rombi gialli vuoti. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 505 to Martellona. Come back the same way.": "Segui i segnavia del sentiero 505 fino a Martellona. Torna per la stessa via.",
   "Path 505 waymarks from Montemaggio; Martellona; back the same way.": "Segnavia del sentiero 505 da Montemaggio; Martellona; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

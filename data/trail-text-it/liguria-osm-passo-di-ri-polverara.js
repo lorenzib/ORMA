@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Polverara, where path 241C starts": "Polverara, dove parte il sentiero 241C",
   "Route map of Polverara to Passo di Ri: its line and its climb, drawn by ORMA": "Mappa del percorso Da Polverara al Passo di Ri: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Polverara. Path 241C starts here: follow its red and white waymarks.": "Parti da Polverara. Il sentiero 241C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 241C to Passo di Ri. Come back the same way.": "Segui i segnavia del sentiero 241C fino al Passo di Ri. Torna per la stessa via.",
-  "Path 241C waymarks from Polverara; Passo di Ri; back the same way.": "Segnavia del sentiero 241C da Polverara; Passo di Ri; ritorno per la stessa via.",
+  "Start at Polverara. Path 241C starts here. It is not waymarked: follow the line on the map.": "Parti da Polverara. Il sentiero 241C parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 241C on the map to Passo di Ri. Come back the same way.": "Segui sulla mappa il sentiero 241C fino al Passo di Ri. Torna per la stessa via.",
+  "Path 241C from Polverara; Passo di Ri; back the same way.": "Sentiero 241C da Polverara; Passo di Ri; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

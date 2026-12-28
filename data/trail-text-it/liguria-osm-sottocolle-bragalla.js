@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Passo della Scoffera, where path 401C starts": "Passo della Scoffera, dove parte il sentiero 401C",
   "Route map of Passo della Scoffera to Bragalla: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Passo della Scoffera a Bragalla: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Passo della Scoffera. Path 401C starts here: follow its red and white waymarks.": "Parti dal Passo della Scoffera. Il sentiero 401C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Passo della Scoffera. Path 401C starts here: look for its waymark, three red dots in a triangle. The marks may not all be painted yet, so follow the line on the map as well.": "Parti dal Passo della Scoffera. Il sentiero 401C parte da qui: cerca il suo segnavia, tre cerchi rossi disposti a triangolo. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 401C past Colla di Mea to Bragalla. Come back the same way.": "Segui i segnavia del sentiero 401C, passando Colla di Mea, fino a Bragalla. Torna per la stessa via.",
   "Path 401C waymarks from Passo della Scoffera; Colla di Mea; Bragalla; back the same way.": "Segnavia del sentiero 401C dal Passo della Scoffera; Colla di Mea; Bragalla; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

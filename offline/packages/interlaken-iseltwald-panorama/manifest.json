@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "interlaken-iseltwald-panorama",
   "name": "Iseltwald panorama loop",
-  "version": "2026.12.09-beta.2",
-  "generatedAt": "2026-12-09T04:49:36.593Z",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.425Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 817821,
+  "packageBytes": 818691,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.6986,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Iseltwald panorama loop safety information",
       "url": "safety.json",
-      "bytes": 2130,
-      "sha256": "d7a5c7416181473b935dbbbae6f903615fbd8ce35558129d209506c25bd42127"
+      "bytes": 3000,
+      "sha256": "1874a3a25448e43d49ab73d261a3901079251055603cfa5d799c4b606abe7ce3"
     }
   ]
 }

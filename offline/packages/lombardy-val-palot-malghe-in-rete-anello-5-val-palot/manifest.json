@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-val-palot-malghe-in-rete-anello-5-val-palot",
   "name": "Malghe in Rete - Anello 5 - Val Palot",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:48.689Z",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.442Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 728722,
+  "packageBytes": 728702,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.76248,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malghe in Rete - Anello 5 - Val Palot safety information",
       "url": "safety.json",
-      "bytes": 1655,
-      "sha256": "49f510587c76434bd52726650252b6e00cbb2fd5a8918cc3d310925027205ae4"
+      "bytes": 1635,
+      "sha256": "e0e4bb94f3f690698f995b4c0ae72573192913c035be7165416076272cc42c4d"
     }
   ]
 }

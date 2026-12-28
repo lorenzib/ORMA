@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bavastri, where path 615 starts": "Bavastri, dove parte il sentiero 615",
   "A small village at the foot of a brown wooded hillside with terraces, in early spring": "Un piccolo paese ai piedi di un versante boscoso bruno con terrazzamenti, a inizio primavera",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Bavastri. Path 615 starts here: follow its red and white waymarks.": "Parti da Bavastri. Il sentiero 615 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Bavastri. Path 615 starts here: look for its waymark, a yellow line.": "Parti da Bavastri. Il sentiero 615 parte da qui: cerca il suo segnavia, una linea gialla.",
   "Follow the waymarks of path 615 to Passo del Colletto. Come back the same way.": "Segui i segnavia del sentiero 615 fino al Passo del Colletto. Torna per la stessa via.",
   "Path 615 waymarks from Bavastri; Passo del Colletto; back the same way.": "Segnavia del sentiero 615 da Bavastri; Passo del Colletto; ritorno per la stessa via.",
   "Bavastri on its hillside in early spring, seen from Propata": "Bavastri sul suo versante a inizio primavera, vista da Propata"
