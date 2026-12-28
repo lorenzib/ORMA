@@ -9314,6 +9314,23 @@
       }
     },
     {
+      "id": "assling-path-20-herol",
+      "approvedReviewId": "commons-assling-path-20-herol-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/assling-path-20-herol.jpg",
+        "heroImage": "images/trails/assling-path-20-herol.jpg",
+        "imageAlt": "A wide pale river with gravel banks flows below a wooded slope with a bare landslip",
+        "imageCredit": "The river Drava at Assling, down in the valley below path 20, in August",
+        "imageCreditText": "The river Drava at Assling, down in the valley below path 20, in August by Herzi Pinki",
+        "imageCreator": "Herzi Pinki",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Drau_in_Assling_02.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "assling-path-21-assling",
       "approvedReviewId": "commons-assling-path-21-assling-on-route",
       "approvedAt": "2026-12-24T19:00:00.000Z",
@@ -9685,6 +9702,40 @@
       }
     },
     {
+      "id": "bad-feilnbach-path-bf13-bf13",
+      "approvedReviewId": "commons-bad-feilnbach-path-bf13-bf13-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bad-feilnbach-path-bf13-bf13.jpg",
+        "heroImage": "images/trails/bad-feilnbach-path-bf13-bf13.jpg",
+        "imageAlt": "Tall green trees frame a view of a distant blue mountain, above a wooden bench",
+        "imageCredit": "View through the trees at the Malerwinkel, on the loop near Bad Feilnbach",
+        "imageCreditText": "View through the trees at the Malerwinkel, on the loop near Bad Feilnbach by Mirilailai",
+        "imageCreator": "Mirilailai",
+        "imageLicence": "CC BY-SA 3.0 de",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:BadFeilnbachMalerwinkel.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bad-feilnbach-path-leiblweg-zementwerk-litzldorf",
+      "approvedReviewId": "commons-bad-feilnbach-path-leiblweg-zementwerk-litzldorf-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bad-feilnbach-path-leiblweg-zementwerk-litzldorf.jpg",
+        "heroImage": "images/trails/bad-feilnbach-path-leiblweg-zementwerk-litzldorf.jpg",
+        "imageAlt": "A footbridge crosses a dry stream bed full of pale stones and fallen branches in a dark wood",
+        "imageCredit": "The stream bed on the Litzldorf side, near the Leiblweg, in October",
+        "imageCreditText": "The stream bed on the Litzldorf side, near the Leiblweg, in October by Mateus2019",
+        "imageCreator": "Mateus2019",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%93_Oberbayern_%E2%80%94_Lkr._RO_%E2%80%94_Gemeinde_Bad_Feilnbach_%E2%80%94_Litzldorf_%E2%80%94_Schittweinstra%C3%9Fe_35_(Br%C3%BCcke_beim_Wasserfall_vor_Feilnbach)_Mattes_2021.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "bad-hindelang-path-georgs-geowelt-forscherpfad",
       "approvedReviewId": "commons-bad-hindelang-path-georgs-geowelt-forscherpfad-on-route",
       "approvedAt": "2026-12-25T20:00:00.000Z",
@@ -9817,6 +9868,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=529537848226290",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bayrischzell-path-660b-wendelsteiner-almen",
+      "approvedReviewId": "commons-bayrischzell-path-660b-wendelsteiner-almen-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bayrischzell-path-660b-wendelsteiner-almen.jpg",
+        "heroImage": "images/trails/bayrischzell-path-660b-wendelsteiner-almen.jpg",
+        "imageAlt": "A valley with a green meadow floor lies between dark mountains, seen over spruces and a stony pasture",
+        "imageCredit": "The Leitzach valley and Bayrischzell from path 660b, in October",
+        "imageCreditText": "The Leitzach valley and Bayrischzell from path 660b, in October by Robot8A",
+        "imageCreator": "Robot8A",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bayrischzell-Wendelstein_hike_11_06_48_448000.jpeg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10202,6 +10270,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Trento-Pino_Prati_refuge_from_northeast.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "bischofswiesen-path-81-gotschenkopf",
+      "approvedReviewId": "commons-bischofswiesen-path-81-gotschenkopf-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bischofswiesen-path-81-gotschenkopf.jpg",
+        "heroImage": "images/trails/bischofswiesen-path-81-gotschenkopf.jpg",
+        "imageAlt": "A snowy rocky mountain rises above dark woods, a few houses and a brown meadow",
+        "imageCredit": "The Hoher Göll from Bischofswiesen, about 400 m from path 81, in December",
+        "imageCreditText": "The Hoher Göll from Bischofswiesen, about 400 m from path 81, in December by Nico1995fcb",
+        "imageCreator": "Nico1995fcb",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:G%C3%B6ll.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -10603,6 +10688,23 @@
         "imageLicence": "CC BY-SA 2.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Oberhalb_Brannenburg_(24846631352).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "brannenburg-path-br3-biberrundweg",
+      "approvedReviewId": "commons-brannenburg-path-br3-biberrundweg-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/brannenburg-path-br3-biberrundweg.jpg",
+        "heroImage": "images/trails/brannenburg-path-br3-biberrundweg.jpg",
+        "imageAlt": "Red and golden leaves frame a valley of meadows and woods below blue mountains",
+        "imageCredit": "Autumn view from the Biber, beside the loop",
+        "imageCreditText": "Autumn view from the Biber, beside the loop by Mostpatiently",
+        "imageCreator": "Mostpatiently",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_von_der_Biber.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -14785,6 +14887,23 @@
       }
     },
     {
+      "id": "eisenkappel-vellach-path-627-pasterksattel",
+      "approvedReviewId": "commons-eisenkappel-vellach-path-627-pasterksattel-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eisenkappel-vellach-path-627-pasterksattel.jpg",
+        "heroImage": "images/trails/eisenkappel-vellach-path-627-pasterksattel.jpg",
+        "imageAlt": "A wooden house stands on a green meadow below a wooded mountain with its top in warm evening light",
+        "imageCredit": "The Kärntner Storschitz from the Seebergsattel, where the walk starts, in September",
+        "imageCreditText": "The Kärntner Storschitz from the Seebergsattel, where the walk starts, in September by Ajznponar",
+        "imageCreator": "Ajznponar",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:East_face_of_Kaerntner_Storschitz_(Pristovski_Storzic),_view_from_Seebergsattel_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "eisenkappel-vellach-path-627-zingerc",
       "approvedReviewId": "commons-eisenkappel-vellach-path-627-zingerc-on-route",
       "approvedAt": "2026-12-24T13:30:00.000Z",
@@ -17553,6 +17672,23 @@
       }
     },
     {
+      "id": "fischbachau-path-661-bocksteinscharte",
+      "approvedReviewId": "commons-fischbachau-path-661-bocksteinscharte-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fischbachau-path-661-bocksteinscharte.jpg",
+        "heroImage": "images/trails/fischbachau-path-661-bocksteinscharte.jpg",
+        "imageAlt": "A wooden cross on a rock looks over golden slopes, woods and pale rocky summits",
+        "imageCredit": "View towards the Breitenstein from a summit cross close to path 661, in October",
+        "imageCreditText": "View towards the Breitenstein from a summit cross close to path 661, in October by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkenk%C3%B6pfl-Kirchwand-Schweinsberg-Breitenstein.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "fischbachau-path-665-breitenstein",
       "approvedReviewId": "commons-fischbachau-path-665-breitenstein-on-route",
       "approvedAt": "2026-12-25T20:00:00.000Z",
@@ -17566,6 +17702,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hubertush%C3%BCtte.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fischbachau-path-672-taferlmoos",
+      "approvedReviewId": "commons-fischbachau-path-672-taferlmoos-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fischbachau-path-672-taferlmoos.jpg",
+        "heroImage": "images/trails/fischbachau-path-672-taferlmoos.jpg",
+        "imageAlt": "A huge mossy boulder stands among thin trees on a floor of brown leaves",
+        "imageCredit": "The Fuchsstein, a large boulder about 120 m from path 672, in December",
+        "imageCreditText": "The Fuchsstein, a large boulder about 120 m from path 672, in December by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fuchsstein.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -17886,6 +18039,23 @@
           "name": "Foza",
           "metresFromLine": 478
         }
+      }
+    },
+    {
+      "id": "frasdorf-path-53-hofalm-runde",
+      "approvedReviewId": "commons-frasdorf-path-53-hofalm-runde-on-route",
+      "approvedAt": "2026-12-27T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/frasdorf-path-53-hofalm-runde.jpg",
+        "heroImage": "images/trails/frasdorf-path-53-hofalm-runde.jpg",
+        "imageAlt": "A shingled mountain lodge with green shutters stands behind a wooden terrace with deckchairs and a large boulder",
+        "imageCredit": "The Frasdorfer Hütte, close to path 53, in May",
+        "imageCreditText": "The Frasdorfer Hütte, close to path 53, in May by Geowogd",
+        "imageCreator": "Geowogd",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frasdorfer_H%C3%BCtte.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -19302,6 +19472,23 @@
       }
     },
     {
+      "id": "gmund-path-683a-neureuth",
+      "approvedReviewId": "commons-gmund-path-683a-neureuth-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gmund-path-683a-neureuth.jpg",
+        "heroImage": "images/trails/gmund-path-683a-neureuth.jpg",
+        "imageAlt": "Yellow birches and dark spruces on a meadow, with a lake and layers of blue mountains beyond",
+        "imageCredit": "The Tegernsee from the Neureuth, near the end of the walk, in October",
+        "imageCreditText": "The Tegernsee from the Neureuth, near the end of the walk, in October by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ausblick_auf_Tegernsee_von_der_Neureuth_Bild_6_2023-10-18.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "goldegg-path-3-hohenrundweg-um-goldegg",
       "approvedReviewId": "commons-goldegg-path-3-hohenrundweg-um-goldegg-on-route",
       "approvedAt": "2026-12-26T16:00:00.000Z",
@@ -19449,6 +19636,40 @@
         "imageLicence": "CC BY 3.0 de",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/de/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Summit_cross_of_the_%22Saukarkopf%22.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "gschnitz-path-50-obertal",
+      "approvedReviewId": "commons-gschnitz-path-50-obertal-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gschnitz-path-50-obertal.jpg",
+        "heroImage": "images/trails/gschnitz-path-50-obertal.jpg",
+        "imageAlt": "Farmhouses stand on a bright green meadow below a wooded slope and jagged grey peaks",
+        "imageCredit": "The rock walls above Gschnitz, beside path 50, in September",
+        "imageCreditText": "The rock walls above Gschnitz, beside path 50, in September by Piergiuliano Chesi",
+        "imageCreator": "Piergiuliano Chesi",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gschnitz_14.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "gschnitz-path-52-gschnitz",
+      "approvedReviewId": "commons-gschnitz-path-52-gschnitz-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gschnitz-path-52-gschnitz.jpg",
+        "heroImage": "images/trails/gschnitz-path-52-gschnitz.jpg",
+        "imageAlt": "Rocky peaks with patches of snow close a steep wooded valley under a clear blue sky",
+        "imageCredit": "View from near St. Magdalena towards the Muttenkopf, above path 52, in June",
+        "imageCreditText": "View from near St. Magdalena towards the Muttenkopf, above path 52, in June by Hermann Hammer",
+        "imageCreator": "Hermann Hammer",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_von_St._Magdalena_in_Richtung_Muttenkopf.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -23057,6 +23278,23 @@
       }
     },
     {
+      "id": "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm",
+      "approvedReviewId": "commons-hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm.jpg",
+        "heroImage": "images/trails/hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm.jpg",
+        "imageAlt": "A still green lake lies between steep slopes covered in dark firs",
+        "imageCredit": "The Hollersbach reservoir, where the trail starts, in June",
+        "imageCreditText": "The Hollersbach reservoir, where the trail starts, in June by Dguendel",
+        "imageCreator": "Dguendel",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hollersbach_im_Pinzgau,_die_Hollersbachtalsperre.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "huttenberg-path-g-geierkogel",
       "approvedReviewId": "commons-huttenberg-path-g-geierkogel-on-route",
       "approvedAt": "2026-12-24T13:30:00.000Z",
@@ -23189,6 +23427,40 @@
       }
     },
     {
+      "id": "innsbruck-path-5-angeletal",
+      "approvedReviewId": "commons-innsbruck-path-5-angeletal-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/innsbruck-path-5-angeletal.jpg",
+        "heroImage": "images/trails/innsbruck-path-5-angeletal.jpg",
+        "imageAlt": "A small wooden shrine hangs on a tall spruce in an open green forest",
+        "imageCredit": "A wayside shrine on a tree by the forest path near the Mentlberg, beside path 5",
+        "imageCreditText": "A wayside shrine on a tree by the forest path near the Mentlberg, beside path 5 by Neo7sol",
+        "imageCreator": "Neo7sol",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bildstock_Mentlberg2.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "innsbruck-path-amarellersteig-florianibrunnen",
+      "approvedReviewId": "commons-innsbruck-path-amarellersteig-florianibrunnen-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/innsbruck-path-amarellersteig-florianibrunnen.jpg",
+        "heroImage": "images/trails/innsbruck-path-amarellersteig-florianibrunnen.jpg",
+        "imageAlt": "A narrow earth path runs along a steep slope through spruces and fresh green leaves",
+        "imageCredit": "The Knappensteig in the woods above Mühlau, close to the Amarellersteig, in May",
+        "imageCreditText": "The Knappensteig in the woods above Mühlau, close to the Amarellersteig, in May by Leonhard Lenz",
+        "imageCreator": "Leonhard Lenz",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Knappensteig_Innsbruck-M%C3%BChlau_2026-05-08_04.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "interlaken-axalp-woodcarvers-trail",
       "approvedReviewId": "commons-interlaken-axalp-woodcarvers-trail-on-route",
       "approvedAt": "2026-12-03T12:00:00.000Z",
@@ -23303,6 +23575,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "inzell-path-moorerlebnispfad-moor-erlebnis-pfad",
+      "approvedReviewId": "commons-inzell-path-moorerlebnispfad-moor-erlebnis-pfad-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/inzell-path-moorerlebnispfad-moor-erlebnis-pfad.jpg",
+        "heroImage": "images/trails/inzell-path-moorerlebnispfad-moor-erlebnis-pfad.jpg",
+        "imageAlt": "A broad mountain with a pale rock scar rises above woods and green meadows under grey clouds",
+        "imageCredit": "The Rauschberg seen from Inzell, near the moor trail",
+        "imageCreditText": "The Rauschberg seen from Inzell, near the moor trail by Schtone",
+        "imageCreator": "Schtone",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rauschberg_from_Inzell.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -26762,6 +27051,23 @@
       }
     },
     {
+      "id": "kals-am-grossglockner-path-714-glorerhutte",
+      "approvedReviewId": "commons-kals-am-grossglockner-path-714-glorerhutte-on-route",
+      "approvedAt": "2026-12-28T00:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kals-am-grossglockner-path-714-glorerhutte.jpg",
+        "heroImage": "images/trails/kals-am-grossglockner-path-714-glorerhutte.jpg",
+        "imageAlt": "Two old farm buildings stand in a tall meadow, with steep cliffs on both sides and a snowy pointed peak behind",
+        "imageCredit": "Huteralm and the Großglockner, about 145 m from the start of the path, in July",
+        "imageCreditText": "Huteralm and the Großglockner, about 145 m from the start of the path, in July by Michael Kranewitter",
+        "imageCreator": "Michael Kranewitter",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kals_am_Gro%C3%9Fglockner_-_Huteralm_g.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "kartitsch-path-463-oberer-stuckensee",
       "approvedReviewId": "commons-kartitsch-path-463-oberer-stuckensee-on-route",
       "approvedAt": "2026-12-24T19:00:00.000Z",
@@ -26994,6 +27300,40 @@
         "imageLicence": "CC BY-SA 3.0 at",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Leiternkammerklamm-0399.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "krimml-path-16-hochkrimml",
+      "approvedReviewId": "commons-krimml-path-16-hochkrimml-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/krimml-path-16-hochkrimml.jpg",
+        "heroImage": "images/trails/krimml-path-16-hochkrimml.jpg",
+        "imageAlt": "Snow lies deep on a hut roof and on firs, with a white mountain in the first sun behind",
+        "imageCredit": "Hochkrimml at sunrise, close to the end of path 16, in February",
+        "imageCreditText": "Hochkrimml at sunrise, close to the end of path 16, in February by Hans Hagenaars",
+        "imageCreator": "Hans Hagenaars",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hochkrimml_at_sunrise_-_panoramio_-_Hans_Hagenaars.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "krimml-path-wasserfallweg-oberer-krimmler-wasserfall",
+      "approvedReviewId": "commons-krimml-path-wasserfallweg-oberer-krimmler-wasserfall-on-route",
+      "approvedAt": "2026-12-28T00:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/krimml-path-wasserfallweg-oberer-krimmler-wasserfall.jpg",
+        "heroImage": "images/trails/krimml-path-wasserfallweg-oberer-krimmler-wasserfall.jpg",
+        "imageAlt": "White water drops over a rocky step on the right, beside a steep hill covered with dark firs",
+        "imageCredit": "One of the Krimml waterfalls seen from the path, in June",
+        "imageCreditText": "One of the Krimml waterfalls seen from the path, in June by Dguendel",
+        "imageCreator": "Dguendel",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Krimml,_der_Wasserfall,_Bild_13.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -27381,6 +27721,23 @@
         "imageLicenceUrl": null,
         "imageSourcePage": null,
         "imageSourceType": "moderator-upload"
+      }
+    },
+    {
+      "id": "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee",
+      "approvedReviewId": "commons-langenfeld-path-geolehrpfadwinkelberg-winkelbergsee-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/langenfeld-path-geolehrpfadwinkelberg-winkelbergsee.jpg",
+        "heroImage": "images/trails/langenfeld-path-geolehrpfadwinkelberg-winkelbergsee.jpg",
+        "imageAlt": "A small white open chapel with a pointed roof stands on a meadow at the edge of a wood",
+        "imageCredit": "The Kraftfahrerkapelle at Winklen, close to the trail, in June",
+        "imageCreditText": "The Kraftfahrerkapelle at Winklen, close to the trail, in June by Ailura",
+        "imageCreator": "Ailura",
+        "imageLicence": "CC BY-SA 3.0 at",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wiki_takes_Nordtiroler_Oberland_20150604_Kraftfahrerkapelle_6565.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -27803,6 +28160,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=2110451526399815",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lenggries-path-473-brauneck",
+      "approvedReviewId": "commons-lenggries-path-473-brauneck-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lenggries-path-473-brauneck.jpg",
+        "heroImage": "images/trails/lenggries-path-473-brauneck.jpg",
+        "imageAlt": "Two wooded rocky hills rise behind bare trees and a sunny meadow under a deep blue sky",
+        "imageCredit": "The Waxenstein and the Brunnstein from the meadows below the Brauneck, beside path 473",
+        "imageCreditText": "The Waxenstein and the Brunnstein from the meadows below the Brauneck, beside path 473 by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Waxenstein_and_Brunnstein.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -45051,6 +45425,23 @@
       }
     },
     {
+      "id": "mittenwald-path-830-hoher-kranzberg",
+      "approvedReviewId": "commons-mittenwald-path-830-hoher-kranzberg-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mittenwald-path-830-hoher-kranzberg.jpg",
+        "heroImage": "images/trails/mittenwald-path-830-hoher-kranzberg.jpg",
+        "imageAlt": "A white inn and wooden barns stand on a mountain meadow with gravel paths, below a grey rocky range",
+        "imageCredit": "The Sankt Anton inn on the Kranzberg, with the Karwendel behind, beside path 830",
+        "imageCreditText": "The Sankt Anton inn on the Kranzberg, with the Karwendel behind, beside path 830 by Tiia Monto",
+        "imageCreator": "Tiia Monto",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sankt_Anton.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "mm-91036",
       "approvedReviewId": "orma-route-map-mm-91036",
       "approvedAt": "2026-12-16T18:00:00.000Z",
@@ -45528,6 +45919,57 @@
       }
     },
     {
+      "id": "nussdorf-am-inn-path-12-deindlhutte",
+      "approvedReviewId": "commons-nussdorf-am-inn-path-12-deindlhutte-on-route",
+      "approvedAt": "2026-12-27T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/nussdorf-am-inn-path-12-deindlhutte.jpg",
+        "heroImage": "images/trails/nussdorf-am-inn-path-12-deindlhutte.jpg",
+        "imageAlt": "Clear blue-green water lies behind a curved stone dam with a small wooden hut, among fresh green trees",
+        "imageCredit": "The reservoir on the Fluderbach at Duft, beside path 12, in May",
+        "imageCreditText": "The reservoir on the Fluderbach at Duft, beside path 12, in May by Mattes",
+        "imageCreator": "Mattes",
+        "imageLicence": "CC BY-SA 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%94_Oberbayern_%E2%80%94_Landkreis_Rosenheim_%E2%80%94_Gemeinde_Samerberg_%E2%80%94_Duft_1_(Stauwehr)_%E2%80%94_2025-05-02_Mattes.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "nussdorf-am-inn-path-215b-trockenbachtal",
+      "approvedReviewId": "commons-nussdorf-am-inn-path-215b-trockenbachtal-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/nussdorf-am-inn-path-215b-trockenbachtal.jpg",
+        "heroImage": "images/trails/nussdorf-am-inn-path-215b-trockenbachtal.jpg",
+        "imageAlt": "A low hut with stone walls and a terrace stands on a green meadow under a blue sky",
+        "imageCredit": "The Wagneralm below the Feichteck, close to path 215b, in May",
+        "imageCreditText": "The Wagneralm below the Feichteck, close to path 215b, in May by Sturmel",
+        "imageCreator": "Sturmel",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Wagneralm,_Hochries,_Nordwest-Ansicht.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "nussdorf-am-inn-path-223a-daffnerwald-almen",
+      "approvedReviewId": "commons-nussdorf-am-inn-path-223a-daffnerwald-almen-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/nussdorf-am-inn-path-223a-daffnerwald-almen.jpg",
+        "heroImage": "images/trails/nussdorf-am-inn-path-223a-daffnerwald-almen.jpg",
+        "imageAlt": "White huts with red roofs stand on a bright green hilltop meadow under low cloud",
+        "imageCredit": "The Deindlalm and the Daffnerwaldalm, where path 223a ends, in April",
+        "imageCreditText": "The Deindlalm and the Daffnerwaldalm, where path 223a ends, in April by Wasquewhat",
+        "imageCreator": "Wasquewhat",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Deindlalm_und_Daffnerwaldalm.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "nussdorf-debant-path-lienzer-hutte",
       "approvedReviewId": "commons-nussdorf-debant-path-lienzer-hutte-on-route",
       "approvedAt": "2026-12-24T19:00:00.000Z",
@@ -45609,6 +46051,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_K%C3%B6nigsweg_in_der_Nagelfluhkette_%C3%BCber_Oberstdorf_auf_Allg%C3%A4uer_Hochalpen.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "obsteig-path-813-marienbergjoch",
+      "approvedReviewId": "commons-obsteig-path-813-marienbergjoch-on-route",
+      "approvedAt": "2026-12-27T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/obsteig-path-813-marienbergjoch.jpg",
+        "heroImage": "images/trails/obsteig-path-813-marienbergjoch.jpg",
+        "imageAlt": "Snowy mountains rise behind a white valley and dark firs under a deep blue sky",
+        "imageCredit": "The view from the Marienberg towards Lermoos, about 420 m from path 813, in January",
+        "imageCreditText": "The view from the Marienberg towards Lermoos, about 420 m from path 813, in January by Wolfgang Wimmer",
+        "imageCreator": "Wolfgang Wimmer",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_vom_Marienberg_nach_Lermoos_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -65030,6 +65489,23 @@
       }
     },
     {
+      "id": "pill-path-316-kellerjochhutte",
+      "approvedReviewId": "commons-pill-path-316-kellerjochhutte-on-route",
+      "approvedAt": "2026-12-27T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pill-path-316-kellerjochhutte.jpg",
+        "heroImage": "images/trails/pill-path-316-kellerjochhutte.jpg",
+        "imageAlt": "A narrow stony path climbs a green ridge to a small wooden chapel on the summit",
+        "imageCredit": "The chapel on top of the Kellerjoch, about 400 m from the Kellerjochhütte, in August",
+        "imageCreditText": "The chapel on top of the Kellerjoch, about 400 m from the Kellerjochhütte, in August by Haneburger",
+        "imageCreator": "Haneburger",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kellerjoch_mit_Gipfelkapelle.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "pine-bedollo-cros-del-cuc",
       "approvedReviewId": "commons-pine-bedollo-cros-del-cuc-on-route",
       "approvedAt": "2026-12-26T12:00:00.000Z",
@@ -71836,6 +72312,40 @@
       }
     },
     {
+      "id": "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad",
+      "approvedReviewId": "commons-ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad.jpg",
+        "heroImage": "images/trails/ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad.jpg",
+        "imageAlt": "A gravel track winds between wooden huts on a green stony pasture below a wooded mountain side",
+        "imageCredit": "The Mordau-Alm on the Almerlebnispfad, in June",
+        "imageCreditText": "The Mordau-Alm on the Almerlebnispfad, in June by RRH~dewiki",
+        "imageCreator": "RRH~dewiki",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mordaualm.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald",
+      "approvedReviewId": "commons-ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald.jpg",
+        "heroImage": "images/trails/ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald.jpg",
+        "imageAlt": "A clear white stream runs between mossy boulders and fresh green trees",
+        "imageCredit": "The stream in the Zauberwald, beside the trail, in May",
+        "imageCreditText": "The stream in the Zauberwald, beside the trail, in May by Ekki3",
+        "imageCreator": "Ekki3",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:21_Zauberwald.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "rauris-bucheben-steinalm-feldereralm",
       "approvedReviewId": "commons-rauris-bucheben-steinalm-feldereralm-on-route",
       "approvedAt": "2026-12-22T12:00:00.000Z",
@@ -71995,6 +72505,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "reutte-path-5-fort-claudia",
+      "approvedReviewId": "commons-reutte-path-5-fort-claudia-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/reutte-path-5-fort-claudia.jpg",
+        "heroImage": "images/trails/reutte-path-5-fort-claudia.jpg",
+        "imageAlt": "Grey castle ruins stand on a wooded hill in front of snowy rocky mountains",
+        "imageCredit": "The Ehrenberg castle ruins above Reutte, seen from beside path 5, in April",
+        "imageCreditText": "The Ehrenberg castle ruins above Reutte, seen from beside path 5, in April by Richard Mayer",
+        "imageCreator": "Richard Mayer",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Reutte,_Austria_-_panoramio_(6).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -72772,6 +73299,23 @@
       }
     },
     {
+      "id": "samerberg-path-74-schwarzer-see",
+      "approvedReviewId": "commons-samerberg-path-74-schwarzer-see-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/samerberg-path-74-schwarzer-see.jpg",
+        "heroImage": "images/trails/samerberg-path-74-schwarzer-see.jpg",
+        "imageAlt": "A wide green meadow lies below a dark wooded slope with pale rock towers",
+        "imageCredit": "The Kräuterwiese, beside path 74, in September",
+        "imageCreditText": "The Kräuterwiese, beside path 74, in September by Karsten Ratzke",
+        "imageCreator": "Karsten Ratzke",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Frasdorf,_Kr%C3%A4uterwiese_(A).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "san-benedetto-in-perillis-osmcai-575-colle-acquare",
       "approvedReviewId": "commons-san-benedetto-in-perillis-osmcai-575-colle-acquare-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -72985,6 +73529,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:St._Gilgen_-_Nordwestansicht_des_Wolfgangsees.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "sankt-michael-im-lungau-path-98-aineck-rundweg",
+      "approvedReviewId": "commons-sankt-michael-im-lungau-path-98-aineck-rundweg-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sankt-michael-im-lungau-path-98-aineck-rundweg.jpg",
+        "heroImage": "images/trails/sankt-michael-im-lungau-path-98-aineck-rundweg.jpg",
+        "imageAlt": "Cows graze on a golden slope, with a village and layers of mountains below white clouds",
+        "imageCredit": "The Katschberg pass and the Tschaneck from the Aineck, beside path 98, in September",
+        "imageCreditText": "The Katschberg pass and the Tschaneck from the Aineck, beside path 98, in September by Fl.schmitt",
+        "imageCreator": "Fl.schmitt",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Katschberg_Tschaneck_Muhrtal.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -77178,6 +77739,40 @@
       }
     },
     {
+      "id": "schliersee-path-649-valepp",
+      "approvedReviewId": "commons-schliersee-path-649-valepp-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schliersee-path-649-valepp.jpg",
+        "heroImage": "images/trails/schliersee-path-649-valepp.jpg",
+        "imageAlt": "A small stream tumbles over stones between tall green plants and pink willowherb",
+        "imageCredit": "The Haushammer Bach beside the walk, in July",
+        "imageCreditText": "The Haushammer Bach beside the walk, in July by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Haushammer_Bach_vom_Bockerlbahn-Weg_aus_Bild_1_2025-07-19.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg",
+      "approvedReviewId": "commons-schliersee-path-valepperalmenrundweg-valepper-almen-rundweg-on-route",
+      "approvedAt": "2026-12-26T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/schliersee-path-valepperalmenrundweg-valepper-almen-rundweg.jpg",
+        "heroImage": "images/trails/schliersee-path-valepperalmenrundweg-valepper-almen-rundweg.jpg",
+        "imageAlt": "A green wet meadow with small trees and a pond, with alpine huts and wooded slopes behind",
+        "imageCredit": "The meadows of the Valepp alms from the loop, south of the Spitzingsee, in July",
+        "imageCreditText": "The meadows of the Valepp alms from the loop, south of the Spitzingsee, in July by Strubbl",
+        "imageCreator": "Strubbl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Blick_von_Valepper_Stra%C3%9Fe_auf_Albert-Link-H%C3%BCtte_und_Bucherh%C3%BCtte_2025-07-19.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "schmirn-path-64-schmirner-berg",
       "approvedReviewId": "commons-schmirn-path-64-schmirner-berg-on-route",
       "approvedAt": "2026-12-24T19:00:00.000Z",
@@ -78000,6 +78595,23 @@
       }
     },
     {
+      "id": "sillian-path-471-zubringer-pechplatz",
+      "approvedReviewId": "commons-sillian-path-471-zubringer-pechplatz-on-route",
+      "approvedAt": "2026-12-26T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sillian-path-471-zubringer-pechplatz.jpg",
+        "heroImage": "images/trails/sillian-path-471-zubringer-pechplatz.jpg",
+        "imageAlt": "A village with a church lies in a broad green valley between wooded mountains",
+        "imageCredit": "View over Sillian and the Hochpustertal, near the start of path 471, in July",
+        "imageCreditText": "View over Sillian and the Hochpustertal, near the start of path 471, in July by Aqalexor",
+        "imageCreator": "Aqalexor",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:V%C3%BDhled_na_Sillian.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "smarano-passeggiata-della-merlonga",
       "approvedReviewId": "commons-smarano-passeggiata-della-merlonga-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -78151,6 +78763,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:K%C3%BChe_mit_Unterer_Firstalm_vom_Wanderweg_W21_beim_Firstgraben_aus_2023-05-28.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "st-jakob-im-rosental-path-679-rossalm",
+      "approvedReviewId": "commons-st-jakob-im-rosental-path-679-rossalm-on-route",
+      "approvedAt": "2026-12-27T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/st-jakob-im-rosental-path-679-rossalm.jpg",
+        "heroImage": "images/trails/st-jakob-im-rosental-path-679-rossalm.jpg",
+        "imageAlt": "Two small wooden huts stand at the edge of a flowering meadow, in front of tall dark firs",
+        "imageCredit": "The hut on the Rossalm, where the walk turns back, in July",
+        "imageCreditText": "The hut on the Rossalm, where the walk turns back, in July by Herzi Pinki",
+        "imageCreator": "Herzi Pinki",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%BCtte_ober_der_Arichwand,_Rossalm.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -83805,6 +84434,23 @@
       }
     },
     {
+      "id": "umhausen-path-frischmannhuette-schartle",
+      "approvedReviewId": "commons-umhausen-path-frischmannhuette-schartle-on-route",
+      "approvedAt": "2026-12-28T00:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/umhausen-path-frischmannhuette-schartle.jpg",
+        "heroImage": "images/trails/umhausen-path-frischmannhuette-schartle.jpg",
+        "imageAlt": "Tall lichen-covered boulders and small pines frame a rocky mountain with a patch of snow, under a blue sky with clouds",
+        "imageCredit": "The view from Schartle to the Fundusfeiler, in August",
+        "imageCreditText": "The view from Schartle to the Fundusfeiler, in August by FkMohr",
+        "imageCreator": "FkMohr",
+        "imageLicence": "CC BY-SA 3.0 de",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:FundusfeilerO.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "unterengadin-guarda-ardez-hike-between-two-engadin-villages",
       "approvedReviewId": "commons-unterengadin-guarda-ardez-hike-between-two-engadin-villages-on-route",
       "approvedAt": "2026-11-04T12:00:00.000Z",
@@ -83937,6 +84583,23 @@
         "imageLicence": "CC BY-SA 3.0 AT",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Kapelle_hl_Josef_Untertilliach_03.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "uttendorf-path-zirbenweg-tauernmoos",
+      "approvedReviewId": "commons-uttendorf-path-zirbenweg-tauernmoos-on-route",
+      "approvedAt": "2026-12-27T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/uttendorf-path-zirbenweg-tauernmoos.jpg",
+        "heroImage": "images/trails/uttendorf-path-zirbenweg-tauernmoos.jpg",
+        "imageAlt": "A cable runs down over dark firs to a valley floor with buildings and a small green lake",
+        "imageCredit": "Enzingerboden from the cable car, about 110 m from the Zirbenweg, in September",
+        "imageCreditText": "Enzingerboden from the cable car, about 110 m from the Zirbenweg, in September by Bybbisch94, Christian Gebhardt",
+        "imageCreator": "Bybbisch94, Christian Gebhardt",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210902.Wei%C3%9Fsee-Gletscherwelt.-083.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -87541,6 +88204,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Oberau_Wildsch%C3%B6nau.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "wildschonau-path-21-markbachjoch",
+      "approvedReviewId": "commons-wildschonau-path-21-markbachjoch-on-route",
+      "approvedAt": "2026-12-27T23:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildschonau-path-21-markbachjoch.jpg",
+        "heroImage": "images/trails/wildschonau-path-21-markbachjoch.jpg",
+        "imageAlt": "Dark wooded hills rise out of low golden cloud under a yellow and blue sky",
+        "imageCredit": "Sunrise from the Rübezahlhütte, about 160 m from path 21",
+        "imageCreditText": "Sunrise from the Rübezahlhütte, about 160 m from path 21 by Marc Bewersdorff",
+        "imageCreator": "Marc Bewersdorff",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%BCbezahlh%C3%BCtte_(169571837).jpeg",
         "imageSourceType": "licensed-source"
       }
     },

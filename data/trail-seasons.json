@@ -7482,6 +7482,18 @@
         "highPoint": 1937
       }
     },
+    "assling-path-20-herol": {
+      "highPoint": 1152,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1152
+      }
+    },
     "assling-path-21-assling": {
       "highPoint": 1098,
       "snow": {
@@ -7814,6 +7826,30 @@
         "highPoint": 1502
       }
     },
+    "bad-feilnbach-path-bf13-bf13": {
+      "highPoint": 669,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 669
+      }
+    },
+    "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+      "highPoint": 672,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 672
+      }
+    },
     "bad-hindelang-path-georgs-geowelt-forscherpfad": {
       "highPoint": 1139,
       "snow": {
@@ -7919,6 +7955,18 @@
           "url": "https://www.outdooractive.com/de/r/1370692",
           "accessedAt": "2026-12-04"
         }
+      }
+    },
+    "bayrischzell-path-660b-wendelsteiner-almen": {
+      "highPoint": 1419,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1419
       }
     },
     "bayrischzell-path-660c-bergcafe-siglhof": {
@@ -8278,6 +8326,26 @@
         "highPoint": 1066
       }
     },
+    "bischofswiesen-path-81-gotschenkopf": {
+      "highPoint": 1286,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Gemeinde Bischofswiesen",
+          "url": "https://gemeinde.bischofswiesen.de/rathaus-buergerservice/service/satzungen-und-verordnungen/Stichwort/oeffentliche-sicherheit-und-ordnung-baurecht",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "bisegna-osmcai-w5-vicenna": {
       "highPoint": 1389,
       "snow": {
@@ -8578,6 +8646,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 800
+      }
+    },
+    "brannenburg-path-br3-biberrundweg": {
+      "highPoint": 517,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 517
       }
     },
     "breggia-gole-castel-san-pietro-morbio": {
@@ -12204,6 +12284,18 @@
         "highPoint": 845
       }
     },
+    "eisenkappel-vellach-path-627-pasterksattel": {
+      "highPoint": 1414,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1414
+      }
+    },
     "eisenkappel-vellach-path-627-zingerc": {
       "highPoint": 1354,
       "snow": {
@@ -14815,6 +14907,18 @@
         }
       }
     },
+    "fischbachau-path-661-bocksteinscharte": {
+      "highPoint": 1570,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1570
+      }
+    },
     "fischbachau-path-665-breitenstein": {
       "highPoint": 1582,
       "snow": {
@@ -14825,6 +14929,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1582
+      }
+    },
+    "fischbachau-path-672-taferlmoos": {
+      "highPoint": 1090,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1090
       }
     },
     "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
@@ -15067,6 +15183,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1772
+      }
+    },
+    "frasdorf-path-53-hofalm-runde": {
+      "highPoint": 973,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 973
       }
     },
     "fregona-osmcai-982a-passo-crosetta": {
@@ -16357,6 +16485,18 @@
         "highPoint": 1242
       }
     },
+    "gmund-path-683a-neureuth": {
+      "highPoint": 1254,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1254
+      }
+    },
     "goldegg-path-3-hohenrundweg-um-goldegg": {
       "highPoint": 935,
       "snow": {
@@ -16489,6 +16629,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 1811
+      }
+    },
+    "gschnitz-path-50-obertal": {
+      "highPoint": 1300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1300
+      }
+    },
+    "gschnitz-path-52-gschnitz": {
+      "highPoint": 1455,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1455
       }
     },
     "guarcino-osmcai-603-campocatino": {
@@ -19538,6 +19702,24 @@
         "highPoint": 661
       }
     },
+    "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+      "highPoint": 1083,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Gemeinde Hollersbach",
+          "url": "https://www.hollersbach.at/Buergerservice/Informationen/Verordnungen",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "huttenberg-path-g-geierkogel": {
       "highPoint": 1905,
       "snow": {
@@ -19639,6 +19821,30 @@
         "highPoint": 999
       }
     },
+    "innsbruck-path-5-angeletal": {
+      "highPoint": 836,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 836
+      }
+    },
+    "innsbruck-path-amarellersteig-florianibrunnen": {
+      "highPoint": 953,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 953
+      }
+    },
     "interlaken-axalp-woodcarvers-trail": {
       "highPoint": 1606,
       "snow": {
@@ -19726,6 +19932,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1848
+      }
+    },
+    "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+      "highPoint": 700,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 700
       }
     },
     "iseo-sarnico-croce-predore": {
@@ -22328,6 +22546,21 @@
         "highPoint": 657
       }
     },
+    "kals-am-grossglockner-path-714-glorerhutte": {
+      "highPoint": 2653,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "hoehenrausch.de",
+          "url": "https://www.hoehenrausch.de/huetten/glorerhuette/",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "kartitsch-path-463-oberer-stuckensee": {
       "highPoint": 2039,
       "snow": {
@@ -22549,6 +22782,38 @@
           "label": "Ferienregion Nationalpark Hohe Tauern, Krimml: Wanderung auf den Plattenkogel (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/803749853",
           "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "krimml-path-16-hochkrimml": {
+      "highPoint": 1640,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1640
+      }
+    },
+    "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+      "highPoint": 1469,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Krimmler Wasserfälle",
+          "url": "https://wasserfaelle-krimml.at/images/downloads/prospekte/wasserfallweg_2026_ansicht.pdf",
+          "accessedAt": "2026-12-28"
         }
       }
     },
@@ -22940,6 +23205,18 @@
         "highPoint": 1935
       }
     },
+    "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+      "highPoint": 1279,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1279
+      }
+    },
     "lanzo-anello-mulino-turcin": {
       "highPoint": 749,
       "recommended": {
@@ -23272,6 +23549,18 @@
           "url": "https://www.outdooractive.com/it/r/813081575",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "lenggries-path-473-brauneck": {
+      "highPoint": 1479,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1479
       }
     },
     "leonessa-osmcai-425-prato-dei-sassi": {
@@ -36132,6 +36421,18 @@
         "highPoint": 2289
       }
     },
+    "mittenwald-path-830-hoher-kranzberg": {
+      "highPoint": 1375,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1375
+      }
+    },
     "mm-91036": {
       "highPoint": 1974,
       "snow": {
@@ -36501,6 +36802,42 @@
         "highPoint": 1166
       }
     },
+    "nussdorf-am-inn-path-12-deindlhutte": {
+      "highPoint": 1060,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1060
+      }
+    },
+    "nussdorf-am-inn-path-215b-trockenbachtal": {
+      "highPoint": 1042,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1042
+      }
+    },
+    "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+      "highPoint": 1060,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1060
+      }
+    },
     "nussdorf-debant-path-lienzer-hutte": {
       "highPoint": 1971,
       "snow": {
@@ -36573,6 +36910,24 @@
         ],
         "likelihood": "likely",
         "highPoint": 1652
+      }
+    },
+    "obsteig-path-813-marienbergjoch": {
+      "highPoint": 1810,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Innsbruck Tourismus",
+          "url": "https://www.tyrol.com/activities/sport/hiking/hiking-tours/arzkasten-marienbergalm-mountain-hut",
+          "accessedAt": "2026-12-28"
+        }
       }
     },
     "obwalden-haldimattstock": {
@@ -52381,6 +52736,23 @@
         "highPoint": 1207
       }
     },
+    "pill-path-316-kellerjochhutte": {
+      "highPoint": 2192,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "karwendel-urlaub.de",
+          "url": "https://www.karwendel-urlaub.de/reisefuehrer/inntal/schwaz/pill/mautstrasse-loas/",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "pine-bedollo-cros-del-cuc": {
       "highPoint": 1511,
       "snow": {
@@ -57549,6 +57921,30 @@
         "highPoint": 1019
       }
     },
+    "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+      "highPoint": 1529,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1529
+      }
+    },
+    "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+      "highPoint": 811,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 811
+      }
+    },
     "rauris-bucheben-steinalm-feldereralm": {
       "highPoint": 1673,
       "recommended": {
@@ -57695,6 +58091,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1180
+      }
+    },
+    "reutte-path-5-fort-claudia": {
+      "highPoint": 1098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1098
       }
     },
     "revine-lago-osmcai-1032-pian-de-le-femene": {
@@ -58356,6 +58764,18 @@
         "highPoint": 1546
       }
     },
+    "samerberg-path-74-schwarzer-see": {
+      "highPoint": 919,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 919
+      }
+    },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
       "highPoint": 1135,
       "snow": {
@@ -58533,6 +58953,22 @@
         ],
         "likelihood": "occasional",
         "highPoint": 798
+      }
+    },
+    "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+      "highPoint": 2204,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2204
       }
     },
     "sankt-paul-im-lavanttal-path-335-eis": {
@@ -61818,6 +62254,30 @@
         "highPoint": 1551
       }
     },
+    "schliersee-path-649-valepp": {
+      "highPoint": 1100,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1100
+      }
+    },
+    "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+      "highPoint": 1107,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1107
+      }
+    },
     "schmirn-path-64-schmirner-berg": {
       "highPoint": 1672,
       "snow": {
@@ -62605,6 +63065,20 @@
         }
       }
     },
+    "sillian-path-471-zubringer-pechplatz": {
+      "highPoint": 1730,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1730
+      }
+    },
     "smarano-passeggiata-della-merlonga": {
       "highPoint": 1111,
       "recommended": {
@@ -62735,6 +63209,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1499
+      }
+    },
+    "st-jakob-im-rosental-path-679-rossalm": {
+      "highPoint": 1080,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1080
       }
     },
     "steinegg-kreuzweg": {
@@ -67193,6 +67679,21 @@
         "highPoint": 433
       }
     },
+    "umhausen-path-frischmannhuette-schartle": {
+      "highPoint": 2075,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Bergwelten",
+          "url": "https://www.bergwelten.com/h/frischmannhuette",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "highPoint": 1705,
       "recommended": {
@@ -67331,6 +67832,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 1943
+      }
+    },
+    "uttendorf-path-zirbenweg-tauernmoos": {
+      "highPoint": 2065,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2065
       }
     },
     "val-borbera-monte-giarolo": {
@@ -70752,6 +71269,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1478
+      }
+    },
+    "wildschonau-path-21-markbachjoch": {
+      "highPoint": 1459,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1459
       }
     },
     "winter-carezza-baita-haeusler-sam": {

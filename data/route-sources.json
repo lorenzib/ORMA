@@ -42041,6 +42041,326 @@
       "quote": "OpenStreetMap hiking route 19714646 · name Arosa-Ochsenalp Rundtour · from Arosa, Bahnhof · to Arosa, Bahnhof · operator Wanderland Schweiz",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "bad-feilnbach-path-leiblweg-zementwerk-litzldorf": {
+      "url": "https://www.openstreetmap.org/relation/1844566",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Jenbachtal – Zementwerk Litzldorf",
+      "quote": "Gemeinde Bad Feilnbach · Weg Leiblweg · Leiblweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "lenggries-path-473-brauneck": {
+      "url": "https://www.openstreetmap.org/relation/19967908",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wegscheid – Brauneck",
+      "quote": "Deutscher Alpenverein · Weg 473 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "fischbachau-path-661-bocksteinscharte": {
+      "url": "https://www.openstreetmap.org/relation/20018299",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Birkenstein – Bocksteinscharte",
+      "quote": "Gemeinde Fischbachau; Gemeinde Bayrischzell · Weg 661 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-lehrpfadzauberwald-lehrpfad-zauberwald": {
+      "url": "https://www.openstreetmap.org/relation/3186269",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hintersee",
+      "quote": "Gemeinde Ramsau · Weg Lehrpfad Zauberwald · Lehrpfad Zauberwald",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "mittenwald-path-830-hoher-kranzberg": {
+      "url": "https://www.openstreetmap.org/relation/3928909",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mittenwald – Hoher Kranzberg",
+      "quote": "Deutscher Alpenverein Sektion Mittenwald · Weg 830 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "bad-feilnbach-path-bf13-bf13": {
+      "url": "https://www.openstreetmap.org/relation/3932228",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Jenbachparadies",
+      "quote": "Gemeinde Bad Feilnbach · Weg BF13 · BF13",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "gmund-path-683a-neureuth": {
+      "url": "https://www.openstreetmap.org/relation/6250517",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oed – Neureuth",
+      "quote": "Gemeinde Gmund · Weg 683a ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "brannenburg-path-br3-biberrundweg": {
+      "url": "https://www.openstreetmap.org/relation/6417262",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Brannenburg",
+      "quote": "Gemeinde Brannenburg · Weg BR3 · Biberrundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "schliersee-path-649-valepp": {
+      "url": "https://www.openstreetmap.org/relation/9378947",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Spitzingsee – Valepp",
+      "quote": "Markt Schliersee · Weg 649 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "inzell-path-moorerlebnispfad-moor-erlebnis-pfad": {
+      "url": "https://www.openstreetmap.org/relation/15436756",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schwarzberg",
+      "quote": "Gemeinde Inzell · Weg Moor-Erlebnis-Pfad · Moor-Erlebnis-Pfad",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "bayrischzell-path-660b-wendelsteiner-almen": {
+      "url": "https://www.openstreetmap.org/relation/3405699",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bayrischzell – Wendelsteiner Almen",
+      "quote": "Gemeinde Bayrischzell · Weg 660b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-almerlebnispfad-almerlebnispfad": {
+      "url": "https://www.openstreetmap.org/relation/3972098",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Taubensee",
+      "quote": "Gemeinde Ramsau · Weg Almerlebnispfad · Almerlebnispfad",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "schliersee-path-valepperalmenrundweg-valepper-almen-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/9379281",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Spitzingsee",
+      "quote": "Markt Schliersee · Weg Valepper-Almen-Rundweg · Valepper-Almen-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T14:00:00.000Z"
+    },
+    "langenfeld-path-geolehrpfadwinkelberg-winkelbergsee": {
+      "url": "https://www.openstreetmap.org/relation/13829129",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Winklen – Winkelbergsee",
+      "quote": "Ötztal Tourismus · Weg Geolehrpfad Winkelberg · Geolehrpfad Winkelberg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "reutte-path-5-fort-claudia": {
+      "url": "https://www.openstreetmap.org/relation/14884794",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ehrenberg – Fort Claudia",
+      "quote": "Tourismusverband Ferienregion Reutte · Weg 5 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "assling-path-20-herol": {
+      "url": "https://www.openstreetmap.org/relation/16448210",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mittewald – Herol",
+      "quote": "Tourismusverband Assling · Weg 20 · Herolerweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "gschnitz-path-52-gschnitz": {
+      "url": "https://www.openstreetmap.org/relation/16465645",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Krustner Hof – Gschnitz",
+      "quote": "ÖAV · Weg 52 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "gschnitz-path-50-obertal": {
+      "url": "https://www.openstreetmap.org/relation/16465780",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Krustner Hof – Obertal",
+      "quote": "ÖAV · Weg 50 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "innsbruck-path-5-angeletal": {
+      "url": "https://www.openstreetmap.org/relation/17238710",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sonnenburgerhof – Angeletal",
+      "quote": "Innsbruck Tourismus · Weg 5 · Andreas-Hofer-Weg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "sillian-path-471-zubringer-pechplatz": {
+      "url": "https://www.openstreetmap.org/relation/4524781",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sillian – Zubringer Pechplatz",
+      "quote": "ÖAV Sillian · Weg 471 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "innsbruck-path-amarellersteig-florianibrunnen": {
+      "url": "https://www.openstreetmap.org/relation/9854721",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mühlau – Florianibrunnen",
+      "quote": "Verschönerungsverein Innsbruck · Weg Amarellersteig · Amarellersteig",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "eisenkappel-vellach-path-627-pasterksattel": {
+      "url": "https://www.openstreetmap.org/relation/14622662",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Seebergsattel – Pasterksattel",
+      "quote": "ÖTK Sektion Südkärten · Weg 627 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T15:00:00.000Z"
+    },
+    "nussdorf-am-inn-path-215b-trockenbachtal": {
+      "url": "https://www.openstreetmap.org/relation/1240959",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bruchfeld – Trockenbachtal",
+      "quote": "DAV Sektion Rosenheim · Weg 215b ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "nussdorf-am-inn-path-223a-daffnerwald-almen": {
+      "url": "https://www.openstreetmap.org/relation/2125398",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bruchfeld – Daffnerwald-Almen",
+      "quote": "DAV Sektion Mühldorf am Inn · Weg 223a ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "samerberg-path-74-schwarzer-see": {
+      "url": "https://www.openstreetmap.org/relation/2314968",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Grainbach – Schwarzer See",
+      "quote": "Gemeinden Neubeuern, Nußdorf, Samerberg · Weg 74 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "fischbachau-path-672-taferlmoos": {
+      "url": "https://www.openstreetmap.org/relation/3674482",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Achau – Taferlmoos",
+      "quote": "Gemeinde Fischbachau;Markt Schliersee · Weg 672 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "bischofswiesen-path-81-gotschenkopf": {
+      "url": "https://www.openstreetmap.org/relation/3972583",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bischofswiesen – Götschenkopf",
+      "quote": "Gemeinde Bischofswiesen · Weg 81 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "uttendorf-path-zirbenweg-tauernmoos": {
+      "url": "https://www.openstreetmap.org/relation/15476550",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Enzingerboden – Tauernmoos",
+      "quote": "ÖAV · Weg Zirbenweg · Zirbenweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "sankt-michael-im-lungau-path-98-aineck-rundweg": {
+      "url": "https://www.openstreetmap.org/relation/5464646",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Katschberghöhe",
+      "quote": "TVB St. Michael im Lungau · Weg 98 · Aineck-Rundweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "krimml-path-16-hochkrimml": {
+      "url": "https://www.openstreetmap.org/relation/5525862",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oberkrimml – Hochkrimml",
+      "quote": "Tourismusverband / Gemeinde Krimml · Weg 16 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "hollersbach-im-pinzgau-path-bachlehrweg-wirtsalm": {
+      "url": "https://www.openstreetmap.org/relation/1951067",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park and tourist boards of Land Salzburg, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Seestube – Wirtsalm",
+      "quote": "Nationalpark Hohe Tauern · Weg Bachlehrweg · Bachlehrweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T21:00:00.000Z"
+    },
+    "nussdorf-am-inn-path-12-deindlhutte": {
+      "url": "https://www.openstreetmap.org/relation/1926373",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gritschen",
+      "quote": "Gemeinden Neubeuern, Nußdorf, Samerberg · Weg 12 · Deindlhütte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "frasdorf-path-53-hofalm-runde": {
+      "url": "https://www.openstreetmap.org/relation/11162704",
+      "publisher": "Communes of the Bavarian Alps and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Lederstube",
+      "quote": "Gemeinde Frasdorf · Weg 53 · Hofalm-Runde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "pill-path-316-kellerjochhutte": {
+      "url": "https://www.openstreetmap.org/relation/15766346",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Loassattel – Kellerjochhütte",
+      "quote": "ÖAV Schwaz · Weg 316 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "wildschonau-path-21-markbachjoch": {
+      "url": "https://www.openstreetmap.org/relation/21069433",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Niederau – Markbachjoch",
+      "quote": "Tourismus Wildschönau · Weg 21 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "obsteig-path-813-marienbergjoch": {
+      "url": "https://www.openstreetmap.org/relation/273524",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Arzkasten – Marienbergjoch",
+      "quote": "Alpenverein · Weg 813 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "st-jakob-im-rosental-path-679-rossalm": {
+      "url": "https://www.openstreetmap.org/relation/3823790",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol and Carinthia, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tschemernitzen – Rossalm",
+      "quote": "ÖAV Villach · Weg 679 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T23:00:00.000Z"
+    },
+    "umhausen-path-frischmannhuette-schartle": {
+      "url": "https://www.openstreetmap.org/relation/13827667",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol, and the Hohe Tauern National Park, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Köfels – Schartle",
+      "quote": "ÖTK Österreichischer Touristenklub · Weg Frischmannhuette · Köfels – Frischmannhütte",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T00:00:00.000Z"
+    },
+    "kals-am-grossglockner-path-714-glorerhutte": {
+      "url": "https://www.openstreetmap.org/relation/6032670",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol, and the Hohe Tauern National Park, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Lucknerhaus – Glorerhütte",
+      "quote": "ÖAV Heiligenblut · Weg 714 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T00:00:00.000Z"
+    },
+    "krimml-path-wasserfallweg-oberer-krimmler-wasserfall": {
+      "url": "https://www.openstreetmap.org/relation/1951071",
+      "publisher": "Austrian Alpine Club (ÖAV) sections, the Austrian Tourist Club (ÖTK), tourist boards and communes of the Tyrol, and the Hohe Tauern National Park, waymarked path network, as mapped in OpenStreetMap",
+      "name": "WasserWunderWelt – Oberer Krimmler Wasserfall",
+      "quote": "Nationalpark Hohe Tauern · Weg Wasserfallweg · Krimmler Wasserfallweg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-28T00:00:00.000Z"
     }
   }
 }

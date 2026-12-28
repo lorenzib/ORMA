@@ -472,9 +472,21 @@
     ['Wald im Pinzgau', 47.2461, 12.2282, 'Oberpinzgau – Wald', 'tyrol', 'zell-am-see'],
     ['Bramberg am Wildkogel', 47.2728, 12.3474, 'Oberpinzgau – Bramberg', 'tyrol', 'zell-am-see'],
     ['Krimml', 47.2219, 12.1755, 'Oberpinzgau – Krimml', 'tyrol', 'zell-am-see'],
+    // Salzburg batch 2 (OSM lane, 27 Dec 2026)
+    ['Enzingerboden (Uttendorf)', 47.1707, 12.6277, 'Oberpinzgau – Uttendorf', 'tyrol', 'zell-am-see'],
+    ['Hollersbach im Pinzgau', 47.2673, 12.4142, 'Oberpinzgau – Hollersbach', 'tyrol', 'zell-am-see'],
     ['Finkau (Wildgerlostal)', 47.2040, 12.1058, 'Wildgerlostal – Finkau', 'tyrol', 'zell-am-see'],
     ['Rauris', 47.2286, 12.9941, 'Raurisertal – Rauris', 'tyrol', 'zell-am-see'],
     ['Bucheben (Rauris)', 47.1598, 12.9725, 'Raurisertal – Bucheben', 'tyrol', 'zell-am-see'],
+    // Austria batch 2 (OSM lane, 26 Dec 2026)
+    ['Längenfeld – Winklen', 47.1003, 10.9481, 'Ötztal – Längenfeld', 'tyrol', 'imst'],
+    ['Reutte – Ehrenberg', 47.4615, 10.7224, 'Außerfern – Reutte', 'tyrol', 'reutte'],
+    ['Gschnitz', 47.0444, 11.3510, 'Wipptal – Gschnitztal', 'tyrol', 'innsbruck-land'],
+    ['Innsbruck – Mühlau', 47.2857, 11.4102, 'Innsbruck', 'tyrol', 'innsbruck'],
+    ['Innsbruck – Sonnenburgerhof', 47.2471, 11.3936, 'Innsbruck', 'tyrol', 'innsbruck'],
+    ['Arriach', 46.7299, 13.8506, 'Gegendtal – Arriach', 'tyrol', 'villach-land'],
+    ['Seebergsattel / Eisenkappel', 46.4191, 14.5270, 'Karawanken – Eisenkappel', 'tyrol', 'voelkermarkt'],
+    ['St. Margareten im Rosental – Kucherau', 46.5562, 14.4166, 'Rosental – Karawanken', 'tyrol', 'klagenfurt-land'],
     // Eastern Salzburg batch 1 (OSM lane, 26 Dec 2026)
     ['Thomatal – Gruben', 47.0771, 13.7313, 'Lungau – Thomatal', 'tyrol', 'tamsweg'],
     ['Mauterndorf', 47.1339, 13.6783, 'Lungau – Mauterndorf', 'tyrol', 'tamsweg'],
@@ -537,8 +549,28 @@
     ['Laubau (Ruhpolding)', 47.7233, 12.6593, 'Chiemgau – Ruhpolding', 'bavaria', 'traunstein'],
     ['Ramsau bei Berchtesgaden', 47.6069, 12.8994, 'Berchtesgadener Land – Ramsau', 'bavaria', 'berchtesgadener-land'],
     ['Hintersee (Ramsau)', 47.6035, 12.8524, 'Berchtesgadener Land – Ramsau', 'bavaria', 'berchtesgadener-land'],
+    // Bavaria batch 3 (OSM lane, 27 Dec 2026)
+    ['Achau (Fischbachau)', 47.7481, 11.9234, 'Leitzachtal – Bayrischzell', 'bavaria', 'miesbach'],
+    ['Bischofswiesen', 47.6516, 12.9606, 'Berchtesgadener Land – Bischofswiesen', 'bavaria', 'berchtesgadener-land'],
+    // Bavaria batch 4 and Austria batch 3 (OSM lane, 27 Dec 2026)
+    ['Lederstube (Frasdorf)', 47.7932, 12.2819, 'Chiemgau – Frasdorf', 'bavaria', 'rosenheim'],
+    ['Loassattel (Pill)', 47.2994, 11.7650, 'Tuxer Alpen – Schwaz', 'tyrol', 'schwaz'],
+    ['Arzkasten (Obsteig)', 47.3125, 10.9029, 'Mieminger Plateau – Obsteig', 'tyrol', 'imst'],
+    ['Köfels (Umhausen)', 47.1195, 10.9173, 'Ötztal – Umhausen', 'tyrol', 'imst'],
+    ['Tschemernitzen (St. Jakob im Rosental)', 46.5385, 14.0090, 'Rosental – Karawanken', 'tyrol', 'villach-land'],
     ['Bad Hindelang', 47.5057, 10.3716, 'Allgäu – Bad Hindelang', 'bavaria', 'oberallgaeu'],
     ['Obermaiselstein', 47.4459, 10.2385, 'Allgäu – Hörnerdörfer', 'bavaria', 'oberallgaeu'],
+    // Bavaria batch 2 (OSM lane, 26 Dec 2026)
+    ['Bad Feilnbach', 47.7728, 12.0128, 'Wendelstein – Bad Feilnbach', 'bavaria', 'rosenheim'],
+    ['Jenbachtal (Bad Feilnbach)', 47.7630, 12.0157, 'Wendelstein – Bad Feilnbach', 'bavaria', 'rosenheim'],
+    ['Lenggries', 47.6806, 11.5736, 'Isarwinkel – Lenggries', 'bavaria', 'bad-toelz-wolfratshausen'],
+    ['Wegscheid (Lenggries)', 47.6646, 11.5727, 'Isarwinkel – Lenggries', 'bavaria', 'bad-toelz-wolfratshausen'],
+    ['Hundham (Fischbachau)', 47.7638, 11.9655, 'Leitzachtal – Bayrischzell', 'bavaria', 'miesbach'],
+    ['Birkenstein (Fischbachau)', 47.7124, 11.9639, 'Leitzachtal – Bayrischzell', 'bavaria', 'miesbach'],
+    ['Oed (Gmund am Tegernsee)', 47.7436, 11.7680, 'Tegernseer Tal', 'bavaria', 'miesbach'],
+    ['Inzell', 47.7630, 12.7500, 'Chiemgau – Inzell', 'bavaria', 'traunstein'],
+    ['Schwarzberg (Inzell)', 47.7773, 12.7411, 'Chiemgau – Inzell', 'bavaria', 'traunstein'],
+    ['Taubensee (Ramsau)', 47.6311, 12.8700, 'Berchtesgadener Land – Ramsau', 'bavaria', 'berchtesgadener-land'],
 
     // ---- Apennines (central Italy) ----
     // In scope from 10 Dec 2026 (owner: "something in the center of Italy", speed push lane 5):
