@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 201,
+    "highestPointM": 550,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 43.982387,
+    "lng": 11.688544,
+    "label": "San Benedetto in Alpe, Portico e San Benedetto, where waymarked path 427 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.5 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Prato Bovi from San Benedetto in Alpe": "Da San Benedetto in Alpe al Rifugio Prato Bovi",
+    "San Benedetto in Alpe, Portico e San Benedetto, where waymarked path 427 starts": "San Benedetto in Alpe, Portico e San Benedetto, dove parte il sentiero 427",
+    "About 4.5 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 4,5 km sono su sentiero di montagna (T2), a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
+  }
+}

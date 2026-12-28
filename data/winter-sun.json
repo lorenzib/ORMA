@@ -1451,6 +1451,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-bolognola-colle-ripe-314": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-borello-rifugio-venusta-667": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-borgo-tossignano-sasso-letroso-705": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-buggiano-s-p-20-il-convento-575": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -1606,6 +1621,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-casetta-del-corso-ca-budrio-709": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-casetta-san-benedetto-in-alpe-417": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -1641,6 +1661,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-cavone-lago-scaffaiolo-329": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-cedrecchia-madonna-dei-fornelli-923": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -1651,8 +1676,23 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "apennines-cerreto-laghi-bivacco-rosario-viola": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-cerreto-laghi-round-15917036": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-cervarezza-valico-di-sparavalle-sp8": {
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -1841,6 +1881,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "apennines-eremo-di-bismantova-campo-pianelli-697": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-falaschier-valico-di-castelletta-108": {
       "hours": 5.4,
       "noSunShare": 0.2,
@@ -1848,6 +1893,11 @@
     },
     "apennines-fellicarolo-passo-del-colombino-427": {
       "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -2011,6 +2061,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-lago-santo-modenese-passo-boccaia-529": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 14
+    },
     "apennines-le-valcelle-round-405": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -2030,6 +2085,11 @@
       "hours": 4.1,
       "noSunShare": 0.11,
       "points": 19
+    },
+    "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 15
     },
     "apennines-madonna-delle-grazie-montefiorino-19": {
       "hours": 6.1,
@@ -2076,6 +2136,16 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-monteacuto-delle-alpi-la-caffa-111": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 19
+    },
     "apennines-montecchio-santa-restituta-745": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -2090,6 +2160,11 @@
       "hours": 4.4,
       "noSunShare": 0.2,
       "points": 20
+    },
+    "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 17
     },
     "apennines-monumento-ai-caduti-monte-maggio-124": {
       "hours": 3.3,
@@ -2236,6 +2311,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-ponte-di-strettara-la-testa-465": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-prati-di-sopra-round-vbt14": {
       "hours": 5.6,
       "noSunShare": 0,
@@ -2244,6 +2324,11 @@
     "apennines-premilcuore-ca-petriccio-gorgolaio-317": {
       "hours": 3.6,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "apennines-presa-alta-passo-di-lama-lite-633": {
+      "hours": 3.1,
+      "noSunShare": 0.3,
       "points": 20
     },
     "apennines-presa-alta-rifugio-cesare-battisti-629": {
@@ -2336,9 +2421,19 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-rotari-passo-di-annibale-515": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-rullato-monte-mescolino-113": {
       "hours": 8.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+      "hours": 3.3,
+      "noSunShare": 0.1,
       "points": 20
     },
     "apennines-san-cassiano-sella-monte-pratiozzo-127a": {
@@ -2451,6 +2546,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-scheggino-sant-anatolia-di-narco-550": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -2473,6 +2573,11 @@
     },
     "apennines-stele-del-soldato-ripetitore-vvf-212": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-taviano-monte-alto-sd05": {
+      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2546,6 +2651,16 @@
       "noSunShare": 0.32,
       "points": 19
     },
+    "apennines-vedghella-oratorio-di-san-rocco-103a": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "apennines-verano-san-lorenzo-155": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -2559,6 +2674,11 @@
     "apennines-vinano-rastia-163": {
       "hours": 7.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-vologno-carnola-698": {
+      "hours": 7.3,
+      "noSunShare": 0.1,
       "points": 20
     },
     "apuane-osm-azzano-cava-delle-cervaiole": {

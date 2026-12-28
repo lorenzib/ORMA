@@ -26706,6 +26706,126 @@
       "name": "Arosa and Ochsenalp loop",
       "slug": "arosa-and-ochsenalp-loop",
       "gloss": "a waymarked loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start"
+    },
+    "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+      "name": "Orrido dei Cupi di Fiamma from Cerreto",
+      "slug": "orrido-dei-cupi-di-fiamma-from-cerreto",
+      "gloss": "a walk through the woods to the waterfall of the Orrido dei Cupi di Fiamma, and back the same way"
+    },
+    "apennines-casetta-del-corso-ca-budrio-709": {
+      "name": "Ca’ Budrio from Casetta del Corso",
+      "slug": "ca-budrio-from-casetta-del-corso",
+      "gloss": "a walk through woods and clearings, past the tops of Roncosole and Monte Battagliola, to Ca’ Budrio, and back the same way"
+    },
+    "apennines-bolognola-colle-ripe-314": {
+      "name": "Colle Ripe from Bolognola",
+      "slug": "colle-ripe-from-bolognola",
+      "gloss": "a climb through woods and clearings from the village of Bolognola to Colle Ripe, in the Monti Sibillini, and back the same way"
+    },
+    "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+      "name": "Cascate del Dardagna from Madonna dell’Acero",
+      "slug": "cascate-del-dardagna-from-madonna-dell-acero",
+      "gloss": "a gentle walk through shady woods to just before the Dardagna waterfalls, and back the same way"
+    },
+    "apennines-cavone-lago-scaffaiolo-329": {
+      "name": "Lago Scaffaiolo from Cavone",
+      "slug": "lago-scaffaiolo-from-cavone",
+      "gloss": "a climb across open mountain pastures, mostly on tracks, to the Lago Scaffaiolo, and back the same way"
+    },
+    "apennines-eremo-di-bismantova-campo-pianelli-697": {
+      "name": "Campo Pianelli from Eremo di Bismantova",
+      "slug": "campo-pianelli-from-eremo-di-bismantova",
+      "gloss": "a shady walk below the cliffs of the Pietra di Bismantova to the archaeological site of Campo Pianelli, and back the same way"
+    },
+    "apennines-vologno-carnola-698": {
+      "name": "Carnola from Vologno",
+      "slug": "carnola-from-vologno",
+      "gloss": "a walk on country tracks through woods and clearings from Vologno to Carnola, and back the same way"
+    },
+    "apennines-cerreto-laghi-bivacco-rosario-viola": {
+      "name": "Bivacco Rosario from Cerreto Laghi",
+      "slug": "bivacco-rosario-from-cerreto-laghi",
+      "gloss": "a climb through the woods from Cerreto Laghi to Bivacco Rosario, a small mountain shelter, and back the same way"
+    },
+    "apennines-ponte-di-strettara-la-testa-465": {
+      "name": "La Testa from Ponte di Strettara",
+      "slug": "la-testa-from-ponte-di-strettara",
+      "gloss": "a long climb through the woods from Ponte di Strettara to La Testa, and back the same way"
+    },
+    "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+      "name": "Grotte di Labante from Finocchia di Sotto",
+      "slug": "grotte-di-labante-from-finocchia-di-sotto",
+      "gloss": "a walk through the woods to the Labante caves and their waterfall, and back the same way"
+    },
+    "apennines-borgo-tossignano-sasso-letroso-705": {
+      "name": "Sasso Letroso from Borgo Tossignano",
+      "slug": "sasso-letroso-from-borgo-tossignano",
+      "gloss": "a long walk through the woods to Sasso Letroso, in the gypsum hills of the Vena del Gesso, and back the same way"
+    },
+    "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+      "name": "Bivacco Le Cadoniche from Ventasso Laghi",
+      "slug": "bivacco-le-cadoniche-from-ventasso-laghi",
+      "gloss": "a shady walk through the woods of Monte Ventasso to the Cadoniche bivouac, a small mountain shelter, and back the same way"
+    },
+    "apennines-lago-santo-modenese-passo-boccaia-529": {
+      "name": "Passo Boccaia from Lago Santo Modenese",
+      "slug": "passo-boccaia-from-lago-santo-modenese",
+      "gloss": "a short, shady climb from the Lago Santo Modenese to Passo Boccaia, and back the same way"
+    },
+    "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+      "name": "Rifugio Prato Bovi from San Benedetto in Alpe",
+      "slug": "rifugio-prato-bovi-from-san-benedetto-in-alpe",
+      "gloss": "a shady walk through the woods from San Benedetto in Alpe to the Rifugio Prato Bovi, and back the same way"
+    },
+    "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+      "name": "Monte delle Petrose from Molino Pratovecchio",
+      "slug": "monte-delle-petrose-from-molino-pratovecchio",
+      "gloss": "a climb on mountain paths through the woods of the Bidente valley to Monte delle Petrose, and back the same way"
+    },
+    "apennines-borello-rifugio-venusta-667": {
+      "name": "Rifugio Venusta from Borello",
+      "slug": "rifugio-venusta-from-borello",
+      "gloss": "a climb through woods and clearings, past the Lago Calamone and over the Pastorale hill, to the Rifugio Venusta, and back the same way"
+    },
+    "apennines-taviano-monte-alto-sd05": {
+      "name": "Monte Alto from Taviano",
+      "slug": "monte-alto-from-taviano",
+      "gloss": "a walk on country tracks through woods and fields from near Taviano to Monte Alto, and back the same way"
+    },
+    "apennines-monteacuto-delle-alpi-la-caffa-111": {
+      "name": "La Caffa from Monteacuto delle Alpi",
+      "slug": "la-caffa-from-monteacuto-delle-alpi",
+      "gloss": "a shady climb through the woods from Monteacuto delle Alpi to the ruined hamlet of La Caffa, and back the same way"
+    },
+    "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+      "name": "Abbazia di Sassovivo from Scandolaro",
+      "slug": "abbazia-di-sassovivo-from-scandolaro",
+      "gloss": "a walk through olive groves and woods from Scandolaro to the abbey of Sassovivo, above Foligno, and back the same way"
+    },
+    "apennines-rotari-passo-di-annibale-515": {
+      "name": "Passo di Annibale from Rotari",
+      "slug": "passo-di-annibale-from-rotari",
+      "gloss": "a long climb from Rotari, near Fiumalbo, through woods and open slopes to the Passo di Annibale, and back the same way"
+    },
+    "apennines-cervarezza-valico-di-sparavalle-sp8": {
+      "name": "Valico di Sparavalle from Cervarezza",
+      "slug": "valico-di-sparavalle-from-cervarezza",
+      "gloss": "a walk on country tracks through woods and fields from Cervarezza to the Sparavalle pass, and back the same way"
+    },
+    "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+      "name": "Oratorio di Santa Maria Ausiliatrice from Montovolo",
+      "slug": "oratorio-di-santa-maria-ausiliatrice-from-montovolo",
+      "gloss": "a shady walk down through the woods of Montovolo to the small church of Santa Maria Ausiliatrice, and back up the same way"
+    },
+    "apennines-vedghella-oratorio-di-san-rocco-103a": {
+      "name": "Oratorio di San Rocco from Vedghella",
+      "slug": "oratorio-di-san-rocco-from-vedghella",
+      "gloss": "a short walk through woods and past the houses of Lustrola to the small church of San Rocco, and back the same way"
+    },
+    "apennines-presa-alta-passo-di-lama-lite-633": {
+      "name": "Passo di Lama Lite from Presa Alta",
+      "slug": "passo-di-lama-lite-from-presa-alta",
+      "gloss": "a long mountain walk through shady woods, past the Rifugio Bargetana, to Passo di Lama Lite, and back the same way"
     }
   }
 }

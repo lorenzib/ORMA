@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-borgo-tossignano-sasso-letroso-705",
+  "distanceKm": 14.8,
+  "ascentM": 526,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 121
+    },
+    {
+      "km": 1.2,
+      "elev": 95
+    },
+    {
+      "km": 1.9,
+      "elev": 91
+    },
+    {
+      "km": 2.3,
+      "elev": 126
+    },
+    {
+      "km": 3.4,
+      "elev": 252
+    },
+    {
+      "km": 4.5,
+      "elev": 367
+    },
+    {
+      "km": 5.6,
+      "elev": 421
+    },
+    {
+      "km": 6.8,
+      "elev": 303
+    },
+    {
+      "km": 7.7,
+      "elev": 285
+    },
+    {
+      "km": 8.8,
+      "elev": 364
+    },
+    {
+      "km": 9.2,
+      "elev": 422
+    },
+    {
+      "km": 10,
+      "elev": 391
+    },
+    {
+      "km": 11.1,
+      "elev": 286
+    },
+    {
+      "km": 12.2,
+      "elev": 167
+    },
+    {
+      "km": 13.3,
+      "elev": 97
+    },
+    {
+      "km": 14.5,
+      "elev": 107
+    },
+    {
+      "km": 14.8,
+      "elev": 121
+    }
+  ]
+}

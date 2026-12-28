@@ -1169,8 +1169,10 @@ describe('the existing-site verification boundary',()=>{
     // line
     // Then 5279 and 5277 with 33 waymarked walks in northern Switzerland
     // (Swiss north batch 1).
-    expect(catalogue).toHaveLength(5279);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5277);
+    // Then 5303 and 5301 with 24 walks on waymarked OSM/CAI paths in the
+    // northern and central Apennines (Apennines OSM batches 8 and 9).
+    expect(catalogue).toHaveLength(5303);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5301);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-finocchia-di-sotto-grotte-di-labante-152",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.9,
+    "ascentM": 444,
+    "highestPointM": 761,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 44.27892,
+    "lng": 11.065161,
+    "label": "Finocchia di Sotto, Castel d'Aiano, where waymarked path 152 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grotte di Labante from Finocchia di Sotto": "Da Finocchia di Sotto alle Grotte di Labante",
+    "Finocchia di Sotto, Castel d'Aiano, where waymarked path 152 starts": "Finocchia di Sotto, Castel d'Aiano, dove parte il sentiero 152",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto."
+  }
+}

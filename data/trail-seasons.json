@@ -4153,6 +4153,42 @@
         "highPoint": 629
       }
     },
+    "apennines-bolognola-colle-ripe-314": {
+      "highPoint": 1442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1442
+      }
+    },
+    "apennines-borello-rifugio-venusta-667": {
+      "highPoint": 1524,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1524
+      }
+    },
+    "apennines-borgo-tossignano-sasso-letroso-705": {
+      "highPoint": 422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 422
+      }
+    },
     "apennines-buggiano-s-p-20-il-convento-575": {
       "highPoint": 609,
       "snow": {
@@ -4525,6 +4561,18 @@
         "highPoint": 970
       }
     },
+    "apennines-casetta-del-corso-ca-budrio-709": {
+      "highPoint": 550,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 550
+      }
+    },
     "apennines-casetta-san-benedetto-in-alpe-417": {
       "highPoint": 1004,
       "snow": {
@@ -4609,6 +4657,20 @@
         "highPoint": 574
       }
     },
+    "apennines-cavone-lago-scaffaiolo-329": {
+      "highPoint": 1783,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1783
+      }
+    },
     "apennines-cedrecchia-madonna-dei-fornelli-923": {
       "highPoint": 853,
       "snow": {
@@ -4633,6 +4695,18 @@
         "highPoint": 604
       }
     },
+    "apennines-cerreto-laghi-bivacco-rosario-viola": {
+      "highPoint": 1597,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1597
+      }
+    },
     "apennines-cerreto-laghi-round-15917036": {
       "highPoint": 1360,
       "snow": {
@@ -4643,6 +4717,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1360
+      }
+    },
+    "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+      "highPoint": 714,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 714
+      }
+    },
+    "apennines-cervarezza-valico-di-sparavalle-sp8": {
+      "highPoint": 973,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 973
       }
     },
     "apennines-cesana-bassa-san-lazzaro-342": {
@@ -5089,6 +5187,18 @@
         "highPoint": 646
       }
     },
+    "apennines-eremo-di-bismantova-campo-pianelli-697": {
+      "highPoint": 994,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 994
+      }
+    },
     "apennines-falaschier-valico-di-castelletta-108": {
       "highPoint": 720,
       "snow": {
@@ -5111,6 +5221,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1511
+      }
+    },
+    "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+      "highPoint": 761,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 761
       }
     },
     "apennines-fiumana-mandrioli-di-sopra-269": {
@@ -5506,6 +5628,18 @@
         "highPoint": 1112
       }
     },
+    "apennines-lago-santo-modenese-passo-boccaia-529": {
+      "highPoint": 1589,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1589
+      }
+    },
     "apennines-le-valcelle-round-405": {
       "highPoint": 767,
       "snow": {
@@ -5552,6 +5686,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 872
+      }
+    },
+    "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+      "highPoint": 1217,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1217
       }
     },
     "apennines-madonna-delle-grazie-montefiorino-19": {
@@ -5662,6 +5808,30 @@
         "highPoint": 830
       }
     },
+    "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+      "highPoint": 656,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 656
+      }
+    },
+    "apennines-monteacuto-delle-alpi-la-caffa-111": {
+      "highPoint": 1195,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1195
+      }
+    },
     "apennines-montecchio-santa-restituta-745": {
       "highPoint": 834,
       "snow": {
@@ -5696,6 +5866,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 789
+      }
+    },
+    "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+      "highPoint": 907,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 907
       }
     },
     "apennines-monumento-ai-caduti-monte-maggio-124": {
@@ -6048,6 +6230,18 @@
         "highPoint": 1083
       }
     },
+    "apennines-ponte-di-strettara-la-testa-465": {
+      "highPoint": 1129,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1129
+      }
+    },
     "apennines-prati-di-sopra-round-vbt14": {
       "highPoint": 515,
       "snow": {
@@ -6070,6 +6264,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 572
+      }
+    },
+    "apennines-presa-alta-passo-di-lama-lite-633": {
+      "highPoint": 1791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1791
       }
     },
     "apennines-presa-alta-rifugio-cesare-battisti-629": {
@@ -6293,6 +6501,20 @@
         "highPoint": 387
       }
     },
+    "apennines-rotari-passo-di-annibale-515": {
+      "highPoint": 1799,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1799
+      }
+    },
     "apennines-rullato-monte-mescolino-113": {
       "highPoint": 948,
       "snow": {
@@ -6303,6 +6525,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 948
+      }
+    },
+    "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+      "highPoint": 550,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 550
       }
     },
     "apennines-san-cassiano-sella-monte-pratiozzo-127a": {
@@ -6569,6 +6803,18 @@
         "highPoint": 755
       }
     },
+    "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+      "highPoint": 578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 578
+      }
+    },
     "apennines-scheggino-sant-anatolia-di-narco-550": {
       "highPoint": 527,
       "snow": {
@@ -6627,6 +6873,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1230
+      }
+    },
+    "apennines-taviano-monte-alto-sd05": {
+      "highPoint": 807,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 807
       }
     },
     "apennines-torre-della-famaticcia-boricelle-186": {
@@ -6797,6 +7055,30 @@
         "highPoint": 824
       }
     },
+    "apennines-vedghella-oratorio-di-san-rocco-103a": {
+      "highPoint": 805,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 805
+      }
+    },
+    "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+      "highPoint": 1470,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1470
+      }
+    },
     "apennines-verano-san-lorenzo-155": {
       "highPoint": 816,
       "snow": {
@@ -6831,6 +7113,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 865
+      }
+    },
+    "apennines-vologno-carnola-698": {
+      "highPoint": 868,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 868
       }
     },
     "apuane-osm-azzano-cava-delle-cervaiole": {

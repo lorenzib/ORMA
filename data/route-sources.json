@@ -42041,6 +42041,198 @@
       "quote": "OpenStreetMap hiking route 19714646 · name Arosa-Ochsenalp Rundtour · from Arosa, Bahnhof · to Arosa, Bahnhof · operator Wanderland Schweiz",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-27T12:00:00.000Z"
+    },
+    "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
+      "url": "https://www.openstreetmap.org/relation/7459952",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Cerreto – Orrido dei Cupi di Fiamma",
+      "quote": "OpenStreetMap hiking route 7459952 · ref 24B · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-casetta-del-corso-ca-budrio-709": {
+      "url": "https://www.openstreetmap.org/relation/7752694",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Casetta del Corso – Ca’ Budrio",
+      "quote": "OpenStreetMap hiking route 7752694 · ref 709 · to Passo del Prugno · operator CAI Imola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-bolognola-colle-ripe-314": {
+      "url": "https://www.openstreetmap.org/relation/11162025",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Bolognola – Colle Ripe",
+      "quote": "OpenStreetMap hiking route 11162025 · ref 314 · to Colle Ripe · operator CAI Sezione di Macerata · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-madonna-dell-acero-cascate-del-dardagna-331": {
+      "url": "https://www.openstreetmap.org/relation/3853653",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Madonna dell’Acero – Cascate del Dardagna",
+      "quote": "OpenStreetMap hiking route 3853653 · ref 331 · to Percorso 333 (Cascate del Dardagna) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-cavone-lago-scaffaiolo-329": {
+      "url": "https://www.openstreetmap.org/relation/5336010",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Cavone – Lago Scaffaiolo",
+      "quote": "OpenStreetMap hiking route 5336010 · ref 329 · to Rif. Duca degli Abruzzi al Lago Scaffaiolo · operator CAI Porretta Terme · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-eremo-di-bismantova-campo-pianelli-697": {
+      "url": "https://www.openstreetmap.org/relation/8004440",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "L'Eremo - Campo Pianelli - Pietra di Bismantova - L'Eremo",
+      "quote": "OpenStreetMap hiking route 8004440 · name L'Eremo - Campo Pianelli - Pietra di Bismantova - L'Eremo · ref 697 · to Sommità Pietra di Bismantova · operator CAI Castelnovo Ne' Monti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-vologno-carnola-698": {
+      "url": "https://www.openstreetmap.org/relation/10191112",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero Natura dei Gessi Triassici",
+      "quote": "OpenStreetMap hiking route 10191112 · name Sentiero Natura dei Gessi Triassici · ref 698 · to Carnola · operator CAI Castelnovo Ne' Monti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-cerreto-laghi-bivacco-rosario-viola": {
+      "url": "https://www.openstreetmap.org/relation/15826259",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso Viola",
+      "quote": "OpenStreetMap hiking route 15826259 · name Percorso Viola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-ponte-di-strettara-la-testa-465": {
+      "url": "https://www.openstreetmap.org/relation/21142710",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Ponte di Strettara – La Testa",
+      "quote": "OpenStreetMap hiking route 21142710 · ref 465 · to Percorso 579 Via Vandelli (La Santona) · operator CAI Modena · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-finocchia-di-sotto-grotte-di-labante-152": {
+      "url": "https://www.openstreetmap.org/relation/10443487",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Finocchia di Sotto – Grotte di Labante",
+      "quote": "OpenStreetMap hiking route 10443487 · ref 152 · to San Cristoforo di Labante · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-borgo-tossignano-sasso-letroso-705": {
+      "url": "https://www.openstreetmap.org/relation/1288903",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Borgo Tossignano – Sasso Letroso",
+      "quote": "OpenStreetMap hiking route 1288903 · ref 705 · to Borgo Tossignano · operator CAI Imola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-ventasso-laghi-bivacco-le-cadoniche-665": {
+      "url": "https://www.openstreetmap.org/relation/6547874",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Ventasso Laghi – Bivacco Le Cadoniche",
+      "quote": "OpenStreetMap hiking route 6547874 · ref 665 · to Parcheggio Ventasso Lago · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-lago-santo-modenese-passo-boccaia-529": {
+      "url": "https://www.openstreetmap.org/relation/358900",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Lago Santo Modenese – Passo Boccaia",
+      "quote": "OpenStreetMap hiking route 358900 · ref 529 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-san-benedetto-in-alpe-rifugio-prato-bovi-427": {
+      "url": "https://www.openstreetmap.org/relation/4851076",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "San Benedetto in Alpe – Rifugio Prato Bovi",
+      "quote": "OpenStreetMap hiking route 4851076 · ref 427 · to San Benedetto in Alpe · operator Parco Nazionale Foreste Casentinesi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-molino-pratovecchio-monte-delle-petrose-vbt5": {
+      "url": "https://www.openstreetmap.org/relation/19688132",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Anello \"Nella valle di Rio Petroso\"",
+      "quote": "OpenStreetMap hiking route 19688132 · name Anello \"Nella valle di Rio Petroso\" · ref VBT5 · to Rio Petroso · operator Comune di Bagno di Romagna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-borello-rifugio-venusta-667": {
+      "url": "https://www.openstreetmap.org/relation/6644459",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Borello – Rifugio Venusta",
+      "quote": "OpenStreetMap hiking route 6644459 · ref 667 · to Alpe di Succiso · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-taviano-monte-alto-sd05": {
+      "url": "https://www.openstreetmap.org/relation/11979330",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero dei Ducati Tappa 05",
+      "quote": "OpenStreetMap hiking route 11979330 · name Sentiero dei Ducati Tappa 05 · ref SD05 · to Castagneto · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-monteacuto-delle-alpi-la-caffa-111": {
+      "url": "https://www.openstreetmap.org/relation/7623534",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Monteacuto delle Alpi – La Caffa",
+      "quote": "OpenStreetMap hiking route 7623534 · ref 111 · to Percorso CAI n. 205 · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-scandolaro-abbazia-di-sassovivo-s-u": {
+      "url": "https://www.openstreetmap.org/relation/7572163",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero degli Ulivi - Tappa 3",
+      "quote": "OpenStreetMap hiking route 7572163 · name Sentiero degli Ulivi - Tappa 3 · ref S.U. · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-rotari-passo-di-annibale-515": {
+      "url": "https://www.openstreetmap.org/relation/6610905",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Rotari – Passo di Annibale",
+      "quote": "OpenStreetMap hiking route 6610905 · ref 515 · to Passo D'Annibale · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-cervarezza-valico-di-sparavalle-sp8": {
+      "url": "https://www.openstreetmap.org/relation/16610740",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Sentiero Partigiani 8 - sentiero dei disertori",
+      "quote": "OpenStreetMap hiking route 16610740 · name Sentiero Partigiani 8 - sentiero dei disertori · ref SP8 · to Cervarezza · operator Istoreco · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-montovolo-oratorio-di-santa-maria-ausiliatrice-039": {
+      "url": "https://www.openstreetmap.org/relation/5469952",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 039",
+      "quote": "OpenStreetMap hiking route 5469952 · name Percorso CAI 039 · ref 039 · to La Guardata · operator CAI Bologna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-vedghella-oratorio-di-san-rocco-103a": {
+      "url": "https://www.openstreetmap.org/relation/7766959",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Vedghella – Oratorio di San Rocco",
+      "quote": "OpenStreetMap hiking route 7766959 · ref 103A · to Tre Querce (bivio 103/103A) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
+    },
+    "apennines-presa-alta-passo-di-lama-lite-633": {
+      "url": "https://www.openstreetmap.org/relation/2239303",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path networks, as mapped on OpenStreetMap",
+      "name": "Presa Alta – Passo di Lama Lite",
+      "quote": "OpenStreetMap hiking route 2239303 · ref 633 · to Bocca di Massa · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-27T22:00:00.000Z"
     }
   }
 }

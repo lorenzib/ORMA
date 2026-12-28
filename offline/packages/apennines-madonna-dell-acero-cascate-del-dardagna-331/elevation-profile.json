@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-madonna-dell-acero-cascate-del-dardagna-331",
+  "distanceKm": 3.3,
+  "ascentM": 82,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1189
+    },
+    {
+      "km": 0.3,
+      "elev": 1194
+    },
+    {
+      "km": 0.5,
+      "elev": 1216
+    },
+    {
+      "km": 0.6,
+      "elev": 1217
+    },
+    {
+      "km": 0.8,
+      "elev": 1208
+    },
+    {
+      "km": 1,
+      "elev": 1195
+    },
+    {
+      "km": 1.2,
+      "elev": 1186
+    },
+    {
+      "km": 1.5,
+      "elev": 1194
+    },
+    {
+      "km": 1.6,
+      "elev": 1171
+    },
+    {
+      "km": 1.7,
+      "elev": 1176
+    },
+    {
+      "km": 2,
+      "elev": 1192
+    },
+    {
+      "km": 2.2,
+      "elev": 1198
+    },
+    {
+      "km": 2.4,
+      "elev": 1199
+    },
+    {
+      "km": 2.7,
+      "elev": 1217
+    },
+    {
+      "km": 2.9,
+      "elev": 1205
+    },
+    {
+      "km": 3.2,
+      "elev": 1185
+    },
+    {
+      "km": 3.3,
+      "elev": 1189
+    }
+  ]
+}
