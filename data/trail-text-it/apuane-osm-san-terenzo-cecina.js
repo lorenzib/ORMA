@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 2,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "San Terenzo, where the waymarked path starts": "San Terenzo, dove parte il sentiero segnato",
-  "Route map of San Terenzo to Cecina: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Terenzo a Cecina: il tracciato e la salita, disegnati da ORMA",
+  "A church tower among trees, with green hills and snowy mountains behind": "Un campanile tra gli alberi, con colline verdi e montagne innevate dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Terenzo. The waymarked path starts here: follow its red and white waymarks.": "Parti da San Terenzo. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path to Cecina. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Cecina. Torna per la stessa via.",
   "The waymarked path waymarks from San Terenzo; Cecina; back the same way.": "Segnavia del sentiero segnato da San Terenzo; Cecina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Terenzo Monti and the Apuan Alps, near the walk": "San Terenzo Monti e le Alpi Apuane, vicino al percorso"
 });

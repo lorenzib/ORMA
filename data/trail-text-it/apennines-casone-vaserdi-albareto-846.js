@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Casone Vaserdi, Albareto, where waymarked path 846 starts": "Casone Vaserdi, Albareto, dove parte il sentiero 846",
-  "Route map of Albareto from Casone Vaserdi: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Casone Vaserdi ad Albareto: il tracciato e la salita, disegnati da ORMA",
+  "Scattered houses among meadows and woods on a green hillside": "Case sparse tra prati e boschi su un pendio verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Casone Vaserdi (Albareto), at about 1,010 m. The red and white signs for waymarked path 846 start here.": "Parti dal Casone Vaserdi (Albareto), a circa 1.010 m. Qui partono i segnavia bianco-rossi del sentiero 846.",
   "Follow the signs for waymarked path 846 to Albareto. Come back the same way.": "Segui i segnavia del sentiero 846 fino ad Albareto. Torna per la stessa via.",
   "Waymarked path 846 signs at Casone Vaserdi; Albareto; back the same way.": "Segnavia del sentiero 846 al Casone Vaserdi; Albareto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Albareto, near the walk": "Albareto, vicino al percorso"
 });

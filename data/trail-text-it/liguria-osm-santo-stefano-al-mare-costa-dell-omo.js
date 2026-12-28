@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Santo Stefano al Mare, where path 215C starts": "Santo Stefano al Mare, dove parte il sentiero 215C",
-  "Route map of Santo Stefano al Mare to Costa dell’Omo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santo Stefano al Mare alla Costa dell’Omo: il tracciato e la salita, disegnati da ORMA",
+  "A village with a church tower on a ridge above olive trees, with the sea behind": "Un paese con un campanile su un crinale sopra gli ulivi, con il mare dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Santo Stefano al Mare. Path 215C starts here: follow its red and white waymarks.": "Parti da Santo Stefano al Mare. Il sentiero 215C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 215C to Costa dell’Omo. Come back the same way.": "Segui i segnavia del sentiero 215C fino alla Costa dell’Omo. Torna per la stessa via.",
   "Path 215C waymarks from Santo Stefano al Mare; Costa dell’Omo; back the same way.": "Segnavia del sentiero 215C da Santo Stefano al Mare; Costa dell’Omo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Terzorio, near the walk": "Terzorio, vicino al percorso"
 });

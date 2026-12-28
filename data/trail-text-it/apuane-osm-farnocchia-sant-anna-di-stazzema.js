@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Farnocchia, where path SAV T10 starts": "Farnocchia, dove parte il sentiero SAV T10",
-  "Route map of Farnocchia to Sant’Anna di Stazzema: its line and its climb, drawn by ORMA": "Mappa del percorso Da Farnocchia a Sant’Anna di Stazzema: il tracciato e la salita, disegnati da ORMA",
+  "A bell tower on a wooded mountainside below a pale rocky top": "Un campanile su un versante boscoso sotto una cima di roccia chiara",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Farnocchia. Path SAV T10 starts here: follow its red and white waymarks.": "Parti da Farnocchia. Il sentiero SAV T10 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path SAV T10 to Sant’Anna di Stazzema. Come back the same way.": "Segui i segnavia del sentiero SAV T10 fino a Sant’Anna di Stazzema. Torna per la stessa via.",
   "Path SAV T10 waymarks from Farnocchia; Sant’Anna di Stazzema; back the same way.": "Segnavia del sentiero SAV T10 da Farnocchia; Sant’Anna di Stazzema; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sant’Anna di Stazzema seen from the valley, near the walk": "Sant’Anna di Stazzema vista dalla valle, vicino al percorso"
 });

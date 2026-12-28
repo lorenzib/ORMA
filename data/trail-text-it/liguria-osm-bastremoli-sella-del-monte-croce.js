@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 150 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 150 m): lì tieni il cane al guinzaglio corto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Bastremoli, where path 265 starts": "Bastremoli, dove parte il sentiero 265",
-  "Route map of Bastremoli to Sella del Monte Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bastremoli alla Sella del Monte Croce: il tracciato e la salita, disegnati da ORMA",
+  "A village with a bell tower among olive terraces": "Un paese con un campanile tra terrazze a ulivi",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Bastremoli. Path 265 starts here: follow its red and white waymarks.": "Parti da Bastremoli. Il sentiero 265 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 265 to Sella del Monte Croce. Come back the same way.": "Segui i segnavia del sentiero 265 fino alla Sella del Monte Croce. Torna per la stessa via.",
   "Path 265 waymarks from Bastremoli; Sella del Monte Croce; back the same way.": "Segnavia del sentiero 265 da Bastremoli; Sella del Monte Croce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bastremoli, near the walk": "Bastremoli, vicino al percorso"
 });

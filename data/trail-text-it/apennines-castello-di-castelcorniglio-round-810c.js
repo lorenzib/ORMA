@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Castello di Castelcorniglio, Solignano, where waymarked path 810C starts": "Castello di Castelcorniglio, Solignano, dove parte il sentiero 810C",
-  "Route map of Castello di Castelcorniglio round: its line and its climb, drawn by ORMA": "Mappa del percorso Anello dal Castello di Castelcorniglio: il tracciato e la salita, disegnati da ORMA",
+  "A stone castle with towers behind a walled grassy approach": "Un castello di pietra con torri dietro un ingresso erboso tra muretti",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Castello di Castelcorniglio (Solignano), at about 415 m; there is a car park. The red and white signs for waymarked path 810C start here.": "Parti dal Castello di Castelcorniglio (Solignano), a circa 415 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 810C.",
   "Follow the signs for waymarked path 810C through the woods, past Maestà della Fosa, and round back to Castello di Castelcorniglio.": "Segui i segnavia del sentiero 810C nel bosco, passando per Maestà della Fosa, e torna al Castello di Castelcorniglio.",
   "Waymarked path 810C signs at Castello di Castelcorniglio; Maestà della Fosa; back to Castello di Castelcorniglio.": "Segnavia del sentiero 810C al Castello di Castelcorniglio; Maestà della Fosa; ritorno al Castello di Castelcorniglio.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Castelcorniglio castle, near the walk": "Il castello di Castelcorniglio, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "San Marcello, where path 278 starts": "San Marcello, dove parte il sentiero 278",
-  "Route map of San Marcello to Monticelli: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Marcello a Monticelli: il tracciato e la salita, disegnati da ORMA",
+  "A hillside village with a domed bell tower and an arched bridge below green hills": "Un paese in collina con un campanile a cupola e un ponte ad arco sotto colline verdi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Marcello. Path 278 starts here: follow its red and white waymarks.": "Parti da San Marcello. Il sentiero 278 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 278 to Monticelli. Come back the same way.": "Segui i segnavia del sentiero 278 fino a Monticelli. Torna per la stessa via.",
   "Path 278 waymarks from San Marcello; Monticelli; back the same way.": "Segnavia del sentiero 278 da San Marcello; Monticelli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Marcello Pistoiese, near the walk": "San Marcello Pistoiese, vicino al percorso"
 });

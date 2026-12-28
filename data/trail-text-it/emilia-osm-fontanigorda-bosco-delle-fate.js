@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Fontanigorda, where path 226 starts": "Fontanigorda, dove parte il sentiero 226",
-  "Route map of Fontanigorda to Bosco delle Fate: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fontanigorda al Bosco delle Fate: il tracciato e la salita, disegnati da ORMA",
+  "Mossy rocks and log benches in a green wood": "Rocce coperte di muschio e panche di legno in un bosco verde",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Fontanigorda. Path 226 starts here: follow its red and white waymarks.": "Parti da Fontanigorda. Il sentiero 226 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 226 to Bosco delle Fate. Come back the same way.": "Segui i segnavia del sentiero 226 fino al Bosco delle Fate. Torna per la stessa via.",
   "Path 226 waymarks from Fontanigorda; Bosco delle Fate; back the same way.": "Segnavia del sentiero 226 da Fontanigorda; Bosco delle Fate; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bosco delle Fate in Fontanigorda, near the walk": "Il Bosco delle Fate a Fontanigorda, vicino al percorso"
 });

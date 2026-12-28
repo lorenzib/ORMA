@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Vezzolacca, where path 927 starts": "Vezzolacca, dove parte il sentiero 927",
-  "Route map of Vezzolacca to Monte Lucchi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vezzolacca al Monte Lucchi: il tracciato e la salita, disegnati da ORMA",
+  "A village among green fields below low clouds": "Un paese tra campi verdi sotto nuvole basse",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vezzolacca. Path 927 starts here: follow its red and white waymarks.": "Parti da Vezzolacca. Il sentiero 927 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 927 to Monte Lucchi. Come back the same way.": "Segui i segnavia del sentiero 927 fino al Monte Lucchi. Torna per la stessa via.",
   "Path 927 waymarks from Vezzolacca; Monte Lucchi; back the same way.": "Segnavia del sentiero 927 da Vezzolacca; Monte Lucchi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vezzolacca, near the walk": "Vezzolacca, vicino al percorso"
 });
