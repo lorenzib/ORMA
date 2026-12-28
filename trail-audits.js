@@ -117914,7 +117914,7 @@
       terrainDescription: "Path on path 360C, waymarked by the Club Alpino Italiano (CAI), grade E: from San Bernardo di Mendatica (about 1260 m) to Mendatica (about 790 m), between 790 m and 1260 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Mendatica publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at San Bernardo di Mendatica: 2.9 km and about 0 m down to Mendatica, then the same way back, about 3 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at San Bernardo di Mendatica: 2.9 km and about 450 m down to Mendatica, then the same way back, about 3 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 360C: 360C: S. Bernardo di Mendatica – Mendatica (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7591803" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -119061,7 +119061,7 @@
       terrainDescription: "Path on path 601C, waymarked by the Ente Parco Antola, grade E: from Caffarena (about 950 m) to Lago del Brugneto (about 780 m), between 780 m and 950 m, past Albora.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale dell’Antola requires a lead in the park, all year.",
-      tips: "Start at Caffarena: 1.1 km and about 0 m down to Lago del Brugneto, then the same way back, about 1 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Caffarena: 1.1 km and about 160 m down to Lago del Brugneto, then the same way back, about 1 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 601C: 601C: Caffarena – Lago del Brugneto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7347846" },
         { label: "Parco dell’Antola, Piano Integrato del Parco: Misure regolamentari (Art. 27: dogs on a lead)", url: "https://static.parcoantola.it/PianoIntegrato/REG.pdf" },
@@ -120289,7 +120289,7 @@
       terrainDescription: "Path on path 609, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Torriglia (about 870 m) to Cappella di Garaventa (about 1020 m), between 870 m and 1020 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale dell’Antola requires a lead in the park, all year.",
-      tips: "Start at Torriglia: 2.3 km and about 20 m up to Cappella di Garaventa, then the same way back, about 1 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Torriglia: 2.3 km and about 120 m up to Cappella di Garaventa, then the same way back, about 1 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 609: 609: Cappella di Garaventa – Torriglia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7349640" },
         { label: "Parco dell’Antola, Piano Integrato del Parco: Misure regolamentari (Art. 27: dogs on a lead)", url: "https://static.parcoantola.it/PianoIntegrato/REG.pdf" },
@@ -138403,6 +138403,7 @@
       desc: "A demanding climb from Schwefelbergbad along the Lauigrat to the summit of the Ochsen, the highest peak of the Gantrisch park, and back the same way; the last ridge is fairly exposed. 7.9 km, about 3 h 25."
     },
     'gantrisch-guggersbach-senseauen-duetschbachfall': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "About 410 m of the line, between Im Stindli and Füllmattli, is officially closed for landslide danger with no end date (geo.admin.ch hiking closures, read 27 December 2026). A detour is signed. Paused until the path is reported open again." },
       // Hand audit: 11 December 2026, verified on arrival (Naturpark Gantrisch on Outdooractive, queue row 44, screened 11 December 2026; Bern dog law Art. 7, the Schüpfenfluh wildlife protection area and the Fribourg Sensegraben reserve).
       // the Naturpark Gantrisch on Outdooractive: “Spaziergang durchs Auenparadies Guggersbach”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
       // A loop with a stem walked both ways, as the board draws it (lollipop, 52% walked twice; the page says the way back leads "zurück ins Reich der Biber"): 4.5 km, 82 m up and down, 1:30 h, Leicht. Drawn 4.45 km on 32 OSM ways, guide on the line 99.8%, line on the guide 100%. Up the Sense through floodplain woods with new beaver ponds and boardwalks, up to the 13 m Dütschbach waterfall and back by the Füllmattli campsite: a nature walk at the foot of the Fribourg pre-Alps (765–840 m). Commune: Plaffeien (FR; the old communes of Zumholz and Oberschrot). Roads: the Guggersbachstrasse (tertiary) at the start, about 4 m; lanes 16% (campsite and farm lanes). OSM: no T2. Protected areas: the Sensegraben nature reserve (canton of Fribourg; Reglement of 25 February 2003, art. 3 lit. i: no unsupervised dogs, lead from 1 April to 15 July); Senseauen floodplain (federal inventory no. 55), Sense- und Schwarzwassergraben amphibian site and BLN 1320 (no dog rules of their own); Naturpark Gantrisch. Fribourg dog regulation art. 26 and the Plaffeien dog regulation art. 8 also ask for a lead in forest from 1 April to 15 July. Board months January to December. Map picture.
@@ -154437,7 +154438,7 @@
       terrainDescription: "Path on path 599, waymarked by the Club Alpino Italiano (CAI), grade E: from Dossena (Costa Villa) (about 1070 m) to Val Parina (about 630 m), between 610 m and 1190 m, past Lavaggio.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Serina’s Regolamento di Polizia Urbana requires one or the other in public places, and a short lead for large dogs.",
-      tips: "Start at Dossena (Costa Villa): 5.4 km and about 160 m down to Val Parina, then the same way back, about 5 h 25 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Dossena (Costa Villa): 5.4 km to Val Parina, then the same way back, about 5 h 25 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 599: 599: Val Parina (incrocio 259) – Dossena (Costa Villa) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12214941" },
         { label: "Comune di Serina: Regolamento di Polizia Urbana", url: "https://www.comune.serina.bg.it/export/sites/default/.galleries/documenti/atti/regolamenti/Regolamento-di-Polizia-Urbana.pdf" },
@@ -161195,7 +161196,7 @@
       terrainDescription: "Forest track and quiet lanes on the waymarked path, waymarked by the Comune di Fivizzano, grade T: from Turlago (about 680 m) to Fivizzano (about 560 m), between 560 m and 680 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Fivizzano publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Turlago: 2.4 km and about 40 m down to Fivizzano, then the same way back, about 1 h 45 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Turlago: 2.4 km and about 130 m down to Fivizzano, then the same way back, about 1 h 45 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Waymarked path: Turlago – Fivizzano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13436907" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -185356,7 +185357,7 @@
       terrainDescription: "Path and forest track on path 623C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Valico della Foce (about 700 m) to Grata (about 610 m), between 610 m and 700 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Carro and Maissana publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Valico della Foce: 1.1 km and about 0 m down to Grata, then the same way back, about 45 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Valico della Foce: 1.1 km and about 80 m down to Grata, then the same way back, about 45 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 623C: 623C: Valico della Foce – Grata (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4651479" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -185628,7 +185629,7 @@
       terrainDescription: "Forest track on path 157, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Beverone (about 680 m) to Rocchetta Vara (about 210 m), between 210 m and 680 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Rocchetta di Vara publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Beverone: 3.7 km and about 0 m down to Rocchetta Vara, then the same way back, about 3 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Beverone: 3.7 km and about 450 m down to Rocchetta Vara, then the same way back, about 3 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 157: 157: Beverone – Rocchetta Vara (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5123810" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -186103,7 +186104,7 @@
       terrainDescription: "Path and forest track on path 134C, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Vigà (about 620 m) to Molino Acerbi (about 460 m), between 460 m and 620 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Zignago publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Vigà: 0.8 km and about 0 m down to Molino Acerbi, then the same way back, about 1 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Vigà: 0.8 km and about 160 m down to Molino Acerbi, then the same way back, about 1 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 134C: 134C: Vigà – Molino Acerbi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7651411" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -200836,7 +200837,7 @@
       terrainDescription: "Path and quiet lanes on path 670, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Montale (about 150 m) to San Gottardo (about 20 m), between 20 m and 280 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Levanto’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Montale: 5.4 km and about 200 m down to San Gottardo, then the same way back, about 4 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Montale: 5.4 km to San Gottardo, then the same way back, about 4 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 670: 670: Montale – San Gottardo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4638135" },
         { label: "Comune di Levanto: Regolamento di Polizia Urbana", url: "https://levanto.halleyegov.it/halley//ht/e1910/1767094681164_regolamento_di_polizia_urbana.pdf" },
@@ -200974,7 +200975,7 @@
       terrainDescription: "Path on path 424, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Zanego (about 240 m) to Ameglia (about 100 m), between 100 m and 240 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale di Montemarcello-Magra-Vara requires a lead in the park, all year.",
-      tips: "Start at Zanego: 1.3 km and about 0 m down to Ameglia, then the same way back, about 1 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Zanego: 1.3 km and about 140 m down to Ameglia, then the same way back, about 1 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 424: 424: Zanego – Ameglia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17808666" },
         { label: "Parco di Montemarcello-Magra-Vara, Regolamento (art. 6: dogs)", url: "https://www.parcomagra.it/pianificazione-e-regolamenti/regolamento/" },
@@ -202475,7 +202476,7 @@
       terrainDescription: "Path and quiet lanes on path 409C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Velva (about 400 m) to Cottarzo (about 200 m), between 200 m and 400 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Castiglione Chiavarese’s regulation requires one or the other in public places, paths included.",
-      tips: "Start at Velva: 1.7 km and about 0 m down to Cottarzo, then the same way back, about 1 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Velva: 1.7 km and about 180 m down to Cottarzo, then the same way back, about 1 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 409C: 409C: Velva – Cottarzo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6818061" },
         { label: "Comune di Castiglione Chiavarese: regolamento", url: "https://www.comune.castiglione-chiavarese.ge.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_25.html" },
@@ -203299,7 +203300,7 @@
       terrainDescription: "Path, forest track and quiet lanes on path 262, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Pie’ di Foce (about 290 m) to Vara (about 30 m), between 30 m and 290 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Follo’s animal regulation requires one or the other in public places, and a lead for large dogs from 8:00 to 20:00.",
-      tips: "Start at Pie’ di Foce: 2.1 km and about 0 m down to Vara, then the same way back, about 1 h 50 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Pie’ di Foce: 2.1 km and about 260 m down to Vara, then the same way back, about 1 h 50 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 262: 262: Vara – Pie’ di Foce (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7506951" },
         { label: "Comune di Follo: animal regulation", url: "https://www.comune.follo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_81.html" },
@@ -203970,7 +203971,7 @@
       terrainDescription: "Path and quiet lanes on path 646, listed in the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Piazza (about 190 m) to Case Ghiara (about 70 m), between 70 m and 190 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Deiva Marina publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Piazza: 1.6 km and about 0 m down to Case Ghiara, then the same way back, about 1 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Piazza: 1.6 km and about 110 m down to Case Ghiara, then the same way back, about 1 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 646: 646: Piazza – Case Ghiara (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4626895" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -204307,7 +204308,7 @@
       terrainDescription: "Forest track and quiet lanes on path 233, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Carozzo (about 150 m) to La Pieve (about 20 m), between 20 m and 150 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: La Spezia’s animal regulation requires a lead in public places, paths included.",
-      tips: "Start at Carozzo: 1.5 km and about 0 m down to La Pieve, then the same way back, about 1 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Carozzo: 1.5 km and about 120 m down to La Pieve, then the same way back, about 1 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 233: 233: Carozzo – La Pieve (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4213713" },
         { label: "Comune di La Spezia: animal regulation", url: "https://www.comune.laspezia.it/amministrazione/documenti-e-dati/atti-normativi/ambiente-rifiuti-e-animali/regolamento-comunale-sulla-detenzione-e-la-tutela-degli-animali" },
@@ -205162,6 +205163,7 @@
       desc: "Waymarked path B36 from Staffa up through the woods past Alpe Meccia to Alpe Sonobierg, and back the same way: 6.5 km there and back with 660 m of climb, about 4 h 20."
     },
     'piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "Path T14 is reported as abandoned, poorly marked and destroyed at one point by a new road (OpenStreetMap relation 12905202, CAI Sezioni Est Monterosa, survey of 12 February 2023). Paused until the path is reported open again." },
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
       // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network on OpenStreetMap (CAI and regional path registers): “T14 - Montebuglio - Alpe Rusa”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
@@ -227120,6 +227122,7 @@
       desc: "Waymarked path 835B from Casa Donnini up through the woods to Casa Findone, and back the same way: 4.1 km there and back with 208 m of climb, about 1 h 40."
     },
     'apennines-castello-di-castelcorniglio-round-810c': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "The whole loop is on path 810C, which a CAI Parma mapper’s relation (OpenStreetMap 3154793) marks as closed by the landowner since December 2021. Paused until the path is reported open again." },
       // Hand audit: 14 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 1).
       // the waymarked path network on OpenStreetMap (CAI paths of the Emilia-Romagna Apennines): “Castel Corniglio - Specchio - Filippi - Castel Corniglio”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
       // Communes: Solignano (national rule; no commune dog rule used). No park or reserve on the line (Emilia-Romagna WFS). No Natura 2000 site. Roads: none tertiary or bigger; lanes 18%; no T2. The line is OSM hiking route 810C (relation 3154793, operator Comune di Solignano, cai_scale E), 7.6 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 411–693 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 71% judged on official aerial photos (25 December 2026).
@@ -250152,7 +250155,7 @@
       terrainDescription: "Path and quiet lanes on path 536, waymarked by the Club Alpino Italiano (CAI), grade E: from Selvino (about 950 m) to Trevasco (Nembro) (about 330 m), between 330 m and 990 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Nembro’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Selvino: 5.3 km and about 90 m down to Trevasco (Nembro), then the same way back, about 5 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Selvino: 5.3 km to Trevasco (Nembro), then the same way back, about 5 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 536: 536: Selvino – Trevasco (Nembro) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9974447" },
         { label: "Comune di Nembro: Regolamento di Polizia Urbana", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/4596/allegati/documento-pubblico/regolamenti/regolamento_polizia_urbanaapprovatodcc_18_2020.pdf" },
@@ -260225,7 +260228,7 @@
       terrainDescription: "Forest track on path 907, waymarked by the Club Alpino Italiano (CAI), grade T: from Croce Vecchia (about 1210 m) to San Miniato in Alpe (about 860 m), between 860 m and 1210 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Reggello’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Croce Vecchia: 3.6 km and about 0 m down to San Miniato in Alpe, then the same way back, about 2 h 45 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Croce Vecchia: 3.6 km and about 320 m down to San Miniato in Alpe, then the same way back, about 2 h 45 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 907: 907: Croce Vecchia – Tosi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/356131" },
         { label: "Comune di Reggello: Regolamento di Polizia Urbana", url: "https://www.comune.reggello.fi.it/sites/default/files/documenti/2024-12/1410174222201_Regolamento_Polizia_Urbana__1.pdf" },
@@ -261248,7 +261251,7 @@
       terrainDescription: "Path and forest track on path 605B, waymarked by the Comune di Sesto Fiorentino, grade T: from Piazzale Leonardo da Vinci (about 590 m) to Malafrasca (about 260 m), between 260 m and 590 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Sesto Fiorentino’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Piazzale Leonardo da Vinci: 2.1 km and about 0 m down to Malafrasca, then the same way back, about 2 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Piazzale Leonardo da Vinci: 2.1 km and about 300 m down to Malafrasca, then the same way back, about 2 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 605B: 605B: Piazzale L. da Vinci – Via di Malafrasca (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/2000095" },
         { label: "Comune di Sesto Fiorentino: Regolamento di Polizia Urbana", url: "https://servizi.comune.sesto-fiorentino.fi.it/4plone/statuto-e-regolamenti/ambiente-casa-e-territorio/copy_of_regolamento-di-polizia-urbana/at_download/file" },
@@ -261585,7 +261588,7 @@
       terrainDescription: "Path, forest track and quiet lanes on path 914B, waymarked by the Club Alpino Italiano (CAI), grade E: from Castagno d’Andrea (about 720 m) to Il Casone (about 500 m), between 500 m and 740 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "San Godenzo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Castagno d’Andrea: 2.2 km and about 20 m down to Il Casone, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Castagno d’Andrea: 2.2 km and about 210 m down to Il Casone, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 914B: 914B: Cimitero Castagno d’Andrea – Il Casone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/2344643" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -262736,7 +262739,7 @@
       terrainDescription: "Path and forest track on path 257A, waymarked by the Club Alpino Italiano (CAI), grade E: from Macchino (about 750 m) to Vellano (about 510 m), between 470 m and 750 m, past Cava Regoleta.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Massa e Cozzile’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Macchino: 4.8 km and about 330 m down to Vellano, then the same way back, about 3 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Macchino: 4.8 km to Vellano, then the same way back, about 3 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 257A: 257A: Macchino – Vellano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4260538" },
         { label: "Comune di Massa e Cozzile: Regolamento di Polizia Urbana", url: "https://comune.massa-e-cozzile.pt.it/wp-content/uploads/2023/11/Regolamento-polizia-urbana.pdf" },
@@ -263143,7 +263146,7 @@
       terrainDescription: "Path and forest track on path 501, waymarked by the Club Alpino Italiano (CAI), grade E: from Sella di Monte Lavane (about 1200 m) to Giogo di Corella (about 1120 m), between 940 m and 1200 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Dicomano’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Sella di Monte Lavane: 3.6 km and about 180 m down to Giogo di Corella, then the same way back, about 3 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Sella di Monte Lavane: 3.6 km to Giogo di Corella, then the same way back, about 3 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 501: 501: Sella di Monte Lavane – Percorso CAI 00 (Giogo di Corella) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5973604" },
         { label: "Comune di Dicomano: Regolamento di Polizia Urbana", url: "https://www.comune.dicomano.fi.it/sites/default/files/documenti/1421061549493_Regolamento_Polizia_Urbana.pdf" },
@@ -263753,7 +263756,7 @@
       terrainDescription: "Path on path 416A, waymarked by the the CAI path network of the Tuscan Apennines (Rete Escursionistica Toscana), grade E: from Migliana (about 620 m) to Campi bassi Vespaio (about 550 m), between 540 m and 750 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Cantagallo’s regolamento sugli animali requires a lead in public places, paths included.",
-      tips: "Start at Migliana: 2.5 km and about 160 m down to Campi bassi Vespaio, then the same way back, about 2 h 40 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Migliana: 2.5 km to Campi bassi Vespaio, then the same way back, about 2 h 40 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 416A: 416A: Migliana – Campi bassi Vespaio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7403644" },
         { label: "Comune di Cantagallo: regolamento sugli animali", url: "https://www.comune.cantagallo.po.it/documenti-e-dati/statuto-e-regolamenti/regolamenti-area-tecnica/regolamento-comunale-sui-diritti-degli-animali-da-pubblicare.pdf/@@download/file" },
@@ -264710,6 +264713,7 @@
       desc: "Path 721 from Cerreta to Monte Coloreta, through the woods and open slopes of the Alto Mugello: 8.4 km there and back with 598 m of climb, about 4 h 15."
     },
     'tuscany-osm-casaglia-poggio-degli-allocchi': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "The whole walk is on path 535A, which CAI Faenza’s relation (OpenStreetMap 9891042) marks as closed and not passable because of a landslide since 26 March 2025. Paused until the path is reported open again." },
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “535A: Casaglia – Percorso CAI 00 (Poggio degli Allocchi)”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
@@ -264903,7 +264907,7 @@
       terrainDescription: "Path on path 616A, waymarked by the the CAI path network of the Tuscan Apennines (Rete Escursionistica Toscana), grade E: from Piazzale Leonardo da Vinci (about 600 m) to Podere Casaccia (about 420 m), between 420 m and 600 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Sesto Fiorentino’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Piazzale Leonardo da Vinci: 1.6 km and about 0 m down to Podere Casaccia, then the same way back, about 1 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Piazzale Leonardo da Vinci: 1.6 km and about 170 m down to Podere Casaccia, then the same way back, about 1 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 616A: 616A: Piazzale Leonardo da Vinci – Podere Casaccia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11491686" },
         { label: "Comune di Sesto Fiorentino: Regolamento di Polizia Urbana", url: "https://servizi.comune.sesto-fiorentino.fi.it/4plone/statuto-e-regolamenti/ambiente-casa-e-territorio/copy_of_regolamento-di-polizia-urbana/at_download/file" },
@@ -265244,7 +265248,7 @@
       terrainDescription: "Path on path 263, waymarked by the Club Alpino Italiano (CAI), grade E: from San Quirico (about 540 m) to Mulino del Monti (about 260 m), between 260 m and 540 m, past Pontaccio.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead in Pescia’s built-up areas: its Regolamento di Polizia Urbana requires a lead in public places of the town.",
-      tips: "Start at San Quirico: 1.7 km and about 0 m down to Mulino del Monti, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at San Quirico: 1.7 km and about 270 m down to Mulino del Monti, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 263: 263: San Quirico – Mulino del Monti (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14678066" },
         { label: "Comune di Pescia: Regolamento di Polizia Urbana", url: "https://static-www.comune.pescia.pt.it/wp-content/uploads/2025/03/reg_polizia_urbana_aggiornato_signed-1.pdf" },
@@ -280022,7 +280026,7 @@
       terrainDescription: "Path and forest track on path 539, waymarked by the Club Alpino Italiano (CAI), grade E: from Campigno (about 610 m) to Crespino del Lamone (about 550 m), between 550 m and 930 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Marradi’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Campigno: 6.3 km and about 430 m down to Crespino del Lamone, then the same way back, about 5 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Campigno: 6.3 km to Crespino del Lamone, then the same way back, about 5 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 539: 539: Campigno – Crespino del Lamone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7820388" },
         { label: "Comune di Marradi: Regolamento di Polizia Urbana", url: "https://www.comune.marradi.fi.it/wp-content/uploads/2025/10/regolamento_di_polizia_urbana.pdf" },
@@ -280090,7 +280094,7 @@
       terrainDescription: "Path and forest track on path 117, waymarked by the Club Alpino Italiano (CAI), grade E: from Badia a Taona (about 1110 m) to Santo Stefano a Monachino (about 730 m), between 730 m and 1190 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Sambuca Pistoiese’s regolamento sugli animali requires one or the other in public places, paths included.",
-      tips: "Start at Badia a Taona: 6.6 km and about 510 m down to Santo Stefano a Monachino, then the same way back, about 5 h in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Badia a Taona: 6.6 km to Santo Stefano a Monachino, then the same way back, about 5 h in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 117: 117: Badia a Taona – Santo Stefano a Monachino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13216523" },
         { label: "Comune di Sambuca Pistoiese: regolamento sugli animali", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/6096/allegati/uffici/affari-generali/regolamenti-tributi/regolamento-comunale-per-la-tutela-degli-animali-e-polizia-veterniaria.pdf" },
@@ -283679,7 +283683,7 @@
       terrainDescription: "Forest track and quiet lanes on path 11, waymarked by the Comune di Capannori, grade E: from Matraia (about 290 m) to Marlia (about 50 m), between 50 m and 290 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
-      tips: "Start at Matraia: 3.8 km and about 20 m down to Marlia, then the same way back, about 2 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Matraia: 3.8 km and about 230 m down to Marlia, then the same way back, about 2 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 11: 11: Matraia – Marlia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5923620" },
         { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
@@ -286538,7 +286542,7 @@
       terrainDescription: "Forest track on path 110, waymarked by the Club Alpino Italiano (CAI), grade T: from Podere Morra (about 570 m) to Podere Ripostena (about 250 m), between 250 m and 570 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead, and muzzle large dogs: Sovicille’s Regolamento di Polizia Locale requires a lead on all public land, paths included.",
-      tips: "Start at Podere Morra: 6.1 km and about 10 m down to Podere Ripostena, then the same way back, about 4 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Podere Morra: 6.1 km and about 330 m down to Podere Ripostena, then the same way back, about 4 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 110: 110: Podere Morra – Podere Ripostena (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/306146" },
         { label: "Comune di Sovicille: Regolamento di Polizia Locale (Art. 32)", url: "https://www.comune.sovicille.si.it/s3prod/uploads/ckeditor/attachments/1/2/3/6/0/9/Regolamento_Polizia_Locale.pdf" },
@@ -286740,7 +286744,7 @@
       terrainDescription: "Path and forest track on path 112, waymarked by the Club Alpino Italiano (CAI), grade E: from Pieve di Molli (about 560 m) to Sovicille (about 250 m), between 240 m and 560 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead, and muzzle large dogs: Sovicille’s Regolamento di Polizia Locale requires a lead on all public land, paths included.",
-      tips: "Start at Pieve di Molli: 4.5 km and about 0 m down to Sovicille, then the same way back, about 3 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Pieve di Molli: 4.5 km and about 320 m down to Sovicille, then the same way back, about 3 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 112: 112: Sovicille – Pieve di Molli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/306191" },
         { label: "Comune di Sovicille: Regolamento di Polizia Locale (Art. 32)", url: "https://www.comune.sovicille.si.it/s3prod/uploads/ckeditor/attachments/1/2/3/6/0/9/Regolamento_Polizia_Locale.pdf" },
@@ -322012,7 +322016,7 @@
       terrainDescription: "Path, forest track and quiet lanes on path 601B, waymarked by the Comune di Sesto Fiorentino, grade T: from Collina (about 330 m) to Via di Isola (about 240 m), between 240 m and 330 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Sesto Fiorentino’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Collina: 1.6 km and about 0 m down to Via di Isola, then the same way back, about 1 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Collina: 1.6 km and about 90 m down to Via di Isola, then the same way back, about 1 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 601B: 601B: Collina – Via di Isola (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8308393" },
         { label: "Comune di Sesto Fiorentino: Regolamento di Polizia Urbana", url: "https://servizi.comune.sesto-fiorentino.fi.it/4plone/statuto-e-regolamenti/ambiente-casa-e-territorio/copy_of_regolamento-di-polizia-urbana/at_download/file" },
@@ -322213,7 +322217,7 @@
       terrainDescription: "Forest track and quiet lanes on path 069, waymarked by the Club Alpino Italiano (CAI), grade E: from Serra (about 790 m) to Molino della Ripa (about 550 m), between 550 m and 820 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Chiusi della Verna publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Serra: 4.7 km and about 60 m down to Molino della Ripa, then the same way back, about 3 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Serra: 4.7 km and about 210 m down to Molino della Ripa, then the same way back, about 3 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 069: 069: Sentiero 59 (099) a Serra – SP 62 presso il Molino della Ripa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15060257" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -322616,7 +322620,7 @@
       terrainDescription: "Path and forest track on path 861C, waymarked by the Club Alpino Italiano (CAI), grade E: from Case Barboni (about 980 m) to Casa del Re (about 840 m), between 840 m and 1020 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Sestino publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Case Barboni: 1.9 km and about 40 m down to Casa del Re, then the same way back, about 1 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Case Barboni: 1.9 km to Casa del Re, then the same way back, about 1 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 861C: 861C: Case Barboni – Casa del Re (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15020797" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -333598,7 +333602,7 @@
       terrainDescription: "Path and forest track on path 682, waymarked by the Club Alpino Italiano (CAI), grade E: from Rifugio Cantore (about 1430 m) to Vivo d’Orcia (about 890 m), between 890 m and 1430 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead or muzzled: Castiglione d’Orcia’s Regolamento di Polizia Urbana requires one or the other in all public spaces, paths included, and both where it is crowded.",
-      tips: "Start at Rifugio Cantore: 6.1 km and about 10 m down to Vivo d’Orcia, then the same way back, about 4 h 35 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      tips: "Start at Rifugio Cantore: 6.1 km and about 540 m down to Vivo d’Orcia, then the same way back, about 4 h 35 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
       sourceLinks: [
         { label: "Path 682: 682: Rifugio Cantore – Vivo d’Orcia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13909182" },
         { label: "Comune di Castiglione d’Orcia: Regolamento di Polizia Urbana (Art. 31)", url: "https://www.comune.castiglionedorcia.siena.it/s3/1796/allegati/regolamenti/area-tecnica-urbanistica-edilizia/2005_regolamento-di-polizia-urbana.pdf" },
@@ -333732,7 +333736,7 @@
       terrainDescription: "Path on path 659, waymarked by the Club Alpino Italiano (CAI), grade E: from Rifugio Amiatino (about 1280 m) to Pozzo della Stella (about 1220 m), between 1220 m and 1280 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Abbadia San Salvatore publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Rifugio Amiatino: 1.1 km and about 0 m down to Pozzo della Stella, then the same way back, about 45 min in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Rifugio Amiatino: 1.1 km and about 60 m down to Pozzo della Stella, then the same way back, about 45 min in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 659: 659: Rifugio Amiatino – Pozzo della Stella (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15016153" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -334005,7 +334009,7 @@
       terrainDescription: "Path, forest track and quiet lanes on path 353C, waymarked by the Club Alpino Italiano (CAI), grade E: from Sella (about 720 m) to Rifugio Ciaè (about 250 m), between 250 m and 720 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Montoggio’s Regolamento di Polizia Urbana requires a lead in all public places, paths included (art. 12), and a muzzle for medium and large dogs.",
-      tips: "Start at Sella: 4.0 km and about 10 m down to Rifugio Ciaè, then the same way back, about 3 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Sella: 4.0 km and about 440 m down to Rifugio Ciaè, then the same way back, about 3 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 353C: 353C: Rifugio Ciaè – Sella (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3631073" },
         { label: "Comune di Montoggio: Regolamento di Polizia Urbana", url: "https://comune.montoggio.ge.it/documento_pubblico/regolamento-polizia-urbana/" },
@@ -347458,7 +347462,7 @@
       terrainDescription: "Path and quiet lanes on path 121A, waymarked by the Club Alpino Italiano (CAI), grade E: from Cappelletta di Pej (about 1440 m) to Pej (about 1180 m), between 1180 m and 1440 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Zerba publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Cappelletta di Pej: 1.4 km and about 0 m down to Pej, then the same way back, about 1 h 45 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      tips: "Start at Cappelletta di Pej: 1.4 km and about 270 m down to Pej, then the same way back, about 1 h 45 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
       sourceLinks: [
         { label: "Path 121A: 121A: Cappelletta di Pej – Pej (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9943805" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
@@ -349682,7 +349686,7 @@
       terrainDescription: "Path on path 827D, waymarked by the Club Alpino Italiano (CAI), grade E: from Alpe (about 870 m) to mulini della Sissuola (about 710 m), between 700 m and 870 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
-      tips: "Start at Alpe: 1.2 km and about 10 m down to mulini della Sissuola, then the same way back, about 1 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Alpe: 1.2 km and about 170 m down to mulini della Sissuola, then the same way back, about 1 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 827D: 827D: Alpe – mulini della Sissuola (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/21857946" },
         { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
@@ -354225,6 +354229,7 @@
       desc: "Path 505 from Montemaggio to Martellona, through the woods and open slopes of the Valle Scrivia: 10.4 km there and back with 576 m of climb, about 4 h 20."
     },
     'liguria-osm-pietralavezzara-passo-della-bocchetta': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "The path above Pietralavezzara is reported as abandoned for years and not passable because of the vegetation (OpenStreetMap relation 7372701, survey of December 2024). That is the whole climb. Paused until the path is reported open again." },
       // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
       // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “258C: Pietralavezzara – Passo della Bocchetta”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
@@ -391973,7 +391978,7 @@
       terrainDescription: "A waymarked path (Champex): from L’Adray (about 1,519 m) the waymarked path drops through woods and clearings to Champex d’en-Bas (about 1,336 m).",
       waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
-      tips: "Start at L’Adray: 3.8 km and about 268 m down to Champex d’en-Bas, then the same way back, about 2 h 55 in all, measured by ORMA. Part shaded, part open.",
+      tips: "Start at L’Adray: 3.8 km to Champex d’en-Bas, then the same way back, about 2 h 55 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
         { label: "Waymarked path 19564400: Champex d'en Bas > L'Adray (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19564400" },
         { label: "Commune Orsières: rules read for dogs", url: "https://orsieres.ch/wp-content/uploads/2018/12/R%C3%A8glement-police.pdf" },
@@ -392052,6 +392057,7 @@
       desc: "The waymarked path from Chez les Reuses up through the woods to Le Signal, and back the same way: 2.6 km there and back with 280 m of climb, about 1 h 50."
     },
     'swiss-sarine-chateau-doex-gerignoz': {
+      withdrawal: { reason: 'path-closed', at: '2026-12-27', note: "Two stretches of the line are officially closed (geo.admin.ch hiking closures, read 27 December 2026): 264 m by the Sarine for storm damage, with no end date, and 477 m near the Gérignoz waterfall for falling trees, 31 October 2026 to 14 January 2027. Paused until the path is reported open again." },
       // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
       // the Swiss signposted hiking network on OpenStreetMap: “Chemin de la Sarine au Pays-d'Enhaut”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.

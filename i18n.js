@@ -1394,6 +1394,7 @@
     'hike.pausedSummary': '{km} km · {pct}% of the route',
     'hike.resumeAction': 'Resume',
     'hike.finishWalk': 'Finish walk',
+    'hike.finishShort': 'Finish',
     'hike.finishWontCount': 'Finishing now won’t count. A walk counts from {pct}% of the route.',
     'hike.suitQuestion': 'Did it suit {name}?',
     'hike.suitQuestionYourDog': 'Did it suit your dog?',
@@ -3753,6 +3754,7 @@
     'hike.pausedSummary': '{km} km · {pct}% del percorso',
     'hike.resumeAction': 'Riprendi',
     'hike.finishWalk': 'Termina la passeggiata',
+    'hike.finishShort': 'Termina',
     'hike.finishWontCount': 'Se termini ora non conta. Una passeggiata conta dal {pct}% del percorso.',
     'hike.suitQuestion': 'È andato bene per {name}?',
     'hike.suitQuestionYourDog': 'È andato bene per il tuo cane?',
@@ -4830,7 +4832,14 @@
   // from data/trail-text-it/<id>.js, keyed by the English sentence. The trail
   // record itself stays English: search and the dog-match engine read it.
   function trailText(text){
-    if (lang !== 'it' || typeof text !== 'string') return text;
+    if (typeof text !== 'string') return text;
+    // The plain wording readers get (data/trail-plain, docs/editorial/trail-wording.md),
+    // keyed by the record's own English sentence. Only what is shown changes:
+    // the record, which scoring and seasons read, stays as it is, and a record
+    // that is edited later simply stops matching.
+    const plain = window.ORMA_TRAIL_PLAIN && window.ORMA_TRAIL_PLAIN[lang === 'it' ? 'it' : 'en'];
+    if (plain && Object.prototype.hasOwnProperty.call(plain, text)) return plain[text];
+    if (lang !== 'it') return text;
     const table = window.ORMA_TRAIL_TEXT_IT;
     return (table && Object.prototype.hasOwnProperty.call(table, text) && table[text]) || text;
   }
@@ -4857,7 +4866,7 @@
       // hand translations in a generated data file.
       if (field === 'desc' && obj.curated === false) return translateImportedDesc(obj.desc || '');
     }
-    return obj[field] || '';
+    return trailText(obj[field]) || '';
   }
 
   function translateImportedDesc(s){

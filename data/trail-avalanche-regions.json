@@ -17848,13 +17848,6 @@
       ],
       "highPoint": 1024
     },
-    "swiss-anzeinde-from-derborence": {
-      "regions": [
-        "CH-1114",
-        "CH-4114"
-      ],
-      "highPoint": 2038
-    },
     "swiss-ardeve-from-grugnay": {
       "regions": [
         "CH-4114"
@@ -17866,13 +17859,6 @@
         "CH-5122"
       ],
       "highPoint": 2135
-    },
-    "swiss-arpette-from-champex-lac": {
-      "regions": [
-        "CH-4112",
-        "CH-4113"
-      ],
-      "highPoint": 1661
     },
     "swiss-bemont-from-bovernier": {
       "regions": [
@@ -17886,43 +17872,11 @@
       ],
       "highPoint": 1366
     },
-    "swiss-binntalhuette-from-brunnebiel": {
-      "regions": [
-        "CH-4242"
-      ],
-      "highPoint": 2254
-    },
-    "swiss-bistinepass-from-simplon-pass": {
-      "regions": [
-        "CH-4221",
-        "CH-4232"
-      ],
-      "highPoint": 2422
-    },
-    "swiss-bortelhuetten-from-wintrigmatta": {
-      "regions": [
-        "CH-4231"
-      ],
-      "highPoint": 2124
-    },
     "swiss-bovine-from-plan-de-lau": {
       "regions": [
         "CH-4112"
       ],
       "highPoint": 1965
-    },
-    "swiss-cabane-des-cles-from-la-loue": {
-      "regions": [
-        "CH-1121"
-      ],
-      "highPoint": 1334
-    },
-    "swiss-cabane-dessertze-from-thyon": {
-      "regions": [
-        "CH-4115",
-        "CH-4122"
-      ],
-      "highPoint": 2361
     },
     "swiss-champex-ladray-champex-den-bas": {
       "regions": [
@@ -17973,19 +17927,6 @@
       ],
       "highPoint": 1331
     },
-    "swiss-col-de-la-forclaz-from-trient": {
-      "regions": [
-        "CH-4111"
-      ],
-      "highPoint": 1538
-    },
-    "swiss-col-de-portalo-from-col-de-la-forclaz": {
-      "regions": [
-        "CH-4111",
-        "CH-4112"
-      ],
-      "highPoint": 2047
-    },
     "swiss-coude-du-rhone-from-dorenaz": {
       "regions": [
         "CH-1114",
@@ -18001,29 +17942,11 @@
       ],
       "highPoint": 1265
     },
-    "swiss-creusi-from-emosson-dam": {
-      "regions": [
-        "CH-4111"
-      ],
-      "highPoint": 1971
-    },
-    "swiss-croix-dincrene-from-barme": {
-      "regions": [
-        "CH-1312"
-      ],
-      "highPoint": 1791
-    },
     "swiss-dachli-from-krabel": {
       "regions": [
         "CH-2131"
       ],
       "highPoint": 920
-    },
-    "swiss-dorbon-from-derborence": {
-      "regions": [
-        "CH-4114"
-      ],
-      "highPoint": 1954
     },
     "swiss-durnand-bemont-from-le-borgeaud": {
       "regions": [
@@ -18036,12 +17959,6 @@
         "CH-3113"
       ],
       "highPoint": 1380
-    },
-    "swiss-faeld-from-binn": {
-      "regions": [
-        "CH-4242"
-      ],
-      "highPoint": 1538
     },
     "swiss-giw-gibidum-lake-loop": {
       "regions": [
@@ -18061,18 +17978,6 @@
       ],
       "highPoint": 1360
     },
-    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
-      "regions": [
-        "CH-4113"
-      ],
-      "highPoint": 2463
-    },
-    "swiss-gstaljini-from-gampel": {
-      "regions": [
-        "CH-4215"
-      ],
-      "highPoint": 1465
-    },
     "swiss-gubel-from-brulaui": {
       "regions": [
         "CH-3112"
@@ -18086,12 +17991,6 @@
       ],
       "highPoint": 1437
     },
-    "swiss-hannigalp-from-graechen": {
-      "regions": [
-        "CH-4221"
-      ],
-      "highPoint": 2123
-    },
     "swiss-hinter-saggberg-from-weiden": {
       "regions": [
         "CH-3114"
@@ -18103,24 +18002,6 @@
         "CH-3223"
       ],
       "highPoint": 1031
-    },
-    "swiss-l-affe-from-champex-lac": {
-      "regions": [
-        "CH-4113"
-      ],
-      "highPoint": 1485
-    },
-    "swiss-l-encrene-from-lac-des-chavonnes": {
-      "regions": [
-        "CH-1114"
-      ],
-      "highPoint": 1931
-    },
-    "swiss-l-hospitalet-from-lac-des-toules": {
-      "regions": [
-        "CH-4113"
-      ],
-      "highPoint": 2116
     },
     "swiss-la-crevasse-from-col-des-planches": {
       "regions": [
@@ -18135,84 +18016,11 @@
       ],
       "highPoint": 912
     },
-    "swiss-la-remointse-from-arolla": {
-      "regions": [
-        "CH-4123"
-      ],
-      "highPoint": 2430
-    },
-    "swiss-la-tseumette-from-mauvoisin": {
-      "regions": [
-        "CH-4116"
-      ],
-      "highPoint": 2285
-    },
-    "swiss-la-vare-from-pont-de-nant": {
-      "regions": [
-        "CH-1114"
-      ],
-      "highPoint": 1780
-    },
-    "swiss-lac-bleu-from-arolla": {
-      "regions": [
-        "CH-4123"
-      ],
-      "highPoint": 2144
-    },
-    "swiss-lac-chabloz-from-solalex": {
-      "regions": [
-        "CH-1114"
-      ],
-      "highPoint": 1818
-    },
-    "swiss-lac-de-derborence-from-godey": {
-      "regions": [
-        "CH-4114"
-      ],
-      "highPoint": 1534
-    },
-    "swiss-lac-de-vernamiege-from-nax": {
-      "regions": [
-        "CH-4122"
-      ],
-      "highPoint": 1751
-    },
-    "swiss-lac-du-goilly-from-la-boveresse": {
-      "regions": [
-        "CH-4115"
-      ],
-      "highPoint": 1718
-    },
-    "swiss-lac-noir-from-villars": {
-      "regions": [
-        "CH-1114"
-      ],
-      "highPoint": 1809
-    },
     "swiss-landwasserviadukt-from-alvaneu-bad": {
       "regions": [
         "CH-5231"
       ],
       "highPoint": 1054
-    },
-    "swiss-larschy-from-leukerbad": {
-      "regions": [
-        "CH-4211",
-        "CH-4215"
-      ],
-      "highPoint": 1578
-    },
-    "swiss-le-chateau-from-lac-des-toules": {
-      "regions": [
-        "CH-4113"
-      ],
-      "highPoint": 1835
-    },
-    "swiss-le-coeur-from-bourg-saint-pierre": {
-      "regions": [
-        "CH-4113"
-      ],
-      "highPoint": 2274
     },
     "swiss-leidboden-from-davos-wiesen": {
       "regions": [
@@ -18225,24 +18033,6 @@
         "CH-1111"
       ],
       "highPoint": 1198
-    },
-    "swiss-les-chargiaux-from-chateau-d-oex": {
-      "regions": [
-        "CH-1112"
-      ],
-      "highPoint": 1410
-    },
-    "swiss-les-frasses-from-grimentz": {
-      "regions": [
-        "CH-4124"
-      ],
-      "highPoint": 1548
-    },
-    "swiss-les-mayens-de-veisivi-from-arolla": {
-      "regions": [
-        "CH-4123"
-      ],
-      "highPoint": 2113
     },
     "swiss-les-moulins-from-etiez": {
       "regions": [
@@ -18257,49 +18047,17 @@
       ],
       "highPoint": 1955
     },
-    "swiss-les-voualans-from-vercorin": {
-      "regions": [
-        "CH-4122",
-        "CH-4124"
-      ],
-      "highPoint": 1310
-    },
-    "swiss-marecot-from-van-d-en-bas": {
-      "regions": [
-        "CH-1312",
-        "CH-4111"
-      ],
-      "highPoint": 1422
-    },
-    "swiss-mayen-de-la-cretha-from-evolene": {
-      "regions": [
-        "CH-4122"
-      ],
-      "highPoint": 1911
-    },
     "swiss-menzberg-from-gutenegg": {
       "regions": [
         "CH-2112"
       ],
       "highPoint": 1015
     },
-    "swiss-nava-from-ayer": {
-      "regions": [
-        "CH-4124"
-      ],
-      "highPoint": 2149
-    },
     "swiss-ober-murtschen-from-merlen": {
       "regions": [
         "CH-3223"
       ],
       "highPoint": 1730
-    },
-    "swiss-obere-euschels-from-jaun": {
-      "regions": [
-        "CH-1121"
-      ],
-      "highPoint": 1569
     },
     "swiss-obersee-and-nafels-berg-loop": {
       "regions": [
@@ -18313,36 +18071,11 @@
       ],
       "highPoint": 902
     },
-    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
-      "regions": [
-        "CH-4113"
-      ],
-      "highPoint": 2695
-    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "regions": [
         "CH-4114"
       ],
       "highPoint": 832
-    },
-    "swiss-pierre-du-moelle-from-les-fers": {
-      "regions": [
-        "CH-1112",
-        "CH-1113"
-      ],
-      "highPoint": 2013
-    },
-    "swiss-plan-de-la-chaux-from-les-ars": {
-      "regions": [
-        "CH-4113"
-      ],
-      "highPoint": 2030
-    },
-    "swiss-plan-de-lau-from-champex-den-haut": {
-      "regions": [
-        "CH-4112"
-      ],
-      "highPoint": 1485
     },
     "swiss-planajeur-from-les-granges": {
       "regions": [
@@ -18355,12 +18088,6 @@
         "CH-5231"
       ],
       "highPoint": 1523
-    },
-    "swiss-quin-from-cabane-brunet": {
-      "regions": [
-        "CH-4116"
-      ],
-      "highPoint": 2228
     },
     "swiss-riom-from-lai-barnagn": {
       "regions": [
@@ -18386,12 +18113,6 @@
       ],
       "highPoint": 986
     },
-    "swiss-sautodoz-from-haut-de-caux": {
-      "regions": [
-        "CH-1111"
-      ],
-      "highPoint": 1785
-    },
     "swiss-schonboden-from-davos-wiesen": {
       "regions": [
         "CH-5231"
@@ -18410,30 +18131,12 @@
       ],
       "highPoint": 1656
     },
-    "swiss-sickerchaeller-from-binn": {
-      "regions": [
-        "CH-4242"
-      ],
-      "highPoint": 1936
-    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "regions": [
         "CH-4111",
         "CH-4115"
       ],
       "highPoint": 746
-    },
-    "swiss-stafel-from-rosswald": {
-      "regions": [
-        "CH-4231"
-      ],
-      "highPoint": 1986
-    },
-    "swiss-tewaldji-from-saas-grund": {
-      "regions": [
-        "CH-4223"
-      ],
-      "highPoint": 1834
     },
     "swiss-turliboden-from-moos": {
       "regions": [
@@ -18446,24 +18149,6 @@
         "CH-4212"
       ],
       "highPoint": 2352
-    },
-    "swiss-varneralp-from-colombire": {
-      "regions": [
-        "CH-4121"
-      ],
-      "highPoint": 2232
-    },
-    "swiss-vasevay-from-mauvoisin": {
-      "regions": [
-        "CH-4116"
-      ],
-      "highPoint": 2151
-    },
-    "swiss-volovron-from-evolene": {
-      "regions": [
-        "CH-4122"
-      ],
-      "highPoint": 1742
     },
     "swiss-wildspitz-from-halsegg": {
       "regions": [

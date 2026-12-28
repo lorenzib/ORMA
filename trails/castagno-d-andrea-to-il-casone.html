@@ -237,6 +237,7 @@
               </div>
             </details>
             <div class="td-share-pop" id="tdSharePop" hidden>
+              <div class="td-share-head"><strong id="tdShareTitle"></strong><button type="button" class="td-share-close" id="tdShareClose">×</button></div>
               <button type="button" id="tdCopyLink" data-i18n="page.trail.copyLink">Copy link</button>
               <a id="tdShareSms" href="#" data-i18n="page.trail.messageAWalkingBuddy">Message a walking buddy</a>
               <a id="tdShareMail" href="#" data-i18n="page.trail.emailThisTrail">Email this trail</a>
@@ -380,7 +381,7 @@
     <p><b>Route:</b> Follow the waymarks of path 914B to Il Casone. Come back the same way.</p>
     <p><b>Key turns:</b> Path 914B waymarks from Castagno d’Andrea; Il Casone; back the same way.</p>
 <h2>Good to know</h2>
-    <p>Start at Castagno d’Andrea: 2.2 km and about 20 m down to Il Casone, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.</p>
+    <p>Start at Castagno d’Andrea: 2.2 km and about 210 m down to Il Casone, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.</p>
             </div>
             <p id="matchDescription" style="margin-top:0;"></p>
             <ul id="td2AboutRows" class="tp-about-rows" hidden></ul>
@@ -411,7 +412,7 @@
         <!-- PHOTOS AND REVIEWS: one card (owner, 10 Dec). Guests see a log-in
              line instead of the rating paws and the two buttons. -->
         <div class="td2-card td2-section td2-community-card" id="td2ReviewsCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Reviews</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Add a photo</span></button><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Write a review</span></button></span></div>
+          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Reviews</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Add a photo</span></button><button id="addReviewBtn" type="button" class="add-review-btn" hidden><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Write a review</span></button></span></div>
           <p class="tp-guest-review" id="tpGuestReview" hidden><span data-i18n="page.trail.reviewGuestLine">Log in to rate this walk, write a review or add a photo.</span> <button type="button" class="tp-guest-review__btn" id="tpGuestReviewBtn" data-i18n="nav.login">Log in</button></p>
           <div class="tp-rate" data-member-only hidden>
             <span class="tp-rate-q" data-i18n="page.trail.rateQuestion">How was this walk with your dog?</span>
@@ -542,7 +543,7 @@
 
 <script src="device-handoff.js?v=20261214-1"></script>
 <script src="mobile-nav.js?v=20261227-1"></script>
-<script src="i18n.js?v=20261227-1"></script>
+<script src="i18n.js?v=20261227-2"></script>
 <script src="trail-layout.js?v=20261210-3"></script>
 <script>
   // Account services are useful after the page is interactive, but loading
@@ -633,6 +634,6 @@
 </script>
 <script src="orma-icons.js?v=20261204-1" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
-<script src="trail-app.bundle.js?v=20261227-1" defer></script>
+<script src="trail-app.bundle.js?v=20261227-2" defer></script>
 </body>
 </html>

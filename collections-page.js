@@ -501,7 +501,7 @@
       collection.tripLength,
     ].filter(Boolean);
     grid.innerHTML = `<article class="coll-open" data-collection-card="${esc(collection.id)}">
-      <nav class="coll-crumb" aria-label="${tx('Breadcrumb')}"><a href="collections.html">${tx('Collections')}</a><span aria-hidden="true">›</span><span>${esc(collection.regionLabel)}</span></nav>
+      <nav class="coll-crumb" aria-label="${tx('Breadcrumb')}"><a href="collections.html">← ${tx('Collections')}</a><span aria-hidden="true">·</span><span>${esc(collection.regionLabel)}</span></nav>
       <h1>${esc(collection.title)}</h1>
       <p class="coll-lede">${esc(collection.description)}</p>
       <ul class="coll-facts">${facts.map(fact => `<li>${esc(fact)}</li>`).join('')}</ul>

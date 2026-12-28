@@ -66,6 +66,9 @@
   body.wr-site-top .topnav{position:fixed;top:0;left:0;right:0;z-index:30;}
   body.wr-site-top .wr-apponly{top:var(--topnav-sticky-offset,64px);}
   .wr-gate-card .wr-apponly-soon[hidden],.wr-gate-card a[hidden]{display:none;}
+  /* The two ways on are buttons: as plain text they did not read as links. */
+  .wr-gate-card .wr-apponly-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;box-sizing:border-box;margin:6px 4px 0;padding:0 24px;border-radius:23px;background:transparent;border:1.5px solid rgba(255,255,255,.6);color:#fff;font:700 15px 'Inter',sans-serif;}
+  .wr-gate-card .wr-apponly-btn--main{background:#F2E4B8;border-color:#F2E4B8;color:#2E4034;}
   .wr-gate-card .wr-gate-later{background:none;color:#DDE5D8;min-height:44px;box-sizing:border-box;padding:13px 18px;font-weight:700;}
   /* Until a recording starts, a phone keeps the four tabs under the Record
      screen, so there is always a way out (walk-page.js draws them). */
@@ -138,13 +141,13 @@
     <p class="wr-apponly-soon" id="wrAppOnlySoon" hidden></p>
     <div class="wr-gate-actions">
       <a id="wrAppOnlyStore" hidden target="_blank" rel="noopener"></a>
-      <a href="route-planner.html" class="wr-gate-later" id="wrAppOnlyPlan"></a>
-      <a href="./?view=explore" class="wr-gate-later" id="wrAppOnlyBack"></a>
+      <a href="route-planner.html" class="wr-apponly-btn wr-apponly-btn--main" id="wrAppOnlyPlan"></a>
+      <a href="./?view=explore" class="wr-apponly-btn" id="wrAppOnlyBack"></a>
     </div>
   </div>
 </div>
 
-<script src="i18n.js?v=20261227-1"></script>
+<script src="i18n.js?v=20261227-2"></script>
 <script src="device-handoff.js?v=20261214-1"></script>
 <script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="journal-store.js?v=20261201-53"></script>

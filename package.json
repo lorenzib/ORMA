@@ -147,6 +147,8 @@
     }
   },
   "jest": {
+    "maxWorkers": 4,
+    "workerIdleMemoryLimit": "1.5GB",
     "testEnvironment": "jsdom",
     "globalSetup": "<rootDir>/scripts/jest-temp-setup.js",
     "globalTeardown": "<rootDir>/scripts/jest-temp-teardown.js",

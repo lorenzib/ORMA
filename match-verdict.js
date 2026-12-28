@@ -186,8 +186,8 @@
     const pick=(exposed||list[0]).trim();
     const i18n=opts.i18n||(typeof globalThis!=='undefined'&&globalThis.DoloPawsI18n);
     const lang=i18n?(typeof i18n.lang==='function'?i18n.lang():i18n.lang):'en';
-    if(!lang||lang==='en')return pick;
-    const shown=typeof i18n.trailText==='function'?i18n.trailText(pick):pick;
+    const shown=i18n&&typeof i18n.trailText==='function'?i18n.trailText(pick):pick;
+    if(!lang||lang==='en')return shown||pick;
     return shown&&shown!==pick?shown:'';
   }
   function cardWatch(trail,recommendation,options){

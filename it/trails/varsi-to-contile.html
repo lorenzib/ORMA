@@ -238,6 +238,7 @@
               </div>
             </details>
             <div class="td-share-pop" id="tdSharePop" hidden>
+              <div class="td-share-head"><strong id="tdShareTitle"></strong><button type="button" class="td-share-close" id="tdShareClose">×</button></div>
               <button type="button" id="tdCopyLink" data-i18n="page.trail.copyLink">Copia link</button>
               <a id="tdShareSms" href="/it/trails/varsi-to-contile.html#" data-i18n="page.trail.messageAWalkingBuddy">Invia a un compagno di passeggiate</a>
               <a id="tdShareMail" href="/it/trails/varsi-to-contile.html#" data-i18n="page.trail.emailThisTrail">Invia questo sentiero via email</a>
@@ -412,7 +413,7 @@
         <!-- PHOTOS AND REVIEWS: one card (owner, 10 Dec). Guests see a log-in
              line instead of the rating paws and the two buttons. -->
         <div class="td2-card td2-section td2-community-card" id="td2ReviewsCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Recensioni</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Aggiungi una foto</span></button><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Scrivi una recensione</span></button></span></div>
+          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Recensioni</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Aggiungi una foto</span></button><button id="addReviewBtn" type="button" class="add-review-btn" hidden><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Scrivi una recensione</span></button></span></div>
           <p class="tp-guest-review" id="tpGuestReview" hidden><span data-i18n="page.trail.reviewGuestLine">Accedi per valutare questa passeggiata, scrivere una recensione o aggiungere una foto.</span> <button type="button" class="tp-guest-review__btn" id="tpGuestReviewBtn" data-i18n="nav.login">Accedi</button></p>
           <div class="tp-rate" data-member-only hidden>
             <span class="tp-rate-q" data-i18n="page.trail.rateQuestion">Com’è andata questa passeggiata con il tuo cane?</span>
@@ -543,7 +544,7 @@
 
 <script src="/device-handoff.js?v=20261214-1"></script>
 <script src="/mobile-nav.js?v=20261227-1"></script>
-<script src="/i18n.js?v=20261227-1"></script>
+<script src="/i18n.js?v=20261227-2"></script>
 <script src="/trail-layout.js?v=20261210-3"></script>
 <script>
   // Account services are useful after the page is interactive, but loading
@@ -634,6 +635,6 @@
 </script>
 <script src="/orma-icons.js?v=20261204-1" defer></script>
 <script src="/trail-card-visual.js?v=20260902-1" defer></script>
-<script src="/trail-app.bundle.js?v=20261227-1" defer></script>
+<script src="/trail-app.bundle.js?v=20261227-2" defer></script>
 </body>
 </html>
