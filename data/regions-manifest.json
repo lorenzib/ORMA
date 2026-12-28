@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:35:06.168Z",
+  "generatedAt": "2026-12-28T09:50:35.390Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -2623,7 +2623,7 @@
     },
     "piedmont": {
       "trailCount": 993,
-      "trails": "data/regions/piedmont-trails.js?v=f1e87c39c4b9",
+      "trails": "data/regions/piedmont-trails.js?v=f37afd4ef904",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=9c4bece43de4",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=b4dc5cdb8adc",
@@ -3190,7 +3190,7 @@
         "piedmont-cappella-olocco-seccatoio": "data/trail-details/piedmont-cappella-olocco-seccatoio.js?v=5036744ccccc",
         "piedmont-borgo-di-valcasotto-cappella-di-san-rocco": "data/trail-details/piedmont-borgo-di-valcasotto-cappella-di-san-rocco.js?v=3d0787bb9890",
         "piedmont-staffa-macugnaga": "data/trail-details/piedmont-staffa-macugnaga.js?v=a59d5822fbae",
-        "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo": "data/trail-details/piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo.js?v=858033e85c32",
+        "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo": "data/trail-details/piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo.js?v=d676dfe4c131",
         "piedmont-prese-damon-prese-di-mezzo": "data/trail-details/piedmont-prese-damon-prese-di-mezzo.js?v=3ecae68155d3",
         "piedmont-piaro-oratorio-di-sant-antonio-abate": "data/trail-details/piedmont-piaro-oratorio-di-sant-antonio-abate.js?v=1cec97c0f13a",
         "piedmont-calcinere-parrocchiale-di-sant-antonio-abate": "data/trail-details/piedmont-calcinere-parrocchiale-di-sant-antonio-abate.js?v=a7c360917f48",
@@ -3689,7 +3689,7 @@
     },
     "liguria": {
       "trailCount": 247,
-      "trails": "data/regions/liguria-trails.js?v=d440c1075088",
+      "trails": "data/regions/liguria-trails.js?v=34a6ccfc9366",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=fab05922f442",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=3ef0487272a9",
@@ -3920,7 +3920,7 @@
         "liguria-osm-colle-scravaion-giogo-di-toirano": "data/trail-details/liguria-osm-colle-scravaion-giogo-di-toirano.js?v=dcb6824cd610",
         "liguria-osm-capanne-di-carrega-passo-della-maddalena": "data/trail-details/liguria-osm-capanne-di-carrega-passo-della-maddalena.js?v=c8013f6bc0a4",
         "liguria-osm-montemaggio-martellona": "data/trail-details/liguria-osm-montemaggio-martellona.js?v=af2185d2e0b5",
-        "liguria-osm-pietralavezzara-passo-della-bocchetta": "data/trail-details/liguria-osm-pietralavezzara-passo-della-bocchetta.js?v=4efc83880f0c",
+        "liguria-osm-pietralavezzara-passo-della-bocchetta": "data/trail-details/liguria-osm-pietralavezzara-passo-della-bocchetta.js?v=6254a3fe324e",
         "liguria-osm-ossegna-salterana": "data/trail-details/liguria-osm-ossegna-salterana.js?v=dfcd18b789e4",
         "liguria-osm-arzeno-passo-del-biscia": "data/trail-details/liguria-osm-arzeno-passo-del-biscia.js?v=8c2c2eb6470d",
         "liguria-osm-triora-loop": "data/trail-details/liguria-osm-triora-loop.js?v=b3f0d5f674cc",
@@ -4184,7 +4184,7 @@
     },
     "apennines": {
       "trailCount": 733,
-      "trails": "data/regions/apennines-trails.js?v=df54a46a0530",
+      "trails": "data/regions/apennines-trails.js?v=5d5e2702ed71",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=929f7438872c",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=438d7944e044",
@@ -4331,7 +4331,7 @@
         "apennines-tugo-monte-valoria-733": "data/trail-details/apennines-tugo-monte-valoria-733.js?v=94a28d745775",
         "apennines-san-lorenzo-round-181": "data/trail-details/apennines-san-lorenzo-round-181.js?v=ad66fd3e2bb1",
         "apennines-casa-donnini-valbona-835b": "data/trail-details/apennines-casa-donnini-valbona-835b.js?v=ff9cd4fcc58c",
-        "apennines-castello-di-castelcorniglio-round-810c": "data/trail-details/apennines-castello-di-castelcorniglio-round-810c.js?v=6c30a9eb37b3",
+        "apennines-castello-di-castelcorniglio-round-810c": "data/trail-details/apennines-castello-di-castelcorniglio-round-810c.js?v=0a579280dce1",
         "apennines-la-cammina-madonnina-del-moro-845a": "data/trail-details/apennines-la-cammina-madonnina-del-moro-845a.js?v=1d025431a87f",
         "apennines-pellegrino-parmense-monte-santa-cristina-804": "data/trail-details/apennines-pellegrino-parmense-monte-santa-cristina-804.js?v=b92e54951f17",
         "apennines-besozzola-chiesa-la-pasqualina-822": "data/trail-details/apennines-besozzola-chiesa-la-pasqualina-822.js?v=6a97037cb5a9",
@@ -4411,7 +4411,7 @@
         "tuscany-osm-vallombrosa-bocca-di-lupo": "data/trail-details/tuscany-osm-vallombrosa-bocca-di-lupo.js?v=fb14207da9f5",
         "tuscany-osm-le-mulina-sella-degli-scollini": "data/trail-details/tuscany-osm-le-mulina-sella-degli-scollini.js?v=8c1b0802d70e",
         "tuscany-osm-cerreta-monte-coloreta": "data/trail-details/tuscany-osm-cerreta-monte-coloreta.js?v=a2da88d30207",
-        "tuscany-osm-casaglia-poggio-degli-allocchi": "data/trail-details/tuscany-osm-casaglia-poggio-degli-allocchi.js?v=4041dbaf16b6",
+        "tuscany-osm-casaglia-poggio-degli-allocchi": "data/trail-details/tuscany-osm-casaglia-poggio-degli-allocchi.js?v=304eaa22d6bd",
         "tuscany-osm-gattaia-giogana": "data/trail-details/tuscany-osm-gattaia-giogana.js?v=d9cd7b70caeb",
         "tuscany-osm-piazzale-leonardo-da-vinci-podere-casaccia": "data/trail-details/tuscany-osm-piazzale-leonardo-da-vinci-podere-casaccia.js?v=b8024dcaa2ce",
         "tuscany-osm-casa-rossa-case-castiglione": "data/trail-details/tuscany-osm-casa-rossa-case-castiglione.js?v=6df380f8b9fa",
@@ -5224,7 +5224,7 @@
     },
     "switzerland": {
       "trailCount": 189,
-      "trails": "data/regions/switzerland-trails.js?v=b816679cd7fa",
+      "trails": "data/regions/switzerland-trails.js?v=887377e84527",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",
@@ -5321,7 +5321,7 @@
         "gantrisch-alp-selibuehl-stierenhuette": "data/trail-details/gantrisch-alp-selibuehl-stierenhuette.js?v=1d0fd47ad034",
         "gantrisch-guerbequelle-wasserscheide": "data/trail-details/gantrisch-guerbequelle-wasserscheide.js?v=fc76ab74c844",
         "gantrisch-ochsen-schwefelbergbad": "data/trail-details/gantrisch-ochsen-schwefelbergbad.js?v=cb78c55b7714",
-        "gantrisch-guggersbach-senseauen-duetschbachfall": "data/trail-details/gantrisch-guggersbach-senseauen-duetschbachfall.js?v=932b27cfeb3e",
+        "gantrisch-guggersbach-senseauen-duetschbachfall": "data/trail-details/gantrisch-guggersbach-senseauen-duetschbachfall.js?v=f60b9057514b",
         "bellwald-egga-fieschertal-st-anna": "data/trail-details/bellwald-egga-fieschertal-st-anna.js?v=9c33da984812",
         "goms-kneippweg-blitzingen": "data/trail-details/goms-kneippweg-blitzingen.js?v=3c0542759166",
         "obwalden-haldimattstock": "data/trail-details/obwalden-haldimattstock.js?v=c192c5788090",
@@ -5365,7 +5365,7 @@
         "swiss-ardeve-from-grugnay": "data/trail-details/swiss-ardeve-from-grugnay.js?v=8189e1987974",
         "swiss-champex-ladray-champex-den-bas": "data/trail-details/swiss-champex-ladray-champex-den-bas.js?v=696a09013218",
         "swiss-champex-le-signal-from-chez-les-reuses": "data/trail-details/swiss-champex-le-signal-from-chez-les-reuses.js?v=c067c717a027",
-        "swiss-sarine-chateau-doex-gerignoz": "data/trail-details/swiss-sarine-chateau-doex-gerignoz.js?v=d5b4058f1bab",
+        "swiss-sarine-chateau-doex-gerignoz": "data/trail-details/swiss-sarine-chateau-doex-gerignoz.js?v=4e9c5d7cc633",
         "swiss-salvan-from-vernayaz": "data/trail-details/swiss-salvan-from-vernayaz.js?v=f633171cb857",
         "swiss-coude-du-rhone-from-dorenaz": "data/trail-details/swiss-coude-du-rhone-from-dorenaz.js?v=d51b8afb0967",
         "swiss-passerelle-a-farinet-from-saillon": "data/trail-details/swiss-passerelle-a-farinet-from-saillon.js?v=bc9a588606e1",
@@ -21585,15 +21585,21 @@
     "colle-savente-sulmona": "sulmona-osmcai-357b-colle-savente"
   },
   "noPage": [
+    "apennines-castello-di-castelcorniglio-round-810c",
     "cadini",
     "fassa-moena-soraga-acqua",
     "fassa-val-freida",
+    "gantrisch-guggersbach-senseauen-duetschbachfall",
+    "liguria-osm-pietralavezzara-passo-della-bocchetta",
     "osm-12165590",
     "osm-12182936",
     "osm-13337921",
     "osm-14058632",
     "osm-14381788",
     "osm-7548489",
+    "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo",
+    "swiss-sarine-chateau-doex-gerignoz",
+    "tuscany-osm-casaglia-poggio-degli-allocchi",
     "weissensee-nordic-2-urschitz",
     "weissensee-nordic-8-naggler-alm",
     "weissensee-techendorf-tschabitscher-kreuzwirt"
