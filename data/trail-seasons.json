@@ -63050,6 +63050,22 @@
         "highPoint": 1024
       }
     },
+    "swiss-anzeinde-from-derborence": {
+      "highPoint": 2038,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2038
+      }
+    },
     "swiss-ardeve-from-grugnay": {
       "highPoint": 1454,
       "snow": {
@@ -63079,6 +63095,20 @@
         }
       }
     },
+    "swiss-arpette-from-champex-lac": {
+      "highPoint": 1661,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1661
+      }
+    },
     "swiss-bemont-from-bovernier": {
       "highPoint": 849,
       "snow": {
@@ -63103,6 +63133,54 @@
         "highPoint": 1366
       }
     },
+    "swiss-binntalhuette-from-brunnebiel": {
+      "highPoint": 2254,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2254
+      }
+    },
+    "swiss-bistinepass-from-simplon-pass": {
+      "highPoint": 2422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2422
+      }
+    },
+    "swiss-bortelhuetten-from-wintrigmatta": {
+      "highPoint": 2124,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2124
+      }
+    },
     "swiss-bovine-from-plan-de-lau": {
       "highPoint": 1965,
       "snow": {
@@ -63116,6 +63194,34 @@
         ],
         "likelihood": "likely",
         "highPoint": 1965
+      }
+    },
+    "swiss-cabane-des-cles-from-la-loue": {
+      "highPoint": 1334,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1334
+      }
+    },
+    "swiss-cabane-dessertze-from-thyon": {
+      "highPoint": 2361,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2361
       }
     },
     "swiss-champex-ladray-champex-den-bas": {
@@ -63216,6 +63322,34 @@
         "highPoint": 1331
       }
     },
+    "swiss-col-de-la-forclaz-from-trient": {
+      "highPoint": 1538,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1538
+      }
+    },
+    "swiss-col-de-portalo-from-col-de-la-forclaz": {
+      "highPoint": 2047,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2047
+      }
+    },
     "swiss-coude-du-rhone-from-dorenaz": {
       "highPoint": 462,
       "snow": {
@@ -63240,6 +63374,35 @@
         "highPoint": 1265
       }
     },
+    "swiss-creusi-from-emosson-dam": {
+      "highPoint": 1971,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1971
+      }
+    },
+    "swiss-croix-dincrene-from-barme": {
+      "highPoint": 1791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1791
+      }
+    },
     "swiss-dachli-from-krabel": {
       "highPoint": 920,
       "snow": {
@@ -63250,6 +63413,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 920
+      }
+    },
+    "swiss-dorbon-from-derborence": {
+      "highPoint": 1954,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1954
       }
     },
     "swiss-durnand-bemont-from-le-borgeaud": {
@@ -63274,6 +63452,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1380
+      }
+    },
+    "swiss-faeld-from-binn": {
+      "highPoint": 1538,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1538
       }
     },
     "swiss-giw-gibidum-lake-loop": {
@@ -63316,6 +63506,34 @@
         "highPoint": 1360
       }
     },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "highPoint": 2463,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2463
+      }
+    },
+    "swiss-gstaljini-from-gampel": {
+      "highPoint": 1465,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1465
+      }
+    },
     "swiss-gubel-from-brulaui": {
       "highPoint": 1330,
       "recommended": {
@@ -63350,6 +63568,22 @@
         }
       }
     },
+    "swiss-hannigalp-from-graechen": {
+      "highPoint": 2123,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2123
+      }
+    },
     "swiss-hinter-saggberg-from-weiden": {
       "highPoint": 1069,
       "recommended": {
@@ -63380,6 +63614,49 @@
         "highPoint": 1031
       }
     },
+    "swiss-l-affe-from-champex-lac": {
+      "highPoint": 1485,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1485
+      }
+    },
+    "swiss-l-encrene-from-lac-des-chavonnes": {
+      "highPoint": 1931,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1931
+      }
+    },
+    "swiss-l-hospitalet-from-lac-des-toules": {
+      "highPoint": 2116,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2116
+      }
+    },
     "swiss-la-crevasse-from-col-des-planches": {
       "highPoint": 1794,
       "snow": {
@@ -63406,6 +63683,139 @@
         "highPoint": 912
       }
     },
+    "swiss-la-remointse-from-arolla": {
+      "highPoint": 2430,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2430
+      }
+    },
+    "swiss-la-tseumette-from-mauvoisin": {
+      "highPoint": 2285,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2285
+      }
+    },
+    "swiss-la-vare-from-pont-de-nant": {
+      "highPoint": 1780,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1780
+      }
+    },
+    "swiss-lac-bleu-from-arolla": {
+      "highPoint": 2144,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Swiss Hiking Federation and canton of Valais, path closure Arolla – Lac Bleu: the bridges are taken down for the winter, 26 November 2026 to 30 May 2027 (federal closures layer on geo.admin.ch)",
+          "url": "https://map.geo.admin.ch/?layers=ch.astra.wanderland-sperrungen_umleitungen",
+          "accessedAt": "2026-12-28"
+        }
+      }
+    },
+    "swiss-lac-chabloz-from-solalex": {
+      "highPoint": 1818,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1818
+      }
+    },
+    "swiss-lac-de-derborence-from-godey": {
+      "highPoint": 1534,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1534
+      }
+    },
+    "swiss-lac-de-vernamiege-from-nax": {
+      "highPoint": 1751,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1751
+      }
+    },
+    "swiss-lac-du-goilly-from-la-boveresse": {
+      "highPoint": 1718,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1718
+      }
+    },
+    "swiss-lac-noir-from-villars": {
+      "highPoint": 1809,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1809
+      }
+    },
     "swiss-landwasserviadukt-from-alvaneu-bad": {
       "highPoint": 1054,
       "snow": {
@@ -63416,6 +63826,49 @@
         ],
         "likelihood": "possible",
         "highPoint": 1054
+      }
+    },
+    "swiss-larschy-from-leukerbad": {
+      "highPoint": 1578,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1578
+      }
+    },
+    "swiss-le-chateau-from-lac-des-toules": {
+      "highPoint": 1835,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1835
+      }
+    },
+    "swiss-le-coeur-from-bourg-saint-pierre": {
+      "highPoint": 2274,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2274
       }
     },
     "swiss-leidboden-from-davos-wiesen": {
@@ -63440,6 +63893,46 @@
         ],
         "likelihood": "possible",
         "highPoint": 1198
+      }
+    },
+    "swiss-les-chargiaux-from-chateau-d-oex": {
+      "highPoint": 1410,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1410
+      }
+    },
+    "swiss-les-frasses-from-grimentz": {
+      "highPoint": 1548,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1548
+      }
+    },
+    "swiss-les-mayens-de-veisivi-from-arolla": {
+      "highPoint": 2113,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2113
       }
     },
     "swiss-les-moulins-from-etiez": {
@@ -63469,6 +63962,45 @@
         "highPoint": 1955
       }
     },
+    "swiss-les-voualans-from-vercorin": {
+      "highPoint": 1310,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1310
+      }
+    },
+    "swiss-marecot-from-van-d-en-bas": {
+      "highPoint": 1422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1422
+      }
+    },
+    "swiss-mayen-de-la-cretha-from-evolene": {
+      "highPoint": 1911,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1911
+      }
+    },
     "swiss-menzberg-from-gutenegg": {
       "highPoint": 1015,
       "snow": {
@@ -63479,6 +64011,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1015
+      }
+    },
+    "swiss-nava-from-ayer": {
+      "highPoint": 2149,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2149
       }
     },
     "swiss-ober-murtschen-from-merlen": {
@@ -63496,6 +64044,18 @@
           "url": "https://www.wildruhezonen.ch/",
           "accessedAt": "2026-12-26"
         }
+      }
+    },
+    "swiss-obere-euschels-from-jaun": {
+      "highPoint": 1569,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1569
       }
     },
     "swiss-obersee-and-nafels-berg-loop": {
@@ -63522,6 +64082,22 @@
         "highPoint": 902
       }
     },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "highPoint": 2695,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2695
+      }
+    },
     "swiss-passerelle-a-farinet-from-saillon": {
       "highPoint": 832,
       "snow": {
@@ -63532,6 +64108,50 @@
         ],
         "likelihood": "possible",
         "highPoint": 832
+      }
+    },
+    "swiss-pierre-du-moelle-from-les-fers": {
+      "highPoint": 2013,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2013
+      }
+    },
+    "swiss-plan-de-la-chaux-from-les-ars": {
+      "highPoint": 2030,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2030
+      }
+    },
+    "swiss-plan-de-lau-from-champex-den-haut": {
+      "highPoint": 1485,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1485
       }
     },
     "swiss-planajeur-from-les-granges": {
@@ -63562,6 +64182,22 @@
           "url": "https://www.wildruhezonen.ch/",
           "accessedAt": "2026-12-26"
         }
+      }
+    },
+    "swiss-quin-from-cabane-brunet": {
+      "highPoint": 2228,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2228
       }
     },
     "swiss-riom-from-lai-barnagn": {
@@ -63612,6 +64248,20 @@
         "highPoint": 986
       }
     },
+    "swiss-sautodoz-from-haut-de-caux": {
+      "highPoint": 1785,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1785
+      }
+    },
     "swiss-schonboden-from-davos-wiesen": {
       "highPoint": 1254,
       "snow": {
@@ -63650,6 +64300,21 @@
         "highPoint": 1656
       }
     },
+    "swiss-sickerchaeller-from-binn": {
+      "highPoint": 1936,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1936
+      }
+    },
     "swiss-sommet-des-vignes-from-la-batiaz": {
       "highPoint": 746,
       "snow": {
@@ -63660,6 +64325,38 @@
         ],
         "likelihood": "occasional",
         "highPoint": 746
+      }
+    },
+    "swiss-stafel-from-rosswald": {
+      "highPoint": 1986,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildlife rest zone Ganter (no. 1007.0, binding): no entry on foot from 1 January to 30 April; geo.admin.ch",
+          "url": "https://www.wildruhezonen.ch/",
+          "accessedAt": "2026-12-27"
+        }
+      }
+    },
+    "swiss-tewaldji-from-saas-grund": {
+      "highPoint": 1834,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1834
       }
     },
     "swiss-turliboden-from-moos": {
@@ -63688,6 +64385,52 @@
         ],
         "likelihood": "likely",
         "highPoint": 2352
+      }
+    },
+    "swiss-varneralp-from-colombire": {
+      "highPoint": 2232,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2232
+      }
+    },
+    "swiss-vasevay-from-mauvoisin": {
+      "highPoint": 2151,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2151
+      }
+    },
+    "swiss-volovron-from-evolene": {
+      "highPoint": 1742,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1742
       }
     },
     "swiss-wildspitz-from-halsegg": {
