@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cucha, Cervières, where the waymarked path starts": "Cucha, Cervières, dove parte il sentiero segnato",
   "Orange larches on a slope and a rocky hillside above dry pasture under cloud": "Larici arancioni su un pendio roccioso sopra pascoli secchi, con cielo nuvoloso",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Cucha (Cervières), at about 2,051 m. The yellow waymarks for the waymarked path start here.": "Parti da Cucha (Cervières), a circa 2.051 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Ravin des Chalmettes. The path climbs about 130 m to Ravin des Chalmettes, at about 2,184 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Ravin des Chalmettes. Si sale di circa 130 m fino a Ravin des Chalmettes, a circa 2.184 m. Torna per la stessa via.",
   "The waymarked path signs at Cucha; Ravin des Chalmettes; back the same way.": "Segnavia del sentiero segnato a Cucha; Ravin des Chalmettes; ritorno per la stessa via.",

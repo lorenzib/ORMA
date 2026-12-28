@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Gutenegg, Menznau, where the waymarks start": "Gutenegg, Menznau, dove partono i segnavia",
   "A sea of fog at dusk with one dark hilltop and a few trees showing, and mountains far behind": "Un mare di nebbia al crepuscolo da cui spuntano la cima scura di una collina e qualche albero, con le montagne in lontananza",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Gutenegg (Menznau), at about 971 m. The bus stop “Menzberg, Gutenegg” is about 150 m away. The yellow waymarks start here.": "Parti da Gutenegg (Menznau), a circa 971 m. La fermata dell’autobus “Menzberg, Gutenegg” è a circa 150 m. Qui partono i segnavia gialli.",
   "Follow the waymarks past Chorb and Ankeschwändi to Menzberg. Come back the same way.": "Segui i segnavia passando per Chorb e Ankeschwändi fino a Menzberg. Torna per la stessa via.",
   "Waymarks at Gutenegg; Chorb; Ankeschwändi; Menzberg; back the same way.": "Segnavia a Gutenegg; Chorb; Ankeschwändi; Menzberg; ritorno per la stessa via.",

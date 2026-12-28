@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Fiesch, where waymarked path 257 starts": "Fiesch, dove parte il sentiero 257",
   "A grassy farm track beside trees and green meadows with a small wooden barn, and mountains ahead": "Una strada di campagna erbosa accanto ad alberi e prati verdi con un piccolo fienile di legno, e montagne davanti",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Fiesch, at about 1,057 m; there is a car park. The green waymarks for waymarked path 257 start here.": "Parti da Fiesch, a circa 1.057 m; c’è un parcheggio. Qui partono i segnavia verdi del sentiero 257.",
   "Follow the signs for waymarked path 257 to Fieschertal. The path climbs about 50 m to Fieschertal, at about 1,109 m. Come back the same way.": "Segui i segnavia del sentiero 257 fino a Fieschertal. Si sale di circa 50 m fino a Fieschertal, a circa 1.109 m. Torna per la stessa via.",
   "Waymarked path 257 signs at Fiesch; Fieschertal; back the same way.": "Segnavia del sentiero 257 a Fiesch; Fieschertal; ritorno per la stessa via.",

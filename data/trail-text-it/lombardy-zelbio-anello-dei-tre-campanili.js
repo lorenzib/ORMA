@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Zelbio, where the waymarked path starts": "Zelbio, dove parte il sentiero segnato",
   "A small village on the edge of a wooded slope, with mountains behind.": "Un piccolo paese al margine di un pendio boscoso, con le montagne sullo sfondo.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Zelbio, at about 759 m. The red and white signs for the waymarked path start here.": "Parti da Zelbio, a circa 759 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path across open slopes and pastures, past Erno, Sant' Antonio Abate, chiesa dell'addolorata and Veleso, and round back to Zelbio.": "Segui i segnavia del sentiero segnato su pendii aperti e pascoli, passando per Erno, Sant' Antonio Abate, chiesa dell'addolorata e Veleso, e torna a Zelbio.",
   "The waymarked path signs at Zelbio; Erno; Sant' Antonio Abate; chiesa dell'addolorata; Veleso; back to Zelbio.": "Segnavia del sentiero segnato a Zelbio; Erno; Sant' Antonio Abate; chiesa dell'addolorata; Veleso; ritorno a Zelbio.",

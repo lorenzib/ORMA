@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Serre-Piston, Ceillac, where the waymarked path starts": "Serre-Piston, Ceillac, dove parte il sentiero segnato",
   "Route map of Sous les Estronques from Serre-Piston: its line and its climb, drawn by ORMA": "Mappa del percorso Da Serre-Piston a Sous les Estronques: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Serre-Piston (Ceillac), at about 1,952 m. The yellow waymarks for the waymarked path start here.": "Parti da Serre-Piston (Ceillac), a circa 1.952 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Pied du Touret to Sous les Estronques. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Pied du Touret fino a Sous les Estronques. Torna per la stessa via.",
   "The waymarked path signs at Serre-Piston; Pied du Touret; Sous les Estronques; back the same way.": "Segnavia del sentiero segnato a Serre-Piston; Pied du Touret; Sous les Estronques; ritorno per la stessa via.",

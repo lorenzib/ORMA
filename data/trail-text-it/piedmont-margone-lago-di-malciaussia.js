@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Margone, Usseglio, where waymarked path SI starts": "Margone, Usseglio, dove parte il sentiero SI",
   "A deep blue mountain lake between green slopes": "Un lago di montagna blu intenso tra pendii verdi",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Margone (Usseglio), at about 1,421 m. The red and white signs for waymarked path SI start here.": "Parti da Margone (Usseglio), a circa 1.421 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Balma, Pis Madai and Vaiet to Lago di Malciaussia. Come back the same way.": "Segui i segnavia del sentiero SI passando per Balma, Pis Madai e Vaiet fino al Lago di Malciaussia. Torna per la stessa via.",
   "Waymarked path SI signs at Margone; Balma; Pis Madai; Vaiet; Lago di Malciaussia; back the same way.": "Segnavia del sentiero SI a Margone; Balma; Pis Madai; Vaiet; Lago di Malciaussia; ritorno per la stessa via.",

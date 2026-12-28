@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bersezio, Argentera, where waymarked path P37 starts": "Bersezio, Argentera, dove parte il sentiero P37",
   "Snowy mountains above a small village on a slope": "Montagne innevate sopra un piccolo paese su un pendio",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Bersezio (Argentera), at about 1,629 m. The red and white signs for waymarked path P37 start here.": "Parti da Bersezio (Argentera), a circa 1.629 m. Qui partono i segnavia bianco-rossi del sentiero P37.",
   "Follow the signs for waymarked path P37 past San Lorenzo to Bassa Terra Rossa. Come back the same way.": "Segui i segnavia del sentiero P37 passando per San Lorenzo fino a Bassa Terra Rossa. Torna per la stessa via.",
   "Waymarked path P37 signs at Bersezio; San Lorenzo; Bassa Terra Rossa; back the same way.": "Segnavia del sentiero P37 a Bersezio; San Lorenzo; Bassa Terra Rossa; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Plan David, Gressan, where waymarked path 21 starts": "Plan David, Gressan, dove parte il sentiero 21",
   "A snowy village at the foot of a wooded slope": "Un paese innevato ai piedi di un versante boscoso",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Plan David (Gressan), at about 729 m; there is a car park. The red and white signs for waymarked path 21 start here.": "Parti dal Plan David (Gressan), a circa 729 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 21.",
   "Follow the signs for waymarked path 21 past Cappella dell'Addolorata and Cret Dessus to Dobet. Come back the same way.": "Segui i segnavia del sentiero 21 passando per Cappella dell'Addolorata e Cret Dessus fino a Dobet. Torna per la stessa via.",
   "Waymarked path 21 signs at Plan David; Cappella dell'Addolorata; Cret Dessus; Dobet; back the same way.": "Segnavia del sentiero 21 al Plan David; Cappella dell'Addolorata; Cret Dessus; Dobet; ritorno per la stessa via.",

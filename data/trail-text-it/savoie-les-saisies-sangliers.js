@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Saisies, Hauteluce, where the waymarked path starts": "Les Saisies, Hauteluce, dove parte il sentiero segnato",
   "A lone fir on open green slopes, with a wooded ridge behind": "Un abete solitario su pendii verdi e aperti, con un crinale boscoso sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Saisies (Hauteluce), at about 1,662 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Les Saisies (Hauteluce), a circa 1.662 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sangliers. The path climbs about 90 m to Sangliers, at about 1,756 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sangliers. Si sale di circa 90 m fino a Sangliers, a circa 1.756 m. Torna per la stessa via.",
   "The waymarked path signs at Les Saisies; Sangliers; back the same way.": "Segnavia del sentiero segnato a Les Saisies; Sangliers; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "San Benedetto in Alpe, Portico e San Benedetto, where CAI path 415 starts": "San Benedetto in Alpe, Portico e San Benedetto, dove parte il sentiero CAI 415",
   "A village in a deep valley below wooded mountains with patches of snow": "Un paese in una valle profonda sotto montagne boscose con chiazze di neve",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at San Benedetto in Alpe (Portico e San Benedetto), at about 504 m. The red and white signs for CAI path 415 start here.": "Parti da San Benedetto in Alpe (Portico e San Benedetto), a circa 504 m. Qui partono i segnavia bianco-rossi del sentiero CAI 415.",
   "Follow the signs for CAI path 415 past Abbazia Benedettina to Colle di Tramazzo. Come back the same way.": "Segui i segnavia del sentiero CAI 415 passando per Abbazia Benedettina fino al Colle di Tramazzo. Torna per la stessa via.",
   "CAI path 415 signs at San Benedetto in Alpe; Abbazia Benedettina; Colle di Tramazzo; back the same way.": "Segnavia del sentiero CAI 415 a San Benedetto in Alpe; Abbazia Benedettina; Colle di Tramazzo; ritorno per la stessa via.",

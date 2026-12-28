@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Frassinetto, where waymarked path 650 starts": "Frassinetto, dove parte il sentiero 650",
   "Route map of Alpe Piazza from Frassinetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Frassinetto all’Alpe Piazza: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Frassinetto, at about 1,049 m; there is a car park. The red and white signs for waymarked path 650 start here.": "Parti da Frassinetto, a circa 1.049 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 650.",
   "Follow the signs for waymarked path 650 past Chiapinetto and Santa Croce to Alpe Piazza. Come back the same way.": "Segui i segnavia del sentiero 650 passando per Chiapinetto e Santa Croce fino all’Alpe Piazza. Torna per la stessa via.",
   "Waymarked path 650 signs at Frassinetto; Chiapinetto; Santa Croce; Alpe Piazza; back the same way.": "Segnavia del sentiero 650 a Frassinetto; Chiapinetto; Santa Croce; Alpe Piazza; ritorno per la stessa via.",

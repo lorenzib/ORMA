@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Echarlod superiore, La Salle, where waymarked path 2B starts": "Echarlod superiore, La Salle, dove parte il sentiero 2B",
   "Route map of Cappella di Santa Maria Maddalena from Echarlod superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Echarlod superiore alla Cappella di Santa Maria Maddalena: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Echarlod superiore (La Salle), at about 1,012 m. The red and white signs for waymarked path 2B start here.": "Parti da Echarlod superiore (La Salle), a circa 1.012 m. Qui partono i segnavia bianco-rossi del sentiero 2B.",
   "Follow the signs for waymarked path 2B past Pleyteux, Prarion, Chez-Les-Monnet and Foilliatte to Cappella di Santa Maria Maddalena. Come back the same way.": "Segui i segnavia del sentiero 2B passando per Pleyteux, Prarion, Chez-Les-Monnet e Foilliatte fino alla Cappella di Santa Maria Maddalena. Torna per la stessa via.",
   "Waymarked path 2B signs at Echarlod superiore; Pleyteux; Prarion; Chez-Les-Monnet; Foilliatte; Cappella di Santa Maria Maddalena; back the same way.": "Segnavia del sentiero 2B a Echarlod superiore; Pleyteux; Prarion; Chez-Les-Monnet; Foilliatte; Cappella di Santa Maria Maddalena; ritorno per la stessa via.",

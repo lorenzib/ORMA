@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Le Moulin, Valtournenche, where waymarked path 2 starts": "Le Moulin, Valtournenche, dove parte il sentiero 2",
   "A pale green lake between wooded mountain slopes with clouds above": "Un lago verde chiaro tra versanti boscosi con nuvole in cielo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Le Moulin (Valtournenche), at about 1,318 m. The red and white signs for waymarked path 2 start here.": "Parti da Le Moulin (Valtournenche), a circa 1.318 m. Qui partono i segnavia bianco-rossi del sentiero 2.",
   "Follow the signs for waymarked path 2 past Le Mont-Perron, Cappella Mont-Mené and Le Mont-Mené to Cortinaz Superiore. Come back the same way.": "Segui i segnavia del sentiero 2 passando per Le Mont-Perron, Cappella Mont-Mené e Le Mont-Mené fino a Cortinaz Superiore. Torna per la stessa via.",
   "Waymarked path 2 signs at Le Moulin; Le Mont-Perron; Cappella Mont-Mené; Le Mont-Mené; Cortinaz Superiore; back the same way.": "Segnavia del sentiero 2 a Le Moulin; Le Mont-Perron; Cappella Mont-Mené; Le Mont-Mené; Cortinaz Superiore; ritorno per la stessa via.",

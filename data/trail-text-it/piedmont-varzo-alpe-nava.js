@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Varzo, where waymarked path F08 starts": "Varzo, dove parte il sentiero F08",
   "A village with a bell tower among meadows and trees, between steep wooded mountains": "Un paese con campanile tra prati e alberi, in mezzo a ripide montagne boscose",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Varzo, at about 577 m. The red and white signs for waymarked path F08 start here.": "Parti da Varzo, a circa 577 m. Qui partono i segnavia bianco-rossi del sentiero F08.",
   "Follow the signs for waymarked path F08 past Colla, Gravona, Oratorio della Beata Vergine Assunta and Coggia to Alpe Nava. Come back the same way.": "Segui i segnavia del sentiero F08 passando per Colla, Gravona, Oratorio della Beata Vergine Assunta e Coggia fino all’Alpe Nava. Torna per la stessa via.",
   "Waymarked path F08 signs at Varzo; Colla; Gravona; Oratorio della Beata Vergine Assunta; Coggia; Alpe Nava; back the same way.": "Segnavia del sentiero F08 a Varzo; Colla; Gravona; Oratorio della Beata Vergine Assunta; Coggia; Alpe Nava; ritorno per la stessa via.",

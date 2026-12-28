@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Daglio, Carrega Ligure, where waymarked path 229 starts": "Daglio, Carrega Ligure, dove parte il sentiero 229",
   "Route map of Sella del Porreio from Daglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Daglio alla Sella del Porreio: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Daglio (Carrega Ligure), at about 856 m. The red and white signs for waymarked path 229 start here.": "Parti da Daglio (Carrega Ligure), a circa 856 m. Qui partono i segnavia bianco-rossi del sentiero 229.",
   "Follow the signs for waymarked path 229 to Sella del Porreio. Come back the same way.": "Segui i segnavia del sentiero 229 fino alla Sella del Porreio. Torna per la stessa via.",
   "Waymarked path 229 signs at Daglio; Sella del Porreio; back the same way.": "Segnavia del sentiero 229 a Daglio; Sella del Porreio; ritorno per la stessa via.",

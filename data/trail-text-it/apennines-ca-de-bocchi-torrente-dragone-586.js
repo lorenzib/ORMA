@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cà De' Bocchi, Montefiorino, where waymarked path 586 starts": "Cà De' Bocchi, Montefiorino, dove parte il sentiero 586",
   "Route map of Torrente Dragone from Cà De' Bocchi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cà De' Bocchi al Torrente Dragone: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Cà De' Bocchi (Montefiorino), at about 934 m. The red and white signs for waymarked path 586 start here.": "Parti da Cà De' Bocchi (Montefiorino), a circa 934 m. Qui partono i segnavia bianco-rossi del sentiero 586.",
   "Follow the signs for waymarked path 586 to Torrente Dragone. Come back the same way.": "Segui i segnavia del sentiero 586 fino al Torrente Dragone. Torna per la stessa via.",
   "Waymarked path 586 signs at Cà De' Bocchi; Torrente Dragone; back the same way.": "Segnavia del sentiero 586 a Cà De' Bocchi; Torrente Dragone; ritorno per la stessa via.",

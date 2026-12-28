@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Baulin, Avise, where waymarked path 20B starts": "Baulin, Avise, dove parte il sentiero 20B",
   "A green alpine valley with boulders and pink rhododendrons, larches, and a white glacier between rocky peaks": "Un vallone alpino verde con massi e rododendri rosa, larici e un ghiacciaio bianco tra cime rocciose",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Baulin (Avise), at about 1,751 m. The red and white signs for waymarked path 20B start here.": "Parti da Baulin (Avise), a circa 1.751 m. Qui partono i segnavia bianco-rossi del sentiero 20B.",
   "Follow the signs for waymarked path 20B to Glacier. Come back the same way.": "Segui i segnavia del sentiero 20B fino a Glacier. Torna per la stessa via.",
   "Waymarked path 20B signs at Baulin; Glacier; back the same way.": "Segnavia del sentiero 20B a Baulin; Glacier; ritorno per la stessa via.",

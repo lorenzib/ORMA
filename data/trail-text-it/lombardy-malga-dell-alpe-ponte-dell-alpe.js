@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Ponte dell'Alpe, Valfurva, where waymarked path 519B starts": "Ponte dell'Alpe, Valfurva, dove parte il sentiero 519B",
   "A stream runs down a grassy mountain valley beside a dirt track": "Un torrente scende in una valle erbosa di montagna accanto a una strada sterrata",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ponte dell'Alpe (Valfurva), at about 2,306 m; there is a car park. The red and white signs for waymarked path 519B start here.": "Parti dal Ponte dell'Alpe (Valfurva), a circa 2.306 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 519B.",
   "Follow the signs for waymarked path 519B to the path 519 junction near Passo dell'Alpe. Come back the same way.": "Segui i segnavia del sentiero 519B fino al bivio col sentiero 519 presso il Passo dell'Alpe. Torna per la stessa via.",
   "Waymarked path 519B signs at Ponte dell'Alpe; the path 519 junction near Passo dell'Alpe; back the same way.": "Segnavia del sentiero 519B al Ponte dell'Alpe; bivio col sentiero 519 presso il Passo dell'Alpe; ritorno per la stessa via.",

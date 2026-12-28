@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Vedun, Avise, where waymarked path 1C starts": "Vedun, Avise, dove parte il sentiero 1C",
   "Stone houses below a rocky hill with patches of snow": "Case in pietra sotto un’altura rocciosa con chiazze di neve",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Vedun (Avise), at about 1,527 m. The red and white signs for waymarked path 1C start here.": "Parti da Vedun (Avise), a circa 1.527 m. Qui partono i segnavia bianco-rossi del sentiero 1C.",
   "Follow the signs for waymarked path 1C to Court de Bard. Come back the same way.": "Segui i segnavia del sentiero 1C fino a Court de Bard. Torna per la stessa via.",
   "Waymarked path 1C signs at Vedun; Court de Bard; back the same way.": "Segnavia del sentiero 1C a Vedun; Court de Bard; ritorno per la stessa via.",

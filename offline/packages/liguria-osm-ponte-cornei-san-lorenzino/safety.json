@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-ponte-cornei-san-lorenzino",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.92,
+    "ascentM": 270,
+    "highestPointM": 317,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 44.204912,
+    "lng": 8.353617,
+    "label": "Ponte Cornei, where path 420 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.3 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "About 0.3 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "A short stretch of about 50 m is rougher and steeper: go slowly and help your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ponte Cornei to San Lorenzino": "Dal Ponte Cornei a San Lorenzino",
+    "Ponte Cornei, where path 420 starts": "Ponte Cornei, dove parte il sentiero 420",
+    "About 1.3 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.": "Circa 1,3 km per ogni senso sono sentiero di montagna (T2), sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro.",
+    "About 0.3 km each way is on quiet lanes: keep your dog close, as cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto.",
+    "A short stretch of about 50 m is rougher and steeper: go slowly and help your dog.": "Un breve tratto di circa 50 m è più ripido e sconnesso: vai piano e aiuta il cane."
+  }
+}

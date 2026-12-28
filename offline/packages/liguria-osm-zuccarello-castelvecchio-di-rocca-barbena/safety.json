@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.74,
+    "ascentM": 290,
+    "highestPointM": 416,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 44.109005,
+    "lng": 8.116985,
+    "label": "Zuccarello, where path 304 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.4 km each way is on quiet lanes: keep your dog close, as cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Zuccarello to Castelvecchio di Rocca Barbena": "Da Zuccarello a Castelvecchio di Rocca Barbena",
+    "Zuccarello, where path 304 starts": "Zuccarello, dove parte il sentiero 304",
+    "About 0.4 km each way is on quiet lanes: keep your dog close, as cars may pass.": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino, possono passare auto."
+  }
+}

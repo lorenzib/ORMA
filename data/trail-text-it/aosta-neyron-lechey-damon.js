@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Neyron, Courmayeur, where waymarked path 30 starts": "Neyron, Courmayeur, dove parte il sentiero 30",
   "A narrow path across green alpine slopes in Val Ferret, facing the snowy Mont Blanc range": "Uno stretto sentiero sui pendii alpini verdi della Val Ferret, di fronte al massiccio innevato del Monte Bianco",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Neyron (Courmayeur), at about 1,614 m. The red and white signs for waymarked path 30 start here.": "Parti da Neyron (Courmayeur), a circa 1.614 m. Qui partono i segnavia bianco-rossi del sentiero 30.",
   "Follow the signs for waymarked path 30 to Lechey Damon. Come back the same way.": "Segui i segnavia del sentiero 30 fino a Lechey Damon. Torna per la stessa via.",
   "Waymarked path 30 signs at Neyron; Lechey Damon; back the same way.": "Segnavia del sentiero 30 a Neyron; Lechey Damon; ritorno per la stessa via.",

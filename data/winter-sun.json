@@ -8651,6 +8651,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-barcola-redarca": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 19
+    },
     "liguria-osm-bardineto-bric-agnellino": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -8836,6 +8841,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-casarza-ligure-venino": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-cascina-gargassina-monte-calvo": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -8885,6 +8895,11 @@
       "hours": 6.2,
       "noSunShare": 0,
       "points": 11
+    },
+    "liguria-osm-catene-monte-branzi": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
     },
     "liguria-osm-cerisola-lago-delle-lame": {
       "hours": 6.1,
@@ -9316,6 +9331,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-ponte-cornei-san-lorenzino": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-ponteacqua-fumeri": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -9556,6 +9576,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-sestri-ponente-monte-gazzo": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 15
+    },
     "liguria-osm-sottocolle-bragalla": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -9725,6 +9750,11 @@
       "hours": 6.6,
       "noSunShare": 0,
       "points": 12
+    },
+    "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "liguria-portofino-vetta-paraggi-loop": {
       "hours": 6.7,
@@ -24361,6 +24391,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "tuscany-osm-badia-a-coltibuono-san-donato-in-perano": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -24374,6 +24409,11 @@
     "tuscany-osm-badia-di-susinana-bacero": {
       "hours": 6,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-bambocchia-il-poggiaccio": {
+      "hours": 4.7,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-belvedere-la-verginetta": {
@@ -24393,6 +24433,11 @@
     },
     "tuscany-osm-biforco-ponte-di-camurano": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-butale-passo-tre-termini": {
+      "hours": 8.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -24436,6 +24481,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone": {
+      "hours": 2.6,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "tuscany-osm-capannaccia-sella-delle-colline": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -24453,6 +24503,11 @@
     },
     "tuscany-osm-casaglia-poggio-degli-allocchi": {
       "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-casaglia-prati-piani": {
+      "hours": 7,
       "noSunShare": 0.1,
       "points": 20
     },
@@ -24476,9 +24531,19 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-casetta-di-tiara-lotro": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-casoli-lucchio": {
       "hours": 2,
       "noSunShare": 0.3,
+      "points": 20
+    },
+    "tuscany-osm-castagno-d-andrea-colla-di-castagno": {
+      "hours": 2.5,
+      "noSunShare": 0.2,
       "points": 20
     },
     "tuscany-osm-castagno-d-andrea-il-casone": {
@@ -24545,6 +24610,16 @@
       "hours": 8.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "tuscany-osm-coloretta-loop": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-corezzo-poggio-valle": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 16
     },
     "tuscany-osm-covigliaio-monte-beni": {
       "hours": 7.9,
@@ -24691,8 +24766,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-la-piazza-podere-san-silvestro": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-la-vetricia-basserella": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-lamole-san-michele": {
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -24704,6 +24789,11 @@
     "tuscany-osm-le-mulina-sella-degli-scollini": {
       "hours": 5.6,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-lierna-asqua": {
+      "hours": 7.1,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-londa-pieve-vecchia": {
@@ -24801,6 +24891,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-mulino-di-san-casciano-volpaia": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-noce-prato-a-ceccottino": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -24818,6 +24913,11 @@
     },
     "tuscany-osm-palazzo-del-pero-crocina": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo": {
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -24886,6 +24986,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-poggio-fontanina-monte-favalto": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-polcanto-monte-rotondo": {
       "hours": 4.2,
       "noSunShare": 0.1,
@@ -24908,6 +25013,11 @@
     },
     "tuscany-osm-ponte-a-rigoli-bal-di-carnevale": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-ponte-della-valle-gamogna": {
+      "hours": 6.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -25016,6 +25126,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-san-giuliano-terme-loop": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-san-giusto-spuntone-di-santallago": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -25026,6 +25141,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli": {
+      "hours": 4.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "tuscany-osm-san-marcello-monticelli": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -25034,6 +25154,11 @@
     "tuscany-osm-san-martino-a-scopeto-tamburino": {
       "hours": 6.2,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-san-pancrazio-parco-di-cavriglia": {
+      "hours": 6.6,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
@@ -25116,6 +25241,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-strada-in-casentino-quorle": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-tabernacolo-della-tavoletta-gavigno": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -25156,6 +25286,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-uzzano-castello-loop": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani": {
       "hours": 7,
       "noSunShare": 0,
@@ -25178,6 +25313,11 @@
     },
     "tuscany-osm-vetricia-monte-altaretto": {
       "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-via-del-polverificio-fonte-dei-seppi": {
+      "hours": 6.9,
       "noSunShare": 0,
       "points": 20
     },

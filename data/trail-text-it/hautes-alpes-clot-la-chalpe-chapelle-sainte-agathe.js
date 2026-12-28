@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Clôt la Chalpe, Molines-en-Queyras, where the waymarked path starts": "Clôt la Chalpe, Molines-en-Queyras, dove parte il sentiero segnato",
   "Wide green meadows with a path and a signpost, below a slope of dark larches and pines": "Ampi prati verdi con un sentiero e un cartello, sotto un versante di larici e pini scuri",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Clôt la Chalpe (Molines-en-Queyras), at about 1,736 m. The yellow waymarks for the waymarked path start here.": "Parti da Clôt la Chalpe (Molines-en-Queyras), a circa 1.736 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Chapelle Sainte-Agathe. The path climbs about 30 m to Chapelle Sainte-Agathe, at about 1,761 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Chapelle Sainte-Agathe. Si sale di circa 30 m fino alla Chapelle Sainte-Agathe, a circa 1.761 m. Torna per la stessa via.",
   "The waymarked path signs at Clôt la Chalpe; Chapelle Sainte-Agathe; back the same way.": "Segnavia del sentiero segnato a Clôt la Chalpe; Chapelle Sainte-Agathe; ritorno per la stessa via.",

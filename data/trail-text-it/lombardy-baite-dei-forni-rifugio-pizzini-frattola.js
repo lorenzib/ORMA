@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Baite dei Forni, Valfurva, where waymarked path 555 starts": "Baite dei Forni, Valfurva, dove parte il sentiero 555",
   "A pale brown cow grazes on a green slope with snowy peaks and glaciers behind": "Una mucca marrone chiaro pascola su un pendio verde con cime innevate e ghiacciai sullo sfondo",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Baite dei Forni (Valfurva), at about 2,218 m. The red and white signs for waymarked path 555 start here.": "Parti dalle Baite dei Forni (Valfurva), a circa 2.218 m. Qui partono i segnavia bianco-rossi del sentiero 555.",
   "Follow the signs for waymarked path 555 past Battaglione Mondovì \"Agosto 1918\" to Rifugio Pizzini-Frattola. Come back the same way.": "Segui i segnavia del sentiero 555 passando per Battaglione Mondovì \"Agosto 1918\" fino al Rifugio Pizzini-Frattola. Torna per la stessa via.",
   "Waymarked path 555 signs at Baite dei Forni; Battaglione Mondovì \"Agosto 1918\"; Rifugio Pizzini-Frattola; back the same way.": "Segnavia del sentiero 555 alle Baite dei Forni; Battaglione Mondovì \"Agosto 1918\"; Rifugio Pizzini-Frattola; ritorno per la stessa via.",

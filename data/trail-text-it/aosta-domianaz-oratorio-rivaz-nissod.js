@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Domianaz, Châtillon, where waymarked path 7 starts": "Domianaz, Châtillon, dove parte il sentiero 7",
   "Route map of Oratorio Rivaz Nissod from Domianaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Domianaz all’Oratorio Rivaz Nissod: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Domianaz (Châtillon), at about 742 m. The red and white signs for waymarked path 7 start here.": "Parti da Domianaz (Châtillon), a circa 742 m. Qui partono i segnavia bianco-rossi del sentiero 7.",
   "Follow the signs for waymarked path 7 past Cappella Domianaz and Rivaz to Oratorio Rivaz Nissod. Come back the same way.": "Segui i segnavia del sentiero 7 passando per Cappella Domianaz e Rivaz fino all’Oratorio Rivaz Nissod. Torna per la stessa via.",
   "Waymarked path 7 signs at Domianaz; Cappella Domianaz; Rivaz; Oratorio Rivaz Nissod; back the same way.": "Segnavia del sentiero 7 a Domianaz; Cappella Domianaz; Rivaz; Oratorio Rivaz Nissod; ritorno per la stessa via.",

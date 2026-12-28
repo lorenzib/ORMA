@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Sarreyer, Val de Bagnes, where the waymarked path starts": "Sarreyer, Val de Bagnes, dove parte il sentiero segnato",
   "A village of stone-roofed wooden houses below a meadow, with wide green forested slopes across the valley": "Un villaggio di case di legno con tetti di pietra sotto un prato, con ampi pendii verdi e boscosi oltre la valle",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Sarreyer (Val de Bagnes), at about 1,240 m. The yellow and white-red-white waymarks for the waymarked path start here.": "Parti da Sarreyer (Val de Bagnes), a circa 1.240 m. Qui partono i segnavia gialli e bianco-rosso-bianchi del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Creux to Les Shlérondes. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Creux fino a Les Shlérondes. Torna per la stessa via.",
   "The waymarked path signs at Sarreyer; Les Creux; Les Shlérondes; back the same way.": "Segnavia del sentiero segnato a Sarreyer; Les Creux; Les Shlérondes; ritorno per la stessa via.",

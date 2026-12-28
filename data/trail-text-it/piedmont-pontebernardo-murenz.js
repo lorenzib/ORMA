@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pontebernardo, Pietraporzio, where waymarked path P62A starts": "Pontebernardo, Pietraporzio, dove parte il sentiero P62A",
   "Route map of Murenz from Pontebernardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pontebernardo a Murenz: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pontebernardo (Pietraporzio), at about 1,319 m. The red and white signs for waymarked path P62A start here.": "Parti da Pontebernardo (Pietraporzio), a circa 1.319 m. Qui partono i segnavia bianco-rossi del sentiero P62A.",
   "Follow the signs for waymarked path P62A past Posto Tappa GTA to Murenz. Come back the same way.": "Segui i segnavia del sentiero P62A passando per Posto Tappa GTA fino a Murenz. Torna per la stessa via.",
   "Waymarked path P62A signs at Pontebernardo; Posto Tappa GTA; Murenz; back the same way.": "Segnavia del sentiero P62A a Pontebernardo; Posto Tappa GTA; Murenz; ritorno per la stessa via.",

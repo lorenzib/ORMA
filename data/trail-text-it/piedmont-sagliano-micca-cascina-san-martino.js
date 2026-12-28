@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Sagliano Micca, Miagliano, where waymarked path E08 starts": "Sagliano Micca, Miagliano, dove parte il sentiero E08",
   "A long village on a wooded valley floor, seen over red roofs": "Un lungo paese in un fondovalle boscoso, visto oltre tetti rossi",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Sagliano Micca (Miagliano), at about 554 m. The red and white signs for waymarked path E08 start here.": "Parti da Sagliano Micca (Miagliano), a circa 554 m. Qui partono i segnavia bianco-rossi del sentiero E08.",
   "Follow the signs for waymarked path E08 past Oratorio della Trinità and Case Code Superiore to Cascina San Martino. Come back the same way.": "Segui i segnavia del sentiero E08 passando per Oratorio della Trinità e Case Code Superiore fino alla Cascina San Martino. Torna per la stessa via.",
   "Waymarked path E08 signs at Sagliano Micca; Oratorio della Trinità; Case Code Superiore; Cascina San Martino; back the same way.": "Segnavia del sentiero E08 a Sagliano Micca; Oratorio della Trinità; Case Code Superiore; Cascina San Martino; ritorno per la stessa via.",

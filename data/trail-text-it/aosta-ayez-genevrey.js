@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Ayez, Allein, where waymarked path 25A starts": "Ayez, Allein, dove parte il sentiero 25A",
   "Route map of Genevrey from Ayez: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ayez a Genevrey: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Ayez (Allein), at about 1,123 m. The red and white signs for waymarked path 25A start here.": "Parti da Ayez (Allein), a circa 1.123 m. Qui partono i segnavia bianco-rossi del sentiero 25A.",
   "Follow the signs for waymarked path 25A past Le Martinet and Dayllon to Genevrey. Come back the same way.": "Segui i segnavia del sentiero 25A passando per Le Martinet e Dayllon fino a Genevrey. Torna per la stessa via.",
   "Waymarked path 25A signs at Ayez; Le Martinet; Dayllon; Genevrey; back the same way.": "Segnavia del sentiero 25A ad Ayez; Le Martinet; Dayllon; Genevrey; ritorno per la stessa via.",

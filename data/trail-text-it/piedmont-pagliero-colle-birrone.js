@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Pagliero, San Damiano Macra, where waymarked path T02 starts": "Pagliero, San Damiano Macra, dove parte il sentiero T02",
   "Route map of Colle Birrone from Pagliero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pagliero al Colle Birrone: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pagliero (San Damiano Macra), at about 1,017 m; there is a car park. The red and white signs for waymarked path T02 start here.": "Parti da Pagliero (San Damiano Macra), a circa 1.017 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero T02.",
   "Follow the signs for waymarked path T02 past San Giovanni Battista, Paschero and Sasia to Colle Birrone. Come back the same way.": "Segui i segnavia del sentiero T02 passando per San Giovanni Battista, Paschero e Sasia fino al Colle Birrone. Torna per la stessa via.",
   "Waymarked path T02 signs at Pagliero; San Giovanni Battista; Paschero; Sasia; Colle Birrone; back the same way.": "Segnavia del sentiero T02 a Pagliero; San Giovanni Battista; Paschero; Sasia; Colle Birrone; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Vaglio, Biella, where waymarked path E96A starts": "Vaglio, Biella, dove parte il sentiero E96A",
   "A hamlet with red roofs seen through bare trees": "Una borgata dai tetti rossi vista tra alberi spogli",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Vaglio (Biella), at about 580 m; there is a car park. The red and white signs for waymarked path E96A start here.": "Parti da Vaglio (Biella), a circa 580 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero E96A.",
   "Follow the signs for waymarked path E96A past Colma di Andorno to Chiesa parrocchiale di San Defendente. Come back the same way.": "Segui i segnavia del sentiero E96A passando per Colma di Andorno fino alla Chiesa parrocchiale di San Defendente. Torna per la stessa via.",
   "Waymarked path E96A signs at Vaglio; Colma di Andorno; Chiesa parrocchiale di San Defendente; back the same way.": "Segnavia del sentiero E96A a Vaglio; Colma di Andorno; Chiesa parrocchiale di San Defendente; ritorno per la stessa via.",

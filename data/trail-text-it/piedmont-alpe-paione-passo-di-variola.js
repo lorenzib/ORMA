@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Alpe Paione, Bognanco, where waymarked path D99 starts": "Alpe Paione, Bognanco, dove parte il sentiero D99",
   "Route map of Passo di Variola from Alpe Paione: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Paione al Passo di Variola: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Alpe Paione (Bognanco), at about 1,623 m. The red and white signs for waymarked path D99 start here.": "Parti dall’Alpe Paione (Bognanco), a circa 1.623 m. Qui partono i segnavia bianco-rossi del sentiero D99.",
   "Follow the signs for waymarked path D99 past Casariola, Alpe Dorca, Alpe Variola di sotto and Alpe Variola to Passo di Variola. Come back the same way.": "Segui i segnavia del sentiero D99 passando per Casariola, Alpe Dorca, Alpe Variola di sotto e Alpe Variola fino al Passo di Variola. Torna per la stessa via.",
   "Waymarked path D99 signs at Alpe Paione; Casariola; Alpe Dorca; Alpe Variola di sotto; Alpe Variola; Passo di Variola; back the same way.": "Segnavia del sentiero D99 all’Alpe Paione; Casariola; Alpe Dorca; Alpe Variola di sotto; Alpe Variola; Passo di Variola; ritorno per la stessa via.",

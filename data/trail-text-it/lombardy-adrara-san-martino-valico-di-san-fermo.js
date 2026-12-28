@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Adrara San Martino, where CAI path 715 starts": "Adrara San Martino, dove parte il sentiero CAI 715",
   "Route map of Valico di San Fermo from Adrara San Martino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Adrara San Martino a Valico di San Fermo: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Adrara San Martino, at about 363 m; there is a car park. The red and white signs for CAI path 715 start here.": "Parti da Adrara San Martino, a circa 363 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 715.",
   "Follow the signs for CAI path 715 past Chiesa parrocchiale San Martino Vescovo, Ghilardi, Madonna della tosse and Chiesa di San Fermo to Valico di San Fermo. Come back the same way.": "Segui i segnavia del sentiero CAI 715 passando per Chiesa parrocchiale San Martino Vescovo, Ghilardi, Madonna della tosse e Chiesa di San Fermo fino a Valico di San Fermo. Torna per la stessa via.",
   "CAI path 715 signs at Adrara San Martino; Chiesa parrocchiale San Martino Vescovo; Ghilardi; Madonna della tosse; Chiesa di San Fermo; Valico di San Fermo; back the same way.": "Segnavia del sentiero CAI 715 ad Adrara San Martino; Chiesa parrocchiale San Martino Vescovo; Ghilardi; Madonna della tosse; Chiesa di San Fermo; Valico di San Fermo; ritorno per la stessa via.",

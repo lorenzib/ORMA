@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Fuillet, Lans-en-Vercors, where the waymarked path starts": "Fuillet, Lans-en-Vercors, dove parte il sentiero segnato",
   "Route map of Plaine de Lans from Fuillet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fuillet a Plaine de Lans: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Fuillet (Lans-en-Vercors), at about 985 m. The yellow waymarks for the waymarked path start here.": "Parti da Fuillet (Lans-en-Vercors), a circa 985 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Plaine de Lans. The path keeps roughly level to Plaine de Lans, at about 994 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Plaine de Lans. Il percorso resta più o meno in quota fino a Plaine de Lans, a circa 994 m. Torna per la stessa via.",
   "The waymarked path signs at Fuillet; Plaine de Lans; back the same way.": "Segnavia del sentiero segnato a Fuillet; Plaine de Lans; ritorno per la stessa via.",

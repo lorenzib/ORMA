@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Theys, where the waymarked path starts": "Theys, dove parte il sentiero segnato",
   "Route map of La Villette from Theys: its line and its climb, drawn by ORMA": "Mappa del percorso Da Theys a La Villette: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Theys, at about 654 m. The yellow waymarks for the waymarked path start here.": "Parti da Theys, a circa 654 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Montgoye and L'Adret to La Villette. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Montgoye e L'Adret fino a La Villette. Torna per la stessa via.",
   "The waymarked path signs at Theys; Montgoye; L'Adret; La Villette; back the same way.": "Segnavia del sentiero segnato a Theys; Montgoye; L'Adret; La Villette; ritorno per la stessa via.",

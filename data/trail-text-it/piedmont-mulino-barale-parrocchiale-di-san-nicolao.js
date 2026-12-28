@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Mulino Barale, Robilante, where waymarked path L34 starts": "Mulino Barale, Robilante, dove parte il sentiero L34",
   "Route map of Parrocchiale di San Nicolao from Mulino Barale: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Mulino Barale a Parrocchiale di San Nicolao: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Mulino Barale (Robilante), at about 692 m. The red and white signs for waymarked path L34 start here.": "Parti dal Mulino Barale (Robilante), a circa 692 m. Qui partono i segnavia bianco-rossi del sentiero L34.",
   "Follow the signs for waymarked path L34 past Tetto Iot and Cappella di San Macario to Parrocchiale di San Nicolao. Come back the same way.": "Segui i segnavia del sentiero L34 passando per Tetto Iot e Cappella di San Macario fino a Parrocchiale di San Nicolao. Torna per la stessa via.",
   "Waymarked path L34 signs at Mulino Barale; Tetto Iot; Cappella di San Macario; Parrocchiale di San Nicolao; back the same way.": "Segnavia del sentiero L34 al Mulino Barale; Tetto Iot; Cappella di San Macario; Parrocchiale di San Nicolao; ritorno per la stessa via.",

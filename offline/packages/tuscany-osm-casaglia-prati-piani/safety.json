@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-casaglia-prati-piani",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.48,
+    "ascentM": 238,
+    "highestPointM": 966,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 68
+  },
+  "trailhead": {
+    "lat": 44.038,
+    "lng": 11.517448,
+    "label": "Casaglia, where path 551A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.7 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casaglia to Prati Piani": "Da Casaglia ai Prati Piani",
+    "Casaglia, where path 551A starts": "Casaglia, dove parte il sentiero 551A",
+    "About 2.7 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.": "Circa 2,7 km per ogni senso sono sentiero di montagna (T2), sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro."
+  }
+}

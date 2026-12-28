@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Sur la Lauzaz, Fontcouverte-la-Toussuire, where the waymarked path starts": "Sur la Lauzaz, Fontcouverte-la-Toussuire, dove parte il sentiero segnato",
   "Sharp rocky peak with snow patches among clouds": "Cima rocciosa aguzza con chiazze di neve tra le nuvole",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Sur la Lauzaz (Fontcouverte-la-Toussuire), at about 1,753 m. The yellow waymarks for the waymarked path start here.": "Parti da Sur la Lauzaz (Fontcouverte-la-Toussuire), a circa 1.753 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Crêt Morandet. The path climbs about 380 m to Crêt Morandet, at about 2,130 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Crêt Morandet. Si sale di circa 380 m fino al Crêt Morandet, a circa 2.130 m. Torna per la stessa via.",
   "The waymarked path signs at Sur la Lauzaz; Crêt Morandet; back the same way.": "Segnavia del sentiero segnato a Sur la Lauzaz; Crêt Morandet; ritorno per la stessa via.",

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Stramba, Tavigliano, where waymarked path E93 starts": "Stramba, Tavigliano, dove parte il sentiero E93",
   "A stone clock tower above red-roofed houses and bare trees": "Una torre campanaria in pietra sopra case dai tetti rossi e alberi spogli",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Stramba (Tavigliano), at about 713 m. The red and white signs for waymarked path E93 start here.": "Parti da Stramba (Tavigliano), a circa 713 m. Qui partono i segnavia bianco-rossi del sentiero E93.",
   "Follow the signs for waymarked path E93 to Cascina Casto. Come back the same way.": "Segui i segnavia del sentiero E93 fino alla Cascina Casto. Torna per la stessa via.",
   "Waymarked path E93 signs at Stramba; Cascina Casto; back the same way.": "Segnavia del sentiero E93 a Stramba; Cascina Casto; ritorno per la stessa via.",

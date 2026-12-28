@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Fiavina, Netro, where waymarked path B12 starts": "Fiavina, Netro, dove parte il sentiero B12",
   "Route map of Oscarone from Fiavina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fiavina a Oscarone: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Fiavina (Netro), at about 599 m. The red and white signs for waymarked path B12 start here.": "Parti da Fiavina (Netro), a circa 599 m. Qui partono i segnavia bianco-rossi del sentiero B12.",
   "Follow the signs for waymarked path B12 to Oscarone. Come back the same way.": "Segui i segnavia del sentiero B12 fino a Oscarone. Torna per la stessa via.",
   "Waymarked path B12 signs at Fiavina; Oscarone; back the same way.": "Segnavia del sentiero B12 a Fiavina; Oscarone; ritorno per la stessa via.",

@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Fenils, Cesana Torinese, where waymarked path 603 starts": "Fenils, Cesana Torinese, dove parte il sentiero 603",
   "A pointed stone bell tower among yellow larches on a mountain slope": "Un campanile in pietra a punta tra larici gialli su un versante di montagna",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Fenils (Cesana Torinese), at about 1,303 m. The red and white signs for waymarked path 603 start here.": "Parti da Fenils (Cesana Torinese), a circa 1.303 m. Qui partono i segnavia bianco-rossi del sentiero 603.",
   "Follow the signs for waymarked path 603 past Solomiac, Colombiere and Autagne to Cappella di Sant'Anna. Come back the same way.": "Segui i segnavia del sentiero 603 passando per Solomiac, Colombiere e Autagne fino alla Cappella di Sant'Anna. Torna per la stessa via.",
   "Waymarked path 603 signs at Fenils; Solomiac; Colombiere; Autagne; Cappella di Sant'Anna; back the same way.": "Segnavia del sentiero 603 a Fenils; Solomiac; Colombiere; Autagne; Cappella di Sant'Anna; ritorno per la stessa via.",

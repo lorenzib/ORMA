@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Pressana, Vigolo, where CAI path 755 starts": "Pressana, Vigolo, dove parte il sentiero CAI 755",
   "Red-tiled village roofs with a blue lake and mountains below": "Tetti di tegole rosse di un paese con un lago blu e montagne più in basso",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pressana (Vigolo), at about 541 m. The red and white signs for CAI path 755 start here.": "Parti da Pressana (Vigolo), a circa 541 m. Qui partono i segnavia bianco-rossi del sentiero CAI 755.",
   "Follow the signs for CAI path 755 to Vigolo. Come back the same way.": "Segui i segnavia del sentiero CAI 755 fino a Vigolo. Torna per la stessa via.",
   "CAI path 755 signs at Pressana; Vigolo; back the same way.": "Segnavia del sentiero CAI 755 a Pressana; Vigolo; ritorno per la stessa via.",

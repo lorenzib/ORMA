@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Gruben, Oberems, where waymarked path 185 starts": "Gruben, Oberems, dove parte il sentiero 185",
   "A narrow path along a grassy slope above a valley, with a glacier, a lake and snowy peaks ahead": "Uno stretto sentiero su un pendio erboso sopra una valle, con un ghiacciaio, un lago e cime innevate davanti",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Gruben (Oberems), at about 1,829 m. The green waymarks for waymarked path 185 start here.": "Parti da Gruben (Oberems), a circa 1.829 m. Qui partono i segnavia verdi del sentiero 185.",
   "Follow the signs for waymarked path 185 across open slopes and pastures, past Vorders Sänntum, Holustei and Grüobu, and round back to Gruben.": "Segui i segnavia del sentiero 185 su pendii aperti e pascoli, passando per Vorders Sänntum, Holustei e Grüobu, e torna a Gruben.",
   "Waymarked path 185 signs at Gruben; Vorders Sänntum; Holustei; Grüobu; back to Gruben.": "Segnavia del sentiero 185 a Gruben; Vorders Sänntum; Holustei; Grüobu; ritorno a Gruben.",

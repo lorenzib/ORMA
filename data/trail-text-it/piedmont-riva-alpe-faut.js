@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Riva, Fobello, where waymarked path 525 starts": "Riva, Fobello, dove parte il sentiero 525",
   "Stone and white houses on a green wooded hillside below rocky mountains": "Case bianche e in pietra su un pendio verde e boscoso sotto montagne rocciose",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Riva (Fobello), at about 978 m. The red and white signs for waymarked path 525 start here.": "Parti da Riva (Fobello), a circa 978 m. Qui partono i segnavia bianco-rossi del sentiero 525.",
   "Follow the signs for waymarked path 525 past Campelli, Chiesa di Sant'Agostino, Madre della divina Grazia and Alpe Oro del Giordano to Alpe Faut. Come back the same way.": "Segui i segnavia del sentiero 525 passando per Campelli, Chiesa di Sant'Agostino, Madre della divina Grazia e Alpe Oro del Giordano fino all’Alpe Faut. Torna per la stessa via.",
   "Waymarked path 525 signs at Riva; Campelli; Chiesa di Sant'Agostino; Madre della divina Grazia; Alpe Oro del Giordano; Alpe Faut; back the same way.": "Segnavia del sentiero 525 a Riva; Campelli; Chiesa di Sant'Agostino; Madre della divina Grazia; Alpe Oro del Giordano; Alpe Faut; ritorno per la stessa via.",

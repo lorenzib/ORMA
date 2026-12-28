@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "La Servaz, Valtournenche, where waymarked path 33 starts": "La Servaz, Valtournenche, dove parte il sentiero 33",
   "A cluster of stone and wood houses on a steep slope surrounded by trees.": "Un gruppo di case in pietra e legno su un pendio ripido, circondato dagli alberi.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at La Servaz (Valtournenche), at about 1,503 m. The red and white signs for waymarked path 33 start here.": "Parti da La Servaz (Valtournenche), a circa 1.503 m. Qui partono i segnavia bianco-rossi del sentiero 33.",
   "Follow the signs for waymarked path 33 past Fontaney, Le Crou-Dessus, La Murenche and Champcartanaz to Valtournenche. Come back the same way.": "Segui i segnavia del sentiero 33 passando per Fontaney, Le Crou-Dessus, La Murenche e Champcartanaz fino a Valtournenche. Torna per la stessa via.",
   "Waymarked path 33 signs at La Servaz; Fontaney; Le Crou-Dessus; La Murenche; Champcartanaz; Valtournenche; back the same way.": "Segnavia del sentiero 33 a La Servaz; Fontaney; Le Crou-Dessus; La Murenche; Champcartanaz; Valtournenche; ritorno per la stessa via.",

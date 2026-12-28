@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Acceglio, where waymarked path T36 starts": "Acceglio, dove parte il sentiero T36",
   "Route map of Grange Serri Soprano from Acceglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Acceglio alle Grange Serri Soprano: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Acceglio, at about 1,229 m. The red and white signs for waymarked path T36 start here.": "Parti da Acceglio, a circa 1.229 m. Qui partono i segnavia bianco-rossi del sentiero T36.",
   "Follow the signs for waymarked path T36 past Grange Serri di Mezzo to Grange Serri Soprano. Come back the same way.": "Segui i segnavia del sentiero T36 passando per Grange Serri di Mezzo fino alle Grange Serri Soprano. Torna per la stessa via.",
   "Waymarked path T36 signs at Acceglio; Grange Serri di Mezzo; Grange Serri Soprano; back the same way.": "Segnavia del sentiero T36 ad Acceglio; Grange Serri di Mezzo; Grange Serri Soprano; ritorno per la stessa via.",

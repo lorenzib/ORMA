@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Saint-Hilaire, Ancelle, where the waymarked path starts": "Saint-Hilaire, Ancelle, dove parte il sentiero segnato",
   "Route map of Côte Longue from Saint-Hilaire: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saint-Hilaire a Côte Longue: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Saint-Hilaire (Ancelle), at about 1,322 m. The yellow waymarks for the waymarked path start here.": "Parti da Saint-Hilaire (Ancelle), a circa 1.322 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle Saint-Hilaire to Côte Longue. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle Saint-Hilaire fino a Côte Longue. Torna per la stessa via.",
   "The waymarked path signs at Saint-Hilaire; Chapelle Saint-Hilaire; Côte Longue; back the same way.": "Segnavia del sentiero segnato a Saint-Hilaire; Chapelle Saint-Hilaire; Côte Longue; ritorno per la stessa via.",

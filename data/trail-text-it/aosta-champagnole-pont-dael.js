@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Champagnole, Aymavilles, where waymarked path 2A starts": "Champagnole, Aymavilles, dove parte il sentiero 2A",
   "The great stone wall of the Roman aqueduct bridge at Pont d'Ael, with the hamlet's houses on the wooded slope above": "La grande parete in pietra del ponte-acquedotto romano di Pont d'Ael, con le case della frazione sul versante boscoso sopra",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Champagnole (Aymavilles), at about 653 m. The red and white signs for waymarked path 2A start here.": "Parti da Champagnole (Aymavilles), a circa 653 m. Qui partono i segnavia bianco-rossi del sentiero 2A.",
   "Follow the signs for waymarked path 2A past Seissogne to Pont d’Ael. Come back the same way.": "Segui i segnavia del sentiero 2A passando per Seissogne fino a Pont d’Ael. Torna per la stessa via.",
   "Waymarked path 2A signs at Champagnole; Seissogne; Pont d’Ael; back the same way.": "Segnavia del sentiero 2A a Champagnole; Seissogne; Pont d’Ael; ritorno per la stessa via.",

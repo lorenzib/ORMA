@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Les Ollieux, Réallon, where the waymarked path starts": "Les Ollieux, Réallon, dove parte il sentiero segnato",
   "Route map of Col de la Coupa from Les Ollieux: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Ollieux al Col de la Coupa: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Les Ollieux (Réallon), at about 1,617 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Ollieux (Réallon), a circa 1.617 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de la Coupa. The path climbs about 700 m to Col de la Coupa, at about 2,312 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de la Coupa. Si sale di circa 700 m fino al Col de la Coupa, a circa 2.312 m. Torna per la stessa via.",
   "The waymarked path signs at Les Ollieux; Col de la Coupa; back the same way.": "Segnavia del sentiero segnato a Les Ollieux; Col de la Coupa; ritorno per la stessa via.",

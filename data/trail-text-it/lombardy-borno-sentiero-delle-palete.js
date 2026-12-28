@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Borno, where the path starts": "Borno, dove parte il sentiero",
   "Route map of Sentiero delle Palete: its line and its climb, drawn by ORMA": "Mappa del percorso Sentiero delle Palete: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Borno, at about 889 m; there is a car park. The path starts here. It is not waymarked: follow the line on the map.": "Parti da Borno, a circa 889 m; c’è un parcheggio. Qui parte il sentiero. Non è segnalato: segui la linea sulla mappa.",
   "Follow the path on the map across open slopes and pastures, past Navertino and Chiesetta di San Fiorino, and round back to Borno.": "Segui sulla mappa il sentiero su pendii aperti e pascoli, passando per Navertino e Chiesetta di San Fiorino, e torna a Borno.",
   "The path at Borno; Navertino; Chiesetta di San Fiorino; back to Borno.": "Sentiero a Borno; Navertino; Chiesetta di San Fiorino; ritorno a Borno.",

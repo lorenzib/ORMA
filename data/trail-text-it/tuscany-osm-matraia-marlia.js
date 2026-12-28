@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Matraia, where path 11 starts": "Matraia, dove parte il sentiero 11",
   "Olive trees and scattered houses on slopes below a wooded ridge": "Ulivi e case sparse sui pendii sotto un crinale boscoso",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Matraia. Path 11 starts here: follow its red and white waymarks.": "Parti da Matraia. Il sentiero 11 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 11 to Marlia. Come back the same way.": "Segui i segnavia del sentiero 11 fino a Marlia. Torna per la stessa via.",
   "Path 11 waymarks from Matraia; Marlia; back the same way.": "Segnavia del sentiero 11 da Matraia; Marlia; ritorno per la stessa via.",

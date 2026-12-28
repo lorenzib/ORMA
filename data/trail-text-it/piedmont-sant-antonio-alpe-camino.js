@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Sant'Antonio, Alagna Valsesia, where waymarked path SI starts": "Sant'Antonio, Alagna Valsesia, dove parte il sentiero SI",
   "A gravel track leads into a green valley with conifer woods and rocky peaks at its head.": "Una strada sterrata entra in una valle verde con boschi di conifere e cime rocciose sullo sfondo.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Sant'Antonio (Alagna Valsesia), at about 1,378 m. The red and white signs for waymarked path SI start here.": "Parti da Sant'Antonio (Alagna Valsesia), a circa 1.378 m. Qui partono i segnavia bianco-rossi del sentiero SI.",
   "Follow the signs for waymarked path SI past Oratorio di Sant' Antonio Abate, San Nicolao, Oratorio di San Grato and Pioda di Sopra to Alpe Camino. Come back the same way.": "Segui i segnavia del sentiero SI passando per Oratorio di Sant' Antonio Abate, San Nicolao, Oratorio di San Grato e Pioda di Sopra fino all’Alpe Camino. Torna per la stessa via.",
   "Waymarked path SI signs at Sant'Antonio; Oratorio di Sant' Antonio Abate; San Nicolao; Oratorio di San Grato; Pioda di Sopra; Alpe Camino; back the same way.": "Segnavia del sentiero SI a Sant'Antonio; Oratorio di Sant' Antonio Abate; San Nicolao; Oratorio di San Grato; Pioda di Sopra; Alpe Camino; ritorno per la stessa via.",

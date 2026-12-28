@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Mas del Bernard, Bellino, where waymarked path U63 starts": "Mas del Bernard, Bellino, dove parte il sentiero U63",
   "Route map of Colletto della Battagliola from Mas del Bernard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mas del Bernard al Colletto della Battagliola: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Mas del Bernard (Bellino), at about 1,460 m. The red and white signs for waymarked path U63 start here.": "Parti da Mas del Bernard (Bellino), a circa 1.460 m. Qui partono i segnavia bianco-rossi del sentiero U63.",
   "Follow the signs for waymarked path U63 past Grange dell'Alpe and Grange Espeirea to Colletto della Battagliola. Come back the same way.": "Segui i segnavia del sentiero U63 passando per Grange dell'Alpe e Grange Espeirea fino al Colletto della Battagliola. Torna per la stessa via.",
   "Waymarked path U63 signs at Mas del Bernard; Grange dell'Alpe; Grange Espeirea; Colletto della Battagliola; back the same way.": "Segnavia del sentiero U63 a Mas del Bernard; Grange dell'Alpe; Grange Espeirea; Colletto della Battagliola; ritorno per la stessa via.",

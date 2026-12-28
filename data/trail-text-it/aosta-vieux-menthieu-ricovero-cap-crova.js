@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Vieux Menthieu, Valgrisenche, where waymarked path 16 starts": "Vieux Menthieu, Valgrisenche, dove parte il sentiero 16",
   "A mountain lake beyond a meadow, with a glacier in the distance": "Un lago di montagna oltre un prato, con un ghiacciaio in lontananza",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Vieux Menthieu (Valgrisenche), at about 1,864 m. The red and white signs for waymarked path 16 start here.": "Parti da Vieux Menthieu (Valgrisenche), a circa 1.864 m. Qui partono i segnavia bianco-rossi del sentiero 16.",
   "Follow the signs for waymarked path 16 past La Botza and L'Arp-Vieille to Ricovero Cap. Crova. Come back the same way.": "Segui i segnavia del sentiero 16 passando per La Botza e L'Arp-Vieille fino a Ricovero Cap. Crova. Torna per la stessa via.",
   "Waymarked path 16 signs at Vieux Menthieu; La Botza; L'Arp-Vieille; Ricovero Cap. Crova; back the same way.": "Segnavia del sentiero 16 a Vieux Menthieu; La Botza; L'Arp-Vieille; Ricovero Cap. Crova; ritorno per la stessa via.",

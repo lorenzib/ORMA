@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, quiet lanes and stone steps": "Sentiero, stradine tranquille e scalinate in pietra",
   "Le Grazie, where path 518C starts": "Le Grazie, dove parte il sentiero 518C",
   "A striped stone church on a rocky point above a deep blue sea, with agave leaves in front": "Una chiesa di pietra a fasce su una punta rocciosa sopra un mare blu intenso, con foglie di agave davanti",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Le Grazie. Path 518C starts here: follow its red and white waymarks.": "Parti da Le Grazie. Il sentiero 518C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 518C to Sant’Antonio. Come back the same way.": "Segui i segnavia del sentiero 518C fino a Sant’Antonio. Torna per la stessa via.",
   "Path 518C waymarks from Le Grazie; Sant’Antonio; back the same way.": "Segnavia del sentiero 518C da Le Grazie; Sant’Antonio; ritorno per la stessa via.",

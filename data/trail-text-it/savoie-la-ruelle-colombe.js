@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "La Ruelle, Hauteluce, where the waymarked path starts": "La Ruelle, Hauteluce, dove parte il sentiero segnato",
   "Route map of Colombe from La Ruelle: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Ruelle a Colombe: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at La Ruelle (Hauteluce), at about 1,685 m. The yellow waymarks for the waymarked path start here.": "Parti da La Ruelle (Hauteluce), a circa 1.685 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Colombe. The path drops about 190 m to Colombe, at about 1,499 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Colombe. Si scende di circa 190 m fino a Colombe, a circa 1.499 m. Torna per la stessa via.",
   "The waymarked path signs at La Ruelle; Colombe; back the same way.": "Segnavia del sentiero segnato a La Ruelle; Colombe; ritorno per la stessa via.",

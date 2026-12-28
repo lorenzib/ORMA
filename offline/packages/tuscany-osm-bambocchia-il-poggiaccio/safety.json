@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-bambocchia-il-poggiaccio",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.48,
+    "ascentM": 430,
+    "highestPointM": 1059,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 44.06454,
+    "lng": 10.920597,
+    "label": "Bambocchia, where path 177 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.8 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bambocchia to Il Poggiaccio": "Da Bambocchia a Il Poggiaccio",
+    "Bambocchia, where path 177 starts": "Bambocchia, dove parte il sentiero 177",
+    "About 0.8 km each way is mountain path (T2), rough, steep in places and slippery when wet: you and your dog need to be sure-footed.": "Circa 0,8 km per ogni senso sono sentiero di montagna (T2), sconnesso, a tratti ripido e scivoloso se bagnato: tu e il cane dovete avere il passo sicuro."
+  }
+}

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Carozzo, where path 233 starts": "Carozzo, dove parte il sentiero 233",
   "A city by a gulf, with wooded hills around it": "Una città affacciata su un golfo, circondata da colline boscose",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Carozzo. Path 233 starts here: follow its red and white waymarks.": "Parti da Carozzo. Il sentiero 233 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 233 to La Pieve. Come back the same way.": "Segui i segnavia del sentiero 233 fino a La Pieve. Torna per la stessa via.",
   "Path 233 waymarks from Carozzo; La Pieve; back the same way.": "Segnavia del sentiero 233 da Carozzo; La Pieve; ritorno per la stessa via.",

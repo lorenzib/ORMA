@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Pomaio, where path 133 starts": "Pomaio, dove parte il sentiero 133",
   "Route map of Pomaio to Alpe di Poti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pomaio all’Alpe di Poti: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Pomaio. Path 133 starts here: follow its red and white waymarks.": "Parti da Pomaio. Il sentiero 133 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 133 to Alpe di Poti. Come back the same way.": "Segui i segnavia del sentiero 133 fino all’Alpe di Poti. Torna per la stessa via.",
   "Path 133 waymarks from Pomaio; Alpe di Poti; back the same way.": "Segnavia del sentiero 133 da Pomaio; Alpe di Poti; ritorno per la stessa via.",

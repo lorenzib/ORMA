@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Santa Sofia, where waymarked path 277 starts": "Santa Sofia, dove parte il sentiero 277",
   "A small town spreads along a green valley with fields and wooded hills all around.": "Un piccolo paese si stende in una valle verde, circondato da campi e colline boscose.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Santa Sofia, at about 257 m. The red and white signs for waymarked path 277 start here.": "Parti da Santa Sofia, a circa 257 m. Qui partono i segnavia bianco-rossi del sentiero 277.",
   "Follow the signs for waymarked path 277 to Chiesa di San Giovanni Battista in Camposonaldo. Come back the same way.": "Segui i segnavia del sentiero 277 fino alla Chiesa di San Giovanni Battista in Camposonaldo. Torna per la stessa via.",
   "Waymarked path 277 signs at Santa Sofia; Chiesa di San Giovanni Battista in Camposonaldo; back the same way.": "Segnavia del sentiero 277 a Santa Sofia; Chiesa di San Giovanni Battista in Camposonaldo; ritorno per la stessa via.",

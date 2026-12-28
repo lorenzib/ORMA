@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Saillon, where the waymarked path starts": "Saillon, dove parte il sentiero segnato",
   "Ruined stone towers on a wooded knoll, with a few houses and rows of vines below and mountains behind": "Torri di pietra in rovina su un colle boscoso, con alcune case e filari di viti sotto e montagne dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Saillon, at about 509 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Saillon, a circa 509 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Passerelle à Farinet. The path climbs about 310 m to Passerelle à Farinet, at about 819 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Passerelle à Farinet. Si sale di circa 310 m fino a Passerelle à Farinet, a circa 819 m. Torna per la stessa via.",
   "The waymarked path signs at Saillon; Passerelle à Farinet; back the same way.": "Segnavia del sentiero segnato a Saillon; Passerelle à Farinet; ritorno per la stessa via.",

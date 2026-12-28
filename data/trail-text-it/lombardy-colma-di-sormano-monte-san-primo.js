@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Colma di Sormano, Sormano, where waymarked path 400 starts": "Colma di Sormano, Sormano, dove parte il sentiero 400",
   "A long blue lake between green mountains, seen from a grassy slope high above.": "Un lungo lago blu tra montagne verdi, visto dall’alto di un pendio erboso.",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Colma di Sormano (Sormano), at about 1,124 m; there is a car park. The red and white signs for waymarked path 400 start here.": "Parti dalla Colma di Sormano (Sormano), a circa 1.124 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 400.",
   "Follow the signs for waymarked path 400 past Colma dei Cippiei, Bocchetta di Spessola, Alpe Spessola and Bocchetta di Terrabiotta to Monte San Primo. Come back the same way.": "Segui i segnavia del sentiero 400 passando per Colma dei Cippiei, Bocchetta di Spessola, Alpe Spessola e Bocchetta di Terrabiotta fino al Monte San Primo. Torna per la stessa via.",
   "Waymarked path 400 signs at Colma di Sormano; Colma dei Cippiei; Bocchetta di Spessola; Alpe Spessola; Bocchetta di Terrabiotta; Monte San Primo; back the same way.": "Segnavia del sentiero 400 alla Colma di Sormano; Colma dei Cippiei; Bocchetta di Spessola; Alpe Spessola; Bocchetta di Terrabiotta; Monte San Primo; ritorno per la stessa via.",

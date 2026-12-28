@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Castellaro, where path 253 starts": "Castellaro, dove parte il sentiero 253",
   "A village with a large church on a green hill of olive terraces": "Un paese con una grande chiesa su una collina verde di terrazze a ulivi",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Castellaro. Path 253 starts here: follow its red and white waymarks.": "Parti dal Castellaro. Il sentiero 253 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 253 round the loop and back to Castellaro.": "Segui i segnavia del sentiero 253 lungo tutto l’anello fino a tornare al Castellaro.",
   "Path 253 waymarks from Castellaro; back to Castellaro.": "Segnavia del sentiero 253 dal Castellaro; ritorno al Castellaro.",

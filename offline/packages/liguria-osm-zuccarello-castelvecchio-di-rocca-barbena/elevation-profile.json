@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena",
+  "distanceKm": 6.8,
+  "ascentM": 290,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 114
+    },
+    {
+      "km": 0.5,
+      "elev": 131
+    },
+    {
+      "km": 1,
+      "elev": 208
+    },
+    {
+      "km": 1.5,
+      "elev": 270
+    },
+    {
+      "km": 2.1,
+      "elev": 337
+    },
+    {
+      "km": 2.6,
+      "elev": 365
+    },
+    {
+      "km": 3.1,
+      "elev": 407
+    },
+    {
+      "km": 3.3,
+      "elev": 416
+    },
+    {
+      "km": 3.5,
+      "elev": 414
+    },
+    {
+      "km": 4,
+      "elev": 378
+    },
+    {
+      "km": 4.5,
+      "elev": 355
+    },
+    {
+      "km": 5.1,
+      "elev": 290
+    },
+    {
+      "km": 5.6,
+      "elev": 231
+    },
+    {
+      "km": 6.1,
+      "elev": 151
+    },
+    {
+      "km": 6.6,
+      "elev": 128
+    },
+    {
+      "km": 6.8,
+      "elev": 114
+    }
+  ]
+}

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Rucas, Bagnolo Piemonte, where waymarked path V23 starts": "Rucas, Bagnolo Piemonte, dove parte il sentiero V23",
   "Route map of Colle Bernardo from Rucas: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rucas al Colle Bernardo: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Rucas (Bagnolo Piemonte), at about 1,525 m. The red and white signs for waymarked path V23 start here.": "Parti da Rucas (Bagnolo Piemonte), a circa 1.525 m. Qui partono i segnavia bianco-rossi del sentiero V23.",
   "Follow the signs for waymarked path V23 past Colle Ciapè to Colle Bernardo. Come back the same way.": "Segui i segnavia del sentiero V23 passando per Colle Ciapè fino al Colle Bernardo. Torna per la stessa via.",
   "Waymarked path V23 signs at Rucas; Colle Ciapè; Colle Bernardo; back the same way.": "Segnavia del sentiero V23 a Rucas; Colle Ciapè; Colle Bernardo; ritorno per la stessa via.",

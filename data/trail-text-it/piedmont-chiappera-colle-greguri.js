@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Chiappera, Acceglio, where CAI path T12 starts": "Chiappera, Acceglio, dove parte il sentiero CAI T12",
   "A green valley meadow with scattered trees below a sharp rock spire and tall cliffs, under a blue sky": "Un prato verde di fondovalle con alberi sparsi sotto una guglia rocciosa e alte pareti, sotto un cielo azzurro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Chiappera (Acceglio), at about 1,614 m. The red and white signs for CAI path T12 start here.": "Parti da Chiappera (Acceglio), a circa 1.614 m. Qui partono i segnavia bianco-rossi del sentiero CAI T12.",
   "Follow the signs for CAI path T12 past Chiesa di Santa Margherita and Grange Agnelli to Colle Greguri. Come back the same way.": "Segui i segnavia del sentiero CAI T12 passando per Chiesa di Santa Margherita e Grange Agnelli fino al Colle Greguri. Torna per la stessa via.",
   "CAI path T12 signs at Chiappera; Chiesa di Santa Margherita; Grange Agnelli; Colle Greguri; back the same way.": "Segnavia del sentiero CAI T12 a Chiappera; Chiesa di Santa Margherita; Grange Agnelli; Colle Greguri; ritorno per la stessa via.",

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Piano dei Morti, Bardonecchia, where waymarked path 727A starts": "Piano dei Morti, Bardonecchia, dove parte il sentiero 727A",
   "Wide grassy and scree-covered mountain slopes under a deep blue sky, with rocky ridges on the right": "Ampi pendii d’erba e ghiaioni sotto un cielo blu intenso, con creste rocciose sulla destra",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Piano dei Morti (Bardonecchia), at about 2,377 m. The red and white signs for waymarked path 727A start here.": "Parti dal Piano dei Morti (Bardonecchia), a circa 2.377 m. Qui partono i segnavia bianco-rossi del sentiero 727A.",
   "Follow the signs for waymarked path 727A to Grangia d'Etiache. Come back the same way.": "Segui i segnavia del sentiero 727A fino alla Grangia d'Etiache. Torna per la stessa via.",
   "Waymarked path 727A signs at Piano dei Morti; Grangia d'Etiache; back the same way.": "Segnavia del sentiero 727A al Piano dei Morti; Grangia d'Etiache; ritorno per la stessa via.",

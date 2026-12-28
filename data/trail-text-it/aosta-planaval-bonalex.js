@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Forest track and path": "Strada forestale e sentiero",
   "Planaval, La Salle, where waymarked path 7 starts": "Planaval, La Salle, dove parte il sentiero 7",
   "Route map of Bonalex from Planaval: its line and its climb, drawn by ORMA": "Mappa del percorso Da Planaval a Bonalex: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Planaval (La Salle), at about 1,773 m; there is a car park. The red and white signs for waymarked path 7 start here.": "Parti da Planaval (La Salle), a circa 1.773 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 7.",
   "Follow the signs for waymarked path 7 past Rantin and Pra Barlet to Bonalex. Come back the same way.": "Segui i segnavia del sentiero 7 passando per Rantin e Pra Barlet fino a Bonalex. Torna per la stessa via.",
   "Waymarked path 7 signs at Planaval; Rantin; Pra Barlet; Bonalex; back the same way.": "Segnavia del sentiero 7 a Planaval; Rantin; Pra Barlet; Bonalex; ritorno per la stessa via.",

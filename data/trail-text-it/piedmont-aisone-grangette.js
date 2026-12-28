@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain path": "Sentiero di montagna",
   "Aisone, where waymarked path P64 starts": "Aisone, dove parte il sentiero P64",
   "Village houses beside a green valley, with mountains behind": "Case di paese accanto a una valle verde, con montagne dietro",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Mostly open, with little shade.": "Per lo più allo scoperto, con poca ombra.",
   "Start at Aisone, at about 870 m. The red and white signs for waymarked path P64 start here.": "Parti da Aisone, a circa 870 m. Qui partono i segnavia bianco-rossi del sentiero P64.",
   "Follow the signs for waymarked path P64 past Chiesa di San Pietro and Pirone to Grangette. Come back the same way.": "Segui i segnavia del sentiero P64 passando per Chiesa di San Pietro e Pirone fino a Grangette. Torna per la stessa via.",
   "Waymarked path P64 signs at Aisone; Chiesa di San Pietro; Pirone; Grangette; back the same way.": "Segnavia del sentiero P64 ad Aisone; Chiesa di San Pietro; Pirone; Grangette; ritorno per la stessa via.",

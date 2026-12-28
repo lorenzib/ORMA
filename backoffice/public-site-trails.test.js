@@ -1169,8 +1169,10 @@ describe('the existing-site verification boundary',()=>{
     // line
     // Then 5279 and 5277 with 33 waymarked walks in northern Switzerland
     // (Swiss north batch 1).
-    expect(catalogue).toHaveLength(5279);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5277);
+    // Then 5307 and 5305 with walks on the waymarked paths of Liguria and
+    // Tuscany.
+    expect(catalogue).toHaveLength(5307);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5305);
   });
 
   test('requires the artwork the public trail page needs',()=>{
