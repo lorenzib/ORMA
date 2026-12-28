@@ -26707,6 +26707,261 @@
       "slug": "arosa-and-ochsenalp-loop",
       "gloss": "a waymarked loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start"
     },
+    "swiss-bortelhuetten-from-wintrigmatta": {
+      "name": "Bortelhütten from Wintrigmatta",
+      "slug": "swiss-bortelhuetten-from-wintrigmatta",
+      "gloss": "a high mountain walk to the Bortelhütten, mostly across open slopes, with some ups and downs on the way"
+    },
+    "swiss-la-vare-from-pont-de-nant": {
+      "name": "La Vare from Pont de Nant",
+      "slug": "swiss-la-vare-from-pont-de-nant",
+      "gloss": "a climb from Pont de Nant to the mountain pastures of La Vare, below the Pierre qu’Abotse"
+    },
+    "swiss-anzeinde-from-derborence": {
+      "name": "Refuge Giacomini from Derborence",
+      "slug": "swiss-anzeinde-from-derborence",
+      "gloss": "a long climb from Derborence and its lake over the Pas de Cheville to the Refuge Giacomini, mostly across open slopes and pastures"
+    },
+    "swiss-dorbon-from-derborence": {
+      "name": "Dorbon from Derborence",
+      "slug": "swiss-dorbon-from-derborence",
+      "gloss": "a climb from Derborence and its lake to Dorbon, mostly across open slopes and pastures"
+    },
+    "swiss-cabane-des-cles-from-la-loue": {
+      "name": "Cabane des Clés from La Loue",
+      "slug": "swiss-cabane-des-cles-from-la-loue",
+      "gloss": "a climb on farm tracks and paths across open pastures to the Cabane des Clés, on the slopes of the Moléson"
+    },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "name": "Great St Bernard Hospice from L’Hospitalet",
+      "slug": "swiss-great-st-bernard-hospice-from-l-hospitalet",
+      "gloss": "a climb across open slopes, with no trees, to the hospice and the lake at the Great St Bernard Pass"
+    },
+    "swiss-lac-chabloz-from-solalex": {
+      "name": "Lac Chabloz from Solalex",
+      "slug": "swiss-lac-chabloz-from-solalex",
+      "gloss": "a climb from Solalex, with its view of Les Diablerets, to a small mountain lake"
+    },
+    "swiss-obere-euschels-from-jaun": {
+      "name": "Obere Euschels from Jaun",
+      "slug": "swiss-obere-euschels-from-jaun",
+      "gloss": "a climb from Jaun across open slopes and pastures to the alp of Obere Euschels"
+    },
+    "swiss-lac-du-goilly-from-la-boveresse": {
+      "name": "Lac Le Goilly from La Boveresse",
+      "slug": "swiss-lac-du-goilly-from-la-boveresse",
+      "gloss": "a walk through woods and clearings, past the pond at the Col du Lein, to the small lake of Le Goilly"
+    },
+    "swiss-lac-de-vernamiege-from-nax": {
+      "name": "Lac de Vernamiège from Nax",
+      "slug": "swiss-lac-de-vernamiege-from-nax",
+      "gloss": "a climb from Nax through woods and clearings to the small lake of Vernamiège"
+    },
+    "swiss-cabane-dessertze-from-thyon": {
+      "name": "Cabane d’Essertze from Thyon",
+      "slug": "swiss-cabane-dessertze-from-thyon",
+      "gloss": "a high, open walk from Thyon to the huts of the Essertze alp, with ups and downs both ways"
+    },
+    "swiss-lac-noir-from-villars": {
+      "name": "Lac Noir from Villars-sur-Ollon",
+      "slug": "swiss-lac-noir-from-villars",
+      "gloss": "a long climb from Villars by the Col de Soud and Bretaye to Lac Noir, a mountain lake, with a view of the Aiguille Verte and Mont Blanc on the way"
+    },
+    "swiss-lac-de-derborence-from-godey": {
+      "name": "Lac de Derborence from Godey",
+      "slug": "swiss-lac-de-derborence-from-godey",
+      "gloss": "a walk to the mountain lake of Derborence, through woods and clearings, with some ups and downs"
+    },
+    "swiss-lac-bleu-from-arolla": {
+      "name": "Lac Bleu from Arolla",
+      "slug": "swiss-lac-bleu-from-arolla",
+      "gloss": "a mountain path from Arolla, more than half of it in the woods, to the small Lac Bleu"
+    },
+    "swiss-sautodoz-from-haut-de-caux": {
+      "name": "Sautodoz from Haut-de-Caux",
+      "slug": "swiss-sautodoz-from-haut-de-caux",
+      "gloss": "a long climb above Caux, through woods and clearings, to Sautodoz, with a view of the Rochers de Naye"
+    },
+    "swiss-binntalhuette-from-brunnebiel": {
+      "name": "Binntalhütte from Brunnebiel",
+      "slug": "swiss-binntalhuette-from-brunnebiel",
+      "gloss": "a long mountain walk up the open Binn valley, past the Halsesee lake, to the Binntalhütte"
+    },
+    "swiss-plan-de-lau-from-champex-den-haut": {
+      "name": "Plan de l’Au from Champex d’en-Haut",
+      "slug": "swiss-plan-de-lau-from-champex-den-haut",
+      "gloss": "a walk down from Champex d’en-Haut through woods and clearings to Plan de l’Au"
+    },
+    "swiss-col-de-la-forclaz-from-trient": {
+      "name": "Col de la Forclaz from Trient",
+      "slug": "swiss-col-de-la-forclaz-from-trient",
+      "gloss": "a short climb from Trient, half in the woods, to the Col de la Forclaz, with a view of the Croix de Fer and the Pointe du Van"
+    },
+    "swiss-bistinepass-from-simplon-pass": {
+      "name": "Bistinepass from Simplon Pass",
+      "slug": "swiss-bistinepass-from-simplon-pass",
+      "gloss": "a high mountain walk across the open heath of the Simplon Pass, then up to the Bistinepass"
+    },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "name": "Pas des Chevaux from Great St Bernard Pass",
+      "slug": "swiss-pas-des-chevaux-from-great-st-bernard-pass",
+      "gloss": "a short, high climb across open slopes from the Great St Bernard Pass to the Pas des Chevaux"
+    },
+    "swiss-l-encrene-from-lac-des-chavonnes": {
+      "name": "L’Encrène from Lac des Chavonnes",
+      "slug": "swiss-l-encrene-from-lac-des-chavonnes",
+      "gloss": "a walk from the Lac des Chavonnes across open pastures to L’Encrène"
+    },
+    "swiss-col-de-portalo-from-col-de-la-forclaz": {
+      "name": "Col de Portalo from Col de la Forclaz",
+      "slug": "swiss-col-de-portalo-from-col-de-la-forclaz",
+      "gloss": "a mostly shaded mountain path from the Col de la Forclaz, by La Giète, to the Col de Portalo, with a view down to Martigny"
+    },
+    "swiss-croix-dincrene-from-barme": {
+      "name": "Croix d’Incrène from Barme",
+      "slug": "swiss-croix-dincrene-from-barme",
+      "gloss": "a climb from the Barme plateau, more than half of it in the woods, to the Croix d’Incrène"
+    },
+    "swiss-vasevay-from-mauvoisin": {
+      "name": "Vasevay from Mauvoisin",
+      "slug": "swiss-vasevay-from-mauvoisin",
+      "gloss": "a mountain walk from Mauvoisin to Vasevay: down first, then a longer climb"
+    },
+    "swiss-l-hospitalet-from-lac-des-toules": {
+      "name": "L’Hospitalet from Lac des Toules",
+      "slug": "swiss-l-hospitalet-from-lac-des-toules",
+      "gloss": "a climb above the Lac des Toules reservoir, across open slopes and pastures, to L’Hospitalet on the old way to the Great St Bernard Pass"
+    },
+    "swiss-le-chateau-from-lac-des-toules": {
+      "name": "Le Château from Lac des Toules",
+      "slug": "swiss-le-chateau-from-lac-des-toules",
+      "gloss": "a walk down the valley on farm tracks, past the Bretemort alp, to Le Château above Bourg-Saint-Pierre"
+    },
+    "swiss-nava-from-ayer": {
+      "name": "Nava from Ayer",
+      "slug": "swiss-nava-from-ayer",
+      "gloss": "a steep climb from the village of Ayer to the mountain pastures of Nava"
+    },
+    "swiss-la-tseumette-from-mauvoisin": {
+      "name": "La Tseumette from Mauvoisin",
+      "slug": "swiss-la-tseumette-from-mauvoisin",
+      "gloss": "a steep mountain climb from Mauvoisin, with its dam, by Pazagnou to La Tseumette"
+    },
+    "swiss-quin-from-cabane-brunet": {
+      "name": "Quin from Cabane Brunet",
+      "slug": "swiss-quin-from-cabane-brunet",
+      "gloss": "a high mountain walk across open slopes from the Cabane Brunet to Quin, with ups and downs both ways"
+    },
+    "swiss-les-mayens-de-veisivi-from-arolla": {
+      "name": "Les Mayens de Veisivi from Arolla",
+      "slug": "swiss-les-mayens-de-veisivi-from-arolla",
+      "gloss": "a long walk down the valley from Arolla, past the hamlets of Pramousse and Satarma, then up to Les Mayens de Veisivi"
+    },
+    "swiss-gstaljini-from-gampel": {
+      "name": "Gstaljini from Gampel",
+      "slug": "swiss-gstaljini-from-gampel",
+      "gloss": "a long climb on forest tracks from Gampel, in the Rhone valley, to Gstaljini near Jeizinen"
+    },
+    "swiss-stafel-from-rosswald": {
+      "name": "Stafel from Rosswald",
+      "slug": "swiss-stafel-from-rosswald",
+      "gloss": "a short mountain walk from Rosswald, high above Brig, to the hamlet of Stafel"
+    },
+    "swiss-creusi-from-emosson-dam": {
+      "name": "Creusi from the Emosson dam",
+      "slug": "swiss-creusi-from-emosson-dam",
+      "gloss": "a long walk down from the Emosson dam, past the hamlet of Giétroz, to Creusi"
+    },
+    "swiss-hannigalp-from-graechen": {
+      "name": "Hannigalp from Grächen",
+      "slug": "swiss-hannigalp-from-graechen",
+      "gloss": "a climb on forest tracks from Grächen, past the small Greechersee lake, to the Hannigalp"
+    },
+    "swiss-larschy-from-leukerbad": {
+      "name": "Larschy from Leukerbad",
+      "slug": "swiss-larschy-from-leukerbad",
+      "gloss": "a walk from Leukerbad, below the rock walls of the Daubenhorn, to Larschy"
+    },
+    "swiss-les-voualans-from-vercorin": {
+      "name": "Les Voualans Dessous from Vercorin",
+      "slug": "swiss-les-voualans-from-vercorin",
+      "gloss": "a walk down from Vercorin, high above the Rhone valley, to Les Voualans Dessous"
+    },
+    "swiss-l-affe-from-champex-lac": {
+      "name": "L’Affe from Champex-Lac",
+      "slug": "swiss-l-affe-from-champex-lac",
+      "gloss": "a short walk along the Lac de Champex and down through L’Affe"
+    },
+    "swiss-pierre-du-moelle-from-les-fers": {
+      "name": "Pierre du Moëllé from Les Fers",
+      "slug": "swiss-pierre-du-moelle-from-les-fers",
+      "gloss": "a mountain walk across open pastures below the Tour de Famelon, up from Les Fers and then down to the Pierre du Moëllé"
+    },
+    "swiss-tewaldji-from-saas-grund": {
+      "name": "Tewaldji from Saas-Grund",
+      "slug": "swiss-tewaldji-from-saas-grund",
+      "gloss": "a climb from Saas-Grund by Ziebel to the hamlet of Tewaldji"
+    },
+    "swiss-faeld-from-binn": {
+      "name": "Fäld from Binn",
+      "slug": "swiss-faeld-from-binn",
+      "gloss": "a walk up the Binn valley from Binn, past the hamlet of Holzerhiischere, to the hamlet of Fäld"
+    },
+    "swiss-le-coeur-from-bourg-saint-pierre": {
+      "name": "Le Coeur from Bourg-Saint-Pierre",
+      "slug": "swiss-le-coeur-from-bourg-saint-pierre",
+      "gloss": "a long climb from Bourg-Saint-Pierre, by Creux du Mâ and Tsapi, to the stone huts of Le Coeur"
+    },
+    "swiss-arpette-from-champex-lac": {
+      "name": "Arpette from Champex-Lac",
+      "slug": "swiss-arpette-from-champex-lac",
+      "gloss": "a short climb from Champex-Lac, partly beside the Bisse de Champex water channel, to Arpette"
+    },
+    "swiss-la-remointse-from-arolla": {
+      "name": "La Remointse from Arolla",
+      "slug": "swiss-la-remointse-from-arolla",
+      "gloss": "a mountain climb from Arolla to the high pastures of La Remointse"
+    },
+    "swiss-les-chargiaux-from-chateau-d-oex": {
+      "name": "Les Chargiaux from Château-d’Oex",
+      "slug": "swiss-les-chargiaux-from-chateau-d-oex",
+      "gloss": "a climb from Château-d’Oex through meadows and pastures to Les Chargiaux"
+    },
+    "swiss-marecot-from-van-d-en-bas": {
+      "name": "Marecot from Van d’en Bas",
+      "slug": "swiss-marecot-from-van-d-en-bas",
+      "gloss": "a walk down from the Vallon de Van, past the village of Les Granges, to Marecot"
+    },
+    "swiss-sickerchaeller-from-binn": {
+      "name": "Sickerchäller from Binn",
+      "slug": "swiss-sickerchaeller-from-binn",
+      "gloss": "a long climb from Binn, past the small reservoir at Ze Binne, to the high hamlet of Sickerchäller"
+    },
+    "swiss-mayen-de-la-cretha-from-evolene": {
+      "name": "Mayen de la Cretha from Evolène",
+      "slug": "swiss-mayen-de-la-cretha-from-evolene",
+      "gloss": "a climb from Evolène, by La Possession, to the Mayen de la Cretha"
+    },
+    "swiss-volovron-from-evolene": {
+      "name": "Volovron from Evolène",
+      "slug": "swiss-volovron-from-evolene",
+      "gloss": "a climb from Evolène to the meadows of Volovron, above the village"
+    },
+    "swiss-plan-de-la-chaux-from-les-ars": {
+      "name": "Plan de la Chaux from Les Ars",
+      "slug": "swiss-plan-de-la-chaux-from-les-ars",
+      "gloss": "a short climb on farm tracks at the head of the Val Ferret, from Les Ars to the Plan de la Chaux"
+    },
+    "swiss-les-frasses-from-grimentz": {
+      "name": "Les Frasses from Grimentz",
+      "slug": "swiss-les-frasses-from-grimentz",
+      "gloss": "a walk down the Val d’Anniviers from Grimentz, past Saint-Jean, to Les Frasses"
+    },
+    "swiss-varneralp-from-colombire": {
+      "name": "Varneralp Ost from Colombire",
+      "slug": "swiss-varneralp-from-colombire",
+      "gloss": "a long mountain walk from Colombire, first beside the Bisse de Tsittoret water channel, then up to the pastures of the Varneralp"
+    },
     "apennines-cerreto-orrido-dei-cupi-di-fiamma-24b": {
       "name": "Orrido dei Cupi di Fiamma from Cerreto",
       "slug": "orrido-dei-cupi-di-fiamma-from-cerreto",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-binntalhuette-from-brunnebiel",
+  "distanceKm": 11.1,
+  "ascentM": 647,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1796
+    },
+    {
+      "km": 0.9,
+      "elev": 1860
+    },
+    {
+      "km": 1.7,
+      "elev": 1936
+    },
+    {
+      "km": 2.5,
+      "elev": 1965
+    },
+    {
+      "km": 3.4,
+      "elev": 2055
+    },
+    {
+      "km": 4.2,
+      "elev": 2104
+    },
+    {
+      "km": 5.1,
+      "elev": 2209
+    },
+    {
+      "km": 5.5,
+      "elev": 2254
+    },
+    {
+      "km": 5.7,
+      "elev": 2239
+    },
+    {
+      "km": 6.6,
+      "elev": 2130
+    },
+    {
+      "km": 7.4,
+      "elev": 2063
+    },
+    {
+      "km": 8.3,
+      "elev": 1955
+    },
+    {
+      "km": 9.1,
+      "elev": 1971
+    },
+    {
+      "km": 10,
+      "elev": 1869
+    },
+    {
+      "km": 10.8,
+      "elev": 1812
+    },
+    {
+      "km": 11.1,
+      "elev": 1796
+    }
+  ]
+}

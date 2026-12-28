@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-quin-from-cabane-brunet",
+  "distanceKm": 7.7,
+  "ascentM": 356,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2092
+    },
+    {
+      "km": 0.6,
+      "elev": 2091
+    },
+    {
+      "km": 1.2,
+      "elev": 2131
+    },
+    {
+      "km": 1.8,
+      "elev": 2172
+    },
+    {
+      "km": 2.3,
+      "elev": 2148
+    },
+    {
+      "km": 2.9,
+      "elev": 2146
+    },
+    {
+      "km": 3.5,
+      "elev": 2137
+    },
+    {
+      "km": 3.8,
+      "elev": 2228
+    },
+    {
+      "km": 4,
+      "elev": 2167
+    },
+    {
+      "km": 4.6,
+      "elev": 2152
+    },
+    {
+      "km": 5.2,
+      "elev": 2157
+    },
+    {
+      "km": 5.7,
+      "elev": 2171
+    },
+    {
+      "km": 6.3,
+      "elev": 2142
+    },
+    {
+      "km": 6.9,
+      "elev": 2122
+    },
+    {
+      "km": 7.3,
+      "elev": 2066
+    },
+    {
+      "km": 7.5,
+      "elev": 2102
+    },
+    {
+      "km": 7.7,
+      "elev": 2092
+    }
+  ]
+}

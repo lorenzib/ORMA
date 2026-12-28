@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-croix-dincrene-from-barme",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 357,
+    "highestPointM": 1791,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 46.149288,
+    "lng": 6.833321,
+    "label": "Barme, Champéry, on waymarked path 6"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses the protected Barme moor: stay on the path there with your dog.",
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.",
+    "About 0.9 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Croix d’Incrène from Barme": "Da Barme alla Croix d’Incrène",
+    "Barme, Champéry, on waymarked path 6": "Barme, Champéry, sul sentiero 6",
+    "The path crosses the protected Barme moor: stay on the path there with your dog.": "Il sentiero attraversa la torbiera protetta di Barme: lì resta sul sentiero con il cane.",
+    "From 1 December to 15 April the path passes a wildlife rest zone: stay on the signed path with your dog on a lead.": "Dal 1° dicembre al 15 aprile il sentiero passa in una zona di tranquillità per la fauna: resta sul sentiero segnato con il cane al guinzaglio.",
+    "About 0.9 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 0,9 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane."
+  }
+}

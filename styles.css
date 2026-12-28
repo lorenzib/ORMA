@@ -4591,7 +4591,10 @@ h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);lin
 .crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none;color:var(--ink-soft);font:500 14px/1.3 var(--font-sans);}
 .crumbs a{color:var(--accent);font-weight:600;text-decoration:none;}
 .crumbs a:hover{text-decoration:underline;}
-.crumbs li+li::before{content:"\203A";margin-right:6px;color:var(--ink-soft);}
+/* One style for "where am I" (27 Dec 2026): "← Parent · This page", as on a
+   walk's page. */
+.crumbs li+li::before{content:"\00B7";margin-right:6px;color:var(--ink-soft);}
+.crumbs li:first-child a::before{content:"\2190\00A0";}
 
 /* --- ORMA icon set (orma-icons.js, 3 Dec 2026) ---
    Print icons keep their own colours; line icons take the text colour.

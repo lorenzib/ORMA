@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-anzeinde-from-derborence",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 730,
+    "highestPointM": 2038,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 46.279611,
+    "lng": 7.214547,
+    "label": "Derborence, Conthey, on the Via Alpina path"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A path that branches off near Derborence is closed because of rockfall: keep out of the areas signed as closed.",
+    "In the Derborence nature reserve everyone stays on the paths, dogs too.",
+    "About 10 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Refuge Giacomini from Derborence": "Da Derborence al Refuge Giacomini",
+    "Derborence, Conthey, on the Via Alpina path": "Derborence, Conthey, sul sentiero Via Alpina",
+    "A path that branches off near Derborence is closed because of rockfall: keep out of the areas signed as closed.": "Un sentiero che si stacca vicino a Derborence è chiuso per caduta massi: non entrare nelle zone segnalate come chiuse.",
+    "In the Derborence nature reserve everyone stays on the paths, dogs too.": "Nella riserva naturale di Derborence tutti restano sui sentieri, anche i cani.",
+    "About 10 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 10 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-gstaljini-from-gampel",
+  "distanceKm": 10.1,
+  "ascentM": 805,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 649
+    },
+    {
+      "km": 0.8,
+      "elev": 754
+    },
+    {
+      "km": 1.6,
+      "elev": 893
+    },
+    {
+      "km": 2.3,
+      "elev": 1025
+    },
+    {
+      "km": 3.1,
+      "elev": 1153
+    },
+    {
+      "km": 3.8,
+      "elev": 1282
+    },
+    {
+      "km": 4.6,
+      "elev": 1413
+    },
+    {
+      "km": 5.1,
+      "elev": 1465
+    },
+    {
+      "km": 5.3,
+      "elev": 1447
+    },
+    {
+      "km": 6,
+      "elev": 1332
+    },
+    {
+      "km": 6.8,
+      "elev": 1210
+    },
+    {
+      "km": 7.6,
+      "elev": 1063
+    },
+    {
+      "km": 8.3,
+      "elev": 948
+    },
+    {
+      "km": 9.1,
+      "elev": 816
+    },
+    {
+      "km": 9.9,
+      "elev": 678
+    },
+    {
+      "km": 10.1,
+      "elev": 649
+    }
+  ]
+}

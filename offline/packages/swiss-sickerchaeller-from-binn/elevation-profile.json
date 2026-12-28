@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-sickerchaeller-from-binn",
+  "distanceKm": 13.8,
+  "ascentM": 740,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1419
+    },
+    {
+      "km": 1.1,
+      "elev": 1318
+    },
+    {
+      "km": 1.2,
+      "elev": 1315
+    },
+    {
+      "km": 2.1,
+      "elev": 1518
+    },
+    {
+      "km": 3.2,
+      "elev": 1638
+    },
+    {
+      "km": 4.2,
+      "elev": 1815
+    },
+    {
+      "km": 5.3,
+      "elev": 1844
+    },
+    {
+      "km": 6.3,
+      "elev": 1910
+    },
+    {
+      "km": 6.8,
+      "elev": 1936
+    },
+    {
+      "km": 7.2,
+      "elev": 1929
+    },
+    {
+      "km": 8.2,
+      "elev": 1869
+    },
+    {
+      "km": 9.3,
+      "elev": 1839
+    },
+    {
+      "km": 10.3,
+      "elev": 1767
+    },
+    {
+      "km": 11.4,
+      "elev": 1565
+    },
+    {
+      "km": 12.4,
+      "elev": 1347
+    },
+    {
+      "km": 13.5,
+      "elev": 1404
+    },
+    {
+      "km": 13.8,
+      "elev": 1419
+    }
+  ]
+}

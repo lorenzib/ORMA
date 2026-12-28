@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-creusi-from-emosson-dam",
+  "distanceKm": 7.9,
+  "ascentM": 756,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1971
+    },
+    {
+      "km": 0.6,
+      "elev": 1899
+    },
+    {
+      "km": 1.2,
+      "elev": 1819
+    },
+    {
+      "km": 1.9,
+      "elev": 1688
+    },
+    {
+      "km": 2.4,
+      "elev": 1556
+    },
+    {
+      "km": 3,
+      "elev": 1395
+    },
+    {
+      "km": 3.6,
+      "elev": 1319
+    },
+    {
+      "km": 4,
+      "elev": 1242
+    },
+    {
+      "km": 4.2,
+      "elev": 1278
+    },
+    {
+      "km": 4.8,
+      "elev": 1384
+    },
+    {
+      "km": 5.4,
+      "elev": 1548
+    },
+    {
+      "km": 6,
+      "elev": 1677
+    },
+    {
+      "km": 6.6,
+      "elev": 1819
+    },
+    {
+      "km": 7.2,
+      "elev": 1895
+    },
+    {
+      "km": 7.8,
+      "elev": 1955
+    },
+    {
+      "km": 7.9,
+      "elev": 1971
+    }
+  ]
+}

@@ -207,7 +207,18 @@ function initHikeMode(map, trail, options){
       <div><b data-dock="km">${num('0.0')} km</b><span>${esc(window.t('hike.dockWalked'))}</span></div>
       <div><b data-dock="share">0%</b><span>${esc(window.t('hike.dockOfRoute'))}</span></div>
     </div>
-    <button type="button" class="hk-dock-pause" aria-label="${esc(hikeLabel('hike.pause', 'Pause'))}"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+    <div class="hk-dock-row">
+      <button type="button" class="hk-dock-discard" data-dock="discard">${esc(window.t('hike.discard'))}</button>
+      <button type="button" class="hk-dock-pause" aria-label="${esc(hikeLabel('hike.pause', 'Pause'))}"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      <button type="button" class="hk-dock-finish" data-dock="finish">${esc(hikeLabel('hike.finishShort', 'Finish'))}</button>
+    </div>
+    <div class="hk-dock-confirm" data-dock="confirm" hidden>
+      <p>${esc(window.t('hike.discardConfirm'))}</p>
+      <div class="hk-dock-row">
+        <button type="button" class="hk-dock-keep" data-dock="keep">${esc(window.t('hike.keep'))}</button>
+        <button type="button" class="hk-dock-discard hk-dock-discard--sure" data-dock="discard-sure">${esc(window.t('hike.discard'))}</button>
+      </div>
+    </div>
     <p class="hk-dock-note">${esc(window.t('hike.autoFinishNote'))}</p>`;
   container.appendChild(dock);
 
@@ -271,6 +282,13 @@ function initHikeMode(map, trail, options){
   // hidden on a phone while it only repeats the dock (routine).
   function setLive(on){
     dock.hidden = !on;
+    if(dockConfirm && !dockConfirm.hidden) askDiscard(false);
+    // The flag is the only unnamed control on the live map: name it.
+    const flag = (container.closest('.trail-map-box') || document).querySelector('.map-hazard-report-btn');
+    if(flag){
+      if(on) flag.setAttribute('data-hk-label', tx('Report'));
+      else flag.removeAttribute('data-hk-label');
+    }
     container.classList.toggle('hk-live', on);
     if(!on) setRoutine(false);
     if(dockTimer){ clearInterval(dockTimer); dockTimer = null; }
@@ -307,6 +325,26 @@ function initHikeMode(map, trail, options){
     finishHike();
   });
   dock.querySelector('.hk-dock-pause').addEventListener('click', () => pauseHike());
+  // Finish and Discard sit beside Pause (owner, 27 Dec 2026): pausing first
+  // to find Finish, and finishing first to find Discard, hid the two ways
+  // out of a walk. Discard asks once before it throws the walk away.
+  const dockRow = dock.querySelector('.hk-dock-row');
+  const dockConfirm = dock.querySelector('[data-dock="confirm"]');
+  function askDiscard(on){
+    dockConfirm.hidden = !on;
+    dockRow.hidden = on;
+    dock.querySelector('.hk-dock-note').hidden = on;
+    const focus = dock.querySelector(on ? '[data-dock="keep"]' : '[data-dock="discard"]');
+    if(focus) focus.focus();
+  }
+  dock.querySelector('[data-dock="finish"]').addEventListener('click', () => { if(active) finishHike(); });
+  dock.querySelector('[data-dock="discard"]').addEventListener('click', () => askDiscard(true));
+  dock.querySelector('[data-dock="keep"]').addEventListener('click', () => askDiscard(false));
+  dock.querySelector('[data-dock="discard-sure"]').addEventListener('click', () => {
+    askDiscard(false);
+    clearDurableSession();
+    stopHike(false);
+  });
   const rejoinRoute = trail.path.map(point => ({ lat: point[0], lng: point[1] }));
   let footpathGraph = null;
   // The footpath graph ships inside the trail's offline package, so every

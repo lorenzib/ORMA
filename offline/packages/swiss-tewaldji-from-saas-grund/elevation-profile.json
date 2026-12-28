@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-tewaldji-from-saas-grund",
+  "distanceKm": 5.6,
+  "ascentM": 287,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1558
+    },
+    {
+      "km": 0.4,
+      "elev": 1602
+    },
+    {
+      "km": 0.9,
+      "elev": 1667
+    },
+    {
+      "km": 1.3,
+      "elev": 1743
+    },
+    {
+      "km": 1.7,
+      "elev": 1801
+    },
+    {
+      "km": 2.2,
+      "elev": 1809
+    },
+    {
+      "km": 2.6,
+      "elev": 1815
+    },
+    {
+      "km": 2.8,
+      "elev": 1834
+    },
+    {
+      "km": 2.9,
+      "elev": 1825
+    },
+    {
+      "km": 3.3,
+      "elev": 1814
+    },
+    {
+      "km": 3.8,
+      "elev": 1800
+    },
+    {
+      "km": 4.2,
+      "elev": 1777
+    },
+    {
+      "km": 4.7,
+      "elev": 1681
+    },
+    {
+      "km": 5.1,
+      "elev": 1627
+    },
+    {
+      "km": 5.5,
+      "elev": 1576
+    },
+    {
+      "km": 5.6,
+      "elev": 1558
+    }
+  ]
+}
