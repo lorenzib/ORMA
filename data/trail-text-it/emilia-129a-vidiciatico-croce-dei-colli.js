@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steep climb of about 360 m in 2 km: go at your dog’s pace": "Una salita ripida di circa 360 m in 2 km: segui il ritmo del cane",
   "Woodland path": "Sentiero nel bosco",
   "Via Monte Grande in Vidiciatico, by the Fontana d’Affrico, where CAI path 129A starts": "Via Monte Grande a Vidiciatico, presso la Fontana d’Affrico, dove parte il sentiero CAI 129A",
-  "Route map of From Vidiciatico past the Fontana d’Affrico up CAI path 129A to the Croce dei Colli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vidiciatico alla Croce dei Colli per la Fontana d’Affrico, sentiero CAI 129A: il tracciato e la salita, disegnati da ORMA",
+  "A village on a green slope with a second village and hills farther back": "Un paese su un pendio verde, con un secondo paese e colline più lontano",
   "Shaded all the way in the beech woods.": "All’ombra delle faggete per tutto il percorso.",
   "Start in Vidiciatico, a village of the Corno alle Scale area above Lizzano in Belvedere, on Via Monte Grande by the Fontana d’Affrico, where CAI path 129A starts.": "Parti da Vidiciatico, paese della zona del Corno alle Scale sopra Lizzano in Belvedere, in Via Monte Grande presso la Fontana d’Affrico, dove parte il sentiero CAI 129A.",
   "Path 129A leaves Vidiciatico past the Fontana d’Affrico and climbs steadily on woodland paths and a track through the beech woods, across the Rio Quadalto Bedollo, past Ca’ Lenzi, to the Croce dei Colli, at about 1,230 m, where it meets path 129. Come back the same way.": "Il sentiero 129A lascia Vidiciatico oltre la Fontana d’Affrico e sale con costanza su sentieri e una carrareccia nelle faggete, attraverso il Rio Quadalto Bedollo, oltre Ca’ Lenzi, fino alla Croce dei Colli, a circa 1.230 m, dove incontra il sentiero 129. Torna per la stessa via.",
   "CAI 129A signs on Via Monte Grande in Vidiciatico; the Fontana d’Affrico; the Rio Quadalto Bedollo; Ca’ Lenzi; the Croce dei Colli and the 129 junction; back the same way.": "Cartelli CAI 129A in Via Monte Grande a Vidiciatico; la Fontana d’Affrico; il Rio Quadalto Bedollo; Ca’ Lenzi; la Croce dei Colli e il bivio con il 129; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lizzano in Belvedere, with Vidiciatico behind, near the walk": "Lizzano in Belvedere, con Vidiciatico dietro, vicino al percorso"
 });

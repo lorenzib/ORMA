@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Vergemoli, where path 132 starts": "Vergemoli, dove parte il sentiero 132",
-  "Route map of Vergemoli to Le Rocchette: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vergemoli a Le Rocchette: il tracciato e la salita, disegnati da ORMA",
+  "A village of red roofs stepping down a steep wooded slope": "Un paese dai tetti rossi che scende lungo un ripido versante boscoso",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vergemoli. Path 132 starts here: follow its red and white waymarks.": "Parti da Vergemoli. Il sentiero 132 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 132 to Le Rocchette. Come back the same way.": "Segui i segnavia del sentiero 132 fino a Le Rocchette. Torna per la stessa via.",
   "Path 132 waymarks from Vergemoli; Le Rocchette; back the same way.": "Segnavia del sentiero 132 da Vergemoli; Le Rocchette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Vergemoli, near the walk": "Vergemoli, vicino al percorso"
 });

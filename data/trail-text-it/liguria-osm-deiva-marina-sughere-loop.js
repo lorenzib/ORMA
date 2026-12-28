@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Deiva Marina, where path 642 starts": "Deiva Marina, dove parte il sentiero 642",
-  "Route map of Anello delle Sughere from Deiva Marina: its line and its climb, drawn by ORMA": "Mappa del percorso Anello delle Sughere da Deiva Marina: il tracciato e la salita, disegnati da ORMA",
+  "A pale church and houses below a green wooded hill": "Una chiesa chiara e case sotto una collina verde e boscosa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Deiva Marina. Path 642 starts here. It is probably not waymarked: follow the line on the map.": "Parti da Deiva Marina. Il sentiero 642 parte da qui. Probabilmente non è segnalato: segui la linea sulla mappa.",
   "Follow path 642 on the map to Deiva Marina. Come back the same way.": "Segui sulla mappa il sentiero 642 fino a Deiva Marina. Torna per la stessa via.",
   "Path 642 from Deiva Marina; Deiva Marina; back the same way.": "Sentiero 642 da Deiva Marina; Deiva Marina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Deiva Marina, near the walk": "Deiva Marina, vicino al percorso"
 });

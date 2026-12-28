@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Tonno, where path 618 starts": "Tonno, dove parte il sentiero 618",
-  "Route map of Tonno to Piancassina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tonno a Piancassina: il tracciato e la salita, disegnati da ORMA",
+  "A row of village houses on a green, wooded hillside": "Una fila di case di paese su un pendio verde e boscoso",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Tonno. Path 618 starts here: look for its waymark, a yellow ring with a horizontal line through it. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Tonno. Il sentiero 618 parte da qui: cerca il suo segnavia, un anello giallo attraversato da un tratto orizzontale. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 618 to Piancassina. Come back the same way.": "Segui i segnavia del sentiero 618 fino a Piancassina. Torna per la stessa via.",
   "Path 618 waymarks from Tonno; Piancassina; back the same way.": "Segnavia del sentiero 618 da Tonno; Piancassina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Chiappa, near the walk": "Chiappa, vicino al percorso"
 });

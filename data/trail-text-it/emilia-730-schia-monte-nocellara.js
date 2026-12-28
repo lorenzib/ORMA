@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Schia is a small ski area: in the snow season keep off the slopes by the start": "Schia è un piccolo comprensorio sciistico: nella stagione della neve stai lontano dalle piste vicino alla partenza",
   "Forest tracks and paths": "Piste forestali e sentieri",
   "Schia below Monte Caio (Tizzano Val Parma), where path 730 starts": "Schia sotto il Monte Caio (Tizzano Val Parma), dove parte il sentiero 730",
-  "Route map of From Schia along path 730 over the Monte Caio slopes to Monte Nocellara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Schia al Monte Nocellara sulle pendici del Monte Caio, sentiero 730: il tracciato e la salita, disegnati da ORMA",
+  "A lone round tree on a sloping green meadow, with hills far below": "Un albero isolato e tondo su un prato verde in pendenza, con colline in basso",
   "Half in beech woods, half in clearings.": "Metà nelle faggete, metà nelle radure.",
   "Start at Schia, a small mountain resort below Monte Caio in the commune of Tizzano Val Parma, by the information board near the Rifugio Noè and the beginners’ ski area; path 730 starts there.": "Parti da Schia, una piccola località di montagna sotto il Monte Caio nel comune di Tizzano Val Parma, presso la bacheca vicino al Rifugio Noè e al campo scuola; lì parte il sentiero 730.",
   "Path 730 leaves Schia past the fork with path 730A and runs along tracks and paths through beech woods and clearings on the slopes of Monte Caio, up and down a little, to Monte Nocellara. Come back the same way.": "Il sentiero 730 lascia Schia oltre il bivio con il 730A e corre su carrarecce e sentieri tra faggete e radure sulle pendici del Monte Caio, con brevi saliscendi, fino al Monte Nocellara. Torna per la stessa via.",
   "Path 730 signs in Schia by the Rifugio Noè; the 730–730A fork; the tracks through the beech woods on the Monte Caio slopes; Monte Nocellara; back the same way.": "Cartelli 730 a Schia presso il Rifugio Noè; il bivio 730–730A; le carrarecce nelle faggete sulle pendici del Monte Caio; il Monte Nocellara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Prati Bassi meadows at Schia, near the walk": "I Prati Bassi a Schia, vicino al percorso"
 });

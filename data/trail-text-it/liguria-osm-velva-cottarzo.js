@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Velva, where path 409C starts": "Velva, dove parte il sentiero 409C",
-  "Route map of Velva to Cottarzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Velva a Cottarzo: il tracciato e la salita, disegnati da ORMA",
+  "A small village on a wooded slope, seen between tall pine trunks": "Un piccolo paese su un pendio boscoso, visto tra alti tronchi di pino",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Velva. Path 409C starts here: look for its waymark, three red dots in a triangle.": "Parti da Velva. Il sentiero 409C parte da qui: cerca il suo segnavia, tre cerchi rossi disposti a triangolo.",
   "Follow the waymarks of path 409C to Cottarzo. Come back the same way.": "Segui i segnavia del sentiero 409C fino a Cottarzo. Torna per la stessa via.",
   "Path 409C waymarks from Velva; Cottarzo; back the same way.": "Segnavia del sentiero 409C da Velva; Cottarzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Velva, near the walk": "Velva, vicino al percorso"
 });
