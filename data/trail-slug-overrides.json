@@ -26706,6 +26706,146 @@
       "name": "Arosa and Ochsenalp loop",
       "slug": "arosa-and-ochsenalp-loop",
       "gloss": "a waymarked loop from Arosa across open slopes and pastures past Maran, Prätschalp, Rot Tritt, Ochsenalp and Scheidegg, back to the start"
+    },
+    "tuscany-osm-casaglia-prati-piani": {
+      "name": "Casaglia to Prati Piani",
+      "slug": "casaglia-to-prati-piani",
+      "gloss": "a climb, mostly through the woods, from the village of Casaglia to Prati Piani, and back the same way"
+    },
+    "tuscany-osm-castagno-d-andrea-colla-di-castagno": {
+      "name": "Castagno d’Andrea to Colla di Castagno",
+      "slug": "castagno-d-andrea-to-colla-di-castagno",
+      "gloss": "a climb, mostly through the woods, from the village of Castagno d’Andrea to the Colla di Castagno pass, and back the same way"
+    },
+    "tuscany-osm-corezzo-poggio-valle": {
+      "name": "Corezzo to Poggio Valle",
+      "slug": "corezzo-to-poggio-valle",
+      "gloss": "a short climb from the village of Corezzo, in the Casentino, to Poggio Valle, partly in the woods and partly in the open, and back the same way"
+    },
+    "tuscany-osm-lierna-asqua": {
+      "name": "Lierna to Asqua",
+      "slug": "lierna-to-asqua",
+      "gloss": "a long walk, mostly through the woods of the Casentino, from Lierna past the village of Moggiona to Asqua, and back the same way"
+    },
+    "tuscany-osm-butale-passo-tre-termini": {
+      "name": "Butale to Passo Tre Termini",
+      "slug": "butale-to-passo-tre-termini",
+      "gloss": "a long climb, mostly in the open, from Butale to the mountain pass of Passo Tre Termini, in the Pistoia mountains, and back the same way"
+    },
+    "tuscany-osm-ponte-della-valle-gamogna": {
+      "name": "Ponte della Valle to Gamogna",
+      "slug": "ponte-della-valle-to-gamogna",
+      "gloss": "a climb from Ponte della Valle to Gamogna, where an old stone hermitage stands near the path. It is partly in the woods and partly in the open, and back the same way"
+    },
+    "tuscany-osm-via-del-polverificio-fonte-dei-seppi": {
+      "name": "Via del Polverificio to Fonte dei Seppi",
+      "slug": "via-del-polverificio-to-fonte-dei-seppi",
+      "gloss": "a shady climb on Monte Morello, above Florence, to the Fonte dei Seppi spring, and back the same way"
+    },
+    "tuscany-osm-bambocchia-il-poggiaccio": {
+      "name": "Bambocchia to Il Poggiaccio",
+      "slug": "bambocchia-to-il-poggiaccio",
+      "gloss": "a shady climb through the woods from Bambocchia, past the hamlet of Frassignoni, to Il Poggiaccio, and back the same way"
+    },
+    "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo": {
+      "name": "Palazzuolo sul Senio to Monte Prevaligo",
+      "slug": "palazzuolo-sul-senio-to-monte-prevaligo",
+      "gloss": "a long climb from Palazzuolo sul Senio to Monte Prevaligo, through woods and open meadows, and back the same way"
+    },
+    "tuscany-osm-casetta-di-tiara-lotro": {
+      "name": "Casetta di Tiara to Lotro",
+      "slug": "casetta-di-tiara-to-lotro",
+      "gloss": "a climb on a forest track from the village of Casetta di Tiara to Lotro, partly in the woods and partly in the open, and back the same way"
+    },
+    "tuscany-osm-coloretta-loop": {
+      "name": "Coloretta loop",
+      "slug": "coloretta-loop",
+      "gloss": "a loop from Coloretta, in the mountains of Zeri, on forest tracks and quiet lanes past small villages, woods and open slopes"
+    },
+    "tuscany-osm-strada-in-casentino-quorle": {
+      "name": "Strada in Casentino to Quorle",
+      "slug": "strada-in-casentino-to-quorle",
+      "gloss": "a long walk up from the village of Strada in Casentino to Quorle, mostly through the woods, and back the same way"
+    },
+    "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone": {
+      "name": "Capanna dei Pastori to Orto Botanico dell’Abetone",
+      "slug": "capanna-dei-pastori-to-orto-botanico-dell-abetone",
+      "gloss": "a walk down through the forest from near the Capanna dei Pastori hut to the edge of the Abetone botanical garden (Orto Botanico), and back the same way"
+    },
+    "tuscany-osm-poggio-fontanina-monte-favalto": {
+      "name": "Poggio Fontanina to Monte Favalto",
+      "slug": "poggio-fontanina-to-monte-favalto",
+      "gloss": "a long walk on forest tracks from Poggio Fontanina, south-east of Arezzo, to the top of Monte Favalto, partly in the woods and partly in the open, and back the same way"
+    },
+    "liguria-osm-catene-monte-branzi": {
+      "name": "Catene to Monte Branzi",
+      "slug": "catene-to-monte-branzi",
+      "gloss": "a climb through the woods above Lerici to the top of Monte Branzi, and back the same way"
+    },
+    "liguria-osm-barcola-redarca": {
+      "name": "Barcola to Redarca",
+      "slug": "barcola-to-redarca",
+      "gloss": "a path through the woods above Lerici, from the houses of Barcola to Redarca, and back the same way"
+    },
+    "liguria-osm-casarza-ligure-venino": {
+      "name": "Casarza Ligure to Venino",
+      "slug": "casarza-ligure-to-venino",
+      "gloss": "a walk over the wooded hills behind the coast, from Casarza Ligure to the hamlet of Venino, above Moneglia, and back the same way"
+    },
+    "liguria-osm-sestri-ponente-monte-gazzo": {
+      "name": "Sestri Ponente to Monte Gazzo",
+      "slug": "sestri-ponente-to-monte-gazzo",
+      "gloss": "a short, steep climb from the streets of Sestri Ponente to the sanctuary on Monte Gazzo, and back the same way"
+    },
+    "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena": {
+      "name": "Zuccarello to Castelvecchio di Rocca Barbena",
+      "slug": "zuccarello-to-castelvecchio-di-rocca-barbena",
+      "gloss": "a track from Zuccarello up the Val Neva, past the chapel of San Giuseppe, to the hill village of Castelvecchio di Rocca Barbena, and back the same way"
+    },
+    "liguria-osm-ponte-cornei-san-lorenzino": {
+      "name": "Ponte Cornei to San Lorenzino",
+      "slug": "ponte-cornei-to-san-lorenzino",
+      "gloss": "a shady path that follows the Rian Cornei stream up to the little church of San Lorenzino, and back the same way"
+    },
+    "tuscany-osm-lamole-san-michele": {
+      "name": "Lamole to San Michele",
+      "slug": "lamole-to-san-michele",
+      "gloss": "a track from the vineyards of Lamole up through the woods to San Michele, near the top of the Chianti hills, and back the same way"
+    },
+    "tuscany-osm-la-piazza-podere-san-silvestro": {
+      "name": "La Piazza to Podere San Silvestro",
+      "slug": "la-piazza-to-podere-san-silvestro",
+      "gloss": "a mix of farm tracks and paths from La Piazza to the old farm of San Silvestro, near a ruined church, and back the same way"
+    },
+    "tuscany-osm-mulino-di-san-casciano-volpaia": {
+      "name": "Mulino di San Casciano to Volpaia",
+      "slug": "mulino-di-san-casciano-to-volpaia",
+      "gloss": "a track past the church of Santa Maria Novella to the stone hamlet of Volpaia, through Chianti farmland and woods, and back the same way"
+    },
+    "tuscany-osm-badia-a-coltibuono-san-donato-in-perano": {
+      "name": "Badia a Coltibuono to San Donato in Perano",
+      "slug": "badia-a-coltibuono-to-san-donato-in-perano",
+      "gloss": "a forest track from the old abbey of Badia a Coltibuono, over a wooded hill to the estate of San Donato in Perano, and back the same way"
+    },
+    "tuscany-osm-san-giuliano-terme-loop": {
+      "name": "San Giuliano Terme loop",
+      "slug": "san-giuliano-terme-loop",
+      "gloss": "a loop on the hill above San Giuliano Terme, over the Passo di Dante and past the ruined Villa Belvedere"
+    },
+    "tuscany-osm-uzzano-castello-loop": {
+      "name": "Uzzano Castello loop",
+      "slug": "uzzano-castello-loop",
+      "gloss": "a shady loop above the hill village of Uzzano Castello, through woods and along quiet lanes"
+    },
+    "tuscany-osm-san-pancrazio-parco-di-cavriglia": {
+      "name": "San Pancrazio to Parco di Cavriglia",
+      "slug": "san-pancrazio-to-parco-di-cavriglia",
+      "gloss": "a climb on quiet lanes and forest tracks from San Pancrazio, through the hamlet of Casignano, to the edge of the Parco di Cavriglia, and back the same way"
+    },
+    "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli": {
+      "name": "San Lorenzo a Vaccoli to Croce a Vaccoli",
+      "slug": "san-lorenzo-a-vaccoli-to-croce-a-vaccoli",
+      "gloss": "a climb on the Via dei Bovi, the “ox road”, from the foot of Monte Pisano to the pass of Croce a Vaccoli, and back the same way"
     }
   }
 }

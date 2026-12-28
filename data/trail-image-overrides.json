@@ -28539,6 +28539,23 @@
       }
     },
     {
+      "id": "liguria-osm-barcola-redarca",
+      "approvedReviewId": "commons-liguria-osm-barcola-redarca-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-12993787.jpg",
+        "heroImage": "images/trails/osm-12993787.jpg",
+        "imageAlt": "A stone castle with a square tower on a wooded rock above the sea, with coloured houses and moored boats below",
+        "imageCredit": "Lerici castle and harbour, seen from the hills above the town",
+        "imageCreditText": "Lerici castle and harbour, seen from the hills above the town by Aconcagua (talk)",
+        "imageCreator": "Aconcagua (talk)",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castello_di_Lerici_Liguria.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-bardineto-bric-agnellino",
       "approvedReviewId": "orma-route-map-liguria-osm-bardineto-bric-agnellino",
       "approvedAt": "2026-12-10T20:00:00.000Z",
@@ -29170,6 +29187,23 @@
       }
     },
     {
+      "id": "liguria-osm-casarza-ligure-venino",
+      "approvedReviewId": "commons-liguria-osm-casarza-ligure-venino-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-6816633.jpg",
+        "heroImage": "images/trails/osm-6816633.jpg",
+        "imageAlt": "A town on a curved bay of turquoise sea below wooded hills, with green shrubs and a dead branch in front",
+        "imageCredit": "Moneglia and its bay, seen from the hills above the path",
+        "imageCreditText": "Moneglia and its bay, seen from the hills above the path by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_su_Moneglia_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-cascina-gargassina-monte-calvo",
       "approvedReviewId": "orma-route-map-liguria-osm-cascina-gargassina-monte-calvo",
       "approvedAt": "2026-12-11T12:00:00.000Z",
@@ -29331,6 +29365,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-catene-monte-branzi",
+      "approvedReviewId": "commons-liguria-osm-catene-monte-branzi-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4564448.jpg",
+        "heroImage": "images/trails/osm-4564448.jpg",
+        "imageAlt": "A row of tall coloured houses and a castle on a rocky point, with blue sea in front and behind",
+        "imageCredit": "Porto Venere across the gulf, seen from the hills above Lerici",
+        "imageCreditText": "Porto Venere across the gulf, seen from the hills above Lerici by Aconcagua (talk)",
+        "imageCreator": "Aconcagua (talk)",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Porto_Venere_from_Lerici.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -30826,6 +30877,23 @@
       }
     },
     {
+      "id": "liguria-osm-ponte-cornei-san-lorenzino",
+      "approvedReviewId": "commons-liguria-osm-ponte-cornei-san-lorenzino-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7571734.jpg",
+        "heroImage": "images/trails/osm-7571734.jpg",
+        "imageAlt": "A stone village with a pointed bell tower on a hill, above bare winter woods",
+        "imageCredit": "Orco, the village near the top of the walk",
+        "imageCreditText": "Orco, the village near the top of the walk by Davide Papalini",
+        "imageCreator": "Davide Papalini",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Orco_Feglino-panorama_Orco.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-ponteacqua-fumeri",
       "approvedReviewId": "orma-route-map-liguria-osm-ponteacqua-fumeri",
       "approvedAt": "2026-12-12T10:00:00.000Z",
@@ -31658,6 +31726,23 @@
       }
     },
     {
+      "id": "liguria-osm-sestri-ponente-monte-gazzo",
+      "approvedReviewId": "commons-liguria-osm-sestri-ponente-monte-gazzo-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7365308.jpg",
+        "heroImage": "images/trails/osm-7365308.jpg",
+        "imageAlt": "A green hill cut into pale rock terraces, with the city and the sea behind",
+        "imageCredit": "Monte Gazzo and its old quarry terraces above Sestri Ponente",
+        "imageCreditText": "Monte Gazzo and its old quarry terraces above Sestri Ponente by Bbruno",
+        "imageCreator": "Bbruno",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Genova_Sestri_monte_Gazzo.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-sottocolle-bragalla",
       "approvedReviewId": "commons-liguria-osm-sottocolle-bragalla-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -32232,6 +32317,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ameglia_Castle_with_Apuan_Alps.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-zuccarello-castelvecchio-di-rocca-barbena",
+      "approvedReviewId": "commons-liguria-osm-zuccarello-castelvecchio-di-rocca-barbena-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7388634.jpg",
+        "heroImage": "images/trails/osm-7388634.jpg",
+        "imageAlt": "A small yellow chapel with a stone roof among olive trees, beside a dirt track",
+        "imageCredit": "The chapel of San Giuseppe, beside the path",
+        "imageCreditText": "The chapel of San Giuseppe, beside the path by Arbenganese",
+        "imageCreator": "Arbenganese",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capeletta_de_San_Gi%C3%BCxeppe_(Castreveju)_01.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -80967,6 +81069,23 @@
       }
     },
     {
+      "id": "tuscany-osm-badia-a-coltibuono-san-donato-in-perano",
+      "approvedReviewId": "commons-tuscany-osm-badia-a-coltibuono-san-donato-in-perano-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-18827646.jpg",
+        "heroImage": "images/trails/osm-18827646.jpg",
+        "imageAlt": "Neat rows of green vines rolling over a hill under a clear blue sky",
+        "imageCredit": "Vineyards near the San Donato in Perano end of the walk",
+        "imageCreditText": "Vineyards near the San Donato in Perano end of the walk by Davide Taviani",
+        "imageCreator": "Davide Taviani",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Casa_in_Chianti.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-badia-a-taona-santo-stefano-a-monachino",
       "approvedReviewId": "commons-tuscany-osm-badia-a-taona-santo-stefano-a-monachino-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -81012,6 +81131,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cascata_sul_Rio_Cesare_-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-bambocchia-il-poggiaccio",
+      "approvedReviewId": "commons-tuscany-osm-bambocchia-il-poggiaccio-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7773637.jpg",
+        "heroImage": "images/trails/osm-7773637.jpg",
+        "imageAlt": "A plain stone church with three arches and a small bell tower, beside a lane with wooded mountains behind",
+        "imageCredit": "The church of Santi Maria e Carlo in Frassignoni, passed by the walk",
+        "imageCreditText": "The church of Santi Maria e Carlo in Frassignoni, passed by the walk by Luciano_Bernardi",
+        "imageCreator": "Luciano_Bernardi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sambuca_Pistoiese_-_chiesa_dei_Santi_Maria_e_Carlo_-_2026-09-29_16-53-30_001.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81081,6 +81217,23 @@
           "name": "Biforco",
           "metresFromLine": 94
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-butale-passo-tre-termini",
+      "approvedReviewId": "commons-tuscany-osm-butale-passo-tre-termini-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-357958.jpg",
+        "heroImage": "images/trails/osm-357958.jpg",
+        "imageAlt": "A small mountain lake on a wide grassy ridge, with an old lift pylon in front and blue mountains behind",
+        "imageCredit": "The main ridge and Lago Scaffaiolo, from near Passo Tre Termini, where the walk turns back",
+        "imageCreditText": "The main ridge and Lago Scaffaiolo, from near Passo Tre Termini, where the walk turns back by Aneta Malinowska",
+        "imageCreator": "Aneta Malinowska",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Corno_alle_scale.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -81226,6 +81379,23 @@
       }
     },
     {
+      "id": "tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone",
+      "approvedReviewId": "commons-tuscany-osm-capanna-dei-pastori-orto-botanico-dell-abetone-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-12794471.jpg",
+        "heroImage": "images/trails/osm-12794471.jpg",
+        "imageAlt": "A dark earth path with a wooden handrail between tall straight fir trunks",
+        "imageCredit": "The fungi path in the forest garden, beside the lower end of the walk",
+        "imageCreditText": "The fungi path in the forest garden, beside the lower end of the walk by Innocenti.rob",
+        "imageCreator": "Innocenti.rob",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:OBFA_-_Sentiero_dei_Funghi.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-capannaccia-sella-delle-colline",
       "approvedReviewId": "orma-route-map-tuscany-osm-capannaccia-sella-delle-colline",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -81284,6 +81454,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Borgo_San_Lorenzo,_frazione_Casaglia,_panorama_(01).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-casaglia-prati-piani",
+      "approvedReviewId": "commons-tuscany-osm-casaglia-prati-piani-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-9891065.jpg",
+        "heroImage": "images/trails/osm-9891065.jpg",
+        "imageAlt": "A small village with a church spire among green fields and trees, under a hillside covered in dark pines",
+        "imageCredit": "Casaglia, where the walk starts, below its pine woods",
+        "imageCreditText": "Casaglia, where the walk starts, below its pine woods by Gianni Careddu",
+        "imageCreator": "Gianni Careddu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Borgo_San_Lorenzo,_frazione_Casaglia,_panorama_(02).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -81356,6 +81543,23 @@
       }
     },
     {
+      "id": "tuscany-osm-casetta-di-tiara-lotro",
+      "approvedReviewId": "commons-tuscany-osm-casetta-di-tiara-lotro-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-8358528.jpg",
+        "heroImage": "images/trails/osm-8358528.jpg",
+        "imageAlt": "A grassy ridge with juniper bushes and a dirt track leading to a dark wooded hilltop, with hazy hills behind",
+        "imageCredit": "The ridge just beyond Lotro, where the walk turns back",
+        "imageCreditText": "The ridge just beyond Lotro, where the walk turns back by ildirettore",
+        "imageCreator": "ildirettore",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:I_crinali_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-casoli-lucchio",
       "approvedReviewId": "commons-tuscany-osm-casoli-lucchio-on-route",
       "approvedAt": "2026-12-25T12:00:00.000Z",
@@ -81374,6 +81578,23 @@
           "name": "Lucchio",
           "metresFromLine": 250
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-castagno-d-andrea-colla-di-castagno",
+      "approvedReviewId": "commons-tuscany-osm-castagno-d-andrea-colla-di-castagno-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4030327.jpg",
+        "heroImage": "images/trails/osm-4030327.jpg",
+        "imageAlt": "A small stone church with a tiled porch and a wooden cross, among firs and green wooded slopes",
+        "imageCredit": "The church of Castagno d’Andrea, near the start of the walk",
+        "imageCreditText": "The church of Castagno d’Andrea, near the start of the walk by Pederzoli Valter",
+        "imageCreator": "Pederzoli Valter",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Castagno_d'Andrea_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -81597,6 +81818,40 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-coloretta-loop",
+      "approvedReviewId": "commons-tuscany-osm-coloretta-loop-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-11683733.jpg",
+        "heroImage": "images/trails/osm-11683733.jpg",
+        "imageAlt": "Grey, white and black sheep with curled horns grazing in long grass in front of a hedge",
+        "imageCredit": "Zerasca sheep, the local breed, beside the path near Noce",
+        "imageCreditText": "Zerasca sheep, the local breed, beside the path near Noce by Justlettersandnumbers",
+        "imageCreator": "Justlettersandnumbers",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pecore_Zerasche_2105_(cropped).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-corezzo-poggio-valle",
+      "approvedReviewId": "commons-tuscany-osm-corezzo-poggio-valle-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5321518.jpg",
+        "heroImage": "images/trails/osm-5321518.jpg",
+        "imageAlt": "A village with red roofs among trees, seen over dry grass, with wooded hills behind under a pink sky",
+        "imageCredit": "Corezzo, where the walk starts, at sunrise",
+        "imageCreditText": "Corezzo, where the walk starts, at sunrise by Ilpinguinotransalpino",
+        "imageCreator": "Ilpinguinotransalpino",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Corezzo_dall%E2%80%99alto_2.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -82087,6 +82342,23 @@
       }
     },
     {
+      "id": "tuscany-osm-la-piazza-podere-san-silvestro",
+      "approvedReviewId": "commons-tuscany-osm-la-piazza-podere-san-silvestro-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-11564816.jpg",
+        "heroImage": "images/trails/osm-11564816.jpg",
+        "imageAlt": "Roofless stone walls with small windows and a tree growing inside, in the woods",
+        "imageCredit": "The ruined church of San Silvestro, near the far end of the walk",
+        "imageCreditText": "The ruined church of San Silvestro, near the far end of the walk by Vignaccia76",
+        "imageCreator": "Vignaccia76",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Silvestro_sx.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-la-vetricia-basserella",
       "approvedReviewId": "orma-route-map-tuscany-osm-la-vetricia-basserella",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -82099,6 +82371,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-lamole-san-michele",
+      "approvedReviewId": "commons-tuscany-osm-lamole-san-michele-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-2553510.jpg",
+        "heroImage": "images/trails/osm-2553510.jpg",
+        "imageAlt": "Rows of green vines on a hillside with low sun over hazy hills",
+        "imageCredit": "Sunset over the vineyards at Lamole, at the start of the walk",
+        "imageCreditText": "Sunset over the vineyards at Lamole, at the start of the walk by Julia Borst Brazas",
+        "imageCreator": "Julia Borst Brazas",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sunset_in_the_Chianti.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -82131,6 +82420,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-lierna-asqua",
+      "approvedReviewId": "commons-tuscany-osm-lierna-asqua-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5325447.jpg",
+        "heroImage": "images/trails/osm-5325447.jpg",
+        "imageAlt": "A village of pale houses with red roofs below forested mountains, under a bright blue sky",
+        "imageCredit": "Moggiona, the village halfway along the walk",
+        "imageCreditText": "Moggiona, the village halfway along the walk by Anna.Massini",
+        "imageCreator": "Anna.Massini",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Poppi_-_Frazione_Moggiona_Comune_di_Poppi_-_2024-09-02_13-12-11_001.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -82449,6 +82755,23 @@
       }
     },
     {
+      "id": "tuscany-osm-mulino-di-san-casciano-volpaia",
+      "approvedReviewId": "commons-tuscany-osm-mulino-di-san-casciano-volpaia-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-16030150.jpg",
+        "heroImage": "images/trails/osm-16030150.jpg",
+        "imageAlt": "A small stone church with a round window on a paved square, with an old well in front",
+        "imageCredit": "The church of Sant’Eufrosino in Volpaia, at the end of the way out",
+        "imageCreditText": "The church of Sant’Eufrosino in Volpaia, at the end of the way out by Giovanni Cerretani",
+        "imageCreator": "Giovanni Cerretani",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Commenda_di_Volpaia_(2025).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-noce-prato-a-ceccottino",
       "approvedReviewId": "commons-tuscany-osm-noce-prato-a-ceccottino-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -82518,6 +82841,23 @@
           "name": "Palazzo del Pero",
           "metresFromLine": 134
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-palazzuolo-sul-senio-monte-prevaligo",
+      "approvedReviewId": "commons-tuscany-osm-palazzuolo-sul-senio-monte-prevaligo-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5978021.jpg",
+        "heroImage": "images/trails/osm-5978021.jpg",
+        "imageAlt": "A path over a wide green meadow towards a wooded hilltop, with a walker far off under grey clouds",
+        "imageCredit": "Open meadows on the way up to Monte Prevaligo, from the path",
+        "imageCreditText": "Open meadows on the way up to Monte Prevaligo, from the path by ildirettore",
+        "imageCreator": "ildirettore",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Palazzuolo_sul_Senio,_Metropolitan_City_of_Florence,_Italy_-_panoramio_(4).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -82742,6 +83082,23 @@
       }
     },
     {
+      "id": "tuscany-osm-poggio-fontanina-monte-favalto",
+      "approvedReviewId": "commons-tuscany-osm-poggio-fontanina-monte-favalto-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-14907107.jpg",
+        "heroImage": "images/trails/osm-14907107.jpg",
+        "imageAlt": "A gravel lane bending through oak woods, with green and yellow leaves",
+        "imageCredit": "The gravel lane at Poggio Fontanina, at the start of the walk",
+        "imageCreditText": "The gravel lane at Poggio Fontanina, at the start of the walk by Pigellino",
+        "imageCreator": "Pigellino",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_cima_del_poggio_della_Fontanina_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-polcanto-monte-rotondo",
       "approvedReviewId": "orma-route-map-tuscany-osm-polcanto-monte-rotondo",
       "approvedAt": "2026-12-17T18:00:00.000Z",
@@ -82817,6 +83174,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:K1_2279.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-ponte-della-valle-gamogna",
+      "approvedReviewId": "commons-tuscany-osm-ponte-della-valle-gamogna-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7654133.jpg",
+        "heroImage": "images/trails/osm-7654133.jpg",
+        "imageAlt": "A stone church with a round apse and an open bell tower, on a lawn below green wooded hills",
+        "imageCredit": "The hermitage of Gamogna, beside the upper part of the walk",
+        "imageCreditText": "The hermitage of Gamogna, beside the upper part of the walk by ЭЯMДИИФ БIFFI",
+        "imageCreator": "ЭЯMДИИФ БIFFI",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Eremo_di_Gamogna_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -83174,6 +83548,23 @@
       }
     },
     {
+      "id": "tuscany-osm-san-giuliano-terme-loop",
+      "approvedReviewId": "commons-tuscany-osm-san-giuliano-terme-loop-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4436169.jpg",
+        "heroImage": "images/trails/osm-4436169.jpg",
+        "imageAlt": "A roofless villa covered in ivy among dense trees, with a green plain and hills behind",
+        "imageCredit": "The ruined Villa Belvedere, beside the path",
+        "imageCreditText": "The ruined Villa Belvedere, beside the path by Giuliano_Zara",
+        "imageCreator": "Giuliano_Zara",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:San_Giuliano_Terme_-_Villa_Belvedere_-_2026-09-01_18-26-43_001.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-san-giusto-spuntone-di-santallago",
       "approvedReviewId": "orma-route-map-tuscany-osm-san-giusto-spuntone-di-santallago",
       "approvedAt": "2026-12-17T22:00:00.000Z",
@@ -83210,6 +83601,23 @@
       }
     },
     {
+      "id": "tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli",
+      "approvedReviewId": "commons-tuscany-osm-san-lorenzo-a-vaccoli-croce-a-vaccoli-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4483152.jpg",
+        "heroImage": "images/trails/osm-4483152.jpg",
+        "imageAlt": "Grey-green olive trees in rows on a steep grassy slope",
+        "imageCredit": "Olive terraces on the hillside near the walk",
+        "imageCreditText": "Olive terraces on the hillside near the walk by Maarten Heerlien from Voorschoten, The Netherlands",
+        "imageCreator": "Maarten Heerlien from Voorschoten, The Netherlands",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Olive_orchard_(15112616707).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-san-marcello-monticelli",
       "approvedReviewId": "commons-tuscany-osm-san-marcello-monticelli-on-route",
       "approvedAt": "2026-12-28T12:00:00.000Z",
@@ -83243,6 +83651,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-san-pancrazio-parco-di-cavriglia",
+      "approvedReviewId": "commons-tuscany-osm-san-pancrazio-parco-di-cavriglia-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-3440727.jpg",
+        "heroImage": "images/trails/osm-3440727.jpg",
+        "imageAlt": "A hamlet among olive trees and dry grass, with a wide valley and blue mountains behind",
+        "imageCredit": "The hamlet of Casignano and the Arno valley, seen from beside the path",
+        "imageCreditText": "The hamlet of Casignano and the Arno valley, seen from beside the path by Fraganda",
+        "imageCreator": "Fraganda",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Borgo_Casignano,_Castelnuovo_dei_Sabbioni_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -83538,6 +83963,23 @@
       }
     },
     {
+      "id": "tuscany-osm-strada-in-casentino-quorle",
+      "approvedReviewId": "commons-tuscany-osm-strada-in-casentino-quorle-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-15054387.jpg",
+        "heroImage": "images/trails/osm-15054387.jpg",
+        "imageAlt": "A stony stream between green banks, with a row of old houses on a stone wall and wooded hills behind",
+        "imageCredit": "The Solano stream in Strada in Casentino, near the start of the walk",
+        "imageCreditText": "The Solano stream in Strada in Casentino, near the start of the walk by Anna.Massini",
+        "imageCreator": "Anna.Massini",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Torrente_Solano_-_Castel_San_Niccol%C3%B2_Strada_in_Casentino.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-tabernacolo-della-tavoletta-gavigno",
       "approvedReviewId": "mapillary-tuscany-osm-tabernacolo-della-tavoletta-gavigno-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -83680,6 +84122,23 @@
       }
     },
     {
+      "id": "tuscany-osm-uzzano-castello-loop",
+      "approvedReviewId": "commons-tuscany-osm-uzzano-castello-loop-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-8162282.jpg",
+        "heroImage": "images/trails/osm-8162282.jpg",
+        "imageAlt": "A stone church with a round window beside a grassy square, with a cloudy sunset behind",
+        "imageCredit": "The church of Santi Jacopo e Martino in Uzzano Castello, near the start",
+        "imageCreditText": "The church of Santi Jacopo e Martino in Uzzano Castello, near the start by Claudio Minghi",
+        "imageCreator": "Claudio Minghi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Piazza_della_chiesa.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani",
       "approvedReviewId": "commons-tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani-on-route",
       "approvedAt": "2026-12-24T12:00:00.000Z",
@@ -83765,6 +84224,23 @@
         "imageLicence": "CC BY 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Baccio.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "tuscany-osm-via-del-polverificio-fonte-dei-seppi",
+      "approvedReviewId": "commons-tuscany-osm-via-del-polverificio-fonte-dei-seppi-on-route",
+      "approvedAt": "2026-12-28T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-1999046.jpg",
+        "heroImage": "images/trails/osm-1999046.jpg",
+        "imageAlt": "A still green pool in the woods, held by a stone weir with a small waterfall beside it",
+        "imageCredit": "One of the Rimaggio pools on Monte Morello, near the path",
+        "imageCreditText": "One of the Rimaggio pools on Monte Morello, near the path by FranPian",
+        "imageCreator": "FranPian",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monte_Morello_-_Cascata_ai_laghetti_del_Rimaggio.jpg",
         "imageSourceType": "licensed-source"
       }
     },
