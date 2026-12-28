@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-ventasso-laghi-bivacco-le-cadoniche-665",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 244,
+    "highestPointM": 1470,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 44.383773,
+    "lng": 10.274273,
+    "label": "Ventasso Laghi, Ventasso, where CAI path 665 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.0 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bivacco Le Cadoniche from Ventasso Laghi": "Da Ventasso Laghi al Bivacco Le Cadoniche",
+    "Ventasso Laghi, Ventasso, where CAI path 665 starts": "Ventasso Laghi, Ventasso, dove parte il sentiero CAI 665",
+    "About 1.0 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 1,0 km sono su sentiero di montagna (T2), a tratti ripido o sconnesso: serve passo sicuro, per te e per il cane."
+  }
+}

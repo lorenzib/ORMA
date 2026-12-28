@@ -50,6 +50,28 @@
         11,
         12
       ]
+    },
+    "great-st-bernard-road-swiss": {
+      "name": "Great St Bernard pass road (Swiss side, from Bourg-Saint-Pierre)",
+      "operator": "Canton du Valais, Service de la mobilité",
+      "url": "https://www.vs.ch/web/communication/w/col-du-grand-saint-bernard-2-476m-ouverture-de-la-route-c%C3%B4t%C3%A9-suisse-d%C3%A8s-le-29-mai",
+      "accessedAt": "2026-12-26",
+      "usually": {
+        "from": {
+          "part": "late",
+          "month": 5
+        },
+        "to": {
+          "part": "mid",
+          "month": 10
+        }
+      },
+      "openMonths": [
+        6,
+        7,
+        8,
+        9
+      ]
     }
   },
   "access": {
@@ -536,6 +558,16 @@
     "haute-savoie-alpage-de-cenise-col-de-cenise": {
       "dogRules": [
         "glieres-sosay-summer"
+      ]
+    },
+    "swiss-great-st-bernard-hospice-from-l-hospitalet": {
+      "roads": [
+        "great-st-bernard-road-swiss"
+      ]
+    },
+    "swiss-pas-des-chevaux-from-great-st-bernard-pass": {
+      "roads": [
+        "great-st-bernard-road-swiss"
       ]
     }
   },

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-pas-des-chevaux-from-great-st-bernard-pass",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 275,
+    "highestPointM": 2695,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.869285,
+    "lng": 7.171964,
+    "label": "Great St Bernard Pass, Bourg-Saint-Pierre, on waymarked path 6"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 128 m in all: put the lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pas des Chevaux from Great St Bernard Pass": "Dal Colle del Gran San Bernardo al Pas des Chevaux",
+    "Great St Bernard Pass, Bourg-Saint-Pierre, on waymarked path 6": "Colle del Gran San Bernardo, Bourg-Saint-Pierre, sul sentiero 6",
+    "About 4 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 4 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "You cross or follow a road for about 128 m in all: put the lead on there.": "Attraversi o segui una strada per circa 128 m in tutto: lì metti il guinzaglio."
+  }
+}

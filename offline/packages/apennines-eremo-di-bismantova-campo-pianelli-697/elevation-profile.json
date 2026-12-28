@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-eremo-di-bismantova-campo-pianelli-697",
+  "distanceKm": 4.5,
+  "ascentM": 277,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 884
+    },
+    {
+      "km": 0.3,
+      "elev": 974
+    },
+    {
+      "km": 0.7,
+      "elev": 975
+    },
+    {
+      "km": 0.8,
+      "elev": 994
+    },
+    {
+      "km": 1,
+      "elev": 985
+    },
+    {
+      "km": 1.4,
+      "elev": 945
+    },
+    {
+      "km": 1.7,
+      "elev": 884
+    },
+    {
+      "km": 2.1,
+      "elev": 847
+    },
+    {
+      "km": 2.2,
+      "elev": 832
+    },
+    {
+      "km": 2.4,
+      "elev": 841
+    },
+    {
+      "km": 2.7,
+      "elev": 881
+    },
+    {
+      "km": 3.1,
+      "elev": 931
+    },
+    {
+      "km": 3.4,
+      "elev": 978
+    },
+    {
+      "km": 3.7,
+      "elev": 979
+    },
+    {
+      "km": 4.1,
+      "elev": 958
+    },
+    {
+      "km": 4.4,
+      "elev": 904
+    },
+    {
+      "km": 4.5,
+      "elev": 884
+    }
+  ]
+}

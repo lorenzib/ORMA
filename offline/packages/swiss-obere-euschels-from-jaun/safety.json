@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-obere-euschels-from-jaun",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 562,
+    "highestPointM": 1569,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 46.611213,
+    "lng": 7.276642,
+    "label": "Jaun, on waymarked path 3"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Obere Euschels from Jaun": "Da Jaun a Obere Euschels",
+    "Jaun, on waymarked path 3": "Jaun, sul sentiero 3",
+    "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia."
+  }
+}

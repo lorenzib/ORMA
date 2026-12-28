@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-lac-noir-from-villars",
+  "generatedAt": "2026-12-28T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.1,
+    "ascentM": 713,
+    "highestPointM": 1809,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 32
+  },
+  "trailhead": {
+    "lat": 46.297861,
+    "lng": 7.055627,
+    "label": "Villars-sur-Ollon, Ollon, on waymarked path 46"
+  },
+  "waypoints": [],
+  "cautions": [
+    "More than a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.",
+    "You cross or follow a road for about 82 m in all: put the lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-28",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac Noir from Villars-sur-Ollon": "Da Villars-sur-Ollon al Lac Noir",
+    "Villars-sur-Ollon, Ollon, on waymarked path 46": "Villars-sur-Ollon, Ollon, sul sentiero 46",
+    "More than a third of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Più di un terzo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+    "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
+    "You cross or follow a road for about 82 m in all: put the lead on there.": "Attraversi o segui una strada per circa 82 m in tutto: lì metti il guinzaglio."
+  }
+}
