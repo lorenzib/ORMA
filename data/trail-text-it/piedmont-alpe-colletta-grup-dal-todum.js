@@ -1,15 +1,15 @@
 // piedmont-alpe-colletta-grup-dal-todum in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way": "il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via",
-  "Waymarked path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35.": "Il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via: 6,8 km andata e ritorno con 322 m di dislivello, circa 2 h 35.",
+  "path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way": "il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via",
+  "Path P02C from Alpe Colletta through the woods to Grup dal Todum, and back the same way: 6.8 km there and back with 322 m of climb, about 2 h 35.": "Il sentiero P02C dall’Alpe Colletta nel bosco fino a Grup dal Todum, e ritorno per la stessa via: 6,8 km andata e ritorno con 322 m di dislivello, circa 2 h 35.",
   "Start at Alpe Colletta: 3.4 km and about 197 m up to Grup dal Todum, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dall’Alpe Colletta: 3,4 km e circa 197 m di salita fino a Grup dal Todum, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
-  "Alpe Colletta, Miazzina, where waymarked path P02C starts": "Alpe Colletta, Miazzina, dove parte il sentiero P02C",
+  "Alpe Colletta, Miazzina, where path P02C starts": "Alpe Colletta, Miazzina, dove parte il sentiero P02C",
   "Route map of Grup dal Todum from Alpe Colletta: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Colletta a Grup dal Todum: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
-  "Start at Alpe Colletta (Miazzina), at about 997 m. The red and white signs for waymarked path P02C start here.": "Parti dall’Alpe Colletta (Miazzina), a circa 997 m. Qui partono i segnavia bianco-rossi del sentiero P02C.",
-  "Follow the signs for waymarked path P02C to Grup dal Todum. Come back the same way.": "Segui i segnavia del sentiero P02C fino a Grup dal Todum. Torna per la stessa via.",
-  "Waymarked path P02C signs at Alpe Colletta; Grup dal Todum; back the same way.": "Segnavia del sentiero P02C all’Alpe Colletta; Grup dal Todum; ritorno per la stessa via.",
+  "Start at Alpe Colletta (Miazzina), at about 997 m. Path P02C starts here. It is not waymarked: follow the line on the map.": "Parti dall’Alpe Colletta (Miazzina), a circa 997 m. Qui parte il sentiero P02C. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path P02C on the map to Grup dal Todum. Come back the same way.": "Segui sulla mappa il sentiero P02C fino a Grup dal Todum. Torna per la stessa via.",
+  "Path P02C at Alpe Colletta; Grup dal Todum; back the same way.": "Sentiero P02C all’Alpe Colletta; Grup dal Todum; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -10,7 +10,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Fondocrosa, where path 132C starts": "Fondocrosa, dove parte il sentiero 132C",
   "Route map of Fondocrosa to Santuario dell’Acquasanta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fondocrosa al Santuario dell’Acquasanta: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
-  "Start at Fondocrosa. Path 132C starts here: follow its red and white waymarks.": "Parti da Fondocrosa. Il sentiero 132C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Fondocrosa. Path 132C starts here: look for its waymark, two red dots and a red triangle, and the signs of the Sentiero Liguria. The marks may not all be painted yet, so follow the line on the map as well.": "Parti da Fondocrosa. Il sentiero 132C parte da qui: cerca il suo segnavia, due tondi rossi e un triangolo rosso, e i segnavia del Sentiero Liguria. I segni potrebbero non essere ancora tutti dipinti: segui anche la linea sulla mappa.",
   "Follow the waymarks of path 132C to Santuario dell’Acquasanta. Come back the same way.": "Segui i segnavia del sentiero 132C fino al Santuario dell’Acquasanta. Torna per la stessa via.",
   "Path 132C waymarks from Fondocrosa; Santuario dell’Acquasanta; back the same way.": "Segnavia del sentiero 132C da Fondocrosa; Santuario dell’Acquasanta; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"

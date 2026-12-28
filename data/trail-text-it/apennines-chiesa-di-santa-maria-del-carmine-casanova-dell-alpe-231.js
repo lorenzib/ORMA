@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 9.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 9,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Chiesa di Santa Maria del Carmine, Bagno di Romagna, where CAI path 231 starts": "Chiesa di Santa Maria del Carmine, Bagno di Romagna, dove parte il sentiero CAI 231",
-  "Route map of Ridracoli from Chiesa di Santa Maria del Carmine: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di Santa Maria del Carmine a Ridracoli: il tracciato e la salita, disegnati da ORMA",
+  "A deep green lake between steep wooded hills, with clouds reflected in the water": "Un lago verde intenso tra ripide colline boscose, con le nuvole riflesse nell’acqua",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Chiesa di Santa Maria del Carmine (Bagno di Romagna), at about 959 m. The red and white signs for CAI path 231 start here.": "Parti dalla Chiesa di Santa Maria del Carmine (Bagno di Romagna), a circa 959 m. Qui partono i segnavia bianco-rossi del sentiero CAI 231.",
   "Follow the signs for CAI path 231 to Ridracoli. Come back the same way.": "Segui i segnavia del sentiero CAI 231 fino a Ridracoli. Torna per la stessa via.",
   "CAI path 231 signs at Chiesa di Santa Maria del Carmine; Ridracoli; back the same way.": "Segnavia del sentiero CAI 231 alla Chiesa di Santa Maria del Carmine; Ridracoli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Ridracoli, near the walk": "Il Lago di Ridracoli, vicino al percorso"
 });

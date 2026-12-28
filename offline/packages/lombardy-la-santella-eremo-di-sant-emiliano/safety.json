@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.66488,
     "lng": 10.219878,
-    "label": "La Santella, Sarezzo, where waymarked path 7 starts"
+    "label": "La Santella, Sarezzo, where path 7 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Eremo di Sant'Emiliano from La Santella": "Da La Santella all’Eremo di Sant'Emiliano",
-    "La Santella, Sarezzo, where waymarked path 7 starts": "La Santella, Sarezzo, dove parte il sentiero 7",
+    "La Santella, Sarezzo, where path 7 starts": "La Santella, Sarezzo, dove parte il sentiero 7",
     "About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

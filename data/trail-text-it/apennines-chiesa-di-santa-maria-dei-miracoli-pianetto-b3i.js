@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Chiesa di Santa Maria dei Miracoli, Galeata, where waymarked path B3I starts": "Chiesa di Santa Maria dei Miracoli, Galeata, dove parte il sentiero B3I",
-  "Route map of Montellero di Sotto from Chiesa di Santa Maria dei Miracoli: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di Santa Maria dei Miracoli a Montellero di Sotto: il tracciato e la salita, disegnati da ORMA",
+  "Two brown cows lying in a field below ruined stone walls and trees": "Due mucche marroni sdraiate in un campo sotto mura di pietra in rovina e alberi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Chiesa di Santa Maria dei Miracoli (Galeata), at about 274 m. The red and white signs for waymarked path B3I start here.": "Parti dalla Chiesa di Santa Maria dei Miracoli (Galeata), a circa 274 m. Qui partono i segnavia bianco-rossi del sentiero B3I.",
   "Follow the signs for waymarked path B3I past Castello di Pianetto to Montellero di Sotto. Come back the same way.": "Segui i segnavia del sentiero B3I passando per Castello di Pianetto fino a Montellero di Sotto. Torna per la stessa via.",
   "Waymarked path B3I signs at Chiesa di Santa Maria dei Miracoli; Castello di Pianetto; Montellero di Sotto; back the same way.": "Segnavia del sentiero B3I alla Chiesa di Santa Maria dei Miracoli; Castello di Pianetto; Montellero di Sotto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ruins of Pianetto castle, near the walk": "I ruderi del castello di Pianetto, vicino al percorso"
 });

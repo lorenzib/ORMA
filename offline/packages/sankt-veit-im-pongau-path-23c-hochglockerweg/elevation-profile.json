@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sankt-veit-im-pongau-path-23c-hochglockerweg",
+  "distanceKm": 10.9,
+  "ascentM": 623,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 995
+    },
+    {
+      "km": 0.8,
+      "elev": 1092
+    },
+    {
+      "km": 1.7,
+      "elev": 1204
+    },
+    {
+      "km": 2.4,
+      "elev": 1237
+    },
+    {
+      "km": 3.2,
+      "elev": 1309
+    },
+    {
+      "km": 4,
+      "elev": 1428
+    },
+    {
+      "km": 4.8,
+      "elev": 1501
+    },
+    {
+      "km": 5.7,
+      "elev": 1477
+    },
+    {
+      "km": 6,
+      "elev": 1504
+    },
+    {
+      "km": 6.5,
+      "elev": 1451
+    },
+    {
+      "km": 7.3,
+      "elev": 1389
+    },
+    {
+      "km": 8.2,
+      "elev": 1269
+    },
+    {
+      "km": 9,
+      "elev": 1217
+    },
+    {
+      "km": 9.8,
+      "elev": 1114
+    },
+    {
+      "km": 10.6,
+      "elev": 1017
+    },
+    {
+      "km": 10.8,
+      "elev": 989
+    },
+    {
+      "km": 10.9,
+      "elev": 995
+    }
+  ]
+}

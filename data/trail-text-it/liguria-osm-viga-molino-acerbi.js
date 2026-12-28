@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Vigà, where path 134C starts": "Vigà, dove parte il sentiero 134C",
   "Route map of Vigà to Molino Acerbi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vigà a Molino Acerbi: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Vigà. Path 134C starts here: follow its red and white waymarks.": "Parti da Vigà. Il sentiero 134C parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 134C to Molino Acerbi. Come back the same way.": "Segui i segnavia del sentiero 134C fino a Molino Acerbi. Torna per la stessa via.",
-  "Path 134C waymarks from Vigà; Molino Acerbi; back the same way.": "Segnavia del sentiero 134C da Vigà; Molino Acerbi; ritorno per la stessa via.",
+  "Start at Vigà. Path 134C starts here. It is not waymarked: follow the line on the map.": "Parti da Vigà. Il sentiero 134C parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 134C on the map to Molino Acerbi. Come back the same way.": "Segui sulla mappa il sentiero 134C fino a Molino Acerbi. Torna per la stessa via.",
+  "Path 134C from Vigà; Molino Acerbi; back the same way.": "Sentiero 134C da Vigà; Molino Acerbi; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

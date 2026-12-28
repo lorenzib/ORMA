@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Piazza, where path 646 starts": "Piazza, dove parte il sentiero 646",
-  "Route map of Piazza to Case Ghiara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazza a Case Ghiara: il tracciato e la salita, disegnati da ORMA",
+  "A village among woods, seen from a hillside above": "Un paese tra i boschi, visto dall’alto di un pendio",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Piazza. Path 646 starts here: follow its red and white waymarks.": "Parti da Piazza. Il sentiero 646 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 646 to Case Ghiara. Come back the same way.": "Segui i segnavia del sentiero 646 fino a Case Ghiara. Torna per la stessa via.",
-  "Path 646 waymarks from Piazza; Case Ghiara; back the same way.": "Segnavia del sentiero 646 da Piazza; Case Ghiara; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Start at Piazza. Path 646 starts here. It is probably not waymarked: follow the line on the map.": "Parti da Piazza. Il sentiero 646 parte da qui. Probabilmente non è segnalato: segui la linea sulla mappa.",
+  "Follow path 646 on the map to Case Ghiara. Come back the same way.": "Segui sulla mappa il sentiero 646 fino a Case Ghiara. Torna per la stessa via.",
+  "Path 646 from Piazza; Case Ghiara; back the same way.": "Sentiero 646 da Piazza; Case Ghiara; ritorno per la stessa via.",
+  "Piazza, near the walk": "Piazza, vicino al percorso"
 });

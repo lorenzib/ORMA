@@ -314,6 +314,20 @@ found; Salzburg default".
 | Muhr | No lead or muzzle order. The commune's ordinance list holds a sewer-fee order, an infrastructure levy and the overnight levy; its Amtstafel shows a road order and a fire-protection repeal; no page on oesterreich.gv.at; nothing in RIS | muhr.eu, Verordnungen and Amtstafel, read 5 December 2026 |
 | Rennweg am Katschberg (Carinthia) | No commune lead order: its RIS ordinances name dogs only in the dog tax and the market order; the commune page on oesterreich.gv.at gives the Carinthian lead-or-muzzle rule in busy public places. The Carinthia default applies (K-HHWS-VO lead for the whole walk outside villages) | RIS Gemeinderecht (Kärnten, Rennweg am Katschberg) and oesterreich.gv.at Seite.3120239, read 4–5 December 2026 |
 
+More Salzburg communes, read 26 December 2026:
+
+| Commune | Rule found | Source |
+|---|---|---|
+| Großarl | Lead in the whole commune | oesterreich.gv.at Seite.2107832 |
+| Goldegg | Lead in the whole commune; no dogs at the school, kindergarten, playgrounds, sports grounds and cemetery | oesterreich.gv.at Seite.3120502 |
+| St. Gilgen | Lead in the whole commune | oesterreich.gv.at Seite.3120529 |
+| St. Veit im Pongau | Hundehalteverordnung 2017 (20 November 2017): lead in the whole commune; dogs barred from farmed land in the growing season, playgrounds, school and cemetery | stveitpongau.at, Verordnungen |
+| St. Johann im Pongau | 13 December 2018: lead in the area marked on its plan (plan not read) | st.johann.at, Verordnungen |
+| Tamsweg, Ramingstein, Lessach, Untertauern | Lead in the whole commune (19 April 2021; 4 May 2016; 10 June 2009, with a muzzle where people may be at risk; 3 May 2007) | the communes' own ordinance lists |
+| Thomatal, Maria Alm, Weißpriach, Mühlbach am Hochkönig | No lead order | oesterreich.gv.at |
+| Mauterndorf, Mariapfarr, Unternberg, Schwarzach, Werfenweng, Pfarrwerfen | No lead order found | commune websites, RIS |
+| Hüttschlag, St. Margarethen im Lungau | No lead order found; the commune websites could not be read | RIS |
+
 **Reserves**
 
 - **Nationalpark Hohe Tauern, Salzburg part (Salzburger Nationalparkgesetz

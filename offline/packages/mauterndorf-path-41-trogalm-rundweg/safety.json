@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mauterndorf-path-41-trogalm-rundweg",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.7,
+    "ascentM": 693,
+    "highestPointM": 1821,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 47.142035,
+    "lng": 13.662825,
+    "label": "The car park at Schizentrum"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "Cows may graze around Trogalm in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Trogalm-Rundweg loop from Schizentrum": "Anello Trogalm-Rundweg da Schizentrum",
+    "The car park at Schizentrum": "Il parcheggio di Schizentrum",
+    "Keep your dog on a lead for the whole walk and carry a muzzle.": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "Cows may graze around Trogalm in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno a Trogalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

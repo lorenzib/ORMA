@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km of path 254C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,9 km del sentiero 254C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Priosa, where path 254C starts": "Priosa, dove parte il sentiero 254C",
-  "Route map of Priosa to Monte Pagliaro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Priosa al Monte Pagliaro: il tracciato e la salita, disegnati da ORMA",
+  "Trees and houses in a valley between wooded hills": "Alberi e case in una valle tra colline boscose",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Priosa. Path 254C starts here: follow its red and white waymarks.": "Parti da Priosa. Il sentiero 254C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Priosa. Path 254C starts here: look for its waymark, two yellow Xs.": "Parti da Priosa. Il sentiero 254C parte da qui: cerca il suo segnavia, due X gialle.",
   "Follow the waymarks of path 254C to Monte Pagliaro. Come back the same way.": "Segui i segnavia del sentiero 254C fino al Monte Pagliaro. Torna per la stessa via.",
   "Path 254C waymarks from Priosa; Monte Pagliaro; back the same way.": "Segnavia del sentiero 254C da Priosa; Monte Pagliaro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Priosa, near the walk": "Priosa, vicino al percorso"
 });

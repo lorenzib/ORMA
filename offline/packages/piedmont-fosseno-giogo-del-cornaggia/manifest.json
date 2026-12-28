@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-fosseno-giogo-del-cornaggia",
   "name": "Giogo del Cornaggia from Fosseno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:53:49.198Z",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.488Z",
   "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 348688,
+  "packageBytes": 348668,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80787,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Giogo del Cornaggia from Fosseno safety information",
       "url": "safety.json",
-      "bytes": 1586,
-      "sha256": "33fb844484cd63e3741dea4140ced6ae0a23f9f673c2eec28d0067b48574cecb"
+      "bytes": 1566,
+      "sha256": "b3eca07fa9589feb8e6c1bcd4231937fb1bff27d80d4fc55f5eb6e90d5150e58"
     }
   ]
 }

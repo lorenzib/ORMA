@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Cucigliana, where path 147A starts": "Cucigliana, dove parte il sentiero 147A",
-  "Route map of Cucigliana to Campo dei Lupi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cucigliana al Campo dei Lupi: il tracciato e la salita, disegnati da ORMA",
+  "A hamlet with an old church at the foot of a wooded hill": "Una frazione con una vecchia chiesa ai piedi di una collina boscosa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Cucigliana. Path 147A starts here: follow its red and white waymarks.": "Parti da Cucigliana. Il sentiero 147A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 147A to Campo dei Lupi. Come back the same way.": "Segui i segnavia del sentiero 147A fino al Campo dei Lupi. Torna per la stessa via.",
   "Path 147A waymarks from Cucigliana; Campo dei Lupi; back the same way.": "Segnavia del sentiero 147A da Cucigliana; Campo dei Lupi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cucigliana, near the walk": "Cucigliana, vicino al percorso"
 });

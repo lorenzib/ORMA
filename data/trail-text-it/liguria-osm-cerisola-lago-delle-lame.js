@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cerisola, where path 301C starts": "Cerisola, dove parte il sentiero 301C",
   "A small village of pale houses on a green slope surrounded by dense forest": "Un piccolo paese di case chiare su un pendio verde circondato da fitti boschi",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Cerisola. Path 301C starts here: follow its red and white waymarks.": "Parti da Cerisola. Il sentiero 301C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Cerisola. Path 301C starts here: look for its waymark, three yellow dots in a triangle.": "Parti da Cerisola. Il sentiero 301C parte da qui: cerca il suo segnavia, tre cerchi gialli disposti a triangolo.",
   "Follow the waymarks of path 301C to Lago delle Lame. Come back the same way.": "Segui i segnavia del sentiero 301C fino al Lago delle Lame. Torna per la stessa via.",
   "Path 301C waymarks from Cerisola; Lago delle Lame; back the same way.": "Segnavia del sentiero 301C da Cerisola; Lago delle Lame; ritorno per la stessa via.",
   "Cerisola on its wooded hillside, where the walk starts": "Cerisola sul suo versante boscoso, da dove parte la passeggiata"

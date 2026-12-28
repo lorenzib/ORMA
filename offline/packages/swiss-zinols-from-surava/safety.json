@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-zinols-from-surava",
+  "generatedAt": "2026-12-27T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 64,
+    "highestPointM": 965,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 49
+  },
+  "trailhead": {
+    "lat": 46.665615,
+    "lng": 9.612622,
+    "label": "Surava, Albula/Alvra, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the route is an official mountain trail (white-red-white marks), so it can be steep or narrow: sure feet needed.",
+    "The path crosses or follows a road for about 90 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-27",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Zinols from Surava": "Da Surava a Zinols",
+    "Surava, Albula/Alvra, where the waymarks start": "Surava, Albula/Alvra, dove partono i segnavia",
+    "Part of the route is an official mountain trail (white-red-white marks), so it can be steep or narrow: sure feet needed.": "Una parte del percorso è un sentiero di montagna ufficiale (segnavia bianco-rosso-bianchi), quindi può essere ripida o stretta: serve passo sicuro.",
+    "The path crosses or follows a road for about 90 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 90 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

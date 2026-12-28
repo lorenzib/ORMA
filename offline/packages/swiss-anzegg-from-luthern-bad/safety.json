@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-anzegg-from-luthern-bad",
+  "generatedAt": "2026-12-27T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 166,
+    "highestPointM": 1024,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Easy",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 47.027124,
+    "lng": 7.925284,
+    "label": "Luthern Bad, Luthern, where the waymarks start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "There are about 150 m between the lowest and highest point: take the way down slowly to spare your dog’s paws.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-27"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-27",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Änzegg from Luthern Bad": "Da Luthern Bad a Änzegg",
+    "Luthern Bad, Luthern, where the waymarks start": "Luthern Bad, Luthern, dove partono i segnavia",
+    "There are about 150 m between the lowest and highest point: take the way down slowly to spare your dog’s paws.": "Tra il punto più basso e il più alto ci sono circa 150 m: scendi con calma per proteggere le zampe del cane."
+  }
+}

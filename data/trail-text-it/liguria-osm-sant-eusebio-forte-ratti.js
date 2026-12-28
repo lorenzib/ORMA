@@ -8,8 +8,8 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Sant’Eusebio, where path 415 starts": "Sant’Eusebio, dove parte il sentiero 415",
   "Wooded hills running down to the city and a shining sea": "Colline boscose che scendono verso la città e un mare luccicante",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Sant’Eusebio. Path 415 starts here: follow its red and white waymarks.": "Parti da Sant’Eusebio. Il sentiero 415 parte da qui: segui i suoi segnavia bianco-rossi.",
-  "Follow the waymarks of path 415 to Forte Ratti. Come back the same way.": "Segui i segnavia del sentiero 415 fino al Forte Ratti. Torna per la stessa via.",
-  "Path 415 waymarks from Sant’Eusebio; Forte Ratti; back the same way.": "Segnavia del sentiero 415 da Sant’Eusebio; Forte Ratti; ritorno per la stessa via.",
+  "Start at Sant’Eusebio. Path 415 starts here. It is not waymarked: follow the line on the map.": "Parti da Sant’Eusebio. Il sentiero 415 parte da qui. Non è segnalato: segui la linea sulla mappa.",
+  "Follow path 415 on the map to Forte Ratti. Come back the same way.": "Segui sulla mappa il sentiero 415 fino al Forte Ratti. Torna per la stessa via.",
+  "Path 415 from Sant’Eusebio; Forte Ratti; back the same way.": "Sentiero 415 da Sant’Eusebio; Forte Ratti; ritorno per la stessa via.",
   "Hills and sea at Genoa seen from Forte Monteratti, near the walk": "Colline e mare a Genova visti da Forte Monteratti, vicino al percorso"
 });
