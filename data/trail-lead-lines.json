@@ -313,9 +313,25 @@
    "title": "On a lead",
    "text": "In the protected nature site; elsewhere a lead or a muzzle: local rules."
   },
+  "public-paths-mythen-reserve-schwyz-federal-law": {
+   "title": "On a lead",
+   "text": "On public paths and in the Mythen federal reserve, all year: Schwyz and federal law."
+  },
   "round-chapfensee-commune": {
    "title": "On a lead",
    "text": "Round the Chapfensee: commune rule."
+  },
+  "scheibe-wildlife-area-woods-1-december-31-july": {
+   "title": "On a lead",
+   "text": "In the woods of the Scheibe wildlife area from 1 December to 31 July, and on grazed pasture all year: Bern law."
+  },
+  "schupfenfluh-wildlife-area-1-december-30-june": {
+   "title": "On a lead",
+   "text": "In the Schüpfenfluh wildlife area from 1 December to 30 June, and on grazed pasture all year: Bern law."
+  },
+  "schwarzhorn-reserve-grazed-pasture-all-year": {
+   "title": "On a lead",
+   "text": "In the Schwarzhorn federal reserve and on grazed pasture, all year: federal and Bern law."
   },
   "schwyz-side-all-year-zug-woods-1-april-31-july": {
    "title": "On a lead",
@@ -373,6 +389,10 @@
    "title": "On a lead",
    "text": "For the whole walk."
   },
+  "wildlife-rest-zone-near-top-grazed-pasture": {
+   "title": "On a lead",
+   "text": "In the wildlife rest zone near the top and on grazed pasture, all year: commune rule and Bern law."
+  },
   "wildlife-zone-by-sarine-from-early-may-end-july": {
    "title": "On a lead",
    "text": "In the wildlife zone by the Sarine from early May to the end of July; in and along the forest from 1 April to 15 July; near livestock all year."
@@ -388,6 +408,10 @@
   "woods-along-their-edge-all-year-glarus-law": {
    "title": "On a lead",
    "text": "In the woods and along their edge, all year: Glarus law."
+  },
+  "woods-edge-glarus-law-schwandital-rest-zone": {
+   "title": "On a lead",
+   "text": "In the woods and along their edge, all year: Glarus law. In the Schwändital rest zone from 21 December to 31 March."
   },
   "woods-rest-zones-grazed-land-all-year-commune": {
    "title": "On a lead",

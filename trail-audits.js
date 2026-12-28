@@ -402976,7 +402976,7 @@
       terrainDescription: "A waymarked path (Rossberg): from Halsegg (about 1,321 m) it climbs through woods and clearings past Langmatt to Wildspitz (about 1,564 m).",
       waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. In Schwyz, dogs must be on a lead on public paths and roads all year. In Zug, dogs must be on a lead in woods and along their edges from 1 April to 31 July.",
-      tips: "Start at Halsegg: 2.4 km and about 284 m up to Wildspitz, then the same way back, about 2 h 20 in all, measured by ORMA. There is little shade: start early on hot days.",
+      tips: "Start at Halsegg: 2.4 km to Wildspitz, with about 284 m of climbing and 43 m of descent on the way out. Come back the same way, about 2 h 20 in all, measured by ORMA. There is little shade: start early on hot days.",
       sourceLinks: [
         { label: "Waymarked path 4835842: Halsegg - Wildspitz (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4835842" },
         { label: "Kanton Schwyz: law collection (SRSZ 546.100)", url: "https://www.sz.ch/" },
@@ -403044,7 +403044,7 @@
       terrainDescription: "A waymarked path (Enziwigger valley): from Hübeli (about 704 m) it runs across open slopes and pastures past Opfersei, Seeblenschür and Ober-Fluh to Chanzelsagen (about 708 m).",
       waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. In Lucerne, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July.",
-      tips: "Start at Hübeli: 4.1 km and about 202 m up to Chanzelsagen, then the same way back, about 3 h 10 in all, measured by ORMA. There is little shade: start early on hot days.",
+      tips: "Start at Hübeli: 4.1 km to Chanzelsagen, with about 202 m of climbing and 200 m of descent on the way out. Come back the same way, about 3 h 10 in all, measured by ORMA. There is little shade: start early on hot days.",
       sourceLinks: [
         { label: "Waymarked path 6662205: Chanzelsagen - Hübeli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6662205" },
         { label: "Kanton Luzern: law collection (SRL 725a)", url: "https://srl.lu.ch/" },
@@ -403111,7 +403111,7 @@
       terrainDescription: "A waymarked path (Napf hills): from Gutenegg (about 971 m) it runs across open slopes and pastures past Chorb and Ankeschwändi to Menzberg (about 1,023 m).",
       waterDescription: "2 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. In Lucerne, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July.",
-      tips: "Start at Gutenegg: 2.3 km and about 126 m up to Menzberg, then the same way back, about 1 h 40 in all, measured by ORMA. There is little shade: start early on hot days.",
+      tips: "Start at Gutenegg: 2.3 km to Menzberg, with about 126 m of climbing and 71 m of descent on the way out. Come back the same way, about 1 h 40 in all, measured by ORMA. There is little shade: start early on hot days.",
       sourceLinks: [
         { label: "Waymarked path 7326144: Menzberg - Gutenegg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7326144" },
         { label: "Kanton Luzern: law collection (SRL 725a)", url: "https://srl.lu.ch/" },
@@ -403136,7 +403136,7 @@
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Rigi Staffel (Arth), at about 1,605 m. Rigi Staffel is car-free: come up on the Rigi railway, which stops here. The yellow and white-red-white waymarks start here.",
-        "sequence": "Follow the waymarks to Schwändi. The path drops about 130 m to Schwändi, at about 1,479 m. Come back the same way.",
+        "sequence": "Follow the waymarks to Schwändi. Schwändi is about 130 m lower than the start, at about 1,479 m. Come back the same way.",
         "switches": "Waymarks at Rigi Staffel; Schwändi; back the same way.",
         "sources": [
           {
@@ -403178,7 +403178,7 @@
       terrainDescription: "A waymarked path (Rigi): from Rigi Staffel (about 1,605 m) it drops across open slopes and pastures to Schwändi (about 1,479 m).",
       waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. In Schwyz, dogs must be on a lead on public paths and roads all year.",
-      tips: "Start at Rigi Staffel: 2.4 km and about 203 m down to Schwändi, then the same way back, about 2 h 05 in all, measured by ORMA. The top is at about 1,653 m, where snow lies late: a walk for summer and early autumn.",
+      tips: "Start at Rigi Staffel: 2.4 km to Schwändi, with about 203 m of descent and 78 m of climbing on the way out. Come back the same way, about 2 h 05 in all, measured by ORMA. The top is at about 1,653 m, where snow lies late: a walk for summer and early autumn.",
       sourceLinks: [
         { label: "Waymarked path 7749519: Schwändi-Rigi Staffel (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7749519" },
         { label: "Kanton Schwyz: law collection (SRSZ 546.100)", url: "https://www.sz.ch/" },
@@ -403473,7 +403473,7 @@
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Alvaneu Bad (Albula/Alvra), at about 957 m; there is a car park nearby. The bus stop “Alvaneu Bad, Dorfplatz” is here. The yellow and white-red-white waymarks start here.",
-        "sequence": "Follow the waymarks to Landwasserviadukt. The path climbs about 30 m to Landwasserviadukt, at about 990 m. Come back the same way.",
+        "sequence": "Follow the waymarks to Landwasserviadukt. Landwasserviadukt is about 30 m higher than the start, at about 990 m. Come back the same way.",
         "switches": "Waymarks at Alvaneu Bad; Landwasserviadukt; back the same way.",
         "sources": [
           {
@@ -403518,7 +403518,7 @@
       terrainDescription: "A waymarked path (Albula valley): from Alvaneu Bad (about 957 m) it runs across open slopes and pastures to Landwasserviadukt (about 990 m).",
       waterDescription: "3 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Albula/Alvra, dogs may not run loose without supervision, and must be on a lead in public parks and wildlife rest zones. In Bergün Filisur, dogs may not run loose without supervision.",
-      tips: "Start at Alvaneu Bad: 3.1 km and about 86 m up to Landwasserviadukt, then the same way back, about 1 h 55 in all, measured by ORMA. There is little shade: start early on hot days.",
+      tips: "Start at Alvaneu Bad: 3.1 km to Landwasserviadukt, with about 86 m of climbing and 53 m of descent on the way out. Come back the same way, about 1 h 55 in all, measured by ORMA. There is little shade: start early on hot days.",
       sourceLinks: [
         { label: "Waymarked path 8335331: Alvaneu Bad – Landwasserviadukt (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8335331" },
         { label: "OpenStreetMap hiking route (relation 8335331), the waymarked line", url: "https://www.openstreetmap.org/relation/8335331" },
@@ -403744,7 +403744,7 @@
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Richisau (Glarus), at about 1,101 m; there is a car park nearby. The bus stop “Klöntal, Richisau” is here. The yellow and white-red-white waymarks start here.",
-        "sequence": "Follow the waymarks to Chlüstalden. The path drops about 40 m to Chlüstalden, at about 1,063 m. Come back the same way.",
+        "sequence": "Follow the waymarks to Chlüstalden. Chlüstalden is about 40 m lower than the start, at about 1,063 m. Come back the same way.",
         "switches": "Waymarks at Richisau; Chlüstalden; back the same way.",
         "sources": [
           {
@@ -403786,7 +403786,7 @@
       terrainDescription: "A waymarked path (Klöntal): from Richisau (about 1,101 m) it runs through the woods to Chlüstalden (about 1,063 m).",
       waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public.",
-      tips: "Start at Richisau: 2.3 km and about 135 m down to Chlüstalden, then the same way back, about 1 h 45 in all, measured by ORMA. Part shaded, part open.",
+      tips: "Start at Richisau: 2.3 km to Chlüstalden, with about 135 m of descent and 92 m of climbing on the way out. Come back the same way, about 1 h 45 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
         { label: "Waymarked path 8611438: Richisau – Chlüstalden (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8611438" },
         { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
@@ -403989,7 +403989,7 @@
       terrainDescription: "A waymarked path (Urnerboden road): from Brulaui (about 1,261 m) it runs through the woods past Rietboden to Gubel (about 1,315 m).",
       waterDescription: "No fountain or spring is mapped on the way: carry water for you and your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. In Uri, dogs must be on a lead in woods and within 50 m of them from 1 April to 31 July. Stay on the marked path beside the Argseeli moor: people and dogs may not walk on it.",
-      tips: "Start at Brulaui: 1.7 km and about 85 m up to Gubel, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      tips: "Start at Brulaui: 1.7 km to Gubel, with about 85 m of climbing and 29 m of descent on the way out. Come back the same way, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
         { label: "Waymarked path 8682698: Brulaui – Gubel (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8682698" },
         { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },
@@ -404060,7 +404060,7 @@
       terrainDescription: "A waymarked path (Landwasser valley): from Davos Wiesen (about 1,197 m) it runs through the woods past Wiesner Viadukt to Schönboden (about 1,204 m).",
       waterDescription: "A fountain or spring is mapped on the way; check it is running. Bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. Graubünden has no lead law of its own; the commune’s rule and the federal reserve rules apply. Wardens may shoot a dog that kills game. In Davos, dogs must be on a lead in woodland, wildlife refuges and public parks, all year. In Bergün Filisur, dogs may not run loose without supervision.",
-      tips: "Start at Davos Wiesen: 3.4 km and about 156 m up to Schönboden, then the same way back, about 2 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      tips: "Start at Davos Wiesen: 3.4 km to Schönboden, with about 156 m of climbing and 147 m of descent on the way out. Come back the same way, about 2 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
       sourceLinks: [
         { label: "Waymarked path 9594181: Davos Wiesen – Schönboden (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9594181" },
         { label: "OpenStreetMap hiking route (relation 9594181), the waymarked line", url: "https://www.openstreetmap.org/relation/9594181" },
@@ -404329,7 +404329,7 @@
       terrainDescription: "A waymarked path (Kerenzerberg): from Fronalp (about 1,388 m) it runs through woods and clearings past Mullern, Sattelboden and Mittlere Nüenalp to Habergschwänd (about 1,278 m).",
       waterDescription: "6 fountains or springs are mapped on the way; check they are running. Bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead for the whole walk. In Glarus, dogs must be on a lead all year in woods and along their edges. Visiting dogs of listed breeds, such as Rottweilers, Dobermanns, German Shepherds and American Staffordshires, also need a muzzle in public. In the Mittler Nüen wildlife rest zone, stay on the marked paths with your dog on a lead from 21 December to 30 June.",
-      tips: "Start at Fronalp: 7.2 km and about 408 m down to Habergschwänd, then the same way back, about 5 h 35 in all, measured by ORMA. Part shaded, part open.",
+      tips: "Start at Fronalp: 7.2 km to Habergschwänd, with about 408 m of descent and 300 m of climbing on the way out. Come back the same way, about 5 h 35 in all, measured by ORMA. Part shaded, part open.",
       sourceLinks: [
         { label: "Waymarked path 11347309: Schabziger Höhenweg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11347309" },
         { label: "Kanton Glarus: law collection (VI E/211/2, IV G/3/2, IX D/633/2)", url: "https://gesetze.gl.ch/" },

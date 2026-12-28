@@ -2451,4 +2451,10 @@ window.ORMA_PHRASES_IT = {
   "In the woods and along their edge, all year: Glarus law. In the Mittler Nüen rest zone from 21 December to 30 June.": "Nei boschi e lungo i loro margini, tutto l’anno: legge del Canton Glarona. Nella zona di quiete Mittler Nüen dal 21 dicembre al 30 giugno.",
   "In the woods on the Trin side, and around the Crestasee baths: commune and site rules.": "Nei boschi sul lato di Trin e intorno ai bagni del Crestasee: regola comunale e del luogo.",
   "In the woods and along their edge, in wildlife rest zones and on grazed land, all year: commune rule.": "Nei boschi e lungo i loro margini, nelle zone di quiete per la fauna e sui terreni pascolati, tutto l’anno: regola comunale.",
+  "In the Schwarzhorn federal reserve and on grazed pasture, all year: federal and Bern law.": "Nella bandita federale Schwarzhorn e sui pascoli con animali, tutto l’anno: legge federale e del Canton Berna.",
+  "In the wildlife rest zone near the top and on grazed pasture, all year: commune rule and Bern law.": "Nella zona di quiete per la fauna vicino alla cima e sui pascoli con animali, tutto l’anno: regola comunale e legge del Canton Berna.",
+  "In the woods of the Scheibe wildlife area from 1 December to 31 July, and on grazed pasture all year: Bern law.": "Nei boschi della zona per la fauna Scheibe dal 1º dicembre al 31 luglio, e sui pascoli con animali tutto l’anno: legge del Canton Berna.",
+  "In the Schüpfenfluh wildlife area from 1 December to 30 June, and on grazed pasture all year: Bern law.": "Nella zona per la fauna Schüpfenfluh dal 1º dicembre al 30 giugno, e sui pascoli con animali tutto l’anno: legge del Canton Berna.",
+  "In the woods and along their edge, all year: Glarus law. In the Schwändital rest zone from 21 December to 31 March.": "Nei boschi e lungo i loro margini, tutto l’anno: legge del Canton Glarona. Nella zona di quiete Schwändital dal 21 dicembre al 31 marzo.",
+  "On public paths and in the Mythen federal reserve, all year: Schwyz and federal law.": "Sui sentieri pubblici e nella bandita federale Mythen, tutto l’anno: legge del Canton Svitto e legge federale.",
 };
