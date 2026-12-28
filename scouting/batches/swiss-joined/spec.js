@@ -4,10 +4,10 @@
 // Figures measured by ORMA (swisstopo swissALTI3D heights, DIN 33466); shade judged on swisstopo SWISSIMAGE aerial photos.
 // Facts: swiss-joined/batch-1.json; sentences: swiss-joined/lib.js.
 'use strict';
-const { build, REL } = require('./swiss-joined/lib');
-const plain = require('./swiss-joined/plain')(require('./swiss-joined/lib'));
-const facts = require('./swiss-joined/batch-1.json');
-const LEAD = require('./swiss-joined/lead'); // the short lead line shown first under "Important for your dog"
+const { build, REL } = require('./lib');
+const plain = require('./plain')(require('./lib'));
+const facts = require('./batch-1.json');
+const LEAD = require('./lead'); // the short lead line shown first under "Important for your dog"
 
 const BASE = { en: 'Keep your dog on a lead for the whole walk.', it: 'Tieni il cane al guinzaglio per tutto il percorso.' };
 const CANTON = {

@@ -4,10 +4,10 @@
 // Dog rules: Hundegesetz BSG 916.31; wildlife areas in annex 2 of BSG 922.63 (as at 1 December 2024); federal reserves and rest zones on geo.admin.ch.
 // Facts: swiss-bern/batch-1.json; sentences: swiss-bern/lib.js.
 'use strict';
-const { build } = require('./swiss-bern/lib');
-const plain = require('./swiss-bern/plain')(require('./swiss-bern/lib'));
-const facts = require('./swiss-bern/batch-1.json');
-const LEAD = require('./swiss-bern/lead'); // the short lead line shown first under "Important for your dog"
+const { build } = require('./lib');
+const plain = require('./plain')(require('./lib'));
+const facts = require('./batch-1.json');
+const LEAD = require('./lead'); // the short lead line shown first under "Important for your dog"
 const BASE = { en: 'Keep your dog on a lead for the whole walk.', it: 'Tieni il cane al guinzaglio per tutto il percorso.' };
 const BE = { en: 'In Bern, a lead is compulsory on pastures with livestock.', it: 'Nel Canton Berna il guinzaglio è obbligatorio sui pascoli con bestiame.',
   source: 'Kanton Bern, Hundegesetz BSG 916.31 art. 7: a lead on pastures with livestock, at public transport stops and on school, play and sports grounds. No commune rule was found; one may exist.', link: { label: 'Kanton Bern: law collection (BSG 916.31, BSG 922.63)', url: 'https://www.belex.sites.be.ch/' } };
