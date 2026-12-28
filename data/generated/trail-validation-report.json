@@ -12,15 +12,15 @@
   "totals": {
     "sourceRecords": 5279,
     "canonicalRecords": 5279,
-    "published": 5267,
-    "draft": 12,
+    "published": 5261,
+    "draft": 18,
     "errors": 0
   },
   "byOrigin": {
     "curated": {
       "total": 5132,
-      "published": 5127,
-      "draft": 5
+      "published": 5121,
+      "draft": 11
     },
     "osm": {
       "total": 147,
@@ -111,6 +111,48 @@
       "slug": "techendorf-to-the-kreuzwirt-weissensee",
       "reasons": [
         "withdrawn pending review: t3-rule"
+      ]
+    },
+    {
+      "id": "gantrisch-guggersbach-senseauen-duetschbachfall",
+      "slug": "through-the-sense-floodplain-at-guggersbach-to-the-dutschbach-waterfall",
+      "reasons": [
+        "withdrawn pending review: path-closed"
+      ]
+    },
+    {
+      "id": "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo",
+      "slug": "alpe-rusa-from-montebuglio",
+      "reasons": [
+        "withdrawn pending review: path-closed"
+      ]
+    },
+    {
+      "id": "apennines-castello-di-castelcorniglio-round-810c",
+      "slug": "castello-di-castelcorniglio-round",
+      "reasons": [
+        "withdrawn pending review: path-closed"
+      ]
+    },
+    {
+      "id": "tuscany-osm-casaglia-poggio-degli-allocchi",
+      "slug": "casaglia-to-poggio-degli-allocchi",
+      "reasons": [
+        "withdrawn pending review: path-closed"
+      ]
+    },
+    {
+      "id": "liguria-osm-pietralavezzara-passo-della-bocchetta",
+      "slug": "pietralavezzara-to-passo-della-bocchetta",
+      "reasons": [
+        "withdrawn pending review: path-closed"
+      ]
+    },
+    {
+      "id": "swiss-sarine-chateau-doex-gerignoz",
+      "slug": "gerignoz-from-chateau-d-oex",
+      "reasons": [
+        "withdrawn pending review: path-closed"
       ]
     }
   ],

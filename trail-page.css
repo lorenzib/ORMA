@@ -41,6 +41,8 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .td-btn-half.saved{background:#e5efe7;color:#2f5138;border-color:#d5e3d3;}
 .td-share-pop{position:absolute;top:100%;left:0;right:0;margin-top:6px;display:flex;flex-direction:column;gap:2px;background:#fbfaf4;border:1px solid rgba(27,31,25,.12);border-radius:12px;padding:6px;box-shadow:0 10px 24px -14px rgba(27,31,25,.45);z-index:15;}
 .td-share-pop[hidden]{display:none;}
+.td-share-head{display:none;}
+.add-review-btn[hidden],.td2 .add-review-btn[hidden]{display:none;}
 #adjustWalkBtn[hidden]{display:none!important;}
 .td-share-pop button,.td-share-pop a{text-align:left;font:500 13px 'Inter',sans-serif;background:none;border:none;padding:9px 11px;border-radius:8px;cursor:pointer;color:#4a4d43;text-decoration:none;display:block;}
 .td-share-pop button:hover,.td-share-pop a:hover{background:#efeadd;}
@@ -571,6 +573,17 @@ body{background:#EFECE2;}
 .hk-dock-nums span{display:block;margin-top:2px;font-size:11px;color:var(--ink-soft);}
 .hk-dock-pause{width:58px;height:58px;margin:12px auto 0;border:0;border-radius:50%;background:#9C3A25;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 12px rgba(156,58,37,.35);}
 .hk-dock-note{margin:8px 0 0;font-size:11.5px;color:var(--ink-soft);}
+.hk-dock-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;}
+.hk-dock-row[hidden],.hk-dock-confirm[hidden],.hk-dock-note[hidden]{display:none;}
+.hk-dock-row .hk-dock-pause{margin:0;flex:none;}
+.hk-dock-discard,.hk-dock-finish,.hk-dock-keep{flex:1 1 0;min-width:0;height:44px;padding:0 12px;border-radius:22px;font:700 15px 'Inter',sans-serif;cursor:pointer;}
+.hk-dock-discard{border:1px solid rgba(156,58,37,.4);background:#fff;color:#9C3A25;}
+.hk-dock-discard--sure{border:0;background:#9C3A25;color:#fff;}
+.hk-dock-finish{border:0;background:#3D5445;color:#fff;}
+.hk-dock-keep{border:1.5px solid rgba(46,64,52,.3);background:#fff;color:var(--ink);}
+.hk-dock-confirm p{margin:12px 0 0;font-size:13px;line-height:1.35;color:var(--ink);}
+.td2 #trailMapBox .map-tools>.map-hazard-report-btn[data-hk-label]{width:auto;display:inline-flex;align-items:center;gap:6px;padding:0 12px;}
+.td2 #trailMapBox .map-tools>.map-hazard-report-btn[data-hk-label]::after{content:attr(data-hk-label);position:static;inset:auto;transform:none;width:auto;height:auto;min-width:0;min-height:0;margin:0;line-height:1;font:700 13px/1 'Inter',sans-serif;color:#8F3827;white-space:nowrap;}
 #mapHikePauseSheet{position:absolute;inset:0;z-index:12;display:flex;align-items:flex-end;background:rgba(23,32,26,.38);}
 #mapHikePauseSheet[hidden]{display:none;}
 .hk-pause-card{width:100%;padding:18px 16px max(18px,env(safe-area-inset-bottom));border-radius:18px 18px 0 0;background:#fff;text-align:center;font-family:'Inter',sans-serif;color:var(--ink);}
@@ -1357,6 +1370,9 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2-hero .td-share-pop button,.td2-hero .td-share-pop a{display:flex;align-items:center;min-height:52px;box-sizing:border-box;padding:0 4px;border-radius:0;border-bottom:1px solid #ECE8DC;color:#24302A;font:500 16px 'Inter',sans-serif;}
   .td2-hero .td-share-pop button:hover,.td2-hero .td-share-pop a:hover{background:transparent;}
   .td2-hero .td-share-pop>:last-child{border-bottom:0;}
+  .td2-hero .td-share-pop .td-share-head{display:flex;align-items:center;justify-content:space-between;padding:0 0 6px 4px;}
+  .td2-hero .td-share-pop .td-share-head strong{font:700 17px 'Inter',sans-serif;color:#26352A;}
+  .td2-hero .td-share-pop .td-share-close{flex:none;display:grid;place-items:center;width:44px;min-height:44px;height:44px;padding:0;border:1px solid rgba(46,64,52,.2);border-radius:22px;background:#fff;color:#26352A;font-size:20px;line-height:1;}
 }
 /* ============================================================
    Trail page, 3 Dec redesign.

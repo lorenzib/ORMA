@@ -52,8 +52,21 @@ describe('DATA-03 regional runtime boundaries', () => {
       expect(byRegion[region]).toHaveLength(manifest.regions[region].trailCount);
       expect(byRegion[region].every(trail => trail.region === region)).toBe(true);
     }
-    expect(Object.keys(manifest.trailRegion)).toHaveLength(ids.length);
-    expect(new Set(ids)).toEqual(new Set(canonical.map(trail => trail.id)));
+    expect(Object.keys(manifest.trailRegion)).toHaveLength(canonical.length);
+    expect(new Set(ids)).toEqual(new Set(canonical.filter(trail => !trail.withdrawal).map(trail => trail.id)));
+  });
+
+  test('a withdrawn walk is in no list a reader can search or see on the map', () => {
+    const withdrawn = loadCanonicalTrails().filter(trail => trail.withdrawal).map(trail => trail.id);
+    expect(withdrawn.length).toBeGreaterThan(0);
+    const context = { window: {} };
+    vm.createContext(context);
+    vm.runInContext(fs.readFileSync(path.join(root, 'data/search-index.js'), 'utf8'), context);
+    const searchable = new Set(Array.from(context.window.ORMA_SEARCH_INDEX, row => row[0]));
+    expect(withdrawn.filter(id => searchable.has(id))).toEqual([]);
+    // It has no page, and its old address says the trail is not here.
+    expect(withdrawn.filter(id => !manifest.noPage.includes(id))).toEqual([]);
+    expect(fs.readFileSync(path.join(root, 'trail.js'), 'utf8')).toContain('if(!trail || trail.withdrawal){');
   });
 
   test('each region owns separate trail, water, amenity and dog-route assets', () => {
@@ -73,7 +86,9 @@ describe('DATA-03 regional runtime boundaries', () => {
     for (const region of Object.keys(manifest.regions)) {
       const entry = manifest.regions[region];
       const detailEntries = Object.entries(entry.details || {});
-      expect(detailEntries).toHaveLength(entry.trailCount);
+      // A withdrawn walk keeps its detail file, so there can be more than are listed.
+      expect(detailEntries.map(([trailId]) => trailId).sort())
+        .toEqual(Object.keys(manifest.trailRegion).filter(id => manifest.trailRegion[id] === region).sort());
       detailEntries.forEach(([trailId, file]) => {
         expect(fs.existsSync(path.join(root, file.split('?')[0]))).toBe(true);
         const payload = loadTrailDetailFile(file.split('?')[0]);
@@ -98,7 +113,7 @@ describe('DATA-03 regional runtime boundaries', () => {
       byRegion[region] = byRegion[region] || loadRegionalTrailFile(`data/regions/${region}-trails.js`);
       const listed = byRegion[region].find(trail => trail.id === trailId);
       const [detail] = loadTrailDetailFile(manifest.regions[region].details[trailId].split('?')[0]);
-      for (const payload of [listed, detail]) {
+      for (const payload of detail.withdrawal ? [detail] : [listed, detail]) {
         expect({ id: trailId, name: payload.name }).toEqual({ id: trailId, name: overriddenName(overrides, trailId) });
         const gloss = overriddenGloss(overrides, trailId);
         if (gloss) expect(payload.nameGloss).toBe(gloss);
