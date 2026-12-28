@@ -17,5 +17,5 @@ module.exports = {
   'swiss-pufel-from-wilerallmi': newLine('In the Justistal wildlife area and on grazed pasture, all year: Bern law.', 'Nell’area faunistica Justistal e sui pascoli con bestiame, tutto l’anno: legge del Canton Berna.'),
   'swiss-obstaldenegg-from-hasle': C('along-forest-from-1-april-31-july-lucerne-law'),
   'swiss-hasli-from-rickenbach': newLine('On public paths and in the Mythen federal reserve, all year: Schwyz and federal law.', 'Sui sentieri pubblici e nella bandita federale Mythen, tutto l’anno: legge del Canton Svitto e legge federale.'),
-  'swiss-safierberg-from-turrahus': C('none'), 'swiss-zinols-from-alvaneu': C('none'),
+  'swiss-safierberg-from-turrahus': C('none'),
 };

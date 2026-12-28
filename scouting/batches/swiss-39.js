@@ -1,5 +1,5 @@
 'use strict';
-// Swiss batch of train 23: 24 signposted walks in the canton of Bern and 15 joined official sections, built as one batch.
+// Swiss batch of train 23: 24 signposted walks in the canton of Bern and 14 joined official sections, built as one batch.
 const bern = require('./swiss-bern/spec'), joined = require('./swiss-joined/spec');
 const walks = [...bern.walks, ...joined.walks];
 const own = new Set(bern.walks.map(w => w.id));
