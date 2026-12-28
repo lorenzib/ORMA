@@ -11,5 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Rossiglione. Path 124 starts here: look for its waymark, an empty yellow circle with a horizontal bar through it.": "Parti da Rossiglione. Il sentiero 124 parte da qui: cerca il suo segnavia, un cerchio giallo vuoto barrato orizzontalmente.",
   "Follow the waymarks of path 124 to Cascina Veirera. Come back the same way.": "Segui i segnavia del sentiero 124 fino alla Cascina Veirera. Torna per la stessa via.",
   "Path 124 waymarks from Rossiglione; Cascina Veirera; back the same way.": "Segnavia del sentiero 124 da Rossiglione; Cascina Veirera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "A church and tall houses above a river, with wooded hills behind": "Una chiesa e case alte sopra un torrente, con colline boscose dietro",
+  "The Stura river at Rossiglione": "Il torrente Stura a Rossiglione"
 });

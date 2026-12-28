@@ -12,5 +12,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Casetti (Boccioleto), at about 682 m. The red and white signs for waymarked path 371 start here.": "Parti da Casetti (Boccioleto), a circa 682 m. Qui partono i segnavia bianco-rossi del sentiero 371.",
   "Follow the signs for waymarked path 371 past Oratorio di San Marco, San Matteo, Maria Ausiliatrice and Alpe Roccolo to Cà d'Marco. Come back the same way.": "Segui i segnavia del sentiero 371 passando per Oratorio di San Marco, San Matteo, Maria Ausiliatrice e Alpe Roccolo fino a Cà d'Marco. Torna per la stessa via.",
   "Waymarked path 371 signs at Casetti; Oratorio di San Marco; San Matteo; Maria Ausiliatrice; Alpe Roccolo; Cà d'Marco; back the same way.": "Segnavia del sentiero 371 a Casetti; Oratorio di San Marco; San Matteo; Maria Ausiliatrice; Alpe Roccolo; Cà d'Marco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "A small stone-roofed chapel and a palm tree beside a gravel lane, with wooded mountains behind": "Una piccola cappella con il tetto in pietra e una palma accanto a una stradina di ghiaia, con montagne boscose dietro",
+  "The Madonna di Loreto chapel at Boccioleto, near the walk": "La cappella della Madonna di Loreto a Boccioleto, vicino al percorso"
 });

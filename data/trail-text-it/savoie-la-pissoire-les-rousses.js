@@ -11,5 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at La Pissoire (Attignat-Oncin), at about 883 m. The yellow waymarks for the waymarked path start here.": "Parti da La Pissoire (Attignat-Oncin), a circa 883 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Rousses. The path climbs about 70 m to Les Rousses, at about 953 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Rousses. Si sale di circa 70 m fino a Les Rousses, a circa 953 m. Torna per la stessa via.",
   "The waymarked path signs at La Pissoire; Les Rousses; back the same way.": "Segnavia del sentiero segnato a La Pissoire; Les Rousses; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "A thin waterfall dropping down a rock face between trees": "Una cascata sottile che scende da una parete rocciosa tra gli alberi",
+  "A waterfall near the walk": "Una cascata vicino al percorso"
 });

@@ -4708,17 +4708,23 @@
     },
     {
       "id": "apennines-appecano-sella-di-appecano-679",
-      "approvedReviewId": "orma-route-map-apennines-appecano-sella-di-appecano-679",
-      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "approvedReviewId": "commons-apennines-appecano-sella-di-appecano-679-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/apennines-appecano-sella-di-appecano-679-route-map.jpg",
-        "heroImage": "images/trails/apennines-appecano-sella-di-appecano-679-route-map.jpg",
-        "imageAlt": "Route map of Sella di Appecano from Appecano: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/apennines-appecano-sella-di-appecano-679-appecanoterni.jpg",
+        "heroImage": "images/trails/apennines-appecano-sella-di-appecano-679-appecanoterni.jpg",
+        "imageAlt": "Stone houses at the foot of a tall wooded hill",
+        "imageCredit": "Appecano and its wooded hill",
+        "imageCreditText": "Appecano and its wooded hill by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:AppecanoTerni1.jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Appecano",
+          "metresFromLine": 12
+        }
       }
     },
     {
@@ -8348,32 +8354,44 @@
     },
     {
       "id": "apennines-vasciano-croce-di-san-valentino-637",
-      "approvedReviewId": "orma-route-map-apennines-vasciano-croce-di-san-valentino-637",
-      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "approvedReviewId": "commons-apennines-vasciano-croce-di-san-valentino-637-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/apennines-vasciano-croce-di-san-valentino-637-route-map.jpg",
-        "heroImage": "images/trails/apennines-vasciano-croce-di-san-valentino-637-route-map.jpg",
-        "imageAlt": "Route map of Croce di San Valentino from Vasciano: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/apennines-vasciano-croce-di-san-valentino-637-vascianostroncone.jpg",
+        "heroImage": "images/trails/apennines-vasciano-croce-di-san-valentino-637-vascianostroncone.jpg",
+        "imageAlt": "A stone village with a bell tower on a wooded hillside",
+        "imageCredit": "Vasciano",
+        "imageCreditText": "Vasciano by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:VascianoStroncone2.jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Vasciano",
+          "metresFromLine": 41
+        }
       }
     },
     {
       "id": "apennines-vasciano-monumento-ai-caduti-partigiani-638",
-      "approvedReviewId": "orma-route-map-apennines-vasciano-monumento-ai-caduti-partigiani-638",
-      "approvedAt": "2026-12-24T18:00:00.000Z",
+      "approvedReviewId": "commons-apennines-vasciano-monumento-ai-caduti-partigiani-638-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/apennines-vasciano-monumento-ai-caduti-partigiani-638-route-map.jpg",
-        "heroImage": "images/trails/apennines-vasciano-monumento-ai-caduti-partigiani-638-route-map.jpg",
-        "imageAlt": "Route map of Monumento ai Caduti Partigiani from Vasciano: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/apennines-vasciano-monumento-ai-caduti-partigiani-638-vascianocastello.jpg",
+        "heroImage": "images/trails/apennines-vasciano-monumento-ai-caduti-partigiani-638-vascianocastello.jpg",
+        "imageAlt": "Ruined castle walls on a grassy mound below a wooded hill",
+        "imageCredit": "The ruined castle of Vasciano, near the walk",
+        "imageCreditText": "The ruined castle of Vasciano, near the walk by LigaDue",
+        "imageCreator": "LigaDue",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:VascianoCastello01.jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Vasciano",
+          "metresFromLine": 28
+        }
       }
     },
     {
@@ -25713,17 +25731,19 @@
     },
     {
       "id": "isere-les-monts-le-cuchet",
-      "approvedReviewId": "orma-route-map-isere-les-monts-le-cuchet",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "approvedReviewId": "commons-isere-les-monts-le-cuchet-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/isere-les-monts-le-cuchet-route-map.jpg",
-        "heroImage": "images/trails/isere-les-monts-le-cuchet-route-map.jpg",
-        "imageAlt": "Route map of Le Cuchet from Les Monts: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/isere-les-monts-le-cuchet-la-riviere-le-versoud.jpg",
+        "heroImage": "images/trails/isere-les-monts-le-cuchet-la-riviere-le-versoud.jpg",
+        "imageAlt": "A fast stream between mossy rocks in a green wood",
+        "imageCredit": "A stream near Le Versoud, near the walk",
+        "imageCreditText": "A stream near Le Versoud, near the walk by Binnette",
+        "imageCreator": "Binnette",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:La_Rivi%C3%A8re_-_Le_Versoud.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -25821,17 +25841,19 @@
     },
     {
       "id": "isere-les-riperts-au-fontaniou",
-      "approvedReviewId": "orma-route-map-isere-les-riperts-au-fontaniou",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "approvedReviewId": "commons-isere-les-riperts-au-fontaniou-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/isere-les-riperts-au-fontaniou-route-map.jpg",
-        "heroImage": "images/trails/isere-les-riperts-au-fontaniou-route-map.jpg",
-        "imageAlt": "Route map of Au Fontaniou from Les Riperts: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/isere-les-riperts-au-fontaniou-viaduc-de-l-orbanne.jpg",
+        "heroImage": "images/trails/isere-les-riperts-au-fontaniou-viaduc-de-l-orbanne.jpg",
+        "imageAlt": "A stone railway viaduct in wooded hills, with a flat-topped rock peak above",
+        "imageCredit": "The Orbanne viaduct and Mont Aiguille, near the walk",
+        "imageCreditText": "The Orbanne viaduct and Mont Aiguille, near the walk by Jvillafruela",
+        "imageCreator": "Jvillafruela",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Viaduc_de_l%27Orbanne_2014-08-16.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -29186,17 +29208,23 @@
     },
     {
       "id": "liguria-osm-cascina-veirera-rossiglione",
-      "approvedReviewId": "orma-route-map-liguria-osm-cascina-veirera-rossiglione",
-      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "approvedReviewId": "commons-liguria-osm-cascina-veirera-rossiglione-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/liguria-osm-cascina-veirera-rossiglione-route-map.jpg",
-        "heroImage": "images/trails/liguria-osm-cascina-veirera-rossiglione-route-map.jpg",
-        "imageAlt": "Route map of Rossiglione to Cascina Veirera: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/liguria-osm-cascina-veirera-rossiglione-stura-river-in-rossiglione-nostra-sign.jpg",
+        "heroImage": "images/trails/liguria-osm-cascina-veirera-rossiglione-stura-river-in-rossiglione-nostra-sign.jpg",
+        "imageAlt": "A church and tall houses above a river, with wooded hills behind",
+        "imageCredit": "The Stura river at Rossiglione",
+        "imageCreditText": "The Stura river at Rossiglione by Андрей Романенко",
+        "imageCreator": "Андрей Романенко",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Stura_River_in_Rossiglione,_Nostra_Signora_Assunta_church_and_suspension_bridge.jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Nostra Signora Assunta",
+          "metresFromLine": 300
+        }
       }
     },
     {
@@ -40441,17 +40469,23 @@
     },
     {
       "id": "lombardy-ponna-superiore-bolla-del-tellero",
-      "approvedReviewId": "orma-route-map-lombardy-ponna-superiore-bolla-del-tellero",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-ponna-superiore-bolla-del-tellero-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-ponna-superiore-bolla-del-tellero-route-map.jpg",
-        "heroImage": "images/trails/lombardy-ponna-superiore-bolla-del-tellero-route-map.jpg",
-        "imageAlt": "Route map of Bolla del Tellero from Ponna Superiore: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-ponna-superiore-bolla-del-tellero-ponna-superiore.jpg",
+        "heroImage": "images/trails/lombardy-ponna-superiore-bolla-del-tellero-ponna-superiore.jpg",
+        "imageAlt": "A lone tree on a grassy ridge, with a village on a wooded slope and mountains behind",
+        "imageCredit": "Ponna seen from Monte Sertore",
+        "imageCreditText": "Ponna seen from Monte Sertore by Maurizio Moro5153",
+        "imageCreator": "Maurizio Moro5153",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ponna_Superiore.jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Ponna Superiore",
+          "metresFromLine": 11
+        }
       }
     },
     {
@@ -52026,17 +52060,23 @@
     },
     {
       "id": "piedmont-botta-santuario-di-valmala",
-      "approvedReviewId": "orma-route-map-piedmont-botta-santuario-di-valmala",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-botta-santuario-di-valmala-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-botta-santuario-di-valmala-route-map.jpg",
-        "heroImage": "images/trails/piedmont-botta-santuario-di-valmala-route-map.jpg",
-        "imageAlt": "Route map of Santuario di Valmala from Botta: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-botta-santuario-di-valmala-santuario-di-valmala.jpg",
+        "heroImage": "images/trails/piedmont-botta-santuario-di-valmala-santuario-di-valmala.jpg",
+        "imageAlt": "A large sanctuary on a snowy slope beside bare woods",
+        "imageCredit": "The Santuario di Valmala in winter",
+        "imageCreditText": "The Santuario di Valmala in winter by F Ceragioli",
+        "imageCreator": "F Ceragioli",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Santuario_di_valmala.jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Santuario di Valmala",
+          "metresFromLine": 54
+        }
       }
     },
     {
@@ -53420,17 +53460,19 @@
     },
     {
       "id": "piedmont-casetti-ca-d-marco",
-      "approvedReviewId": "orma-route-map-piedmont-casetti-ca-d-marco",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-casetti-ca-d-marco-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-casetti-ca-d-marco-route-map.jpg",
-        "heroImage": "images/trails/piedmont-casetti-ca-d-marco-route-map.jpg",
-        "imageAlt": "Route map of Cà d'Marco from Casetti: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-casetti-ca-d-marco-boccioleto-chiesa-della-madonna-di-lor.jpg",
+        "heroImage": "images/trails/piedmont-casetti-ca-d-marco-boccioleto-chiesa-della-madonna-di-lor.jpg",
+        "imageAlt": "A small stone-roofed chapel and a palm tree beside a gravel lane, with wooded mountains behind",
+        "imageCredit": "The Madonna di Loreto chapel at Boccioleto, near the walk",
+        "imageCreditText": "The Madonna di Loreto chapel at Boccioleto, near the walk by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Boccioleto_Chiesa_della_Madonna_di_Loreto_03.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -60627,17 +60669,19 @@
     },
     {
       "id": "piedmont-prali-fontane",
-      "approvedReviewId": "orma-route-map-piedmont-prali-fontane",
-      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-prali-fontane-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-prali-fontane-route-map.jpg",
-        "heroImage": "images/trails/piedmont-prali-fontane-route-map.jpg",
-        "imageAlt": "Route map of Fontane from Prali: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-prali-fontane-dicembre-panoramio.jpg",
+        "heroImage": "images/trails/piedmont-prali-fontane-dicembre-panoramio.jpg",
+        "imageAlt": "Spruce trees heavy with snow below a rocky mountainside",
+        "imageCredit": "Snowy spruces at Prali, near the walk",
+        "imageCreditText": "Snowy spruces at Prali, near the walk by luigi27111967",
+        "imageCreator": "luigi27111967",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dicembre_08_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -73697,17 +73741,19 @@
     },
     {
       "id": "savoie-calypso-la-conduite-forcee",
-      "approvedReviewId": "orma-route-map-savoie-calypso-la-conduite-forcee",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "approvedReviewId": "commons-savoie-calypso-la-conduite-forcee-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/savoie-calypso-la-conduite-forcee-route-map.jpg",
-        "heroImage": "images/trails/savoie-calypso-la-conduite-forcee-route-map.jpg",
-        "imageAlt": "Route map of La Conduite Forcée from Calypso: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/savoie-calypso-la-conduite-forcee-extremite-sud-pas-du-roc-et-fort-du-te.jpg",
+        "heroImage": "images/trails/savoie-calypso-la-conduite-forcee-extremite-sud-pas-du-roc-et-fort-du-te.jpg",
+        "imageAlt": "A steep, pointed mountain behind a dry grassy ridge",
+        "imageCredit": "The Télégraphe mountain seen from Pas du Roc, near the walk",
+        "imageCreditText": "The Télégraphe mountain seen from Pas du Roc, near the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Extr%C3%A9mit%C3%A9_Sud_Pas-du-Roc_et_Fort_du_T%C3%A9l%C3%A9graphe_(avril_2026).JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -73727,17 +73773,23 @@
     },
     {
       "id": "savoie-celliers-dessus-sous-les-charmettes",
-      "approvedReviewId": "orma-route-map-savoie-celliers-dessus-sous-les-charmettes",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "approvedReviewId": "commons-savoie-celliers-dessus-sous-les-charmettes-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/savoie-celliers-dessus-sous-les-charmettes-route-map.jpg",
-        "heroImage": "images/trails/savoie-celliers-dessus-sous-les-charmettes-route-map.jpg",
-        "imageAlt": "Route map of Sous les Charmettes from Celliers Dessus: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/savoie-celliers-dessus-sous-les-charmettes-hameau-de-celliers-dessus.jpg",
+        "heroImage": "images/trails/savoie-celliers-dessus-sous-les-charmettes-hameau-de-celliers-dessus.jpg",
+        "imageAlt": "A cluster of houses on a green mountainside above a wood",
+        "imageCredit": "The hamlet of Celliers Dessus",
+        "imageCreditText": "The hamlet of Celliers Dessus by CHABERT Louis",
+        "imageCreator": "CHABERT Louis",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hameau_de_Celliers_Dessus.jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Celliers Dessus",
+          "metresFromLine": 322
+        }
       }
     },
     {
@@ -74735,17 +74787,19 @@
     },
     {
       "id": "savoie-la-pissoire-les-rousses",
-      "approvedReviewId": "orma-route-map-savoie-la-pissoire-les-rousses",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "approvedReviewId": "commons-savoie-la-pissoire-les-rousses-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/savoie-la-pissoire-les-rousses-route-map.jpg",
-        "heroImage": "images/trails/savoie-la-pissoire-les-rousses-route-map.jpg",
-        "imageAlt": "Route map of Les Rousses from La Pissoire: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/savoie-la-pissoire-les-rousses-waterfall-panoramio.jpg",
+        "heroImage": "images/trails/savoie-la-pissoire-les-rousses-waterfall-panoramio.jpg",
+        "imageAlt": "A thin waterfall dropping down a rock face between trees",
+        "imageCredit": "A waterfall near the walk",
+        "imageCreditText": "A waterfall near the walk by Orit Kislev",
+        "imageCreator": "Orit Kislev",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Waterfall_-_panoramio_(81).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -75648,17 +75702,19 @@
     },
     {
       "id": "savoie-les-chapelles-les-batteries",
-      "approvedReviewId": "orma-route-map-savoie-les-chapelles-les-batteries",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "approvedReviewId": "commons-savoie-les-chapelles-les-batteries-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/savoie-les-chapelles-les-batteries-route-map.jpg",
-        "heroImage": "images/trails/savoie-les-chapelles-les-batteries-route-map.jpg",
-        "imageAlt": "Route map of Les Batteries from Les Chapelles: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/savoie-les-chapelles-les-batteries-venthon-depuis-pallud-en-debut-d-apres.jpg",
+        "heroImage": "images/trails/savoie-les-chapelles-les-batteries-venthon-depuis-pallud-en-debut-d-apres.jpg",
+        "imageAlt": "A meadow and trees, with a village below a wooded mountain",
+        "imageCredit": "Venthon seen from Pallud, near the walk",
+        "imageCreditText": "Venthon seen from Pallud, near the walk by Florian Pépellin",
+        "imageCreator": "Florian Pépellin",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Venthon_depuis_Pallud_en_d%C3%A9but_d%27apr%C3%A8s-midi_(juin_2026).JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -76048,17 +76104,23 @@
     },
     {
       "id": "savoie-les-pieux-les-praz",
-      "approvedReviewId": "orma-route-map-savoie-les-pieux-les-praz",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "approvedReviewId": "commons-savoie-les-pieux-les-praz-on-route",
+      "approvedAt": "2026-12-28T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/savoie-les-pieux-les-praz-route-map.jpg",
-        "heroImage": "images/trails/savoie-les-pieux-les-praz-route-map.jpg",
-        "imageAlt": "Route map of Les Praz from Les Pieux: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/savoie-les-pieux-les-praz-crest-voland-sommet-tete-du-torraz.jpg",
+        "heroImage": "images/trails/savoie-les-pieux-les-praz-crest-voland-sommet-tete-du-torraz.jpg",
+        "imageAlt": "A village on green slopes below wooded mountains, with snowy peaks behind",
+        "imageCredit": "Crest-Voland seen from the Tête du Torraz",
+        "imageCreditText": "Crest-Voland seen from the Tête du Torraz by Guilhem Vellut",
+        "imageCreator": "Guilhem Vellut",
+        "imageLicence": "CC BY 2.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Crest-Voland_@_Sommet_@_T%C3%AAte_du_Torraz_(51295056285).jpg",
+        "imageSourceType": "licensed-source",
+        "imageSubjectPlace": {
+          "name": "Crest-Voland",
+          "metresFromLine": 290
+        }
       }
     },
     {

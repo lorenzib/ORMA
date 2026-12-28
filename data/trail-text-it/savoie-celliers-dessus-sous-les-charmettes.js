@@ -11,5 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Celliers Dessus (La Léchère), at about 1,333 m. The yellow waymarks for the waymarked path start here.": "Parti da Celliers Dessus (La Léchère), a circa 1.333 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Sous les Charmettes. The path climbs about 150 m to Sous les Charmettes, at about 1,482 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Sous les Charmettes. Si sale di circa 150 m fino a Sous les Charmettes, a circa 1.482 m. Torna per la stessa via.",
   "The waymarked path signs at Celliers Dessus; Sous les Charmettes; back the same way.": "Segnavia del sentiero segnato a Celliers Dessus; Sous les Charmettes; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "A cluster of houses on a green mountainside above a wood": "Un gruppo di case su un versante verde sopra un bosco",
+  "The hamlet of Celliers Dessus": "La borgata di Celliers Dessus"
 });

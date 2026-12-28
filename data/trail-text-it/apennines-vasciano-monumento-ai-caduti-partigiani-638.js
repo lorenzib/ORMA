@@ -11,5 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Vasciano (Stroncone), at about 438 m. The red and white signs for CAI path 638 start here.": "Parti da Vasciano (Stroncone), a circa 438 m. Qui partono i segnavia bianco-rossi del sentiero CAI 638.",
   "Follow the signs for CAI path 638 to Monumento ai Caduti Partigiani. Come back the same way.": "Segui i segnavia del sentiero CAI 638 fino a Monumento ai Caduti Partigiani. Torna per la stessa via.",
   "CAI path 638 signs at Vasciano; Monumento ai Caduti Partigiani; back the same way.": "Segnavia del sentiero CAI 638 a Vasciano; Monumento ai Caduti Partigiani; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Ruined castle walls on a grassy mound below a wooded hill": "Mura di un castello in rovina su un’altura erbosa, sotto una collina boscosa",
+  "The ruined castle of Vasciano, near the walk": "I ruderi del castello di Vasciano, vicino al percorso"
 });

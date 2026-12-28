@@ -13,5 +13,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Prali, at about 1,449 m. The red and white signs for waymarked path 224 start here.": "Parti da Prali, a circa 1.449 m. Qui partono i segnavia bianco-rossi del sentiero 224.",
   "Follow the signs for waymarked path 224 past San Giovanni Battista, Prali Villa / la Vielo and Fontane to Fontane. Come back the same way.": "Segui i segnavia del sentiero 224 passando per San Giovanni Battista, Prali Villa e Fontane fino a Fontane. Torna per la stessa via.",
   "Waymarked path 224 signs at Prali; San Giovanni Battista; Prali Villa / la Vielo; Fontane; Fontane; back the same way.": "Segnavia del sentiero 224 a Prali; San Giovanni Battista; Prali Villa; Fontane; Fontane; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Spruce trees heavy with snow below a rocky mountainside": "Abeti carichi di neve sotto un versante roccioso",
+  "Snowy spruces at Prali, near the walk": "Abeti innevati a Prali, vicino al percorso"
 });
