@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { loadTrails, readTable } = require('./scripts/trail-text-it.js');
 const { gradesOnly, storedPlain, plainTable, plainFor, sourceMark } = require('./scripts/plain-wording.js');
+const { source } = require('./scripts/plain-source.js');
 const { problems } = require('./scripts/check-trail-wording.js');
 
 // docs/editorial/trail-wording.md. The plain words are only ever shown; the
@@ -47,6 +48,25 @@ describe('plain trail wording', () => {
       const it = readTable(trail.id);
       for(const line of Object.keys(table.en)) for(const [from, to, dog] of [[line, table.en[line], /\blead\b|\bmuzzle/i], [it[line], table.it[line], /guinzaglio|museruola/i]])
         if(/\bT[1-6]\b/.test(to) || digits(from) !== digits(to) || dog.test(from) !== dog.test(to)) wrong.push(`${trail.id}: ${from} => ${to}`);
+    }
+    expect(wrong).toEqual([]);
+  });
+
+  // "as the board warns" and "SAT path 602" lose their source, never the rule.
+  test('a line that loses its source keeps every figure and any lead or muzzle', () => {
+    const digits = text => (text.replace(/\bT\d\+?/g, '').match(/\d+/g) || []).join(' ');
+    // The length of a gap in the drawn line, which is no fact about the walk.
+    const known = ['traversella-le-miniere'];
+    const wrong = [];
+    for(const trail of trails.values()){
+      if(!trail.about) continue;
+      const it = readTable(trail.id);
+      const lines = [(trail.routeNumberGuidance || {}).start, (trail.routeNumberGuidance || {}).sequence, ...[trail.about.rows, trail.about.dog, trail.walkSteps, trail.surfaceHazards].flatMap(list => (list || []).map(x => (typeof x === 'string' ? x : x.text)))];
+      for(const line of lines){
+        const pair = source(line, it[line]);
+        if(pair) for(const [from, to, dog] of [[line, pair[0], /\blead\b|\bmuzzle/i], [it[line], pair[1], /guinzaglio|museruola/i]])
+          if((digits(from) !== digits(to) && !known.includes(trail.id)) || dog.test(from) !== dog.test(to) || /[,;:] ?[,;:.]|\.\.| {2}/.test(to)) wrong.push(`${trail.id}: ${from} => ${to}`);
+      }
     }
     expect(wrong).toEqual([]);
   });

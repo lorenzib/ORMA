@@ -514,13 +514,26 @@ function sourceMark(trail){
 
 // A walk nobody has rewritten yet keeps its sentences, with the hiking grades
 // said in words. A sentence that cannot be turned in both languages stays.
+// "Start in the centre of Vigo, the tourist board's start." -> who named it is not news.
+const KEEPER = '(?:tourist |local |official |park |province |department )*(?:board|office|sheet|page|portal|park|authority|association|department|register|route description|guide|consortium|commune)';
+const START_EN = [new RegExp(`[,;] the ${KEEPER}[’']s (?:own )?(?:start(?: and finish)?|point for the route)(?=[.,;:])`, 'g'), new RegExp(`[,;] the start the ${KEEPER} (?:gives|publishes|names|lists)(?=[.,;])`, 'g'), new RegExp(`, (?:where|as) the ${KEEPER} (?:starts the walk|says|gives)(?=[.,;:])`, 'g')];
+const START_IT = [/[,;:] (?:è )?(?:la )?(?:punto di )?partenza (?:e (?:l[’'])?arrivo )?(?:ufficiale|(?:indicata |pubblicata |scelta )?d(?:al|alla|all[’']|el|ella|ell[’'])\s?(?:pagina|portale|scheda|ente|ufficio|parco|sito|APT|consorzio|catasto|associazione|dipartimento|provincia|autorità|guida|comune)(?: (?:ufficiale|turistico|turistica|del turismo|del parco|provinciale|locale|di soggiorno))*)(?=[.,;:])/gi, /, (?:dove|come) (?:l[’']|il |la )(?:ente|portale|scheda|APT|ufficio)(?: (?:turistico|ufficiale|del turismo))? (?:fa partire (?:l[’']escursione|il percorso|la camminata|la passeggiata|il giro)|indica|dice)(?=[.,;])/gi, /, come (?:indica|consiglia|dice) (?:l[’']|il |la )(?:ente|portale|scheda|APT|ufficio)(?: (?:turistico|ufficiale|del turismo|del percorso))*(?=[.,;:])/gi, /, partenza e arrivo indicati d(?:all[’']|al |alla )(?:ente turistico|scheda ufficiale|ente|portale)(?=[.,;])/gi];
+function plainStart(en, it){
+  const cut = (text, rows) => rows.reduce((x, re) => x.replace(re, ''), text);
+  const a = cut(en || '', START_EN), b = cut(it || '', START_IT);
+  return a !== en && b !== it && !/\b[Tt]he (?:tourist )?board\b|register/.test(a) && !/l[’']ente|la scheda|il portale/i.test(b) ? [a, b] : null;
+}
+
 function gradesOnly(trail){
   const { say, GRADE } = require('./plain-grade.js');
   const about = trail.about || {}, text = x => (typeof x === 'string' ? x : x && x.text);
   const lines = [about.summary, ...(about.rows || []).map(text), ...(about.dog || []).map(text), ...(trail.walkSteps || []).map(text), ...(trail.surfaceHazards || [])]
     .filter(line => typeof line === 'string' && GRADE.test(line));
-  if(!lines.length) return null;
+  const start = String((trail.routeNumberGuidance || {}).start || ''), named = START_EN.some(re => start.search(re) >= 0);
+  if(!lines.length && !named) return null;
   const itTable = require('./trail-text-it.js').readTable(trail.id), table = { en: {}, it: {} };
+  const begin = named && plainStart(start, itTable[start]);
+  if(begin){ table.en[start] = begin[0]; table.it[start] = begin[1]; }
   for(const line of lines){
     const pair = hazard(line) || [say(line, 'en'), itTable[line] && say(itTable[line], 'it')];
     if(pair[0] && pair[1]){ table.en[line] = pair[0]; table.it[line] = pair[1]; }
@@ -530,7 +543,25 @@ function gradesOnly(trail){
 
 // What the pages look up: the record's own sentence -> the words shown for it.
 // The start has a line of its own on every page, so the directions leave it out.
+// Takes "as the board warns", "SAT path 602" and the like out of the lines a page
+// with an About card shows, on top of whatever the table already changes.
 function plainTable(trail, all = storedPlain()){
+  const table = wordingTable(trail, all);
+  if(!trail.about) return table;
+  const { source } = require('./plain-source.js');
+  const text = x => (typeof x === 'string' ? x : x && x.text), out = table || { en: {}, it: {} };
+  const { about } = trail, guide = trail.routeNumberGuidance || {};
+  const itTable = require('./trail-text-it.js').readTable(trail.id);
+  for(const line of [guide.start, guide.sequence, ...[about.rows, about.dog, trail.walkSteps, trail.surfaceHazards].flatMap(list => (list || []).map(text))]){
+    if(typeof line !== 'string' || !line) continue;
+    const pair = source(out.en[line] ?? line, out.it[line] ?? itTable[line]);
+    if(pair){ out.en[line] = pair[0]; out.it[line] = pair[1]; }
+    // A line that opened with "T2" now opens with the next word.
+    if(/^\p{Lu}/u.test(line) && out.en[line]) out.en[line] = out.en[line].replace(/^\p{Ll}/u, c => c.toUpperCase());
+  }
+  return Object.keys(out.en).length ? out : table;
+}
+function wordingTable(trail, all){
   const plain = all[trail.id];
   if(!plain) return gradesOnly(trail);
   const guide = trail.routeNumberGuidance || {};
@@ -589,5 +620,5 @@ function main(args){
   if(args.includes('--write')) fs.writeFileSync(path.join(OUT, `${region}.json`), `${JSON.stringify(out, null, 1)}\n`);
 }
 
-module.exports = { plainFree, leftover, GRADES, gradesOnly, plainFor, plainTable, storedPlain, sourceMark, hazard, SHARES, fold, regionOf, OUT };
+module.exports = { plainStart, plainFree, leftover, GRADES, gradesOnly, plainFor, plainTable, storedPlain, sourceMark, hazard, SHARES, fold, regionOf, OUT };
 if(require.main === module) main(process.argv.slice(2));
