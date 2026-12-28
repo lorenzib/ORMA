@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 270 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 270 m): lì tieni il cane al guinzaglio corto",
   "Path and forest track": "Sentiero e strada forestale",
   "Sant’Andrea di Compito, where path 132 starts": "Sant’Andrea di Compito, dove parte il sentiero 132",
-  "Route map of Sant’Andrea di Compito to Castagnone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sant’Andrea di Compito a Castagnone: il tracciato e la salita, disegnati da ORMA",
+  "A village with a square bell tower above olive trees, below a wooded slope": "Un paese con un campanile quadrato sopra gli ulivi, sotto un versante boscoso",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Sant’Andrea di Compito. Path 132 starts here: follow its red and white waymarks.": "Parti da Sant’Andrea di Compito. Il sentiero 132 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 132 to Castagnone. Come back the same way.": "Segui i segnavia del sentiero 132 fino a Castagnone. Torna per la stessa via.",
   "Path 132 waymarks from Sant’Andrea di Compito; Castagnone; back the same way.": "Segnavia del sentiero 132 da Sant’Andrea di Compito; Castagnone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sant’Andrea di Compito, near the walk": "Sant’Andrea di Compito, vicino al percorso"
 });

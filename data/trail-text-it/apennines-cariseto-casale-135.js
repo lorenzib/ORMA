@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cariseto, Cerignale, where waymarked path 135 starts": "Cariseto, Cerignale, dove parte il sentiero 135",
-  "Route map of Casale from Cariseto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cariseto a Casale: il tracciato e la salita, disegnati da ORMA",
+  "Castle ruins on a rocky hill above a few houses, with wooded mountains behind": "Ruderi di un castello su un’altura rocciosa sopra alcune case, con montagne boscose dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cariseto (Cerignale), at about 980 m. The red and white signs for waymarked path 135 start here.": "Parti da Cariseto (Cerignale), a circa 980 m. Qui partono i segnavia bianco-rossi del sentiero 135.",
   "Follow the signs for waymarked path 135 to Casale. Come back the same way.": "Segui i segnavia del sentiero 135 fino a Casale. Torna per la stessa via.",
   "Waymarked path 135 signs at Cariseto; Casale; back the same way.": "Segnavia del sentiero 135 a Cariseto; Casale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cariseto and its ruined castle, near the walk": "Cariseto e il suo castello in rovina, vicino al percorso"
 });

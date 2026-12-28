@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "San Quirico di Vernio, where path 458 starts": "San Quirico di Vernio, dove parte il sentiero 458",
-  "Route map of San Quirico di Vernio to Poggio di Mezzana: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Quirico di Vernio al Poggio di Mezzana: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of stone houses among dense green woods": "Un gruppo di case di pietra tra fitti boschi verdi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Quirico di Vernio. Path 458 starts here: follow its red and white waymarks.": "Parti da San Quirico di Vernio. Il sentiero 458 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 458 to Poggio di Mezzana. Come back the same way.": "Segui i segnavia del sentiero 458 fino al Poggio di Mezzana. Torna per la stessa via.",
   "Path 458 waymarks from San Quirico di Vernio; Poggio di Mezzana; back the same way.": "Segnavia del sentiero 458 da San Quirico di Vernio; Poggio di Mezzana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Casigno seen from Rocca di Vernio, near the walk": "Casigno vista dalla Rocca di Vernio, vicino al percorso"
 });

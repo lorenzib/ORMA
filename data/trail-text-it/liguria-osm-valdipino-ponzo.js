@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 30 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 30 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Valdipino, where path 561C starts": "Valdipino, dove parte il sentiero 561C",
-  "Route map of Valdipino to Ponzò: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valdipino a Ponzò: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of old houses on a wooded hilltop": "Un gruppo di vecchie case in cima a una collina boscosa",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Valdipino. Path 561C starts here. It is not waymarked: follow the line on the map.": "Parti da Valdipino. Il sentiero 561C parte da qui. Non è segnalato: segui la linea sulla mappa.",
   "Follow path 561C on the map to Ponzò. Come back the same way.": "Segui sulla mappa il sentiero 561C fino a Ponzò. Torna per la stessa via.",
   "Path 561C from Valdipino; Ponzò; back the same way.": "Sentiero 561C da Valdipino; Ponzò; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ponzò, near the walk": "Ponzò, vicino al percorso"
 });

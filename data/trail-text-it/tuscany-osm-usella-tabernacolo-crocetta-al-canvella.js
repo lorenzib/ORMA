@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Usella, where path 416B starts": "Usella, dove parte il sentiero 416B",
-  "Route map of Usella to Tabernacolo Crocetta al Canvella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Usella a Tabernacolo Crocetta al Canvella: il tracciato e la salita, disegnati da ORMA",
+  "A dirt lane leading up to stone houses past a small roadside shrine": "Una stradina sterrata che sale verso case di pietra passando accanto a una piccola edicola",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Usella. Path 416B starts here: follow its red and white waymarks.": "Parti da Usella. Il sentiero 416B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 416B to Tabernacolo Crocetta al Canvella. Come back the same way.": "Segui i segnavia del sentiero 416B fino a Tabernacolo Crocetta al Canvella. Torna per la stessa via.",
   "Path 416B waymarks from Usella; Tabernacolo Crocetta al Canvella; back the same way.": "Segnavia del sentiero 416B da Usella; Tabernacolo Crocetta al Canvella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Codilupo, near the walk": "Codilupo, vicino al percorso"
 });

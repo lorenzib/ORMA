@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Buti, where path 146 starts": "Buti, dove parte il sentiero 146",
-  "Route map of Buti to Prato a Giovo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Buti al Prato a Giovo: il tracciato e la salita, disegnati da ORMA",
+  "A village in a valley between rounded wooded hills": "Un paese in una valle tra colline boscose e arrotondate",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Buti. Path 146 starts here: follow its red and white waymarks.": "Parti da Buti. Il sentiero 146 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 146 to Prato a Giovo. Come back the same way.": "Segui i segnavia del sentiero 146 fino al Prato a Giovo. Torna per la stessa via.",
   "Path 146 waymarks from Buti; Prato a Giovo; back the same way.": "Segnavia del sentiero 146 da Buti; Prato a Giovo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Buti, near the walk": "Buti, vicino al percorso"
 });

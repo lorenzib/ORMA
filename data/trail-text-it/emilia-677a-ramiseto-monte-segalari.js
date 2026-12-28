@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The first stretch out of Ramiseto is on a village lane: keep your dog close": "Il primo tratto fuori da Ramiseto è su una strada del paese: tieni il cane vicino",
   "Track": "Pista",
   "Ramiseto (Ventasso), where CAI path 677A leaves the village": "Ramiseto (Ventasso), dove il sentiero CAI 677A lascia il paese",
-  "Route map of From Ramiseto up CAI path 677A to Monte Segalari and the Bandita: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ramiseto al Monte Segalari e alla Bandita, sentiero CAI 677A: il tracciato e la salita, disegnati da ORMA",
+  "A village in a valley between wooded hills under a cloudy sky": "Un paese in una valle tra colline boscose sotto un cielo nuvoloso",
   "Mostly open, with short stretches in the woods.": "Per lo più scoperto, con brevi tratti nel bosco.",
   "Start in Ramiseto, a village in the commune of Ventasso, by the church of Santi Giustina e Cipriano; CAI path 677A climbs out of the village on Via delle Costole.": "Parti da Ramiseto, paese del comune di Ventasso, presso la chiesa dei Santi Giustina e Cipriano; il sentiero CAI 677A sale fuori dal paese per Via delle Costole.",
   "Path 677A climbs from Ramiseto on Via delle Costole past the cemetery, then leaves the lane for a track through fields and woods up the slope to Monte Segalari and the open ground of the Bandita. Come back the same way.": "Il sentiero 677A sale da Ramiseto per Via delle Costole oltre il cimitero, poi lascia la strada per una carrareccia tra campi e boschi fino al Monte Segalari e ai prati della Bandita. Torna per la stessa via.",
   "CAI 677A signs by the church in Ramiseto; Via delle Costole past the cemetery; the track up the slope; Monte Segalari and the Bandita; back the same way.": "Cartelli CAI 677A presso la chiesa di Ramiseto; Via delle Costole oltre il cimitero; la carrareccia in salita; il Monte Segalari e la Bandita; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ramiseto, near the walk": "Ramiseto, vicino al percorso"
 });

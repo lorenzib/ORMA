@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Castelmaggiore, where path 133 starts": "Castelmaggiore, dove parte il sentiero 133",
-  "Route map of Castelmaggiore to Campo di Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castelmaggiore al Campo di Croce: il tracciato e la salita, disegnati da ORMA",
+  "A small village with a church on a slope of olive trees and cypresses": "Un piccolo paese con una chiesa su un pendio di ulivi e cipressi",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Castelmaggiore. Path 133 starts here: follow its red and white waymarks.": "Parti da Castelmaggiore. Il sentiero 133 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 133 to Campo di Croce. Come back the same way.": "Segui i segnavia del sentiero 133 fino al Campo di Croce. Torna per la stessa via.",
   "Path 133 waymarks from Castelmaggiore; Campo di Croce; back the same way.": "Segnavia del sentiero 133 da Castelmaggiore; Campo di Croce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Castelmaggiore, near the walk": "Castelmaggiore, vicino al percorso"
 });

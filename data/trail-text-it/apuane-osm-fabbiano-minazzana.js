@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Fabbiano, where path SAV T02 starts": "Fabbiano, dove parte il sentiero SAV T02",
-  "Route map of Fabbiano to Minazzana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fabbiano a Minazzana: il tracciato e la salita, disegnati da ORMA",
+  "A village with tiled roofs on a wooded slope, with mountains and a marble quarry behind": "Un paese con tetti di tegole su un pendio boscoso, con montagne e una cava di marmo dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Fabbiano. Path SAV T02 starts here: follow its red and white waymarks.": "Parti da Fabbiano. Il sentiero SAV T02 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path SAV T02 to Minazzana. Come back the same way.": "Segui i segnavia del sentiero SAV T02 fino a Minazzana. Torna per la stessa via.",
   "Path SAV T02 waymarks from Fabbiano; Minazzana; back the same way.": "Segnavia del sentiero SAV T02 da Fabbiano; Minazzana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Fabbiano, near the walk": "Fabbiano, vicino al percorso"
 });

@@ -1749,7 +1749,7 @@ function renderTrail(t){
   const gloss = document.getElementById('trailNameGloss');
   if(gloss){
     gloss.textContent = trailWords(t.nameGloss) || '';
-    gloss.hidden = !t.nameGloss;
+    gloss.hidden = !gloss.textContent;
   }
   document.getElementById('trailName').removeAttribute('aria-busy');
   // The homepage's Explore menu lists the last trails opened. Kept in this

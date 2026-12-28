@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Pompeiana, where path 230 starts": "Pompeiana, dove parte il sentiero 230",
-  "Route map of Hamlets loop from Pompeiana: its line and its climb, drawn by ORMA": "Mappa del percorso Anello delle borgate da Pompeiana: il tracciato e la salita, disegnati da ORMA",
+  "Houses spread along a terraced hillside with olive trees": "Case sparse su un pendio terrazzato con ulivi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pompeiana. Path 230 starts here: follow its red and white waymarks.": "Parti da Pompeiana. Il sentiero 230 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 230 round the loop and back to Pompeiana.": "Segui i segnavia del sentiero 230 lungo tutto l’anello fino a tornare a Pompeiana.",
   "Path 230 waymarks from Pompeiana; back to Pompeiana.": "Segnavia del sentiero 230 da Pompeiana; ritorno a Pompeiana.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pompeiana, near the walk": "Pompeiana, vicino al percorso"
 });
