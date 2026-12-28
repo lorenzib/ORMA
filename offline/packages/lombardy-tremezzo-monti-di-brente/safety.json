@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.981648,
     "lng": 9.21403,
-    "label": "Tremezzo, Tremezzina, where waymarked path 895 starts"
+    "label": "Tremezzo, Tremezzina, where path 895 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Monti di Brente from Tremezzo": "Da Tremezzo ai Monti di Brente",
-    "Tremezzo, Tremezzina, where waymarked path 895 starts": "Tremezzo, Tremezzina, dove parte il sentiero 895",
+    "Tremezzo, Tremezzina, where path 895 starts": "Tremezzo, Tremezzina, dove parte il sentiero 895",
     "About 4.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

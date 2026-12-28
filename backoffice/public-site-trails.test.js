@@ -1162,8 +1162,15 @@ describe('the existing-site verification boundary',()=>{
     // northern and central Apennines (Apennines OSM batch 7).
     // Then 5220 and 5218 with Ligurian walks on the waymarked paths of the
     // regional path register.
-    expect(catalogue).toHaveLength(5220);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5218);
+    // Then 5223 and 5221 with walks on the CAI paths of the Tuscan
+    // mountains.
+    // Then 5246 and 5244 with 23 walks on waymarked paths in the Lungau,
+    // the Pongau and at St. Gilgen, measured by ORMA on the OpenStreetMap
+    // line
+    // Then 5279 and 5277 with 33 waymarked walks in northern Switzerland
+    // (Swiss north batch 1).
+    expect(catalogue).toHaveLength(5279);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5277);
   });
 
   test('requires the artwork the public trail page needs',()=>{

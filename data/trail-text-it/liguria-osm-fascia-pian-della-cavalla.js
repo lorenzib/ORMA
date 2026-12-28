@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 250 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 250 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Fascia, where path 617 starts": "Fascia, dove parte il sentiero 617",
-  "Route map of Fascia to Pian della Cavalla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fascia al Pian della Cavalla: il tracciato e la salita, disegnati da ORMA",
+  "Village roofs and a bell tower below green, wooded mountains": "I tetti di un paese e un campanile sotto montagne verdi e boscose",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
-  "Start at Fascia. Path 617 starts here: follow its red and white waymarks.": "Parti da Fascia. Il sentiero 617 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Fascia. Path 617 starts here: look for its waymark, three yellow dots in a triangle.": "Parti da Fascia. Il sentiero 617 parte da qui: cerca il suo segnavia, tre cerchi gialli disposti a triangolo.",
   "Follow the waymarks of path 617 to Pian della Cavalla. Come back the same way.": "Segui i segnavia del sentiero 617 fino al Pian della Cavalla. Torna per la stessa via.",
   "Path 617 waymarks from Fascia; Pian della Cavalla; back the same way.": "Segnavia del sentiero 617 da Fascia; Pian della Cavalla; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Fascia, near the walk": "Fascia, vicino al percorso"
 });

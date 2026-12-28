@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cane-pe-de-corf",
   "name": "Cortebona from Canè",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T14:56:20.249Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.503Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 453894,
+  "packageBytes": 453874,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25396,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cortebona from Canè safety information",
       "url": "safety.json",
-      "bytes": 1963,
-      "sha256": "23905a3c6f96be6924bb1df890bfde1478412adf02e9717f80ca337e1beb107c"
+      "bytes": 1943,
+      "sha256": "1ca3502abe4ab2aac5e10608f2128d2617fed92eecd6ef27ee236279b0831b38"
     }
   ]
 }

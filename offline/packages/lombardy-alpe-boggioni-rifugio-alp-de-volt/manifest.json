@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-boggioni-rifugio-alp-de-volt",
   "name": "Rifugio Alp de Volt from Alpe Boggioni",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:48.530Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.436Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 327905,
+  "packageBytes": 327885,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.00482,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Alp de Volt from Alpe Boggioni safety information",
       "url": "safety.json",
-      "bytes": 1757,
-      "sha256": "01f989dd5b07d1f37212921caffa7124b1882d41fa10731ed4b18c50cca66c32"
+      "bytes": 1737,
+      "sha256": "58c7c46d568a0a5f01a8a2094e72ac04ef22610d104109360a4f5805ffb51f20"
     }
   ]
 }

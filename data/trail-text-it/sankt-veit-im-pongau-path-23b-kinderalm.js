@@ -1,0 +1,18 @@
+// sankt-veit-im-pongau-path-23b-kinderalm in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 23b from Landesklinik St. Veit near St. Veit im Pongau, up through woods and clearings, past Hochkling Kapelle, to Kinderalm, and back the same way": "il sentiero 23b da Landesklinik St. Veit vicino a St. Veit im Pongau, su tra boschi e radure, oltre Hochkling Kapelle, fino a Kinderalm, e ritorno per la stessa via",
+  "Path 23b from Landesklinik St. Veit through woods and clearings, past Hochkling Kapelle, to Kinderalm at about 1,272 m: 6.3 km there and back with 483 m of climb, about 3 h 20.": "Il sentiero 23b da Landesklinik St. Veit tra boschi e radure, oltre Hochkling Kapelle, fino a Kinderalm a circa 1.272 m: 6,3 km andata e ritorno con 483 m di dislivello, circa 3 h 20.",
+  "Start at Landesklinik St. Veit: 3.1 km and about 483 m of climbing to Kinderalm, then the same way back, about 3 h 20 in all, measured by ORMA.": "Parti da Landesklinik St. Veit: 3,1 km e circa 483 m di salita fino a Kinderalm, poi ritorno per la stessa via, circa 3 h 20 in tutto, misurate da ORMA.",
+  "Keep your dog on a lead for the whole walk and carry a muzzle": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola",
+  "About 0.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 0,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "The car park at Landesklinik St. Veit": "Il parcheggio di Landesklinik St. Veit",
+  "A lane climbs through snow past a painted shrine towards a wooden building with a small bell tower": "Una stradina sale nella neve oltre un’edicola dipinta, verso un edificio di legno con un piccolo campanile",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at the car park at Landesklinik St. Veit (about 790 m), where path 23b begins.": "Parti dal parcheggio di Landesklinik St. Veit (circa 790 m), dove inizia il sentiero 23b.",
+  "Follow the waymark signs for path 23b towards Kinderalm. On the way the path passes Hochkling Kapelle after about 1.8 km. It reaches Kinderalm (about 1,272 m) after 3.1 km. Come back the same way.": "Segui i segnavia del sentiero 23b in direzione Kinderalm. Lungo il percorso il sentiero passa per Hochkling Kapelle dopo circa 1,8 km. Arriva a Kinderalm (circa 1.272 m) dopo 3,1 km. Torna per la stessa via.",
+  "23b signs from Landesklinik St. Veit; past Hochkling Kapelle; on to Kinderalm; back the same way.": "Segnavia 23b da Landesklinik St. Veit; oltre Hochkling Kapelle; fino a Kinderalm; ritorno per la stessa via.",
+  "The Kinderalm monastery, where path 23b ends, in December": "Il monastero Kinderalm, dove finisce il sentiero 23b, in dicembre"
+});

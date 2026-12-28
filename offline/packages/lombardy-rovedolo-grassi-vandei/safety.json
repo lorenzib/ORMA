@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.700262,
     "lng": 10.21031,
-    "label": "Rovedolo, Marcheno, where the waymarked path starts"
+    "label": "Rovedolo, Marcheno, where the path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Grassi Vandei from Rovedolo": "Da Rovedolo a Grassi Vandei",
-    "Rovedolo, Marcheno, where the waymarked path starts": "Rovedolo, Marcheno, dove parte il sentiero segnato",
+    "Rovedolo, Marcheno, where the path starts": "Rovedolo, Marcheno, dove parte il sentiero",
     "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

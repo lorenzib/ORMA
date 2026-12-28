@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sankt-veit-im-pongau-path-23b-kinderalm",
+  "distanceKm": 6.2,
+  "ascentM": 483,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 790
+    },
+    {
+      "km": 0.5,
+      "elev": 896
+    },
+    {
+      "km": 0.9,
+      "elev": 953
+    },
+    {
+      "km": 1.4,
+      "elev": 1094
+    },
+    {
+      "km": 1.8,
+      "elev": 1125
+    },
+    {
+      "km": 2.3,
+      "elev": 1193
+    },
+    {
+      "km": 2.8,
+      "elev": 1238
+    },
+    {
+      "km": 3.1,
+      "elev": 1272
+    },
+    {
+      "km": 3.2,
+      "elev": 1259
+    },
+    {
+      "km": 3.7,
+      "elev": 1213
+    },
+    {
+      "km": 4.2,
+      "elev": 1170
+    },
+    {
+      "km": 4.7,
+      "elev": 1103
+    },
+    {
+      "km": 5.2,
+      "elev": 985
+    },
+    {
+      "km": 5.6,
+      "elev": 895
+    },
+    {
+      "km": 6.1,
+      "elev": 802
+    },
+    {
+      "km": 6.2,
+      "elev": 790
+    }
+  ]
+}

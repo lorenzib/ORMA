@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sankt-veit-im-pongau-path-23b-kinderalm",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.3,
+    "ascentM": 483,
+    "highestPointM": 1272,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 47.332634,
+    "lng": 13.1613,
+    "label": "The car park at Landesklinik St. Veit"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep your dog on a lead for the whole walk and carry a muzzle.",
+    "About 0.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Kinderalm from Landesklinik St. Veit": "Kinderalm da Landesklinik St. Veit",
+    "The car park at Landesklinik St. Veit": "Il parcheggio di Landesklinik St. Veit",
+    "Keep your dog on a lead for the whole walk and carry a muzzle.": "Tieni il cane al guinzaglio per tutto il percorso e porta la museruola.",
+    "About 0.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 0,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

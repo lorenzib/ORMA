@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-massino-visconti-alpe-cana",
   "name": "Alpe Canà from Massino Visconti",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:36:10.295Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.457Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 648134,
+  "packageBytes": 648114,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81843,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Canà from Massino Visconti safety information",
       "url": "safety.json",
-      "bytes": 1637,
-      "sha256": "e6b53c74bb3dc2c5f5345e9d7c0ba4176f1c08ac9e73ab81f0ffde3652ae7d1b"
+      "bytes": 1617,
+      "sha256": "2981d3b16a4748e68741af77fc7b65882405a3c985f44e947f17d89d3bc13460"
     }
   ]
 }

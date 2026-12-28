@@ -1,5 +1,6 @@
 /**
- * The trail page shows the score as a sum: 100, minus every factor that costs
+ * The scorer keeps the score as a sum (the page names the reasons in words since
+ * 27 Dec 2026): 100, minus every factor that costs
  * points, plus what the floor gives back, equals the score (owner, 14 Dec
  * 2026). This runs every published walk through the real scorer for three
  * dogs and checks that the lines the page draws add up, and that every line

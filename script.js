@@ -1476,6 +1476,13 @@ function liConsumeExploreIntent(){
   return intent;
 }
 
+// On a day that rules walks out they all rest on one number, so the match they
+// usually have orders them.
+function liUsualScore(row){
+  const usual = row && row.recommendation && row.recommendation.usual;
+  return usual ? usual.score : 0;
+}
+
 // Today, for this area, corrected for each trail's altitude. Undefined until a
 // forecast arrives, which makes the engine report conditions as not included --
 // the same answer the trail page gives for the same trail.
@@ -3718,9 +3725,10 @@ function liVerdictLineHtml(t, profile){
   const confidence = verdict ? verdict.confidenceLabel(presentation.confidence, window.t) : '';
   const fill = LI_VERDICT_FILL[presentation.tone] || presentation.color;
   const text = tx('{label} for {name}', { label:presentation.label, name:presentation.dogName });
-  const spoken = [text, confidence].filter(Boolean).join('. ');
+  const usual = verdict && verdict.usualLine ? verdict.usualLine(t && t.recommendation, window.t) : '';
+  const spoken = [text, usual, confidence].filter(Boolean).join('. ');
   return `<div class="li-verdict li-verdict--${liPersonalisationText(presentation.tone || 'none')}" style="--li-verdict:${fill};" aria-label="${liPersonalisationText(`${spoken}.`)}">`
-    + `<span class="li-verdict-dot" aria-hidden="true"></span><span>${liPersonalisationText(text)}</span></div>`;
+    + `<span class="li-verdict-dot" aria-hidden="true"></span><span>${liPersonalisationText(text)}${usual ? `<small class="li-verdict-usual">${liPersonalisationText(usual)}</small>` : ''}</span></div>`;
 }
 
 // Four facts with labels, all the same size: Distance, Climb, Time and the
@@ -3933,7 +3941,7 @@ function liRecommendationExplanationHtml(trail, profile, open, isNew = false, sh
   // where every walk takes dogs only adds doubt (owner, 19 Nov). The season
   // has its own line, so the engine's "not the season" caution would say it
   // twice.
-  const limit = recommendation && recommendation.category === 'not-recommended' ? 2 : 1;
+  const limit = recommendation && /^not-recommended/.test(recommendation.category || '') ? 2 : 1;
   const ownLine = entry => entry.code !== 'trail.season.outside';
   const concerns = liSteepnessFirst(view.cardCautionItems || [], recommendation).filter(ownLine).map(entry => entry.text).slice(0, limit);
   const know = concerns
@@ -3993,7 +4001,10 @@ function liScheduleNewMatchSync(scored, profile){
 // order and the scores it had before the day was known.
 if(typeof window !== 'undefined'){
   window.addEventListener('dolopaws-area-conditions-ready', () => {
-    if(typeof currentProfileForAdjust !== 'undefined' && currentProfileForAdjust) renderReturningHomepage(currentProfileForAdjust);
+    const profile = typeof currentProfileForAdjust !== 'undefined' ? currentProfileForAdjust : null;
+    // A visitor with no dog reads the same list: a storm rules out their day too.
+    const list = document.getElementById('returningCustomerHomepage');
+    if(profile || (list && !list.hidden)) renderReturningHomepage(profile);
   });
 }
 
@@ -4154,7 +4165,7 @@ async function renderReturningHomepage(profile, options = {}){
   const scored = trails.map(t => {
     const recommendation = recommendTrail(t, overrides, liConditionsFor(t));
     return {...t, score: recommendation.score, recommendation};
-  }).sort((a,b) => b.score - a.score);
+  }).sort((a,b) => b.score - a.score || liUsualScore(b) - liUsualScore(a));
   if(listEl && window.DoloPawsScoring){
     listEl.dataset.scoringVersion = window.DoloPawsScoring.VERSION;
   }

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.66488,
     "lng": 10.219878,
-    "label": "La Santella, Sarezzo, where waymarked path 8 starts"
+    "label": "La Santella, Sarezzo, where path 8 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,7 +41,7 @@
   ],
   "textIt": {
     "Santella dei Giori from La Santella": "Da La Santella a Santella dei Giori",
-    "La Santella, Sarezzo, where waymarked path 8 starts": "La Santella, Sarezzo, dove parte il sentiero 8",
+    "La Santella, Sarezzo, where path 8 starts": "La Santella, Sarezzo, dove parte il sentiero 8",
     "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }
 }

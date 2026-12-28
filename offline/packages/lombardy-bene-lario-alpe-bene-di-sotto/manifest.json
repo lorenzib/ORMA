@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bene-lario-alpe-bene-di-sotto",
   "name": "Alpe Bene di Sotto from Bene Lario",
-  "version": "2026.12.26-beta.2",
-  "generatedAt": "2026-12-26T00:04:47.475Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.3",
+  "generatedAt": "2026-12-28T01:16:15.530Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1118450,
+  "packageBytes": 1118430,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01504,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpe Bene di Sotto from Bene Lario safety information",
       "url": "safety.json",
-      "bytes": 1629,
-      "sha256": "e7c75dc9502c997c34b64dbfb87c481e8ef8a5a448b7b49b3b047a9fcca54206"
+      "bytes": 1609,
+      "sha256": "f2f202348733b64df3eec0e0fca7c9c72a48e4e4f615d3e83291c54bc1dc11a4"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Oratorio del Carmine, Urbania, where waymarked path 461 starts": "Oratorio del Carmine, Urbania, dove parte il sentiero 461",
-  "Route map of Valle di Cacciata from Oratorio del Carmine: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Oratorio del Carmine alla Valle di Cacciata: il tracciato e la salita, disegnati da ORMA",
+  "A river bending below old town houses built on the rock, with green hills behind": "Un fiume che curva sotto le vecchie case costruite sulla roccia, con colline verdi dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Oratorio del Carmine (Urbania), at about 277 m. The red and white signs for waymarked path 461 start here.": "Parti dall’Oratorio del Carmine (Urbania), a circa 277 m. Qui partono i segnavia bianco-rossi del sentiero 461.",
   "Follow the signs for waymarked path 461 to Valle di Cacciata. Come back the same way.": "Segui i segnavia del sentiero 461 fino alla Valle di Cacciata. Torna per la stessa via.",
   "Waymarked path 461 signs at Oratorio del Carmine; Valle di Cacciata; back the same way.": "Segnavia del sentiero 461 all’Oratorio del Carmine; Valle di Cacciata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The river below the walls of Urbania, near the walk": "Il fiume sotto le mura di Urbania, vicino al percorso"
 });

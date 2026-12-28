@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Montemarcello, where path 423 starts": "Montemarcello, dove parte il sentiero 423",
-  "Route map of Monte Marana loop from Montemarcello: its line and its climb, drawn by ORMA": "Mappa del percorso Giro del Monte Marana da Montemarcello: il tracciato e la salita, disegnati da ORMA",
+  "A wooded headland across a blue sea with low waves in front": "Un promontorio boscoso oltre il mare azzurro, con piccole onde davanti",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Montemarcello. Path 423 starts here: follow its red and white waymarks.": "Parti da Montemarcello. Il sentiero 423 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 423 round the loop and back to Montemarcello.": "Segui i segnavia del sentiero 423 lungo tutto l’anello fino a tornare a Montemarcello.",
   "Path 423 waymarks from Montemarcello; back to Montemarcello.": "Segnavia del sentiero 423 da Montemarcello; ritorno a Montemarcello.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Montemarcello headland seen from Marina di Carrara, near the walk": "Il promontorio di Montemarcello visto da Marina di Carrara, vicino al percorso"
 });

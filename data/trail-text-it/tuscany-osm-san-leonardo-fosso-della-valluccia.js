@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.5 km of path 424 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 3,5 km del sentiero 424 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "San Leonardo, where path 424 starts": "San Leonardo, dove parte il sentiero 424",
-  "Route map of San Leonardo to Fosso della Valluccia: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Leonardo al Fosso della Valluccia: il tracciato e la salita, disegnati da ORMA",
+  "A stony track curving round a sunny hillside with brown winter woods": "Una strada sassosa che gira attorno a un pendio soleggiato con boschi invernali marroni",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at San Leonardo. Path 424 starts here: follow its red and white waymarks.": "Parti da San Leonardo. Il sentiero 424 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 424 to Fosso della Valluccia. Come back the same way.": "Segui i segnavia del sentiero 424 fino al Fosso della Valluccia. Torna per la stessa via.",
   "Path 424 waymarks from San Leonardo; Fosso della Valluccia; back the same way.": "Segnavia del sentiero 424 da San Leonardo; Fosso della Valluccia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Leonardo in Collina, near the walk": "San Leonardo in Collina, vicino al percorso"
 });

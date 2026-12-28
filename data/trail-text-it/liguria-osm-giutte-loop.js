@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Giutte, where path 230 starts": "Giutte, dove parte il sentiero 230",
   "A row of dark pines stands on a slope of grass and heather, with a rocky mountain behind.": "Una fila di pini scuri su un pendio di erba ed erica, con una montagna rocciosa sullo sfondo.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Giutte. Path 230 starts here: follow its red and white waymarks.": "Parti da Giutte. Il sentiero 230 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Giutte. Path 230 starts here: look for its waymark, two empty red squares.": "Parti da Giutte. Il sentiero 230 parte da qui: cerca il suo segnavia, due quadrati rossi vuoti.",
   "Follow the waymarks of path 230 past Passo del Veleno round the loop and back to Giutte.": "Segui i segnavia del sentiero 230, passando Passo del Veleno, lungo tutto l’anello fino a tornare a Giutte.",
   "Path 230 waymarks from Giutte; Passo del Veleno; back to Giutte.": "Segnavia del sentiero 230 da Giutte; Passo del Veleno; ritorno a Giutte.",
   "A grassy mountainside with pines, near the walk": "Un versante erboso con pini, vicino al percorso"

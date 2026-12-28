@@ -44,6 +44,7 @@ const ROUTE_SOURCES = 'data/route-sources.json';
 const SLUGS = 'data/trail-slug-overrides.json';
 const IMAGES = 'data/trail-image-overrides.json';
 const SEASONS = 'data/trail-seasons.json';
+const LEAD_LINES = 'data/trail-lead-lines.json';
 const IT_NAMES = 'i18n-trail-names-it.js';
 const LINES = 'data/board-line-routes.geojson';
 const COUNT_TEST = 'backoffice/public-site-trails.test.js';
@@ -63,7 +64,7 @@ const GENERATED = [
   'data/search-index.js',
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
-const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
+const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, LEAD_LINES, IT_NAMES, LINES, COUNT_TEST];
 // Hand-kept JSON that batches only add to: two batches that each add an entry
 // at the end of the same list conflict in git though nothing really clashes.
 const ADD_ONLY_JSON = ['data/seal-season-review.json', 'data/lift-seasons.json', 'data/board-decisions.json', 'data/lift-access.json', 'data/winter-sun.json'];
@@ -592,6 +593,27 @@ function stepSeasons(spec, root, log, { keep = {} } = {}) {
   log(`[board-batch] seasons: ${added ? `${added} entr${added === 1 ? 'y' : 'ies'} written` : 'nothing to change'}`);
 }
 
+// ---------------------------------------------------------------- lead rule
+
+// Gives each walk its lead or muzzle line (data/trail-lead-lines.json): the
+// spec's own leadRule code, or the plain national rule read from dogNotes. A
+// walk that still has none is named here, and lead-lines.test.js fails on it.
+function stepLeadLines(spec, root, log) {
+  const { PLAIN_NATIONAL, NAMES_A_RULE, readLeadLines, serialise } = require('./lead-lines');
+  const data = readLeadLines(root);
+  const open = [];
+  let added = 0;
+  for (const w of spec.walks) {
+    const code = w.leadRule || data.walks[w.id] || (PLAIN_NATIONAL.test(String(w.dogNotes).trim()) ? 'national' : null);
+    if (code && code !== 'none' && !data.lines[code]) throw new Error(`${w.id}: leadRule "${code}" is not in ${LEAD_LINES}`);
+    if (!code) { if (NAMES_A_RULE.test(w.dogNotes)) open.push(w.id); continue; }
+    if (data.walks[w.id] !== code) { data.walks[w.id] = code; added += 1; }
+  }
+  if (added) write(root, LEAD_LINES, serialise(data));
+  log(`[board-batch] lead lines: ${added} written`);
+  if (open.length) log(`[board-batch] lead lines: give a leadRule code (or 'none') to ${open.join(', ')}`);
+}
+
 // ---------------------------------------------------------------- count
 
 function wrapComment(text, width = 76) {
@@ -837,7 +859,7 @@ async function main(argv = process.argv.slice(2), { root = ROOT, log = console.l
     if (step === 'lines') await stepLines(spec, root, log);
     if (step === 'images') stepImages(spec, root, log);
     if (step === 'promote') stepPromote(spec, root, log);
-    if (step === 'seasons') stepSeasons(spec, root, log, { keep: seasonKeep });
+    if (step === 'seasons') { stepSeasons(spec, root, log, { keep: seasonKeep }); stepLeadLines(spec, root, log); }
     if (step === 'records') { stepRecords(spec, root, log); await stepDraw(spec, root, log); }
     if (step === 'generate') stepGenerate(spec, root, log);
     if (step === 'count') stepCount(spec, root, log);

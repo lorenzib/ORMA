@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 150 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "San Benedetto in Alpe, Portico e San Benedetto, where CAI path 415 starts": "San Benedetto in Alpe, Portico e San Benedetto, dove parte il sentiero CAI 415",
-  "Route map of Colle di Tramazzo from San Benedetto in Alpe: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Benedetto in Alpe al Colle di Tramazzo: il tracciato e la salita, disegnati da ORMA",
+  "A village in a deep valley below wooded mountains with patches of snow": "Un paese in una valle profonda sotto montagne boscose con chiazze di neve",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Benedetto in Alpe (Portico e San Benedetto), at about 504 m. The red and white signs for CAI path 415 start here.": "Parti da San Benedetto in Alpe (Portico e San Benedetto), a circa 504 m. Qui partono i segnavia bianco-rossi del sentiero CAI 415.",
   "Follow the signs for CAI path 415 past Abbazia Benedettina to Colle di Tramazzo. Come back the same way.": "Segui i segnavia del sentiero CAI 415 passando per Abbazia Benedettina fino al Colle di Tramazzo. Torna per la stessa via.",
   "CAI path 415 signs at San Benedetto in Alpe; Abbazia Benedettina; Colle di Tramazzo; back the same way.": "Segnavia del sentiero CAI 415 a San Benedetto in Alpe; Abbazia Benedettina; Colle di Tramazzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Benedetto in Alpe, near the walk": "San Benedetto in Alpe, vicino al percorso"
 });

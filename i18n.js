@@ -324,7 +324,7 @@
     'account.impact.whyRecovering': 'recovering',
     'account.impact.whyWeight': 'weight',
     'account.impact.whyTiny': 'small size',
-    'account.impact.heatOther': 'A heart or weight condition, or the breed, makes hot walks count more.',
+    'account.impact.heatOther': 'Age, size, breed or a health condition makes hot walks count more.',
     'acct.choose': 'Choose…',
     'account.impact.distanceJoint': '{fitness} fitness{distance} × joint issues (0.75).',
     'account.impact.distance': '{fitness} fitness{distance}.',
@@ -441,6 +441,8 @@
     'account.condition.overweight': 'Overweight',
     'account.condition.injury': 'Recovering from injury or surgery',
     'account.condition.vision': 'Poor sight or hearing',
+    'account.condition.breathing': 'Breathing condition',
+    'account.condition.underweight': 'Underweight',
     'account.condition.heat': 'Struggles in heat, flat-nosed',
     'account.profile.notes': 'Notes',
     'account.optional': 'Optional',
@@ -1082,9 +1084,12 @@
     'hp.df.cond.overweight': 'Overweight',
     'hp.df.cond.heat': 'Struggles in heat, flat-nosed',
     'hp.df.cond.vision': 'Poor sight or hearing',
+    'hp.df.cond.breathing': 'Breathing condition',
+    'hp.df.cond.underweight': 'Underweight',
     'hp.df.fx.joints': 'Shorter, gentler walks; long descents count more.',
     'hp.df.fx.heart': 'Shorter walks with less climb.',
     'hp.df.fx.heat': 'Hot, shadeless walks score lower.',
+    'hp.df.fx.cold': 'Very cold walks score lower.',
     'hp.df.fx.vision': 'Exposed or narrow paths score lower.',
     'browse.walksFor': 'Walks for {name}',
     'browse.walksFor.anon': 'Walks for your dog',
@@ -1728,6 +1733,9 @@
     'recommendation.category.strong-option': 'Strong option',
     'recommendation.category.possible-with-cautions': 'Good with care',
     'recommendation.category.not-recommended': 'Low match',
+    'recommendation.category.not-recommended-today': 'Not recommended today',
+    'recommendation.category.not-recommended-that-day': 'Not recommended that day',
+    'recommendation.usual': 'Usual match: {score}%, {label}',
     'recommendation.category.unavailable': 'Recommendation unavailable',
     'recommendation.confidence.high': 'Based on detailed trail data',
     'recommendation.confidence.medium': 'Based on available trail data',
@@ -1762,14 +1770,10 @@
     'recommendation.profileField.weight': 'weight',
     'recommendation.list.and': '{first} and {last}',
     'recommendation.subject.guest': 'a medium dog',
-    'recommendation.breakdown.title': 'Why {score}% for {name}',
     'recommendation.breakdown.titleNoScore': 'Why this score for {name}',
     'recommendation.breakdown.note': 'note',
-    'recommendation.breakdown.start': 'Every walk starts at 100',
-    'recommendation.breakdown.free': 'No points lost',
-    'recommendation.breakdown.total': 'Score for {name}',
-    'recommendation.breakdown.floor': 'Lowest score a walk can get',
-    'recommendation.breakdown.together': 'These {count} count together.',
+    'recommendation.breakdown.lowers': 'What lowers the score',
+    'recommendation.breakdown.nothing': 'Nothing on this walk lowers the score.',
     'recommendation.breakdown.know': 'Good to know',
     'recommendation.breakdown.knowNote': 'Does not change the score',
     'recommendation.breakdown.stop': 'stop',
@@ -1860,8 +1864,22 @@
     'recommendation.reason.conditions.heat.moderate': 'It is warm today; take extra water.',
     'recommendation.reason.conditions.heat.low': 'Today’s temperatures are comfortable.',
     'recommendation.reason.conditions.heat.unknown': 'Current heat conditions are unavailable.',
-    'recommendation.reason.conditions.cold.small': 'It stays cold (up to {max} °C). A small dog chills fast at rests, so bring a coat for {name}.',
-    'recommendation.reason.conditions.cold.thin-coat': 'It stays cold (up to {max} °C). A thin coat loses heat fast at rests, so bring a coat for {name}.',
+    'recommendation.reason.trail.mountain.demanding': 'The ground is demanding: drops, very steep stretches or rough steep paths.',
+    'recommendation.reason.trail.mountain.moderate': 'The ground is moderate: steeper stretches or some rough ground.',
+    'recommendation.reason.conditions.ice': 'Freezing rain is forecast, so the path may be icy.',
+    'recommendation.reason.conditions.storm': 'Thunderstorms are forecast during the walk. Choose another day.',
+    'recommendation.reason.conditions.storm.later': 'Storms from {from}: be back by {by}.',
+    'recommendation.reason.conditions.warning.storm': 'An official thunderstorm warning covers this area. Choose another day.',
+    'recommendation.reason.conditions.heat.stop': 'It reaches {max} °C during the walk. That is too hot for any dog.',
+    'recommendation.reason.conditions.heat.stop.sensitive': 'It reaches {max} °C during the walk, too hot for {name}.',
+    'recommendation.reason.conditions.cold': 'It feels like {feels} °C. Keep rests short and check the paws for ice.',
+    'recommendation.reason.conditions.cold.small': 'It feels like {feels} °C. A small dog chills fast at rests, so bring a coat for {name}.',
+    'recommendation.reason.conditions.cold.thin-coat': 'It feels like {feels} °C. A thin coat loses heat fast at rests, so bring a coat for {name}.',
+    'recommendation.reason.conditions.cold.sensitive': 'It feels like {feels} °C. {name} chills fast at rests, so bring a coat.',
+    'recommendation.reason.conditions.cold.stop': 'It feels like {feels} °C during the walk, too cold for {name}.',
+    'recommendation.reason.conditions.cold.joints': 'Ice and frozen ground are hard on sore joints, so take it slowly.',
+    'recommendation.reason.conditions.snow': 'The forecast shows about {cm} cm of snow in this area. Check the path before you go.',
+    'recommendation.reason.conditions.wind': 'Strong wind is forecast, with gusts up to {kmh} km/h.',
     'recommendation.reason.conditions.not-included': 'Today’s weather is not in this score yet.',
     'recommendation.reason.conditions.warning': '{event} in force for this area. Check the weather card before setting out.',
     'recommendation.reason.evidence.route.unverified': 'Route details are based on available map data.',
@@ -1996,7 +2014,7 @@
     'page.contact.fasterThanEmail': 'Faster than email',
     'page.contact.reportingConditionsOnASpecific': 'Reporting conditions on a specific trail? Open the trail and use <strong>“Report a hazard”</strong>. We check it first; once approved, other hikers see it on the trail, with your dog\'s name as the byline. Reviews and photos have their own report control, and that queue gets checked before the inbox.',
     'page.howScoringWorks.howOurScoringWorks': 'How ORMA assesses a trail',
-    'page.howScoringWorks.aClearRatingForEvery': 'We look at the mountain first, then at your dog, then explain the match.',
+    'page.howScoringWorks.aClearRatingForEvery': 'We assess the trail, the day and your dog, and bring them together in one match.',
     'page.index.ormaDogTrailsTerrainGuide': 'ORMA: Your Dog\'s Next Trail',
     'page.index.site': 'Site',
     'page.index.whatsNew': 'Notifications',
@@ -2665,7 +2683,7 @@
     'account.impact.whyRecovering': 'recupero',
     'account.impact.whyWeight': 'peso',
     'account.impact.whyTiny': 'taglia piccola',
-    'account.impact.heatOther': 'Un problema di cuore o di peso, o la razza, fa pesare di più le passeggiate calde.',
+    'account.impact.heatOther': 'Età, taglia, razza o una condizione di salute fanno pesare di più le passeggiate calde.',
     'acct.choose': 'Scegli…',
     'account.impact.distanceJoint': 'Forma fisica {fitness}{distance} × problemi articolari (0,75).',
     'account.impact.distance': 'Forma fisica {fitness}{distance}.',
@@ -2782,6 +2800,8 @@
     'account.condition.overweight': 'Sovrappeso',
     'account.condition.injury': 'In recupero da infortunio o intervento',
     'account.condition.vision': 'Vista o udito deboli',
+    'account.condition.breathing': 'Problemi respiratori',
+    'account.condition.underweight': 'Sottopeso',
     'account.condition.heat': 'Soffre il caldo, muso schiacciato',
     'account.profile.notes': 'Note',
     'account.optional': 'Facoltativo',
@@ -3423,9 +3443,12 @@
     'hp.df.cond.overweight': 'Sovrappeso',
     'hp.df.cond.heat': 'Soffre il caldo, muso schiacciato',
     'hp.df.cond.vision': 'Vista o udito deboli',
+    'hp.df.cond.breathing': 'Problemi respiratori',
+    'hp.df.cond.underweight': 'Sottopeso',
     'hp.df.fx.joints': 'Passeggiate più corte e dolci; le lunghe discese pesano di più.',
     'hp.df.fx.heart': 'Passeggiate più corte e con meno salita.',
     'hp.df.fx.heat': 'Le passeggiate calde e senza ombra hanno un punteggio più basso.',
+    'hp.df.fx.cold': 'Le passeggiate molto fredde hanno un punteggio più basso.',
     'hp.df.fx.vision': 'I tratti esposti o stretti hanno un punteggio più basso.',
     'browse.walksFor': 'Passeggiate per {name}',
     'browse.walksFor.anon': 'Passeggiate per il tuo cane',
@@ -4069,6 +4092,9 @@
     'recommendation.category.strong-option': 'Ottima scelta',
     'recommendation.category.possible-with-cautions': 'Con attenzione',
     'recommendation.category.not-recommended': 'Poco adatta',
+    'recommendation.category.not-recommended-today': 'Sconsigliata oggi',
+    'recommendation.category.not-recommended-that-day': 'Sconsigliata quel giorno',
+    'recommendation.usual': 'Di solito: {score}%, {label}',
     'recommendation.category.unavailable': 'Raccomandazione non disponibile',
     'recommendation.confidence.high': 'Basato su dati dettagliati del sentiero',
     'recommendation.confidence.medium': 'Basato sui dati disponibili del sentiero',
@@ -4103,14 +4129,10 @@
     'recommendation.profileField.weight': 'peso',
     'recommendation.list.and': '{first} e {last}',
     'recommendation.subject.guest': 'un cane di taglia media',
-    'recommendation.breakdown.title': 'Perché {score}% per {name}',
     'recommendation.breakdown.titleNoScore': 'Perché questo punteggio per {name}',
     'recommendation.breakdown.note': 'nota',
-    'recommendation.breakdown.start': 'Ogni passeggiata parte da 100',
-    'recommendation.breakdown.free': 'Nessun punto perso',
-    'recommendation.breakdown.total': 'Punteggio per {name}',
-    'recommendation.breakdown.floor': 'Il punteggio più basso possibile',
-    'recommendation.breakdown.together': 'Queste {count} contano insieme.',
+    'recommendation.breakdown.lowers': 'Cosa abbassa il punteggio',
+    'recommendation.breakdown.nothing': 'Niente in questa passeggiata abbassa il punteggio.',
     'recommendation.breakdown.know': 'Da sapere',
     'recommendation.breakdown.knowNote': 'Non cambia il punteggio',
     'recommendation.breakdown.stop': 'stop',
@@ -4201,8 +4223,22 @@
     'recommendation.reason.conditions.heat.moderate': 'Oggi fa caldo: porta acqua in più.',
     'recommendation.reason.conditions.heat.low': 'Le temperature di oggi sono piacevoli.',
     'recommendation.reason.conditions.heat.unknown': 'Le condizioni attuali di caldo non sono disponibili.',
-    'recommendation.reason.conditions.cold.small': 'Resta freddo (massimo {max} °C). Un cane piccolo si raffredda in fretta durante le soste: porta un cappottino per {name}.',
-    'recommendation.reason.conditions.cold.thin-coat': 'Resta freddo (massimo {max} °C). Con il pelo sottile si raffredda in fretta durante le soste: porta un cappottino per {name}.',
+    'recommendation.reason.trail.mountain.demanding': 'Il terreno è impegnativo: salti, tratti molto ripidi o fondo difficile in pendenza.',
+    'recommendation.reason.trail.mountain.moderate': 'Il terreno è moderato: tratti più ripidi o un po’ di fondo difficile.',
+    'recommendation.reason.conditions.ice': 'È prevista pioggia gelata: il sentiero può essere ghiacciato.',
+    'recommendation.reason.conditions.storm': 'Sono previsti temporali durante la passeggiata. Scegli un altro giorno.',
+    'recommendation.reason.conditions.storm.later': 'Temporali dalle {from}: rientra entro le {by}.',
+    'recommendation.reason.conditions.warning.storm': 'Un’allerta ufficiale per temporali riguarda questa zona. Scegli un altro giorno.',
+    'recommendation.reason.conditions.heat.stop': 'Durante la passeggiata si arriva a {max} °C: troppo caldo per qualsiasi cane.',
+    'recommendation.reason.conditions.heat.stop.sensitive': 'Durante la passeggiata si arriva a {max} °C: troppo caldo per {name}.',
+    'recommendation.reason.conditions.cold': 'La temperatura percepita è di {feels} °C. Fai soste brevi e controlla che non ci sia ghiaccio tra le dita.',
+    'recommendation.reason.conditions.cold.small': 'La temperatura percepita è di {feels} °C. Un cane piccolo si raffredda in fretta durante le soste: porta un cappottino per {name}.',
+    'recommendation.reason.conditions.cold.thin-coat': 'La temperatura percepita è di {feels} °C. Con il pelo sottile si raffredda in fretta durante le soste: porta un cappottino per {name}.',
+    'recommendation.reason.conditions.cold.sensitive': 'La temperatura percepita è di {feels} °C. {name} si raffredda in fretta durante le soste: porta un cappottino.',
+    'recommendation.reason.conditions.cold.stop': 'La temperatura percepita è di {feels} °C: troppo freddo per {name}.',
+    'recommendation.reason.conditions.cold.joints': 'Ghiaccio e terreno gelato affaticano le articolazioni doloranti: vai piano.',
+    'recommendation.reason.conditions.snow': 'Le previsioni indicano circa {cm} cm di neve in zona. Informati sul sentiero prima di partire.',
+    'recommendation.reason.conditions.wind': 'È previsto vento forte, con raffiche fino a {kmh} km/h.',
     'recommendation.reason.conditions.not-included': 'Il meteo di oggi non è ancora incluso nel punteggio.',
     'recommendation.reason.conditions.warning': '{event} in vigore per questa zona. Controlla la scheda meteo prima di partire.',
     'recommendation.reason.evidence.route.unverified': 'I dettagli del percorso si basano sui dati cartografici disponibili.',
@@ -4337,7 +4373,7 @@
     'page.contact.fasterThanEmail': 'Più veloce dell’email',
     'page.contact.reportingConditionsOnASpecific': 'Vuoi segnalare le condizioni di un sentiero? Apri il sentiero e usa <strong>«Segnala un pericolo»</strong>. La controlliamo prima; una volta approvata, gli altri escursionisti la vedono sul sentiero, firmata con il nome del tuo cane. Recensioni e foto hanno un proprio pulsante di segnalazione, e quella coda viene controllata prima della casella email.',
     'page.howScoringWorks.howOurScoringWorks': 'Come ORMA valuta un sentiero',
-    'page.howScoringWorks.aClearRatingForEvery': 'Prima guardiamo la montagna, poi il tuo cane, poi spieghiamo la compatibilità.',
+    'page.howScoringWorks.aClearRatingForEvery': 'Valutiamo il sentiero, la giornata e il tuo cane, e li uniamo in una sola compatibilità.',
     'page.index.ormaDogTrailsTerrainGuide': 'ORMA: Sentieri a misura di cane',
     'page.index.site': 'Sito',
     'page.index.whatsNew': 'Notifiche',
@@ -4737,7 +4773,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261217-2"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261227-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 
@@ -4794,7 +4830,14 @@
   // from data/trail-text-it/<id>.js, keyed by the English sentence. The trail
   // record itself stays English: search and the dog-match engine read it.
   function trailText(text){
-    if (lang !== 'it' || typeof text !== 'string') return text;
+    if (typeof text !== 'string') return text;
+    // The plain wording readers get (data/trail-plain, docs/editorial/trail-wording.md),
+    // keyed by the record's own English sentence. Only what is shown changes:
+    // the record, which scoring and seasons read, stays as it is, and a record
+    // that is edited later simply stops matching.
+    const plain = window.ORMA_TRAIL_PLAIN && window.ORMA_TRAIL_PLAIN[lang === 'it' ? 'it' : 'en'];
+    if (plain && Object.prototype.hasOwnProperty.call(plain, text)) return plain[text];
+    if (lang !== 'it') return text;
     const table = window.ORMA_TRAIL_TEXT_IT;
     return (table && Object.prototype.hasOwnProperty.call(table, text) && table[text]) || text;
   }
@@ -4821,7 +4864,7 @@
       // hand translations in a generated data file.
       if (field === 'desc' && obj.curated === false) return translateImportedDesc(obj.desc || '');
     }
-    return obj[field] || '';
+    return trailText(obj[field]) || '';
   }
 
   function translateImportedDesc(s){

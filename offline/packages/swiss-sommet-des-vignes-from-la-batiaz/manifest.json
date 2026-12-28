@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "swiss-sommet-des-vignes-from-la-batiaz",
   "name": "Sommet des Vignes from La Bâtiaz",
-  "version": "2026.12.26-beta.1",
-  "generatedAt": "2026-12-26T07:51:33.198Z",
-  "scoringVersion": "1.10.0",
+  "version": "2026.12.28-beta.2",
+  "generatedAt": "2026-12-28T01:16:15.539Z",
+  "scoringVersion": "1.11.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 2084521,
+  "packageBytes": 2085045,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.0942,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sommet des Vignes from La Bâtiaz safety information",
       "url": "safety.json",
-      "bytes": 1993,
-      "sha256": "81535c90c75c2b99db1111d186fd3c855ed179655193d502d42be27217c1e2c1"
+      "bytes": 2517,
+      "sha256": "90f229a97f37764b3d06b8480e960d57eb34899423485d3a6328b7e63e0383b2"
     }
   ]
 }

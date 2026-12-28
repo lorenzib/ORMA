@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "huttschlag-path-naturkundlicherlehrweg-schodersee",
+  "distanceKm": 11.2,
+  "ascentM": 415,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1039
+    },
+    {
+      "km": 0.9,
+      "elev": 1065
+    },
+    {
+      "km": 1.7,
+      "elev": 1063
+    },
+    {
+      "km": 2.6,
+      "elev": 1101
+    },
+    {
+      "km": 3.4,
+      "elev": 1268
+    },
+    {
+      "km": 4.3,
+      "elev": 1349
+    },
+    {
+      "km": 5.1,
+      "elev": 1433
+    },
+    {
+      "km": 5.7,
+      "elev": 1446
+    },
+    {
+      "km": 5.9,
+      "elev": 1445
+    },
+    {
+      "km": 6.7,
+      "elev": 1368
+    },
+    {
+      "km": 7.5,
+      "elev": 1296
+    },
+    {
+      "km": 8.4,
+      "elev": 1159
+    },
+    {
+      "km": 9.3,
+      "elev": 1067
+    },
+    {
+      "km": 10.1,
+      "elev": 1067
+    },
+    {
+      "km": 11,
+      "elev": 1049
+    },
+    {
+      "km": 11.2,
+      "elev": 1039
+    }
+  ]
+}

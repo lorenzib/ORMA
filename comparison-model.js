@@ -121,7 +121,7 @@
     // dog, so the phrases do not repeat it.
     // Never under a Not recommended verdict: there the list reads as
     // reassurance that contradicts the verdict in the row above.
-    const fine = view && !concerns.length && recommendation.category !== 'not-recommended'
+    const fine = view && !concerns.length && !/^not-recommended/.test(recommendation.category || '')
       ? view.fine.slice(0, 4) : [];
     // A missing profile field is not a property of a trail, and in a table
     // comparing trails for one dog it would be the same on every column.
@@ -145,10 +145,11 @@
           // a strong option are separated by the rows below this one -- their
           // distance, climb, terrain, water and shade -- not by three points of
           // a score whose evidence does not carry that precision.
-          ? cell(categoryLabel(recommendation.category), recommendation.category === 'not-recommended' ? 'caution' : 'known',
+          ? cell(categoryLabel(recommendation.category), /^not-recommended/.test(recommendation.category || '') ? 'caution' : 'known',
             // How sure the verdict is, in the shared words. The scoring
             // version was a note for us, not for the reader.
-            confidenceWords(recommendation.confidence) || null)
+            (root && root.OrmaMatchVerdict && root.OrmaMatchVerdict.usualLine
+              && root.OrmaMatchVerdict.usualLine(recommendation, root.t)) || confidenceWords(recommendation.confidence) || null)
           : unknown(),
         reasons: concerns.length || fine.length
           ? cell(concerns.length ? concerns.join(' ') : sentence(fine),

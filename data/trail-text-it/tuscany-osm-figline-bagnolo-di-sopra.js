@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Figline, where path 412B starts": "Figline, dove parte il sentiero 412B",
-  "Route map of Figline to Bagnolo di Sopra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Figline a Bagnolo di Sopra: il tracciato e la salita, disegnati da ORMA",
+  "A village below a wooded hill, seen across olive groves": "Un paese sotto una collina boscosa, visto oltre gli uliveti",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Figline. Path 412B starts here: follow its red and white waymarks.": "Parti da Figline. Il sentiero 412B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 412B to Bagnolo di Sopra. Come back the same way.": "Segui i segnavia del sentiero 412B fino a Bagnolo di Sopra. Torna per la stessa via.",
   "Path 412B waymarks from Figline; Bagnolo di Sopra; back the same way.": "Segnavia del sentiero 412B da Figline; Bagnolo di Sopra; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Figline, near the walk": "Figline, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 50 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Valestra, Carpineti, where CAI path 618A starts": "Valestra, Carpineti, dove parte il sentiero CAI 618A",
-  "Route map of Passo della Regina from Valestra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valestra al Passo della Regina: il tracciato e la salita, disegnati da ORMA",
+  "A village among green meadows and woods": "Un paese tra prati verdi e boschi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Valestra (Carpineti), at about 684 m. The red and white signs for CAI path 618A start here.": "Parti da Valestra (Carpineti), a circa 684 m. Qui partono i segnavia bianco-rossi del sentiero CAI 618A.",
   "Follow the signs for CAI path 618A to Passo della Regina. Come back the same way.": "Segui i segnavia del sentiero CAI 618A fino al Passo della Regina. Torna per la stessa via.",
   "CAI path 618A signs at Valestra; Passo della Regina; back the same way.": "Segnavia del sentiero CAI 618A a Valestra; Passo della Regina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Valestra seen from above, near the walk": "Valestra vista dall’alto, vicino al percorso"
 });

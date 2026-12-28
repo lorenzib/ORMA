@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "grossarl-path-16-waldhof",
+  "distanceKm": 2.3,
+  "ascentM": 107,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 897
+    },
+    {
+      "km": 0.2,
+      "elev": 904
+    },
+    {
+      "km": 0.4,
+      "elev": 918
+    },
+    {
+      "km": 0.5,
+      "elev": 936
+    },
+    {
+      "km": 0.6,
+      "elev": 939
+    },
+    {
+      "km": 0.7,
+      "elev": 928
+    },
+    {
+      "km": 0.9,
+      "elev": 902
+    },
+    {
+      "km": 1,
+      "elev": 904
+    },
+    {
+      "km": 1.2,
+      "elev": 880
+    },
+    {
+      "km": 1.4,
+      "elev": 902
+    },
+    {
+      "km": 1.5,
+      "elev": 920
+    },
+    {
+      "km": 1.7,
+      "elev": 938
+    },
+    {
+      "km": 1.9,
+      "elev": 919
+    },
+    {
+      "km": 2.1,
+      "elev": 907
+    },
+    {
+      "km": 2.3,
+      "elev": 903
+    }
+  ]
+}

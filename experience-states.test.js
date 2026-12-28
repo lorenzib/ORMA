@@ -67,17 +67,20 @@ describe('empty states and long-form navigation', () => {
     window.eval(read('guide-navigation.js'));
     const en = document.querySelector('[data-lang-block="en"]');
     const h2s = [...en.querySelectorAll('h2')].map(h => h.textContent);
-    // Layout A (owner, 4 Dec 2026): the two scores, then one chapter per
-    // step, each opening on the photo the homepage cards used.
-    expect(h2s).toEqual(['Two scores on every trail', 'We assess the trail', 'You add your dog', 'We explain the match']);
+    // One match from three things (owner, 27 Dec 2026: "we are assessing the
+    // trails, the conditions, and the health of the dog to come up with a
+    // match"), never two ratings; then one chapter per step.
+    expect(h2s).toEqual(['One match, from three things', 'We assess the trail', 'We check the day', 'We look at your dog', 'You get one match']);
+    expect(document.body.textContent).not.toMatch(/two scores|two ratings|due punteggi|due giudizi/i);
     expect([...en.querySelectorAll('.sc-step-photo')].map(img => img.getAttribute('src').split('?')[0]))
       .toEqual(['images/orma-how-assess.jpg', 'images/orma-how-add-dog.jpg', 'images/orma-how-match.jpg']);
     // Kept simple (owner, 4 Dec 2026): no "On this page" box, one expander
     // (the full rule list), and the #steepness / #level-* links still land.
     expect(document.querySelector('.guide-page-nav[data-generated]')).toBeNull();
     for(const block of document.querySelectorAll('[data-lang-block]')){
-      expect(block.querySelectorAll('details')).toHaveLength(1);
-      expect(block.querySelector('details .sc-ledger')).not.toBeNull();
+      expect(block.querySelectorAll('details')).toHaveLength(0);
+      expect(block.querySelector('#step-1 .sc-factors, #passo-1 .sc-factors')).not.toBeNull();
+      expect(block.querySelector('#step-2 .sc-factors, #passo-2 .sc-factors')).not.toBeNull();
     }
     expect(en.querySelector('#steepness').textContent).toContain('18%');
     expect(document.querySelector('#pendenza')).not.toBeNull();

@@ -17,6 +17,7 @@ const { applyWinterSun } = require('./winter-sun');
 const { loadSlugOverrides, applyTrailNameOverrides } = require('./trail-slug-overrides');
 const { applyStartAccessPaths, DATA_FILE:ACCESS_FILE } = require('./start-access-paths');
 const { applyTrailAbout, DATA_FILE:ABOUT_FILE } = require('./trail-about');
+const { applyLeadLines, readLeadLines } = require('./lead-lines');
 const { applyRoadStretches, DATA_FILE:ROADS_FILE } = require('./road-stretches');
 
 const DEFAULT_FILES = [
@@ -95,7 +96,7 @@ function loadProductionTrails(root, files = DEFAULT_FILES, options = {}){
   // route-number facts are.
   return applyTrailNameOverrides(
     applyRouteNumberEvidence(
-      applyRoadStretches(applyTrailAbout(applyStartAccessPaths(applyWinterSun(applyDogSeasons(applyHutSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), imageOverrides), gallery), liftAccess), seasons), liftSeasons), roadSeasons), hutSeasons), dogSeasons), winterSun), access), about), roadStretches),
+      applyRoadStretches(applyLeadLines(applyTrailAbout(applyStartAccessPaths(applyWinterSun(applyDogSeasons(applyHutSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), imageOverrides), gallery), liftAccess), seasons), liftSeasons), roadSeasons), hutSeasons), dogSeasons), winterSun), access), about), readLeadLines(root)), roadStretches),
       root,
     ),
     loadSlugOverrides(root),

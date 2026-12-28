@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Piano Orizzontale dei Giovi, where path 223 starts": "Piano Orizzontale dei Giovi, dove parte il sentiero 223",
   "Route map of Piano Orizzontale dei Giovi to Pendici ovest del Bric Montaldo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piano Orizzontale dei Giovi a Pendici ovest del Bric Montaldo: il tracciato e la salita, disegnati da ORMA",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
-  "Start at Piano Orizzontale dei Giovi. Path 223 starts here: follow its red and white waymarks.": "Parti dal Piano Orizzontale dei Giovi. Il sentiero 223 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Start at Piano Orizzontale dei Giovi. Path 223 starts here: look for its waymark, a red circle with a horizontal bar through it.": "Parti dal Piano Orizzontale dei Giovi. Il sentiero 223 parte da qui: cerca il suo segnavia, un cerchio rosso barrato orizzontalmente.",
   "Follow the waymarks of path 223 to Pendici ovest del Bric Montaldo. Come back the same way.": "Segui i segnavia del sentiero 223 fino a Pendici ovest del Bric Montaldo. Torna per la stessa via.",
   "Path 223 waymarks from Piano Orizzontale dei Giovi; Pendici ovest del Bric Montaldo; back the same way.": "Segnavia del sentiero 223 dal Piano Orizzontale dei Giovi; Pendici ovest del Bric Montaldo; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
