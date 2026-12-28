@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A walk through woods and clearings, past the pond at the Col du Lein, to the small lake of Le Goilly. Come back the same way.": "Una passeggiata tra boschi e radure, oltre lo stagno del Col du Lein, fino al laghetto Le Goilly. Ritorno per la stessa via.",
   "Go in summer or early autumn: the highest point is at about 1,720 m, where snow stays late. About half of the walk is in the shade.": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.720 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
   "About 0.9 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 0,9 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
-  "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un decimo del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+  "About a tenth of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un decimo della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
   "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "La Boveresse, Saxon, on waymarked path 58": "La Boveresse, Saxon, sul sentiero 58",

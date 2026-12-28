@@ -3,7 +3,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "a climb from Nax through woods and clearings to the small lake of Vernamiège": "una salita da Nax tra boschi e radure fino al laghetto di Vernamiège",
   "A climb from Nax through woods and clearings to the small lake of Vernamiège. Come back the same way.": "Una salita da Nax tra boschi e radure fino al laghetto di Vernamiège. Ritorno per la stessa via.",
   "Go in summer or early autumn: the highest point is at about 1,748 m, where snow stays late. About half of the walk is in the shade.": "Vai d’estate o all’inizio dell’autunno: il punto più alto è a circa 1.748 m, dove la neve resta a lungo. Circa metà del percorso è all’ombra.",
-  "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+  "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
   "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
   "Forest track and path": "Strada forestale e sentiero",
   "Nax, Mont-Noble, on waymarked path 58": "Nax, Mont-Noble, sul sentiero 58",

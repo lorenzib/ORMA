@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A path that branches off near Derborence is closed because of rockfall: keep out of the areas signed as closed.": "Un sentiero che si stacca vicino a Derborence è chiuso per caduta massi: non entrare nelle zone segnalate come chiuse.",
   "In the Derborence nature reserve everyone stays on the paths, dogs too": "Nella riserva naturale di Derborence tutti restano sui sentieri, anche i cani",
   "About 4.2 km is mountain path (T2), steep or rough in places: you and your dog need to be sure-footed.": "Circa 4,2 km sono sentiero di montagna (T2), ripido o sconnesso in alcuni punti: serve passo sicuro, per te e per il cane.",
-  "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto del percorso è su stradine asfaltate tranquille: tieni il cane vicino, possono passare auto.",
+  "About a quarter of the walk is on quiet paved lanes: keep your dog close, as cars may pass.": "Circa un quarto della camminata è su stradine asfaltate tranquille: tieni vicino il cane, possono passare auto.",
   "In summer, cows or sheep may be grazing here. Keep your dog on a lead near them and their guard dogs.": "D’estate qui possono pascolare mucche o pecore. Tieni il cane al guinzaglio vicino a loro e ai cani da guardia.",
   "Mountain path": "Sentiero di montagna",
   "Godey, Conthey, on the Via Alpina path": "Godey, Conthey, sul sentiero Via Alpina",
