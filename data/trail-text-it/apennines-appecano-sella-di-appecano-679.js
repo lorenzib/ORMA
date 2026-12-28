@@ -11,5 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Appecano (Terni), at about 553 m. The red and white signs for CAI path 679 start here.": "Parti da Appecano (Terni), a circa 553 m. Qui partono i segnavia bianco-rossi del sentiero CAI 679.",
   "Follow the signs for CAI path 679 to Sella di Appecano. Come back the same way.": "Segui i segnavia del sentiero CAI 679 fino alla Sella di Appecano. Torna per la stessa via.",
   "CAI path 679 signs at Appecano; Sella di Appecano; back the same way.": "Segnavia del sentiero CAI 679 ad Appecano; Sella di Appecano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "Stone houses at the foot of a tall wooded hill": "Case di pietra ai piedi di un’alta collina boscosa",
+  "Appecano and its wooded hill": "Appecano e la sua collina boscosa"
 });

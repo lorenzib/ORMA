@@ -12,5 +12,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Botta (Melle), at about 950 m. The red and white signs for waymarked path U85 start here.": "Parti da Botta (Melle), a circa 950 m. Qui partono i segnavia bianco-rossi del sentiero U85.",
   "Follow the signs for waymarked path U85 past Chiabreri, Meira Botta, Paradisot and Madonna degli Arvatti to Santuario di Valmala. Come back the same way.": "Segui i segnavia del sentiero U85 passando per Chiabreri, Meira Botta, Paradisot e Madonna degli Arvatti fino al Santuario di Valmala. Torna per la stessa via.",
   "Waymarked path U85 signs at Botta; Chiabreri; Meira Botta; Paradisot; Madonna degli Arvatti; Santuario di Valmala; back the same way.": "Segnavia del sentiero U85 a Botta; Chiabreri; Meira Botta; Paradisot; Madonna degli Arvatti; Santuario di Valmala; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "A large sanctuary on a snowy slope beside bare woods": "Un grande santuario su un pendio innevato accanto a boschi spogli",
+  "The Santuario di Valmala in winter": "Il Santuario di Valmala in inverno"
 });

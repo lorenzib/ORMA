@@ -107515,13 +107515,13 @@
       reviewedAt: '2026-12-10',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "The Santuario di Valmala in winter (F Ceragioli on Wikimedia Commons, CC BY-SA 3.0), 2007-01-28, it shows Santuario di Valmala, which OpenStreetMap places 54 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 6.8 km from Botta, Melle, where waymarked path U85 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 13.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the red and white signs for waymarked path U85 from Botta to Santuario di Valmala, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path U85 one way: 6.8 km from Botta (about 950 m) to Santuario di Valmala (about 1,384 m), grade E. There and back on the same path: 13.6 km with 708 m of climb in all, about 5 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -161780,13 +161780,13 @@
       reviewedAt: '2026-12-10',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "Ponna seen from Monte Sertore (Maurizio Moro5153 on Wikimedia Commons, CC BY-SA 4.0), 2020-05-09, it shows Ponna Superiore, which OpenStreetMap places 11 m from the line; the camera position is 707 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 1.5 km from Ponna Superiore, Ponna, where waymarked path 843 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the red and white signs for waymarked path 843 from Ponna Superiore to Bolla del Tellero, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path 843 one way: 1.5 km from Ponna Superiore (about 903 m) to Bolla del Tellero (about 1,109 m), grade E. There and back on the same path: 3.1 km with 196 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -201636,13 +201636,13 @@
       reviewedAt: '2026-12-12',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "The Stura river at Rossiglione (Андрей Романенко on Wikimedia Commons, CC BY-SA 4.0), 2025-07-19, it shows Nostra Signora Assunta, which OpenStreetMap places 300 m from the line; the camera position is 1304 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 3 km from Rossiglione, where path 124 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the waymarks of path 124 from Rossiglione to Cascina Veirera, as the Ente Parco del Beigua numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 124 one way: 3.0 km from Rossiglione (about 310 m) to Cascina Veirera (about 420 m), grade E. There and back on the same path: 6.0 km with 403 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.179 km, 99 m of climb, 2:00 h one way."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -315305,13 +315305,13 @@
       reviewedAt: '2026-12-10',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "The Madonna di Loreto chapel at Boccioleto, near the walk (Francoerbi on Wikimedia Commons, CC0), 2026-07-23, geotagged 470 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 3.7 km from Casetti, Boccioleto, where waymarked path 371 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the red and white signs for waymarked path 371 from Casetti to Cà d'Marco, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path 371 one way: 3.7 km from Casetti (about 682 m) to Cà d'Marco (about 1,409 m), grade E. There and back on the same path: 7.4 km with 766 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -356137,13 +356137,13 @@
       reviewedAt: '2026-12-10',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026). A photo was shown on 25 and 26 December 2026 and taken off: neither its camera nor the place it shows could be put within 500 m of the line (owner's 500 m rule, 21 Dec).",
+        photo: "Snowy spruces at Prali, near the walk (luigi27111967 on Wikimedia Commons, CC BY 3.0), 2004-01-02, geotagged 33 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 7.3 km from Prali, where waymarked path 224 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 65 OSM ways along the published line out and back, 14.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the red and white signs for waymarked path 224 from Prali to Fontane, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Waymarked path 224 one way: 7.3 km from Prali (about 1,449 m) to Fontane (about 1,520 m), grade E. There and back on the same path: 14.7 km with 496 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -371637,13 +371637,13 @@
       reviewedAt: '2026-12-15',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo checked for this walk yet (22 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "Crest-Voland seen from the Tête du Torraz (Guilhem Vellut on Wikimedia Commons, CC BY 2.0), 2021-07-05, it shows Crest-Voland, which OpenStreetMap places 290 m from the line; the camera position is 6893 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 1.5 km from Les Pieux, Crest-Voland, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the yellow waymarks from Les Pieux to Les Praz, about 1.5 km each way, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "The waymarked path one way: 1.5 km from Les Pieux (about 1,132 m) to Les Praz (about 1,152 m). There and back on the same path: 3.0 km with 136 m of climb in all, about 1 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -390021,13 +390021,13 @@
       reviewedAt: '2026-12-15',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "A waterfall near the walk (Orit Kislev on Wikimedia Commons, CC BY 3.0), 2015-08-16, geotagged 108 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 1.8 km from La Pissoire, Attignat-Oncin, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the yellow waymarks from La Pissoire to Les Rousses, about 1.8 km each way, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "The waymarked path one way: 1.8 km from La Pissoire (about 883 m) to Les Rousses (about 953 m). There and back on the same path: 3.6 km with 116 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -390089,13 +390089,13 @@
       reviewedAt: '2026-12-15',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "The Orbanne viaduct and Mont Aiguille, near the walk (Jvillafruela on Wikimedia Commons, CC BY-SA 4.0), 2014-08-16, geotagged 356 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 1.7 km from Les Riperts, Saint-Martin-de-Clelles, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the yellow waymarks from Les Riperts to Au Fontaniou, about 1.7 km each way, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "The waymarked path one way: 1.7 km from Les Riperts (about 862 m) to Au Fontaniou (about 852 m). There and back on the same path: 3.3 km with 123 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -390226,13 +390226,13 @@
       reviewedAt: '2026-12-15',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "A stream near Le Versoud, near the walk (Binnette on Wikimedia Commons, CC BY-SA 4.0), 2024-06-02, geotagged 10 m from the line. Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 3.5 km from Les Monts, La Rivière, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the yellow waymarks from Les Monts to Le Cuchet, about 3.5 km each way, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "The waymarked path one way: 3.5 km from Les Monts (about 506 m) to Le Cuchet (about 858 m). There and back on the same path: 6.9 km with 498 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -390294,13 +390294,13 @@
       reviewedAt: '2026-12-15',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "Venthon seen from Pallud, near the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 4.0), 2026-06-06, geotagged 140 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 1.5 km from Les Chapelles, Pallud, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the yellow waymarks from Les Chapelles to Les Batteries, about 1.5 km each way, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "The waymarked path one way: 1.5 km from Les Chapelles (about 504 m) to Les Batteries (about 715 m). There and back on the same path: 2.9 km with 206 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -390641,13 +390641,13 @@
       reviewedAt: '2026-12-15',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "The hamlet of Celliers Dessus (CHABERT Louis on Wikimedia Commons, CC BY-SA 4.0), 2020-08-13, it shows Celliers Dessus, which OpenStreetMap places 322 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 3 km from Celliers Dessus, La Léchère, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the yellow waymarks from Celliers Dessus to Sous les Charmettes, about 3.0 km each way, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "The waymarked path one way: 3.0 km from Celliers Dessus (about 1,333 m) to Sous les Charmettes (about 1,482 m). There and back on the same path: 6.0 km with 319 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -390711,13 +390711,13 @@
       reviewedAt: '2026-12-15',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "The Télégraphe mountain seen from Pas du Roc, near the walk (Florian Pépellin on Wikimedia Commons, CC BY-SA 4.0), 2026-04-25, geotagged 458 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 1.9 km from Calypso, Valloire, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the yellow waymarks from Calypso to La Conduite Forcée, about 1.9 km each way, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "The waymarked path one way: 1.9 km from Calypso (about 698 m) to La Conduite Forcée (about 974 m). There and back on the same path: 3.8 km with 460 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -397406,13 +397406,13 @@
       reviewedAt: '2026-12-24',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "Appecano and its wooded hill (LigaDue on Wikimedia Commons, CC BY-SA 4.0), 2025-04-28, it shows Appecano, which OpenStreetMap places 12 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 3.4 km from Appecano, Terni, where CAI path 679 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbrian Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the red and white signs for CAI path 679 from Appecano to Sella di Appecano, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "CAI path 679 one way: 3.4 km from Appecano (about 553 m) to Sella di Appecano (about 897 m), grade E. There and back on the same path: 6.7 km with 376 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -398027,13 +398027,13 @@
       reviewedAt: '2026-12-24',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "Vasciano (LigaDue on Wikimedia Commons, CC BY-SA 4.0), 2023-05-02, it shows Vasciano, which OpenStreetMap places 41 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 3.3 km from Vasciano, Stroncone, where CAI path 637 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbrian Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the red and white signs for CAI path 637 from Vasciano to Croce di San Valentino, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "CAI path 637 one way: 3.3 km from Vasciano (about 439 m) to Croce di San Valentino (about 633 m), grade E. There and back on the same path: 6.6 km with 324 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -398165,13 +398165,13 @@
       reviewedAt: '2026-12-24',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "No photo yet (no usable openly licensed photo within 500 m of the line or of a named place there (Wikimedia Commons by position and by place category, and Panoramax, searched 26 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        photo: "The ruined castle of Vasciano, near the walk (LigaDue on Wikimedia Commons, CC BY-SA 4.0), 2023-05-02, it shows Vasciano, which OpenStreetMap places 28 m from the line; the file has no camera position (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-28, in place of the route map.",
         route: "Official one-way walk of 2.1 km from Vasciano, Stroncone, where CAI path 638 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbrian Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the red and white signs for CAI path 638 from Vasciano to Monumento ai Caduti Partigiani, as the waymarks number it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "CAI path 638 one way: 2.1 km from Vasciano (about 438 m) to Monumento ai Caduti Partigiani (about 824 m), grade E. There and back on the same path: 4.3 km with 385 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [

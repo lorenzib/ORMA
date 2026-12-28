@@ -11,5 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Les Pieux (Crest-Voland), at about 1,132 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Pieux (Crest-Voland), a circa 1.132 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Praz. The path keeps roughly level to Les Praz, at about 1,152 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Praz. Il percorso resta più o meno in quota fino a Les Praz, a circa 1.152 m. Torna per la stessa via.",
   "The waymarked path signs at Les Pieux; Les Praz; back the same way.": "Segnavia del sentiero segnato a Les Pieux; Les Praz; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "A village on green slopes below wooded mountains, with snowy peaks behind": "Un paese su pendii verdi sotto montagne boscose, con cime innevate dietro",
+  "Crest-Voland seen from the Tête du Torraz": "Crest-Voland visto dalla Tête du Torraz"
 });

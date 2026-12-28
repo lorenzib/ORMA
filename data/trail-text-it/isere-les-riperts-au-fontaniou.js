@@ -11,5 +11,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Les Riperts (Saint-Martin-de-Clelles), at about 862 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Riperts (Saint-Martin-de-Clelles), a circa 862 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Au Fontaniou. The path keeps roughly level to Au Fontaniou, at about 852 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino ad Au Fontaniou. Il percorso resta più o meno in quota fino ad Au Fontaniou, a circa 852 m. Torna per la stessa via.",
   "The waymarked path signs at Les Riperts; Au Fontaniou; back the same way.": "Segnavia del sentiero segnato a Les Riperts; Au Fontaniou; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto",
+  "A stone railway viaduct in wooded hills, with a flat-topped rock peak above": "Un viadotto ferroviario in pietra tra colline boscose, con una cima rocciosa dalla sommità piatta",
+  "The Orbanne viaduct and Mont Aiguille, near the walk": "Il viadotto dell’Orbanne e il Mont Aiguille, vicino al percorso"
 });
