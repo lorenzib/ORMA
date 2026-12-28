@@ -87202,6 +87202,7 @@
       desc: "From Sigriswil over the Panoramabrücke and up through the Aeschlen pastures to the wooden lookout tower on the Blueme, high above Lake Thun, and back the same way: about 12.8 km, 5 h 50."
     },
     'interlaken-iseltwald-panorama': {
+      // Path warning, 27 December 2026: Federal hiking closures (geo.admin.ch, ch.astra.wanderland-sperrungen_umleitungen), read 27 December 2026: “Deponie Boden-Töipalm, geänderte Streckenführung, bis auf Weiteres”; “Iseltwald - Brienz, Steinschlag, 08.12.2026 – 09.04.2027”. On our line: km 9.3-9.4; lakeside path leaves at km 0.7. Until further notice; lakeside path 8 Dec 2026 - 9 Apr 2027: take the warning down then.
       // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
       // Interlaken Tourismus on Outdooractive: “Percorso panoramico Iseltwald”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
       // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes (residential, unclassified, service) 5.1 km, 44% of the line, under half (hamlet lanes rule); it passes under the A8 twice (30 m within 6 m, no walking on it). The rest is farm track and path. No T2 (OSM). Signed in the village as route 4, green. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
@@ -87252,7 +87253,7 @@
       shadeCoverage: 46,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ["The first stretch follows the village lanes along the lake, busy with visitors in summer: keep your dog close there","Cows graze the Hagweid and Bärlouena meadows in summer: lead short near the herd and go round it calmly"],
+      surfaceHazards: ["The path towards Boden is closed until further notice, and the closure includes about 100 m of this walk, from about 9.3 km. Follow the signs there. From 8 December 2026 to 9 April 2027 the lakeside path to Giessbach is closed too: at about 0.7 km, stay on the lane above it.","The first stretch follows the village lanes along the lake, busy with visitors in summer: keep your dog close there","Cows graze the Hagweid and Bärlouena meadows in summer: lead short near the herd and go round it calmly"],
       terrainType: "Village and farm lanes, farm tracks and forest paths",
       shadeDescription: "About half in shade, in the woods above the lake; the lakeside lanes and the meadows round Isch are open.",
       terrainDescription: "A panoramic loop above Lake Brienz from the old fishing village of Iseltwald, with its castle on a wooded point. Farm tracks and woodland paths climb to the scattered farms of Hagweid and Bärlouena, with views across the turquoise lake to the Brienzer Rothorn, before quiet lanes bring you down past the hamlets of Isch, Muoschbach and Sengg.",
@@ -87268,6 +87269,7 @@
       desc: "A panoramic loop from Iseltwald on Lake Brienz, past Schloss Seeburg and up through the woods and meadows of Hagweid and Bärlouena to Isch, and back by Muoschbach and Sengg: 11.5 km, 3:25 h."
     },
     'interlaken-iseltwald-muoschbachweg': {
+      // Path warning, 27 December 2026: Federal hiking closures (geo.admin.ch, ch.astra.wanderland-sperrungen_umleitungen), read 27 December 2026: “Deponie Boden-Töipalm, geänderte Streckenführung, bis auf Weiteres”. On our line: km 1.5-2.1. Until further notice: take the warning down then.
       // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
       // Interlaken Tourismus on Outdooractive: “Muoschbachweg”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
       // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 1.7 km, 35% of the line, under half (hamlet lanes rule); it passes under the A8 (20 m within 6 m, no walking on it). The rest is path and track. No T2 (OSM). Signed in the village as route 1, purple. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
@@ -87318,7 +87320,7 @@
       shadeCoverage: 74,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream","The walk ends on the village lanes along the lake, busy with visitors in summer: keep your dog close there"],
+      surfaceHazards: ["The path from about 1.5 km to 2.1 km, near Boden, is closed until further notice. Follow the signed detour, then pick up the route 1 signs again.","The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream","The walk ends on the village lanes along the lake, busy with visitors in summer: keep your dog close there"],
       terrainType: "Village and farm lanes, forest paths and a short farm track",
       shadeDescription: "Mostly in shade: three quarters of the way runs through the woods above Iseltwald; the meadows at Fura are open.",
       terrainDescription: "A short, shady loop above Iseltwald: up through the woods to the Mülibach waterfall, out over the meadows of Fura with views over Lake Brienz, along the slope to the hamlet of Muoschbach and back by the Louberli farm, where rescued farm animals live out their lives.",
@@ -87334,6 +87336,7 @@
       desc: "A short loop from Iseltwald up past the Mülibach waterfall to the hamlets of Fura and Muoschbach and back by the Louberli farm to Lake Brienz: 4.9 km, 1:50 h."
     },
     'interlaken-iseltwald-senggflueweg': {
+      // Path warning, 27 December 2026: Federal hiking closures (geo.admin.ch, ch.astra.wanderland-sperrungen_umleitungen), read 27 December 2026: “Deponie Boden-Töipalm, geänderte Streckenführung, bis auf Weiteres”. On our line: km 2.7-3.3. Until further notice: take the warning down then.
       // Hand audit: 2 December 2026, verified on arrival (Interlaken + Locarno batch 1, walks from Interlaken Tourismus and Ascona-Locarno Tourism on Outdooractive).
       // Interlaken Tourismus on Outdooractive: “Senggflueweg”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
       // Commune: Iseltwald. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes 1.4 km, 30% of the line, under half (hamlet lanes rule); it passes under the A8 (40 m within 6 m, no walking on it). The rest is path and track. No T2 (OSM). The board’s own line makes a side trip up to the Senggflue lookout and back (319 m). Signed in the village as route 2, yellow. Dog rule: canton of Bern lead on grazed pastures (Hundegesetz Art. 7); Iseltwald has no rule of its own online.
@@ -87384,7 +87387,7 @@
       shadeCoverage: 46,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["The Senggflue lookout is a rocky edge above the lake: keep your dog on a short lead there","The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream"],
+      surfaceHazards: ["The path from about 2.7 km to 3.3 km, near Boden, is closed until further notice. Follow the signed detour, then pick up the route 2 signs again.","The Senggflue lookout is a rocky edge above the lake: keep your dog on a short lead there","The path by the Mülibach waterfall is wet and slippery: keep your dog close and out of the stream"],
       terrainType: "Village and farm lanes, forest paths and a few steps",
       shadeDescription: "About half in shade, in the woods below the Senggflue and by the Mülibach; the lanes at Sengg and Fura are open.",
       terrainDescription: "A short loop above Iseltwald, the easiest of the village’s three signed walks: through the woods to the Senggflue, a rocky lookout with a fire place and a wide view over Lake Brienz, across the meadows of Sengg and Fura and down past the Mülibach waterfall to the lake.",
@@ -88076,6 +88079,7 @@
       desc: "A loop from Novaggio down the Magliasina valley in the Malcantone, past an old mill, mine workings and the old forge of the Maglio by its waterfall, and back through the riverside woods: about 6.7 km, 2 h 30."
     },
     'lugano-passeggiare-in-capriasca': {
+      // Path warning, 27 December 2026: Federal hiking closures (geo.admin.ch, ch.astra.wanderland-sperrungen_umleitungen), read 27 December 2026: “Ra Varina, Bau- & Unterhaltsarbeiten, 18.08.2026 – 31.03.2027”, 200 m, detour 249 m. On our line: km 10.0-10.2. Until 31 March 2027: take the warning down then.
       // Hand audit: 3 December 2026, verified on arrival (Lugano batch 1, walks from Lugano Region on Outdooractive).
       // Lugano Region on Outdooractive: “Passeggiare in Capriasca”, drawn on 97 OSM ways along its published line (data/board-line-routes.geojson).
       // Commune: Capriasca. No federal hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line (geo.admin.ch identify). Roads: village and farm lanes (residential, unclassified and service) 3.4 km, 30% of the line, under half (hamlet lanes rule); tertiary lanes in short pieces through the villages (Via alle Pezze 80 m, Via Gola di Lago 110 m and others) 220 m in all, and 40 m of the cantonal road (secondary) at a crossing, under 300 m. The rest is farm track and path. T1 (board and OSM). The board’s own line makes two short side trips, out and back on the same path (dry run: guide covered 99%). Dog rule: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4).
@@ -88126,7 +88130,7 @@
       shadeCoverage: 46,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ["The loop crosses the Boffalora, Basalupo and Nava wetlands: keep your dog on the path and out of the water","Village lanes take up nearly a third of the walk and cross the cantonal road once: keep your dog on a short lead in the villages"],
+      surfaceHazards: ["The path from about 10 km to 10.2 km, at Ra Varina, is closed for building work until 31 March 2027. Follow the short signed detour.","The loop crosses the Boffalora, Basalupo and Nava wetlands: keep your dog on the path and out of the water","Village lanes take up nearly a third of the walk and cross the cantonal road once: keep your dog on a short lead in the villages"],
       terrainType: "Village lanes, farm tracks and woodland paths, with some steps",
       shadeDescription: "About half in shade, in the chestnut groves and woods round the wetlands and below Bigorio; the fields and villages are open.",
       terrainDescription: "A long, gentle tour of the Capriasca, the green upland valley north of Lugano. Seventeen panels lead past old villages and dry-stone walls, fields, chestnut groves and orchards, the wetlands of Boffalora, Basalupo and Nava, the tower of Redde, and the Capuchin convent of Bigorio with its Via Crucis, high above the valley, before ending at the church of Santo Stefano in Tesserete.",
@@ -138060,6 +138064,7 @@
       desc: "A short, easy loop from Gfellen along a forest river to an old hermits’ alp with a tiny chapel, with a side path to a waterfall. 3.7 km, about 1 h 15."
     },
     'entlebuch-heiligkreuz-farneren-first': {
+      // Path warning, 27 December 2026: Federal hiking closures (geo.admin.ch, ch.astra.wanderland-sperrungen_umleitungen), read 27 December 2026: “Heiligkreuz, Forstarbeiten, 15.12.2026 – 03.04.2027”, about 244 m of our line, from 7.1 km. On our line: km 7.1-7.3 (detour leaves at km 6.7). Until 3 April 2027: take the warning down then.
       // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
       // the UNESCO Biosphäre Entlebuch on Outdooractive: “Rundwanderung Heiligkreuz-Farnere-First”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
       // A loop as the board draws it: 7.8 km, 456 m up and down, 2:45 h, Mittel (T2). Drawn 7.68 km on 31 OSM ways, clean loop, guide on the line 100%; the board’s line goes about 60 m out and back to the Farneren summit (1,572 m, summit book: sideTrip). From the pilgrimage village of Heiligkreuz along the protection-forest trail to the Stollenhüttli, up through the forest to the Farneren, along the open ridge to the Berghaus First and back down past the Wurzilla fairy-tale trail: a nature walk. Communes: Hasle, Schüpfheim (no commune dog rule published). Roads: none tertiary or bigger; lanes 8% (the first 400 m and the last 200 m in Heiligkreuz). OSM: T2 (mountain_hiking) 440 m, km 1.84 to 2.28, in the zigzag climb through the forest. Protected areas (geo.lu.ch, geo.admin.ch): the recommended (S20) wildlife rest zone Farneren/Reisteggwald at km 0.87 to 3.67, for which the canton’s dataset says dogs on a lead all year (zone time 1 December to 30 April; most of the line there is on its marked routes); the binding Schwarzmatt/Rinderberg zone (Hasle BZR art. 34) only touched at km 4.04; Klein Entlen moorland of national importance; Heiligkreuz forest reserve touched. Forest lead 1 April to 31 July over 6.1 km. Board months April to October. Map picture.
@@ -138112,7 +138117,7 @@
       shadeCoverage: 40,
       heatRisk: 'moderate',
       exposure: false,
-      surfaceHazards: ["The zigzag climb through the forest to the Farneren is a mountain path (graded T2) for about 450 m, steep and slippery when wet: wear proper shoes and keep your dog close","Cattle may graze the open ridge to the First in summer: keep your dog on a lead near the herds"],
+      surfaceHazards: ["The path from about 7.1 km to 7.3 km, just before Heiligkreuz, is closed for forestry work until 3 April 2027. A signed detour leaves the walk at about 6.7 km.","The zigzag climb through the forest to the Farneren is a mountain path (graded T2) for about 450 m, steep and slippery when wet: wear proper shoes and keep your dog close","Cattle may graze the open ridge to the First in summer: keep your dog on a lead near the herds"],
       terrainType: "Forest paths, ridge path and alp tracks",
       shadeDescription: "Shaded in the forest on the climb; the ridge to the First is open.",
       terrainDescription: "Forest tracks and paths, a steep zigzag climb through the forest to the Farneren, then an open ridge path and alp tracks back down; a short asphalt road at the start.",
@@ -206161,6 +206166,7 @@
       desc: "Waymarked path T23A from Serre up across open slopes and pastures to the path T23 junction near Colle Terziere, and back the same way: 7.6 km there and back with 639 m of climb, about 4 h 20."
     },
     'piedmont-acceglio-chiesa-parrocchiale-maria-vergine-assunta': {
+      // Path warning, 27 December 2026: OSM relation 15014051, note, survey 4 August 2023: between the Grange and the junction for Grange Vernet.
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 16).
       // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Acceglio – Grange Serri Soprano”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
@@ -206214,7 +206220,7 @@
       shadeCoverage: 29,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      surfaceHazards: ["Part of the climb was reported as badly overgrown with brambles and wild roses in August 2023. Check locally before you go, and turn back if you cannot get through","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
       terrainType: "Woodland and meadow path",
       shadeDescription: "Mostly open, with little shade.",
       terrainDescription: "A waymarked path (Valle Maira): from Acceglio (about 1,229 m) waymarked path T36 climbs across open slopes and pastures past Grange Serri di Mezzo to Grange Serri Soprano (about 1,878 m).",
@@ -264770,6 +264776,7 @@
       desc: "Path 535A from Casaglia to Poggio degli Allocchi, through the woods and open slopes of the Mugello: 6.8 km there and back with 488 m of climb, about 3 h 25."
     },
     'tuscany-osm-gattaia-giogana': {
+      // Path warning, 27 December 2026: OSM relation 9916962: status=closed 13 July 2025, state=closed 27 August 2025, no reason; no commune, park or CAI notice found.
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “356: Gattaia – Giogana”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
@@ -264821,7 +264828,7 @@
       shadeCoverage: 88,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["About 3.0 km of path 356 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      surfaceHazards: ["This path may be closed: OpenStreetMap has listed it as closed since July 2025, with no reason given. Check with the local CAI section before you go","About 3.0 km of path 356 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path and forest track on path 356, waymarked by the the CAI path network of the Tuscan Apennines (Rete Escursionistica Toscana), grade E: from Gattaia (about 370 m) to Giogana (about 890 m), between 370 m and 890 m.",
@@ -309226,6 +309233,7 @@
       desc: "Waymarked path 1 from Violan up through woods and clearings past Clapéon, Diseille, Chapelle de Saint Jacques and Pradiran-Gorris to Pradiran, and back the same way: 6.8 km there and back with 632 m of climb, about 4 h 15."
     },
     'piedmont-loreglia-colle-vallessa': {
+      // Path warning, 27 December 2026: OSM relation 8921894 (CAI Sezioni Est Monterosa), description and maintenance note, survey 1 September 2024.
       // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 23).
       // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Z02 - Loreglia - Monte Massone”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
@@ -309278,7 +309286,7 @@
       shadeCoverage: 77,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      surfaceHazards: ["The path between Loreglia and Alpe Quaggione was reported as abandoned and difficult in 2022, and again as abandoned in September 2024. Check locally before you go, and turn back if you lose the way","About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
       terrainType: "Mountain path",
       shadeDescription: "Mostly shaded in the woods.",
       terrainDescription: "A waymarked path (Lago di Mergozzo – Lake Maggiore): from Loreglia (about 718 m) waymarked path Z02 climbs through the woods past Santuario di San Gottardo, Alpe Gerbio and Chiesa della Madonna della Neve to Colle Vallessa (about 1,224 m).",
@@ -322483,6 +322491,7 @@
       desc: "Path 808B from Pian delle Capanne to Poggio delle Coste, through the woods and open slopes of the upper Valtiberina: 4.9 km there and back with 107 m of climb, about 1 h 30."
     },
     'tuscany-osm-cirignone-poggio-tre-vescovi': {
+      // Path warning, 27 December 2026: OSM relation 15000479: note “Chiuso per manutenzione” 19 July 2024, “Nuova tracciatura 2025” 12 May 2025, state=closed 22 September 2026 in place of access=no; no commune, park or CAI notice found.
       // Hand audit: 19 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 8).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Arezzo, Faenza and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “093: Cirignone – Sentiero 50 sotto Poggio Tre Vescovi”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
@@ -322533,7 +322542,7 @@
       shadeCoverage: 63,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      surfaceHazards: ["This path may be closed: it was shut for maintenance in July 2024 and given a new route in 2025, but OpenStreetMap still lists it as closed. Check with the local CAI section before you go","About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
       terrainType: "Path and forest track",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path and forest track on path 093, waymarked by the Club Alpino Italiano (CAI), grade E: from Cirignone (about 850 m) to Poggio Tre Vescovi (about 1160 m), between 850 m and 1170 m.",
@@ -392805,6 +392814,7 @@
       desc: "The waymarked path from Les Granges up through the woods to Planajeur, and back the same way: 4.5 km there and back with 226 m of climb, about 1 h 50."
     },
     'swiss-sommet-des-vignes-from-la-batiaz': {
+      // Path warning, 27 December 2026: Federal hiking closures (geo.admin.ch, ch.astra.wanderland-sperrungen_umleitungen), read 27 December 2026: “La Batiaz – Sommet des Vignes, bis auf Weiteres, gefährliche Strassenüberquerung”, beside our line: the walk’s own path is open. On our line: side path at km 1.2; our own path is open. Until further notice: take the warning down then.
       // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
       // the Swiss signposted hiking network on OpenStreetMap: “La Bâtiaz – Sommet des Vignes”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
@@ -392857,7 +392867,7 @@
       shadeCoverage: 8,
       heatRisk: 'high',
       exposure: false,
-      surfaceHazards: ["About 47% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 18 m in all: lead on there"],
+      surfaceHazards: ["At about 1.2 km, don’t take the direct path up to Sommet des Vignes: it’s closed for safety until further notice. Stay on the lane, then follow the signed detour.","About 47% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 18 m in all: lead on there"],
       terrainType: "Woodland and meadow path",
       shadeDescription: "Mostly open, with little shade.",
       terrainDescription: "A waymarked path (Rhône valley): from La Bâtiaz (about 467 m) the waymarked path climbs through the vineyards past Plan Cerisier to Sommet des Vignes (about 742 m).",
