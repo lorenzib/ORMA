@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-brumano-fuipiano-bocchetta-di-palio",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -35,13 +35,13 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-29",
       "licence": "ODbL"
     }
   ],
   "textIt": {
     "Brumano–Fuipiano road to Bocchetta di Palio": "Dalla strada Brumano–Fuipiano alla Bocchetta di Palio",
-    "the Brumano–Fuipiano road, where path 578 starts": "the Brumano–Fuipiano road, dove parte il sentiero 578",
+    "the Brumano–Fuipiano road, where path 578 starts": "la strada Brumano–Fuipiano, dove parte il sentiero 578",
     "About 0.9 km of path 578 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,9 km del sentiero 578 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

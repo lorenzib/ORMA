@@ -82887,7 +82887,7 @@
       terrainDescription: "A low walk for early spring at the foot of the Niesen: from Wimmis past its castle and church, across the Spissi meadows where spring snowflakes and snowdrops flower in March, along an old stone wall and through the Zünigwald to the chapel at Oey, in the Diemtigtal nature park.",
       waterDescription: "No drinking fountain mapped on the line; there are cafés and fountains in Wimmis and Oey at either end. Carry water for your dog.",
       dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). From 1 December to 31 July keep it on a lead through the Niesen wildlife protection area too, about km 2.1 to 3.5 on the way out and again on the way back.",
-      tips: "Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the snowdrops; the walk is low enough for most of the year.",
+      tips: "Start at Wimmis station: about 14.3 km there and back with 597 m of climb, about 5 h 10 by ORMA’s estimate. Go in March for the spring snowflakes; the walk is low enough for most of the year.",
       sourceLinks: [
         { label: "Berner Wanderwege, Durchs Jahr wandern - Bucaneve di marzo vicino a Wimmis", url: "https://www.outdooractive.com/it/r/37772583" },
         { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
@@ -209459,21 +209459,21 @@
     },
     'paularo-cai-449a-casera-meledis-alta-1085-m': {
       // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
-      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “. – Casera Meledis Alta: 1085 M”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Casera Meledis Bassa – Casera Meledis Alta”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
       // Communes: Paularo. Dog rules: Paularo: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Creta di Aip e Sella di Lanza. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 449A “SBRIZZA ADRIANO”, 2 km, 469 m, 1h 30′, grade E; line 1999 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 432 m up and 0 m down one way, high point 1557 m. Start access: public road within 200 m (OSM). Shade 70% judged by eye on aerial photos, 47 points along the line. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: ". – Casera Meledis Alta: 1085 M (Paularo, Alpi Carniche)",
+      area: "Casera Meledis Bassa – Casera Meledis Alta (Paularo, Alpi Carniche)",
       distance: 4,
       elevation: 432,
       hours: '2.80',
       routeShape: 'out-and-back',
-      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 449A one way, between . and Casera Meledis Alta: 1085 M (2 km, 469 m of climb, 1h 30′, climb counted one way). ORMA walks it there and back on the same path: 4.0 km with 432 m of climb, about 2 h 50, measured by ORMA on the line.",
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 449A one way, between Casera Meledis Bassa and Casera Meledis Alta (2 km, 469 m of climb, 1h 30′, climb counted one way). ORMA walks it there and back on the same path: 4.0 km with 432 m of climb, about 2 h 50, measured by ORMA on the line.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at . (about 1,125 m), where CAI path 449A begins by the road; park with care where parking is allowed.",
-        "sequence": "Follow the red and white signs for CAI path 449A towards Casera Meledis Alta: 1085 M. It reaches Casera Meledis Alta: 1085 M (about 1,557 m) after 2.0 km. Come back the same way.",
-        "switches": "CAI 449A signs from .; on to Casera Meledis Alta: 1085 M; back the same way.",
+        "start": "Start at Casera Meledis Bassa (about 1,125 m), where CAI path 449A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 449A towards Casera Meledis Alta. It reaches Casera Meledis Alta (about 1,557 m) after 2.0 km. Come back the same way.",
+        "switches": "CAI 449A signs from Casera Meledis Bassa; on to Casera Meledis Alta; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 449A (relation 20727547), the CAI path’s waymarked line",
@@ -209491,15 +209491,15 @@
       routeAudit: {
         photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 2 km from ., where CAI path 449A begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for CAI path 449A and Casera Meledis Alta: 1085 M from ., as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        routeNumbers: "Follow the red and white signs for CAI path 449A and Casera Meledis Alta from Casera Meledis Bassa, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Official one way: 2 km, 469 m of climb, 1h 30′, between . and Casera Meledis Alta: 1085 M (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 449A). There and back on the same path: 4.0 km with 432 m of climb in all, about 2 h 50, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+        elevation: "Official one way: 2 km, 469 m of climb, 1h 30′, between Casera Meledis Bassa and Casera Meledis Alta (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 449A). There and back on the same path: 4.0 km with 432 m of climb in all, about 2 h 50, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 449A “. – Casera Meledis Alta: 1085 M”",
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 449A “Casera Meledis Bassa – Casera Meledis Alta”",
           "Comune di Paularo, Regolamento di Polizia Urbana (cover: 'Approvato con Delibera di Giunta Comunale n. 138 di data 04/09/2004'), Art. 32 c.1 (Cani): “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; muzzle only for “morsicatori” dogs already reported to the vet service. Art. 1 c.2: the regolamento “è efficace in tutti gli spazi ed aree pubbliche nonchè in quelle private gravate da servitù di pubblico passaggio”. The commune's own wording, no place limit.",
           "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
           "Natura 2000: the line crosses IT3321001 Alpi Carniche; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
@@ -209510,21 +209510,21 @@
       shadeCoverage: 70,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ["Paularo asks for dogs on a lead in places open to the public","Cows may graze around Casera Meledis Alta: 1085 M in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      surfaceHazards: ["Paularo asks for dogs on a lead in places open to the public","Cows may graze around Casera Meledis Alta in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
       terrainType: "Woodland path",
       shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
-      terrainDescription: "A quiet CAI path in the Alpi Carniche: from . (about 1,125 m) through woods and clearings to Casera Meledis Alta: 1085 M (about 1,557 m).",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from Casera Meledis Bassa (about 1,125 m) through woods and clearings to Casera Meledis Alta (about 1,557 m).",
       waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
       dogNotes: "Keep your dog on a lead: Paularo requires one in places open to the public. Keep it on a short lead near grazing cows.",
-      tips: "Start at .: 2.0 km and about 432 m of climbing to Casera Meledis Alta: 1085 M, then the same way back, about 2 h 50 in all, measured by ORMA.",
+      tips: "Start at Casera Meledis Bassa: 2.0 km and about 432 m of climbing to Casera Meledis Alta, then the same way back, about 2 h 50 in all, measured by ORMA.",
       sourceLinks: [
-        { label: "Sentieri CAI FVG: 449A . – Casera Meledis Alta: 1085 M", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449a/" },
+        { label: "Sentieri CAI FVG: 449A Casera Meledis Bassa – Casera Meledis Alta", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449a/" },
         { label: "Comune di Paularo, Regolamento di Polizia Urbana (PDF), Art. 32", url: "https://www.comune.paularo.ud.it/media/files/030073/attachment/Regolamento_polizia_urbana_01.pdf" },
         { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 46.58057, lng: 13.12432, label: "., where CAI path 449A begins" },
-      desc: "CAI path 449A from . through woods and clearings to Casera Meledis Alta: 1085 M at about 1,557 m: 4.0 km there and back with 432 m of climb, about 2 h 50."
+      startPoint: { lat: 46.58057, lng: 13.12432, label: "Casera Meledis Bassa, where CAI path 449A begins" },
+      desc: "CAI path 449A from Casera Meledis Bassa through woods and clearings to Casera Meledis Alta at about 1,557 m: 4.0 km there and back with 432 m of climb, about 2 h 50."
     },
     'malborghetto-valbruna-cai-608-malga-stechizza': {
       // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).

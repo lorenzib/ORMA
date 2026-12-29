@@ -60,6 +60,8 @@ const SOURCES = [
   'trail-route-refs.js',
   // Says once where the route directions came from; trail-blueprint.js reads it.
   'route-guidance-sources.js',
+  // "Parti dalla stazione": trail-blueprint.js reads it.
+  'italian-start.js',
   // A walk's description and tips without how ORMA knows each fact.
   'trail-reader-voice.js',
   // One-way walks seen there and back; trail.js and trail-recommendation.js read it.
